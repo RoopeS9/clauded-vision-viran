@@ -1,0 +1,3753 @@
+{
+ "run": "first",
+ "second_run_reason": null,
+ "started_utc": "2026-11-28T23:43:12+00:00",
+ "finished_utc": "2026-11-28T23:45:45+00:00",
+ "frozen": "668550b508db82731676ee79f5966e02bb3af13e",
+ "head": "2ee4d9958a21894ec0dd11cd42e84df2f640714e",
+ "rule_files": [
+  "eval_v3/rules.py",
+  "eval_v3/coverage.py",
+  "eval_v3/retender_rules.py",
+  "eval_v3/pipeline.py",
+  "eval_v3/units.json",
+  "eval_v3/retender_units.json",
+  "eval_v3/split.json",
+  "industries/furniture.yaml",
+  "buying_route.py",
+  "route_test/route_predict.py",
+  "route_test/label_route.py"
+ ],
+ "note": "Predictions only. No test outcome was looked at before this run; truths are investigated afterwards.",
+ "buildings": [
+  {
+   "unit_id": "mynamaen_laurin_koulu_40bf",
+   "name": "Laurin koulu",
+   "building_type": "school",
+   "municipality": "Mynämäen",
+   "as_of": "2022-03-31",
+   "completion": "2023-03-31",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2022-03-31",
+   "v3_evidence": [],
+   "v2": "UNKNOWN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": null,
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "5 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "KL-Kuntahankinnat Oy",
+      "kind": "FRAMEWORK",
+      "title": "KLKH159 Kalusteet",
+      "start": "2019-06-24",
+      "end": "2023-06-24",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Kinnarps Oy (0789249-4)//Martela Oyj (0114891-2)//Modeo Oy (2028267-4)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/293821-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Kalusteet - puitejärjestely",
+      "start": "2019-12-22",
+      "end": "2023-12-22",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/612266-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": []
+  },
+  {
+   "unit_id": "sipoon_sipoon_pelastusasema_fd4c",
+   "name": "Sipoon pelastusasema",
+   "building_type": "rescue_station",
+   "municipality": "Sipoon",
+   "as_of": "2022-05-26",
+   "completion": "2023-05-26",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "OPEN",
+   "v3_rule": "own_calls",
+   "v3_why": "own furniture competitions before (4 calls, 3 own awards), latest 2021-01-15: Nikkilän Sydän vaihe 2 laajennus, koulurakennus, Irtokalustehankinta",
+   "v3_evidence": [
+    {
+     "notice": "OLD-62144",
+     "date": "2021-01-15",
+     "quote": "Nikkilän Sydän vaihe 2 laajennus, koulurakennus, Irtokalustehankinta",
+     "buyer": "Sipoon kunta",
+     "url": "https://ted.europa.eu/en/notice/-/detail/021898-2021"
+    }
+   ],
+   "v2": "OPEN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": "OPEN",
+    "lease": "LEASE_OR_LIFECYCLE"
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "5 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "KL-Kuntahankinnat Oy",
+      "kind": "FRAMEWORK",
+      "title": "KLKH159 Kalusteet",
+      "start": "2019-06-24",
+      "end": "2023-06-24",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Kinnarps Oy (0789249-4)//Martela Oyj (0114891-2)//Modeo Oy (2028267-4)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/293821-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Kalusteet - puitejärjestely",
+      "start": "2019-12-22",
+      "end": "2023-12-22",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/612266-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "OLD-87599",
+    "OLD-99306"
+   ]
+  },
+  {
+   "unit_id": "kajaanin_kajaanin_paloaseman_0655",
+   "name": "Kajaanin paloaseman",
+   "building_type": "rescue_station",
+   "municipality": "Kajaanin",
+   "as_of": "2022-06-30",
+   "completion": "2023-06-30",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "OPEN",
+   "v3_rule": "own_calls",
+   "v3_why": "own furniture competitions before (3 calls, 0 own awards), latest 2022-06-14: Kajaanin ammattikorkeakoulun irtokalusteet",
+   "v3_evidence": [
+    {
+     "notice": "OLD-103526",
+     "date": "2022-06-14",
+     "quote": "Kajaanin ammattikorkeakoulun irtokalusteet",
+     "buyer": "Kajaanin Ammattikorkeakoulu Oy",
+     "url": "hilma:2022-103526"
+    }
+   ],
+   "v2": "DPS",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": "OPEN",
+    "lease": null
+   },
+   "coverage": {
+    "covered": "yes",
+    "why": "1 active system(s) with evidence of use, e.g. Kajaanin kaupunki: Koulukalusteet DPS Kajaanin kaupunki/Kainuun hankintarengas 2020-2024 (until 2024-12-31)",
+    "systems": [
+     {
+      "scope": "own",
+      "owner": "Kajaanin kaupunki",
+      "kind": "DPS",
+      "title": "Koulukalusteet DPS Kajaanin kaupunki/Kainuun hankintarengas 2020-2024",
+      "start": "2020-01-01",
+      "end": "2024-12-31",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/543008-2020",
+      "evidence_of_use": [
+       "own",
+       "named"
+      ]
+     },
+     {
+      "scope": "central",
+      "owner": "KL-Kuntahankinnat Oy",
+      "kind": "FRAMEWORK",
+      "title": "KLKH159 Kalusteet",
+      "start": "2019-06-24",
+      "end": "2023-06-24",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Kinnarps Oy (0789249-4)//Martela Oyj (0114891-2)//Modeo Oy (2028267-4)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/293821-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Kalusteet - puitejärjestely",
+      "start": "2019-12-22",
+      "end": "2023-12-22",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/612266-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "OLD-97856",
+    "OLD-97862",
+    "OLD-97863",
+    "OLD-97864",
+    "OLD-97865",
+    "OLD-103346",
+    "OLD-103349",
+    "OLD-103351",
+    "OLD-103352",
+    "OLD-103353"
+   ]
+  },
+  {
+   "unit_id": "siikajoen_makelanrinteen_tehostetun_palveluasumisy_f7d8",
+   "name": "Mäkelänrinteen tehostetun palveluasumisyksikön",
+   "building_type": "care_home",
+   "municipality": "Siikajoen",
+   "as_of": "2022-08-31",
+   "completion": "2023-08-31",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2022-08-31",
+   "v3_evidence": [],
+   "v2": "UNKNOWN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": null,
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "6 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "KL-Kuntahankinnat Oy",
+      "kind": "FRAMEWORK",
+      "title": "KLKH159 Kalusteet",
+      "start": "2019-06-24",
+      "end": "2023-06-24",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Kinnarps Oy (0789249-4)//Martela Oyj (0114891-2)//Modeo Oy (2028267-4)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/293821-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Kalusteet - puitejärjestely",
+      "start": "2019-12-22",
+      "end": "2023-12-22",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/612266-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "OLD-94665",
+    "OLD-94797"
+   ]
+  },
+  {
+   "unit_id": "kalajoen_kalajoen_terveyskeskus_33bc",
+   "name": "Kalajoen terveyskeskus",
+   "building_type": "hospital_health",
+   "municipality": "Kalajoen",
+   "as_of": "2023-02-28",
+   "completion": "2024-02-29",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2023-02-28",
+   "v3_evidence": [],
+   "v2": "UNKNOWN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": null,
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "6 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "KL-Kuntahankinnat Oy",
+      "kind": "FRAMEWORK",
+      "title": "KLKH159 Kalusteet",
+      "start": "2019-06-24",
+      "end": "2023-06-24",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Kinnarps Oy (0789249-4)//Martela Oyj (0114891-2)//Modeo Oy (2028267-4)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/293821-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Kalusteet - puitejärjestely",
+      "start": "2019-12-22",
+      "end": "2023-12-22",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/612266-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "OLD-96966",
+    "OLD-96967",
+    "OLD-96969",
+    "OLD-96970"
+   ]
+  },
+  {
+   "unit_id": "askolan_askolan_lukion_8464",
+   "name": "Askolan lukion",
+   "building_type": "school",
+   "municipality": "Askolan",
+   "as_of": "2023-05-06",
+   "completion": "2024-05-06",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2023-05-06",
+   "v3_evidence": [],
+   "v2": "UNKNOWN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": null,
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "7 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "KL-Kuntahankinnat Oy",
+      "kind": "FRAMEWORK",
+      "title": "KLKH159 Kalusteet",
+      "start": "2019-06-24",
+      "end": "2023-06-24",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Kinnarps Oy (0789249-4)//Martela Oyj (0114891-2)//Modeo Oy (2028267-4)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/293821-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Kalusteet - puitejärjestely",
+      "start": "2019-12-22",
+      "end": "2023-12-22",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/612266-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-01-01",
+      "end": "2025-12-31",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": []
+  },
+  {
+   "unit_id": "siikajoen_paavolan_monitoimitalon_9982",
+   "name": "Paavolan monitoimitalon",
+   "building_type": "school",
+   "municipality": "Siikajoen",
+   "as_of": "2023-08-31",
+   "completion": "2024-08-31",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "OPEN",
+   "v3_rule": "own_calls",
+   "v3_why": "own furniture competitions before (2 calls, 1 own awards), latest 2023-03-19: Paavolan monitoimitalon ensikertaisen kalustuksen hankinta",
+   "v3_evidence": [
+    {
+     "notice": "OLD-123330",
+     "date": "2023-03-19",
+     "quote": "Paavolan monitoimitalon ensikertaisen kalustuksen hankinta",
+     "buyer": "Siikajoen kunta",
+     "url": "https://ted.europa.eu/en/notice/-/detail/171733-2023"
+    }
+   ],
+   "v2": "OPEN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": "OPEN",
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "6 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Kalusteet - puitejärjestely",
+      "start": "2019-12-22",
+      "end": "2023-12-22",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/612266-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-01-01",
+      "end": "2025-12-31",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "OLD-89658",
+    "OLD-91436",
+    "OLD-91478",
+    "OLD-94683",
+    "OLD-94732"
+   ]
+  },
+  {
+   "unit_id": "jyvaskylan_jy_09407_normaalikoulun_42ff",
+   "name": "Jy-09407 normaalikoulun",
+   "building_type": "school",
+   "municipality": "",
+   "as_of": "2023-12-31",
+   "completion": "2024-12-31",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "DPS",
+   "v3_rule": "past_calloff",
+   "v3_why": "past furniture call-off 2021-04-22 went DPS: Jyväskylän yliopisto - Toimistokalusteet 2019-2025 (DPS)  -  Kirjastokalusteet/K (DPS in title)",
+   "v3_evidence": [
+    {
+     "notice": "OLD-70940",
+     "date": "2021-04-22",
+     "quote": "Jyväskylän yliopisto - Toimistokalusteet 2019-2025 (DPS)  -  Kirjastokalusteet/Kirjasto",
+     "buyer": "Jyväskylän yliopisto",
+     "url": "https://ted.europa.eu/en/notice/-/detail/200812-2021",
+     "basis": "DPS in title"
+    },
+    {
+     "notice": "OLD-69704",
+     "date": "2021-04-08",
+     "quote": "Jyväskylän yliopisto - Toimistokalusteet 2019-2025 (DPS)  -  Julkitilakalusteet/Kirjasto",
+     "buyer": "Jyväskylän yliopisto",
+     "url": "https://ted.europa.eu/en/notice/-/detail/175112-2021",
+     "basis": "DPS in title"
+    },
+    {
+     "notice": "OLD-55079",
+     "date": "2020-10-03",
+     "quote": "Toimistokalusteet 2019-2025 (DPS) Jyväskylän yliopisto",
+     "buyer": "Jyväskylän yliopisto",
+     "url": "https://ted.europa.eu/en/notice/-/detail/468697-2020",
+     "basis": "DPS in title"
+    }
+   ],
+   "v2": "DPS",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": "DPS",
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": "OPEN",
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "5 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-01-01",
+      "end": "2025-12-31",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": []
+  },
+  {
+   "unit_id": "etela_karjalan_hyvinvointialueen_joutsenon_paloase_0af3",
+   "name": "Hyvinvointialueen joutsenon paloaseman",
+   "building_type": "rescue_station",
+   "municipality": "",
+   "as_of": "2024-06-27",
+   "completion": "2025-06-27",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "FRAMEWORK_CALL_OFF",
+   "v3_rule": "own_system",
+   "v3_why": "own active framework 'Toimisto- ja yleistilakalusteet' (2022-12-15..2026-12-15)",
+   "v3_evidence": [
+    {
+     "notice": "OLD-115259",
+     "url": "https://ted.europa.eu/en/notice/-/detail/699524-2022",
+     "quote": "Toimisto- ja yleistilakalusteet",
+     "end": "2026-12-15",
+     "holders": [
+      "Martela-Keskus Offimar OY (2299474-7)//Isku Interior Oy (FI18314972)//Vepsäläinen Oy (2111755-8)"
+     ]
+    }
+   ],
+   "v2": "FRAMEWORK_CALL_OFF",
+   "steps": {
+    "inside": null,
+    "own_system": "FRAMEWORK_CALL_OFF",
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": "OPEN",
+    "lease": null
+   },
+   "coverage": {
+    "covered": "yes",
+    "why": "1 active system(s) with evidence of use, e.g. Etelä-Karjalan hyvinvointialue: Toimisto- ja yleistilakalusteet (until 2026-12-15)",
+    "systems": [
+     {
+      "scope": "own",
+      "owner": "Etelä-Karjalan hyvinvointialue",
+      "kind": "FRAMEWORK",
+      "title": "Toimisto- ja yleistilakalusteet",
+      "start": "2022-12-15",
+      "end": "2026-12-15",
+      "holders": [
+       "Martela-Keskus Offimar OY (2299474-7)//Isku Interior Oy (FI18314972)//Vepsäläinen Oy (2111755-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/699524-2022",
+      "evidence_of_use": [
+       "own",
+       "named",
+       "past_calloff",
+       "past_calloff"
+      ]
+     },
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-01-01",
+      "end": "2025-12-31",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, puitejärjestely",
+      "start": "2024-04-14",
+      "end": "2028-04-14",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "EF-7521",
+    "EF-11127"
+   ]
+  },
+  {
+   "unit_id": "kalajoen_kalajoen_varhaiskasvatuskeskus_ba87",
+   "name": "Kalajoen varhaiskasvatuskeskus",
+   "building_type": "daycare",
+   "municipality": "Kalajoen",
+   "as_of": "2024-08-03",
+   "completion": "2025-08-03",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2024-08-03",
+   "v3_evidence": [],
+   "v2": "UNKNOWN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": null,
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "6 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-01-01",
+      "end": "2025-12-31",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, puitejärjestely",
+      "start": "2024-04-14",
+      "end": "2028-04-14",
+      "holders": [
+       "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "EF-6915",
+    "EF-6916",
+    "EF-6919",
+    "EF-6920",
+    "EF-7762",
+    "EF-7763",
+    "EF-7764",
+    "EF-7765",
+    "EF-11030",
+    "EF-11032",
+    "EF-11036",
+    "EF-11037"
+   ]
+  },
+  {
+   "unit_id": "sastamalan_pehulan_monipalvelukeskus_19c5",
+   "name": "Pehulan monipalvelukeskus",
+   "building_type": "care_home",
+   "municipality": "Sastamalan",
+   "as_of": "2024-08-31",
+   "completion": "2025-08-31",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "OPEN",
+   "v3_rule": "own_calls",
+   "v3_why": "own furniture competitions before (2 calls, 0 own awards), latest 2024-03-17: Mouhijärven koulun irtokalustehankinta",
+   "v3_evidence": [
+    {
+     "notice": "EF-7067",
+     "date": "2024-03-17",
+     "quote": "Mouhijärven koulun irtokalustehankinta",
+     "buyer": "Sastamalan kaupunki",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/4921/enotice/7067/"
+    }
+   ],
+   "v2": "OPEN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": "OPEN",
+    "lease": null
+   },
+   "coverage": {
+    "covered": "yes",
+    "why": "1 active system(s) with evidence of use, e.g. Tuomi Logistiikka Oy: Lastenkalusteet (until 2026-12-31)",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Lastenkalusteet",
+      "start": "2024-08-18",
+      "end": "2026-12-31",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9348/enotice/12984/",
+      "evidence_of_use": [
+       "named"
+      ]
+     },
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-01-01",
+      "end": "2025-12-31",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteiden hankinta",
+      "start": "2024-08-18",
+      "end": "2026-11-30",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/12969/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, puitejärjestely",
+      "start": "2024-04-14",
+      "end": "2028-04-14",
+      "holders": [
+       "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "EF-4180"
+   ]
+  },
+  {
+   "unit_id": "kotkan_hovinsaaren_paivakoti_0c96",
+   "name": "Hovinsaaren päiväkoti",
+   "building_type": "daycare",
+   "municipality": "Kotkan",
+   "as_of": "2024-08-31",
+   "completion": "2025-08-31",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "OPEN",
+   "v3_rule": "own_calls",
+   "v3_why": "own furniture competitions before (4 calls, 1 own awards), latest 2022-01-29: KESKEYTYSILMOITUS: Irtokalusteet Pihkoon koululle (koulu- ja esikoulukalusteet)",
+   "v3_evidence": [
+    {
+     "notice": "OLD-91504",
+     "date": "2022-01-29",
+     "quote": "KESKEYTYSILMOITUS: Irtokalusteet Pihkoon koululle (koulu- ja esikoulukalusteet)",
+     "buyer": "Kotkan kaupunki",
+     "url": "https://ted.europa.eu/en/notice/-/detail/054609-2022"
+    }
+   ],
+   "v2": "OPEN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": "OPEN",
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "8 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-01-01",
+      "end": "2025-12-31",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteiden hankinta",
+      "start": "2024-08-18",
+      "end": "2026-11-30",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/12969/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Lastenkalusteet",
+      "start": "2024-08-18",
+      "end": "2026-12-31",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9348/enotice/12984/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, puitejärjestely",
+      "start": "2024-04-14",
+      "end": "2028-04-14",
+      "holders": [
+       "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": []
+  },
+  {
+   "unit_id": "kankaanpaan_hongon_paivakoti_9f05",
+   "name": "Hongon päiväkoti",
+   "building_type": "daycare",
+   "municipality": "Kankaanpään",
+   "as_of": "2024-11-30",
+   "completion": "2025-11-30",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2024-11-30",
+   "v3_evidence": [],
+   "v2": "UNKNOWN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": null,
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "10 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteiden hankinta",
+      "start": "2024-08-18",
+      "end": "2026-11-30",
+      "holders": [
+       "Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Isku Interior Oy (1831497-2)//DUO Interior Oy (3298034-9)//Modeo Oy (2028267-4)//Martela Oyj (0114891-2)//Framery oy (2352713-9)//Smartblock Oy (2725173-1)//Kitman Thulema AS (2616866-1)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/12969/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteet",
+      "start": "2024-09-13",
+      "end": "2026-11-30",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/13996/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Lastenkalusteet",
+      "start": "2024-08-18",
+      "end": "2026-12-31",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9348/enotice/12984/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-10-12",
+      "end": "2027-11-11",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+      "start": "2021-11-11",
+      "end": "2027-12-14",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10551/enotice/14909/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, puitejärjestely",
+      "start": "2024-04-14",
+      "end": "2028-04-14",
+      "holders": [
+       "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "OLD-149983"
+   ]
+  },
+  {
+   "unit_id": "narpes_pjelax_skola_f4dc",
+   "name": "Pjelax skola",
+   "building_type": "school",
+   "municipality": "Närpes stad - Närpiön",
+   "as_of": "2025-03-31",
+   "completion": "2026-03-31",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2025-03-31",
+   "v3_evidence": [],
+   "v2": "UNKNOWN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": null,
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "11 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteiden hankinta",
+      "start": "2024-08-18",
+      "end": "2026-11-30",
+      "holders": [
+       "Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Isku Interior Oy (1831497-2)//DUO Interior Oy (3298034-9)//Modeo Oy (2028267-4)//Martela Oyj (0114891-2)//Framery oy (2352713-9)//Smartblock Oy (2725173-1)//Kitman Thulema AS (2616866-1)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/12969/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteet",
+      "start": "2024-09-13",
+      "end": "2026-11-30",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Martela Oyj (0114891-2)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Arvo Piiroinen Oy (0139391-8)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/13996/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Lastenkalusteet",
+      "start": "2024-08-18",
+      "end": "2026-12-31",
+      "holders": [
+       "Kuopion Woodi Oy (0974444-4)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//Lekolar-Printel Oy (1546343-8)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9348/enotice/12984/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-10-12",
+      "end": "2027-11-11",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+      "start": "2021-11-11",
+      "end": "2027-12-14",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10551/enotice/14909/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, puitejärjestely",
+      "start": "2024-04-14",
+      "end": "2028-04-14",
+      "holders": [
+       "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, AEL-Amiedu Oy (Taitotalo)",
+      "start": "2025-03-23",
+      "end": "2029-08-03",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15109/enotice/22215/",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "EF-5913",
+    "EF-5919",
+    "EF-5920",
+    "EF-5921",
+    "EF-5924"
+   ]
+  },
+  {
+   "unit_id": "nousiaisten_henrikin_yhtenaiskoulu_c1a1",
+   "name": "Henrikin yhtenäiskoulu",
+   "building_type": "school",
+   "municipality": "Nousiaisten",
+   "as_of": "2025-06-12",
+   "completion": "2026-06-12",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2025-06-12",
+   "v3_evidence": [],
+   "v2": "UNKNOWN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": null,
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "11 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteiden hankinta",
+      "start": "2024-08-18",
+      "end": "2026-11-30",
+      "holders": [
+       "Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Isku Interior Oy (1831497-2)//DUO Interior Oy (3298034-9)//Modeo Oy (2028267-4)//Martela Oyj (0114891-2)//Framery oy (2352713-9)//Smartblock Oy (2725173-1)//Kitman Thulema AS (2616866-1)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/12969/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteet",
+      "start": "2024-09-13",
+      "end": "2026-11-30",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Martela Oyj (0114891-2)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Arvo Piiroinen Oy (0139391-8)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/13996/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Lastenkalusteet",
+      "start": "2024-08-18",
+      "end": "2026-12-31",
+      "holders": [
+       "Kuopion Woodi Oy (0974444-4)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//Lekolar-Printel Oy (1546343-8)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9348/enotice/12984/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-10-12",
+      "end": "2027-11-11",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+      "start": "2021-11-11",
+      "end": "2027-12-14",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10551/enotice/14909/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, puitejärjestely",
+      "start": "2024-04-14",
+      "end": "2028-04-14",
+      "holders": [
+       "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, AEL-Amiedu Oy (Taitotalo)",
+      "start": "2025-03-23",
+      "end": "2029-08-03",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15109/enotice/22215/",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "EF-7327",
+    "EF-7592",
+    "EF-8988",
+    "EF-8992",
+    "EF-8996",
+    "OLD-153969"
+   ]
+  },
+  {
+   "unit_id": "tervon_tervon_yhtenaiskoulu_cf56",
+   "name": "Tervon yhtenäiskoulu",
+   "building_type": "school",
+   "municipality": "Tervon",
+   "as_of": "2025-07-31",
+   "completion": "2026-07-31",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2025-07-31",
+   "v3_evidence": [],
+   "v2": "UNKNOWN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": null,
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "12 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteiden hankinta",
+      "start": "2024-08-18",
+      "end": "2026-11-30",
+      "holders": [
+       "Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Isku Interior Oy (1831497-2)//DUO Interior Oy (3298034-9)//Modeo Oy (2028267-4)//Martela Oyj (0114891-2)//Framery oy (2352713-9)//Smartblock Oy (2725173-1)//Kitman Thulema AS (2616866-1)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/12969/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteet",
+      "start": "2024-09-13",
+      "end": "2026-11-30",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Martela Oyj (0114891-2)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Arvo Piiroinen Oy (0139391-8)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/13996/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Lastenkalusteet",
+      "start": "2024-08-18",
+      "end": "2026-12-31",
+      "holders": [
+       "Kuopion Woodi Oy (0974444-4)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//Lekolar-Printel Oy (1546343-8)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9348/enotice/12984/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "hoivakalusteet",
+      "start": "2025-07-01",
+      "end": "2026-12-31",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/18144/enotice/27067/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-10-12",
+      "end": "2027-11-11",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+      "start": "2021-11-11",
+      "end": "2027-12-14",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10551/enotice/14909/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, puitejärjestely",
+      "start": "2024-04-14",
+      "end": "2028-04-14",
+      "holders": [
+       "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, AEL-Amiedu Oy (Taitotalo)",
+      "start": "2025-03-23",
+      "end": "2029-08-03",
+      "holders": [
+       "Isku Spaces Oy (0790532-0)//DUO Interior Oy (3298034-9)//Martela Oyj (0114891-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15109/enotice/22215/",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "EF-8073",
+    "EF-13254"
+   ]
+  },
+  {
+   "unit_id": "sastamalan_sylvaan_koulun_89ca",
+   "name": "Sylvään koulun",
+   "building_type": "school",
+   "municipality": "Sastamalan",
+   "as_of": "2025-08-07",
+   "completion": "2026-08-07",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "FRAMEWORK_CALL_OFF",
+   "v3_rule": "joint_central_named",
+   "v3_why": "central framework 'Oppimistilojen kalusteet' by Tuomi Logistiikka Oy (until 2026-11-30), evidence: named (buyer 0144411-3 is a contracting party in the eForms XML of EF-13996)",
+   "v3_evidence": [
+    {
+     "notice": "EF-13996",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/13996/",
+     "quote": "Oppimistilojen kalusteet",
+     "end": "2026-11-30",
+     "holders": [
+      "Isku Interior Oy (1831497-2)//Martela Oyj (0114891-2)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Arvo Piiroinen Oy (0139391-8)//Input interior Oy (2447489-2)"
+     ]
+    },
+    {
+     "type": "named",
+     "quote": "buyer 0144411-3 is a contracting party in the eForms XML of EF-13996",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/13996/"
+    }
+   ],
+   "v2": "OPEN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": "FRAMEWORK_CALL_OFF",
+    "own_calls": "OPEN",
+    "lease": null
+   },
+   "coverage": {
+    "covered": "yes",
+    "why": "2 active system(s) with evidence of use, e.g. Tuomi Logistiikka Oy: Oppimistilojen kalusteet (until 2026-11-30)",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteet",
+      "start": "2024-09-13",
+      "end": "2026-11-30",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Martela Oyj (0114891-2)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Arvo Piiroinen Oy (0139391-8)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/13996/",
+      "evidence_of_use": [
+       "named"
+      ]
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Lastenkalusteet",
+      "start": "2024-08-18",
+      "end": "2026-12-31",
+      "holders": [
+       "Kuopion Woodi Oy (0974444-4)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//Lekolar-Printel Oy (1546343-8)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9348/enotice/12984/",
+      "evidence_of_use": [
+       "named"
+      ]
+     },
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteiden hankinta",
+      "start": "2024-08-18",
+      "end": "2026-11-30",
+      "holders": [
+       "Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Isku Interior Oy (1831497-2)//DUO Interior Oy (3298034-9)//Modeo Oy (2028267-4)//Martela Oyj (0114891-2)//Framery oy (2352713-9)//Smartblock Oy (2725173-1)//Kitman Thulema AS (2616866-1)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/12969/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "hoivakalusteet",
+      "start": "2025-07-01",
+      "end": "2026-12-31",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/18144/enotice/27067/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-10-12",
+      "end": "2027-11-11",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+      "start": "2021-11-11",
+      "end": "2027-12-14",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10551/enotice/14909/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, puitejärjestely",
+      "start": "2024-04-14",
+      "end": "2028-04-14",
+      "holders": [
+       "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, AEL-Amiedu Oy (Taitotalo)",
+      "start": "2025-03-23",
+      "end": "2029-08-03",
+      "holders": [
+       "Isku Spaces Oy (0790532-0)//DUO Interior Oy (3298034-9)//Martela Oyj (0114891-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15109/enotice/22215/",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "OLD-125612"
+   ]
+  },
+  {
+   "unit_id": "kaarinan_kaarinan_lukion_f4f4",
+   "name": "Kaarinan lukion",
+   "building_type": "school",
+   "municipality": "Kaarinan",
+   "as_of": "2025-08-25",
+   "completion": "2026-08-25",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "OPEN",
+   "v3_rule": "own_calls",
+   "v3_why": "own furniture competitions before (4 calls, 0 own awards), latest 2024-10-18: Valkeavuoren Kampuksen irtokalustehankinta",
+   "v3_evidence": [
+    {
+     "notice": "EF-15541",
+     "date": "2024-10-18",
+     "quote": "Valkeavuoren Kampuksen irtokalustehankinta",
+     "buyer": "Kaarinan kaupunki",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9998/enotice/15541/"
+    }
+   ],
+   "v2": "OPEN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": "OPEN",
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "12 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteiden hankinta",
+      "start": "2024-08-18",
+      "end": "2026-11-30",
+      "holders": [
+       "Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Isku Interior Oy (1831497-2)//DUO Interior Oy (3298034-9)//Modeo Oy (2028267-4)//Martela Oyj (0114891-2)//Framery oy (2352713-9)//Smartblock Oy (2725173-1)//Kitman Thulema AS (2616866-1)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/12969/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteet",
+      "start": "2024-09-13",
+      "end": "2026-11-30",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Martela Oyj (0114891-2)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Arvo Piiroinen Oy (0139391-8)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/13996/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Lastenkalusteet",
+      "start": "2024-08-18",
+      "end": "2026-12-31",
+      "holders": [
+       "Kuopion Woodi Oy (0974444-4)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//Lekolar-Printel Oy (1546343-8)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9348/enotice/12984/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "hoivakalusteet",
+      "start": "2025-07-01",
+      "end": "2026-12-31",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/18144/enotice/27067/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-10-12",
+      "end": "2027-11-11",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+      "start": "2021-11-11",
+      "end": "2027-12-14",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10551/enotice/14909/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, puitejärjestely",
+      "start": "2024-04-14",
+      "end": "2028-04-14",
+      "holders": [
+       "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, AEL-Amiedu Oy (Taitotalo)",
+      "start": "2025-03-23",
+      "end": "2029-08-03",
+      "holders": [
+       "Isku Spaces Oy (0790532-0)//DUO Interior Oy (3298034-9)//Martela Oyj (0114891-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15109/enotice/22215/",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "EF-22405"
+   ]
+  },
+  {
+   "unit_id": "ruokolahden_hyvinvointiasema_41be",
+   "name": "Hyvinvointiasema",
+   "building_type": "hospital_health",
+   "municipality": "Ruokolahden",
+   "as_of": "2025-09-02",
+   "completion": "2026-09-02",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2025-09-02",
+   "v3_evidence": [],
+   "v2": "UNKNOWN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": null,
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "12 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteiden hankinta",
+      "start": "2024-08-18",
+      "end": "2026-11-30",
+      "holders": [
+       "Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Isku Interior Oy (1831497-2)//DUO Interior Oy (3298034-9)//Modeo Oy (2028267-4)//Martela Oyj (0114891-2)//Framery oy (2352713-9)//Smartblock Oy (2725173-1)//Kitman Thulema AS (2616866-1)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/12969/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteet",
+      "start": "2024-09-13",
+      "end": "2026-11-30",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Martela Oyj (0114891-2)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Arvo Piiroinen Oy (0139391-8)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/13996/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Lastenkalusteet",
+      "start": "2024-08-18",
+      "end": "2026-12-31",
+      "holders": [
+       "Kuopion Woodi Oy (0974444-4)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//Lekolar-Printel Oy (1546343-8)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9348/enotice/12984/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "hoivakalusteet",
+      "start": "2025-07-01",
+      "end": "2026-12-31",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/18144/enotice/27067/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-10-12",
+      "end": "2027-11-11",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+      "start": "2021-11-11",
+      "end": "2027-12-14",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10551/enotice/14909/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, puitejärjestely",
+      "start": "2024-04-14",
+      "end": "2028-04-14",
+      "holders": [
+       "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, AEL-Amiedu Oy (Taitotalo)",
+      "start": "2025-03-23",
+      "end": "2029-08-03",
+      "holders": [
+       "Isku Spaces Oy (0790532-0)//DUO Interior Oy (3298034-9)//Martela Oyj (0114891-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15109/enotice/22215/",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "EF-17535",
+    "OLD-151635",
+    "OLD-151634",
+    "EF-17808",
+    "EF-17900",
+    "EF-17909"
+   ]
+  },
+  {
+   "unit_id": "kotkan_karhulan_paivakoti_e59b",
+   "name": "Karhulan päiväkoti",
+   "building_type": "daycare",
+   "municipality": "Kotkan",
+   "as_of": "2025-10-13",
+   "completion": "2026-10-13",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "OPEN",
+   "v3_rule": "own_calls",
+   "v3_why": "own furniture competitions before (4 calls, 1 own awards), latest 2022-01-29: KESKEYTYSILMOITUS: Irtokalusteet Pihkoon koululle (koulu- ja esikoulukalusteet)",
+   "v3_evidence": [
+    {
+     "notice": "OLD-91504",
+     "date": "2022-01-29",
+     "quote": "KESKEYTYSILMOITUS: Irtokalusteet Pihkoon koululle (koulu- ja esikoulukalusteet)",
+     "buyer": "Kotkan kaupunki",
+     "url": "https://ted.europa.eu/en/notice/-/detail/054609-2022"
+    }
+   ],
+   "v2": "OPEN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": "OPEN",
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "11 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteiden hankinta",
+      "start": "2024-08-18",
+      "end": "2026-11-30",
+      "holders": [
+       "Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Isku Interior Oy (1831497-2)//DUO Interior Oy (3298034-9)//Modeo Oy (2028267-4)//Martela Oyj (0114891-2)//Framery oy (2352713-9)//Smartblock Oy (2725173-1)//Kitman Thulema AS (2616866-1)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/12969/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteet",
+      "start": "2024-09-13",
+      "end": "2026-11-30",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Martela Oyj (0114891-2)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Arvo Piiroinen Oy (0139391-8)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/13996/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Lastenkalusteet",
+      "start": "2024-08-18",
+      "end": "2026-12-31",
+      "holders": [
+       "Kuopion Woodi Oy (0974444-4)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//Lekolar-Printel Oy (1546343-8)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9348/enotice/12984/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "hoivakalusteet",
+      "start": "2025-07-01",
+      "end": "2026-12-31",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/18144/enotice/27067/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-10-12",
+      "end": "2027-11-11",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+      "start": "2021-11-11",
+      "end": "2027-12-14",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10551/enotice/14909/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, puitejärjestely",
+      "start": "2024-04-14",
+      "end": "2028-04-14",
+      "holders": [
+       "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, AEL-Amiedu Oy (Taitotalo)",
+      "start": "2025-03-23",
+      "end": "2029-08-03",
+      "holders": [
+       "Isku Spaces Oy (0790532-0)//DUO Interior Oy (3298034-9)//Martela Oyj (0114891-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15109/enotice/22215/",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "EF-23272",
+    "EF-23275",
+    "EF-23279",
+    "EF-28211",
+    "EF-28212",
+    "EF-28213"
+   ]
+  },
+  {
+   "unit_id": "kuopion_pirtin_koulu_ca18",
+   "name": "Pirtin koulu",
+   "building_type": "school",
+   "municipality": "Kuopion",
+   "as_of": "2025-08-12",
+   "completion": "2026-08-12",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "FRAMEWORK_CALL_OFF",
+   "v3_rule": "joint_central_named",
+   "v3_why": "central framework 'Irtokalusteet, puitejärjestely' by Sansia Oy (until 2028-04-14), evidence: named (buyer 0171450-7 is a contracting party in the eForms XML of EF-8266)",
+   "v3_evidence": [
+    {
+     "notice": "EF-8266",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+     "quote": "Irtokalusteet, puitejärjestely",
+     "end": "2028-04-14",
+     "holders": [
+      "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+     ]
+    },
+    {
+     "type": "named",
+     "quote": "buyer 0171450-7 is a contracting party in the eForms XML of EF-8266",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/"
+    }
+   ],
+   "v2": "UNKNOWN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": "FRAMEWORK_CALL_OFF",
+    "own_calls": null,
+    "lease": null
+   },
+   "coverage": {
+    "covered": "yes",
+    "why": "1 active system(s) with evidence of use, e.g. Sansia Oy: Irtokalusteet, puitejärjestely (until 2028-04-14)",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, puitejärjestely",
+      "start": "2024-04-14",
+      "end": "2028-04-14",
+      "holders": [
+       "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+      "evidence_of_use": [
+       "named"
+      ]
+     },
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteiden hankinta",
+      "start": "2024-08-18",
+      "end": "2026-11-30",
+      "holders": [
+       "Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Isku Interior Oy (1831497-2)//DUO Interior Oy (3298034-9)//Modeo Oy (2028267-4)//Martela Oyj (0114891-2)//Framery oy (2352713-9)//Smartblock Oy (2725173-1)//Kitman Thulema AS (2616866-1)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/12969/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteet",
+      "start": "2024-09-13",
+      "end": "2026-11-30",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Martela Oyj (0114891-2)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Arvo Piiroinen Oy (0139391-8)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/13996/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Lastenkalusteet",
+      "start": "2024-08-18",
+      "end": "2026-12-31",
+      "holders": [
+       "Kuopion Woodi Oy (0974444-4)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//Lekolar-Printel Oy (1546343-8)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9348/enotice/12984/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "hoivakalusteet",
+      "start": "2025-07-01",
+      "end": "2026-12-31",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/18144/enotice/27067/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-10-12",
+      "end": "2027-11-11",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+      "start": "2021-11-11",
+      "end": "2027-12-14",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10551/enotice/14909/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, AEL-Amiedu Oy (Taitotalo)",
+      "start": "2025-03-23",
+      "end": "2029-08-03",
+      "holders": [
+       "Isku Spaces Oy (0790532-0)//DUO Interior Oy (3298034-9)//Martela Oyj (0114891-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15109/enotice/22215/",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "OLD-131103"
+   ]
+  },
+  {
+   "unit_id": "kuopion_riistaveden_yhtenaiskoulu_ad5d",
+   "name": "Riistaveden yhtenäiskoulu",
+   "building_type": "school",
+   "municipality": "Kuopion",
+   "as_of": "2022-08-31",
+   "completion": "2023-08-31",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2022-08-31",
+   "v3_evidence": [],
+   "v2": "UNKNOWN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": null,
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "6 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "KL-Kuntahankinnat Oy",
+      "kind": "FRAMEWORK",
+      "title": "KLKH159 Kalusteet",
+      "start": "2019-06-24",
+      "end": "2023-06-24",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Kinnarps Oy (0789249-4)//Martela Oyj (0114891-2)//Modeo Oy (2028267-4)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/293821-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Kalusteet - puitejärjestely",
+      "start": "2019-12-22",
+      "end": "2023-12-22",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/612266-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "OLD-91536"
+   ]
+  },
+  {
+   "unit_id": "etela_savon_kuunsilta_palvelutalo_juva_b555",
+   "name": "Kuunsilta palvelutalo Juva",
+   "building_type": "care_home",
+   "municipality": "Etelä-Savon Hyvinvointialue",
+   "as_of": "2023-12-31",
+   "completion": "2024-12-31",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2023-12-31",
+   "v3_evidence": [],
+   "v2": "UNKNOWN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": null,
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "5 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-01-01",
+      "end": "2025-12-31",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "OLD-138784"
+   ]
+  },
+  {
+   "unit_id": "varkauden_varkauden_pelastusasema_cd99",
+   "name": "Varkauden pelastusasema",
+   "building_type": "rescue_station",
+   "municipality": "Varkauden",
+   "as_of": "2023-09-30",
+   "completion": "2024-09-30",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "OPEN",
+   "v3_rule": "own_calls",
+   "v3_why": "own furniture competitions before (1 calls, 0 own awards), latest 2019-06-04: Varkauden Terveyskampuksen irtokalustehankinta monitilaympäristöihin",
+   "v3_evidence": [
+    {
+     "notice": "OLD-23691",
+     "date": "2019-06-04",
+     "quote": "Varkauden Terveyskampuksen irtokalustehankinta monitilaympäristöihin",
+     "buyer": "Varkauden kaupunki",
+     "url": "https://ted.europa.eu/en/notice/-/detail/260780-2019"
+    }
+   ],
+   "v2": "OPEN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": null,
+    "own_calls": "OPEN",
+    "lease": null
+   },
+   "coverage": {
+    "covered": "possible",
+    "why": "6 active system(s) the buyer could use, no evidence it does",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Kalusteet - puitejärjestely",
+      "start": "2019-12-22",
+      "end": "2023-12-22",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/612266-2019",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2021-10-03",
+      "end": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)//Modeo Oy (20282674)//Vepsäläinen Oy (2111755-8)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Tevella Oy (2575744-8)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Isku Interior Oy (FI18314972)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Martela Oyj (FI01148912)",
+       "Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Martela Oyj (FI01148912)//Modeo Oy (20282674)//Isku Interior Oy (FI18314972)//Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Martela Oyj (FI01148912)//Tevella Oy (2575744-8)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/505222-2021",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-01-01",
+      "end": "2025-12-31",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "OLD-120902"
+   ]
+  },
+  {
+   "unit_id": "kuopion_saarikellon_paivakoti_d36e",
+   "name": "Saarikellon päiväkoti",
+   "building_type": "daycare",
+   "municipality": "Kuopion",
+   "as_of": "2025-10-19",
+   "completion": "2026-10-19",
+   "baseline": "OPEN",
+   "errors": [],
+   "v3": "FRAMEWORK_CALL_OFF",
+   "v3_rule": "joint_central_named",
+   "v3_why": "central framework 'Irtokalusteet, puitejärjestely' by Sansia Oy (until 2028-04-14), evidence: named (buyer 0171450-7 is a contracting party in the eForms XML of EF-8266)",
+   "v3_evidence": [
+    {
+     "notice": "EF-8266",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+     "quote": "Irtokalusteet, puitejärjestely",
+     "end": "2028-04-14",
+     "holders": [
+      "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+     ]
+    },
+    {
+     "type": "named",
+     "quote": "buyer 0171450-7 is a contracting party in the eForms XML of EF-8266",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/"
+    }
+   ],
+   "v2": "UNKNOWN",
+   "steps": {
+    "inside": null,
+    "own_system": null,
+    "past_calloff": null,
+    "joint_central_used": null,
+    "joint_central_named": "FRAMEWORK_CALL_OFF",
+    "own_calls": null,
+    "lease": null
+   },
+   "coverage": {
+    "covered": "yes",
+    "why": "1 active system(s) with evidence of use, e.g. Sansia Oy: Irtokalusteet, puitejärjestely (until 2028-04-14)",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, puitejärjestely",
+      "start": "2024-04-14",
+      "end": "2028-04-14",
+      "holders": [
+       "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Jyväskylän OfficeRoom Oy (FI26069209)//Tavara Trading TTR Oy (1464075-4)//Isku Interior Oy (1831497-2)//Lekolar-Printel Oy (1546343-8)//Kuopion Woodi Oy (0974444-4)//Oiva ratkaisut Oy (3157590-7)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//F-inno Oy (1871421-2)//Suomen kirjastopalvelu Oy (0110020-6)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/8266/",
+      "evidence_of_use": [
+       "named"
+      ]
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "start": "2022-01-21",
+      "end": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy (0789249-4)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Isku Interior Oy (FI18314972)//Martela Oyj (FI01148912)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/037400-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "start": "2022-02-24",
+      "end": "2026-02-24",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/102181-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "start": "2022-06-11",
+      "end": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)//Futra Oy (1013817-7)//Input interior Oy (2447489-2)//Isku Interior Oy (FI18314972)"
+      ],
+      "url": "https://ted.europa.eu/en/notice/-/detail/317582-2022",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteiden hankinta",
+      "start": "2024-08-18",
+      "end": "2026-11-30",
+      "holders": [
+       "Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Isku Interior Oy (1831497-2)//DUO Interior Oy (3298034-9)//Modeo Oy (2028267-4)//Martela Oyj (0114891-2)//Framery oy (2352713-9)//Smartblock Oy (2725173-1)//Kitman Thulema AS (2616866-1)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/12969/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteet",
+      "start": "2024-09-13",
+      "end": "2026-11-30",
+      "holders": [
+       "Isku Interior Oy (1831497-2)//Martela Oyj (0114891-2)//Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//Arvo Piiroinen Oy (0139391-8)//Input interior Oy (2447489-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/13996/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Lastenkalusteet",
+      "start": "2024-08-18",
+      "end": "2026-12-31",
+      "holders": [
+       "Kuopion Woodi Oy (0974444-4)//ABA Skol Oy (3249896-6)//Tevella Oy (2575744-8)//Lekolar-Printel Oy (1546343-8)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9348/enotice/12984/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "hoivakalusteet",
+      "start": "2025-07-01",
+      "end": "2026-12-31",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/18144/enotice/27067/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "start": "2021-10-12",
+      "end": "2027-11-11",
+      "holders": [],
+      "url": "https://ted.europa.eu/en/notice/-/detail/188806-2023",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+      "start": "2021-11-11",
+      "end": "2027-12-14",
+      "holders": [],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10551/enotice/14909/",
+      "evidence_of_use": []
+     },
+     {
+      "scope": "central",
+      "owner": "Sansia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet, AEL-Amiedu Oy (Taitotalo)",
+      "start": "2025-03-23",
+      "end": "2029-08-03",
+      "holders": [
+       "Isku Spaces Oy (0790532-0)//DUO Interior Oy (3298034-9)//Martela Oyj (0114891-2)"
+      ],
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15109/enotice/22215/",
+      "evidence_of_use": []
+     }
+    ]
+   },
+   "construction_notices_read": [
+    "EF-9833",
+    "EF-26580"
+   ]
+  }
+ ],
+ "retenders": [
+  {
+   "retender_id": "0144411-3_OLD-36102",
+   "window_start": "2022-10-10",
+   "window_end": "2024-03-01",
+   "predicted_class": "RETENDER_IN_WINDOW_ASSUMED_END",
+   "lag_basis": "train re-tender lag (end - next own furniture framework call), n=10 of 18 eligible train units (114 total), p10=-46 p50=106 p90=462 days; all calibration ends assumed (publication + 4 y)",
+   "end": "2024-01-15",
+   "end_is_assumed": true,
+   "buyer_id": "0144411-3",
+   "buyer_name": "Sastamalan kaupunki",
+   "kind": "framework",
+   "errors": []
+  },
+  {
+   "retender_id": "0952029-9_OLD-78846",
+   "window_start": null,
+   "window_end": null,
+   "predicted_class": "NOT_ELIGIBLE",
+   "lag_basis": "not eligible: not furniture by the product filter (pipeline.product_match on the title)",
+   "end": "2025-12-31",
+   "end_is_assumed": false,
+   "buyer_id": "0952029-9",
+   "buyer_name": "Puolustusvoimien logistiikkalaitos",
+   "kind": "framework",
+   "errors": []
+  },
+  {
+   "retender_id": "2362180-3_OLD-98015",
+   "window_start": null,
+   "window_end": null,
+   "predicted_class": "NOT_ELIGIBLE",
+   "lag_basis": "not eligible: not furniture by the product filter (pipeline.product_match on the title)",
+   "end": "2026-04-09",
+   "end_is_assumed": true,
+   "buyer_id": "2362180-3",
+   "buyer_name": "Kuntien Tiera Oy",
+   "kind": "framework",
+   "errors": []
+  },
+  {
+   "retender_id": "2942108-7_OLD-97063",
+   "window_start": "2025-01-14",
+   "window_end": "2026-06-06",
+   "predicted_class": "RETENDER_IN_WINDOW_ASSUMED_END",
+   "lag_basis": "train re-tender lag (end - next own furniture framework call), n=10 of 18 eligible train units (114 total), p10=-46 p50=106 p90=462 days; all calibration ends assumed (publication + 4 y)",
+   "end": "2026-04-21",
+   "end_is_assumed": true,
+   "buyer_id": "2942108-7",
+   "buyer_name": "Liikenteenohjausyhtiö Fintraffic Oy",
+   "kind": "framework",
+   "errors": []
+  },
+  {
+   "retender_id": "2362180-3_OLD-101342",
+   "window_start": "2025-02-11",
+   "window_end": "2026-07-04",
+   "predicted_class": "RETENDER_IN_WINDOW_ASSUMED_END",
+   "lag_basis": "train re-tender lag (end - next own furniture framework call), n=10 of 18 eligible train units (114 total), p10=-46 p50=106 p90=462 days; all calibration ends assumed (publication + 4 y)",
+   "end": "2026-05-19",
+   "end_is_assumed": true,
+   "buyer_id": "2362180-3",
+   "buyer_name": "Kuntien Tiera Oy",
+   "kind": "framework",
+   "errors": []
+  },
+  {
+   "retender_id": "2362180-3_OLD-106627",
+   "window_start": "2025-05-14",
+   "window_end": "2026-10-04",
+   "predicted_class": "RETENDER_IN_WINDOW_ASSUMED_END",
+   "lag_basis": "train re-tender lag (end - next own furniture framework call), n=10 of 18 eligible train units (114 total), p10=-46 p50=106 p90=462 days; all calibration ends assumed (publication + 4 y)",
+   "end": "2026-08-19",
+   "end_is_assumed": true,
+   "buyer_id": "2362180-3",
+   "buyer_name": "Kuntien Tiera Oy",
+   "kind": "framework",
+   "errors": []
+  },
+  {
+   "retender_id": "0245442-8_EF-1506",
+   "window_start": null,
+   "window_end": null,
+   "predicted_class": "NOT_ELIGIBLE",
+   "lag_basis": "not eligible: call-off under a central system (title names it: 'Luokka 1')",
+   "end": "2025-12-31",
+   "end_is_assumed": false,
+   "buyer_id": "0245442-8",
+   "buyer_name": "Tulli",
+   "kind": "DPS",
+   "errors": []
+  },
+  {
+   "retender_id": "0244629-2_EF-3204",
+   "window_start": null,
+   "window_end": null,
+   "predicted_class": "NOT_ELIGIBLE",
+   "lag_basis": "not eligible: not furniture by the product filter (pipeline.product_match on the title)",
+   "end": "2025-12-31",
+   "end_is_assumed": false,
+   "buyer_id": "0244629-2",
+   "buyer_name": "Luonnonvarakeskus",
+   "kind": "framework",
+   "errors": []
+  },
+  {
+   "retender_id": "2942108-7_EF-7438",
+   "window_start": null,
+   "window_end": null,
+   "predicted_class": "NOT_ELIGIBLE",
+   "lag_basis": "not eligible: call-off under a central system (title names it: 'Toimitilakalusteet 2021–2025 (DPS)')",
+   "end": "2025-12-31",
+   "end_is_assumed": false,
+   "buyer_id": "2942108-7",
+   "buyer_name": "Liikenteenohjausyhtiö Fintraffic Oy",
+   "kind": "DPS",
+   "errors": []
+  },
+  {
+   "retender_id": "0312081-7_EF-14297",
+   "window_start": null,
+   "window_end": null,
+   "predicted_class": "NOT_ELIGIBLE",
+   "lag_basis": "not eligible: call-off under a central system (title names it: 'Toimitilakalusteet 2021–2025 (DPS)')",
+   "end": "2024-12-31",
+   "end_is_assumed": false,
+   "buyer_id": "0312081-7",
+   "buyer_name": "Rikosseuraamuslaitos",
+   "kind": "DPS",
+   "errors": []
+  },
+  {
+   "retender_id": "0245894-7_EF-15452",
+   "window_start": null,
+   "window_end": null,
+   "predicted_class": "NOT_ELIGIBLE",
+   "lag_basis": "not eligible: call-off under a central system (title names it: 'Luokka 1')",
+   "end": "2025-12-31",
+   "end_is_assumed": false,
+   "buyer_id": "0245894-7",
+   "buyer_name": "Jyväskylän yliopisto",
+   "kind": "DPS",
+   "errors": []
+  },
+  {
+   "retender_id": "0209599-8_EF-46945",
+   "window_start": null,
+   "window_end": null,
+   "predicted_class": "NOT_ELIGIBLE",
+   "lag_basis": "not eligible: call-off under a central system (title names it: 'Luokka 1')",
+   "end": "2025-12-31",
+   "end_is_assumed": false,
+   "buyer_id": "0209599-8",
+   "buyer_name": "Vaasan yliopisto",
+   "kind": "DPS",
+   "errors": []
+  }
+ ]
+}
