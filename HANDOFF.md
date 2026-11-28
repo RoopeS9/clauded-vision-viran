@@ -16,6 +16,18 @@ Viran judges on: **creativity, proof on real dated cases, interpretability (no b
 - Proof format: "what data you saw, what you predicted out of it, and what was the actual outcome." → every case card uses exactly that.
 - Data: "do whatever you want, its public domain."
 
+## Grading criteria and where we answer each
+
+Viran: "We judge creativity, proof on real dated cases, and interpretability (no black boxes). We don't judge dashboards or tooling."
+
+| Criterion (pts) | Their words | Our answer | Where |
+|---|---|---|---|
+| Creativity (10) | "An angle or a source of signal we haven't thought of. Ways to find them automatically." | Completion dates stated in contractor/municipal news (ST02) and, mined automatically, in the construction tenders' own documents; construction → fit-out (ST01); the buying route as half the prediction (18 of 29 buildings never publish a named furniture call); temporary premises (ST11); the signal lab that backtests any idea, incl. Viran's re-tender signal | `cases/auto/`, `analysis/results/doc_completion_*`, `cases/heldout/RESULTS.md`, `SIGNAL_LAB.md` |
+| Proof (10) | "Real cases: the signal was public on date X, the tender came on date Y." | Noodi 7.5.2024 → 21.12.2025 (593 d); Ikaalinen 16.6.2025 → 13.3.2026 (270 d); Neumarkt 22.9.2023 → 13.11.2026 (1,148 d); 29 held-out Finnish cases in two pre-registered rounds with every miss shown | proof page, `cases/heldout/` |
+| Interpretability | "Explicit rules, playbooks, traceable steps. No black box." | Signal registry with frozen lags, industry playbooks, 21 verifier checks, every quote verbatim in a saved snapshot, the live page streaming find → read → check → predict → decide | `schema/signal_types.yaml`, `industries/`, `verify.py`, `live/` |
+
+Not judged: dashboards and tooling. Show the live page as a traceable walk through one prediction, not as a product.
+
 ## Links (claude.ai artifacts, private to the owner until shared from the Share menu)
 
 | What | Link |
