@@ -28,6 +28,7 @@ sys.path.insert(0, HERE)
 
 import io_cache  # noqa: E402
 import pipeline  # noqa: E402
+import route_v3  # noqa: E402
 
 CACHE_DIR = os.path.join(HERE, "cache")
 
@@ -47,7 +48,7 @@ def build(case_id: str, title: str, project: str, buyer: str, as_of: dt.date, ev
                              "verified_by_human": o.get("verified_by_human", False)}
     events, result = [], None
     gen = pipeline.run_pipeline(project, buyer, None, as_of, finder=io_cache.cached_finder(records, as_of),
-                                reader=io_cache.cached_reader(records), router=io_cache.cached_router(route), hindsight=hindsight, industry=industry)
+                                reader=io_cache.cached_reader(records), router=route_v3.wrap(io_cache.cached_router(route), project, industry), hindsight=hindsight, industry=industry)
     for e in gen:
         if "result" in e:
             result = e["result"]

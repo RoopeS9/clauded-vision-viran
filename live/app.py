@@ -27,6 +27,7 @@ from fastapi.responses import FileResponse, JSONResponse, Response, StreamingRes
 import industry as industry_mod  # noqa: E402
 import io_live  # noqa: E402
 import pipeline  # noqa: E402
+import route_v3  # noqa: E402
 
 CACHE_DIR = os.environ.get("LIVE_CACHE_DIR", os.path.join(HERE, "cache"))
 # seconds to wait before an event is sent in replay, so the stream looks like a real run (REPLAY_SPEED=0 turns it off)
@@ -112,7 +113,7 @@ def live_stream(project: str, buyer: str, url: str, industry: str = industry_mod
         client = anthropic.Anthropic()
         cfg = industry_mod.live_config(industry)
         gen = pipeline.run_pipeline(project, buyer, url or None, today, finder=io_live.make_finder(client, today, cfg["label"]),
-                                    reader=io_live.make_reader(today), router=io_live.make_router(cfg["route_cpv"]), industry=industry)
+                                    reader=io_live.make_reader(today), router=route_v3.wrap(io_live.make_router(cfg["route_cpv"]), project, industry), industry=industry)
         got_result = False
         last_error = None
         for e in gen:
