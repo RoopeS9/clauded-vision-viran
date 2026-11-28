@@ -24,18 +24,18 @@ TYPES = [  # (type, regex on lowercase title)
     ("school", r"koulu|lukio|oppimiskeskus|oppilaitos|ammattiopisto|opisto|skola|gymnasium|oppimisympäristö|kampus|monitoimitalo|kouluk"),
 ]
 BUILD = re.compile("|".join(p for _, p in TYPES))
-MAJOR = re.compile(r"uudisrakenn|uudisrakent|\buusi|\buuden|uusi\b|laajennus|laajent|peruskorj|perusparan|saneera|kokonaisurakka|rakennusurakka|pääurakka|projektijohto|allianssi|kehitysvaihe|rakentaminen|rakennushanke|rakennustyö|korjaus- ja muutos|muutostyö|toteutusvaihe|urakka")
-TRADE = re.compile(r"\blvi|lviaa?\b|lvia|ivk|iv-|\biv\b|sähkö|putki|ilmanvaihto|automaatio|elementti|teräs|betoni|maanrakenn|maa-|paalutus|louhin|ikkuna|julkisivu|maalaus|lattia|pintaurakka|rakennetekn\w+ osat|runko|talotekniik|kylmä|jäähdytys|laitetoimit|toimitus|kalustus|kone|hissi|rakennusosa|piha|aitaus|salaoja|sprinkler|sammutus|palo(ilmoitin|turva)")
+MAJOR = re.compile(r"uudisrakenn|uudisrakent|\buusi|\buuden|laajennus|laajent|peruskorj|perusparan|saneera|kokonaisurakka|rakennusurakka|pääurakka|projektijohto|allianssi|kvr|rakentamisurakka|rakentaminen|rakennushanke|rakennustyöt|korjaus- ja muutos|remontti|kokonaisvaltai|rakennuttaminen|toteutusvaihe")
+TRADE = re.compile(r"\blvi|lviaa?\b|lvia|ivk|iv-|\biv\b|sähkö|putki|ilmanvaihto|automaatio|elementti|teräs|betoni|maanrakenn|maa-|paalutus|louhin|ikkuna|julkisivu|maalaus|lattia|pintaurakka|rakennetekn\w+ osat|runko|talotekniik|kylmä|jäähdytys|laitetoimit|toimitus|kalustus|kone|hissi|rakennusosa|piha|aitaus|salaoja|sprinkler|sammutus|palo(ilmoitin|turva)|saattoliikenn|vesikate|katteen|tiilikate|lähiliikunta|väestönsuoj|\\bkadun|kuja\\b|vesijohto|vesivahinko|lvis-|viilennys|tilaelementti|väistörakennu|vesikatt|ikkuna-|korjaukset|ovikorj|palo-ov|leikkipiha|kunnantalo|kaupungintalo|virastotalo|moduulikoulu\\b.*väist|infra|ovien|ovi\\b|ovet|markkinavuoro|kutsu|ennakkoilmoitus|osallistumishakemus|väliaikai|ruoka|keittiö|liikuntasali|ympäristö|kiinteistö|lämpö|aurinko|hälytys|pelastusteie|piha")
 EXCL = re.compile(r"\bpurku|purkami|pihan|piha-?alue|pihojen|pihatyö|väistö|siirrettävä|siirtokelp|kuntotutk|siivous|kunnossapito|huoltoso|vesikatto|katon |katto|julkisivu|ikkunoi|paloilmoitin|opaste|kenttä|liikuntahall|urheilu|uimahall|jäähall|asfaltoi|päällystys|tilaelementti|aurinkopaneel|aurinkosähkö|maalämpö|lämmitysjärjestelm|lämmönjako|viemäri|vesijohto|kattilalaitos|jätekesk|pysäköin|leikkipaikka|leikkivälin|ravintola|keittiölaite|kylmäkalusteet|asiakaspalvelu|kiinteistönhoito|vartioin|valvonta|konsultti|suunnittelu|tutkimus|tarkastus|määräaikais|ulkoalue|ulko-?alue|kaukolämp|paikkaus|kuivaus|\bhuolto|palvelusopimus|asennus.{0,12}(laitteet|paneeli)")
 CENTRAL = re.compile(r"hansel|kuntahankinnat|sarastia|tuomi logistiikka|monetra|sansia|hankintakeskus|hankintapalvelu|kuntien hankinta|ps-hankinta|hankintatoimi", re.I)
 PUBLIC = re.compile(r"kaupunki|kunta\b|kuntayhtymä|kommun|stad\b|hyvinvointialue|sairaanhoito|senaatti|tilapalvelu|tilakeskus|\bstara\b|liikelaitos|koulutuskuntayhtymä|yliopisto|ammattikorkeakoulu|valtion |hallintovirasto|pelastuslaitos|\bsedu\b|\bsote\b|kiinteistöt|rakennuttaja|keskus-?kiinteistö|municipal", re.I)
 PROPERTY = re.compile(r"tilapalvelu|tilakeskus|\bstara\b|senaatti|kiinteistöt|rakennuttaja|kuntayhtymä", re.I)  # builder differs from the user of the building
 STOP = {"koulu", "koulun", "uusi", "uuden", "talo", "talon", "kaupunki", "kunta", "ja", "the", "new", "building", "school", "library", "incl"}
-TRADE_WORDS = r"(lvi\w*|lvia\w*|ivk|iv|sähkö\w*|putki\w*|ilmanvaihto\w*|rakennusautomaatio\w*|automaatio\w*|kokonais\w*|rakennus\w*|pää\w*|uudisrakennus\w*|laajennus\w*|peruskorjaus\w*|saneeraus\w*|urakka\w*|elementti\w*|teräs\w*|betoni\w*|maanrakennus\w*|paalutus\w*|runko\w*|talotekniik\w*|projektijohto\w*|allianssi\w*|toteutus\w*|sivu\w*)"
+TRADE_WORDS = r"(lvi\w*|lvia\w*|ivk|iv|sähkö\w*|putki\w*|ilmanvaihto\w*|rakennusautomaatio\w*|automaatio\w*|kokonais\w*|rakennus\w*|pääurakka\w*|uudisrakennus\w*|laajennus\w*|peruskorjaus\w*|saneeraus\w*|urakka\w*|elementti\w*|teräs\w*|betoni\w*|maanrakennus\w*|paalutus\w*|runko\w*|talotekniik\w*|projektijohto\w*|allianssi\w*|toteutus\w*|sivu\w*|kvr|yhteistoiminnallinen|markkinavuoropuhelu\w*|kutsu\w*|osallistumishakemus\w*|tarjouspyyntö\w*|ennakkoilmoitus\w*|hankinta\w*|toteutus\w*|hanke\w*|kokonaisvaltai\w*|remontti\w*|rakentamis\w*|rakentaminen)"
 CPV_WHOLE = re.compile(r"\b(4521\d{4}|45453\d{3}|45454\d{3}|45000000|45200000|45210000|45211\d{3})\b")
 
 MONTHS = {"tammi": 1, "helmi": 2, "maalis": 3, "huhti": 4, "touko": 5, "kesä": 6, "heinä": 7, "elo": 8, "syys": 9, "loka": 10, "marras": 11, "joulu": 12}
-KEYW = r"(valmistu\w*|valmiiksi|valmis\w*|käyttöön\w*|luovut\w*|urakka-aika\w*|urakka-ajan|työn kesto|töiden? (?:tulee|on)|loppuun|päättyy|päättyminen|aikataulu\w*|toteutusaika\w*)"
+KEYW = r"(valmistu\w*|valmiiksi|valmiina|käyttöön\w*|luovut\w*|urakka-aika\w*|urakka-ajan|työn kesto|töiden? (?:tulee|on)|loppuun|päättyy|päättyminen|toteutusaika\w*|valmistuminen)"
 DATE = r"(\d{1,2}\.\s?\d{1,2}\.\s?20\d\d|\d{1,2}/20\d\d|(?:tammi|helmi|maalis|huhti|touko|kesä|heinä|elo|syys|loka|marras|joulu)kuu\w*\s+20\d\d|\b20\d\d\b)"
 
 
@@ -61,7 +61,7 @@ def text_completion(text: str) -> tuple[dt.date, str, str] | None:
     for m in re.finditer(KEYW + r"[^.;]{0,90}?" + DATE + r"(?:\s*[-–]\s*" + DATE + r")?", t, re.I):
         ds = [g for g in m.groups()[1:] if g]
         d = parse_date(ds[-1])
-        if d and dt.date(2022, 6, 1) <= d[0] <= dt.date(2028, 12, 31):
+        if d and dt.date(2022, 6, 1) <= d[0] <= dt.date(2028, 12, 31) and not re.search(r"tarjou|määräaika|ilmoittaudu|viimeistään|osallistumis|kyselyt|markkinavuoro", t[m.start(): m.end()], re.I):
             cand = (d[0], d[1], t[max(0, m.start() - 20): m.end() + 20].strip())
             if best is None or (d[1] != "year" and best[1] == "year") or (d[1] == best[1] and d[0] > best[0]): best = cand
     return best
@@ -104,13 +104,16 @@ def btype(title: str) -> str | None:
 
 
 def name_key(title: str) -> str:
-    t = re.sub(r"\(.*?\)", " ", title.lower()); t = re.split(r"[,/;:–]| - ", t)[0]
-    t = re.sub(r"\b" + TRADE_WORDS + r"\b", " ", t); t = re.sub(r"\b(uusi|uuden|uudet|uudisrakennus|ja|sekä|hankkeen?|hanke|sr|aluehanke)\b", " ", t)
-    toks = [w for w in re.findall(r"[a-zåäö0-9\-]+", t)]
-    out = []
-    for w in toks:
+    t = re.sub(r"\(.*?\)", " ", title.lower())
+    segs = re.split(r"[,/;:–]| - ", t)
+    seg = next((g for g in segs if BUILD.search(g)), segs[0])
+    seg = re.sub(r"\b" + TRADE_WORDS + r"\b", " ", seg); seg = re.sub(r"\b(uusi|uuden|uudet|uudisrakennus|ja|sekä|sr|aluehanke|ja|och|sekä)\b", " ", seg)
+    toks = re.findall(r"[a-zåäö0-9\-]+", seg); out = []
+    for i, w in enumerate(toks):
         out.append(w)
-        if BUILD.search(w): break
+        if BUILD.search(w):
+            if i == 0 and len(toks) > 1 and len(toks[1]) > 3: out.append(toks[1])
+            break
     return " ".join(out[-3:]).strip()
 
 
@@ -185,6 +188,9 @@ def main() -> int:
             if n["id"].startswith("EF-"):
                 x = fetch_xml(n["id"])
                 if x:
+                    xt = re.sub(r"<[^>]+>", " ", x)
+                    tcx = text_completion(xt)
+                    if tcx: comps.append({"date": tcx[0].isoformat(), "basis": f"stated in eForms notice text ({tcx[1]} precision)", "notice": n, "quote": tcx[2], "weak": tcx[1] == "year", "main": n["_main"], "prec": tcx[1]})
                     for pp in xml_period(x, pub): comps.append({"date": pp["end"], "basis": "eForms contract period: " + pp["field"] + (" (weak)" if pp.get("weak") else ""), "notice": n, "quote": pp["snippet"], "weak": bool(pp.get("weak")), "main": n["_main"], "prec": "day"})
             tc = text_completion((n.get("titleFi") or "") + ". " + (n.get("descriptionFi") or ""))
             if tc: comps.append({"date": tc[0].isoformat(), "basis": f"stated in notice text ({tc[1]} precision)", "notice": n, "quote": tc[2], "weak": tc[1] == "year", "main": n["_main"], "prec": tc[1]})
@@ -198,7 +204,7 @@ def main() -> int:
         words = sorted({w for w in re.findall(r"[a-zåäö]{5,}", key) if w not in STOP})
         aliases = sorted({key} | set(words)) if key else words
         pd = dt.date(cd.year - 1, cd.month, min(cd.day, calendar.monthrange(cd.year - 1, cd.month)[1]))
-        u = {"unit_id": slug(f"{place(bn)}_{key}")[:60] + "_" + hashlib.sha1((pb + key).encode()).hexdigest()[:4], "name": " ".join(w.capitalize() if i == 0 else w for i, w in enumerate(key.split())) or first["titleFi"],
+        u = {"unit_id": slug(f"{bn.split()[0]}_{key}")[:60] + "_" + hashlib.sha1((pb + key).encode()).hexdigest()[:4], "name": " ".join(w.capitalize() if i == 0 else w for i, w in enumerate(key.split())) or first["titleFi"],
              "aliases": aliases, "building_type": bt or "unknown", "municipality": place(bn) if re.search(r"kaupunki|kunta|kommun|stad", bn, re.I) else "",
              "owner_ids": [pb], "user_ids": [], "buyer_names": sorted({n["organisationNameFi"] for n in g}), "primary_buyer_id": pb,
              "construction_notices": [{"id": n["id"], "date": n["datePublished"][:10], "title": n["titleFi"], "url": link(n), "type": n["mainType"], "buyer_id": norm_id(n["organisationNationalRegistrationNumber"]), "role": "main" if n["_main"] else "trade_or_other"} for n in g],
