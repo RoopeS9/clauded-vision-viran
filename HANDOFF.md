@@ -153,11 +153,21 @@ Source: `demos/diagnosis/` (pages + README), computed from `cases/heldout/score.
 
 **Route check in the held-out set:** of the 18 buildings with no named call, the recorded verdict was OPEN 6, UNCLEAR 4, FRAMEWORK 2, not recorded 6.
 
+**Route re-score after the fix (exploratory, `cases/heldout/route_rescore.*`).** `buying_route.py` now takes owner and user IDs, keeps only furniture frameworks/DPS (CPV 391xx or furniture words), and counts call-off awards as purchases. Predicted route (as of each case's statement) vs what happened, 29 cases:
+
+| Predicted \ actual | open call | call-off | nothing visible |
+|---|---|---|---|
+| open call | 4 | 0 | 8 |
+| call-off (DPS/framework) | 3 | 3 | 5 |
+| unclear | 1 | 0 | 5 |
+
+7 of 23 committed verdicts match (old tool: 4 of 12). **The route is still weak**: the commonest error is "open call" for a building where nothing visible ever appears. Owner + user IDs turn 0 of the 18 "no named call" buildings into a call naming the building; counting any furniture purchase by the user inside the window adds 3 (Tuira, Astra, Turku Päihde), none naming the building. Hilma shows a call-off's award, not its call. Pre-registered numbers unchanged.
+
 ## In progress tonight (lead session, agents; results land here when committed)
 
-1. Live page: auth on every route, `/healthz`, one-command deploy (`live/DEPLOY.md`), smoke test `live/smoke.py` (replay here; live part needs keys).
-2. Light-based score over both rounds with false greens and a "green from the statement" baseline (`cases/heldout/light_score.*`), on the proof page beside the window score, labelled post hoc; diagnosis pages linked.
-3. `buying_route.py`: owner + user IDs, DPS/framework call-off awards as purchases, furniture CPV/title filter, tests; exploratory route re-score (`cases/heldout/route_rescore.*`).
+1. ~~Live page deploy~~ done: auth on every route, `/healthz`, `live/DEPLOY.md` (VPS + Fly.io), `live/smoke.py` (replay passes; live part needs keys, still untested).
+2. ~~Light score~~ done: 6/8 dated calls in time (see Diagnosis).
+3. ~~`buying_route.py` fix and route re-score~~ done (see Diagnosis: still weak, 7 of 23).
 4. Next if time: windows shown as bands (plausible −18..−2 months, most likely −15..−8, from 11 Finnish calls), project monitoring as above, build-time heuristics from the mined tender documents tested in the signal lab.
 
 ## Before the pitch (open)
@@ -174,7 +184,7 @@ Source: `demos/diagnosis/` (pages + README), computed from `cases/heldout/score.
 
 - **ST02 is still a hypothesis.** Round 2 passed on 4 dated calls; promote at ≥ 20. The FI window (−17..−8 months) is in the registry as an override for Finnish buyers and furniture (CPV 39) only; other countries and divisions keep 0..9.
 - **ST01 gives a horizon, not a date** (held-out window no better than random).
-- **`buying_route.py` false positives and blind spots:** it matched unrelated frameworks (library machines, bus parts, museum showcases) in several held-out cases, and it checks only one business ID (Vanha Vaasa: the builder, not the hospital that bought). Fixes: check owner and user IDs; count DPS/framework award notices (e.g. "… Toimitilakalusteet (DPS) - Uudisrakennuksen ensikalustus") as purchases and as evidence the buyer uses that DPS; CPV/title filter; its own held-out test.
+- **`buying_route.py`:** fixed on 28 Nov (owner + user IDs, furniture-only CPV/title filter, call-off awards counted, tests). Its held-out re-score shows the route is still weak (7 of 23 verdicts right; "open call" predicted for 8 buildings where nothing visible appeared). Users/owners were found from the case text by hand; a shared business ID can't separate a city from its units.
 - **No project monitoring yet:** held-out cases used one completion statement each; the live page is one-shot. Saari shows the cost (a later statement than the buyer's own notice). Planned: monthly re-check of yellow/green projects (Hilma by owner + user ID, Parallel search on the project name, document-mined completion dates), each new statement stored as dated evidence, window recomputed, drift shown; then an as-of replay with all statements.
 - **Re-tender signal** in the lab uses a stated prior window (no train split: contract ends are mostly 2026–30); renewals untested (n=3). Back-fill award end dates from the TED API to score it properly.
 - **Medical equipment** playbook is a draft; its lab run has n=4.

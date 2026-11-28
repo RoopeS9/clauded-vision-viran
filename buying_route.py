@@ -121,7 +121,7 @@ FURNITURE_WORDS = re.compile(r"kaluste|kalustu|kalustaminen|huonekalu|irtokalust
 # Titles that look like furniture in CPV or wording but are something else: library/self-service machines, vehicle parts,
 # museum showcases and exhibitions, kitchen and clinical equipment, teaching supplies.
 NOT_FURNITURE = re.compile(r"automaat|automat\b|varaosa|linja-auto|vitriin|näyttelyn|näyttelyvitr|tiedekeskus|museo|keittiölaite|"
-                           r"ammattikeittiö|asiakasohjaus|hammashoito|opetustarvike|opetusväline|askartelu|tarvikkeet\b|kirjastoaineisto", re.I)
+                           r"ammattikeittiö|asiakasohjaus|hammashoito|opetustarvik|opetusväline|askartelu|tarvikk|kirjastoaineisto", re.I)
 KITCHEN_CPV = "3922"          # 39220000 kitchen equipment: excluded by the supplier profile (cpv_exclude)
 FURNITURE_CPV = "391"         # 39100000-39199999: furniture
 

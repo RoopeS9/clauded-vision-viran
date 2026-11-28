@@ -102,6 +102,7 @@ def test_make_parties_dedupes_by_id(monkeypatch):
     ("Luonnontieteellisen museon Kiepin näyttelyvitriinit", "39151000"),    # museum showcases
     ("Pohjois-Pohjanmaan museon ydinnäyttelyn rakenteiden ja kalusteiden toteutus", "39100000"),
     ("Keskuskeittiön keittiölaitteet ja kalusteet", "39220000"),            # kitchen
+    ("Piispanmäen koulun luonnontieteellisten oppiaineiden opetustarvikkeiden hankinta", "39162110"),   # teaching supplies
     ("Suuri tila-auto", "34100000"),                                        # not furniture at all
 ])
 def test_cpv_title_filter_kills_false_positives(title, cpv):
