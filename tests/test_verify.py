@@ -154,6 +154,25 @@ def test_triage_green_inside_runway(ctx, neu):
     assert "C14" not in codes(verify.verify_case(neu, ctx))
 
 
+def test_triage_stays_green_while_window_open(ctx, neu):
+    # expected_call has passed but the window (to 2026-11-30) is still open: act now, not red
+    neu["predictions"][0]["triage"] = [{
+        "as_of": "2026-10-01", "supplier_profile": "sup_demo_furniture_bavaria", "stage_level": "L4",
+        "expected_call": "2026-08-31", "light": "green", "reason": "window open, no call yet",
+    }]
+    assert "C14" not in codes(verify.verify_case(neu, ctx))
+    neu["predictions"][0]["triage"][0]["light"] = "red"
+    assert "C14" in codes(verify.verify_case(neu, ctx))
+
+
+def test_triage_red_once_window_closed(ctx, neu):
+    neu["predictions"][0]["triage"] = [{
+        "as_of": "2026-12-15", "supplier_profile": "sup_demo_furniture_bavaria", "stage_level": "L4",
+        "expected_call": "2026-08-31", "light": "red", "reason": "window closed",
+    }]
+    assert "C14" not in codes(verify.verify_case(neu, ctx))
+
+
 def test_registry_calibrated_needs_source(ctx):
     reg = copy.deepcopy(ctx.registry)
     reg["ST02"]["status"] = "calibrated"

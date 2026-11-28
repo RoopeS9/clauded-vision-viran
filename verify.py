@@ -473,12 +473,14 @@ def triage_light(case: dict, p: dict, t: dict, prof: dict) -> str:
         return "red"
     if not any(nuts.startswith(r) for r in prof["regions"]):
         return "red"
-    if "expected_call" in t and d(t["expected_call"]) < as_of:
-        return "red"
+    if d(p["window"]["latest"]) < as_of:
+        return "red"      # window closed: too late to shape the spec
     rng = prof["runway_months"]
+    # Green once the window opens within the runway, and for as long as it stays open: an open window with
+    # no call yet is the moment to act, not a reason to give up.
     if (STAGE_ORDER.index(t["stage_level"]) >= STAGE_ORDER.index(prof["min_stage_for_green"])
             and "expected_call" in t
-            and rng["min"] <= months_between(as_of, d(t["expected_call"])) <= rng["max"]):
+            and months_between(as_of, d(t["expected_call"])) <= rng["max"]):
         return "green"
     return "yellow"
 

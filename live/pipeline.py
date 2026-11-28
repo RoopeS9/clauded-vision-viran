@@ -138,24 +138,25 @@ def light_reason(light: str, as_of: dt.date, window: tuple, stage_level: str, pr
     if light == "red":
         if l < as_of:
             return f"The window closed on {l}. Check Hilma: the tender is probably already out."
-        if e < as_of:
-            return (f"The window opened on {e}, before today ({as_of}). The rule treats this as too late to be early: "
-                    "check Hilma for a call that may already be published.")
         return "Outside this supplier profile (product or region)."
+    if light == "green" and e <= as_of:
+        return (f"The window opened on {e} and stays open until {l}. No call yet: act now, "
+                "and check Hilma daily for the call.")
     if light == "green":
-        return (f"Window opens in {months:.1f} months, inside this supplier's {rng['min']}-{rng['max']} month runway, "
+        return (f"Window opens in {months:.1f} months, inside this supplier's {rng['max']} month runway, "
                 f"and the stage ({stage_level}) is at least {prof['min_stage_for_green']}.")
     if vf.STAGE_ORDER.index(stage_level) < vf.STAGE_ORDER.index(prof["min_stage_for_green"]):
         return f"Stage {stage_level} is below {prof['min_stage_for_green']}: the evidence is too early to act on."
     if months > rng["max"]:
         return (f"Window opens in {months:.1f} months: too early to act. Turns green on "
                 f"{vf.add_months(e, -rng['max'])} (when it is {rng['max']} months away).")
-    return f"Window opens in {months:.1f} months, less than the {rng['min']} month minimum runway."
+    return f"Window opens in {months:.1f} months."
 
 
 def decide_light(pred: dict, as_of: dt.date, prof: dict, route: dict | None) -> tuple[str, str, list[str]]:
     case = {"project": {"buyer": {"country": "FI", "nuts": "FI"}}}
-    p = {"expected": {"cpv_division": "39"}}
+    p = {"expected": {"cpv_division": "39"},
+         "window": {"earliest": pred["window"][0].isoformat(), "latest": pred["window"][1].isoformat()}}
     t = {"as_of": as_of.isoformat(), "stage_level": pred["stage_level"], "expected_call": pred["window"][0].isoformat()}
     light = vf.triage_light(case, p, t, prof)
     reason = light_reason(light, as_of, pred["window"], pred["stage_level"], prof)

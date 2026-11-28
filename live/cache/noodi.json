@@ -57,7 +57,7 @@
    "title": "Read: SRV toteuttaa Research Hubin Tampereen Sähkötalon yhteyteen ja peruskorjaa vanhan rakennuksen",
    "detail": "Construction of the new building will begin in autumn 2024 and the Research Hub will be completed in summer 2026.",
    "data": {
-    "facts": 7,
+    "facts": 8,
     "milestones": 3
    },
    "sources": [
@@ -121,11 +121,11 @@
   {
    "step": "check",
    "status": "done",
-   "title": "19 of 19 quotes found verbatim in their snapshot",
+   "title": "20 of 20 quotes found verbatim in their snapshot",
    "detail": "",
    "data": {
-    "verified": 19,
-    "total": 19
+    "verified": 20,
+    "total": 20
    },
    "sources": []
   },
@@ -288,14 +288,25 @@
    }
   ],
   "quote_check": {
-   "verified": 19,
-   "total": 19
+   "verified": 20,
+   "total": 20
   },
   "caveats": [
    "ST02 is a hypothesis in the registry (window set on worked examples, not yet calibrated).",
    "Sources disagree on the date (2026-08-31, 2027-12-31); using 2026-08-31 from the latest-published proof-grade source (earliest if tied).",
    "Buying-route lookup is as of 2026-08-31, later than the prediction date 2024-05-07."
   ],
-  "profile": "sup_demo_furniture_fi"
+  "profile": "sup_demo_furniture_fi",
+  "hindsight": {
+   "what": "What actually happened (from the case file, known only after the prediction date)",
+   "status": "hit",
+   "first_published_at": "2025-12-21",
+   "lead_days": 593,
+   "matched_notice_refs": [
+    "hilma:FI:37017_20251221"
+   ],
+   "checked_at": "2026-11-28",
+   "verified_by_human": false
+  }
  }
 }
