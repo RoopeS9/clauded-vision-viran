@@ -1,0 +1,44 @@
+{
+  "unit_id": "r0_siilinjarvi_ahmo",
+  "label": "FRAMEWORK_CALL_OFF",
+  "value_eur": 620000,
+  "decided_on": "2025-05-20",
+  "evidence": [
+    {
+      "url": "https://siilinjarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025417-6&page=meetingitem",
+      "date": "2025-05-20",
+      "quote": "Päätöksen mukaan Ahmon koulukeskuksen ja Siilinlahden koulun irtokalusteet hankitaan Sansia Oy:n puitejärjestelyn 7794/Irtokalusteet kautta. ... Sansia Oy on järjestänyt ns. minikilpailutuksen Ahmon irtokalusteista puitejärjestelyssä 7794/Irtokalusteet mukana oleville toimittajille. ... Hankintapäätöksen tekee Sansia.",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://siilinjarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025417-5&page=meetingitem",
+      "date": "2025-05-20",
+      "quote": "Sansia Oy on järjestänyt ns. minikilpailutuksen lukion irtokalusteista puitejärjestelyssä 7794/Irtokalusteet mukana oleville toimittajille. ... Tarjouspyynnössä on määritelty hankinnan enimmäisarvoksi 170 000 €. Minikilpailutuksessa saatiin tarjoukset neljältä eri kalustetoimittajalta.",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://avoindata.suomi.fi/data/dataset/7fa366a5-aba6-40b4-8461-eeaa245e6533/resource/f0275803-5907-4a03-b6c7-4dadc9dc8811/download/siilinjarvi-ostolaskut-2025.csv",
+      "date": "2025-10-01..2025-12-31",
+      "quote": "account 'Irtaimen om.hank.(inv.kalusto)', service class Perusopetus, 2025: Kuopion Woodi Oy 327,850 EUR (26 rows; Oct 74,278; Nov 159,882; Dec 87,104), Lekolar-Printel Oy 169,739 EUR (Dec 153,902), Isku Interior Oy 89,875 EUR (Oct 72,836), Martela Oyj 21,038 EUR (Oct 19,758), Tevella 5,544, Modeo 5,165 (sum of the 6 suppliers 621,728 EUR net)",
+      "opened": true,
+      "source_type": "invoice"
+    },
+    {
+      "url": "https://kuntamonitori.fi/fi/hankinta/26136",
+      "date": "2026-10-26",
+      "quote": "Ahmon koulukeskuksen kalustaminen 200 000 euroa (2027) ... Ahmon koulukeskuksen II vaihe valmistuu",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://kuntamonitori.fi/fi/hankintatulos/siilinjarvi-ahmon-koulukeskuksen-ja-siilinlahden-koulun-yhteishankinnan-ef-8999",
+      "date": "2024-04-30",
+      "quote": "Hankinta kattaa koulujen rakentamisen ja ylläpidon pitkällä aikavälillä (YIT Suomi Oy and Lujatalo Oy, 71 772 860 EUR)",
+      "opened": false,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Route found: FRAMEWORK_CALL_OFF. Sansia Oy joint framework 7794/Irtokalusteet, mini-competitions run by Sansia for Siilinjärvi: lukio (reverse competition, cap 170 000 EUR, 4 bidders; sivistyslautakunta 20.5.2025 § 38) and Ahmon koulu + shared furniture (tender deadline 15.5.2025; § 39; budget split in the minutes: Ahmo school and shared 450 000 EUR, lukio 200 000 EUR, technical-work machines 300 000 EUR, total 950 000 EUR budget 2025). Route was fixed already on 17.9.2024 (sivistyslautakunta § 61, quoted in the minutes), i.e. before the 12-month prediction date (completion Nov 2025). AV devices are bought separately by leasing. Invoices confirm the purchase: ~0.62 M EUR net to Kuopion Woodi, Lekolar-Printel, Isku, Martela, Tevella, Modeo Oct-Dec 2025 (account Irtaimen om.hank. inv.kalusto, Perusopetus). Siilinjärvi is a Sansia Oy shareholder and 'käyttää sen palveluita ja yhteishankintasopimuksia' (siilinjarvi.fi/siilinjarven-kunta/paatoksenteko/hankinnat). The winners per lot are not named in what I read (Sansia makes the decision; attachments Kalustelistaus/Tarjouspyyntö not opened). Value: use ~620 000 as indicative (invoices), cap for lukio part 170 000. Excerpts came from the search engine: evidence marked opened:false (page text seen in search extract, not separately opened). Confidence: high on route (minutes text), medium on total value. Hilma shows no notice because Sansia's framework call-offs are not published as buyer notices. The earlier 'no Hilma CPV 39 notice' finding therefore does not mean 'not a framework'. Sources tried: Hilma, 2025 invoice CSV (opened), Dynasty minutes via web search, kuntamonitori."
+}

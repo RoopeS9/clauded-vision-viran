@@ -1,0 +1,28 @@
+{
+  "unit_id": "r0_ylojarvi_kuru",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://avoindata.suomi.fi/data/dataset/341fe5c2-03f2-415c-9640-2d6d90589949/resource/9836032d-ba9c-4e2b-ae6d-5c30f828bffc/download/ostolaskujulkaisu25.xlsx",
+      "date": "2025-11-10..2025-12-19",
+      "quote": "cost centre 4475 'Kurun yhtenäiskoulu', account 1170 'Muut koneet ja kalusto': Kuopion Woodi Oy 29,663.11 EUR (doc 8030890) and 23,764.90 EUR (doc 8030886), both 2025-12-19; Summanen Oy 14,319.01 EUR (2025-12-12); Lekolar-Printel Oy 13,793.10 EUR (2025-11-11). Same cost centre also Lekolar-Printel 23,622 EUR over 19 rows and Tevella 2,276 EUR in 2025",
+      "opened": true,
+      "source_type": "invoice"
+    },
+    {
+      "url": "https://www.ylojarvi.fi/kurun-yhtenaiskoulu",
+      "date": "2026-11-28",
+      "quote": "Kevätlukukausi 2026 aloitettiin uudessa koulurakennuksessa",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Route NOT found. Established: city bought about 81 k EUR of loose furniture/equipment on capital account 1170 in Nov-Dec 2025 (Woodi 53.4 k, Summanen 14.3 k, Lekolar 13.8 k), plus smaller Lekolar/Tevella invoices, for the new school opened Jan 2026 (Lapti KVR). No CPV 39 notice by Ylöjärvi since 2023-01, no DPS call-off notice found (Hansel DPS call-offs by Ylöjärvi would have appeared as buyer notices), and the decision platform was not identified or searched. Supplier set Woodi/Lekolar/Tevella fits Hansel's school DPS or a Pirkanmaa joint framework, but Woodi is not on the Tuomi 'learning-space furniture' list in framework_check.md. So: could be small below-threshold purchases (each invoice < ~60 k) or a call-off; not determinable. Confidence: route UNKNOWN, suppliers high. Sources tried: Hilma buyer search, 2025 invoice xlsx (opened), web search (only Helsinki decisions surfaced).",
+  "verified_ids": {
+    "owner_ids": [
+      "0158221-7"
+    ]
+  }
+}

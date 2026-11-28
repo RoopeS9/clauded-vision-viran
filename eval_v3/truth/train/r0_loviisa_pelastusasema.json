@@ -1,0 +1,36 @@
+{
+  "unit_id": "r0_loviisa_pelastusasema",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.itavayla.fi/teksti/loviisan-uuden-pelastusaseman-hanke-etenee--veroton-kustannusarvio-noin-84-miljoonaa-6.2.68527.0b6e26e45f",
+      "date": "2023-08-18",
+      "quote": "Summaan ei sisälly kalusteiden, varusteiden ja laitteiden kustannuksia.",
+      "opened": false,
+      "source_type": "news"
+    },
+    {
+      "url": "hilma:2023-000886",
+      "date": "2023-10-15",
+      "quote": "Loviisan pelastusasema, SR-urakka (CPV 45000000), buyer Itä-Uudenmaan hyvinvointialue 3221339-3",
+      "opened": false,
+      "source_type": "hilma"
+    },
+    {
+      "url": "https://itauusimaa.fi/2025/10/16/loviisan-pelastusasema-vihittiin-kayttoon",
+      "date": "2025-10-16",
+      "quote": "Peruskivi muurattiin kesäkuussa 2024 ja asema luovutettiin käyttöön elokuun lopussa 2025. ... Hyvinvointialue vuokraa tilat Senaatti-kiinteistöille, joka edelleen vuokraa tilat Poliisihallitukselle",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Route NOT found. Established: the 8.4 M EUR SR-contract estimate excludes furniture, equipment and devices (Itäväylä 18.8.2023, extract), so furniture was bought separately, not INSIDE_CONSTRUCTION_CONTRACT. Owner and user are the same body (Itä-Uudenmaan hyvinvointialue 3221339-3, own first new-build project; plot leased 50 years from Loviisa town; police part sub-let via Senaatti-kiinteistöt 1503388-4). Hilma: no CPV 39 or furniture notice by 3221339-3 since 2023, only property-maintenance notices; the area uses Hansel/other joint purchasing but no call-off notice names the station. No avoindata ostolasku dataset for the wellbeing county, and tutkihankintoja not checked for it. Loviisa town (owner of the old station) is irrelevant as furniture buyer. Confidence: UNKNOWN. Sources tried: Hilma by 3221339-3 (2023-2026), web (several), news.",
+  "verified_ids": {
+    "owner_ids": [
+      "3221339-3 Itä-Uudenmaan hyvinvointialue"
+    ],
+    "police_side": "Senaatti-kiinteistöt 1503388-4 (lessor to Poliisihallitus; Poliisihallitus ID not verified)"
+  }
+}

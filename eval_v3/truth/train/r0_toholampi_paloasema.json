@@ -1,0 +1,35 @@
+{
+  "unit_id": "r0_toholampi_paloasema",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://soite.fi/2026/06/11/pelastuslaitoksen-toiminta-siirtyy-uudelle-paloasemalle-toholammilla-13-6/",
+      "date": "2026-06-11",
+      "quote": "Keski-Pohjanmaan hyvinvointialue Soiten pelastustoimi muuttaa uusiin rakennettuihin tiloihin Toholammilla lauantaina 13.6.",
+      "opened": false,
+      "source_type": "news"
+    },
+    {
+      "url": "https://soite.fi/2025/05/23/toholammin-paloaseman-rakentaminen-alkaa-kesakuussa/",
+      "date": "2025-05-23",
+      "quote": "Toholammin paloaseman kustannusarvio on noin 2,6 M euroa. ... Rakennuttamisesta vastaa Keski-Pohjanmaan hyvinvointialue Soite.",
+      "opened": false,
+      "source_type": "news"
+    },
+    {
+      "url": "https://soite.fi/wp-content/uploads/2026/10/Hankintasaanto-01102026.pdf",
+      "date": "2026-09-11",
+      "quote": "Soiten käyttämiä yhteishankintayksiköitä ovat esimerkiksi Hansel, Sansia ja Monetra sekä Pohjois-Suomen YTA-alueen yhteishankintayksikkö.",
+      "opened": false,
+      "source_type": "reference"
+    }
+  ],
+  "notes": "Route NOT found. Owner = builder = user = Keski-Pohjanmaan hyvinvointialue Soite 3221325-4 (verified in Hilma notices 2025-154613..154615, construction lots). No furniture notice naming the station; only unrelated CPV 39 items (kitchen equipment 2024-004137, archive shelving 2026, promotional items). Station was taken into use 13.6.2026 (ensihoito later in summer), so furnishing may lie within 2026 and not be disclosed yet; 800 m2 and 2.6 M EUR suggest a small purchase, possibly below thresholds. Soite decisions are in Dynasty 10 (hankintasääntö) and were not searched; no invoice dataset (avoindata) for Soite found. Confidence: UNKNOWN. Sources tried: Hilma by 3221325-4, web search (news and Soite documents).",
+  "verified_ids": {
+    "owner_ids": [
+      "3221325-4 Keski-Pohjanmaan hyvinvointialue (Soite)"
+    ]
+  }
+}

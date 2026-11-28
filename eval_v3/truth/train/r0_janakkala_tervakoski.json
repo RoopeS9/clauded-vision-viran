@@ -1,0 +1,35 @@
+{
+  "unit_id": "r0_janakkala_tervakoski",
+  "label": "UNKNOWN",
+  "value_eur": 724879,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://avoindata.suomi.fi/data/dataset/69d52264-ecf7-4173-8ea4-9a4b5dbe02fe/resource/ca1fb830-c994-4ed0-9ba1-6012464f2572/download/120_janakkala_ostolaskudata_2025_csv.csv",
+      "date": "2025-07-28..2025-09-01",
+      "quote": "cost centre 'Tervakosken yhteiskoulu', account 'Kalusto': Martela Oyj 41,923.52 EUR (28.7.2025) and 3,526 (30.5.2025); Lekolar-Printel Oy 173,088.00 EUR and 12,125.00 EUR (both 1.9.2025); Tevella Oy 6,454.74 (20.8.2025). Account total from Lekolar 214,452 EUR, Martela 47,458, Tevella 9,118 for 2025",
+      "opened": true,
+      "source_type": "invoice"
+    },
+    {
+      "url": "https://www.janakkala.fi/asuminen-ja-ymparisto/kunnan-kiinteistot-ja-rakentaminen/koulu-ja-monitoimikeskukset/tervakosken-koulu-ja-monitoimikeskus",
+      "date": "2025-08-05",
+      "quote": "kunta on ottanut vastaan YIT Rakennus Oy:n rakentaman koulurakennuksen 5.8.2025 ... Koulu on aloittanut toimintansa uusissa tiloissa 6.8.2025. ... Urakkamuotona on KVR-malli",
+      "opened": false,
+      "source_type": "reference"
+    },
+    {
+      "url": "https://www.janakkala.fi/wp-content/uploads/2026/08/janakkalan-kunta-tilinpaatos-2025.pdf",
+      "date": "2026-05-20",
+      "quote": "120906303_00023 Tervakosken koulukeskus, ensikertainen kalustaminen -1 000 000,00 ... -724 878,71 ... Tervakosken koulukeskuksen ensikertainen kalustaminen toteutettiin odotettua pienemmällä määrärahalla",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "Route NOT found. Established: municipality bought ~0.27 M EUR of loose furniture directly (Lekolar-Printel 186 k incl. one 173 k invoice 1.9.2025, Martela 42 k, Tevella) for the new Valo school centre right before the 6.8.2025 school start; the KVR contract (YIT, 17.4 M EUR, Hilma 2025-018190) is a building contract and the furniture sits on the municipal 'Kalusto' account, so likely NOT INSIDE_CONSTRUCTION_CONTRACT. A single 173 k invoice from Lekolar fits a framework/DPS/mini-competition or a direct award, but no decision or notice was found: Janakkala has no CPV 39 notice in Hilma (29 notices since 2023-06) and its decision platform is Tweb (janakkala.tweb.fi/ktwebscr), which keeps only recently displayed decisions, so no archive. Janakkala municipal ID 0147510-4 verified. Sources tried: Hilma by buyer, 2025 invoice CSV (opened), web search (no decision surfaced). Confidence: route UNKNOWN; suppliers high. Added: final accounts 2025 (Tilinpäätös) show the first-time furnishing as a separate municipal investment line 'ensikertainen kalustaminen' (budget 1.0 M EUR, actual 724,879 EUR, includes ICT/other equipment), which confirms the furniture was a separate municipal purchase outside the YIT KVR contract (so not INSIDE_CONSTRUCTION_CONTRACT). value_eur is that line, not furniture alone. Route within the separate purchase (framework / DPS / open) still not found; Janakkala's own minutes (Tweb) not searched beyond one web search.",
+  "verified_ids": {
+    "owner_ids": [
+      "0147510-4"
+    ]
+  }
+}

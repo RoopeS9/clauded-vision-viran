@@ -1,0 +1,38 @@
+{
+  "unit_id": "r0_karhula_paloasema",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/845/enotice/917/",
+      "date": "2023-10-17",
+      "quote": "Karhulan paloaseman rakennusurakka ... Organisation Name: Kymenlaakson hyvinvointialueen tuki- ja kiinteistöpalvelut Oy",
+      "opened": false,
+      "source_type": "hilma"
+    },
+    {
+      "url": "https://yle.fi/a/74-20070395",
+      "date": "2024-01-19",
+      "quote": "Kymen tuki on Kymenlaakson hyvinvointialueen tuki- ja kiinteistöpalvelut oy, joka vastaa esimerkiksi rakennusprojekteista.",
+      "opened": false,
+      "source_type": "news"
+    },
+    {
+      "url": "https://kymenhva.fi/uutiset/karhulan-uusi-paloasema-vihittiin-kayttoon-juhlallisin-menoin",
+      "date": "2025-11-03",
+      "quote": "Karhulan uusi paloasema vihittiin käyttöön perjantaina 31.10.2025",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Route NOT found. Building built by Kymen Tuki (Kymenlaakson hyvinvointialueen tuki- ja kiinteistöpalvelut Oy, business ID 3144631-2, verified from Hilma notices) for Kymenlaakson hyvinvointialue 3221311-5 (user, pelastuslaitos). Hilma by 3144631-2 (2024-06..2026-11, 30+ notices) and by 3221311-5 (2025+): no furniture, DPS call-off or fit-out notice naming the station. Station moved in Sep-Oct 2025, opened 31.10.2025; the 16 M EUR project cost estimate was not itemised for furniture. No purchase-invoice dataset on avoindata for the wellbeing county or Kymen Tuki found. Confidence: UNKNOWN. Sources tried: Hilma by both IDs, web search (news only). Not tried: Kymsote/Kymen Tuki board minutes.",
+  "verified_ids": {
+    "owner_ids": [
+      "3144631-2 Kymen Tuki"
+    ],
+    "user_ids": [
+      "3221311-5 Kymenlaakson hyvinvointialue"
+    ]
+  }
+}

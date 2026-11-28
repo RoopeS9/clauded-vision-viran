@@ -1,0 +1,26 @@
+{
+  "unit_id": "r0_ylojarvi_valo",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "hilma:2025-023757",
+      "date": "2025-04-25",
+      "quote": "LisäValo; Koulutuskeskus Valon laajennus, yhteistoiminnallinen KVR-urakka, Ylöjärvi (buyer Tampereen Tilapalvelut Oy 2863261-6, CPV 45000000)",
+      "opened": false,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Route NOT found. Expected completion summer 2026; Ylöjärvi invoice data for 2026 is not published yet, and Tampere's 2025 data does not cover 2026 deliveries. Hilma searched for CPV/words by: Ylöjärvi 0158221-7 (no CPV 39 since 2024-06), Tampereen kaupunki/Tredu 0211675-2 (nothing for Valo; only unrelated Kaupungintalo furniture market dialogue 2025-020277), Tredu-Kiinteistöt Oy 2605630-1 (campus development KVR only) and Tampereen Tilapalvelut Oy 2863261-6 (no furniture). IDs verified in Hilma: owner Tredu-Kiinteistöt Oy 2605630-1, developer Tampereen Tilapalvelut Oy 2863261-6, users Ylöjärven kaupunki 0158221-7 (lukio) and Tampereen kaupunki/Tredu 0211675-2. Furniture for Tredu vs lukio parts may be bought by two different users. Label stays UNKNOWN (not NOT_YET: status of furnishing at 2026-11 not verified). Sources tried: Hilma by four IDs, web (none).",
+  "verified_ids": {
+    "owner_ids": [
+      "2605630-1 Tredu-Kiinteistöt Oy"
+    ],
+    "user_ids": [
+      "0158221-7 Ylöjärven kaupunki",
+      "0211675-2 Tampereen kaupunki / Tredu"
+    ],
+    "developer": "2863261-6 Tampereen Tilapalvelut Oy"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "unit_id": "r0_nurmijarvi_lepsama",
+  "label": "DPS",
+  "value_eur": 300000,
+  "decided_on": "2025-08-07",
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29378/enotice/2026-044077/",
+      "date": "2026-03-18",
+      "quote": "Nurmijärven kunta - Päiväkoti- ja koulutilakalusteet 2021–2025 (DPS) - Kaikumetsän kalusteiden hankinta ... Tämä tarjouspyyntö perustuu Hansel Oy:n Päiväkoti- ja koulukalusteet 2021–2025 (DPS) dynaamiseen hankintajärjestelmään",
+      "opened": true,
+      "source_type": "hilma"
+    },
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29378/enotice/2026-044077/",
+      "date": "2026-03-18",
+      "quote": "award notice EF-44077 (eForms XML read): winners TEN-0001 Kuopion Woodi Oy and TEN-0002 Lekolar-Printel Oy, internal id 612/2025, contract date 2025-08-07, amount 300000 (restricted procedure, selec-w)",
+      "opened": true,
+      "source_type": "hilma"
+    },
+    {
+      "url": "https://parmaco.fi/referenssi/kaikumetsan-koulu-ja-paivakoti",
+      "date": "2025-12-01",
+      "quote": "Uusi koulu- ja päiväkotirakennus Nurmijärven Lepsämässä ... Kaikumetsän koulu ja päiväkoti ... Komea, dynaaminen vuokrarakennus",
+      "opened": false,
+      "source_type": "reference"
+    },
+    {
+      "url": "https://www.nurmijarvi.fi/koulut/lepsaman-koulu",
+      "date": "2026-11-28",
+      "quote": "1.-2. luokkalaiset opiskelevat Kaikumetsän toimipisteessä (Mäntytie 18)",
+      "opened": false,
+      "source_type": "news"
+    },
+    {
+      "url": "https://kuntamonitori.fi/fi/yritykset/kuopion-woodi-oy",
+      "date": "2026-03-19",
+      "quote": "Kuopion Woodi toimittaa kalusteet Kaikumetsän päiväkotiin ja kouluun Nurmijärvi 19.3.2026 Sopimuksen arvo 300 000 €",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Confidence: high that the loose furniture was a Hansel DPS call-off (Hilma award notice opened). Identification Kaikumetsä = Lepsämä new modular building: medium-high (Parmaco page titled Kaikumetsän koulu ja päiväkoti 'Nurmijärven Lepsämässä', 4753 m2, 2025; municipal school page puts grades 1-2 at Kaikumetsä, Mäntytie 18). The earlier raw file read Kaikumetsä as a different school, which is wrong. The building itself is a 10-year lease from Parmaco (20.4 M EUR, Hilma EF-21693 / 2025-021693) but furniture was NOT part of it. Value: 300000 appears once as notice total and once per winner; kuntamonitori reports contract value 300 000 EUR; treat as cap/total, split between two winners unknown. Notice published 2026-03-18, 7 months after contract date: Hilma disclosure lag, so a predictor as-of 2025-09 could not see it. Nurmijärvi runs its own call-offs under Hansel DPS (also Seitsemän veljeksen koulu 2025-06-29). Sources tried: Hilma buyer search + full eForms XML, web (Parmaco, municipality, kuntamonitori). Decisions on Dynasty (nurmijarvi10.oncloudos.com) not searched for the furniture decision.",
+  "verified_ids": {
+    "owner_ids": [
+      "9014643-2 Nurmijärven kunta (verified in notice)"
+    ],
+    "lessor": "Parmaco Oy 2465039-0 (from kuntamonitori)"
+  }
+}

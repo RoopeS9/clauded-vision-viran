@@ -1,0 +1,35 @@
+{
+  "unit_id": "r0_kokkola_piispanmaki",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "hilma:2025-155161",
+      "date": "2025-03-18",
+      "quote": "Piispanmäen koulun luonnontieteellisten oppiaineiden opetustarvikkeiden hankinta (CPV 39162110): Kokkola's own open call for this school, separate from construction",
+      "opened": false,
+      "source_type": "hilma"
+    },
+    {
+      "url": "hilma:2025-155921",
+      "date": "2025-04-03",
+      "quote": "Piispanmäen koulun liikunta- ja kuntosalivälineiden hankinta",
+      "opened": false,
+      "source_type": "hilma"
+    },
+    {
+      "url": "https://www.kokkola.fi/kasvatus-ja-koulutus/piispanmaen-koulu-ja-paivakoti",
+      "date": "2026-11-28",
+      "quote": "Piispanmäen uusi koulu ja päiväkoti aloitti toimintansa Kokkolassa elokuussa 2025",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Route for the loose furniture NOT found. Kokkola bought other Piispanmäki fit-out categories (science supplies, sports equipment, IT 2024-148795) through its own separate open calls, so a rule 'FF&E inside construction' is unlikely, but the main furniture has no Hilma notice. Habit evidence: Kokkola used Hansel's Luokka 1/2 Toimitilakalusteet DPS for the lukio in 2023 (2023-127471). Kokkola also published an open call for Taidetalo Renlundin kalusteet (2024-148683). A DPS call-off for Piispanmäki may have been awarded without a notice naming the school. Kokkola has no purchase-invoice dataset on avoindata; decision platform not searched (one web search gave nothing). Confidence: UNKNOWN. Sources tried: Hilma buyer search 2024-06.. and name search 'Piispanmä*' (5 hits, none furniture), web search.",
+  "verified_ids": {
+    "owner_ids": [
+      "0179377-8"
+    ]
+  }
+}
