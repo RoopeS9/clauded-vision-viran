@@ -36,6 +36,8 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | **Proof page** (how we test a signal, held-out rounds, cases, tuning, verifier, onboarding) | https://claude.ai/artifact/AH35U6aAgGPZhLiEAqo7VP (source: `demos/proof.html`) |
 | Pipeline demo (framework tree, 3 cases, traffic light) | https://claude.ai/artifact/9q1cr7sbqPVPL6SLbZNERx (source: `demos/pipeline-demo.html`) |
 | Dataset field guide (ELI5 + charts) | https://claude.ai/artifact/DEmtSq1gh8kG1xcEwwYmzv (source: `demos/field-guide.html`) |
+| Diagnosis: early calls (round 1: three calls came while the light had been green 4–5 months; Saari was a late signal) | https://claude.ai/artifact/RLcJa2kWu4NYJgJxYrmVbb (source: `demos/diagnosis/early-calls.html`) |
+| Diagnosis: two misses (Inkeroinen timing; Vanha Vaasa route, bought by the hospital through Hansel's DPS) | https://claude.ai/artifact/NCTzj5pRDmZYXzqZ4REVRH (source: `demos/diagnosis/misses.html`) |
 | Teaser video (70.5 s, 1080p, colour + physics: council decision → construction with crane physics → cutaway → green light → proof → Halkokari) | `demos/teaser/teaser.mp4` (re-render: `demos/teaser/render.js`) |
 | Live page | `live/` (FastAPI; not deployed yet, see Running it) |
 
@@ -127,6 +129,13 @@ docker build -f live/Dockerfile -t pretender-live . && docker run -p 8080:8080 -
 Secrets go in `.env` (git-ignored) or the environment: `ANTHROPIC_API_KEY`, `HILMA_API_KEY` (free self-service at hns-hilma-prod-apim.developer.azure-api.net). Dataset: `viran-ai/win-before-the-tender-drops` on Hugging Face (gated; accept terms, then `hf download ... --repo-type dataset`). `analysis/*.py` expect the dataset folder as the working directory.
 
 Hilma API: search `POST https://api.hankintailmoitukset.fi/avp/eformnotices/docs/search` (filter on `organisationNationalRegistrationNumber`; quote hyphenated names as phrases); full notice `GET https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/{noticeId}` (base64 eForms XML). Expect 429s under load; retry with backoff. Some English-only notices have no Finnish title in the index: search by business ID.
+
+## Build list after the diagnosis (28 Nov evening, in progress)
+
+1. Live page deployable behind basic auth, with a smoke test for live mode (`live/DEPLOY.md`, `live/smoke.py`).
+2. Light-based score across both held-out rounds: "green at least 1 month before the call", with false greens and a naive "green from the statement" baseline. Exploratory (defined after outcomes), reported beside the pre-registered window score, never instead of it.
+3. `buying_route.py`: check both owner and user business IDs, count DPS/framework call-off awards as purchases, filter frameworks by furniture CPV/title; re-score routes and a route-aware outcome as exploratory.
+4. Next if time: show windows as bands (plausible −18..−2 months, most likely −15..−8, from 11 Finnish calls), re-anchor to the latest completion statement and flag schedule slips, build-time heuristics from the mined tender documents (tested in the signal lab).
 
 ## Before the pitch (open)
 
