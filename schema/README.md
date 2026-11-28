@@ -50,8 +50,8 @@ Confidence has two separate parts, and they come from different evidence:
 
 **The rule** (evaluated per supplier profile, re-run whenever new evidence arrives):
 
-- **Red (reject):** wrong CPV, outside the supplier's regions, below `min_value_eur`, project cancelled, or the expected call is already past.
-- **Green (hand to Viran to qualify, then a human):** supplier fit is OK, stage ≥ `min_stage_for_green`, and the expected call is `runway_months.min` to `runway_months.max` away.
+- **Red (reject):** wrong CPV, outside the supplier's regions, below `min_value_eur`, project cancelled, or the window has closed.
+- **Green (hand to Viran to qualify, then a human):** supplier fit is OK, stage ≥ `min_stage_for_green`, and the expected call is within `runway_months.max` away (or already past, while the window is still open).
 - **Yellow (store and watch):** everything else. Yellow projects get their watched pages re-checked on a schedule.
 
 The lag behind `expected_call` comes from the registry and is frozen on the training split. The light changes are always computed by this rule, never placed by hand.

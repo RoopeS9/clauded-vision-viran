@@ -1,0 +1,511 @@
+<title>Proof and Scaling</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: three answers, top to bottom. Each section opens with the judge's question, then evidence with its source beside every number. */
+:root {
+  --bg: #f5f6f9; --surface: #ffffff; --fg: #15202d; --muted: #5a6576; --line: #d5dbe4; --grid: #e8ecf2;
+  --accent: #1f4fa3; --wire: #9aa8bd;
+  --fam: #e6f3ee; --fam-line: #2f7d5b; --fam-ink: #1d5c41;
+  --go: #1f8a4c; --go-bg: #e3f4ea; --wait: #a86d05; --wait-bg: #fdf3dc; --stop: #c0392b; --stop-bg: #fbe5e2; --off: #7d8796; --off-bg: #eceff3;
+  --win-wide: #b9cdef; --win-tight: #1f4fa3; --quote: #fff4c2; --contract: #ecebfb; --contract-line: #5b55c7;
+  --font: "Public Sans", "Helvetica Neue", Arial, sans-serif; --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #10141b; --surface: #181d26; --fg: #e7ebf1; --muted: #9aa4b3; --line: #2c3440; --grid: #232a35; --accent: #86abef; --wire: #4a5568;
+  --fam: #15302a; --fam-line: #4fb38a; --fam-ink: #8fdcb9;
+  --go: #46c37b; --go-bg: #173524; --wait: #e2a93a; --wait-bg: #3a2e12; --stop: #ef6f61; --stop-bg: #3d1c19; --off: #8a94a3; --off-bg: #252b35;
+  --win-wide: #2d4677; --win-tight: #86abef; --quote: #3a3415; --contract: #24223f; --contract-line: #9c97f0; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #10141b; --surface: #181d26; --fg: #e7ebf1; --muted: #9aa4b3; --line: #2c3440; --grid: #232a35; --accent: #86abef; --wire: #4a5568;
+  --fam: #15302a; --fam-line: #4fb38a; --fam-ink: #8fdcb9;
+  --go: #46c37b; --go-bg: #173524; --wait: #e2a93a; --wait-bg: #3a2e12; --stop: #ef6f61; --stop-bg: #3d1c19; --off: #8a94a3; --off-bg: #252b35;
+  --win-wide: #2d4677; --win-tight: #86abef; --quote: #3a3415; --contract: #24223f; --contract-line: #9c97f0; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 32px 72px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 22px; }
+.wrap > * { min-width: 0; }
+h1, h2, h3 { margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h1 { font-size: clamp(26px, 4.4vw, 38px); font-weight: 800; line-height: 1.12; }
+h2 { font-size: 21px; font-weight: 800; }
+h3 { font-size: 14px; font-weight: 700; }
+p { margin: 0; max-width: 70ch; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.muted { color: var(--muted); }
+.eyebrow { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.wip { display: inline-block; font-family: var(--mono); font-size: 11px; padding: 2px 8px; border-radius: 99px; background: var(--wait-bg); color: var(--wait); font-weight: 500; }
+header { display: grid; gap: 10px; }
+.lede { font-size: 17px; }
+.toc { display: flex; flex-wrap: wrap; gap: 8px; }
+.toc a { text-decoration: none; padding: 8px 14px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--surface); color: var(--fg); font-weight: 600; font-size: 14px; display: grid; gap: 1px; min-width: 200px; }
+.toc a span { font-weight: 400; font-size: 12px; color: var(--muted); }
+.toc a:hover { border-color: var(--accent); }
+
+section.sec { display: grid; gap: 14px; scroll-margin-top: 12px; }
+.sec-head { display: grid; gap: 4px; padding-top: 14px; border-top: 2px solid var(--fg); }
+.q { font-family: var(--mono); font-size: 12px; color: var(--accent); }
+.node { background: var(--surface); border: 1.5px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.node > * { min-width: 0; }
+.node.lead { border-color: var(--fg); }
+.node-h { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; justify-content: space-between; }
+.pill { font-family: var(--mono); font-size: 11.5px; font-weight: 500; padding: 2px 9px; border-radius: 99px; white-space: nowrap; display: inline-block; }
+.p-go { background: var(--go-bg); color: var(--go); } .p-wait { background: var(--wait-bg); color: var(--wait); } .p-stop { background: var(--stop-bg); color: var(--stop); } .p-off { background: var(--off-bg); color: var(--muted); }
+.quote { background: var(--quote); padding: 1px 4px; border-radius: 3px; }
+.src { font-family: var(--mono); font-size: 11px; color: var(--muted); overflow-wrap: anywhere; }
+.src a { color: inherit; }
+code { font-family: var(--mono); font-size: 12px; overflow-wrap: anywhere; }
+
+/* timeline */
+.tl { position: relative; height: 64px; margin: 4px 6px 0; }
+.tl .axis { position: absolute; left: 0; right: 0; top: 30px; height: 2px; background: var(--wire); }
+.tl .win { position: absolute; top: 18px; height: 26px; background: var(--win-wide); border-radius: 4px; opacity: .85; }
+.tl .tick { position: absolute; top: 44px; width: 1px; height: 8px; background: var(--wire); }
+.tl .tick b { position: absolute; top: 9px; left: 0; transform: translateX(-50%); font: 400 10.5px var(--mono); color: var(--muted); white-space: nowrap; }
+.tl .mk { position: absolute; top: 31px; width: 12px; height: 12px; transform: translate(-50%, -50%) rotate(45deg); border: 2px solid var(--surface); }
+.tl .mk.sm { width: 9px; height: 9px; }
+.tl .mk.in { background: var(--go); } .tl .mk.out { background: var(--wait); }
+.tl .mk.say { width: 14px; height: 14px; border-radius: 50%; transform: translate(-50%, -50%); background: var(--fg); }
+.tl .vline { position: absolute; width: 2px; height: 38px; top: 12px; background: var(--contract-line); }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 12px; color: var(--muted); margin-top: 10px; }
+.legend i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; vertical-align: -1px; }
+.legend .l-say { border-radius: 50%; background: var(--fg); } .legend .l-win { background: var(--win-wide); border-radius: 3px; width: 18px; height: 10px; vertical-align: 0; }
+.legend .l-in { background: var(--go); transform: rotate(45deg) scale(.75); } .legend .l-out { background: var(--wait); transform: rotate(45deg) scale(.75); } .legend .l-h { background: var(--contract-line); width: 2px; height: 12px; }
+.facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 900px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .facts { grid-template-columns: minmax(0, 1fr); } }
+.fact { border: 1px solid var(--line); border-radius: 9px; padding: 10px; display: grid; gap: 4px; align-content: start; font-size: 13px; min-width: 0; }
+.fact .k { font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.fact .big { font-size: 19px; font-weight: 800; line-height: 1.2; }
+.fact .en { color: var(--muted); font-size: 12.5px; }
+.note { font-size: 12.5px; color: var(--muted); }
+
+/* stat rows */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+.stat { border: 1px solid var(--line); border-radius: 9px; padding: 10px; display: grid; gap: 2px; align-content: start; min-width: 0; }
+.stat .n { font-size: 24px; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.15; }
+.stat .l { font-size: 12.5px; color: var(--muted); }
+.cmp { display: grid; gap: 6px; font-size: 12.5px; }
+.cmp .r { display: grid; grid-template-columns: 112px 1fr 44px; gap: 8px; align-items: center; }
+.cmp .bar { height: 12px; background: var(--grid); border-radius: 3px; overflow: hidden; }
+.cmp .bar i { display: block; height: 100%; background: var(--accent); }
+.cmp .bar i.g { background: var(--wire); }
+.cmp .v { font-family: var(--mono); text-align: right; font-variant-numeric: tabular-nums; }
+.callout { border-radius: 9px; padding: 10px 12px; font-size: 14px; background: var(--wait-bg); color: var(--fg); border: 1px solid var(--wait); }
+.callout b { color: var(--wait); }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 820px) { .two { grid-template-columns: minmax(0, 1fr); } }
+ul.tight { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 13.5px; }
+
+/* tables */
+.tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 9px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 500; background: var(--grid); white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td.mono, td .mono { font-family: var(--mono); font-size: 12px; white-space: nowrap; }
+td .pill { white-space: normal; } td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.t-reg { min-width: 640px; } .t-chk { min-width: 560px; } .t-steps { min-width: 600px; } .t-ho { min-width: 760px; }
+
+/* trace */
+.trace { display: grid; gap: 0; }
+.tstep { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 10px; }
+.tstep .rail { display: grid; justify-items: center; grid-template-rows: auto 1fr; }
+.tstep .no { width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: var(--surface); font: 600 12px var(--mono); display: grid; place-items: center; }
+.tstep .rail::after { content: ""; width: 2px; background: var(--wire); }
+.tstep:last-child .rail::after { display: none; }
+.tstep .body { padding-bottom: 14px; display: grid; gap: 3px; font-size: 13.5px; min-width: 0; }
+.tstep .body .t { font-weight: 700; }
+.tstep .chk { font-family: var(--mono); font-size: 11px; color: var(--go); }
+.light { display: inline-flex; gap: 4px; vertical-align: middle; background: #1d232c; border-radius: 99px; padding: 3px 5px; }
+.light i { width: 11px; height: 11px; border-radius: 50%; background: #39414d; }
+.light i.g { background: #35c06f; }
+
+.caught { display: grid; gap: 10px; }
+.caught > div { border: 1px solid var(--line); border-radius: 9px; padding: 10px 12px; display: grid; gap: 3px; font-size: 13.5px; }
+.caught .h { font-weight: 700; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; }
+
+.auto { font-family: var(--mono); font-size: 11px; padding: 1px 7px; border-radius: 99px; white-space: nowrap; display: inline-block; }
+.a-auto { background: var(--go-bg); color: var(--go); } .a-human { background: var(--contract); color: var(--contract-line); } .a-mix { background: var(--wait-bg); color: var(--wait); }
+footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <div><span class="wip">WORK IN PROGRESS</span></div>
+    <h1>Does it work, can you check it, can it scale?</h1>
+    <p class="lede">Three questions a judge should ask. Each answer shows the dated evidence, the rule that produced it, and where to look it up. Every number has a source beside it. Where a test failed, it says so.</p>
+    <nav class="toc" aria-label="Sections">
+      <a href="#proof"><b>1. Proof on real dated cases</b><span>Did the prediction come before the tender?</span></a>
+      <a href="#rules"><b>2. No black box</b><span>Rules, verifier, one claim traced</span></a>
+      <a href="#scale"><b>3. A new industry onboarded</b><span>Medical equipment, in one session</span></a>
+    </nav>
+  </header>
+
+  <!-- ===================== 1. PROOF ===================== -->
+  <section class="sec" id="proof">
+    <div class="sec-head">
+      <div class="q">JUDGE'S QUESTION · "Show me it called a tender before it was published."</div>
+      <h2>1. Proof on real dated cases</h2>
+      <p class="muted">Each line below runs from the first public statement to the actual call. The prediction is made on the statement date, using only what was public that day.</p>
+    </div>
+    <div id="cases" style="display:grid;gap:14px"></div>
+
+    <div class="callout"><b>Read this before the numbers.</b> These four are <i>worked examples</i>: we studied them by hand while building the rules, so they show the method works but never count in a score. A person has not yet confirmed the hits. The scored tests are the held-out ones below.</div>
+
+    <div class="sec-head" style="border-top-width:1px;margin-top:6px">
+      <div class="q">HELD-OUT TESTS · rules frozen before the outcomes were looked at</div>
+      <h2>Tests on cases nobody tuned the rules on</h2>
+    </div>
+    <div class="two">
+      <article class="node">
+        <div class="node-h"><h3>ST01 dataset test: construction starts, fit-out follows</h3><span class="pill p-wait">window not shown</span></div>
+        <p class="note">20 buildings whose first construction notice came in 2022 to Nov 2023, so every 3-year window has closed. Rule and window frozen beforehand.</p>
+        <div class="stats">
+          <div class="stat"><div class="n">11 / 20</div><div class="l">followed by a same-project fit-out call within 36 months (55%, 95% interval 34 to 74%)</div></div>
+          <div class="stat"><div class="n">28.5 mo</div><div class="l">median from first construction notice to fit-out call (training set: 21.3)</div></div>
+        </div>
+        <div class="cmp" aria-label="Dated window against random window">
+          <div class="r"><span>Our window</span><div class="bar"><i style="width:30%"></i></div><span class="v">30%</span></div>
+          <div class="r"><span>Random window</span><div class="bar"><i class="g" style="width:27%"></i></div><span class="v">27%</span></div>
+        </div>
+        <p><b>Said plainly:</b> the dated window (8.4 to 31 months) caught 6 of 20. A random window of the same width catches about 27%. Chance is not ruled out (p = 0.48). So <b>ST01 gives a horizon, "within about three years", not a date.</b> Dates were to come from ST02 (a stated completion date); that test is below, in two rounds.</p>
+        <p class="src">Source: analysis/results/heldout_st01.md; frozen parameters in heldout_st01_frozen.json. Buyer-only baseline, no project match: 8/20 = 40%. Negative control (title vs a random other buyer): 0.03%.</p>
+      </article>
+      <article class="node">
+        <div class="node-h"><h3>ST01 coverage: how often could it have warned?</h3><span class="pill p-off">a floor</span></div>
+        <p class="note">Of 633 furniture-type calls (CPV 39) in the dataset, how many had a matching construction notice from the same buyer 20 to 1,100 days earlier?</p>
+        <div class="stats">
+          <div class="stat"><div class="n">53 / 633</div><div class="l">8.4%, about 1 call in 12</div></div>
+          <div class="stat"><div class="n">42 / 191</div><div class="l">22% for calls that name a building type (school, hospital, library)</div></div>
+          <div class="stat"><div class="n">16.3 mo</div><div class="l">median warning (21 months for building-named calls)</div></div>
+        </div>
+        <p class="note">Why it is a floor: most CPV 39 calls are generic restocking with no building behind them, and the dataset holds few construction notices before Dec 2025 (2026 calls: 4.7% flagged against 14 to 21% earlier).</p>
+        <p class="src">Source: analysis/results/st01_coverage.md (dataset last notice 26 Nov 2026).</p>
+      </article>
+    </div>
+
+    <article class="node lead" id="st02">
+      <div class="node-h"><h3>ST02 held-out news test, round 1: "completion date announced" → furniture call</h3><span class="pill p-stop" id="st02pill">not shown</span></div>
+      <p class="note">ST01 fixed the horizon. ST02 asks whether a <i>stated completion date</i> gives a usable window, on 17 Finnish public buildings picked by announcement only, never by outcome. We pre-registered the rule, it failed, and the failure taught us something.</p>
+      <div id="st02out"></div>
+      <div class="two">
+        <div class="fact"><div class="k">Where the visible calls actually fell (months from stated completion)</div>
+          <div id="offsets"></div>
+          <p class="note">Five named furniture calls with dates came 13.6 to 17.4 months <i>before</i> the stated completion. The frozen round-1 window (blue, 14 months before to 3 after) came from a mostly German proxy and sat too late. The two Finnish worked examples sit at about 8 months before.</p></div>
+        <div class="fact"><div class="k">What it taught us</div>
+          <ul class="tight">
+            <li><b>Finnish calls come about 15 months before completion</b>, much earlier than the German proxy suggested.</li>
+            <li><b>11 of 17 buildings showed no named furniture call in Hilma at all.</b> They buy through frameworks or DPS, lessors or other bodies. The buying route matters as much as the date.</li>
+            <li>Counting only cases with a visible call: 1 hit, 4 early, 1 with an unknown call date (award only).</li>
+          </ul></div>
+      </div>
+      <div class="fact">
+        <div class="k">Protocol, frozen 28 Nov 2026 in commit 8991bca before outcomes were seen</div>
+        <ul class="tight">
+          <li><b>Cases:</b> a public text dated 2023 to mid-2025 stating a completion between 2025-01 and 2026-06. Every project considered is logged; none rejected on outcome.</li>
+          <li><b>Prediction date:</b> the date that statement was published. Nothing later is used.</li>
+          <li><b>Primary window:</b> stated completion minus 14 months to plus 3. <b>Secondary:</b> minus 9 months to 0.</li>
+          <li><b>Pass rule written in advance:</b> hit rate at least 50% and 15 points above a random 17-month window (5% here). Result: 1/17 = 6% (95% interval 1 to 27%), secondary 0/17. Not shown.</li>
+        </ul>
+        <p class="src">Source: cases/heldout/PROTOCOL.md, score.md, score.json. 2 of the 17 windows are still open; they count as misses so far.</p>
+      </div>
+    </article>
+
+    <article class="node lead" id="st02r2">
+      <div class="node-h"><h3>ST02 held-out news test, round 2: Finnish window, new cases</h3><span class="pill p-wait" id="r2pill">collecting cases</span></div>
+      <p class="note">Round 2 uses a window fitted on round 1 plus Noodi and Ikaalinen: <b>stated completion minus 17 months to minus 8 months</b> (p10 to p90 of 7 Finnish points, -16.3 to -8.5, rounded outward). It was frozen in commit 45c5385 <i>before</i> any round-2 case was collected, on new buildings (round-1 and worked-example projects excluded).</p>
+      <div id="r2out"></div>
+      <div class="fact"><div class="k">Pre-registered measures</div>
+        <ul class="tight">
+          <li><b>Primary, timing:</b> among cases with a visible named call and known call date, the share inside the window. <b>Pass: at least 60%.</b></li>
+          <li>Overall hit rate over all cases, and visibility: how many cases show a named call at all, split by the buying-route verdict known on the prediction date (does OPEN predict a visible call, FRAMEWORK or DPS an invisible one?).</li>
+          <li>Median lead time from statement to call, against the 30-day median bid window.</li>
+        </ul>
+        <p class="src">Source: cases/heldout/r2/PROTOCOL.md. This block fills in from the scorer's output when it finishes.</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===================== 2. RULES ===================== -->
+  <section class="sec" id="rules">
+    <div class="sec-head">
+      <div class="q">JUDGE'S QUESTION · "Why should I believe the number? Is this a black box?"</div>
+      <h2>2. No black box: rules and a verifier</h2>
+      <p class="muted">The model reads pages. It does not set the dates or the lights. A fixed registry holds the timing rules, and a separate program, <code>verify.py</code>, refuses a case file that breaks them.</p>
+    </div>
+
+    <article class="node">
+      <div class="node-h"><h3>The signal registry: what we look for and how long it takes</h3><span class="muted note">4 calibrated, 7 hypotheses</span></div>
+      <div class="tbl-wrap"><table class="t-reg">
+        <thead><tr><th>ID</th><th>Signal</th><th>Status</th><th>Lag to the tender</th><th>Read from</th></tr></thead>
+        <tbody id="reg"></tbody>
+      </table></div>
+      <p class="src">Source: schema/signal_types.yaml. "Calibrated" means a measured lag with a source (rule R03). A hypothesis cannot be scored in a test case (C08).</p>
+    </article>
+
+    <div class="two">
+      <article class="node">
+        <h3>The checks, 20 rules that run on every case file</h3>
+        <div class="tbl-wrap"><table class="t-chk">
+          <thead><tr><th>Check</th><th>It fails when</th></tr></thead>
+          <tbody id="chk"></tbody>
+        </table></div>
+        <p class="src">Source: VERIFY.md and verify.py (C16, C17 are in the code and not yet in VERIFY.md). 41 tests in tests/ each break one rule.</p>
+      </article>
+      <article class="node">
+        <h3>What it caught</h3>
+        <div class="caught" id="caught"></div>
+      </article>
+    </div>
+
+    <article class="node">
+      <div class="node-h"><h3>One claim, traced end to end: Noodi lab furniture</h3><span class="muted note">click through in your head: every box is a file you can open</span></div>
+      <div class="trace" id="trace"></div>
+    </article>
+  </section>
+
+  <!-- ===================== 3. SCALE ===================== -->
+  <section class="sec" id="scale">
+    <div class="sec-head">
+      <div class="q">JUDGE'S QUESTION · "Does this only work for furniture?"</div>
+      <h2>3. Scaling: a new industry, onboarded</h2>
+      <p class="muted">We added <b>medical equipment for new and renovated hospitals</b> on 28 Nov 2026. It was picked because the dataset holds 2,469 competition notices for it and 101 of their buyers also published a whole-building construction notice (kitchen equipment: 187 and 29).</p>
+    </div>
+
+    <article class="node">
+      <div class="node-h"><h3>Six steps. Who did what</h3><span class="pill p-wait">status: draft</span></div>
+      <div class="tbl-wrap"><table class="t-steps">
+        <thead><tr><th>#</th><th>Step</th><th>Done by</th><th>Output</th></tr></thead>
+        <tbody>
+          <tr><td class="num">1</td><td>Pick the industry from dataset counts</td><td><span class="auto a-mix">query + human choice</span></td><td>Medical equipment</td></tr>
+          <tr><td class="num">2</td><td>Add the supplier position <code>medical_equipment_vendor</code> to the shared catalogue</td><td><span class="auto a-human">human</span></td><td><code>industries/positions.yaml</code></td></tr>
+          <tr><td class="num">3</td><td>Draft the playbook: four signal families, one clock per signal, buying-route loop, yellow and green actions, customer questions</td><td><span class="auto a-auto">model, from two reviewed examples</span></td><td><code>industries/medical_equipment.yaml</code>, every clock a hypothesis</td></tr>
+          <tr><td class="num">4</td><td>Guardrails: schema, signals exist in the registry, no clock called calibrated unless it copies a registry lag</td><td><span class="auto a-auto">automatic (verify.py I01 to I10)</span></td><td>Passes, one warning: draft</td></tr>
+          <tr><td class="num">5</td><td>Measure the construction-to-equipment link in the dataset</td><td><span class="auto a-mix">script, human reads it</span></td><td>Numbers below</td></tr>
+          <tr><td class="num">6</td><td>Read the dataset's own framework and funding flags for the buying-route note</td><td><span class="auto a-auto">script</span></td><td>34% of TED medical-equipment calls are frameworks; 13% EU-funded</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">Honest note on step 3: no model key was available in this session, so the draft was written by hand in the same shape <code>onboard_industry.py</code> produces. The "minutes, not weeks" claim for the automated path is untimed. This session took roughly one working session, most of it the measurement.</p>
+      <p class="src">Source: industries/ONBOARDING_DEMO.md.</p>
+    </article>
+
+    <article class="node">
+      <h3>The measured evidence: does medical equipment follow construction?</h3>
+      <p class="note">Strict buyer match (same business ID or same full normalised name). Unit: a buyer's first whole-building construction notice. Follow-on: a later same-buyer competition notice with a CPV 331 code. Placebo: the same test looking <i>backwards</i>, so a buyer who simply buys equipment all year does not look like a lift.</p>
+      <div class="cmp" aria-label="Health buildings, followed against placebo">
+        <div class="r"><span>Health buildings: followed within 36 mo</span><div class="bar"><i style="width:23%"></i></div><span class="v">16/69 · 23%</span></div>
+        <div class="r"><span>Placebo: call in the 36 mo before</span><div class="bar"><i class="g" style="width:9%"></i></div><span class="v">6/69 · 9%</span></div>
+        <div class="r"><span>All building types: followed</span><div class="bar"><i style="width:9%"></i></div><span class="v">31/359 · 9%</span></div>
+        <div class="r"><span>All building types: placebo</span><div class="bar"><i class="g" style="width:4%"></i></div><span class="v">13/359 · 4%</span></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="n">8.0 mo</div><div class="l">median lag, health buildings that were followed (IQR 2.9 to 12.5). Biased short, because recent buildings can only show short lags.</div></div>
+        <div class="stat"><div class="n">3 / 12</div><div class="l">health buildings with at least 24 months of follow-up were followed (median 11.3 months, n=3)</div></div>
+        <div class="stat"><div class="n">93 / 2,108</div><div class="l">medical-equipment calls that pre-date 2025. This is why long lags cannot be calibrated yet.</div></div>
+      </div>
+      <p><b>Reading:</b> the link is real and about 2.5 times the placebo, and seems to come sooner than furniture does (furniture: 50/86 = 58%, median 22 months, on the current matcher). But the data is too young to set windows. So the playbook keeps every clock a hypothesis, and <code>verify.py</code> will not score it in a test case.</p>
+      <p class="src">Source: industries/medical_equipment_st01_check.out.txt (dataset notices.parquet, data to 26 Nov 2026); industries/medical_equipment.yaml.</p>
+    </article>
+
+    <article class="node">
+      <h3>From draft to reviewed: what a person still has to do</h3>
+      <ul class="tight">
+        <li><b>Read the playbook against the customer's real business</b> and answer the customer questions: regions, device groups, frameworks they hold, minimum deal size (about 1 hour with a domain expert).</li>
+        <li><b>Calibrate the clocks</b> once the 2025 to 2026 cohort has 24 to 36 months of follow-up, or backfill older history from national registers.</li>
+        <li><b>Backtest the contract-expiry clock</b> on CPV 331 frameworks, and run one held-out hospital case through the verifier.</li>
+        <li>Only then change the status to <code>reviewed</code>. Until then the live page shows the playbook as "hypothesis".</li>
+      </ul>
+      <p class="note">The same session fixed two other draft playbooks: modular buildings now has its own signal ST11 (temporary premises needed), and AV/IT now targets the buyer's separate call, because at Noodi CCTV (8 May 2026) and gas monitoring (20 Mar 2026) were tendered apart from the builder.</p>
+    </article>
+  </section>
+
+  <footer>
+    <div>All figures come from the Viran dataset (<code>notices.parquet</code>, 28,524 notices, last notice 26 Nov 2026), the Hilma API, and pages quoted word for word from saved copies. File paths refer to the project repository. Checked 28 Nov 2026.</div>
+    <div>Foresee, Collect, Match, Qualify. This page is the proof step; the pipeline demo shows the method.</div>
+  </footer>
+</div>
+
+<script>
+/* ST02 held-out test, round 1: real scored data (cases/heldout/score.json). */
+const HELDOUT_ST02 = {"n": 17, "hit_primary": 1, "hit_secondary": 0, "followed": 6, "median_lead_days": null, "baseline": 0.048, "pass": false, "cases": [{"name": "Neuvottoman koulu ja päiväkoti", "buyer": "Haminan kaupunki", "made_as_of": "2024-08-15", "anchor": "2025-08-31", "window": ["2024-06-30", "2025-11-30"], "call_date": null, "award": false, "category": "none"}, {"name": "Tervakosken koulu- ja monitoimikeskus, vaihe 1 (Valo)", "buyer": "Janakkalan kunta", "made_as_of": "2023-05-05", "anchor": "2025-08-31", "window": ["2024-06-30", "2025-11-30"], "call_date": null, "award": false, "category": "none"}, {"name": "Inkeroisten monitoimitalo", "buyer": "Kouvolan kaupunki", "made_as_of": "2023-06-21", "anchor": "2025-08-31", "window": ["2024-06-30", "2025-11-30"], "call_date": "2024-06-04", "award": false, "category": "early"}, {"name": "Sääksjärven koulukeskus, alakoulun laajennus", "buyer": "Lempäälän kunta", "made_as_of": "2023-09-28", "anchor": "2025-08-31", "window": ["2024-06-30", "2025-11-30"], "call_date": null, "award": false, "category": "none"}, {"name": "Liedon uusi Keskuskoulu (Taatilan yhtenäiskoulun yläkoulu)", "buyer": "Liedon kaupunki", "made_as_of": "2024-03-28", "anchor": "2026-05-31", "window": ["2025-03-31", "2026-08-31"], "call_date": "2025-04-11", "award": false, "category": "hit"}, {"name": "Tuiran monitoimitalo (Tuiran koulu)", "buyer": "Oulun kaupunki", "made_as_of": "2024-11-15", "anchor": "2025-08-31", "window": ["2024-06-30", "2025-11-30"], "call_date": null, "award": false, "category": "none"}, {"name": "Itä-Porin päiväkoti (Päiväkoti Koivistoinen)", "buyer": "Porin kaupunki", "made_as_of": "2025-04-16", "anchor": "2025-11-30", "window": ["2024-09-30", "2026-02-28"], "call_date": null, "award": false, "category": "none"}, {"name": "Vaaranlammen monitoimitalo (incl. 8-group daycare)", "buyer": "Rovaniemen kaupunki", "made_as_of": "2023-09-21", "anchor": "2025-08-31", "window": ["2024-06-30", "2025-11-30"], "call_date": "2024-05-14", "award": true, "category": "early"}, {"name": "Lamminpään koulu, new building (rakennus 2)", "buyer": "Tampereen kaupunki", "made_as_of": "2024-02-15", "anchor": "2025-06-30", "window": ["2024-04-30", "2025-09-30"], "call_date": null, "award": false, "category": "none"}, {"name": "Koulutuskeskus Valo extension (Ylöjärvi lukio and Tredu)", "buyer": "Ylöjärven kaupunki", "made_as_of": "2025-02-03", "anchor": "2026-08-31", "window": ["2025-06-30", "2026-11-30"], "call_date": null, "award": false, "category": "none_window_open"}, {"name": "Astra campus building, Åbo Akademi, Turku (10,200 m2)", "buyer": "Åbo Akademi", "made_as_of": "2023-10-31", "anchor": "2025-11-30", "window": ["2024-09-30", "2026-02-28"], "call_date": null, "award": false, "category": "none"}, {"name": "Limingan koulukoti new main building", "buyer": "Valtion koulukodit Limingan koulukoti", "made_as_of": "2025-05-21", "anchor": "2025-08-31", "window": ["2024-06-30", "2025-11-30"], "call_date": "2026-05-22", "award": true, "category": "unknown_call_date"}, {"name": "Loviisa rescue station (shared with police)", "buyer": "Itä-Uudenmaan hyvinvointialue", "made_as_of": "2023-12-18", "anchor": "2025-11-30", "window": ["2024-09-30", "2026-02-28"], "call_date": null, "award": false, "category": "none"}, {"name": "Oulu central library Saari", "buyer": "Oulun kaupunki", "made_as_of": "2025-03-20", "anchor": "2025-11-30", "window": ["2024-09-30", "2026-02-28"], "call_date": "2024-06-19", "award": false, "category": "early"}, {"name": "OYS 2030 hospital building F", "buyer": "Pohjois-Pohjanmaan hyvinvointialue (Pohde)", "made_as_of": "2023-12-07", "anchor": "2025-08-31", "window": ["2024-06-30", "2025-11-30"], "call_date": "2024-05-25", "award": false, "category": "early"}, {"name": "Tampere city hall", "buyer": "Tampereen kaupunki", "made_as_of": "2024-04-10", "anchor": "2026-08-31", "window": ["2025-06-30", "2026-11-30"], "call_date": null, "award": false, "category": "none_window_open"}, {"name": "Turku substance-abuse services multi-service centre", "buyer": "Varsinais-Suomen hyvinvointialue (Varha)", "made_as_of": "2024-05-30", "anchor": "2025-11-30", "window": ["2024-09-30", "2026-02-28"], "call_date": null, "award": false, "category": "none"}]};
+/* Round 2: set when scored; null shows "collecting cases". Same shape plus timing_hits, timing_n (hits among cases with a visible call).
+   {n, hit_primary, hit_secondary, followed, median_lead_days, baseline, pass, timing_hits, timing_n,
+    cases:[{name, buyer, made_as_of, anchor, window:[a,b], call_date|null, category}]} */
+const HELDOUT_ST02_R2 = null;
+
+const H = (p, n) => `https://www.hankintailmoitukset.fi/fi/public/procedure/${p}/enotice/${n}/`;
+const D = s => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10));
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmt = s => `${+s.slice(8, 10)} ${MON[+s.slice(5, 7) - 1]} ${s.slice(0, 4)}`;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const days = (a, b) => Math.round((D(b) - D(a)) / 864e5);
+
+const CASES = [
+  { id: 'noodi', lead: true, name: 'Noodi, Tampere University lab building', buyer: 'Tampereen korkeakoulusäätiö', tag: ['p-go', 'hit · 593 days'],
+    range: ['2024-03-01', '2026-12-31'],
+    say: '2024-05-07', win: ['2025-11-30', '2026-08-31'], handover: ['2026-08-31', 'handover Aug 2026'],
+    calls: [['2025-12-21', 'in', 'lg'],
+      ['2026-03-17', 'in'], ['2026-04-22', 'in'], ['2026-05-17', 'in'], ['2026-06-01', 'in'], ['2026-06-29', 'in'], ['2026-07-08', 'in'], ['2026-08-08', 'in'], ['2026-09-28', 'out'], ['2026-10-19', 'out']],
+    quote: 'Uudisosan rakennustyöt aloitetaan syksyllä 2024 ja Research Hub valmistuu kesällä 2026.',
+    en: 'Construction of the new building will begin in autumn 2024 and the Research Hub will be completed in summer 2026.',
+    quoteSrc: ['SRV investor release, 7 May 2024', 'https://www.srv.fi/srv-yrityksena/ajankohtaista/sijoittajauutinen/srv-toteuttaa-research-hubin-tampereen-sahkotalon-yhteyteen-ja-peruskorjaa-vanhan-rakennuksen-4814210'],
+    winText: '30 Nov 2025 to 31 Aug 2026', winWhy: 'stated completion (summer 2026) minus 0 to 9 months. Light turned green 1 Jun 2025.',
+    call: '<b>Lab furniture:</b> call published 21 Dec 2025, inside the window. <b>Lab equipment:</b> 9 tenders naming Noodi, <b>7 inside the window, 2 after it</b> (28 Sep, 19 Oct; the building was handed over in Aug).',
+    callSrc: [['Hilma 37017', H(24827, 37017)], ['43988', H(29325, 43988)], ['59741', H(38853, 59741)]],
+    lead_days: 593, bid: 43, bidText: 'Furniture call: published 21 Dec 2025, bids due 2 Feb 2026, 43 calendar days (six weeks). Bids received per lot: 5, 3, 2, 3.',
+    foot: 'A tenth equipment tender (16 Jun 2026) is left out: its text never says Noodi, the link is inferred. Two Noodi-named tenders for CCTV and gas monitoring are not lab equipment, so not scored. Source: cases/noodi_summary.md, cases/noodi_research_hub.json.' },
+  { id: 'ikaalinen', name: 'Valkean ruusun koulu extension, Ikaalinen', buyer: 'Ikaalisten kaupunki', tag: ['p-go', 'hit · 270 days'],
+    range: ['2025-04-01', '2026-12-31'],
+    say: '2025-06-16', win: ['2026-02-28', '2026-11-30'], calls: [['2026-03-13', 'in', 'lg']],
+    quote: 'Projekti käynnistyy syksyllä 2025 ja valmistuu syksyllä 2026.',
+    en: 'The project starts in autumn 2025 and will be completed in autumn 2026.',
+    quoteSrc: ['Peab press release, 16 Jun 2025', 'https://peab.fi/peab/ajankohtaista/peab-rakentaa-valkean-ruusun-koulun-laajennusosan-ikaalisten-kaupungille/'],
+    winText: '28 Feb to 30 Nov 2026', winWhy: 'completion (autumn 2026) minus 0 to 9 months. Green from 1 Sep 2025.',
+    call: '<b>School furniture</b> call published 13 Mar 2026, inside the window.', callSrc: [['dataset hilma:FI:43609_20260313', null]],
+    lead_days: 270, bid: 16, bidText: 'Bids due 29 Mar 2026: 16 days.',
+    foot: 'Ikaalinen helped set the ST02 rule, so it illustrates the method and does not prove the rate. Source: cases/ikaalinen_school.json (passes verify.py with the dataset cross-check).' },
+  { id: 'neumarkt', name: 'Main fire station, Neumarkt i.d.OPf. (Germany)', buyer: 'Stadt Neumarkt', tag: ['p-go', 'hit · 1,148 days'],
+    range: ['2023-07-01', '2026-12-31'],
+    say: '2023-09-22', win: ['2026-02-28', '2026-11-30'], calls: [['2026-11-13', 'in', 'lg']],
+    quote: 'Die Feuerwache soll im Herbst 2026 fertiggestellt sein.',
+    en: 'The fire station is due to be finished in autumn 2026.',
+    quoteSrc: ['City of Neumarkt news, 22 Sep 2023', 'https://www.neumarkt.de/rathaus-buergerservice/aktuelles/aktuelles-aus-neumarkt/spatenstich-fuer-den-neubau-der-hauptfeuerwache-vorgenommen-0923'],
+    winText: '28 Feb to 30 Nov 2026', winWhy: 'completion (autumn 2026) minus 0 to 9 months.',
+    call: '<b>Loose furniture</b> calls (training and office; workshop) published 13 Nov 2026, inside the window, about two weeks before completion.', callSrc: [['dataset bkms:DE:80b069c3…', null]],
+    lead_days: 1148, bid: 31, bidText: 'Bids due 14 Dec 2026: 31 days.',
+    foot: 'Wording of the quote is from the saved page excerpt; this example has no saved text snapshot yet, so check C16 only warns. It first showed the registry window (3 to 9 months) was wrong: the call came 2 weeks before completion. Source: schema/examples/neumarkt_fire_station.json.' },
+  { id: 'alter', name: 'Escola Padre José Agostinho Rodrigues, Alter do Chão (Portugal)', buyer: 'Município de Alter do Chão', tag: ['p-wait', 'hit · weaker rule'],
+    range: ['2024-06-01', '2027-03-31'],
+    say: '2024-08-09', win: ['2025-09-09', '2027-01-09'], calls: [['2026-06-01', 'in', 'lg'], ['2026-09-28', 'in'], ['2026-11-02', 'in']],
+    quote: null, en: 'First public trace: the school construction call (CPV 45214200, base price EUR 4,986,961). The earlier EU funding record, dated 9 Apr 2023 by page metadata only, lists labs, ICT rooms and an auditorium. A page date is not proof-grade (C07), so it is not used as the starting point.',
+    quoteSrc: ['Diário da República notice 16711/2024, 9 Aug 2024', 'https://my.alertaconcursospublicos.pt/concursos/73211'],
+    winText: '9 Sep 2025 to 9 Jan 2027', winWhy: 'construction call plus 13 to 29 months (ST01). A 16-month window, so a weak test.',
+    call: '<b>School furniture</b> 1 Jun 2026, <b>AV equipment</b> 28 Sep 2026, <b>IT equipment</b> 2 Nov 2026. All three inside the window.', callSrc: [['dataset base_pt:PT:419962527', null]],
+    lead_days: 661, bid: 27, bidText: 'Furniture bids due 27 Jun 2026: 27 days.',
+    foot: 'Lead shown is for furniture (AV 780 days, IT 815). The notice rows give no quote; the page-metadata funding record cannot be checked against a snapshot (C16 warns). Source: schema/examples/alter_do_chao_school.json.' },
+];
+
+function timeline(c) {
+  const a = D(c.range[0]), b = D(c.range[1]), pc = s => ((D(s) - a) / (b - a) * 100).toFixed(2) + '%';
+  let h = `<div class="tl" role="img" aria-label="Timeline for ${esc(c.name)}"><div class="axis"></div>`;
+  h += `<div class="win" style="left:${pc(c.win[0])};width:calc(${pc(c.win[1])} - ${pc(c.win[0])})" title="Predicted window ${fmt(c.win[0])} to ${fmt(c.win[1])}"></div>`;
+  for (let y = +c.range[0].slice(0, 4) + 1; y <= +c.range[1].slice(0, 4); y++) h += `<div class="tick" style="left:${pc(y + '-01-01')}"><b>${y}</b></div>`;
+  if (c.handover) h += `<div class="vline" style="left:${pc(c.handover[0])}" title="${c.handover[1]}"></div>`;
+  h += `<div class="mk say" style="left:${pc(c.say)}" title="First public statement ${fmt(c.say)}"></div>`;
+  c.calls.forEach(k => h += `<div class="mk ${k[1]} ${k[2] ? '' : 'sm'}" style="left:${pc(k[0])}" title="Call ${fmt(k[0])}"></div>`);
+  h += '</div>';
+  h += `<div class="legend"><span><i class="l-say"></i>first public statement, ${fmt(c.say)}</span><span><i class="l-win"></i>predicted window</span><span><i class="l-in"></i>call inside the window</span>${c.calls.some(k => k[1] === 'out') ? '<span><i class="l-out"></i>call after the window</span>' : ''}${c.handover ? '<span><i class="l-h"></i>building handed over</span>' : ''}</div>`;
+  return h;
+}
+function caseCard(c) {
+  const q = c.quote
+    ? `<div><span class="quote">${esc(c.quote)}</span></div><div class="en">${esc(c.en)}</div>`
+    : `<div class="en">${esc(c.en)}</div>`;
+  const ratio = (c.lead_days / c.bid).toFixed(0);
+  return `<article class="node ${c.lead ? 'lead' : ''}">
+    <div class="node-h"><div><h3>${esc(c.name)}</h3><div class="note">${esc(c.buyer)}</div></div><span class="pill ${c.tag[0]}">${c.tag[1]}</span></div>
+    ${timeline(c)}
+    <div class="facts">
+      <div class="fact"><div class="k">First public statement · ${fmt(c.say)}</div>${q}<div class="src"><a href="${c.quoteSrc[1]}" target="_blank" rel="noopener">${esc(c.quoteSrc[0])}</a></div></div>
+      <div class="fact"><div class="k">Predicted window</div><div class="big">${c.winText}</div><div class="en">${esc(c.winWhy)}</div></div>
+      <div class="fact"><div class="k">Actual call</div><div>${c.call}</div><div class="src">${c.callSrc.map(s => s[1] ? `<a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])}</a>` : esc(s[0])).join(' · ')}</div></div>
+      <div class="fact"><div class="k">Lead vs the bid window</div><div class="big">${c.lead_days.toLocaleString('en')} days</div><div class="en">${esc(c.bidText)} The warning is about ${ratio} times the bid window. Lead is days from the statement to the first call.</div></div>
+    </div>
+    <p class="note">${esc(c.foot)}</p></article>`;
+}
+document.getElementById('cases').innerHTML = CASES.map(caseCard).join('');
+
+/* ---- ST02 held-out slots ---- */
+const CAT = { hit: ['p-go', 'hit'], early: ['p-wait', 'call before window'], late: ['p-wait', 'call after window'], none: ['p-off', 'no named call'], none_window_open: ['p-off', 'none yet, window open'], unknown_call_date: ['p-off', 'award only, date unknown'], framework: ['p-off', 'framework'] };
+function renderRound(d, outId, pillId, waitMsg, round2) {
+  const out = document.getElementById(outId), pill = document.getElementById(pillId);
+  if (!d) { out.innerHTML = `<div class="callout" style="background:var(--off-bg);border-color:var(--line)"><b style="color:var(--muted)">${waitMsg}</b></div>`; return; }
+  const pc = (x, n) => n ? Math.round(x / n * 100) + '%' : 'n/a', base = Math.round(d.baseline * 100) + '%';
+  const ok = round2 ? (d.timing_n && d.timing_hits / d.timing_n >= 0.6) : d.pass;
+  pill.className = 'pill ' + (ok ? 'p-go' : 'p-stop'); pill.textContent = ok ? 'passed' : 'not shown';
+  const stats = [`<div class="stat"><div class="n">${d.hit_primary} / ${d.n}</div><div class="l">inside the primary window (${pc(d.hit_primary, d.n)}); random window ${base}</div></div>`];
+  if (round2) stats.unshift(`<div class="stat"><div class="n">${d.timing_hits} / ${d.timing_n}</div><div class="l">timing: inside the window, among cases with a visible call (${pc(d.timing_hits, d.timing_n)}; pass needs 60%)</div></div>`);
+  else stats.push(`<div class="stat"><div class="n">0 / ${d.n}</div><div class="l">inside the secondary window (9 months before to 0)</div></div>`);
+  stats.push(`<div class="stat"><div class="n">${d.followed} / ${d.n}</div><div class="l">show a named furniture call or award in Hilma (${pc(d.followed, d.n)})</div></div>`);
+  if (d.median_lead_days != null) stats.push(`<div class="stat"><div class="n">${Math.round(d.median_lead_days).toLocaleString('en')} d</div><div class="l">median days from statement to call (bid window: 30)</div></div>`);
+  out.innerHTML = `<div class="stats">${stats.join('')}</div>
+    <div class="tbl-wrap"><table class="t-ho"><thead><tr><th>Case</th><th>Buyer</th><th>Statement</th><th>Anchor</th><th>Window</th><th>Call</th><th>Result</th></tr></thead><tbody>${d.cases.map(c => { const k = CAT[c.category] || ['p-off', c.category]; return `<tr><td>${esc(c.name)}</td><td>${esc(c.buyer)}</td><td class="num">${esc(c.made_as_of)}</td><td class="num">${esc(c.anchor)}</td><td class="num">${esc(c.window[0])} to ${esc(c.window[1])}</td><td class="num">${c.call_date ? esc(c.call_date) + (c.award ? ' (award)' : '') : 'none found'}</td><td><span class="pill ${k[0]}">${esc(k[1])}</span></td></tr>`; }).join('')}</tbody></table></div>`;
+}
+renderRound(HELDOUT_ST02, 'st02out', 'st02pill', '', false);
+renderRound(HELDOUT_ST02_R2, 'r2out', 'r2pill', 'Collecting cases, scoring tonight. The window and the pass rule are frozen. When the scorer finishes, this block shows the timing hit rate, overall hit rate, visibility and a row per case, whatever they say.', true);
+
+/* months-from-completion strip: visible calls from round 1 and the two worked examples */
+(function () {
+  const lo = -20, hi = 4, pos = m => ((m - lo) / (hi - lo) * 100).toFixed(2) + '%';
+  const pts = [[-17.4, 'Oulu library'], [-15.6, 'Rovaniemi (award)'], [-15.2, 'OYS'], [-14.9, 'Inkeroinen'], [-13.6, 'Lieto'], [-8.6, 'Ikaalinen'], [-8.3, 'Noodi']];
+  let h = '<div class="tl" style="height:92px" role="img" aria-label="Calls by months from stated completion"><div class="axis"></div>';
+  h += `<div class="win" style="left:${pos(-14)};width:calc(${pos(3)} - ${pos(-14)});top:10px;height:14px" title="Round 1 window -14 to +3"></div>`;
+  h += `<div class="win" style="left:${pos(-17)};width:calc(${pos(-8)} - ${pos(-17)});top:36px;height:14px;background:var(--accent);opacity:.55" title="Round 2 window -17 to -8"></div>`;
+  for (let m = -18; m <= 0; m += 6) h += `<div class="tick" style="left:${pos(m)}"><b>${m}</b></div>`;
+  pts.forEach((p, i) => h += `<div class="mk ${i < 5 ? 'out' : 'in'}" style="left:${pos(p[0])}" title="${p[1]}: ${p[0]} months"></div>`);
+  h += '</div><div class="legend"><span><i class="l-win"></i>round 1 window (-14 to +3)</span><span><i class="l-win" style="background:var(--accent);opacity:.55"></i>round 2 window (-17 to -8)</span><span><i class="l-out"></i>round-1 calls</span><span><i class="l-in"></i>worked examples (Ikaalinen, Noodi)</span></div>';
+  document.getElementById('offsets').innerHTML = h;
+})();
+
+/* ---- registry ---- */
+const REG = [
+  ['ST01', 'Construction leads to fit-out', 'cal', '58% followed within 36 mo; median 22 mo (held-out: 28.5). Horizon only, no dated window', 'Procurement notices, award lists'],
+  ['ST02', 'Completion date announced', 'hyp', '0 to 9 months before completion (set on examples; tested above)', 'Municipal news, local news, council minutes'],
+  ['ST03', 'Political decision with budget', 'hyp', 'Design 0 to 12 mo, construction 12 to 36 mo (to calibrate)', 'Council decisions, budgets'],
+  ['ST04', 'EU funding granted with scope', 'hyp', 'Bounded by the programme deadline', 'EU funding registers'],
+  ['ST05', 'Contract runs out', 'cal', 'Re-tender 3 to 12 months before the end (5,545 lots with end dates; timing to backtest)', 'Notices, dataset'],
+  ['ST06', 'Single-bid incumbent (modifier)', 'cal', 'Raises the value of ST05; 36% of awards with a bid count had one bid', 'Notices, dataset'],
+  ['ST07', 'Future phase mentioned in documents', 'hyp', 'Same buyer, related CPV', 'Tender documents'],
+  ['ST08', 'Needs assessment published', 'hyp', 'Years; for account planning, not dated predictions', 'Needs plans, minutes'],
+  ['ST09', 'Framework coverage (modifier)', 'cal', 'Caps the light at yellow for suppliers outside a framework; 42% of TED furniture calls are frameworks', 'Notices, dataset'],
+  ['ST10', 'Procurement planned', 'hyp', 'Call 0 to 12 months after a plan (dataset: prior info to call median 56 days, n=146)', 'Procurement plans, market consultations'],
+  ['ST11', 'Temporary premises needed', 'hyp', 'Call 3 to 12 months before move-out (reasoned, not measured)', 'Council reports, project plans'],
+];
+document.getElementById('reg').innerHTML = REG.map(r => `<tr><td class="mono"><b>${r[0]}</b></td><td>${r[1]}</td><td><span class="pill ${r[2] === 'cal' ? 'p-go' : 'p-off'}">${r[2] === 'cal' ? 'calibrated' : 'hypothesis'}</span></td><td>${r[3]}</td><td>${r[4]}</td></tr>`).join('');
+
+/* ---- checks ---- */
+const CHK = [
+  ['R01–R03', 'The registry is malformed, or a signal is called calibrated without a measured source'],
+  ['C01', 'The case file does not match the schema'],
+  ['C02', 'An id is reused, or something cites an id that does not exist'],
+  ['C03', 'A signal uses a type that is not in the registry'],
+  ['C04', 'A signal\'s "knowable at" date is not the latest date of the evidence it cites'],
+  ['C05', 'Evidence was retrieved before it was published, or has no excerpt'],
+  ['C06', 'A prediction uses a signal that was not knowable on the prediction date (no future evidence)'],
+  ['C07', 'A test case relies on a page-metadata or guessed date (warning elsewhere)'],
+  ['C08', 'The window does not name its signal, or a test case is scored with a hypothesis rule'],
+  ['C09', 'A window ends before it starts, or closed before the prediction'],
+  ['C10', 'The window\'s months differ from the frozen registry, or its dates do not follow from the anchor'],
+  ['C11', 'A "hit" is outside the window, lead days are wrong, or a "miss" is called before the window closed'],
+  ['C12', 'A matched notice is not in the dataset, has the wrong date or CPV, or its title lacks the project name'],
+  ['C13', 'Warning: a hit has not been confirmed by a person'],
+  ['C14', 'A traffic light differs from what the rule gives for that supplier'],
+  ['C15', 'Warning: the case has no train, test, worked example or live label'],
+  ['C16', 'A quoted sentence is not found word for word in the saved copy of its source'],
+  ['C17', 'A money figure is not stated in its own quote'],
+];
+document.getElementById('chk').innerHTML = CHK.map(r => `<tr><td class="mono"><b>${r[0]}</b></td><td>${r[1]}</td></tr>`).join('');
+
+/* ---- what it caught ---- */
+const CAUGHT = [
+  ['Timezone off-by-one (C12)', 'The dataset stores dates in UTC. A Portuguese notice stored as 31 May 2026 23:00 UTC was published on 1 June local time, so the check disagreed with the case file by one day. C12 now compares dates in the notice country\'s timezone.', 'verify.py, commit beea050'],
+  ['Registry and Neumarkt disagreed (C10)', 'The registry said the ST02 window was 3 to 9 months before completion. The Neumarkt call came 2 weeks before completion. The registry was wrong and is now 0 to 9.', 'VERIFY.md'],
+  ['A money line that did not add up', 'The Noodi lab-furniture award header says EUR 286,600, but the four winning tenders sum to EUR 286,800.59, and our "at least EUR 0.98M" follow-on figure mixed an estimate (cold storage 351,000) with awards (323,300). On awarded values the same four sum to EUR 951,900; all Noodi-named awards so far to about EUR 1.28M. We use "about EUR 0.29M" for furniture.', 'cases/noodi_summary.md; found in a hand check of the notices, not by verify.py'],
+  ['Two sources from different years in one milestone', 'It made "what was known in 2023" unclear. Now one milestone per source.', 'VERIFY.md'],
+];
+document.getElementById('caught').innerHTML = CAUGHT.map(c => `<div><div class="h">${esc(c[0])}</div><div>${esc(c[1])}</div><div class="src">${esc(c[2])}</div></div>`).join('');
+
+/* ---- trace ---- */
+const TRACE = [
+  ['Quote from the source', '<span class="quote">Research Hub valmistuu kesällä 2026.</span> (The Research Hub will be completed in summer 2026.) SRV investor release, 7 May 2024.', 'Source: srv.fi, linked in section 1', 'C16: this sentence is found word for word in the saved copy'],
+  ['Saved snapshot', 'The page text is stored so the quote can be re-checked later, even if the page changes.', 'cases/sources/a7d846abe285.txt', 'C16, C05'],
+  ['Evidence record', 'ev_noo_srv_2024: publisher SRV, published 7 May 2024, date basis "in_document" (the date is printed in the page, not guessed from metadata).', 'cases/noodi_research_hub.json', 'C07 proof-grade date'],
+  ['Signal', 'sig_noo_completion, type ST02 "completion date announced". Knowable on 7 May 2024, the evidence date. Rule trace: names the building and buyer, states a completion, scope is an 8,800 m² laboratory building.', 'cases/noodi_research_hub.json', 'C04 knowable date, C06 nothing from the future'],
+  ['Window', 'Anchor: "summer" means 31 Aug 2026. Registry lag 0 to 9 months before completion, so <b>30 Nov 2025 to 31 Aug 2026</b>. The verifier recomputes the dates from the anchor and the frozen lag.', 'schema/signal_types.yaml (ST02)', 'C08, C09, C10'],
+  ['Traffic light', 'On 1 Jun 2025 the expected call (30 Nov 2025) is within six months, so the light is <span class="light"><i class="g"></i></span> green for a furniture supplier. Computed by the triage rule, not placed by hand.', 'triage in the case file', 'C14'],
+  ['Outcome', 'Lab-furniture call published 21 Dec 2025: inside the window, 593 days after the prediction (7 May 2024 to 21 Dec 2025). Hilma notice 37017 is not in the dataset sample, so C12 checks it against the saved API snapshot and warns. No person has confirmed the hit yet (C13 warns).', 'Hilma notice 37017', 'C11 lead days, C12, C13'],
+];
+document.getElementById('trace').innerHTML = TRACE.map((t, i) => `<div class="tstep"><div class="rail"><div class="no">${i + 1}</div></div><div class="body"><div class="t">${t[0]}</div><div>${t[1]}</div><div class="src">${t[2]}</div><div class="chk">verified by ${t[3]}</div></div></div>`).join('');
+</script>

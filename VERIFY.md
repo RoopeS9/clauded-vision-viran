@@ -6,7 +6,7 @@
 pip install -r requirements.txt
 python verify.py                                   # schema/examples/*.json and cases/*.json
 python verify.py --dataset ../Data/win-before-the-tender-drops/data/notices.parquet
-python -m pytest -q tests                          # 24 tests: one broken rule each
+python -m pytest -q tests                          # 57 tests: one broken rule each
 ```
 
 Exit code is 1 if any check fails.
@@ -27,10 +27,12 @@ Exit code is 1 if any check fails.
 | C09 | Window is sane | Ends before it starts, or closed before the prediction was made |
 | C10 | Frozen lags | The window's months differ from the registry, or its dates don't follow from its anchor |
 | C11 | Honest outcomes | A `hit` outside the window, wrong `lead_days`, a `miss` before the window closed, or a framework excuse with no ST09 signal |
-| C12 | Matches are real (`--dataset`) | A matched notice isn't in the dataset, has the wrong date or CPV, or its title doesn't contain a project alias |
+| C12 | Matches are real (`--dataset`) | A matched notice isn't in the dataset, has the wrong date or CPV, or its title doesn't contain a project alias. Dates are compared in the notice's country timezone (`local_date`, `COUNTRY_TZ`). A `hilma:FI:<id>_<yyyymmdd>` ref missing from the dataset is a WARN only if the case holds a snapshot-backed evidence record (`offline_notice`); otherwise FAIL |
 | C13 | Human check | Warning only: a hit hasn't been confirmed by a person |
-| C14 | Triage follows the rule | A traffic light differs from what the rule gives for that supplier profile |
+| C14 | Triage follows the rule | A traffic light differs from what the rule gives. Red only when CPV or region fails or the window has closed; green when the stage is high enough and the window opens within the supplier's runway or is already open; otherwise yellow |
 | C15 | Split set | Warning only: no `train` / `test` / `worked_example` / `live` label |
+| C16 | Quotes are in the source | A quote (excerpt or fact) isn't found, verbatim and in order, in its saved snapshot. FAIL in a **test** case; WARN elsewhere if there is no snapshot |
+| C17 | Money is in its quote | Warning only: a `budget_eur` or `funding_eur` fact whose number doesn't appear in its own quote |
 
 ## Scoring
 
