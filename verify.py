@@ -117,14 +117,15 @@ def parse_basis(basis: str):
     return m.group(1), sign, int(m.group(3)), int(m.group(4))
 
 
-def registry_window(entry: dict, sign: int, country: str | None = None):
+def registry_window(entry: dict, sign: int, country: str | None = None, cpv_division: str | None = None):
     """The frozen lag a window must use, as (lo, hi) months, or None if the registry has no number.
 
-    A `lag.by_country.<CC>` override replaces the default lag for buyers of that country (ST02 has one for FI).
+    A `lag.by_country.<CC>` override replaces the default lag only when the buyer's country AND the predicted CPV
+    division (`cpv_divisions`) both match (ST02: FI and "39" furniture). Anything else keeps the default.
     """
     lag = entry.get("lag") or {}
     override = (lag.get("by_country") or {}).get(country or "")
-    if override:
+    if override and cpv_division is not None and str(cpv_division) in [str(x) for x in override.get("cpv_divisions", [])]:
         lag = override
     if sign > 0 and "iqr_months" in lag:
         return tuple(lag["iqr_months"])
@@ -156,8 +157,8 @@ def check_registry(registry: dict) -> list[Finding]:
                 out.append(Finding("FAIL", "R03", f"{sid} is 'calibrated' but its lag says 'to be calibrated'"))
         for cc, ov in ((e.get("lag") or {}).get("by_country") or {}).items():
             lohi = ov.get("months_before_completion") or ov.get("iqr_months")
-            if not ov.get("source") or not lohi or lohi[0] > lohi[1]:
-                out.append(Finding("FAIL", "R04", f"{sid} lag.by_country.{cc} needs a source and a lo <= hi window"))
+            if not ov.get("source") or not lohi or lohi[0] > lohi[1] or not ov.get("cpv_divisions"):
+                out.append(Finding("FAIL", "R04", f"{sid} lag.by_country.{cc} needs a source, cpv_divisions and a lo <= hi window"))
     return out
 
 
@@ -320,7 +321,8 @@ def verify_case(case: dict, ctx: Context) -> list[Finding]:
             if entry.get("status") == "hypothesis":
                 (fail if split == "test" else warn)("C08", f"prediction {p['id']} window comes from {st}, which is still a hypothesis")
             country = case["project"]["buyer"].get("country")
-            frozen = registry_window(entry, sign, country)
+            cpv = p["expected"]["cpv_division"]
+            frozen = registry_window(entry, sign, country, cpv)
             if frozen is None:
                 warn("C10", f"registry {st} has no numeric lag; window {lo}..{hi} can't be checked against it")
             elif (lo, hi) != frozen:

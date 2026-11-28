@@ -30,6 +30,7 @@ FIND_MODEL = "claude-opus-5-5"
 COMPLETION_STAGES = ("expected_completion", "opening")
 CONSTRUCTION_STAGES = ("construction_award", "construction_call")
 PROOF = vf.PROOF_DATE_BASES
+PREDICTED_CPV = "39"   # the live page predicts furniture
 BUYER_COUNTRY = "FI"   # the live page serves Finnish buyers (supplier profile region FI); picks the ST02 by_country override
 
 
@@ -109,11 +110,11 @@ def pick_anchor(records: list[dict], made_as_of: dt.date, stages: tuple):
     return top[0][0], top[0][1], note
 
 
-def predict_window(records: list[dict], made_as_of: dt.date, registry: dict, country: str = BUYER_COUNTRY) -> dict | None:
+def predict_window(records: list[dict], made_as_of: dt.date, registry: dict, country: str = BUYER_COUNTRY, cpv_division: str = PREDICTED_CPV) -> dict | None:
     st02 = pick_anchor(records, made_as_of, COMPLETION_STAGES)
     if st02:
         rec, m, note = st02
-        lo, hi = vf.registry_window(registry["ST02"], -1, country)
+        lo, hi = vf.registry_window(registry["ST02"], -1, country, cpv_division)
         anchor = d(m["date"])
         w = (vf.add_months(anchor, -hi), vf.add_months(anchor, -lo))
         return {"signal": "ST02", "anchor": anchor, "anchor_stage": m["stage"], "record": rec, "milestone": m, "note": note,
@@ -123,7 +124,7 @@ def predict_window(records: list[dict], made_as_of: dt.date, registry: dict, cou
     st01 = pick_anchor(records, made_as_of, CONSTRUCTION_STAGES)
     if st01:
         rec, m, note = st01
-        lo, hi = vf.registry_window(registry["ST01"], +1, country)
+        lo, hi = vf.registry_window(registry["ST01"], +1, country, cpv_division)
         anchor = d(rec["evidence"]["published_at"])
         w = (vf.add_months(anchor, lo), vf.add_months(anchor, hi))
         return {"signal": "ST01", "anchor": anchor, "anchor_stage": m["stage"], "record": rec, "milestone": m, "note": note,

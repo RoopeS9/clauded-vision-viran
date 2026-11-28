@@ -51,7 +51,7 @@ Viran judges on: **creativity, proof on real dated cases, interpretability (no b
 | Named furniture call never appears | 18 of 29 held-out buildings (DPS/framework call-offs, life-cycle contracts) | `cases/heldout/RESULTS.md` |
 | Noodi completion stated | "Research Hub valmistuu kesällä 2026", 7.5.2024 | SRV release; `cases/evidence/ev_noo_srv_2024.json` |
 | Noodi lab-furniture call | published 21.12.2025 (593 days after), bids due 2.2.2026 (43 calendar days: say "six weeks"), 4 lots with 5/3/2/3 bids, ≈ €0.29M (award header €286,600; lots sum €286,800.59) | Hilma 37017 / 61695; `cases/noodi_research_hub.json` |
-| Noodi lab equipment | 9 Noodi-named tenders Mar–Oct 2026, 7 inside the ST02 window, 2 just after | `cases/noodi_summary.md` |
+| Noodi lab equipment | 9 Noodi-named tenders Mar–Oct 2026, 7 inside the default ST02 window (0..9 months; the FI window is for furniture only), 2 just after | `cases/noodi_summary.md` |
 | Noodi follow-on value | 13 calls, 40 lots, Dec 2025–Nov 2026; **€1.28M awarded** on Noodi-named tenders (€1.46M incl. one inferred sibling); 4 calls not yet awarded | `analysis/money/money_line.md`, `noodi_table.md` |
 | Ikaalinen | completion stated 16.6.2025 → furniture call 13.3.2026, 270 days | `cases/ikaalinen_school.json` |
 | Neumarkt (DE) | city news 22.9.2023 "Herbst 2026" → furniture calls 13.11.2026, 1,148 days | `schema/examples/neumarkt_fire_station.json` |
@@ -123,7 +123,7 @@ Hilma API: search `POST https://api.hankintailmoitukset.fi/avp/eformnotices/docs
 
 ## Known issues
 
-- **ST02 is still a hypothesis.** Round 2 passed on 4 dated calls; promote at ≥ 20. The FI window (−17..−8 months) is in the registry as a per-country override; non-Finnish buyers keep 0..9.
+- **ST02 is still a hypothesis.** Round 2 passed on 4 dated calls; promote at ≥ 20. The FI window (−17..−8 months) is in the registry as an override for Finnish buyers and furniture (CPV 39) only; other countries and divisions keep 0..9.
 - **ST01 gives a horizon, not a date** (held-out window no better than random).
 - **`buying_route.py` false positives:** it matched unrelated frameworks (library machines, bus parts, museum showcases) in several held-out cases. Needs a CPV/title filter and its own held-out test.
 - **Re-tender signal** in the lab uses a stated prior window (no train split: contract ends are mostly 2026–30); renewals untested (n=3). Back-fill award end dates from the TED API to score it properly.

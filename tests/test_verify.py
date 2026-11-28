@@ -380,7 +380,8 @@ def test_noodi_numbers_are_the_ones_we_state(noodi):
     assert p["pre_noo_furniture_st02"]["window"] == {"earliest": "2025-03-31", "latest": "2025-12-31"}   # FI round-2 window
     out = {o["prediction_id"]: o for o in noodi["outcomes"]}
     assert out["pre_noo_furniture_st02"]["status"] == "hit" and out["pre_noo_furniture_st02"]["lead_days"] == 593
-    assert out["pre_noo_labequip_st02"]["status"] == "hit_outside_window"   # first lab-equipment call 2026-03-17, after the furniture-fitted window
+    assert p["pre_noo_labequip_st02"]["window"] == {"earliest": "2025-11-30", "latest": "2026-08-31"}   # CPV 38: default 0..9
+    assert out["pre_noo_labequip_st02"]["status"] == "hit"
     assert out["pre_noo_labequip_st02"]["lead_days"] == 679
     assert len(out["pre_noo_labequip_st02"]["matched_notice_refs"]) == 9
 
@@ -449,9 +450,11 @@ def ika():
 
 def test_registry_window_picks_country_override(ctx):
     st02 = ctx.registry["ST02"]
-    assert verify.registry_window(st02, -1, "FI") == (8, 17)
-    assert verify.registry_window(st02, -1, "DE") == (0, 9)
-    assert verify.registry_window(st02, -1, None) == (0, 9)
+    assert verify.registry_window(st02, -1, "FI", "39") == (8, 17)
+    assert verify.registry_window(st02, -1, "FI", "38") == (0, 9)     # fitted on furniture only
+    assert verify.registry_window(st02, -1, "FI") == (0, 9)           # no CPV given: default
+    assert verify.registry_window(st02, -1, "DE", "39") == (0, 9)
+    assert verify.registry_window(st02, -1, None, "39") == (0, 9)
     assert verify.registry_window(st02, -1) == (0, 9)
     assert verify.registry_window(ctx.registry["ST01"], +1, "FI") == tuple(ctx.registry["ST01"]["lag"]["iqr_months"])
 
@@ -493,4 +496,23 @@ def test_de_case_with_fi_window_fails_c10(ctx, neu):
 def test_country_override_needs_a_source(ctx):
     reg = copy.deepcopy(ctx.registry)
     del reg["ST02"]["lag"]["by_country"]["FI"]["source"]
+    assert "R04" in codes(verify.check_registry(reg))
+
+
+def test_noodi_lab_equipment_uses_default_window_furniture_uses_fi(ctx, noodi):
+    p = {x["id"]: x for x in noodi["predictions"]}
+    assert "minus 8..17" in p["pre_noo_furniture_st02"]["window_basis"] and "minus 0..9" in p["pre_noo_labequip_st02"]["window_basis"]
+    assert "C10" not in codes(verify.verify_case(noodi, ctx))
+
+
+def test_fi_lab_equipment_with_fi_window_fails_c10(ctx, noodi):
+    p = next(x for x in noodi["predictions"] if x["id"] == "pre_noo_labequip_st02")
+    p["window_basis"] = "ST02: expected completion (summer 2026) minus 8..17 months"
+    p["window"] = {"earliest": "2025-03-31", "latest": "2025-12-31"}
+    assert "C10" in codes(verify.verify_case(noodi, ctx))
+
+
+def test_override_needs_cpv_divisions(ctx):
+    reg = copy.deepcopy(ctx.registry)
+    del reg["ST02"]["lag"]["by_country"]["FI"]["cpv_divisions"]
     assert "R04" in codes(verify.check_registry(reg))

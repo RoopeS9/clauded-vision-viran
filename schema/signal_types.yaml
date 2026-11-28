@@ -51,10 +51,11 @@ ST02:
     es: [finalización prevista, apertura prevista, puesta en marcha]
   follow_on: same as ST01
   lag:
-    months_before_completion: [0, 9]     # default, used for buyers outside the override list (e.g. Neumarkt, DE)
+    months_before_completion: [0, 9]     # default, used for buyers or CPV divisions outside the override (e.g. Neumarkt, DE; Noodi lab equipment, CPV 38)
     source: "hypothesis set on worked examples only (Neumarkt: call 0.5 months before completion; Ikaalinen: ~5 months). Not calibrated; kept for non-Finnish buyers."
-    by_country:                          # per-buyer-country override; verify.registry_window(entry, sign, country) picks it
+    by_country:                          # per-buyer-country, per-CPV-division override; verify.registry_window(entry, sign, country, cpv_division) picks it
       FI:
+        cpv_divisions: ["39"]               # fitted on furniture calls only; other divisions (e.g. 38 lab equipment) keep the default
         months_before_completion: [8, 17]    # window = completion - 17 months .. completion - 8 months
         source: "Finnish round-2 window, frozen in 45c5385 before any round-2 case was collected: p10..p90 of 7 Finnish training points (-16.3..-8.5 months), rounded outward; fitted on round 1 + Noodi + Ikaalinen. Held-out round 2: timing 3/4 = 75% (pass, n tiny; 3/12 overall). Promote to calibrated at >= 20 visible dated calls (third round). cases/heldout/RESULTS.md, cases/heldout/r2/PROTOCOL.md"
   history:

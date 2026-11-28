@@ -41,9 +41,9 @@ canvas{position:absolute;left:0;top:0}
 .row .d small{font-size:22px;font-weight:400;color:var(--mute)}
 .tick{display:inline-block;width:34px;height:34px;border-radius:50%;border:3px solid var(--green);position:relative;margin-right:8px;opacity:0;align-self:center}
 .tick:after{content:"";position:absolute;left:10px;top:4px;width:8px;height:16px;border:solid var(--green);border-width:0 3px 3px 0;transform:rotate(45deg)}
-#next{left:120px;bottom:150px;max-width:1000px}
-#next h1{margin:0;font-weight:600;font-size:72px;line-height:1.08;letter-spacing:-.02em}
-#next p{margin:20px 0 0;font-size:36px;color:var(--ink)}
+#next{left:120px;bottom:150px;max-width:1100px}
+#next h1{margin:0;font-weight:600;font-size:64px;line-height:1.08;letter-spacing:-.02em}
+#next p{margin:20px 0 0;font-size:34px;color:var(--ink)}
 #next p span{color:var(--blue);font-weight:600}
 #end{inset:0;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 #end h1{margin:0;font-size:110px;font-weight:700;letter-spacing:-.03em}
@@ -70,7 +70,7 @@ canvas{position:absolute;left:0;top:0}
     <div class="row"><div class="n">Noodi, Tampere University<small>completion stated 7.5.2024, lab furniture call 21.12.2025</small></div><div class="tr"><b></b></div><div class="d"><span class="tick"></span><span class="v">0</span><small>days</small></div></div>
     <div class="row"><div class="n">Neumarkt fire station (DE)<small>city news 22.9.2023, furniture calls 13.11.2026</small></div><div class="tr"><b></b></div><div class="d"><span class="tick"></span><span class="v">0</span><small>days</small></div></div>
   </div>
-  <div id="next" class="ov"><div class="chip">Next</div><h1>Mankala school, Järvenpää</h1><p>Furniture tender expected <span>Apr 2027 &ndash; Jan 2028</span></p></div>
+  <div id="next" class="ov"><div class="chip">Next</div><h1>Halkokari school, Kokkola (&euro;28M)</h1><p>Furniture tender window <span>30 Nov 2026 &ndash; 30 Aug 2027</span>. <span style="color:var(--green)">Green today.</span></p></div>
   <div id="end" class="ov"><h1>Clauded Vision</h1><hr><div class="ch">Foresee<span class="ar">&rarr;</span>Collect<span class="ar">&rarr;</span>Match<span class="ar">&rarr;</span><em>Qualify</em></div><div class="tn">[team names]</div></div>
 </div></div>
 <script>
@@ -240,8 +240,8 @@ function mkLab(cls,html){const d=document.createElement('div');d.className='ov '
 const sigLabs=SIG.map(s=>mkLab('lab','<i></i><div>'+s.name+'<small>'+s.sub+'</small></div>'));
 const clockSvg=(i)=>'<svg viewBox="-40 -40 80 80"><circle r="34" fill="#fff" stroke="#14181f" stroke-width="3"/><path class="arc" fill="none" stroke="#1f4fa3" stroke-width="7" stroke-linecap="butt" d=""/><line class="hand" x1="0" y1="0" x2="0" y2="-27" stroke="#14181f" stroke-width="3.5" stroke-linecap="round"/><circle r="3.5" fill="#14181f"/></svg>';
 const supLabs=SUP.map((s,i)=>mkLab('sup',clockSvg(i)+'<div>'+s.name+'</div>'));
-const mankLab=mkLab('lab','<i style="border-color:#1f9a57"></i><div style="font-size:26px">Mankala school<small>green since 30.10.2026</small></div>');
-mankLab.querySelector('i').style.borderColor='#1f9a57';
+const haLab=mkLab('lab','<i style="border-color:#1f9a57"></i><div style="font-size:26px">Halkokari school<small>green today</small></div>');
+haLab.querySelector('i').style.borderColor='#1f9a57';
 const lampLab=mkLab('lab','<i style="border-color:#1f9a57;background:#1f9a57"></i><div style="color:#1f9a57">Time to act<small>fit-out calls expected</small></div>');
 
 const v3=new THREE.Vector3();
@@ -345,7 +345,7 @@ function render(t){
   /* re-apply local opacities set above (after group pass) */
   mats.forEach(m=>{m.opacity=m.userData.base*m.userData.local*(gAlpha[m.userData.grp]??1)});
   const mp=new THREE.Vector3();lampB.localToWorld(mp.set(0,1.3,0));
-  place(mankLab,mp,0,-20);setO(mankLab,fade(t,54.6,56.0,0.5)*gAlpha.B);
+  place(haLab,mp,0,-20);setO(haLab,fade(t,54.6,56.0,0.5)*gAlpha.B);
 
   /* captions */
   setO($('c1'),fade(t,0.9,7.6));

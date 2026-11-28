@@ -202,3 +202,11 @@ def test_st02_window_is_the_registry_override_by_country():
     assert fi["lag"] == (8, 17) and fi["window"] == (dt.date(2025, 1, 30), dt.date(2025, 10, 30)) and "(FI window)" in fi["basis"]
     de = pipeline.predict_window([rec], dt.date(2025, 6, 1), reg, country="DE")
     assert de["lag"] == (0, 9) and de["window"] == (dt.date(2025, 9, 30), dt.date(2026, 6, 30)) and "(DE window)" not in de["basis"]
+
+
+def test_live_page_predicts_furniture_so_fi_window_only_for_cpv_39():
+    reg = pipeline.load_registry()
+    rec = {"evidence": {"id": "e", "published_at": "2025-01-01", "date_basis": "in_document", "url": "u", "title": "t"},
+           "milestones": [{"stage": "expected_completion", "date": "2026-06-30", "quote": "q"}]}
+    assert pipeline.predict_window([rec], dt.date(2025, 6, 1), reg)["lag"] == (8, 17)
+    assert pipeline.predict_window([rec], dt.date(2025, 6, 1), reg, cpv_division="38")["lag"] == (0, 9)
