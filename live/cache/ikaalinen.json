@@ -11,7 +11,10 @@
    "cases/evidence/ev_ika_peab.json",
    "cases/evidence/ev_ika_yle.json"
   ],
-  "route_file": "cases/evidence/route_ikaalinen_2025-08-31.json"
+  "route_file": "cases/evidence/route_ikaalinen_2025-08-31.json",
+  "industry": "furniture",
+  "case_file": "cases/ikaalinen_school.json",
+  "prediction": "pre_ika_furniture"
  },
  "events": [
   {
@@ -255,7 +258,70 @@
     }
    ],
    "action": "No route of the buyer's own found. Central frameworks/DPSs it could use exist: join the open DPS as insurance and ask the buyer which route it will use.",
-   "as_of": "2025-08-31"
+   "as_of": "2025-08-31",
+   "coverage": {
+    "covered": "possible",
+    "summary": "Possible: Sarastia Oy's framework \"Irtokalusteet\" (expires 2025-10-03) could be used, but there is no sign this buyer has used it.",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "expires": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)",
+       "Modeo Oy (20282674)",
+       "Vepsäläinen Oy",
+       "Kinnarps Oy",
+       "Martela Oyj (FI01148912)",
+       "Tevella Oy",
+       "Lekolar-Printel Oy",
+       "Kuopion Woodi Oy"
+      ],
+      "used": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "expires": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy",
+       "Lekolar-Printel Oy",
+       "Tevella Oy",
+       "Isku Interior Oy (FI18314972)",
+       "Martela Oyj (FI01148912)",
+       "Input interior Oy"
+      ],
+      "used": []
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "expires": "2026-02-24",
+      "holders": [],
+      "used": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden hankinta",
+      "expires": "2026-06-11",
+      "holders": [
+       "Modeo Oy (20282674)",
+       "Futra Oy",
+       "Input interior Oy",
+       "Isku Interior Oy (FI18314972)"
+      ],
+      "used": []
+     }
+    ]
+   }
   },
   "supplier_action": "Act now: contact Ikaalisten kaupunki about furniture for this building. The tender is expected 2025-06-30 to 2026-03-30. No route of the buyer's own found. Central frameworks/DPSs it could use exist: join the open DPS as insurance and ask the buyer which route it will use.",
   "quotes": [
@@ -304,6 +370,14 @@
    "ST02 is a hypothesis in the registry (the Finnish window was fitted on 17 + 2 cases and passed a small held-out round, 3/4; not yet calibrated)."
   ],
   "profile": "sup_demo_furniture_fi",
+  "industry": {
+   "id": "furniture",
+   "name": "Furniture and interiors for public buildings",
+   "title": "Furniture",
+   "label": "furniture",
+   "status": "reviewed",
+   "cpv": "39"
+  },
   "hindsight": {
    "what": "What actually happened (from the case file, known only after the prediction date)",
    "status": "hit",

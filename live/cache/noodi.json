@@ -11,7 +11,10 @@
    "cases/evidence/ev_noo_srv_2024.json",
    "cases/evidence/ev_noo_tau_2024.json"
   ],
-  "route_file": "cases/evidence/route_tampere_uni.json"
+  "route_file": "cases/evidence/route_tampere_uni.json",
+  "industry": "furniture",
+  "case_file": "cases/noodi_research_hub.json",
+  "prediction": "pre_noo_furniture_st02"
  },
  "events": [
   {
@@ -255,7 +258,83 @@
     }
    ],
    "action": "A framework covers this: the order goes to framework holders. Partner with one now, and predict the framework's re-tender.",
-   "as_of": "2026-08-31"
+   "as_of": "2026-08-31",
+   "coverage": {
+    "covered": "yes",
+    "summary": "Covered by Tampereen korkeakoulusäätiö sr's framework \"Toimistokalusteiden puitejärjestely\", expires 2026-11-27; holders Martela Oyj, Modeo Oy, Vepsäläinen Oy, Input interior Oy and 2 more.",
+    "systems": [
+     {
+      "scope": "own",
+      "owner": "Tampereen korkeakoulusäätiö sr",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteiden puitejärjestely",
+      "expires": "2026-11-27",
+      "holders": [
+       "Martela Oyj",
+       "Modeo Oy",
+       "Vepsäläinen Oy",
+       "Input interior Oy",
+       "Isku Interior Oy",
+       "Smartblock Oy"
+      ],
+      "used": [
+       "own",
+       "named",
+       "past_calloff"
+      ]
+     },
+     {
+      "scope": "central",
+      "owner": "Sarastia Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "expires": "2025-10-03",
+      "holders": [
+       "Isku Interior Oy (FI18314972)",
+       "Modeo Oy (20282674)",
+       "Vepsäläinen Oy",
+       "Kinnarps Oy",
+       "Martela Oyj (FI01148912)",
+       "Tevella Oy",
+       "Lekolar-Printel Oy",
+       "Kuopion Woodi Oy"
+      ],
+      "used": []
+     },
+     {
+      "scope": "central",
+      "owner": "Hansel Oy",
+      "kind": "DPS",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "expires": "2025-12-31",
+      "holders": [],
+      "used": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteiden hankinta",
+      "expires": "2026-01-21",
+      "holders": [
+       "Kinnarps Oy",
+       "Lekolar-Printel Oy",
+       "Tevella Oy",
+       "Isku Interior Oy (FI18314972)",
+       "Martela Oyj (FI01148912)",
+       "Input interior Oy"
+      ],
+      "used": []
+     }
+    ]
+   },
+   "retender": {
+    "summary": "Its own framework ends 2026-11-27: the re-tender call is expected 2025-08-22 to 2027-01-12.",
+    "framework": "Toimistokalusteiden puitejärjestely",
+    "end": "2026-11-27",
+    "window_start": "2025-08-22",
+    "window_end": "2027-01-12"
+   }
   },
   "supplier_action": "Not yet: put Tampereen korkeakoulusäätiö sr on the watch list. The tender is expected 2025-03-31 to 2025-12-31. A framework covers this: the order goes to framework holders. Partner with one now, and predict the framework's re-tender.",
   "quotes": [
@@ -297,6 +376,14 @@
    "Buying-route lookup is as of 2026-08-31, later than the prediction date 2024-05-07."
   ],
   "profile": "sup_demo_furniture_fi",
+  "industry": {
+   "id": "furniture",
+   "name": "Furniture and interiors for public buildings",
+   "title": "Furniture",
+   "label": "furniture",
+   "status": "reviewed",
+   "cpv": "39"
+  },
   "hindsight": {
    "what": "What actually happened (from the case file, known only after the prediction date)",
    "status": "hit",

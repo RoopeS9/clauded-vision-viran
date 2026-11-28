@@ -9,7 +9,8 @@
   "evidence_files": [
    "cases/evidence/ev_live_pirha_psykiatria.json"
   ],
-  "route_file": "cases/live/routes/route_v2_pirha_psykiatria.json"
+  "route_file": "cases/live/routes/route_v2_pirha_psykiatria.json",
+  "industry": "furniture"
  },
  "events": [
   {
@@ -244,7 +245,81 @@
     }
    ],
    "action": "Own furniture calls before, latest 2024-02-01. The buyer runs its own furniture competitions: talk to it before the spec is written, then bid in the open call.",
-   "as_of": "2026-11-28"
+   "as_of": "2026-11-28",
+   "coverage": {
+    "covered": "yes",
+    "summary": "Covered by Tuomi Logistiikka Oy's framework \"Lastenkalusteet\", expires 2026-12-31; holders Kuopion Woodi Oy, ABA Skol Oy, Tevella Oy, Lekolar-Printel Oy.",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Lastenkalusteet",
+      "expires": "2026-12-31",
+      "holders": [
+       "Kuopion Woodi Oy",
+       "ABA Skol Oy",
+       "Tevella Oy",
+       "Lekolar-Printel Oy"
+      ],
+      "used": [
+       "named"
+      ]
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "hoivakalusteet",
+      "expires": "2026-12-31",
+      "holders": [
+       "Oiva ratkaisut Oy",
+       "Kuopion Woodi Oy",
+       "Junet Oy",
+       "kalustemyynti pekka ali-tolppa ky"
+      ],
+      "used": [
+       "named"
+      ]
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Toimistokalusteet",
+      "expires": "2027-09-04",
+      "holders": [
+       "Martela Oyj",
+       "Input interior Oy",
+       "Isku Spaces Oy",
+       "Kinnarps Oy",
+       "Modeo Oy",
+       "OffiStore Oy (FI10459093)"
+      ],
+      "used": [
+       "named"
+      ]
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteiden hankinta",
+      "expires": "2026-11-30",
+      "holders": [
+       "Tevella Oy",
+       "Kuopion Woodi Oy",
+       "Lekolar-Printel Oy",
+       "Isku Interior Oy",
+       "DUO Interior Oy",
+       "Modeo Oy",
+       "Martela Oyj",
+       "Framery oy"
+      ],
+      "used": []
+     }
+    ]
+   }
   },
   "supplier_action": "Act now: contact Pirkanmaan hyvinvointialue about furniture for this building. The tender is expected 2026-10-31 to 2027-07-31. Own furniture calls before, latest 2024-02-01. The buyer runs its own furniture competitions: talk to it before the spec is written, then bid in the open call.",
   "quotes": [
@@ -274,6 +349,14 @@
   "caveats": [
    "ST02 is a hypothesis in the registry (the Finnish window was fitted on 17 + 2 cases and passed a small held-out round, 3/4; not yet calibrated)."
   ],
-  "profile": "sup_demo_furniture_fi"
+  "profile": "sup_demo_furniture_fi",
+  "industry": {
+   "id": "furniture",
+   "name": "Furniture and interiors for public buildings",
+   "title": "Furniture",
+   "label": "furniture",
+   "status": "reviewed",
+   "cpv": "39"
+  }
  }
 }

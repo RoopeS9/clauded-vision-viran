@@ -10,7 +10,8 @@
    "cases/evidence/ev_jar_award_news.json",
    "cases/evidence/ev_jar_project_page.json"
   ],
-  "route_file": "cases/live/routes/route_v2_jarvenpaa_mankala.json"
+  "route_file": "cases/live/routes/route_v2_jarvenpaa_mankala.json",
+  "industry": "furniture"
  },
  "events": [
   {
@@ -254,7 +255,72 @@
     }
    ],
    "action": "No furniture notices by these buyers before this date. No furniture purchases by this buyer on Hilma. Most likely an open call (2 in 3 of published fit-outs); join the relevant DPS as insurance and ask the buyer. Central frameworks/DPSs the buyer could use: Toimistokalusteet; Hoivakalusteet; Lastenkalusteet.",
-   "as_of": "2026-11-28"
+   "as_of": "2026-11-28",
+   "coverage": {
+    "covered": "yes",
+    "summary": "Covered by Numera Palvelut Oy's framework \"Irtokalusteet\", expires 2030-12-27; holders not published.",
+    "systems": [
+     {
+      "scope": "central",
+      "owner": "Numera Palvelut Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteet",
+      "expires": "2030-12-27",
+      "holders": [],
+      "used": [
+       "named"
+      ]
+     },
+     {
+      "scope": "central",
+      "owner": "Monetra Oulu Oy",
+      "kind": "FRAMEWORK",
+      "title": "Irtokalusteiden hankinta",
+      "expires": "2026-11-30",
+      "holders": [
+       "Tevella Oy",
+       "Kuopion Woodi Oy",
+       "Lekolar-Printel Oy",
+       "Isku Interior Oy",
+       "DUO Interior Oy",
+       "Modeo Oy",
+       "Martela Oyj",
+       "Framery oy"
+      ],
+      "used": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Oppimistilojen kalusteet",
+      "expires": "2026-11-30",
+      "holders": [
+       "Isku Interior Oy",
+       "Martela Oyj",
+       "Lekolar-Printel Oy",
+       "Tevella Oy",
+       "Arvo Piiroinen Oy",
+       "Input interior Oy"
+      ],
+      "used": []
+     },
+     {
+      "scope": "central",
+      "owner": "Tuomi Logistiikka Oy",
+      "kind": "FRAMEWORK",
+      "title": "Lastenkalusteet",
+      "expires": "2026-12-31",
+      "holders": [
+       "Kuopion Woodi Oy",
+       "ABA Skol Oy",
+       "Tevella Oy",
+       "Lekolar-Printel Oy"
+      ],
+      "used": []
+     }
+    ]
+   }
   },
   "supplier_action": "Act now: contact Järvenpään kaupunki about furniture for this building. The tender is expected 2026-08-31 to 2027-05-31. No furniture notices by these buyers before this date. No furniture purchases by this buyer on Hilma. Most likely an open call (2 in 3 of published fit-outs); join the relevant DPS as insurance and ask the buyer. Central frameworks/DPSs the buyer could use: Toimistokalusteet; Hoivakalusteet; Lastenkalusteet.",
   "quotes": [
@@ -293,6 +359,14 @@
   "caveats": [
    "ST02 is a hypothesis in the registry (the Finnish window was fitted on 17 + 2 cases and passed a small held-out round, 3/4; not yet calibrated)."
   ],
-  "profile": "sup_demo_furniture_fi"
+  "profile": "sup_demo_furniture_fi",
+  "industry": {
+   "id": "furniture",
+   "name": "Furniture and interiors for public buildings",
+   "title": "Furniture",
+   "label": "furniture",
+   "status": "reviewed",
+   "cpv": "39"
+  }
  }
 }

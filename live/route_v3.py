@@ -11,17 +11,33 @@ from __future__ import annotations
 
 import datetime as dt
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
-KIND = {"DPS": "dynamic purchasing system", "framework": "framework"}
+KIND = {"DPS": "dynamic purchasing system", "FRAMEWORK": "framework"}
+
+
+def _kind(k) -> str:
+    return KIND.get(str(k or "").upper(), str(k or "system").lower())
+
+
+def clean_holders(hs: list) -> list[str]:
+    """Hilma lists holders per lot as 'A Oy (1234567-8)//B Oy (…)'; return unique names without business IDs, in order."""
+    out, seen = [], set()
+    for h in hs or []:
+        for part in re.split(r"//|;", str(h)):
+            n = re.sub(r"\s*\(\d{7}-\d\)\s*", " ", part).strip()
+            if n and n.lower() not in seen:
+                seen.add(n.lower()); out.append(n)
+    return out
 
 
 def _names(hs: list, k: int = 4) -> str:
-    hs = [h for h in hs if h]
+    hs = clean_holders(hs)
     return ", ".join(hs[:k]) + (f" and {len(hs) - k} more" if len(hs) > k else "")
 
 
@@ -31,18 +47,18 @@ def summarize(cov: dict) -> dict:
     top = (used or systems)[:1]
     if cov.get("covered") == "yes":
         s = top[0]
-        summary = (f"Covered by {s['owner']}'s {KIND.get(s['kind'], s['kind'])} \"{s['title'][:80]}\", expires {s['end']}"
+        summary = (f"Covered by {s['owner']}'s {_kind(s['kind'])} \"{s['title'][:80]}\", expires {s['end']}"
                    + (f"; holders {_names(s.get('holders') or [])}." if s.get("holders") else "; holders not published."))
     elif cov.get("covered") == "possible":
         s = top[0]
-        summary = (f"Possible: {s['owner']}'s {KIND.get(s['kind'], s['kind'])} \"{s['title'][:80]}\" (expires {s['end']}) could be used, "
+        summary = (f"Possible: {s['owner']}'s {_kind(s['kind'])} \"{s['title'][:80]}\" (expires {s['end']}) could be used, "
                    f"but there is no sign this buyer has used it.")
     else:
         summary = "No active framework or DPS for this product: expect the buyer's own call."
     keep = []
     for s in (used + [x for x in systems if x not in used])[:4]:
         keep.append({"scope": s.get("scope"), "owner": s.get("owner"), "kind": s.get("kind"), "title": (s.get("title") or "")[:100],
-                     "expires": s.get("end"), "holders": (s.get("holders") or [])[:8],
+                     "expires": s.get("end"), "holders": clean_holders(s.get("holders"))[:8],
                      "used": [e if isinstance(e, str) else e.get("type") for e in (s.get("evidence_of_use") or [])][:3]})
     return {"covered": cov.get("covered"), "summary": summary, "systems": keep}
 
@@ -60,7 +76,7 @@ def retender_for(cov: dict, buyer_id: str) -> dict | None:
                            "end_is_assumed": False, "split": "live"})
     if not w or not w.get("window_start"):
         return None
-    return {"summary": f"Its own {KIND.get(s['kind'], s['kind'])} ends {s['end']}: the re-tender call is expected "
+    return {"summary": f"Its own {_kind(s['kind'])} ends {s['end']}: the re-tender call is expected "
                        f"{w['window_start']} to {w['window_end']}.",
             "framework": (s.get("title") or "")[:100], "end": s["end"], "window_start": w["window_start"], "window_end": w["window_end"]}
 
