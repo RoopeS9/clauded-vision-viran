@@ -1,0 +1,269 @@
+{
+ "meta": {
+  "id": "pirha",
+  "title": "Tays child psychiatry building, Tampere (as of 28 Nov 2026)",
+  "project": "Lasten- ja nuorisopsykiatrian rakennus, Tays",
+  "buyer": "Pirkanmaan hyvinvointialue",
+  "made_as_of": "2026-11-28",
+  "built_at": "2026-11-28",
+  "evidence_files": [
+   "cases/evidence/ev_live_pirha_psykiatria.json"
+  ],
+  "route_file": "cases/evidence/route_live_pirha_psykiatria.json"
+ },
+ "events": [
+  {
+   "step": "find",
+   "status": "running",
+   "title": "Finding public sources",
+   "detail": "Searching for public pages about Lasten- ja nuorisopsykiatrian rakennus, Tays",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "find",
+   "status": "done",
+   "title": "Found 1 candidate source",
+   "detail": "Replay: these are the sources saved with the case (cached from the original search). Tays Child and Adolescent Psychiatry Building Tops Out, Set to Open in Early 2028",
+   "data": {
+    "buyer": "Pirkanmaan hyvinvointialue"
+   },
+   "sources": [
+    {
+     "url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
+     "title": "Tays Child and Adolescent Psychiatry Building Tops Out, Set to Open in Early 2028",
+     "published_at": "2026-09-11"
+    }
+   ]
+  },
+  {
+   "step": "read",
+   "status": "running",
+   "title": "Reading and saving snapshots",
+   "detail": "1 pages: fetch, save text, extract quotes and dates",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "read",
+   "status": "running",
+   "title": "Read: Tays Child and Adolescent Psychiatry Building Tops Out, Set to Open in Early 2028",
+   "detail": "Tampere Today, citing Tamperelainen: the Tays child and adolescent psychiatry building has topped out; services are scheduled to begin in early 2028.",
+   "data": {
+    "facts": 5,
+    "milestones": 3
+   },
+   "sources": [
+    {
+     "url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
+     "title": "Tays Child and Adolescent Psychiatry Building Tops Out, Set to Open in Early 2028",
+     "published_at": "2026-09-11",
+     "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "read",
+   "status": "done",
+   "title": "Read 1 source",
+   "detail": "",
+   "data": {
+    "sources": 1
+   },
+   "sources": [
+    {
+     "url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
+     "title": "Tays Child and Adolescent Psychiatry Building Tops Out, Set to Open in Early 2028",
+     "published_at": "2026-09-11",
+     "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "check",
+   "status": "running",
+   "title": "Checking every quote word for word against its saved snapshot",
+   "detail": "",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "check",
+   "status": "done",
+   "title": "9 of 9 quotes found verbatim in their snapshot",
+   "detail": "",
+   "data": {
+    "verified": 9,
+    "total": 9
+   },
+   "sources": []
+  },
+  {
+   "step": "predict",
+   "status": "running",
+   "title": "Predicting the tender window from the signal registry",
+   "detail": "",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "predict",
+   "status": "done",
+   "title": "Tender window 2027-06-30 to 2028-03-31",
+   "detail": "ST02: expected opening 2028-03-31 minus 0..9 months. Source says: \"services are scheduled to begin in early 2028\"",
+   "data": {
+    "signal": "ST02",
+    "earliest": "2027-06-30",
+    "latest": "2028-03-31"
+   },
+   "sources": [
+    {
+     "url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
+     "title": "Tays Child and Adolescent Psychiatry Building Tops Out, Set to Open in Early 2028",
+     "published_at": "2026-09-11",
+     "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "decide",
+   "status": "running",
+   "title": "Checking the buying route on Hilma and the supplier rules",
+   "detail": "",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "decide",
+   "status": "done",
+   "title": "Light: YELLOW; route: OPEN",
+   "detail": "Window opens in 7.0 months: too early to act. Turns green on 2026-12-30 (when it is 6 months away).",
+   "data": {
+    "light": "yellow",
+    "route": "OPEN"
+   },
+   "sources": []
+  }
+ ],
+ "result": {
+  "project": "Lasten- ja nuorisopsykiatrian rakennus, Tays",
+  "buyer": "Pirkanmaan hyvinvointialue",
+  "made_as_of": "2026-11-28",
+  "signals": [
+   {
+    "id": "ST02",
+    "name": "Completion date announced",
+    "status": "hypothesis",
+    "knowable_at": "2026-09-11",
+    "evidence_url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
+    "rule_trace": [
+     "ST02: expected opening 2028-03-31 minus 0..9 months",
+     "Anchor: services are scheduled to begin in early 2028"
+    ]
+   }
+  ],
+  "window": {
+   "earliest": "2027-06-30",
+   "latest": "2028-03-31",
+   "basis": "ST02: expected opening 2028-03-31 minus 0..9 months"
+  },
+  "light": "yellow",
+  "light_reason": "Window opens in 7.0 months: too early to act. Turns green on 2026-12-30 (when it is 6 months away).",
+  "buying_route": {
+   "route": "OPEN",
+   "evidence": [
+    {
+     "group": "past open call",
+     "date": "2024-02-01",
+     "kind": "call",
+     "buyer": "Pirkanmaan hyvinvointialue",
+     "title": "Terassikalusteet Taysin T-sairaalaan HANT/7884/24",
+     "notice": "2024-141733",
+     "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=487402&tpk=66ddb0a5-8c67-4dc3-99c0-a08c41297197",
+     "period": null
+    },
+    {
+     "group": "central route the buyer could use",
+     "date": "2026-05-13",
+     "kind": "framework",
+     "buyer": "Tuomi Logistiikka Oy",
+     "title": "Toimistokalusteet",
+     "notice": "2026-048920",
+     "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=590003&tpk=1eba3a15-69b7-47ea-b8b9-5c9e9a07818d",
+     "period": "2026-05-13..2030-05-13"
+    },
+    {
+     "group": "central route the buyer could use",
+     "date": "2025-10-22",
+     "kind": "framework",
+     "buyer": "Tuomi Logistiikka Oy",
+     "title": "Hoivakalusteet",
+     "notice": "2025-032476",
+     "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=561496&tpk=4b5d5629-d4ed-4298-8754-80980a9c2573",
+     "period": "2025-10-22..2029-10-22"
+    },
+    {
+     "group": "central route the buyer could use",
+     "date": "2024-10-29",
+     "kind": "framework",
+     "buyer": "Tuomi Logistiikka Oy",
+     "title": "Lastenkalusteet",
+     "notice": "2024-015981",
+     "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+     "period": "2024-10-29..2028-10-28"
+    },
+    {
+     "group": "central route the buyer could use",
+     "date": "2024-10-08",
+     "kind": "DPS",
+     "buyer": "Hansel Oy",
+     "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+     "notice": "2024-014972",
+     "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+     "period": "2021-01-01..2027-12-31"
+    },
+    {
+     "group": "central route the buyer could use",
+     "date": "2024-10-06",
+     "kind": "DPS",
+     "buyer": "Hansel Oy",
+     "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+     "notice": "2024-014945",
+     "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+     "period": "2021-01-01..2027-12-31"
+    }
+   ],
+   "action": "The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+   "as_of": "2026-11-28"
+  },
+  "supplier_action": "Not yet: put Pirkanmaan hyvinvointialue on the watch list. The tender is expected 2027-06-30 to 2028-03-31. The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+  "quotes": [
+   {
+    "text": "Construction on the new child and adolescent psychiatry building at Tampere University Hospital (Tays) has reached ridge height, and services are scheduled to begin in early 2028, Tamperelainen reports.",
+    "text_en": "Tampere Today, citing Tamperelainen: the Tays child and adolescent psychiatry building has topped out; services are scheduled to begin in early 2028.",
+    "url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
+    "title": "Tays Child and Adolescent Psychiatry Building Tops Out, Set to Open in Early 2028",
+    "published_at": "2026-09-11",
+    "label": "excerpt",
+    "verified": true
+   },
+   {
+    "text": "services are scheduled to begin in early 2028",
+    "text_en": null,
+    "url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
+    "title": "Tays Child and Adolescent Psychiatry Building Tops Out, Set to Open in Early 2028",
+    "published_at": "2026-09-11",
+    "label": "fact:expected_completion",
+    "verified": true
+   }
+  ],
+  "quote_check": {
+   "verified": 9,
+   "total": 9
+  },
+  "caveats": [
+   "ST02 is a hypothesis in the registry (window set on worked examples, not yet calibrated)."
+  ],
+  "profile": "sup_demo_furniture_fi"
+ }
+}
