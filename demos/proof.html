@@ -57,7 +57,7 @@ nav.toc a:hover { border-bottom-color: var(--draft); color: var(--draft); }
 .sec-head { display: grid; gap: 14px; border-top: 1px solid var(--ink); padding-top: 20px; }
 .jq { font-size: 17px; color: var(--mute); max-width: 68ch; }
 .jq b { color: var(--ink); font-weight: 600; }
-.sub { display: grid; gap: 14px; }
+.sub { display: grid; gap: 14px; } .sub, .sub > * { min-width: 0; }
 .sub > h3 { border-top: 1px solid var(--line); padding-top: 16px; }
 .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
 .two > * { min-width: 0; }
@@ -208,6 +208,15 @@ ol.loop li:last-child::after { display: none; }
 }
 .ho-scale { display: none; }
 @media (max-width: 900px) { .ho-scale { display: block; } }
+
+/* light score */
+.sw.lg { border: 1px solid var(--go); background: repeating-linear-gradient(135deg, var(--go) 0 1px, transparent 1px 5px); }
+.ho-bar .gl { top: 3px; height: 22px; border: 1px solid var(--go); background: repeating-linear-gradient(135deg, var(--go) 0 1px, transparent 1px 6px); }
+.ho-bar .gl > b { position: absolute; left: 0; bottom: 100%; font-size: 13px; line-height: 1.1; font-weight: 700; color: var(--go); white-space: nowrap; transform: translateY(2px); }
+.ho-bar .m.call { background: var(--ink); border-radius: 50%; box-shadow: 0 0 0 2px var(--paper); }
+.t-light { min-width: 520px; } .t-light td:first-child { min-width: 170px; } .t-light td, .t-light th { vertical-align: top; }
+.ho-row.lt { grid-template-columns: minmax(150px, 230px) minmax(0, 1fr) minmax(150px, 210px); }
+@media (max-width: 900px) { .ho-row.lt { grid-template-columns: minmax(0, 1fr); } }
 
 /* case drawings */
 .case { display: grid; gap: 24px; border: 1px solid var(--line); padding: 32px; min-width: 0; }
@@ -444,6 +453,40 @@ ul.angles b { font-stretch: 112%; font-weight: 700; margin-right: 6px; }
         </ul>
         <p class="src">Source: cases/heldout/RESULTS.md, r2/PROTOCOL.md, r2/score.md and r2/score.json. The round-2 window is what the live page uses for Finnish buyers.</p>
       </div>
+    </div>
+
+    <div class="frame ink stack-lg" id="light">
+      <div class="stack">
+        <div class="head-row"><h3>Light score: was the light green in time?</h3><span class="verdict v-wait">exploratory, not pre-registered</span></div>
+        <p class="note col">The window score above stays the headline. This is a second, supplier-centred question: when the call came, had the traffic light already been green for at least a month? We defined it <b>after</b> the outcomes were seen, from the diagnosis of the round-1 early calls, so it is not a pre-registered test. We propose it, definition frozen, for round 3. The light follows the demo supplier profile: green when the window opens within 6 months, until it closes, and never before the statement.</p>
+      </div>
+      <div class="figs">
+        <div><div class="n">6 / 8</div><div class="l">dated calls with the light green at least 30 days before (95% interval 41 to 93%)</div></div>
+        <div><div class="n">200 d</div><div class="l">median wait on a green light before the call (naive green-from-statement: 364 d)</div></div>
+        <div><div class="n">15 / 29</div><div class="l">false greens: window closed, no named call or award. 5 had a DPS or framework a supplier could have joined</div></div>
+      </div>
+      <div class="stack">
+        <p class="note col">Each row is one dated call, on a common axis of months from the call (the vertical line at 0). The green band is the time the light was green before the call; its label is the lead in days. The ring is the statement.</p>
+        <div class="ho" id="light-rows"></div>
+        <div class="legend"><span><i class="sw lg"></i>light green, before the call</span><span><i class="sw say"></i>statement published</span><span><i class="sw call"></i>call</span><span><i class="sw x"></i>not in time</span></div>
+      </div>
+      <div class="two">
+        <div class="fact"><h4>Against a naive light: green from the statement</h4>
+          <div class="tbl-wrap"><table class="t-light"><thead><tr><th></th><th>Timed light</th><th>Naive</th></tr></thead><tbody>
+            <tr><td>In time, dated calls</td><td class="num">6 / 8</td><td class="num">7 / 8</td></tr>
+            <tr><td>Days green before the call, median (spread)</td><td class="num">200 (166 to 292; 147 to 446)</td><td class="num">364 (242 to 444; 170 to 596)</td></tr>
+            <tr><td>Green months on the 15 false greens</td><td class="num">217</td><td class="num">246 (off at window close) or 456 (never off)</td></tr>
+          </tbody></table></div>
+          <p class="note">The naive light is never later, so it is in time at least as often (it also catches Uusikaupunki, which the rule marks red). The timing halves the wait on a green light but saves only about 12% of false-green months; most of that cost comes from the 17-month window plus 6-month runway itself, about 14 green months per false green.</p></div>
+        <div class="fact"><h4>What does not fit</h4>
+          <ul class="tight">
+            <li><b>Saari:</b> the call came 274 days before our statement. The light was never on. A late signal, not an early call.</li>
+            <li><b>Uusikaupunki:</b> the statement came after the window had closed. Never green.</li>
+            <li><b>Three award-only cases</b> (Vaaranlampi, Limingan koulukoti, Vanha Vaasa) are not scored: the call was earlier than the award, on an unknown date. The diagnosis' "9 of 11 visible calls" counts them with the award date as the call; strictly it is 6 of 8. Vaaranlampi's "at least 136 days green" is an upper bound.</li>
+            <li><b>False greens:</b> 10 had no DPS or framework evidence in the case file, 5 did (Tuira, Lamminpää, Astra, Gesterby, Piispanmäki). Two windows (Ylöjärvi Valo, Tampere city hall) are still open and not counted.</li>
+          </ul></div>
+      </div>
+      <p class="src">Source: cases/heldout/light_score.py, light_score.md and light_score.json, run on score.json and r2/score.json (evaluated 28 Nov 2026). Rule: verify.triage_light with schema/supplier_profile.fi_furniture.yaml. The diagnosis pages: <a href="https://claude.ai/artifact/RLcJa2kWu4NYJgJxYrmVbb" target="_blank" rel="noopener">early calls</a> and <a href="https://claude.ai/artifact/NCTzj5pRDmZYXzqZ4REVRH" target="_blank" rel="noopener">two misses</a>. The DPS label is hand-made from each case file's buying-route notes.</p>
     </div>
   </section>
 
@@ -921,6 +964,25 @@ renderRound(HELDOUT_ST02_R2, 'r2out', 'r2pill', 'Collecting cases, scoring tonig
     h += `<div class="ho-row off2" style="grid-template-columns:150px minmax(0,1fr)"><div class="ho-name"><b>${g[0]}</b><span class="fig">window ${g[1][0]} to ${g[1][1] > 0 ? '+' + g[1][1] : g[1][1]} months</span></div>${b}</div></div>`;
   });
   $('offsets').innerHTML = h + `</div><div class="legend"><span><i class="sw band"></i>window of that round</span><span><i class="sw in"></i>call inside it</span><span><i class="sw x"></i>call outside it</span></div>`;
+})();
+
+/* ---- light score: green lead before each dated call (cases/heldout/light_score.json) ---- */
+(function () {
+  const L = [{"name": "OYS F", "round": 1, "made": "2023-12-07", "green": "2023-12-30", "call": "2024-05-25", "lead": 147, "status": "in_time", "wclose": "2025-11-30"}, {"name": "Inkeroinen", "round": 1, "made": "2023-06-21", "green": "2023-12-30", "call": "2024-06-04", "lead": 157, "status": "in_time", "wclose": "2025-11-30"}, {"name": "Saari library", "round": 1, "made": "2025-03-20", "green": "2025-03-20", "call": "2024-06-19", "lead": -274, "status": "late_signal", "wclose": "2026-02-28"}, {"name": "Lieto", "round": 1, "made": "2024-03-28", "green": "2024-09-30", "call": "2025-04-11", "lead": 193, "status": "in_time", "wclose": "2026-08-31"}, {"name": "Lappeenranta library", "round": 2, "made": "2024-04-08", "green": "2024-04-08", "call": "2024-11-01", "lead": 207, "status": "in_time", "wclose": "2025-03-30"}, {"name": "Tuusula", "round": 2, "made": "2023-08-08", "green": "2023-12-30", "call": "2024-11-15", "lead": 321, "status": "in_time", "wclose": "2025-03-30"}, {"name": "Uusikaupunki library", "round": 2, "made": "2025-01-13", "green": null, "call": "2025-02-13", "lead": null, "status": "never_green", "wclose": "2024-08-30"}, {"name": "Ähtäri", "round": 2, "made": "2023-08-02", "green": "2023-12-30", "call": "2025-03-20", "lead": 446, "status": "in_time", "wclose": "2025-03-30"}];
+  const lo = -20, hi = 10, xx = m => ((m - lo) / (hi - lo) * 100).toFixed(2) + '%';
+  const rel = (s, call) => (D(s) - D(call)) / MO;
+  let h = axisHead(lo, hi, 5, 'grid-template-columns:minmax(150px,230px) minmax(0,1fr) minmax(150px,210px)').replace('<div>Result</div>', '<div>Light</div>');
+  L.forEach(c => {
+    const ok = c.status === 'in_time', made = rel(c.made, c.call);
+    let b = `<div class="ho-bar" role="img" aria-label="${esc(c.name)}: statement ${made.toFixed(1)} months from the call${c.green ? ', light green from ' + rel(c.green, c.call).toFixed(1) : ', never green'}"><div class="base"></div>`;
+    if (c.green && c.lead > 0) b += `<div class="gl" style="left:${xx(rel(c.green, c.call))};width:calc(${xx(0)} - ${xx(rel(c.green, c.call))})"><b>${c.lead} d</b></div>`;
+    b += `<div class="zero" style="left:${xx(0)}"></div><div class="m say" style="left:${xx(made)}"></div><div class="m call" style="left:${xx(0)}"></div>`;
+    if (!ok) b += `<div class="m miss" style="left:${xx(made)}"></div>`;
+    b += '</div>';
+    const res = ok ? ['v-go', `Green ${c.lead} days before`] : (c.status === 'late_signal' ? ['v-stop', 'Call before the statement'] : ['v-stop', 'Never green: window had closed']);
+    h += `<div class="ho-row lt"><div class="ho-name"><b>${esc(c.name)}</b><span class="fig">Round ${c.round}. Statement ${fmt(c.made)}${c.green ? ', green from ' + fmt(c.green) : ''}, call ${fmt(c.call)}</span></div>${b}<div class="ho-res"><span class="verdict ${res[0]}">${res[1]}</span></div></div>`;
+  });
+  $('light-rows').innerHTML = h;
 })();
 
 /* ---- the three runs, one square per building ---- */

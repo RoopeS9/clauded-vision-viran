@@ -1,0 +1,714 @@
+{
+ "summary": {
+  "evaluated_as_of": "2026-11-28",
+  "status": "exploratory: defined after outcomes were seen; not pre-registered",
+  "light_rule": {
+   "profile": "sup_demo_furniture_fi",
+   "runway_months_max": 6,
+   "min_green_lead_days": 30,
+   "windows": {
+    "round1": "-14..+3 months",
+    "round2": "-17..-8 months"
+   }
+  },
+  "n_cases": 29,
+  "in_time_dated": {
+   "k": 6,
+   "n": 8,
+   "ci95": [
+    0.409,
+    0.929
+   ],
+   "ids": [
+    "t1_kouvola_inkeroinen",
+    "t1_lieto_keskuskoulu",
+    "t2_oys_f",
+    "t3_tuusula_riihikallio",
+    "t4_ahtari_kampus",
+    "t4_lappeenranta_paakirjasto"
+   ]
+  },
+  "in_time_catchable": {
+   "k": 6,
+   "n": 7,
+   "ci95": [
+    0.487,
+    0.974
+   ],
+   "note": "dated calls published after the statement (excludes the call that came before it)"
+  },
+  "dated_by_status": {
+   "in_time": [
+    "t1_kouvola_inkeroinen",
+    "t1_lieto_keskuskoulu",
+    "t2_oys_f",
+    "t3_tuusula_riihikallio",
+    "t4_ahtari_kampus",
+    "t4_lappeenranta_paakirjasto"
+   ],
+   "green_under_1_month": [],
+   "too_early_yellow": [],
+   "late_signal": [
+    "t2_oulu_saari"
+   ],
+   "never_green": [
+    "t4_uusikaupunki_kirjasto"
+   ]
+  },
+  "award_only": [
+   "t1_rovaniemi_vaaranlampi",
+   "t2_liminga_koulukoti",
+   "t4_vanha_vaasan_sairaala"
+  ],
+  "visible_total": 11,
+  "false_green": {
+   "n": 15,
+   "with_dps_evidence": [
+    "t1_oulu_tuira",
+    "t1_tampere_lamminpaa",
+    "t2_astra_abo",
+    "t3_kirkkonummi_gesterby",
+    "t3_kokkola_piispanmaki"
+   ],
+   "without": [
+    "t1_hamina_neuvotonkoulu",
+    "t1_janakkala_tervakoski",
+    "t1_lempaala_saaksjarvi",
+    "t1_pori_itaporin_paivakoti",
+    "t2_loviisa_pelastusasema",
+    "t2_turku_paihde",
+    "t3_siilinjarvi_ahmo",
+    "t3_ylojarvi_kuru",
+    "t4_karhula_paloasema",
+    "t4_toholampi_paloasema"
+   ],
+   "green_months_timed_total": 216.7,
+   "green_months_dps_only": 81.2
+  },
+  "pending_green_window_open": [
+   "t1_ylojarvi_valo",
+   "t2_tampere_virastotalo"
+  ],
+  "never_green_no_call": [
+   "t3_nurmijarvi_lepsama"
+  ],
+  "naive": {
+   "in_time_dated": {
+    "k": 7,
+    "n": 8
+   },
+   "median_green_wait_days_timed": 200.0,
+   "median_green_wait_days_naive": 364.0,
+   "wait_days_timed_q": [
+    166.0,
+    292.5
+   ],
+   "wait_days_naive_q": [
+    242.5,
+    443.5
+   ],
+   "wait_range_timed": [
+    147,
+    446
+   ],
+   "wait_range_naive": [
+    170,
+    596
+   ],
+   "false_green_months_timed": 216.7,
+   "false_green_months_naive_same_end": 246.2,
+   "false_green_months_naive_never_off": 456.4
+  }
+ },
+ "cases": [
+  {
+   "round": 1,
+   "id": "t1_hamina_neuvotonkoulu",
+   "project": "Neuvottoman koulu ja päiväkoti",
+   "made_as_of": "2024-08-15",
+   "window": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "green_from": "2024-08-15",
+   "green_to": "2025-11-30",
+   "window_category": "none",
+   "route_verdict": "OPEN",
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 472,
+   "green_days_naive_to_window_close": 472,
+   "green_days_naive_to_asof": 835,
+   "dps_evidence": null
+  },
+  {
+   "round": 1,
+   "id": "t1_janakkala_tervakoski",
+   "project": "Tervakosken koulu- ja monitoimikeskus, vaihe 1 (Valo)",
+   "made_as_of": "2023-05-05",
+   "window": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "green_from": "2023-12-30",
+   "green_to": "2025-11-30",
+   "window_category": "none",
+   "route_verdict": "UNCLEAR",
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 701,
+   "green_days_naive_to_window_close": 940,
+   "green_days_naive_to_asof": 1303,
+   "dps_evidence": null
+  },
+  {
+   "round": 1,
+   "id": "t1_kouvola_inkeroinen",
+   "project": "Inkeroisten monitoimitalo",
+   "made_as_of": "2023-06-21",
+   "window": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "green_from": "2023-12-30",
+   "green_to": "2025-11-30",
+   "window_category": "early",
+   "route_verdict": "OPEN",
+   "call_date": "2024-06-04",
+   "award_only_date": null,
+   "light_on_call_day": "green",
+   "green_lead_days": 157,
+   "naive_lead_days": 349,
+   "status": "in_time"
+  },
+  {
+   "round": 1,
+   "id": "t1_lempaala_saaksjarvi",
+   "project": "Sääksjärven koulukeskus, alakoulun laajennus",
+   "made_as_of": "2023-09-28",
+   "window": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "green_from": "2023-12-30",
+   "green_to": "2025-11-30",
+   "window_category": "none",
+   "route_verdict": "OPEN",
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 701,
+   "green_days_naive_to_window_close": 794,
+   "green_days_naive_to_asof": 1157,
+   "dps_evidence": null
+  },
+  {
+   "round": 1,
+   "id": "t1_lieto_keskuskoulu",
+   "project": "Liedon uusi Keskuskoulu (Taatilan yhtenäiskoulun yläkoulu)",
+   "made_as_of": "2024-03-28",
+   "window": [
+    "2025-03-31",
+    "2026-08-31"
+   ],
+   "green_from": "2024-09-30",
+   "green_to": "2026-08-31",
+   "window_category": "hit",
+   "route_verdict": "OPEN",
+   "call_date": "2025-04-11",
+   "award_only_date": null,
+   "light_on_call_day": "green",
+   "green_lead_days": 193,
+   "naive_lead_days": 379,
+   "status": "in_time"
+  },
+  {
+   "round": 1,
+   "id": "t1_oulu_tuira",
+   "project": "Tuiran monitoimitalo (Tuiran koulu)",
+   "made_as_of": "2024-11-15",
+   "window": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "green_from": "2024-11-15",
+   "green_to": "2025-11-30",
+   "window_category": "none",
+   "route_verdict": "FRAMEWORK",
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 380,
+   "green_days_naive_to_window_close": 380,
+   "green_days_naive_to_asof": 743,
+   "dps_evidence": "route verdict FRAMEWORK, 1 own framework/DPS of the city"
+  },
+  {
+   "round": 1,
+   "id": "t1_pori_itaporin_paivakoti",
+   "project": "Itä-Porin päiväkoti (Päiväkoti Koivistoinen)",
+   "made_as_of": "2025-04-16",
+   "window": [
+    "2024-09-30",
+    "2026-02-28"
+   ],
+   "green_from": "2025-04-16",
+   "green_to": "2026-02-28",
+   "window_category": "none",
+   "route_verdict": "OPEN",
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 318,
+   "green_days_naive_to_window_close": 318,
+   "green_days_naive_to_asof": 591,
+   "dps_evidence": null
+  },
+  {
+   "round": 1,
+   "id": "t1_rovaniemi_vaaranlampi",
+   "project": "Vaaranlammen monitoimitalo (incl. 8-group daycare)",
+   "made_as_of": "2023-09-21",
+   "window": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "green_from": "2023-12-30",
+   "green_to": "2025-11-30",
+   "window_category": "early",
+   "route_verdict": "OPEN",
+   "call_date": null,
+   "award_only_date": "2024-05-14",
+   "status": "award_only",
+   "light_on_award_day": "green",
+   "green_days_before_award": 136
+  },
+  {
+   "round": 1,
+   "id": "t1_tampere_lamminpaa",
+   "project": "Lamminpään koulu, new building (rakennus 2)",
+   "made_as_of": "2024-02-15",
+   "window": [
+    "2024-04-30",
+    "2025-09-30"
+   ],
+   "green_from": "2024-02-15",
+   "green_to": "2025-09-30",
+   "window_category": "none",
+   "route_verdict": "FRAMEWORK",
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 593,
+   "green_days_naive_to_window_close": 593,
+   "green_days_naive_to_asof": 1017,
+   "dps_evidence": "route verdict FRAMEWORK, 3 own frameworks/DPSs of the city"
+  },
+  {
+   "round": 1,
+   "id": "t1_ylojarvi_valo",
+   "project": "Koulutuskeskus Valo extension (Ylöjärvi lukio and Tredu)",
+   "made_as_of": "2025-02-03",
+   "window": [
+    "2025-06-30",
+    "2026-11-30"
+   ],
+   "green_from": "2025-02-03",
+   "green_to": "2026-11-30",
+   "window_category": "none_window_open",
+   "route_verdict": "UNCLEAR",
+   "call_date": null,
+   "award_only_date": null,
+   "status": "pending_green",
+   "green_days_timed": 663,
+   "green_days_naive_to_window_close": 663,
+   "green_days_naive_to_asof": 663
+  },
+  {
+   "round": 1,
+   "id": "t2_astra_abo",
+   "project": "Astra campus building, Åbo Akademi, Turku (10,200 m2)",
+   "made_as_of": "2023-10-31",
+   "window": [
+    "2024-09-30",
+    "2026-02-28"
+   ],
+   "green_from": "2024-03-30",
+   "green_to": "2026-02-28",
+   "window_category": "none",
+   "route_verdict": null,
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 700,
+   "green_days_naive_to_window_close": 851,
+   "green_days_naive_to_asof": 1124,
+   "dps_evidence": "buyer publishes many call-off awards under Hansel's Toimitilakalusteet DPS (none names Astra)"
+  },
+  {
+   "round": 1,
+   "id": "t2_liminga_koulukoti",
+   "project": "Limingan koulukoti new main building (child-welfare residential home, about 3,000 m2, 24 children)",
+   "made_as_of": "2025-05-21",
+   "window": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "green_from": "2025-05-21",
+   "green_to": "2025-11-30",
+   "window_category": "unknown_call_date",
+   "route_verdict": null,
+   "call_date": null,
+   "award_only_date": "2026-05-22",
+   "status": "award_only",
+   "light_on_award_day": "red",
+   "green_days_before_award": 366
+  },
+  {
+   "round": 1,
+   "id": "t2_loviisa_pelastusasema",
+   "project": "Loviisa rescue station (shared with police)",
+   "made_as_of": "2023-12-18",
+   "window": [
+    "2024-09-30",
+    "2026-02-28"
+   ],
+   "green_from": "2024-03-30",
+   "green_to": "2026-02-28",
+   "window_category": "none",
+   "route_verdict": null,
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 700,
+   "green_days_naive_to_window_close": 803,
+   "green_days_naive_to_asof": 1076,
+   "dps_evidence": null
+  },
+  {
+   "round": 1,
+   "id": "t2_oulu_saari",
+   "project": "Oulu central library Saari (renovation of former main library, 7,330 m2)",
+   "made_as_of": "2025-03-20",
+   "window": [
+    "2024-09-30",
+    "2026-02-28"
+   ],
+   "green_from": "2025-03-20",
+   "green_to": "2026-02-28",
+   "window_category": "early",
+   "route_verdict": null,
+   "call_date": "2024-06-19",
+   "award_only_date": null,
+   "light_on_call_day": "none (before the statement)",
+   "green_lead_days": -274,
+   "naive_lead_days": -274,
+   "status": "late_signal"
+  },
+  {
+   "round": 1,
+   "id": "t2_oys_f",
+   "project": "OYS 2030 hospital building F (cancer care, outpatient clinics, imaging; about 33,000 m2)",
+   "made_as_of": "2023-12-07",
+   "window": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "green_from": "2023-12-30",
+   "green_to": "2025-11-30",
+   "window_category": "early",
+   "route_verdict": null,
+   "call_date": "2024-05-25",
+   "award_only_date": null,
+   "light_on_call_day": "green",
+   "green_lead_days": 147,
+   "naive_lead_days": 170,
+   "status": "in_time"
+  },
+  {
+   "round": 1,
+   "id": "t2_tampere_virastotalo",
+   "project": "Tampere city hall (former Virastotalo), renovation and extension",
+   "made_as_of": "2024-04-10",
+   "window": [
+    "2025-06-30",
+    "2026-11-30"
+   ],
+   "green_from": "2024-12-30",
+   "green_to": "2026-11-30",
+   "window_category": "none_window_open",
+   "route_verdict": null,
+   "call_date": null,
+   "award_only_date": null,
+   "status": "pending_green",
+   "green_days_timed": 698,
+   "green_days_naive_to_window_close": 962,
+   "green_days_naive_to_asof": 962
+  },
+  {
+   "round": 1,
+   "id": "t2_turku_paihde",
+   "project": "Turku substance-abuse services multi-service centre (Mäntymäki, Luolavuorentie 2)",
+   "made_as_of": "2024-05-30",
+   "window": [
+    "2024-09-30",
+    "2026-02-28"
+   ],
+   "green_from": "2024-05-30",
+   "green_to": "2026-02-28",
+   "window_category": "none",
+   "route_verdict": null,
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 639,
+   "green_days_naive_to_window_close": 639,
+   "green_days_naive_to_asof": 912,
+   "dps_evidence": null
+  },
+  {
+   "round": 2,
+   "id": "t3_kirkkonummi_gesterby",
+   "project": "Gesterbyn koulukeskus (Winellska skolan + Gesterbyn koulu + esikoulu)",
+   "made_as_of": "2024-05-23",
+   "window": [
+    "2024-07-31",
+    "2025-04-30"
+   ],
+   "green_from": "2024-05-23",
+   "green_to": "2025-04-30",
+   "window_category": "none",
+   "route_verdict": "OPEN",
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 342,
+   "green_days_naive_to_window_close": 342,
+   "green_days_naive_to_asof": 919,
+   "dps_evidence": "route verdict FRAMEWORK, 3 own frameworks/DPSs; life-cycle contract (YIT)"
+  },
+  {
+   "round": 2,
+   "id": "t3_kokkola_piispanmaki",
+   "project": "Piispanmäen koulu ja päiväkoti (uudisrakennus)",
+   "made_as_of": "2023-02-21",
+   "window": [
+    "2024-06-30",
+    "2025-03-30"
+   ],
+   "green_from": "2023-12-30",
+   "green_to": "2025-03-30",
+   "window_category": "none",
+   "route_verdict": "OPEN",
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 456,
+   "green_days_naive_to_window_close": 768,
+   "green_days_naive_to_asof": 1376,
+   "dps_evidence": "Kokkola bought its 2023 lukio furniture through the Hansel DPS (note in raw file)"
+  },
+  {
+   "round": 2,
+   "id": "t3_nurmijarvi_lepsama",
+   "project": "Lepsämän koulu- ja päiväkotirakennus (modular, Parmaco)",
+   "made_as_of": "2025-05-30",
+   "window": [
+    "2024-04-30",
+    "2025-01-30"
+   ],
+   "green_from": null,
+   "green_to": "2025-01-30",
+   "window_category": "none",
+   "route_verdict": "OPEN",
+   "call_date": null,
+   "award_only_date": null,
+   "status": "never_green_no_call"
+  },
+  {
+   "round": 2,
+   "id": "t3_siilinjarvi_ahmo",
+   "project": "Ahmon koulukeskus, vaihe 1 (yläkoulu ja lukio)",
+   "made_as_of": "2024-11-28",
+   "window": [
+    "2024-07-31",
+    "2025-04-30"
+   ],
+   "green_from": "2024-11-28",
+   "green_to": "2025-04-30",
+   "window_category": "none",
+   "route_verdict": "UNCLEAR",
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 153,
+   "green_days_naive_to_window_close": 153,
+   "green_days_naive_to_asof": 730,
+   "dps_evidence": null
+  },
+  {
+   "round": 2,
+   "id": "t3_tuusula_riihikallio",
+   "project": "Riihikallion koulu (uudisrakennus)",
+   "made_as_of": "2023-08-08",
+   "window": [
+    "2024-06-30",
+    "2025-03-30"
+   ],
+   "green_from": "2023-12-30",
+   "green_to": "2025-03-30",
+   "window_category": "hit",
+   "route_verdict": "OPEN",
+   "call_date": "2024-11-15",
+   "award_only_date": null,
+   "light_on_call_day": "green",
+   "green_lead_days": 321,
+   "naive_lead_days": 465,
+   "status": "in_time"
+  },
+  {
+   "round": 2,
+   "id": "t3_ylojarvi_kuru",
+   "project": "Kurun yhtenäiskoulu (uusi koulurakennus)",
+   "made_as_of": "2024-07-31",
+   "window": [
+    "2024-07-31",
+    "2025-04-30"
+   ],
+   "green_from": "2024-07-31",
+   "green_to": "2025-04-30",
+   "window_category": "none",
+   "route_verdict": "UNCLEAR",
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 273,
+   "green_days_naive_to_window_close": 273,
+   "green_days_naive_to_asof": 850,
+   "dps_evidence": null
+  },
+  {
+   "round": 2,
+   "id": "t4_ahtari_kampus",
+   "project": "Ähtärin kampus (Sedu vocational college + Ähtäri upper secondary school), new campus building",
+   "made_as_of": "2023-08-02",
+   "window": [
+    "2024-06-30",
+    "2025-03-30"
+   ],
+   "green_from": "2023-12-30",
+   "green_to": "2025-03-30",
+   "window_category": "hit",
+   "route_verdict": null,
+   "call_date": "2025-03-20",
+   "award_only_date": null,
+   "light_on_call_day": "green",
+   "green_lead_days": 446,
+   "naive_lead_days": 596,
+   "status": "in_time"
+  },
+  {
+   "round": 2,
+   "id": "t4_karhula_paloasema",
+   "project": "Karhulan paloasema (main fire station of southern Kymenlaakso), new build (about EUR 16 million)",
+   "made_as_of": "2024-12-23",
+   "window": [
+    "2024-03-31",
+    "2024-12-31"
+   ],
+   "green_from": "2024-12-23",
+   "green_to": "2024-12-31",
+   "window_category": "none",
+   "route_verdict": null,
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 8,
+   "green_days_naive_to_window_close": 8,
+   "green_days_naive_to_asof": 705,
+   "dps_evidence": null
+  },
+  {
+   "round": 2,
+   "id": "t4_lappeenranta_paakirjasto",
+   "project": "Lappeenrannan pääkirjasto (later named Parvi), major renovation (about 5,290 m2)",
+   "made_as_of": "2024-04-08",
+   "window": [
+    "2024-06-30",
+    "2025-03-30"
+   ],
+   "green_from": "2024-04-08",
+   "green_to": "2025-03-30",
+   "window_category": "hit",
+   "route_verdict": null,
+   "call_date": "2024-11-01",
+   "award_only_date": null,
+   "light_on_call_day": "green",
+   "green_lead_days": 207,
+   "naive_lead_days": 207,
+   "status": "in_time"
+  },
+  {
+   "round": 2,
+   "id": "t4_toholampi_paloasema",
+   "project": "Toholammin paloasema (fire station with EMS unit, about 800 m2), new build",
+   "made_as_of": "2025-05-23",
+   "window": [
+    "2025-01-30",
+    "2025-10-30"
+   ],
+   "green_from": "2025-05-23",
+   "green_to": "2025-10-30",
+   "window_category": "none",
+   "route_verdict": null,
+   "call_date": null,
+   "award_only_date": null,
+   "status": "false_green",
+   "green_days_timed": 160,
+   "green_days_naive_to_window_close": 160,
+   "green_days_naive_to_asof": 554,
+   "dps_evidence": null
+  },
+  {
+   "round": 2,
+   "id": "t4_uusikaupunki_kirjasto",
+   "project": "Uudenkaupungin pääkirjasto, renovation (about 1,200 m2)",
+   "made_as_of": "2025-01-13",
+   "window": [
+    "2023-11-30",
+    "2024-08-30"
+   ],
+   "green_from": null,
+   "green_to": "2024-08-30",
+   "window_category": "late",
+   "route_verdict": null,
+   "call_date": "2025-02-13",
+   "award_only_date": null,
+   "light_on_call_day": "red (statement after the window closed)",
+   "green_lead_days": null,
+   "naive_lead_days": 31,
+   "status": "never_green"
+  },
+  {
+   "round": 2,
+   "id": "t4_vanha_vaasan_sairaala",
+   "project": "Vanhan Vaasan sairaala, new forensic psychiatry building (48 beds, about 5,500 m2)",
+   "made_as_of": "2023-08-29",
+   "window": [
+    "2024-06-30",
+    "2025-03-30"
+   ],
+   "green_from": "2023-12-30",
+   "green_to": "2025-03-30",
+   "window_category": "unknown_call_date",
+   "route_verdict": null,
+   "call_date": null,
+   "award_only_date": "2025-10-25",
+   "status": "award_only",
+   "light_on_award_day": "red",
+   "green_days_before_award": 665
+  }
+ ]
+}
