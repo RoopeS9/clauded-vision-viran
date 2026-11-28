@@ -1,0 +1,43 @@
+{
+  "evidence": {
+    "id": "ev_t4_uusikaupunki_kirjasto",
+    "source_type": "local_news",
+    "url": "https://www.uudenkaupunginsanomat.fi/2025/01/kirjaston-remontti-valmistuu-huhtikuussa-kalusteiden-asennus-ja-kirjojen-muutto-vievat-viela-aikaa",
+    "title": "Pääkirjaston remontti valmistuu huhtikuussa – Kalusteiden asennus ja kirjojen muutto vievat vielä aikaa",
+    "publisher": "Uudenkaupunginsanomat",
+    "language": "fi",
+    "published_at": "2025-01-13",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "parallel",
+    "snapshot": "cases/sources/2570afa784df.txt",
+    "excerpt": "Urakoitsijan työt valmistuvat huhtikuussa, kertoo hankkeen pääurakoitsijana toimivan Rakennus Lehtosen työmaapäällikkö Henrik Jalonen.",
+    "excerpt_en": "The contractor's works are completed in April, says the main contractor's site manager.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "The contractor's works are completed in April, says the main contractor's site manager.",
+        "quote": "valmistuvat huhtikuussa"
+      },
+      {
+        "key": "scope_item",
+        "value": "Main library renovation contract completes in spring; furnishing works follow",
+        "quote": "Uudenkaupungin pääkirjaston peruskorjausurakka valmistuu keväällä."
+      },
+      {
+        "key": "other",
+        "value": "published 2025-01-13",
+        "quote": "13.1.2025 | 12:28"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-04-30",
+      "date_is_forecast": true,
+      "quote": "valmistuvat huhtikuussa"
+    }
+  ],
+  "about_project": true
+}

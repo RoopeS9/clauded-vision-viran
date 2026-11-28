@@ -1,0 +1,43 @@
+{
+  "evidence": {
+    "id": "ev_t4_toholampi_paloasema",
+    "source_type": "other",
+    "url": "https://soite.fi/2025/05/23/toholammin-paloaseman-rakentaminen-alkaa-kesakuussa",
+    "title": "Toholammin paloaseman rakentaminen alkaa kesäkuussa",
+    "publisher": "Keski-Pohjanmaan hyvinvointialue Soite",
+    "language": "fi",
+    "published_at": "2025-05-23",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "parallel",
+    "snapshot": "cases/sources/8fce37ac7dd0.txt",
+    "excerpt": "Uusi paloasema on valmis käyttöönotettavaksi kesäkuussa 2026.",
+    "excerpt_en": "The new fire station is ready for use in June 2026.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "The new fire station is ready for use in June 2026.",
+        "quote": "valmis käyttöönotettavaksi kesäkuussa 2026"
+      },
+      {
+        "key": "scope_item",
+        "value": "About 800 m2 building complex for fire engine, tanker and one EMS unit; cost estimate about EUR 2.6 million",
+        "quote": "Kyseessä on noin 800 brm2 kokoinen rakennuskompleksi, jonne valmistuu tilat sammutusautolle ja säiliöautolle sekä yhdelle ensihoitoyksikölle."
+      },
+      {
+        "key": "other",
+        "value": "published 2025-05-23",
+        "quote": "23.5.2025 Tiedote"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2026-06-30",
+      "date_is_forecast": true,
+      "quote": "valmis käyttöönotettavaksi kesäkuussa 2026"
+    }
+  ],
+  "about_project": true
+}

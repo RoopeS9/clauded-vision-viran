@@ -1,0 +1,38 @@
+{
+  "evidence": {
+    "id": "ev_t3_tuusula_riihikallio",
+    "source_type": "council_minutes",
+    "url": "https://tuusula.cloudnc.fi/fi-FI/Toimielimet/Tekninen_lautakunta/Kokous_882023/Riihikallion_koulu_vaistoruokalan_hankin(56108)",
+    "title": "Riihikallion koulu, väistöruokalan hankinta (Tekninen lautakunta 8.8.2023, § 82)",
+    "publisher": "Tuusulan kunta",
+    "language": "fi",
+    "published_at": "2023-08-08",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/9da6d6e62094.txt",
+    "excerpt": "Sekä keittiö että ruokalasali on tarkoitus purkaa urakkaan kuuluvana uudisrakennuksen valmistuttua syksyllä 2025.",
+    "excerpt_en": "Both the kitchen and the dining hall are to be demolished as part of the contract once the new building is completed in autumn 2025.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "Both the kitchen and the dining hall are to be demolished as part of the contract once the new building is completed in autumn 2025.",
+        "quote": "Sekä keittiö että ruokalasali on tarkoitus purkaa urakkaan kuuluvana uudisrakennuksen valmistuttua syksyllä 2025."
+      },
+      {
+        "key": "other",
+        "value": "published 2023-08-08",
+        "quote": "Tekninen lautakunta, kokous 8.8.2023"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-11-30",
+      "date_is_forecast": true,
+      "quote": "Sekä keittiö että ruokalasali on tarkoitus purkaa urakkaan kuuluvana uudisrakennuksen valmistuttua syksyllä 2025."
+    }
+  ],
+  "about_project": true
+}

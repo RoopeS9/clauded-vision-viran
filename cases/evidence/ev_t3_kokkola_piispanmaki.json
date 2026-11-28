@@ -1,0 +1,38 @@
+{
+  "evidence": {
+    "id": "ev_t3_kokkola_piispanmaki",
+    "source_type": "other",
+    "url": "https://www.lujatalo.fi/ajankohtaista/2023/02/21/lujatalo-on-valittu-piispanmaen-koulu-ja-paivakotirakennuksen-rakentajaksi-kokkolassa/",
+    "title": "Lujatalo on valittu Piispanmäen koulu- ja päiväkotirakennuksen rakentajaksi Kokkolassa",
+    "publisher": "Lujatalo Oy",
+    "language": "fi",
+    "published_at": "2023-02-21",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/29f12a491bb6.txt",
+    "excerpt": "Uuteen Piispanmäen kouluun siirtyvät syksyllä 2025 Jokilaakson ja Rytimäen koulujen oppilaat sekä osa Hakalahden yläkoulun oppilaista",
+    "excerpt_en": "Pupils of the Jokilaakso and Rytimäki schools and part of Hakalahti lower secondary move to the new Piispanmäki school in autumn 2025.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "Pupils of the Jokilaakso and Rytimäki schools and part of Hakalahti lower secondary move to the new Piispanmäki school in autumn 2025.",
+        "quote": "Uuteen Piispanmäen kouluun siirtyvät syksyllä 2025 Jokilaakson ja Rytimäen koulujen oppilaat sekä osa Hakalahden yläkoulun oppilaista"
+      },
+      {
+        "key": "other",
+        "value": "published 2023-02-21",
+        "quote": "Tiedote — Toimitila ja korjausrakentaminen | 21.02.2023"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-11-30",
+      "date_is_forecast": true,
+      "quote": "Uuteen Piispanmäen kouluun siirtyvät syksyllä 2025 Jokilaakson ja Rytimäen koulujen oppilaat sekä osa Hakalahden yläkoulun oppilaista"
+    }
+  ],
+  "about_project": true
+}

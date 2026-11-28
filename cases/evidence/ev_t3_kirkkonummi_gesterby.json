@@ -1,0 +1,38 @@
+{
+  "evidence": {
+    "id": "ev_t3_kirkkonummi_gesterby",
+    "source_type": "municipal_news",
+    "url": "https://kirkkonummi.fi/gesterbyn-koulukeskuksen-harjannostajaisia-vietettiin-to-23-5-kirkkonummella-uusi-koulukeskus-tarjoaa-valmistuessaan-tilat-yli-1200-oppilaalle/",
+    "title": "Gesterbyn koulukeskuksen harjannostajaisia vietettiin to 23.5. Kirkkonummella",
+    "publisher": "Kirkkonummen kunta",
+    "language": "fi",
+    "published_at": "2024-05-23",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/e38b37e45314.txt",
+    "excerpt": "Koulu valmistuu joulukuussa 2025.",
+    "excerpt_en": "The school is completed in December 2025.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "The school is completed in December 2025.",
+        "quote": "Koulu valmistuu joulukuussa 2025."
+      },
+      {
+        "key": "other",
+        "value": "published 2024-05-23",
+        "quote": "23.5.2024 15:00"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-12-31",
+      "date_is_forecast": true,
+      "quote": "Koulu valmistuu joulukuussa 2025."
+    }
+  ],
+  "about_project": true
+}

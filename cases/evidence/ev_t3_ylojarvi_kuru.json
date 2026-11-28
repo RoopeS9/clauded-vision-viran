@@ -1,0 +1,38 @@
+{
+  "evidence": {
+    "id": "ev_t3_ylojarvi_kuru",
+    "source_type": "other",
+    "url": "https://lapti.fi/ajankohtaista/kurun-uuden-yhtenaiskoulun-rakentaminen-alkaa-syksylla-ylojarvella-kvr-urakoitsijaksi-valittu-lapti/",
+    "title": "Kurun uuden yhtenäiskoulun rakentaminen alkaa syksyllä Ylöjärvellä",
+    "publisher": "Rakennusliike Lapti Oy",
+    "language": "fi",
+    "published_at": "2024-07-31",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/28113cb29f94.txt",
+    "excerpt": "Rakennustyöt valmistuvat loppuvuodesta 2025, ja ensimmäinen lukukausi yhtenäiskoulussa alkaa alkuvuodesta 2026.",
+    "excerpt_en": "Construction works are completed at the end of 2025 and the first term in the unified school begins in early 2026.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "Construction works are completed at the end of 2025 and the first term in the unified school begins in early 2026.",
+        "quote": "Rakennustyöt valmistuvat loppuvuodesta 2025, ja ensimmäinen lukukausi yhtenäiskoulussa alkaa alkuvuodesta 2026."
+      },
+      {
+        "key": "other",
+        "value": "published 2024-07-31",
+        "quote": "31.7.2024"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-12-31",
+      "date_is_forecast": true,
+      "quote": "Rakennustyöt valmistuvat loppuvuodesta 2025, ja ensimmäinen lukukausi yhtenäiskoulussa alkaa alkuvuodesta 2026."
+    }
+  ],
+  "about_project": true
+}
