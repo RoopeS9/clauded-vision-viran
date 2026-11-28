@@ -36,10 +36,10 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | **Proof page** (how we test a signal, held-out rounds, cases, tuning, verifier, onboarding) | https://claude.ai/artifact/AH35U6aAgGPZhLiEAqo7VP (source: `demos/proof.html`) |
 | Pipeline demo (framework tree, 3 cases, traffic light) | https://claude.ai/artifact/9q1cr7sbqPVPL6SLbZNERx (source: `demos/pipeline-demo.html`) |
 | Dataset field guide (ELI5 + charts) | https://claude.ai/artifact/DEmtSq1gh8kG1xcEwwYmzv (source: `demos/field-guide.html`) |
-| Diagnosis: early calls (round 1: three calls came while the light had been green 4–5 months; Saari was a late signal) | https://claude.ai/artifact/RLcJa2kWu4NYJgJxYrmVbb (source: `demos/diagnosis/early-calls.html`) |
-| Diagnosis: two misses (Inkeroinen timing; Vanha Vaasa route, bought by the hospital through Hansel's DPS) | https://claude.ai/artifact/NCTzj5pRDmZYXzqZ4REVRH (source: `demos/diagnosis/misses.html`) |
 | Teaser video (70.5 s, 1080p, colour + physics: council decision → construction with crane physics → cutaway → green light → proof → Halkokari) | `demos/teaser/teaser.mp4` (re-render: `demos/teaser/render.js`) |
 | Live page | `live/` (FastAPI; not deployed yet, see Running it) |
+| Diagnosis: early calls (4 round-1 cases replayed with timeline + light) | https://claude.ai/artifact/RLcJa2kWu4NYJgJxYrmVbb (source: `demos/diagnosis/early-calls.html`) |
+| Diagnosis: two misses (Inkeroinen timing, Vanha Vaasa route) | https://claude.ai/artifact/NCTzj5pRDmZYXzqZ4REVRH (source: `demos/diagnosis/misses.html`) |
 
 ## Pitch (5–10 min)
 
@@ -130,12 +130,33 @@ Secrets go in `.env` (git-ignored) or the environment: `ANTHROPIC_API_KEY`, `HIL
 
 Hilma API: search `POST https://api.hankintailmoitukset.fi/avp/eformnotices/docs/search` (filter on `organisationNationalRegistrationNumber`; quote hyphenated names as phrases); full notice `GET https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/{noticeId}` (base64 eForms XML). Expect 429s under load; retry with backoff. Some English-only notices have no Finnish title in the index: search by business ID.
 
-## Build list after the diagnosis (28 Nov evening, in progress)
+## Diagnosis of the held-out failures (28 Nov evening)
 
-1. Live page deployable behind basic auth, with a smoke test for live mode (`live/DEPLOY.md`, `live/smoke.py`).
-2. Light-based score across both held-out rounds: "green at least 1 month before the call", with false greens and a naive "green from the statement" baseline. Exploratory (defined after outcomes), reported beside the pre-registered window score, never instead of it.
-3. `buying_route.py`: check both owner and user business IDs, count DPS/framework call-off awards as purchases, filter frameworks by furniture CPV/title; re-score routes and a route-aware outcome as exploratory.
-4. Next if time: show windows as bands (plausible −18..−2 months, most likely −15..−8, from 11 Finnish calls), re-anchor to the latest completion statement and flag schedule slips, build-time heuristics from the mined tender documents (tested in the signal lab).
+Source: `demos/diagnosis/` (pages + README), computed from `cases/heldout/score.json` and `r2/score.json` with each round's frozen window; "green from" = window start − 6 months, never before the statement date.
+
+**Score the light, not only the window.** For the 11 held-out buildings with a visible call or award:
+
+| Outcome | Cases |
+|---|---|
+| Light green 4–15 months before the call/award | 8 (median ≈ 7 months; with the FI −17..−8 rule ≈ 9.5 months) |
+| Green 12 months before (Liminga, award only) | 1 |
+| Green only 31 days before (Uusikaupunki: the statement itself came 31 days before the call) | 1 |
+| Call before any possible green (Oulu Saari: call 19.6.2024, our statement 20.3.2025) | 1 |
+
+→ **"Green with ≥ 1 month to act": 9/11** (Uusikaupunki at 31 days is borderline). This is a candidate headline metric next to the window score; it is computed post hoc, so present it as a diagnosis, not a pre-registered result.
+
+**The four round-1 "early" misses** (call before the window): Inkeroinen 26 d early, green 157 d before; Vaaranlampi ≥ 47 d early (award only, call date unknown), green ≥ 136 d; OYS F 36 d early, green 147 d; all three fall inside the refitted round-2 window. **Saari** (103 d early) is the only real failure: a late signal. The call text itself already stated the opening ("loppuvuodesta 2025"), nine months before the news story we used.
+
+**Vanha Vaasa (round 2, no public call):** the hospital (business ID 0244688-2), not the builder Senaatti (1503388-4), bought the first furnishing as a call-off under Hansel's Toimitilakalusteet DPS (decided 4.9.2025, €175,000, Isku Spaces; only the award was published 25.10.2025). `buying_route.py` said OPEN because it checked the builder's ID only.
+
+**Route check in the held-out set:** of the 18 buildings with no named call, the recorded verdict was OPEN 6, UNCLEAR 4, FRAMEWORK 2, not recorded 6.
+
+## In progress tonight (lead session, agents; results land here when committed)
+
+1. Live page: auth on every route, `/healthz`, one-command deploy (`live/DEPLOY.md`), smoke test `live/smoke.py` (replay here; live part needs keys).
+2. Light-based score over both rounds with false greens and a "green from the statement" baseline (`cases/heldout/light_score.*`), on the proof page beside the window score, labelled post hoc; diagnosis pages linked.
+3. `buying_route.py`: owner + user IDs, DPS/framework call-off awards as purchases, furniture CPV/title filter, tests; exploratory route re-score (`cases/heldout/route_rescore.*`).
+4. Next if time: windows shown as bands (plausible −18..−2 months, most likely −15..−8, from 11 Finnish calls), project monitoring as above, build-time heuristics from the mined tender documents tested in the signal lab.
 
 ## Before the pitch (open)
 
@@ -143,12 +164,16 @@ Hilma API: search `POST https://api.hankintailmoitukset.fi/avp/eformnotices/docs
 - **Share the artifacts** (proof page, pipeline demo, field guide) from their Share menus; they are private.
 - Teaser end card still says "[team names]".
 - Pitch-map open questions: pitch language, who builds what.
+- **Teaser length:** now 70.5 s; the platform teaser was planned at under 60 s. Cut or confirm.
+- **Light-based score** (from the diagnosis): add "green with ≥ 1 month before the call: 9/11" to the proof page next to the window score, labelled as post hoc, and link the two diagnosis pages.
+- **Suggested split:** technical (live page deploy + live test, proof-page score, route-check fixes, numbers check) vs business (pitch script and slides, rehearsal of the live switch with a fallback, Viran booth questions: is lab equipment a core customer group, what happens on a green light; hub write-up; Q&A prep; teaser end card; sharing the artifacts). Words owned by the business side, numbers by the technical side; freeze numbers at an agreed time Sunday morning.
 
 ## Known issues
 
 - **ST02 is still a hypothesis.** Round 2 passed on 4 dated calls; promote at ≥ 20. The FI window (−17..−8 months) is in the registry as an override for Finnish buyers and furniture (CPV 39) only; other countries and divisions keep 0..9.
 - **ST01 gives a horizon, not a date** (held-out window no better than random).
-- **`buying_route.py` false positives:** it matched unrelated frameworks (library machines, bus parts, museum showcases) in several held-out cases. Needs a CPV/title filter and its own held-out test.
+- **`buying_route.py` false positives and blind spots:** it matched unrelated frameworks (library machines, bus parts, museum showcases) in several held-out cases, and it checks only one business ID (Vanha Vaasa: the builder, not the hospital that bought). Fixes: check owner and user IDs; count DPS/framework award notices (e.g. "… Toimitilakalusteet (DPS) - Uudisrakennuksen ensikalustus") as purchases and as evidence the buyer uses that DPS; CPV/title filter; its own held-out test.
+- **No project monitoring yet:** held-out cases used one completion statement each; the live page is one-shot. Saari shows the cost (a later statement than the buyer's own notice). Planned: monthly re-check of yellow/green projects (Hilma by owner + user ID, Parallel search on the project name, document-mined completion dates), each new statement stored as dated evidence, window recomputed, drift shown; then an as-of replay with all statements.
 - **Re-tender signal** in the lab uses a stated prior window (no train split: contract ends are mostly 2026–30); renewals untested (n=3). Back-fill award end dates from the TED API to score it properly.
 - **Medical equipment** playbook is a draft; its lab run has n=4.
 - **Neumarkt and Alter do Chão** quotes have no saved snapshots (C16 warns).
