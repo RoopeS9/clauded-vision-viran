@@ -19,7 +19,9 @@ before the test run (`eval_v3/score_test.py`, `4d6f9f6`). Nothing was changed af
    an assumed end date). **1 of 4** new calls landed inside the predicted window (25%, CI 5–70%): Fintraffic's new call of
    26 Apr 2026, inside 14 Jan 2025 – 6 Jun 2026. The other 3 had **no re-tender at all** by 28 Nov 2026, after their windows closed
    (Sastamala, whose real period ended 30 Apr 2023; two Tiera "Kalusteiden kilpailutus" calls from 2022). The 8 units the filter
-   excluded were, by the blind truth agent's own reading, 6 call-offs under Hansel's DPS and 2 non-furniture channels: **8/8 right**.
+   excluded: the blind truth agent independently found 5 to be call-offs under Hansel's DPS and 2 not furniture (lab equipment,
+   an ICT channel): **7 of 8 confirmed**. The 8th, the Defence Forces' foam mattresses, is outside our furniture filter by design; its
+   re-tender (22 May 2025) would have fallen inside the window the rule gives (24 Sep 2024 – 15 Feb 2026; computed after the fact).
 5. **Silent buildings:** test: **not testable** (0 test buildings with a known non-OPEN route; the scoring script prints `False`
    for "more than always-OPEN" because 0 > 0 is false). Train (development): v3 explained 23/29, v2 18/29, always-OPEN 0/29.
 
