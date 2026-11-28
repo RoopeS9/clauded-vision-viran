@@ -61,10 +61,10 @@ SETUP_WORDS = re.compile(r"puitejärjestely|puitesopimu|ramavtal|framework agree
 FITOUT_WORDS = re.compile(r"ensikal|ensikertais|irtokalust|kalustami|kalustus|kalusteet|kalustehankin|möblering", re.I)
 BUILDING_WORDS = re.compile(
     r"koulu|päiväkod|päiväkoti|kirjasto|sairaala|kampus|asema\b|paloasem|pelastusasem|monitoimi|uudisrakennu|rakennuksen|"
-    r"talon\b|talo\b|keskuksen|terveyskesk|hyvinvointikesk|palvelukesk|palvelutalo|hoivakoti|kampuksen|lukio|opisto|areena|"
+    r"talo(?!u)|villa\b|keskuksen|terveyskesk|hyvinvointikesk|palvelukesk|palvelutalo|hoivakoti|kampuksen|lukio|opisto|areena|"
     r"virastotal|skola|daghem|bibliotek|sjukhus", re.I)
 MANY_BUILDINGS = re.compile(r"koulujen|päiväkotien|kirjastojen|toimipisteiden|kohteiden|yksiköiden|kiinteistöjen|tilojen kalust", re.I)
-FIT = re.compile(r"ensikal|ensikertais|irtokalust|uudisrakennu|monitoimitalo|koulu|päiväkoti|kirjasto|sairaala|kampus|asema\b|talon\b|rakennuksen", re.I)  # = run_route_test.FIT
+FURNITURE_EXTRA = re.compile(r"hylly|tuoli|sohva|pöyd|pöytä|sänky|sänk|säng|kaappi|kaapi|istuin|verho|säilytyskalust", re.I)
 OTHER_WORDS = re.compile(r"työkalu|työvälin|muutto|muuttopalvel|siivous|kuljetuspalvel|"
                          r"ulkokalust|ulkotilo|ulkotila|leikkivälin|kiintokalust|kiintokalustu|kierrät|tarvik|aidat", re.I)
 TED_ID = re.compile(r"^\d{1,7}-\d{4}$")
@@ -255,7 +255,9 @@ def classify_notice(n: dict, aliases=None, industry: str = "furniture", as_of=No
       framework_setup    a call or award that creates a framework or DPS (incl. re-tenders of an expiring framework)
       call_off           an order under an existing framework or DPS
       other              not the product (tools, moves, outdoor, fixed furniture, supplies, non-furniture) or no building named
-    Precedence: other (not the product) > call_off > building_purchase (alias / fit-out) > framework_setup > building type word.
+    Precedence: other (not the product) > call_off > building_purchase (alias, or first-furnishing words + a building) >
+    framework_setup > building_purchase (a building word in the title) > other. For furniture the product gate is
+    product_match, widened to shelves/chairs/sofas/beds/cabinets/curtains with a 391x CPV code.
     The linked parent is resolved (as of as_of) unless `parent` is given or resolve=False."""
     title = n.get("titleFi") or ""
     text = title + " " + (n.get("descriptionFi") or "")
@@ -263,7 +265,13 @@ def classify_notice(n: dict, aliases=None, industry: str = "furniture", as_of=No
     dps_flag, fw_flag = bool(n.get("includesDynamicPurcharingSystem")), bool(n.get("includesFrameworkAgreement"))
 
     if not product_match(n, industry):
-        return {"kind": "other", "why": f"not {industry} by the product filter (CPV/title words/exclusions): {title[:80]}"}
+        # furniture only: shelves, chairs, sofas, beds, cabinets, curtains with a 391x CPV code are furniture too, though
+        # route v2's loose_furniture filter (product_match) needs a furniture word in the title
+        ex = industry_match(industry)["exclude"]
+        extra = industry == "furniture" and FURNITURE_EXTRA.search(title) and not (ex and ex.search(title)) \
+            and any(c.startswith("391") for c in str(n.get("cpvCodes") or "").split())
+        if not extra:
+            return {"kind": "other", "why": f"not {industry} by the product filter (CPV/title words/exclusions): {title[:80]}"}
     m = OTHER_WORDS.search(title)
     if m:
         return {"kind": "other", "why": f"title says '{m.group(0)}' (tools, moves, outdoor, fixed furniture or supplies)"}
@@ -303,11 +311,9 @@ def classify_notice(n: dict, aliases=None, industry: str = "furniture", as_of=No
 
     if MANY_BUILDINGS.search(title):
         return {"kind": "other", "why": "furniture for many buildings, not one building's fit-out"}
-    if FITOUT_WORDS.search(title) and BUILDING_WORDS.search(title):
-        return {"kind": "building_purchase", "why": "fit-out words and a building in the title"}
-    if FIT.search(title):
-        return {"kind": "building_purchase", "why": "a building or fit-out word in the title (route-test FIT)"}
-    return {"kind": "other", "why": "furniture, but no building and no framework named"}
+    if BUILDING_WORDS.search(title):
+        return {"kind": "building_purchase", "why": "a building in the title" + (" with fit-out words" if FITOUT_WORDS.search(title) else "")}
+    return {"kind": "other", "why": "furniture, but no building (or alias) and no framework named"}
 
 
 # ---------- eForms XML: decision date ----------

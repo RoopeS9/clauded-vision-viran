@@ -154,6 +154,16 @@ def test_classify_other(title, cpv):
     assert P.classify_notice(N(title, cpv=cpv))["kind"] == "other"
 
 
+@pytest.mark.parametrize("title,cpv,kind", [("Irtokalusteet", "39100000", "other"), ("Irtokalusteiden hankinta", "39100000", "other"),
+                                            ("Lappeenrannan pääkirjaston kirjahyllyjen hankinta", "39151000", "building_purchase"),
+                                            ("Lappeenrannan pääkirjaston kirjahyllyjen hankinta", "30000000", "other"),
+                                            ("Tampereen kaupungintalon kalusteet", "39100000", "building_purchase"),
+                                            ("Laihian kunta, irtokalusteet uuteen kunnantaloon", "39100000", "building_purchase"),
+                                            ("Koulujen kalusteet 2025", "39160000", "other")])
+def test_classify_building_needs_a_building(title, cpv, kind):
+    assert P.classify_notice(N(title, main="ContractNotices", cpv=cpv))["kind"] == kind
+
+
 @pytest.mark.parametrize("title", ["Kalusteet", "Koulukalusteet (DPS)", "Kirjaston kalusteet", "Puitejärjestely: kalusteet",
                                    "Minikilpailutus kalusteet", "Laboratoriokalusteet", "Päiväkotien kalusteet", "Sairaalan ensikalustus"])
 def test_classify_kind_is_always_one_of_four(title):
