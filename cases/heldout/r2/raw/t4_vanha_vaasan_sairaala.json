@@ -1,0 +1,512 @@
+{
+  "project": "Vanhan Vaasan sairaala, new forensic psychiatry building (48 beds, about 5,500 m2)",
+  "buyer": "Senaatti-kiinteistöt",
+  "buyer_business_id": "1503388-4",
+  "other_parties": [
+    {
+      "name": "Vanhan Vaasan sairaala",
+      "business_id": "0244688-2",
+      "role": "user of the building; published the furniture award"
+    },
+    {
+      "name": "Hansel Oy",
+      "role": "runs the DPS used for the call-off"
+    }
+  ],
+  "building_type": "hospital building (forensic psychiatry)",
+  "work_type": "new build (alliance)",
+  "evidence_ids": [
+    "ev_t4_vanha_vaasan_sairaala"
+  ],
+  "stated_completion": {
+    "text": "kohde luovutetaan marraskuussa 2025",
+    "month": "2025-11",
+    "month_note": "stated month November 2025 (handover of the building)",
+    "quote": "Rakentaminen alkaa toukokuussa 2024 ja kohde luovutetaan marraskuussa 2025."
+  },
+  "signal_knowable_at": "2023-08-29",
+  "signal_date_basis": "in_document (dateline in saved snapshot)",
+  "search_window": {
+    "cpv_prefix": "39",
+    "buyer_ids_searched": [
+      "1503388-4",
+      "0244688-2"
+    ],
+    "from": "30 months before stated completion month (2023-05-01)",
+    "to": "2026-11-28"
+  },
+  "searches_run": [
+    "Hilma eforms search by organisationNationalRegistrationNumber with cpvCodes 39* from the window start to 2026-11-28",
+    "Hilma full-text searches across all buyers for the project and building names, address and furniture words (kalust*, irtokalust*, huonekalu*, sisustu*)",
+    "full notice (base64 eForms XML) read for the award-only case and for the one ambiguous earlier Sedu call (EF-3601)",
+    "buying_route.py as of 2026-11-28 and as of the signal date",
+    "Viran dataset (notices.parquet) by buyer id, project name and furniture title words"
+  ],
+  "candidate_notices": [
+    {
+      "id": "OLD-129875",
+      "notice_number": "2023-129875",
+      "date": "2023-06-02",
+      "type": "ContractAwardNotices",
+      "title": "Senaatti-konserni - Luokka 2 - Viestintä- ja markkinointipalvelut 2020-2026 (DPS) - Tapahtumatuotannon palvelut",
+      "cpv": "79340000 79413000 79310000 79342000 79300000 79341400 79430000 79800000 79950000 92100000 79632000 39294100 48500000 48000000 73110000 72000000",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": null,
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "OLD-131338",
+      "notice_number": "2023-131338",
+      "date": "2023-06-18",
+      "type": "ContractAwardNotices",
+      "title": "Senaatti-konserni - Luokka 1 - Viestintä- ja markkinointipalvelut 2020-2026 (DPS) - Mainostoimistopalvelut",
+      "cpv": "79340000 79413000 79310000 79342000 79300000 79341400 79430000 79800000 79950000 92100000 79632000 39294100 48500000 48000000 73110000 72000000",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": null,
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "OLD-136829",
+      "notice_number": "2023-136829",
+      "date": "2023-09-20",
+      "type": "ContractAwardNotices",
+      "title": "Senaatti-kiinteistöt - Toimistokalusteet 2019-2025 (DPS)  -  [STUK]",
+      "cpv": "39130000 39100000 39110000 39120000 39150000 60000000 63521000 90514000 50850000 51000000 79931000 79932000",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": null,
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-1503",
+      "notice_number": "2023-001503",
+      "date": "2023-11-03",
+      "type": "ContractAwardNotices",
+      "title": "Porin Leijona asiakaspalvelupistekalusteet- Luokka 1 Toimitilakalusteet 2021–2025 (DPS)",
+      "cpv": "39130000",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/1503",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-3413",
+      "notice_number": "2023-003413",
+      "date": "2023-12-21",
+      "type": "ContractAwardNotices",
+      "title": "Verhot, matot ja muut kalusteet - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) ",
+      "cpv": "39100000",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/3413",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "OLD-140888",
+      "notice_number": "2024-140888",
+      "date": "2024-01-12",
+      "type": "ContractNotices",
+      "title": "A13810 Lagmansgården uusi koulukoti, keittiölaitehankina",
+      "cpv": "39221000",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": null,
+      "documents_url": "https://bem.buildercom.net/html/rfq2registration/index?rfqId=10348&guid=5a210c03-9eb5-42a2-bb9c-40772fc2c47e",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "OLD-146801",
+      "notice_number": "2024-146801",
+      "date": "2024-05-31",
+      "type": "PriorInformationNotices",
+      "title": "TIETOPYYNTÖ Ilmanpuhdistimien vuokraus / hankinta palveluineen",
+      "cpv": "39811200",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": null,
+      "documents_url": "https://tarjouspalvelu.fi/senaatti?id=506270&tpk=837388e4-6992-4a90-8ac9-e5492bc6eceb",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-16270",
+      "notice_number": "2024-016270",
+      "date": "2024-11-05",
+      "type": "ContractNotices",
+      "title": "Sisäilmanpuhdistimien vuokraus / hankinta palveluineen 2025-(2028)",
+      "cpv": "39811200",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/16270",
+      "documents_url": "https://tarjouspalvelu.fi/senaatti?id=523205&tpk=8a60e318-6a80-434c-b421-634569120068",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-17047",
+      "notice_number": "2024-017047",
+      "date": "2024-11-22",
+      "type": "ContractAwardNotices",
+      "title": "Senaatti-kiinteistöt - Toimitilakalusteet 2021–2025 (DPS) - Sopimuskauden hankinta",
+      "cpv": "39000000",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/17047",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-19700",
+      "notice_number": "2025-019700",
+      "date": "2025-01-28",
+      "type": "ContractAwardNotices",
+      "title": "Sisäilmanpuhdistimien vuokraus / hankinta palveluineen 2025-(2028)",
+      "cpv": "39811200",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/19700",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-20727",
+      "notice_number": "2025-020727",
+      "date": "2025-02-20",
+      "type": "ContractNotices",
+      "title": "Sisäilmanpuhdistimien vuokraus / hankinta palveluineen 2025-(2029)",
+      "cpv": "39811200 50000000",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/20727",
+      "documents_url": "https://tarjouspalvelu.fi/senaatti?id=537250&tpk=d2aabcc3-6bf0-4793-87e3-82de584c32fc",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-30683",
+      "notice_number": "2025-030683",
+      "date": "2025-09-25",
+      "type": "PriorInformationNotices",
+      "title": "TIETOPYYNTÖ: Ammattikeittiölaitteet huoltopalveluineen",
+      "cpv": "50882000 39314000",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/30683",
+      "documents_url": "https://tarjouspalvelu.fi/senaatti?id=576843&tpk=b7157edd-8c65-4314-a014-81b6ab214480",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-37994",
+      "notice_number": "2026-037994",
+      "date": "2026-01-14",
+      "type": "ContractNotices",
+      "title": "Sodankylän väistötilan kalusteiden hankinta",
+      "cpv": "39000000",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/37994",
+      "documents_url": "https://tarjouspalvelu.fi/senaatti?id=578944&tpk=a29c9dcb-d627-46c8-8d1b-d5f94d9e543e",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-53420",
+      "notice_number": "2026-053420",
+      "date": "2026-07-12",
+      "type": "PriorInformationNotices",
+      "title": "Tietopyyntö - Sotilaskalusteet",
+      "cpv": "39100000",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/53420",
+      "documents_url": "https://tarjouspalvelu.fi/senaatti?id=621275&tpk=a2f536a2-94c5-43e4-a7c3-8a8f3e530347",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-57315",
+      "notice_number": "2026-057315",
+      "date": "2026-09-17",
+      "type": "PriorInformationNotices",
+      "title": "PK/5668/2026 TIETOPYYNTÖ - Siivouskoneet 2027-2028 Puolustuskiinteistöt",
+      "cpv": "39713410 42000000 42900000 42990000",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/57315",
+      "documents_url": "https://tarjouspalvelu.fi/senaatti?id=626139&tpk=e60c54df-bdcc-4576-9b0f-673b0300c7aa",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-61651",
+      "notice_number": "2026-061651",
+      "date": "2026-11-11",
+      "type": "ContractNotices",
+      "title": "Siivouskoneet - Yhdistelmäkoneet 2027-2028 (2030) Puolustuskiinteistöt",
+      "cpv": "39713410 39713400 42000000 42900000 42990000",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/61651",
+      "documents_url": "https://tarjouspalvelu.fi/senaatti?id=633307&tpk=4043103b-d8ef-4e86-ac30-afd07feb7b35",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-62382",
+      "notice_number": "2026-062382",
+      "date": "2026-11-19",
+      "type": "ContractNotices",
+      "title": "Puolustuskiinteistöt ja Puolustusvoimien logistiikkalaitos / Sotilaskalusteet",
+      "cpv": "39100000 39121000 39122000 39143110 39157000 39121200",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/62382",
+      "documents_url": "https://tarjouspalvelu.fi/senaatti?id=633499&tpk=9ec0588c-1632-47e1-af3d-907671feb966",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-62510",
+      "notice_number": "2026-062510",
+      "date": "2026-11-20",
+      "type": "ContractNotices",
+      "title": "Siivouskoneet - Lattianhoitokoneet, laitospölynimurit ja muut siivouslaitteet 2027-2028 (2030) Puolustuskiinteistöt",
+      "cpv": "39713410 39713400 42000000 42900000 42990000",
+      "value_eur": null,
+      "buyer": "Senaatti-kiinteistöt",
+      "buyer_business_id": "1503388-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/62510",
+      "documents_url": "https://tarjouspalvelu.fi/senaatti?id=635251&tpk=b6e117bc-2b24-4872-a9cd-c15ed6066b7c",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-32659",
+      "notice_number": "2025-032659",
+      "date": "2025-10-25",
+      "type": "ContractAwardNotices",
+      "title": "Vanhan Vaasan sairaala - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Uudisrakennuksen ensikalustus",
+      "cpv": "39130000 39100000 39110000 39120000 39150000 39153000 50850000 51000000 60000000 63521000 79931000 79932000 90514000",
+      "value_eur": 175000.0,
+      "buyer": "Vanhan Vaasan sairaala",
+      "buyer_business_id": "0244688-2",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/32659",
+      "documents_url": null,
+      "names_project": true,
+      "relevance": "names_project",
+      "why": "Award notice by Vanhan Vaasan sairaala (the hospital itself, business ID 0244688-2) for 'Uudisrakennuksen ensikalustus' of the new building opening Dec 2025; run as a call-off under Hansel Oy's Toimitilakalusteet 2021-2025 DPS (class 1 furniture). Estimated value 175,000 EUR; award date 2025-09-04, contract signed 2025-09-24; winner Isku Spaces Oy. The call-off request for tenders is not published as a call notice in Hilma"
+    }
+  ],
+  "first_match": {
+    "notice_number": "2025-032659",
+    "id": "EF-32659",
+    "date": "2025-10-25",
+    "type": "ContractAwardNotices",
+    "title": "Vanhan Vaasan sairaala - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Uudisrakennuksen ensikalustus",
+    "call_date": null,
+    "call_date_basis": "unknown_call_date: award only. The full notice (XML) gives award date 2025-09-04, contract issue date 2025-09-24, 'toteutusaika 1.9.2025-31.12.2025' and a reference to Hansel's DPS notice 522253-2021; no previous call notice for this call-off exists in Hilma (DPS call-offs are not published as calls). The call was therefore sent before 2025-09-04 but its date is not shown",
+    "buyer": "Vanhan Vaasan sairaala",
+    "buyer_business_id": "0244688-2",
+    "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/32659"
+  },
+  "first_match_note": "Only a named award is visible: EF-32659 (published 2025-10-25) by Vanhan Vaasan sairaala via Hansel's DPS; the call date is not shown in Hilma. Senaatti-kiinteistöt, the stated buyer of the building, published no furniture call naming it.",
+  "dataset_check": {
+    "viran_dataset_hits": [
+      {
+        "notice_ref": "hilma:FI:60931_20201220",
+        "notice_type": "competition",
+        "date": "2020-12-20",
+        "title": "A13717 - Saamelaismuseo Siida - ravintolan kalustehankinta",
+        "buyer_name": "Senaatti-kiinteistöt",
+        "buyer_id": "1503388-4"
+      },
+      {
+        "notice_ref": "hilma:FI:39524_20260131",
+        "notice_type": "competition",
+        "date": "2026-01-31",
+        "title": "Vanhan Vaasan sairaalan F- ja T-rakennusten perusparannus, rakentamisen palveluntuottajan hankinta",
+        "buyer_name": "Senaatti-kiinteistöt",
+        "buyer_id": "1503388-4"
+      },
+      {
+        "notice_ref": "ted:FI:74217-2026",
+        "notice_type": "competition",
+        "date": "2026-02-02",
+        "title": "Suomi – Rakennustyöt – Vanhan Vaasan sairaalan F- ja T-rakennusten perusparannus, rakentamisen palveluntuottajan hankinta",
+        "buyer_name": "Senaatti-kiinteistöt",
+        "buyer_id": "1503388-4"
+      },
+      {
+        "notice_ref": "ted:FI:363084-2026",
+        "notice_type": "award",
+        "date": "2026-05-27",
+        "title": "Suomi – Rakennustyöt – Jälki-ilmoitus: Vanhan Vaasan sairaalan F- ja T-rakennusten perusparannus, rakentamisen palveluntuottajan hankinta",
+        "buyer_name": "Senaatti-kiinteistöt",
+        "buyer_id": "1503388-4"
+      },
+      {
+        "notice_ref": "hilma:FI:49798_20260527",
+        "notice_type": "award",
+        "date": "2026-05-27",
+        "title": "Jälki-ilmoitus: Vanhan Vaasan sairaalan F- ja T-rakennusten perusparannus, rakentamisen palveluntuottajan hankinta",
+        "buyer_name": "Senaatti-kiinteistöt",
+        "buyer_id": "1503388-4"
+      }
+    ],
+    "note": "Viran dataset FI coverage is thin before Dec 2025; none of the Hilma furniture notices above for these projects are in it. Hilma API is the primary source."
+  },
+  "buying_route": {
+    "tool": "buying_route.py --buyer (as-of 2026-11-28) and as-of the signal date",
+    "tool_verdict": "OPEN",
+    "tool_verdict_as_of_signal_date": "OPEN",
+    "own_frameworks_or_dps_as_of_signal": [],
+    "past_open_calls_as_of_signal": [
+      {
+        "date": "2022-06-23",
+        "notice": "2022-104075",
+        "buyer": "Senaatti-kiinteistöt",
+        "title": "Asiakasohjausjärjestelmä laitteineen ja palveluineen"
+      },
+      {
+        "date": "2022-03-03",
+        "notice": "2022-094854",
+        "buyer": "Senaatti-kiinteistöt",
+        "title": "PKI201020 Varastohyllyjen hankinta"
+      },
+      {
+        "date": "2020-12-20",
+        "notice": "2020-060931",
+        "buyer": "Senaatti-kiinteistöt",
+        "title": "A13717 - Saamelaismuseo Siida - ravintolan kalustehankinta"
+      },
+      {
+        "date": "2020-06-19",
+        "notice": "2020-049349",
+        "buyer": "Senaatti-kiinteistöt",
+        "title": "Kasarmin tupakalusteet C2756"
+      },
+      {
+        "date": "2019-10-22",
+        "notice": "2019-021584",
+        "buyer": "Senaatti-kiinteistöt",
+        "title": "Senaatti-kiinteistöt, Olavinlinnan katsomon istumien uusiminen"
+      },
+      {
+        "date": "2019-09-26",
+        "notice": "2019-019701",
+        "buyer": "Senaatti-kiinteistöt",
+        "title": "Senaatti-kiinteistöt, Olavinlinnan katsomon istuimien uusiminen A13362"
+      }
+    ],
+    "central_routes_as_of_signal": [
+      {
+        "date": "2023-03-26",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "period": "2021-01-01..2025-12-31"
+      },
+      {
+        "date": "2023-03-26",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Toimitilakalusteet 2021–2025 (DPS)",
+        "period": "2021-01-01..2025-12-31"
+      },
+      {
+        "date": "2022-12-10",
+        "kind": "framework",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Opetus- ja oppimisvälineet",
+        "period": "2022-12-10..2026-12-10"
+      },
+      {
+        "date": "2022-06-25",
+        "kind": "framework",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Toimistokalusteiden hankinta ",
+        "period": "2022-06-25..2026-06-25"
+      },
+      {
+        "date": "2022-03-02",
+        "kind": "framework",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Oppimistilojen kalusteiden hankinta",
+        "period": "2022-03-02..2026-03-02"
+      }
+    ],
+    "assessed_route": "DPS",
+    "assessment_note": "Tool says OPEN (Senaatti's own past open calls are old, 2020-2022), but Senaatti's own award notices of 2023 refer to a Toimitilakalusteet 2021-2025 DPS and Hansel runs the same-named DPS (period to 2025-12-31); the actual purchase was a DPS call-off. Manual reading: DPS."
+  },
+  "notes": "Stated 'luovutetaan marraskuussa 2025' = handover of the building. The Hansel DPS call-off text states the building is completed in December 2025 and furniture delivery in December 2025."
+}

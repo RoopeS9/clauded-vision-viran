@@ -1,0 +1,225 @@
+{
+  "project": "Toholammin paloasema (fire station with EMS unit, about 800 m2), new build",
+  "buyer": "Keski-Pohjanmaan hyvinvointialue (Soite)",
+  "buyer_business_id": "3221325-4",
+  "other_parties": [],
+  "building_type": "fire and rescue station",
+  "work_type": "new build",
+  "evidence_ids": [
+    "ev_t4_toholampi_paloasema"
+  ],
+  "stated_completion": {
+    "text": "valmis käyttöönotettavaksi kesäkuussa 2026",
+    "month": "2026-06",
+    "month_note": "stated month June 2026",
+    "quote": "Uusi paloasema on valmis käyttöönotettavaksi kesäkuussa 2026."
+  },
+  "signal_knowable_at": "2025-05-23",
+  "signal_date_basis": "in_document (dateline in saved snapshot)",
+  "search_window": {
+    "cpv_prefix": "39",
+    "buyer_ids_searched": [
+      "3221325-4"
+    ],
+    "from": "30 months before stated completion month (2023-12-01)",
+    "to": "2026-11-28"
+  },
+  "searches_run": [
+    "Hilma eforms search by organisationNationalRegistrationNumber with cpvCodes 39* from the window start to 2026-11-28",
+    "Hilma full-text searches across all buyers for the project and building names, address and furniture words (kalust*, irtokalust*, huonekalu*, sisustu*)",
+    "full notice (base64 eForms XML) read for the award-only case and for the one ambiguous earlier Sedu call (EF-3601)",
+    "buying_route.py as of 2026-11-28 and as of the signal date",
+    "Viran dataset (notices.parquet) by buyer id, project name and furniture title words"
+  ],
+  "candidate_notices": [
+    {
+      "id": "EF-4137",
+      "notice_number": "2024-004137",
+      "date": "2024-01-14",
+      "type": "ContractNotices",
+      "title": "Keittiön laitehankinta",
+      "cpv": "39310000",
+      "value_eur": null,
+      "buyer": "Keski-Pohjanmaan hyvinvointialue",
+      "buyer_business_id": "3221325-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/4137",
+      "documents_url": "https://tarjouspalvelu.fi/soite?id=489582&tpk=87f24406-7dd4-4d0e-8859-33d130550ab9",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "OLD-150373",
+      "notice_number": "2024-150373",
+      "date": "2024-10-25",
+      "type": "ContractNotices",
+      "title": "Mainostuotteet",
+      "cpv": "39294100",
+      "value_eur": null,
+      "buyer": "Keski-Pohjanmaan hyvinvointialue Soite",
+      "buyer_business_id": "3221325-4",
+      "cancelled": false,
+      "link_api": null,
+      "documents_url": "https://tarjouspalvelu.fi/soite?id=530997&tpk=a9185804-5ba7-4f0b-9db7-636eb31b2873",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-46109",
+      "notice_number": "2026-046109",
+      "date": "2026-04-10",
+      "type": "ContractNotices",
+      "title": "Siirtohyllyjen hankinta arkistoon",
+      "cpv": "39131100",
+      "value_eur": null,
+      "buyer": "Keski-Pohjanmaan hyvinvointialue",
+      "buyer_business_id": "3221325-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/46109",
+      "documents_url": "https://tarjouspalvelu.fi/soite?id=598447&tpk=a40a0748-8bcc-4288-a614-87f0422338d5",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-46170",
+      "notice_number": "2026-046170",
+      "date": "2026-04-10",
+      "type": "ContractNotices",
+      "title": "Siirtohyllyjen hankinta arkistoon",
+      "cpv": "39131100",
+      "value_eur": null,
+      "buyer": "Keski-Pohjanmaan hyvinvointialue",
+      "buyer_business_id": "3221325-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/46170",
+      "documents_url": "https://tarjouspalvelu.fi/soite?id=608750&tpk=3cf228d2-8f0c-427c-8e34-c41bbec86c70",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-46237",
+      "notice_number": "2026-046237",
+      "date": "2026-04-13",
+      "type": "ContractAwardNotices",
+      "title": "Siirtohyllyjen hankinta arkistoon",
+      "cpv": "39131100",
+      "value_eur": null,
+      "buyer": "Keski-Pohjanmaan hyvinvointialue",
+      "buyer_business_id": "3221325-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/46237",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-58479",
+      "notice_number": "2026-058479",
+      "date": "2026-10-01",
+      "type": "ContractNotices",
+      "title": "Mainostuotteet 2027 - 2029",
+      "cpv": "39294100",
+      "value_eur": null,
+      "buyer": "Keski-Pohjanmaan hyvinvointialue",
+      "buyer_business_id": "3221325-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/58479",
+      "documents_url": "https://tarjouspalvelu.fi/soite?id=622678&tpk=4c4e88aa-dd87-4f90-9af7-ecf25bdcfb4d",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-60271",
+      "notice_number": "2026-060271",
+      "date": "2026-10-26",
+      "type": "ContractAwardNotices",
+      "title": "Siirtohyllyjen hankinta arkistoon",
+      "cpv": "39131100",
+      "value_eur": null,
+      "buyer": "Keski-Pohjanmaan hyvinvointialue",
+      "buyer_business_id": "3221325-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/60271",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    },
+    {
+      "id": "EF-62403",
+      "notice_number": "2026-062403",
+      "date": "2026-11-18",
+      "type": "PriorInformationNotices",
+      "title": "Noutolokerikkojen hankinta hyvinvointialueen Sote-keskukseen, markkinakartoitus.",
+      "cpv": "39000000",
+      "value_eur": null,
+      "buyer": "Keski-Pohjanmaan hyvinvointialue",
+      "buyer_business_id": "3221325-4",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/62403",
+      "documents_url": "https://tarjouspalvelu.fi/soite?id=638307&tpk=dcfe0e29-7e5d-4732-aae1-8e8831b90d63",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "CPV 39 notice by the same buyer; unrelated product or building (not this project)"
+    }
+  ],
+  "first_match": null,
+  "first_match_note": "No furniture or fit-out call naming the Toholampi fire station found: the only CPV 39 notices by Keski-Pohjanmaan hyvinvointialue since 2023-12 are archive mobile shelving (2026-04, 2026-10); full-text searches for Toholampi and the street address found nothing furniture-related.",
+  "dataset_check": {
+    "viran_dataset_hits": [],
+    "note": "Viran dataset FI coverage is thin before Dec 2025; none of the Hilma furniture notices above for these projects are in it. Hilma API is the primary source."
+  },
+  "buying_route": {
+    "tool": "buying_route.py --buyer (as-of 2026-11-28) and as-of the signal date",
+    "tool_verdict": "OPEN",
+    "tool_verdict_as_of_signal_date": "UNCLEAR",
+    "own_frameworks_or_dps_as_of_signal": [],
+    "past_open_calls_as_of_signal": [],
+    "central_routes_as_of_signal": [
+      {
+        "date": "2024-10-29",
+        "kind": "framework",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Lastenkalusteet",
+        "period": "2024-10-29..2028-10-28"
+      },
+      {
+        "date": "2024-10-08",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+        "period": "2021-01-01..2027-12-31"
+      },
+      {
+        "date": "2024-10-06",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+        "period": "2021-01-01..2027-12-31"
+      },
+      {
+        "date": "2024-10-04",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "period": "2021-01-01..2025-12-31"
+      },
+      {
+        "date": "2024-10-02",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Toimitilakalusteet 2021–2025 (DPS)",
+        "period": "2021-01-01..2025-12-31"
+      }
+    ],
+    "assessed_route": "UNCLEAR",
+    "assessment_note": "As of the signal date no route of the buyer's own found; central routes only. Today's tool verdict is OPEN because of two 2026 archive-shelving calls, which are not building furniture."
+  },
+  "notes": "Small building (about 800 m2, cost estimate EUR 2.6 million); furniture needs are small."
+}

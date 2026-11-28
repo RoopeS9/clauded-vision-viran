@@ -1,0 +1,219 @@
+{
+  "project": "Ähtärin kampus (Sedu vocational college + Ähtäri upper secondary school), new campus building",
+  "buyer": "Seinäjoen koulutuskuntayhtymä (Sedu)",
+  "buyer_business_id": "1007629-5",
+  "other_parties": [],
+  "building_type": "vocational college campus (shared with upper secondary school)",
+  "work_type": "new build",
+  "evidence_ids": [
+    "ev_t4_ahtari_kampus"
+  ],
+  "stated_completion": {
+    "text": "valmistua syksyllä 2025",
+    "month": "2025-09",
+    "month_note": "'syksyllä 2025'; month set to Sep 2025 (first month of autumn); lead anchors on the last day of the period",
+    "quote": "Rakennustöiden on tarkoitus valmistua syksyllä 2025."
+  },
+  "signal_knowable_at": "2023-08-02",
+  "signal_date_basis": "in_document (dateline in saved snapshot)",
+  "search_window": {
+    "cpv_prefix": "39",
+    "buyer_ids_searched": [
+      "1007629-5"
+    ],
+    "from": "30 months before stated completion month (2023-03-01)",
+    "to": "2026-11-28"
+  },
+  "searches_run": [
+    "Hilma eforms search by organisationNationalRegistrationNumber with cpvCodes 39* from the window start to 2026-11-28",
+    "Hilma full-text searches across all buyers for the project and building names, address and furniture words (kalust*, irtokalust*, huonekalu*, sisustu*)",
+    "full notice (base64 eForms XML) read for the award-only case and for the one ambiguous earlier Sedu call (EF-3601)",
+    "buying_route.py as of 2026-11-28 and as of the signal date",
+    "Viran dataset (notices.parquet) by buyer id, project name and furniture title words"
+  ],
+  "candidate_notices": [
+    {
+      "id": "OLD-139004",
+      "notice_number": "2023-139004",
+      "date": "2023-10-27",
+      "type": "PriorInformationNotices",
+      "title": "Tietopyyntö: Irtokalusteiden hankinta",
+      "cpv": "39160000",
+      "value_eur": null,
+      "buyer": "Seinäjoen koulutuskuntayhtymä",
+      "buyer_business_id": "1007629-5",
+      "cancelled": false,
+      "link_api": null,
+      "documents_url": "https://tarjouspalvelu.fi/sedu?id=479614&tpk=f48c674d-b400-438d-9b86-44c03ef93c23",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "Market survey for the Törnävä (Seinäjoki, Törnäväntie 24) campus, not Ähtäri"
+    },
+    {
+      "id": "EF-3601",
+      "notice_number": "2023-003601",
+      "date": "2023-12-24",
+      "type": "ContractNotices",
+      "title": "Irtokalusteiden hankinta",
+      "cpv": "39000000 79930000 79932000 79934000",
+      "value_eur": null,
+      "buyer": "Seinäjoen koulutuskuntayhtymä",
+      "buyer_business_id": "1007629-5",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/3601",
+      "documents_url": "https://tarjouspalvelu.fi/sedu?id=478846&tpk=4fa5fcbf-f85e-4aeb-b5f4-a2afa93afebe",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "Call for first furnishing of the Sedu campus at Törnäväntie 24, Seinäjoki (checked in the full notice), not Ähtäri"
+    },
+    {
+      "id": "EF-8864",
+      "notice_number": "2024-008864",
+      "date": "2024-04-26",
+      "type": "ContractAwardNotices",
+      "title": "Irtokalusteiden hankinta",
+      "cpv": "39000000 79930000 79932000 79934000",
+      "value_eur": null,
+      "buyer": "Seinäjoen koulutuskuntayhtymä",
+      "buyer_business_id": "1007629-5",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/8864",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "Award of the Törnävä furnishing call EF-3601 (Isku Interior Oy)"
+    },
+    {
+      "id": "OLD-153234",
+      "notice_number": "2025-153234",
+      "date": "2025-02-03",
+      "type": "PriorInformationNotices",
+      "title": "Tietopyyntö: Irtokalusteiden hankinta ",
+      "cpv": "39160000 39130000",
+      "value_eur": null,
+      "buyer": "Seinäjoen koulutuskuntayhtymä",
+      "buyer_business_id": "1007629-5",
+      "cancelled": false,
+      "link_api": null,
+      "documents_url": null,
+      "names_project": true,
+      "relevance": "names_project",
+      "why": "Market survey (prior information notice, not a call) for the first furnishing of the new campus in Ähtäri, Tuomarniementie 55: early signal"
+    },
+    {
+      "id": "EF-22065",
+      "notice_number": "2025-022065",
+      "date": "2025-03-20",
+      "type": "ContractNotices",
+      "title": "Irtokalusteiden hankinta, Ähtärin kampus, Tuomarniemi",
+      "cpv": "39000000",
+      "value_eur": null,
+      "buyer": "Seinäjoen koulutuskuntayhtymä",
+      "buyer_business_id": "1007629-5",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/22065",
+      "documents_url": "https://tarjouspalvelu.fi/sedu?id=533370&tpk=3a942769-9148-4fbe-ab80-c7b5ce828229",
+      "names_project": true,
+      "relevance": "names_project",
+      "why": "Call: 'Irtokalusteiden hankinta, Ähtärin kampus, Tuomarniemi', furniture for the Sedu Ähtäri campus new building"
+    },
+    {
+      "id": "EF-28882",
+      "notice_number": "2025-028882",
+      "date": "2025-08-28",
+      "type": "ContractAwardNotices",
+      "title": "Irtokalusteiden hankinta, Ähtärin kampus, Tuomarniemi",
+      "cpv": "39000000",
+      "value_eur": null,
+      "buyer": "Seinäjoen koulutuskuntayhtymä",
+      "buyer_business_id": "1007629-5",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/28882",
+      "documents_url": null,
+      "names_project": true,
+      "relevance": "names_project",
+      "why": "Award of EF-22065 (Oy HM Profiili Ab)"
+    }
+  ],
+  "first_match": {
+    "notice_number": "2025-022065",
+    "id": "EF-22065",
+    "date": "2025-03-20",
+    "type": "ContractNotices",
+    "title": "Irtokalusteiden hankinta, Ähtärin kampus, Tuomarniemi",
+    "call_date": "2025-03-20",
+    "call_date_basis": "call notice published in Hilma 2025-03-20",
+    "buyer": "Seinäjoen koulutuskuntayhtymä",
+    "buyer_business_id": "1007629-5",
+    "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/22065"
+  },
+  "first_match_note": "First call naming the project: EF-22065 on 2025-03-20 ('Irtokalusteiden hankinta, Ähtärin kampus, Tuomarniemi'), awarded EF-28882 on 2025-08-28 (Oy HM Profiili Ab). Earlier market survey OLD-153234 (2025-02-03) names the Ähtäri campus but is a prior information notice, not a call. The two earlier Sedu furniture notices (OLD-139004, EF-3601 of 2023-12-24) are for the Törnävä campus in Seinäjoki (checked in the full notice).",
+  "dataset_check": {
+    "viran_dataset_hits": [
+      {
+        "notice_ref": "hilma:FI:55508_20260825",
+        "notice_type": "competition",
+        "date": "2026-08-25",
+        "title": "Ajokone 1 kpl, Ähtäri, Tuomarniemi",
+        "buyer_name": "Seinäjoen koulutuskuntayhtymä",
+        "buyer_id": "1007629-5"
+      },
+      {
+        "notice_ref": "hilma:FI:59732_20261019",
+        "notice_type": "award",
+        "date": "2026-10-19",
+        "title": "Ajokone 1 kpl, Ähtäri, Tuomarniemi",
+        "buyer_name": "Seinäjoen koulutuskuntayhtymä",
+        "buyer_id": "1007629-5"
+      }
+    ],
+    "note": "Viran dataset FI coverage is thin before Dec 2025; none of the Hilma furniture notices above for these projects are in it. Hilma API is the primary source."
+  },
+  "buying_route": {
+    "tool": "buying_route.py --buyer (as-of 2026-11-28) and as-of the signal date",
+    "tool_verdict": "OPEN",
+    "tool_verdict_as_of_signal_date": "UNCLEAR",
+    "own_frameworks_or_dps_as_of_signal": [],
+    "past_open_calls_as_of_signal": [],
+    "central_routes_as_of_signal": [
+      {
+        "date": "2023-03-26",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "period": "2021-01-01..2025-12-31"
+      },
+      {
+        "date": "2023-03-26",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Toimitilakalusteet 2021–2025 (DPS)",
+        "period": "2021-01-01..2025-12-31"
+      },
+      {
+        "date": "2022-12-10",
+        "kind": "framework",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Opetus- ja oppimisvälineet",
+        "period": "2022-12-10..2026-12-10"
+      },
+      {
+        "date": "2022-06-25",
+        "kind": "framework",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Toimistokalusteiden hankinta ",
+        "period": "2022-06-25..2026-06-25"
+      },
+      {
+        "date": "2022-03-02",
+        "kind": "framework",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Oppimistilojen kalusteiden hankinta",
+        "period": "2022-03-02..2026-03-02"
+      }
+    ],
+    "assessed_route": "UNCLEAR",
+    "assessment_note": "As of the signal date the tool found no own furniture route and only central routes (Hansel DPS, Tuomi frameworks). Sedu later ran its own open calls."
+  },
+  "notes": "Mixed campus: vocational college (Sedu) and Ähtäri upper secondary school (city). Hilma buyer of the furniture call is Sedu."
+}

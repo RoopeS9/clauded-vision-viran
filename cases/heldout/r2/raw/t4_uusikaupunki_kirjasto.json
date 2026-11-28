@@ -1,0 +1,278 @@
+{
+  "project": "Uudenkaupungin pääkirjasto, renovation (about 1,200 m2)",
+  "buyer": "Uudenkaupungin kaupunki",
+  "buyer_business_id": "0144036-6",
+  "other_parties": [],
+  "building_type": "public library (main library)",
+  "work_type": "major renovation",
+  "evidence_ids": [
+    "ev_t4_uusikaupunki_kirjasto"
+  ],
+  "stated_completion": {
+    "text": "valmistuvat huhtikuussa",
+    "month": "2025-04",
+    "month_note": "stated month April 2025; refers to the contractor's works, with furnishing and the library move to follow (library moves in by summer at the latest)",
+    "quote": "– Urakoitsijan työt valmistuvat huhtikuussa, kertoo hankkeen pääurakoitsijana toimivan Rakennus Lehtosen työmaapäällikkö Henrik Jalonen."
+  },
+  "signal_knowable_at": "2025-01-13",
+  "signal_date_basis": "in_document (dateline in saved snapshot)",
+  "search_window": {
+    "cpv_prefix": "39",
+    "buyer_ids_searched": [
+      "0144036-6"
+    ],
+    "from": "30 months before stated completion month (2022-10-01)",
+    "to": "2026-11-28"
+  },
+  "searches_run": [
+    "Hilma eforms search by organisationNationalRegistrationNumber with cpvCodes 39* from the window start to 2026-11-28",
+    "Hilma full-text searches across all buyers for the project and building names, address and furniture words (kalust*, irtokalust*, huonekalu*, sisustu*)",
+    "full notice (base64 eForms XML) read for the award-only case and for the one ambiguous earlier Sedu call (EF-3601)",
+    "buying_route.py as of 2026-11-28 and as of the signal date",
+    "Viran dataset (notices.parquet) by buyer id, project name and furniture title words"
+  ],
+  "candidate_notices": [
+    {
+      "id": "OLD-141442",
+      "notice_number": "2024-141442",
+      "date": "2024-01-25",
+      "type": "PriorInformationNotices",
+      "title": "Tietopyyntö: Wintteri-monitoimijatalon irtokalusteiden hankinta",
+      "cpv": "39100000",
+      "value_eur": null,
+      "buyer": "Uudenkaupungin kaupunki",
+      "buyer_business_id": "0144036-6",
+      "cancelled": false,
+      "link_api": null,
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "Wintteri multi-activity house, a different building"
+    },
+    {
+      "id": "EF-8904",
+      "notice_number": "2024-008904",
+      "date": "2024-04-28",
+      "type": "ContractNotices",
+      "title": "Wintteri-monitoimijatalon irtokalusteiden hankinta",
+      "cpv": "39000000 39160000 39100000 39130000",
+      "value_eur": null,
+      "buyer": "Uudenkaupungin kaupunki",
+      "buyer_business_id": "0144036-6",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/8904",
+      "documents_url": "https://tarjouspalvelu.fi/uusikaupunki?id=472334&tpk=369ab317-41bf-4ce8-9f28-c1bbdb4a00c2",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "Wintteri multi-activity house furniture"
+    },
+    {
+      "id": "OLD-145680",
+      "notice_number": "2024-145680",
+      "date": "2024-05-02",
+      "type": "ContractNotices",
+      "title": "Keittiön kalusteiden ja laitteiden hankinta, Päiväkoti Lokki Joonatan",
+      "cpv": "39314000",
+      "value_eur": null,
+      "buyer": "Uudenkaupungin kaupunki",
+      "buyer_business_id": "0144036-6",
+      "cancelled": false,
+      "link_api": null,
+      "documents_url": "https://tarjouspalvelu.fi/uusikaupunki?id=502396&tpk=3c9ccd01-9179-416d-b3a3-eca003f856ee",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "Kitchen equipment for daycare Lokki Joonatan"
+    },
+    {
+      "id": "EF-12505",
+      "notice_number": "2024-012505",
+      "date": "2024-08-02",
+      "type": "ContractNotices",
+      "title": "Wintteri-monitoimijatalon irtokalusteiden hankinta",
+      "cpv": "39000000 39160000 39100000 39130000",
+      "value_eur": null,
+      "buyer": "Uudenkaupungin kaupunki",
+      "buyer_business_id": "0144036-6",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/12505",
+      "documents_url": "https://tarjouspalvelu.fi/uusikaupunki?id=517457&tpk=91d124b7-a19c-4570-94d6-87ef95ef8a0f",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "Wintteri multi-activity house furniture (repeat)"
+    },
+    {
+      "id": "EF-13615",
+      "notice_number": "2024-013615",
+      "date": "2024-09-04",
+      "type": "ContractNotices",
+      "title": "Wintteri- monitoimijatalon teknisen työn opetustilojen välineiden hankinta",
+      "cpv": "39160000",
+      "value_eur": null,
+      "buyer": "Uudenkaupungin kaupunki",
+      "buyer_business_id": "0144036-6",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/13615",
+      "documents_url": "https://tarjouspalvelu.fi/uusikaupunki?id=523568&tpk=d5bc40fb-4f9d-425d-93e6-3e0521a3d9ce",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product",
+      "why": "Wintteri technical-work teaching equipment"
+    },
+    {
+      "id": "EF-20465",
+      "notice_number": "2025-020465",
+      "date": "2025-02-13",
+      "type": "ContractNotices",
+      "title": "Pääkirjaston irtokalusteiden hankinta / Hyllykalusteet",
+      "cpv": "39000000 39155000",
+      "value_eur": null,
+      "buyer": "Uudenkaupungin kaupunki",
+      "buyer_business_id": "0144036-6",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/20465",
+      "documents_url": "https://tarjouspalvelu.fi/uusikaupunki?id=510016&tpk=1ac12df3-afc7-47ce-a0d1-bddca0b262dc",
+      "names_project": true,
+      "relevance": "names_project",
+      "why": "Call: main library furnishing, shelving part; the other furniture to be tendered later"
+    },
+    {
+      "id": "EF-24699",
+      "notice_number": "2025-024699",
+      "date": "2025-05-15",
+      "type": "ContractNotices",
+      "title": "Pääkirjaston irtokalusteiden hankinta / Muut kalusteet",
+      "cpv": "39000000 39155000",
+      "value_eur": null,
+      "buyer": "Uudenkaupungin kaupunki",
+      "buyer_business_id": "0144036-6",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/24699",
+      "documents_url": "https://tarjouspalvelu.fi/uusikaupunki?id=540690&tpk=592178f2-fc21-4045-87bf-816d744283af",
+      "names_project": true,
+      "relevance": "names_project",
+      "why": "Call: main library furnishing, other furniture"
+    },
+    {
+      "id": "EF-30970",
+      "notice_number": "2025-030970",
+      "date": "2025-10-01",
+      "type": "ContractAwardNotices",
+      "title": "Pääkirjaston irtokalusteiden hankinta / Hyllykalusteet",
+      "cpv": "39000000 39155000",
+      "value_eur": null,
+      "buyer": "Uudenkaupungin kaupunki",
+      "buyer_business_id": "0144036-6",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/30970",
+      "documents_url": null,
+      "names_project": true,
+      "relevance": "names_project",
+      "why": "Award of EF-20465 (F-inno Oy)"
+    },
+    {
+      "id": "EF-30972",
+      "notice_number": "2025-030972",
+      "date": "2025-10-01",
+      "type": "ContractAwardNotices",
+      "title": "Pääkirjaston irtokalusteiden hankinta / Muut kalusteet",
+      "cpv": "39000000 39155000",
+      "value_eur": null,
+      "buyer": "Uudenkaupungin kaupunki",
+      "buyer_business_id": "0144036-6",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/30972",
+      "documents_url": null,
+      "names_project": true,
+      "relevance": "names_project",
+      "why": "Award of EF-24699 (five suppliers)"
+    }
+  ],
+  "first_match": {
+    "notice_number": "2025-020465",
+    "id": "EF-20465",
+    "date": "2025-02-13",
+    "type": "ContractNotices",
+    "title": "Pääkirjaston irtokalusteiden hankinta / Hyllykalusteet",
+    "call_date": "2025-02-13",
+    "call_date_basis": "call notice published in Hilma 2025-02-13",
+    "buyer": "Uudenkaupungin kaupunki",
+    "buyer_business_id": "0144036-6",
+    "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/20465"
+  },
+  "first_match_note": "First call naming the project: EF-20465 on 2025-02-13 (main library shelving), then EF-24699 on 2025-05-15 (other furniture). Both after the 13.1.2025 announcement; the announcement text itself says the furniture tender documents were nearly ready.",
+  "dataset_check": {
+    "viran_dataset_hits": [],
+    "note": "Viran dataset FI coverage is thin before Dec 2025; none of the Hilma furniture notices above for these projects are in it. Hilma API is the primary source."
+  },
+  "buying_route": {
+    "tool": "buying_route.py --buyer (as-of 2026-11-28) and as-of the signal date",
+    "tool_verdict": "OPEN",
+    "tool_verdict_as_of_signal_date": "OPEN",
+    "own_frameworks_or_dps_as_of_signal": [],
+    "past_open_calls_as_of_signal": [
+      {
+        "date": "2024-09-04",
+        "notice": "2024-013615",
+        "buyer": "Uudenkaupungin kaupunki",
+        "title": "Wintteri- monitoimijatalon teknisen työn opetustilojen välineiden hankinta"
+      },
+      {
+        "date": "2024-08-02",
+        "notice": "2024-012505",
+        "buyer": "Uudenkaupungin kaupunki",
+        "title": "Wintteri-monitoimijatalon irtokalusteiden hankinta"
+      },
+      {
+        "date": "2024-05-02",
+        "notice": "2024-145680",
+        "buyer": "Uudenkaupungin kaupunki",
+        "title": "Keittiön kalusteiden ja laitteiden hankinta, Päiväkoti Lokki Joonatan"
+      },
+      {
+        "date": "2024-04-28",
+        "notice": "2024-008904",
+        "buyer": "Uudenkaupungin kaupunki",
+        "title": "Wintteri-monitoimijatalon irtokalusteiden hankinta"
+      }
+    ],
+    "central_routes_as_of_signal": [
+      {
+        "date": "2024-10-29",
+        "kind": "framework",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Lastenkalusteet",
+        "period": "2024-10-29..2028-10-28"
+      },
+      {
+        "date": "2024-10-08",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+        "period": "2021-01-01..2027-12-31"
+      },
+      {
+        "date": "2024-10-06",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+        "period": "2021-01-01..2027-12-31"
+      },
+      {
+        "date": "2024-10-04",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "period": "2021-01-01..2025-12-31"
+      },
+      {
+        "date": "2024-10-02",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Toimitilakalusteet 2021–2025 (DPS)",
+        "period": "2021-01-01..2025-12-31"
+      }
+    ],
+    "assessed_route": "OPEN",
+    "assessment_note": "Tool verdict OPEN: own open furniture calls 2024 (Wintteri house) before the announcement."
+  },
+  "notes": "Stated April 2025 is the contractor's works completion, not the opening. Furnishing and move followed. The announcement text already says the furniture tender documents were nearly ready."
+}
