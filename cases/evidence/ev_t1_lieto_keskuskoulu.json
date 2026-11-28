@@ -1,0 +1,48 @@
+{
+  "evidence": {
+    "id": "ev_t1_lieto_keskuskoulu",
+    "source_type": "municipal_news",
+    "url": "https://www.lieto.fi/pitka-odotus-paattyy-keskuskoululla-lyodaan-kuokka-maahan",
+    "title": "Pitkä odotus päättyy – Keskuskoululla lyödään kuokka maahan",
+    "publisher": "Liedon kaupunki",
+    "language": "fi",
+    "published_at": "2024-03-28",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/811e568af74c.txt",
+    "excerpt": "NCC Suomi rakentaa koulunmäelle uuden yläkoulun. Rakennustyöt alkavat kuun vaihteessa ja uusi noin 500 oppilaan koulurakennus valmistuu keväällä 2026.",
+    "excerpt_en": "NCC Suomi builds a new lower secondary school; works start at the turn of the month and the new school for about 500 pupils is completed in spring 2026.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "NCC Suomi builds a new lower secondary school; works start at the turn of the month and the new school for about 500 pupils is completed in spring 2026.",
+        "quote": "NCC Suomi rakentaa koulunmäelle uuden yläkoulun. Rakennustyöt alkavat kuun vaihteessa ja uusi noin 500 oppilaan koulurakennus valmistuu keväällä 2026."
+      },
+      {
+        "key": "other",
+        "value": "published 2024-03-28",
+        "quote": "28.3.2024 (Päivitetty: 8.5.2024) Tiedote"
+      },
+      {
+        "key": "supplier",
+        "value": "NCC Suomi Oy (KVR)",
+        "quote": "Kilpailutuksen voittanut NCC Suomi vastaa jatkossa suunnittelusta, pääurakoinnista, aliurakoista sekä budjetissa ja aikataulussa pysymisestä."
+      },
+      {
+        "key": "other",
+        "value": "Total project cost 22.6 million EUR",
+        "quote": "Hankkeen kokonaiskustannukset Liedon kaupungille ovat 22,6 miljoonaa euroa"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2026-05-31",
+      "date_is_forecast": true,
+      "quote": "NCC Suomi rakentaa koulunmäelle uuden yläkoulun. Rakennustyöt alkavat kuun vaihteessa ja uusi noin 500 oppilaan koulurakennus valmistuu keväällä 2026."
+    }
+  ],
+  "about_project": true
+}

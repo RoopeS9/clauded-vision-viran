@@ -1,0 +1,385 @@
+# url: https://www.hankintailmoitukset.fi/fi/public/procedure/24827/enotice/61695/
+# retrieved_at: 2026-11-28
+# source: Hilma API /avp-eforms/external-read/v1/notice/61695 (base64 eForms XML), decoded and flattened to 'Element [attributes]: text'; contact persons omitted
+
+Hilma notice id: 61695
+Notice number: 2026-061695
+Hilma datePublished: 2026-11-12T03:05:02.218Z
+Published (Helsinki date): 2026-11-12
+
+TransmissionDate: 2026-11-10+00:00
+TransmissionTime: 15:27:42+00:00
+NoticeResult/TotalAmount [EUR]: 286600
+ID [result]: RES-0001
+TenderResultCode [winner-selection-status]: selec-w
+ID [tender]: TEN-0001
+StatisticsCode [received-submission-type]: tenders
+ReceivedSubmissionsStatistics/StatisticsNumeric: 5
+ID [contract]: CON-0001
+ID [Lot]: LOT-0001
+ID [result]: RES-0002
+TenderResultCode [winner-selection-status]: selec-w
+ID [tender]: TEN-0002
+StatisticsCode [received-submission-type]: tenders
+ReceivedSubmissionsStatistics/StatisticsNumeric: 3
+ID [contract]: CON-0002
+ID [Lot]: LOT-0002
+ID [result]: RES-0003
+TenderResultCode [winner-selection-status]: selec-w
+ID [tender]: TEN-0003
+StatisticsCode [received-submission-type]: tenders
+ReceivedSubmissionsStatistics/StatisticsNumeric: 2
+ID [contract]: CON-0003
+ID [Lot]: LOT-0003
+ID [result]: RES-0004
+TenderResultCode [winner-selection-status]: selec-w
+ID [tender]: TEN-0004
+StatisticsCode [received-submission-type]: tenders
+ReceivedSubmissionsStatistics/StatisticsNumeric: 3
+ID [contract]: CON-0004
+ID [Lot]: LOT-0004
+ID [tender]: TEN-0001
+LegalMonetaryTotal/PayableAmount [EUR]: 97796.2
+TermCode [applicability]: no
+ID [tendering-party]: TPA-0002
+ID [Lot]: LOT-0001
+ID: Ergotekniikka Oy Tuolitalo
+ID [tender]: TEN-0002
+LegalMonetaryTotal/PayableAmount [EUR]: 151157.27
+TermCode [applicability]: no
+ID [tendering-party]: TPA-0001
+ID [Lot]: LOT-0002
+ID: Visu Kaluste Oy
+ID [tender]: TEN-0003
+LegalMonetaryTotal/PayableAmount [EUR]: 7022
+TermCode [applicability]: no
+ID [tendering-party]: TPA-0003
+ID [Lot]: LOT-0003
+ID: Putkiaivot Oy
+ID [tender]: TEN-0004
+LegalMonetaryTotal/PayableAmount [EUR]: 30825.12
+TermCode [applicability]: no
+ID [tendering-party]: TPA-0001
+ID [Lot]: LOT-0004
+ID: Visu Kaluste Oy
+ID [contract]: CON-0001
+SettledContract/IssueDate: 2026-05-11+03:00
+ID: Ergotekniikka Oy Tuolitalo
+ID [tender]: TEN-0001
+ID [contract]: CON-0002
+SettledContract/IssueDate: 2026-05-11+03:00
+ID: VisuKaluste Oy
+ID [tender]: TEN-0002
+ID [contract]: CON-0003
+SettledContract/IssueDate: 2026-05-11+03:00
+ID: Putkiaivot Oy
+ID [tender]: TEN-0003
+ID [contract]: CON-0004
+SettledContract/IssueDate: 2026-05-11+03:00
+ID: Visu Kaluste Oy
+ID [tender]: TEN-0004
+ID [tendering-party]: TPA-0001
+ID [organization]: ORG-0003
+ID [tendering-party]: TPA-0002
+ID [organization]: ORG-0004
+ID [tendering-party]: TPA-0003
+ID [organization]: ORG-0005
+SubTypeCode [notice-subtype]: 29
+WebsiteURI: http://www.oikeus.fi/markkinaoikeus
+ID [organization]: ORG-0001
+Name [FIN]: Markkinaoikeus
+StreetName: Radanrakentajantie 5
+CityName: Helsinki
+PostalZone: 00520
+CountrySubentityCode [nuts]: FI1B1
+IdentificationCode [country]: FIN
+CompanyID: 3006157-6
+AcquiringCPBIndicator: false
+AwardingCPBIndicator: false
+WebsiteURI: http://www.tuni.fi
+ID [organization]: ORG-0002
+Name [FIN]: Tampereen korkeakoulusäätiö sr
+CityName: Tampere
+PostalZone: 33100
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+CompanyID: 2844561-8
+CompanySizeCode [economic-operator-size]: sme
+ID [organization]: ORG-0003
+Name [FIN]: Visu Kaluste Oy
+StreetName: Eeliksentie 6
+CityName: Visuvesi
+PostalZone: 34870
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+CompanyID: FI26635776
+CompanySizeCode [economic-operator-size]: sme
+ID [organization]: ORG-0004
+Name [FIN]: Ergotekniikka Oy Tuolitalo
+StreetName: Arabiankatu 12
+CityName: Helsinki
+PostalZone: 00560
+CountrySubentityCode [nuts]: FI1B1
+IdentificationCode [country]: FIN
+CompanyID: 0658698-9
+CompanySizeCode [economic-operator-size]: sme
+ID [organization]: ORG-0005
+Name [FIN]: Putkiaivot Oy
+StreetName: Pursimiehenkatu 8B
+CityName: Salo
+PostalZone: 24100
+CountrySubentityCode [nuts]: FI1C1
+IdentificationCode [country]: FIN
+CompanyID: 2294558-2
+WebsiteURI: http://hankintailmoitukset.fi
+ID [organization]: ORG-0006
+Name [FIN]: Hansel Oy (Hilma)
+StreetName: Mannerheiminaukio 1a
+CityName: Helsinki
+PostalZone: 00100
+CountrySubentityCode [nuts]: FI1B1
+IdentificationCode [country]: FIN
+CompanyID: FI09880841
+UBLVersionID: 2.3
+CustomizationID: eforms-sdk-1.13
+ID [notice-id]: dd098d65-49a0-4516-b9c9-1da3b2774622
+ContractFolderID: 091d7487-5d8d-4f2f-b26f-7d20a4b11b74
+ContractAwardNotice/IssueDate: 2026-11-10+02:00
+IssueTime: 17:27:41+02:00
+VersionID: 01
+RegulatoryDomain: 32014L0024
+NoticeTypeCode [result]: can-standard
+NoticeLanguageCode: FIN
+PartyTypeCode [buyer-legal-type]: body-pl
+ActivityTypeCode [authority-activity]: education
+ID [organization]: ORG-0002
+ServiceTypeCode [organisation-role]: ted-esen
+ID [organization]: ORG-0006
+Description [FIN]: Hankinnassa noudatetaan lakia julkisista hankinnoista ja käyttöoikeussopimuksista (1397/2016, "hankintalaki"). Kyseessä on EU-kynnysarvon ylittävä hankinta. Hankintamenettelynä käytetään hankintalain 32 §:n mukaista avointa menettelyä.
+
+HANKINTAMENETTELYN KULKU
+
+Hankintamenettelyn vaiheet ovat tarjousten vastaanottamisen jälkeen pääpiirteittäin seuraavat:
+
+- Hankintayksikkö avaa tarjoukset;
+- Hankintayksikkö tarkastaa tarjoajien soveltuvuuden;
+- Hankintayksikkö tarkastaa tarjousten tarjouspyynnön mukaisuuden;
+- Hankintayksikkö vertailee tarjoukset;
+- Hankintayksikkö tekee hankintapäätöksen ja antaa sen tiedoksi tarjoajille;
+- Hankintayksikkö pyytää ja tarkastaa valitun tarjoajan soveltuvuutta koskevat todistukset ja selvitykset; sekä
+- Hankintayksikkö solmii sopimuksen valitun tarjoajan kanssa laissa säädetyn valitus- ja odotusajan (14 päivää) kuluttua.
+
+Hankintasopimus ei synny vielä hankintapäätöksestä tiedottamalla vaan vasta, kun odotusaika ja valitusaika (14 päivää) ovat kuluneet, ja kun Hankintayksikkö ja hankintapäätöksellä valittu tarjoaja ovat allekirjoittaneet sopimuksen. 
+
+Hankintayksiköllä on oikeus hylätä tarjouspyyntöä vastaamattomat tai puutteelliset tarjoukset.
+
+OSATARJOUKSET
+
+Osatarjoukset ovat sallittuja osa-alueittain. Osa-alueen sisäiset osatarjoukset ovat sallittuja. Tarjoaja voi halutessaan jättää osa-alueen sisällä yksittäisiä tuoterivejä tyhjiksi alla kohdassa TYHJÄT TUOTERIVIT kuvatulla tavalla.
+
+TYHJÄT TUOTERIVIT
+
+Osa-alue 1 Laboratoriotuolit: Tarjoajan on mahdollista jättää yhteensä kolme (3) tuoteriviä tyhjäksi/tarjoamatta. 
+Osa-alue 2 Laboratoriopöydät: Tarjoajan on mahdollista jättää yhteensä seitsemän (7) tuoteriviä tyhjäksi/tarjoamatta. 
+Osa-alue 3 Laboratoriovaunut: Tarjoajan on mahdollista jättää yhteensä yksi (1) tuoteriviä tyhjäksi/tarjoamatta. 
+Osa-alue 4 Laboratoriokaapit: Tarjoajan on mahdollista jättää yhteensä kolme (3) tuoteriviä tyhjäksi/tarjoamatta. 
+
+Tyhjäksi jätettyihin tuoteriveihin lisätään kyseisen tuotteen osalta kallein tarjouspyynnön mukaisessa tarjouksessa tarjottu kyseisen tuotteen hinta. Jos kyseisen tuotteen osalta ei saada lainkaan tarjouksia, kyseistä tuotetta ei huomioida vertailussa. Jos tarjoajan tarjoama tuote ei täytä tuotteelle asetettuja vähimmäisvaatimuksia, kyseinen tuoterivi katsotaan tyhjäksi ja siihen sovelletaan yllä esitettyä sääntöä. Mikäli tyhjiä ja/tai tarjouspyynnön vastaisia tuoterivejä on enemmän kuin yksi (1), kolme (3) tai seitsemän (7) osa-alueesta riippuen, hylätään tarjoajan kyseistä osa-aluetta koskeva tarjous tarjouspyynnön vastaisena.
+
+Jos tarjouskilpailun perusteella valitaan toimittaja, jolla on tyhjiä tuoterivejä, Hankintayksikkö valitsee näihin tuoteriveihin tarjoajan, joka on tarjonnut kyseistä tuoteriviä kaikista edullisimmin.
+
+RINNAKKAISET TARJOUKSET
+
+Rinnakkaiset tarjoukset eivät ole sallittuja.
+ProcedureCode [procurement-procedure-type]: open
+ID [notice-id-ref]: 652a3d0c-3573-40f2-aec0-125bde5f317c-01
+ProcessReasonCode [accelerated-procedure]: false
+ID: TAU/8277/2025
+Name [FIN]: Noodin laboratoriokalusteiden hankinta
+Description [FIN]: Tampereen korkeakoulusäätiö Sr (jäljempänä "Hankintayksikkö" tai "Tilaaja") pyytää tarjousta Noodin laboratoriokalusteista tarjouspyynnön liitteineen mukaisesti. 
+
+Kokeellisen tutkimuksen keskittymä Noodin uudisrakennus valmistuu Hervannan kampukselle osoitteeseen Korkeakoulunkatu 7, 33720 Tampere.
+
+Kalusteiden toimituksen aikataulu on vuoden 2026 toukokuun lopulla kohteen valmistumisen yhteydessä. Toimittajalla tulee olla valmius aloittaa kalustaminen toukokuun 2026 aikana, mikäli kohteen valmistuminen sen mahdollistaa. Tilaaja tarkentaa aikataulua ja kalustamisjärjestystä valitun toimittajan kanssa. Toimituksen ja kalustamisen tulee olla valmis heinäkuussa 2026.
+
+Edellä mainitusta poiketen osa-alueen 1 Laboratoriotuolien toimitus heinä-elokuu 2026. Toimituksen ja kalustamisen tulee olla valmis elokuussa 2026.
+
+Hankinnassa on neljä (4) osa-aluetta:
+1. Osa-alue: Laboratoriotuolit 
+2. Osa-alue: Laboratoriopöydät
+3. Osa-alue: Laboratoriovaunut
+4. Osa-alue: Laboratoriokaapit
+
+Tarjoaja voi tarjota yhtä (1) tai useampaa osa-aluetta. Hankintayksikkö valitsee osa-alueittain sopimustoimittajaksi yhden (1) tarjoajan, jonka kanssa hankintasopimus tehdään. Jos tarjouskilpailun perusteella valitaan toimittaja, jolla on tyhjiä tuoterivejä, Hankintayksikkö valitsee, jäljempänä selostetusti, näihin tuoteriveihin tarjoajan, joka on tarjonnut kyseistä tuoteriviä kaikista edullisimmin.
+
+Hankinnan kohteena olevat tuotteet ovat kuvattuna tarkemmin tarjouspyynnössä ja sen liitteillä. Kalustelistaus tuotteista ja niiden laatuvaatimuksista ilmoitetaan liitteellä 1 Tuoteliite.
+
+Tarjouspyyntöasiakirjoissa esitetyt hankintamäärät ovat arvioita, eikä sopimus muodosta tilaajalle määräostovelvoitetta. Kalustemäärät tarkennetaan tilauksen yhteydessä.
+
+Hankintayksikkö varaa oikeuden lisähankintamahdollisuutena tilata täydennyskalustusta 31.8.2027 asti. Täydennyskalustusta voidaan tilata kohteeseen esimerkiksi korvaamaan, täydentämään ja/tai laajentamaan toimitettua tuotevalikoimaa ja -määrää. Lisähankintamahdollisuudessa kyse on Hankintayksikön oikeudesta, ei velvollisuudesta. Valittavalla toimittajalla ei ole yksinoikeutta toimittaa tuotteita Hankintayksikölle.
+ProcurementTypeCode [contract-nature]: supplies
+ItemClassificationCode [cpv]: 39180000
+ItemClassificationCode [cpv]: 39112000
+ItemClassificationCode [cpv]: 39121200
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+ID [Lot]: LOT-0001
+FundingProgramCode [eu-funded]: no-eu-funds
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 50
+AwardingCriterionTypeCode [award-criterion-type]: price
+Name [FIN]: Halvinta hinta
+Description [FIN]: Halvimman vertailuhinnan antanut tarjoaja saa 50p. Muiden tarjoajien hintapisteet lasketaan seuraavasti: halvin vertailuhinta / tarjoajan vertailuhinta x 50p = tarjoajan hintapisteet.
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 50
+AwardingCriterionTypeCode [award-criterion-type]: quality
+Name [FIN]: Laatu
+Description [FIN]: Laatu arvioidaan koekäytön perusteella. Laatupisteet ovat kiinteistä lisäpisteitä, jotka lisätään tarjoajan hintapisteisiin.
+Description [FIN]: Hankintasopimus ei synny vielä hankintapäätöksestä tiedottamalla vaan vasta, kun odotusaika ja valitusaika (14 päivää) ovat kuluneet, ja kun Hankintayksikkö ja hankintapäätöksellä valittu tarjoaja ovat allekirjoittaneet sopimuksen.
+ID [organization]: ORG-0001
+GovernmentAgreementConstraintIndicator: true
+AuctionConstraintIndicator: false
+ContractingSystemTypeCode [dps-usage]: none
+ContractingSystemTypeCode [framework-agreement]: none
+ID: 1-0
+Name [FIN]: Osa-alue 1: Laboratoriotilojen tuolit
+Description [FIN]: Osa-alue 1 hankinta sisältää laboratoriotilojen kalustuksen tuolien osalta. 
+
+Hankinnan kohteena olevat tuotteet ovat kuvattuna tarkemmin tarjouspyynnössä ja sen liitteissä. Kalustelistaus laatuvaatimuksineen ilmoitetaan liitteellä (liite 1 Tuoteliite).
+ProcurementTypeCode [contract-nature]: supplies
+ProcurementTypeCode [social-objective]: hum-right
+ItemClassificationCode [cpv]: 39180000
+ItemClassificationCode [cpv]: 39112000
+StreetName: Korkeakoulunkatu 7
+CityName: Tampere
+PostalZone: 33720
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+PlannedPeriod/StartDate: 2026-05-01+03:00
+PlannedPeriod/EndDate: 2026-08-31+03:00
+ID [Lot]: LOT-0002
+FundingProgramCode [eu-funded]: no-eu-funds
+ParameterCode [number-fixed]: fix-tot
+ParameterNumeric: 100
+AwardingCriterionTypeCode [award-criterion-type]: price
+Name [FIN]: Halvin hinta
+Description [FIN]: Tarjouksen vertailuperusteena on halvin hinta. Halvimman hinnan antanut
+tarjoaja saa 100 pistettä.
+Description [FIN]: Sopimus ei synny vielä päätöksestä ilmoittamalla vaan vasta, kun valitusaika ja odotusaika (14 päivää) on kulunut ja kun molemmat osapuolet ovat allekirjoittaneet sopimuksen.
+ID [organization]: ORG-0001
+GovernmentAgreementConstraintIndicator: true
+AuctionConstraintIndicator: false
+ContractingSystemTypeCode [dps-usage]: none
+ContractingSystemTypeCode [framework-agreement]: none
+ID: 2-1
+Name [FIN]: Osa-alue 2: Laboratoriotilojen pöydät
+Description [FIN]: Osa-alue 2 hankinta sisältää laboratoriotilojen kalustuksen pöytien osalta.
+
+Hankinnan kohteena olevat tuotteet ovat kuvattuna tarkemmin tarjouspyynnössä ja sen liitteissä. Kalustelistaus laatuvaatimuksineen ilmoitetaan liitteellä (liite 1 Tuoteliite).
+ProcurementTypeCode [contract-nature]: supplies
+ProcurementTypeCode [social-objective]: hum-right
+ItemClassificationCode [cpv]: 39180000
+ItemClassificationCode [cpv]: 39121200
+StreetName: Korkeakoulunkatu 7
+CityName: Tampere
+PostalZone: 33720
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+PlannedPeriod/StartDate: 2026-05-01+03:00
+PlannedPeriod/EndDate: 2026-08-31+03:00
+ID [Lot]: LOT-0003
+FundingProgramCode [eu-funded]: no-eu-funds
+ParameterCode [number-fixed]: fix-tot
+ParameterNumeric: 100
+AwardingCriterionTypeCode [award-criterion-type]: price
+Name [FIN]: Halvin hinta
+Description [FIN]: Tarjouksen vertailuperusteena on halvin hinta. Halvimman hinnan antanut
+tarjoaja saa 100 pistettä.
+Description [FIN]: Hankintasopimus ei synny vielä hankintapäätöksestä tiedottamalla vaan vasta,
+kun odotusaika ja valitusaika (14 päivää) ovat kuluneet, ja kun Hankintayksikkö ja
+hankintapäätöksellä valittu tarjoaja ovat allekirjoittaneet sopimuksen.
+ID [organization]: ORG-0001
+GovernmentAgreementConstraintIndicator: true
+AuctionConstraintIndicator: false
+ContractingSystemTypeCode [dps-usage]: none
+ContractingSystemTypeCode [framework-agreement]: none
+ID: 3-2
+Name [FIN]: Osa-alue 3: Laboratoriovaunut
+Description [FIN]: Osa-alue 3 hankinta sisältää laboratoriotilojen kalustuksen laboratoriovaunujen osalta. 
+
+Hankinnan kohteena olevat tuotteet ovat kuvattuna tarkemmin tarjouspyynnössä ja sen liitteissä. Kalustelistaus laatuvaatimuksineen ilmoitetaan liitteellä (liite 1 Tuoteliite).
+ProcurementTypeCode [contract-nature]: supplies
+ProcurementTypeCode [social-objective]: hum-right
+ItemClassificationCode [cpv]: 39180000
+StreetName: Korkeakoulunkatu 7
+CityName: Tampere
+PostalZone: 33720
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+PlannedPeriod/StartDate: 2026-05-01+03:00
+PlannedPeriod/EndDate: 2026-08-31+03:00
+ID [Lot]: LOT-0004
+FundingProgramCode [eu-funded]: no-eu-funds
+ParameterCode [number-fixed]: fix-tot
+ParameterNumeric: 100
+AwardingCriterionTypeCode [award-criterion-type]: price
+Name [FIN]: Halvin hinta
+Description [FIN]: Tarjouksen vertailuperusteena on halvin hinta. Halvimman hinnan antanut
+tarjoaja saa 100 pistettä.
+Description [FIN]: Hankintasopimus ei synny vielä hankintapäätöksestä tiedottamalla vaan vasta, kun odotusaika ja valitusaika (14 päivää) ovat kuluneet, ja kun Hankintayksikkö ja hankintapäätöksellä valittu tarjoaja ovat allekirjoittaneet sopimuksen
+ID [organization]: ORG-0001
+GovernmentAgreementConstraintIndicator: true
+AuctionConstraintIndicator: false
+ContractingSystemTypeCode [dps-usage]: none
+ContractingSystemTypeCode [framework-agreement]: none
+ID: 4-3
+Name [FIN]: Osa-alue 4: Laboratoriokaapit
+Description [FIN]: Osa-alue 1 hankinta sisältää laboratoriotilojen kalustuksen laboratoriokaappien osalta. 
+
+Hankinnan kohteena olevat tuotteet ovat kuvattuna tarkemmin tarjouspyynnössä ja sen liitteissä. Kalustelistaus laatuvaatimuksineen ilmoitetaan liitteellä (liite 1 Tuoteliite).
+ProcurementTypeCode [contract-nature]: supplies
+ProcurementTypeCode [social-objective]: hum-right
+ItemClassificationCode [cpv]: 39180000
+StreetName: Korkeakoulunkatu 7
+CityName: Tampere
+PostalZone: 33720
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+PlannedPeriod/StartDate: 2026-05-01+03:00
+PlannedPeriod/EndDate: 2026-08-31+03:00
+AwardDate: 2000-01-01Z
+ContractValueAmount [EUR]: 97700
+ID: CON-0001
+ContractValueAmount [EUR]: 151100
+ID: CON-0002
+ContractValueAmount [EUR]: 7000
+ID: CON-0003
+ContractValueAmount [EUR]: 30800
+ID: CON-0004
+ParentObject: LOT-0001
+Identifier: QQ/26/024827/001
+ParentObject: LOT-0002
+Identifier: QQ/26/024827/002
+ParentObject: LOT-0003
+Identifier: QQ/26/024827/003
+ParentObject: LOT-0004
+Identifier: QQ/26/024827/004
+ParentObject: CON-0001
+Identifier: QQ/26/024827/CON001
+ParentObject: CON-0002
+Identifier: QQ/26/024827/CON002
+ParentObject: CON-0003
+Identifier: QQ/26/024827/CON003
+ParentObject: CON-0004
+Identifier: QQ/26/024827/CON004
+
+# --- derived from the LotResult and LotTender elements above (our rendering, not Hilma text) ---
+LOT-0001: tenders received 5
+LOT-0002: tenders received 3
+LOT-0003: tenders received 2
+LOT-0004: tenders received 3
+LOT-0001: winning tender value 97796.2 EUR
+LOT-0002: winning tender value 151157.27 EUR
+LOT-0003: winning tender value 7022 EUR
+LOT-0004: winning tender value 30825.12 EUR
+Sum of winning tender values: 286800.59 EUR

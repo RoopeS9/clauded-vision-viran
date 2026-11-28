@@ -1,0 +1,763 @@
+[
+ {
+  "id": "EF-37017",
+  "date": "2025-12-21",
+  "type": "call",
+  "cpv": "39180000 39112000 39121200",
+  "matched": [
+   "noodi"
+  ],
+  "title": "Noodin laboratoriokalusteiden hankinta",
+  "contract_folder": "091d7487-5d8d-4f2f-b26f-7d20a4b11b74",
+  "lots": 4,
+  "award_total": null,
+  "lot_awards": [],
+  "bids": [],
+  "deadline": [
+   "2026-02-02+00:00"
+  ],
+  "est_text": [],
+  "ctx": [
+   "   </cac:TenderingProcess>   <cac:ProcurementProject>     <cbc:ID>TAU/8277/2025</cbc:ID>     <cbc:Name languageID=\"FIN\">Noodin laboratoriokalusteiden hankinta</cbc:Name>     <cbc:Description languageID=\"FIN\">Tampereen korkeakoulusäätiö Sr (jälje"
+  ]
+ },
+ {
+  "id": "OLD-160081",
+  "date": "2026-02-02",
+  "type": "award",
+  "cpv": "38000000",
+  "matched": [
+   "new lab"
+  ],
+  "title": "Upgrade and integration of glove box setup into a new lab space",
+  "legacy": true,
+  "ctx": []
+ },
+ {
+  "id": "EF-43988",
+  "date": "2026-03-17",
+  "type": "call",
+  "cpv": "38000000 39713100",
+  "matched": [
+   "noodi",
+   "uuteen laboratorio"
+  ],
+  "title": "Laboratoriopesukoneet välinehuollolle (uuteen laboratoriotilaan)",
+  "contract_folder": "c6ef37f5-c056-413e-94fd-bcf4b88f78da",
+  "lots": 2,
+  "award_total": null,
+  "lot_awards": [],
+  "bids": [],
+  "deadline": [
+   "2026-04-15+00:00"
+  ],
+  "est_text": [],
+  "ctx": [
+   "tyviä tarvikkeita yhdessä pesukoneiden kanssa.   Laitteet tulevat kahteen eri sijaintiin ja käyttötarkoitukseen uudessa Noodi-laboratoriotilassa (uudessa rakennuksessa, Hervannan kampus).  Kaksi  samaan sijaintiin tulevista laitteista ovat saman"
+  ]
+ },
+ {
+  "id": "EF-44344",
+  "date": "2026-03-20",
+  "type": "call",
+  "cpv": "45000000 45300000 45312000 50700000",
+  "matched": [
+   "noodi"
+  ],
+  "title": "Noodin kaasu- ja olosuhdevalvontajärjestelmän hankinta",
+  "contract_folder": "c732bec5-7693-45ef-bac5-157292807c06",
+  "lots": 2,
+  "award_total": null,
+  "lot_awards": [],
+  "bids": [],
+  "deadline": [
+   "2026-04-01+00:00"
+  ],
+  "est_text": [],
+  "ctx": [
+   "   </cac:TenderingProcess>   <cac:ProcurementProject>     <cbc:ID>TAU/8277/2025</cbc:ID>     <cbc:Name languageID=\"FIN\">Noodin kaasu- ja olosuhdevalvontajärjestelmän hankinta</cbc:Name>     <cbc:Description languageID=\"FIN\">Tampereen korkeakoulu"
+  ]
+ },
+ {
+  "id": "EF-47032",
+  "date": "2026-04-22",
+  "type": "call",
+  "cpv": "38000000 42513000",
+  "matched": [
+   "noodi"
+  ],
+  "title": "Laboratoriotason kylmälaitteiden hankinta uuteen Noodi-rakennukseen",
+  "contract_folder": "1a12bfa0-b72a-40f3-bcf1-a157350a9669",
+  "lots": 2,
+  "award_total": null,
+  "lot_awards": [],
+  "bids": [],
+  "deadline": [
+   "2026-05-22+00:00"
+  ],
+  "est_text": [
+   " Tiedekunnat ovat saaneet yliopiston hankintaohjelmasta hankintaan 351 000 euron rahoituksen, jonka puitteissa hankinta tehdään."
+  ],
+  "ctx": [
+   "entProject>     <cbc:ID>605700</cbc:ID>     <cbc:Name languageID=\"FIN\">Laboratoriotason kylmälaitteiden hankinta uuteen Noodi-rakennukseen</cbc:Name>     <cbc:Description languageID=\"FIN\">Tampereen korkeakoulusäätiö sr (jäljempänä myös \"hankinta"
+  ]
+ },
+ {
+  "id": "EF-48563",
+  "date": "2026-05-08",
+  "type": "call",
+  "cpv": "32323500",
+  "matched": [
+   "noodi"
+  ],
+  "title": "Noodin valvontakameroiden hankinta",
+  "contract_folder": "526b4839-ff74-43e7-a17a-a8829d6eec1e",
+  "lots": 1,
+  "award_total": null,
+  "lot_awards": [],
+  "bids": [],
+  "deadline": [
+   "2026-05-18+00:00"
+  ],
+  "est_text": [
+   "000 euroa.",
+   "000 euroa."
+  ],
+  "ctx": [
+   "   </cac:TenderingProcess>   <cac:ProcurementProject>     <cbc:ID>TAU/8277/2025</cbc:ID>     <cbc:Name languageID=\"FIN\">Noodin valvontakameroiden hankinta</cbc:Name>     <cbc:Description languageID=\"FIN\">Tampereen korkeakoulusäätiö sr (jäljempän"
+  ]
+ },
+ {
+  "id": "EF-48712",
+  "date": "2026-05-11",
+  "type": "award",
+  "cpv": "38000000 39713100",
+  "matched": [
+   "noodi",
+   "uuteen laboratorio"
+  ],
+  "title": "Laboratoriopesukoneet välinehuollolle (uuteen laboratoriotilaan)",
+  "contract_folder": "c6ef37f5-c056-413e-94fd-bcf4b88f78da",
+  "lots": 2,
+  "award_total": "147000",
+  "lot_awards": [],
+  "bids": [
+   [
+    "LOT-0001",
+    1,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0002",
+    3,
+    [
+     "t-sme"
+    ]
+   ]
+  ],
+  "deadline": [],
+  "est_text": [],
+  "ctx": [
+   "tyviä tarvikkeita yhdessä pesukoneiden kanssa.   Laitteet tulevat kahteen eri sijaintiin ja käyttötarkoitukseen uudessa Noodi-laboratoriotilassa (uudessa rakennuksessa, Hervannan kampus).  Kaksi  samaan sijaintiin tulevista laitteista ovat saman"
+  ]
+ },
+ {
+  "id": "EF-50452",
+  "date": "2026-06-01",
+  "type": "call",
+  "cpv": "38000000",
+  "matched": [
+   "new laborator",
+   "noodi"
+  ],
+  "title": "Grinding and polishing machines (for new laboratory facility)",
+  "contract_folder": "2722a4b6-f4fb-48e5-ae82-84c29d10b83d",
+  "lots": 1,
+  "award_total": null,
+  "lot_awards": [],
+  "bids": [],
+  "deadline": [
+   "2026-06-17+00:00"
+  ],
+  "est_text": [],
+  "ctx": [
+   "urementProject>     <cbc:ID>TAU/2837A/2026</cbc:ID>     <cbc:Name languageID=\"ENG\">Grinding and polishing machines (for new laboratory facility)</cbc:Name>     <cbc:Description languageID=\"ENG\">Tampere University Foundation sr is inviting tenders, procu"
+  ]
+ },
+ {
+  "id": "EF-50950",
+  "date": "2026-06-07",
+  "type": "call",
+  "cpv": "38000000 42514000",
+  "matched": [
+   "new laborator",
+   "noodi"
+  ],
+  "title": "Biosafety cabinets and glove boxes (for new laboratory facility)",
+  "contract_folder": "0473ff73-a3cc-410e-a5cd-b87444acb3b2",
+  "lots": 2,
+  "award_total": null,
+  "lot_awards": [],
+  "bids": [],
+  "deadline": [
+   "2026-06-22+00:00"
+  ],
+  "est_text": [],
+  "ctx": [
+   "ementProject>     <cbc:ID>TAU/1775/2026</cbc:ID>     <cbc:Name languageID=\"ENG\">Biosafety cabinets and glove boxes (for new laboratory facility)</cbc:Name>     <cbc:Description languageID=\"ENG\">Tampere University Foundation sr is inviting tenders for 'B"
+  ]
+ },
+ {
+  "id": "EF-51789",
+  "date": "2026-06-16",
+  "type": "call",
+  "cpv": "38000000",
+  "matched": [
+   "new laborator"
+  ],
+  "title": "Metallographic sample preparation devices (for new laboratory facility)",
+  "contract_folder": "6e117d58-910e-4289-9252-0c947cf3f1ef",
+  "lots": 4,
+  "award_total": null,
+  "lot_awards": [],
+  "bids": [],
+  "deadline": [
+   "2026-07-08+00:00"
+  ],
+  "est_text": [],
+  "ctx": [
+   "ject>     <cbc:ID>TAU/2837B/2026</cbc:ID>     <cbc:Name languageID=\"ENG\">Metallographic sample preparation devices (for new laboratory facility)</cbc:Name>     <cbc:Description languageID=\"ENG\">Tampere University Foundation sr is inviting tenders, for s"
+  ]
+ },
+ {
+  "id": "EF-52641",
+  "date": "2026-06-29",
+  "type": "call",
+  "cpv": "38000000 33152000 33192350",
+  "matched": [
+   "new laborator",
+   "noodi"
+  ],
+  "title": "Shaking incubators and CO2 incubators (for new laboratory facility)",
+  "contract_folder": "05315d9c-69e4-4823-9775-8abd68b4dd1d",
+  "lots": 3,
+  "award_total": null,
+  "lot_awards": [],
+  "bids": [],
+  "deadline": [
+   "2026-07-20+00:00"
+  ],
+  "est_text": [
+   "\n\nThe indicative comparison price range for the procurement is EUR 150,000–180,000, excluding VAT.",
+   " The indicative comparison price range for Part 1 is EUR 8,000–16,000, excluding VAT.",
+   " The indicative comparison price range for Part 2 is EUR 26,000–30,000, excluding VAT."
+  ],
+  "ctx": [
+   "oncession Contracts. The incubators that are the subject of the procurement must be acquired as quickly as possible for Noodi, the new centre for experimental research to be completed on the Hervanta campus in late summer 2026.  The incubators a"
+  ]
+ },
+ {
+  "id": "EF-52764",
+  "date": "2026-07-01",
+  "type": "award",
+  "cpv": "38000000 42513000",
+  "matched": [
+   "noodi"
+  ],
+  "title": "Laboratoriotason kylmälaitteiden hankinta uuteen Noodi-rakennukseen",
+  "contract_folder": "1a12bfa0-b72a-40f3-bcf1-a157350a9669",
+  "lots": 2,
+  "award_total": "323300",
+  "lot_awards": [
+   267100.0,
+   56200.0
+  ],
+  "bids": [
+   [
+    "LOT-0001",
+    1,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0002",
+    2,
+    [
+     "t-sme"
+    ]
+   ]
+  ],
+  "deadline": [],
+  "est_text": [
+   " Tiedekunnat ovat saaneet yliopiston hankintaohjelmasta hankintaan 351 000 euron rahoituksen, jonka puitteissa hankinta tehdään."
+  ],
+  "ctx": [
+   "entProject>     <cbc:ID>605700</cbc:ID>     <cbc:Name languageID=\"FIN\">Laboratoriotason kylmälaitteiden hankinta uuteen Noodi-rakennukseen</cbc:Name>     <cbc:Description languageID=\"FIN\">Tampereen korkeakoulusäätiö sr (jäljempänä myös \"hankinta"
+  ]
+ },
+ {
+  "id": "EF-53315",
+  "date": "2026-07-08",
+  "type": "call",
+  "cpv": "38000000 42300000",
+  "matched": [
+   "new laborator",
+   "noodi"
+  ],
+  "title": "Heating cabinets and chamber furnaces (for new laboratory facility)",
+  "contract_folder": "03ba9359-ac54-46be-bd32-ec746acbdaf6",
+  "lots": 10,
+  "award_total": null,
+  "lot_awards": [],
+  "bids": [],
+  "deadline": [
+   "2026-07-31+00:00"
+  ],
+  "est_text": [],
+  "ctx": [
+   "ntProject>     <cbc:ID>TAU/5063/2026</cbc:ID>     <cbc:Name languageID=\"ENG\">Heating cabinets and chamber furnaces (for new laboratory facility)</cbc:Name>     <cbc:Description languageID=\"ENG\">Tampere University Foundation sr is inviting tenders, for H"
+  ]
+ },
+ {
+  "id": "EF-53628",
+  "date": "2026-07-19",
+  "type": "award",
+  "cpv": "38000000 42514000",
+  "matched": [
+   "new laborator",
+   "noodi"
+  ],
+  "title": "Biosafety cabinets and glove boxes (for new laboratory facility)",
+  "contract_folder": "0473ff73-a3cc-410e-a5cd-b87444acb3b2",
+  "lots": 2,
+  "award_total": "212000",
+  "lot_awards": [
+   160400.0,
+   51600.0
+  ],
+  "bids": [
+   [
+    "LOT-0001",
+    5,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0002",
+    2,
+    [
+     "t-sme"
+    ]
+   ]
+  ],
+  "deadline": [],
+  "est_text": [],
+  "ctx": [
+   "ementProject>     <cbc:ID>TAU/1775/2026</cbc:ID>     <cbc:Name languageID=\"ENG\">Biosafety cabinets and glove boxes (for new laboratory facility)</cbc:Name>     <cbc:Description languageID=\"ENG\">Tampere University Foundation sr is inviting tenders for 'B"
+  ]
+ },
+ {
+  "id": "EF-53952",
+  "date": "2026-07-29",
+  "type": "award",
+  "cpv": "38000000",
+  "matched": [
+   "new laborator",
+   "noodi"
+  ],
+  "title": "Grinding and polishing machines (for new laboratory facility)",
+  "contract_folder": "2722a4b6-f4fb-48e5-ae82-84c29d10b83d",
+  "lots": 1,
+  "award_total": "53300",
+  "lot_awards": [],
+  "bids": [
+   [
+    "LOT-0000",
+    2,
+    [
+     "t-sme"
+    ]
+   ]
+  ],
+  "deadline": [],
+  "est_text": [],
+  "ctx": [
+   "bc:IssueDate>2026-07-24Z</cbc:IssueDate>               <cbc:Title languageID=\"ENG\">Grinding and polishing machines (for new laboratory facility)</cbc:Title>               <cac:SignatoryParty>                 <cac:PartyIdentification>                   <"
+  ]
+ },
+ {
+  "id": "EF-55655",
+  "date": "2026-08-26",
+  "type": "call",
+  "cpv": "38000000 33191000",
+  "matched": [
+   "new laborator",
+   "noodi"
+  ],
+  "title": "Sterilizing and drying devices (for new laboratory facility)",
+  "contract_folder": "bda1f398-6d2a-499a-b454-7ecb61bbe355",
+  "lots": 4,
+  "award_total": null,
+  "lot_awards": [],
+  "bids": [],
+  "deadline": [
+   "2026-09-04+00:00"
+  ],
+  "est_text": [],
+  "ctx": [
+   "ocurementProject>     <cbc:ID>TAU/5525/2026</cbc:ID>     <cbc:Name languageID=\"ENG\">Sterilizing and drying devices (for new laboratory facility)</cbc:Name>     <cbc:Description languageID=\"ENG\">Tampere University Foundation sr is inviting tenders, for S"
+  ]
+ },
+ {
+  "id": "EF-57444",
+  "date": "2026-09-18",
+  "type": "award",
+  "cpv": "38000000",
+  "matched": [
+   "new laborator"
+  ],
+  "title": "Metallographic sample preparation devices (for new laboratory facility)",
+  "contract_folder": "6e117d58-910e-4289-9252-0c947cf3f1ef",
+  "lots": 4,
+  "award_total": "179000",
+  "lot_awards": [
+   49900.0,
+   58900.0,
+   62800.0,
+   7400.0
+  ],
+  "bids": [
+   [
+    "LOT-0001",
+    3,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0002",
+    3,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0003",
+    4,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0004",
+    2,
+    [
+     "t-sme"
+    ]
+   ]
+  ],
+  "deadline": [],
+  "est_text": [],
+  "ctx": [
+   "ject>     <cbc:ID>TAU/2837B/2026</cbc:ID>     <cbc:Name languageID=\"ENG\">Metallographic sample preparation devices (for new laboratory facility)</cbc:Name>     <cbc:Description languageID=\"ENG\">Tampere University Foundation sr is inviting tenders, for s"
+  ]
+ },
+ {
+  "id": "EF-57810",
+  "date": "2026-09-23",
+  "type": "award",
+  "cpv": "38000000 42300000",
+  "matched": [
+   "new laborator",
+   "noodi"
+  ],
+  "title": "Heating cabinets and chamber furnaces (for new laboratory facility)",
+  "contract_folder": "03ba9359-ac54-46be-bd32-ec746acbdaf6",
+  "lots": 10,
+  "award_total": "57500",
+  "lot_awards": [],
+  "bids": [
+   [
+    "LOT-0001",
+    1,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0002",
+    3,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0003",
+    0,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0004",
+    6,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0005",
+    5,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0006",
+    4,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0007",
+    5,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0008",
+    5,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0009",
+    3,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0010",
+    0,
+    [
+     "t-sme"
+    ]
+   ]
+  ],
+  "deadline": [],
+  "est_text": [],
+  "ctx": [
+   "ntProject>     <cbc:ID>TAU/5063/2026</cbc:ID>     <cbc:Name languageID=\"ENG\">Heating cabinets and chamber furnaces (for new laboratory facility)</cbc:Name>     <cbc:Description languageID=\"ENG\">Tampere University Foundation sr is inviting tenders, for H"
+  ]
+ },
+ {
+  "id": "EF-58009",
+  "date": "2026-09-25",
+  "type": "award",
+  "cpv": "38000000 33191000",
+  "matched": [
+   "new laborator",
+   "noodi"
+  ],
+  "title": "Sterilizing and drying devices (for new laboratory facility)",
+  "contract_folder": "bda1f398-6d2a-499a-b454-7ecb61bbe355",
+  "lots": 4,
+  "award_total": "70500",
+  "lot_awards": [],
+  "bids": [
+   [
+    "LOT-0001",
+    2,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0002",
+    3,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0003",
+    1,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0004",
+    3,
+    [
+     "t-sme"
+    ]
+   ]
+  ],
+  "deadline": [],
+  "est_text": [],
+  "ctx": [
+   "ocurementProject>     <cbc:ID>TAU/5525/2026</cbc:ID>     <cbc:Name languageID=\"ENG\">Sterilizing and drying devices (for new laboratory facility)</cbc:Name>     <cbc:Description languageID=\"ENG\">Tampere University Foundation sr is inviting tenders, for S"
+  ]
+ },
+ {
+  "id": "EF-58008",
+  "date": "2026-09-27",
+  "type": "award",
+  "cpv": "38000000 33152000 33192350",
+  "matched": [
+   "new laborator",
+   "noodi"
+  ],
+  "title": "Shaking incubators and CO2 incubators (for new laboratory facility)",
+  "contract_folder": "05315d9c-69e4-4823-9775-8abd68b4dd1d",
+  "lots": 3,
+  "award_total": "130000",
+  "lot_awards": [
+   27000.0,
+   103000.0
+  ],
+  "bids": [
+   [
+    "LOT-0001",
+    0,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0002",
+    3,
+    [
+     "t-sme"
+    ]
+   ],
+   [
+    "LOT-0003",
+    1,
+    [
+     "t-sme"
+    ]
+   ]
+  ],
+  "deadline": [],
+  "est_text": [
+   "\n\nThe indicative comparison price range for the procurement is EUR 150,000–180,000, excluding VAT.",
+   " The indicative comparison price range for Part 1 is EUR 8,000–16,000, excluding VAT.",
+   " The indicative comparison price range for Part 2 is EUR 26,000–30,000, excluding VAT."
+  ],
+  "ctx": [
+   "oncession Contracts. The incubators that are the subject of the procurement must be acquired as quickly as possible for Noodi, the new centre for experimental research to be completed on the Hervanta campus in late summer 2026.  The incubators a"
+  ]
+ },
+ {
+  "id": "EF-58041",
+  "date": "2026-09-28",
+  "type": "call",
+  "cpv": "38000000 39180000",
+  "matched": [
+   "new laborator",
+   "noodi"
+  ],
+  "title": "Vibration isolation tables (for new laboratory facility)",
+  "contract_folder": "76d457de-e3b7-4a66-8fc8-397283f27322",
+  "lots": 2,
+  "award_total": null,
+  "lot_awards": [],
+  "bids": [],
+  "deadline": [
+   "2026-10-19+00:00"
+  ],
+  "est_text": [],
+  "ctx": [
+   "c:ProcurementProject>     <cbc:ID>TAU/3239/2026</cbc:ID>     <cbc:Name languageID=\"ENG\">Vibration isolation tables (for new laboratory facility)</cbc:Name>     <cbc:Description languageID=\"ENG\">Tampere University Foundation sr is inviting tenders, for V"
+  ]
+ },
+ {
+  "id": "EF-61246",
+  "date": "2026-11-05",
+  "type": "call",
+  "cpv": "38000000 42300000",
+  "matched": [
+   "new laborator",
+   "noodi"
+  ],
+  "title": "Freeze dryers and vacuum ovens (for new laboratory facility)",
+  "contract_folder": "5267e235-c776-4cda-bc5e-f5d7cb9f0c4e",
+  "lots": 3,
+  "award_total": null,
+  "lot_awards": [],
+  "bids": [],
+  "deadline": [
+   "2026-11-16+00:00"
+  ],
+  "est_text": [],
+  "ctx": [
+   "ocurementProject>     <cbc:ID>TAU/6180/2026</cbc:ID>     <cbc:Name languageID=\"ENG\">Freeze dryers and vacuum ovens (for new laboratory facility)</cbc:Name>     <cbc:Description languageID=\"ENG\">Tampere University Foundation sr is inviting tenders, for F"
+  ]
+ },
+ {
+  "id": "EF-61695",
+  "date": "2026-11-12",
+  "type": "award",
+  "cpv": "39180000 39112000 39121200",
+  "matched": [
+   "noodi"
+  ],
+  "title": "Noodin laboratoriokalusteiden hankinta",
+  "contract_folder": "091d7487-5d8d-4f2f-b26f-7d20a4b11b74",
+  "lots": 4,
+  "award_total": "286600",
+  "lot_awards": [
+   97796.2,
+   151157.27,
+   7022.0,
+   30825.12
+  ],
+  "bids": [
+   [
+    "LOT-0001",
+    5,
+    [
+     "tenders"
+    ]
+   ],
+   [
+    "LOT-0002",
+    3,
+    [
+     "tenders"
+    ]
+   ],
+   [
+    "LOT-0003",
+    2,
+    [
+     "tenders"
+    ]
+   ],
+   [
+    "LOT-0004",
+    3,
+    [
+     "tenders"
+    ]
+   ]
+  ],
+  "deadline": [
+   "2026-08-31+03:00"
+  ],
+  "est_text": [],
+  "ctx": [
+   "   </cac:TenderingProcess>   <cac:ProcurementProject>     <cbc:ID>TAU/8277/2025</cbc:ID>     <cbc:Name languageID=\"FIN\">Noodin laboratoriokalusteiden hankinta</cbc:Name>     <cbc:Description languageID=\"FIN\">Tampereen korkeakoulusäätiö Sr (jälje"
+  ]
+ }
+]

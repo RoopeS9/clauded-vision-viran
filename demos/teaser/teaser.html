@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clauded Vision Teaser</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<style>
+:root{--ink:#14181f;--mute:#5d6673;--blue:#1f4fa3;--green:#1f9a57;--bg:#fff}
+html,body{margin:0;height:100%;background:#fff;overflow:hidden;font-family:'Public Sans',system-ui,sans-serif;color:var(--ink)}
+#wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#fff}
+#stage{position:relative;width:1920px;height:1080px;flex:none;background:#fff;overflow:hidden;transform-origin:center center}
+canvas{position:absolute;left:0;top:0}
+.ov{position:absolute;opacity:0;will-change:opacity}
+.cap{left:120px;bottom:110px;max-width:900px}
+.cap h1{margin:0;font-weight:600;font-size:76px;line-height:1.08;letter-spacing:-.02em}
+.cap p{margin:18px 0 0;font-size:30px;line-height:1.35;color:var(--mute)}
+.b{color:var(--blue)}
+.lab{font-size:25px;font-weight:600;white-space:nowrap;transform:translate(-50%,-100%);display:flex;align-items:center;gap:12px;text-align:center;padding-bottom:26px}
+.lab i{display:block;width:12px;height:12px;border:2px solid var(--blue);border-radius:50%;background:#fff;margin-left:-26px;margin-right:2px;display:none}
+.lab small{display:block;font-weight:400;font-size:19px;color:var(--mute);margin-top:2px}
+.sup{transform:translate(78px,-72%);display:flex;flex-direction:row;align-items:center;gap:14px;font-weight:600;font-size:25px;white-space:nowrap}
+.sup svg{width:74px;height:74px;overflow:visible}
+.chip{font-size:20px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:600;margin-bottom:18px}
+#bars{left:120px;top:620px;width:900px}
+.bar{display:flex;align-items:center;gap:18px;margin-bottom:18px;font-size:26px}
+.bar div.f{height:34px;background:var(--blue);width:0}
+.bar.s div.f{background:var(--ink)}
+.bar span{white-space:nowrap;text-shadow:0 0 8px #fff,0 0 8px #fff,0 0 8px #fff}
+#proof{left:200px;top:210px;width:1520px}
+#proof h2{margin:0 0 44px;font-weight:600;font-size:60px;letter-spacing:-.02em}
+.row{display:grid;grid-template-columns:600px 1fr 250px;align-items:center;gap:30px;margin-bottom:38px;opacity:0}
+.row .n{font-size:34px;font-weight:600}
+.row .n small{display:block;font-size:21px;font-weight:400;color:var(--mute);margin-top:4px}
+.row .tr{height:3px;background:#dfe3e8;position:relative}
+.row .tr b{position:absolute;left:0;top:-5px;height:13px;background:var(--blue);width:0}
+.row .d{font-size:60px;font-weight:700;color:var(--blue);text-align:right;font-variant-numeric:tabular-nums;display:flex;justify-content:flex-end;align-items:baseline;gap:10px}
+.row .d small{font-size:22px;font-weight:400;color:var(--mute)}
+.tick{display:inline-block;width:34px;height:34px;border-radius:50%;border:3px solid var(--green);position:relative;margin-right:8px;opacity:0;align-self:center}
+.tick:after{content:"";position:absolute;left:10px;top:4px;width:8px;height:16px;border:solid var(--green);border-width:0 3px 3px 0;transform:rotate(45deg)}
+#next{left:120px;bottom:150px;max-width:1000px}
+#next h1{margin:0;font-weight:600;font-size:72px;line-height:1.08;letter-spacing:-.02em}
+#next p{margin:20px 0 0;font-size:36px;color:var(--ink)}
+#next p span{color:var(--blue);font-weight:600}
+#end{inset:0;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#end h1{margin:0;font-size:110px;font-weight:700;letter-spacing:-.03em}
+#end .ch{margin-top:34px;font-size:44px;font-weight:600}
+#end .ch em{font-style:normal;color:var(--blue)}
+#end .ar{color:#9aa3af;margin:0 14px;font-weight:400}
+#end .tn{margin-top:70px;font-size:28px;color:var(--mute)}
+#end hr{width:140px;border:0;border-top:4px solid var(--blue);margin:34px 0 0}
+</style>
+</head>
+<body>
+<div id="wrap"><div id="stage">
+  <div id="c1" class="ov cap"><h1>Buildings tell you<br>what they'll <span class="b">buy.</span></h1></div>
+  <div id="c2" class="ov cap"><div class="chip">Foresee</div><h1>A building rises.<br>It leaves traces.</h1><p>Public, dated, checkable.</p></div>
+  <div id="c3" class="ov cap"><div class="chip">Match</div><h1>Every trace points to<br>a supplier. Clocks start.</h1></div>
+  <div id="c4" class="ov cap" style="bottom:auto;top:150px"><div class="chip">Qualify</div><h1><span class="b">593 days</span> of notice<br>vs <span>42 days</span> to bid</h1><p>Noodi, Tampere University</p></div>
+  <div id="bars" class="ov">
+    <div class="bar"><div class="f" id="bf1"></div><span>completion date stated 7 May 2024</span></div>
+    <div class="bar s"><div class="f" id="bf2"></div><span>call 21 Dec 2025, bids due 2 Feb 2026</span></div>
+  </div>
+  <div id="proof" class="ov">
+    <h2>Proof, on real dated cases</h2>
+    <div class="row"><div class="n">Ikaalinen school<small>completion stated 16.6.2025, furniture call 13.3.2026</small></div><div class="tr"><b></b></div><div class="d"><span class="tick"></span><span class="v">0</span><small>days</small></div></div>
+    <div class="row"><div class="n">Noodi, Tampere University<small>completion stated 7.5.2024, lab furniture call 21.12.2025</small></div><div class="tr"><b></b></div><div class="d"><span class="tick"></span><span class="v">0</span><small>days</small></div></div>
+    <div class="row"><div class="n">Neumarkt fire station (DE)<small>city news 22.9.2023, furniture calls 13.11.2026</small></div><div class="tr"><b></b></div><div class="d"><span class="tick"></span><span class="v">0</span><small>days</small></div></div>
+  </div>
+  <div id="next" class="ov"><div class="chip">Next</div><h1>Mankala school, Järvenpää</h1><p>Furniture tender expected <span>Apr 2027 &ndash; Jan 2028</span></p></div>
+  <div id="end" class="ov"><h1>Clauded Vision</h1><hr><div class="ch">Foresee<span class="ar">&rarr;</span>Collect<span class="ar">&rarr;</span>Match<span class="ar">&rarr;</span><em>Qualify</em></div><div class="tn">[team names]</div></div>
+</div></div>
+<script>
+(function(){
+const W=1920,H=1080,FPS=30,DUR=59.5;
+const INK=0x1b212b,BLUE=0x1f4fa3,GREEN=0x1f9a57,GREY=0xc7ccd4,MID=0x8a93a0;
+const stage=document.getElementById('stage');
+function fit(){const s=Math.min(innerWidth/W,innerHeight/H);stage.style.transform='scale('+s+')'}
+addEventListener('resize',fit);fit();
+
+const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+renderer.setPixelRatio(1);renderer.setSize(W,H);renderer.setClearColor(0xffffff,1);
+stage.insertBefore(renderer.domElement,stage.firstChild);
+const scene=new THREE.Scene();
+const cam=new THREE.PerspectiveCamera(30,W/H,0.1,200);
+cam.setViewOffset(W,H,-W*0.12,40,W,H);
+
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>{x=clamp(x);return x*x*(3-2*x)};
+const prog=(t,a,b)=>clamp((t-a)/(b-a));
+const fade=(t,a,b,f=0.7)=>clamp((t-a)/f)*clamp((b-t)/f);
+const lerp=(a,b,k)=>a+(b-a)*k;
+
+const mats=[];
+function mat(color,base=1,grp='x'){const m=new THREE.LineBasicMaterial({color,transparent:true,opacity:base});m.userData={base,grp,local:1};mats.push(m);return m}
+const E=0.011;
+function thick(geo,m,parent){
+  const g=new THREE.Group();
+  [[0,0,0],[E,0,0],[0,E,0],[0,0,E]].forEach(o=>{const l=new THREE.LineSegments(geo,m);l.position.set(o[0],o[1],o[2]);g.add(l)});
+  parent.add(g);return g;
+}
+function thickLine(pts,m,parent){
+  const geo=new THREE.BufferGeometry().setFromPoints(pts);
+  const g=new THREE.Group();const ls=[];
+  [[0,0,0],[E,0,0],[0,E,0],[0,0,E]].forEach(o=>{const l=new THREE.Line(geo,m);l.position.set(o[0],o[1],o[2]);g.add(l);ls.push(l)});
+  parent.add(g);g.userData.geo=geo;g.userData.n=pts.length;return g;
+}
+function setDraw(g,p){g.userData.geo.setDrawRange(0,Math.max(0,Math.floor(p*g.userData.n)));g.visible=p>0.001}
+function segs(arr){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(arr,3));return g}
+
+/* ground plot + grid */
+const plot=new THREE.Group();scene.add(plot);
+const mGrid=mat(GREY,.55,'plot');
+{const a=[];for(let i=-9;i<=9;i++){a.push(i,0,-9,i,0,9,-9,0,i,9,0,i)}plot.add(new THREE.LineSegments(segs(a),mGrid))}
+const mPlot=mat(INK,1,'plot');
+const PX=4.6,PZ=3.6;
+const plotLine=thickLine([[-PX,0,-PZ],[PX,0,-PZ],[PX,0,PZ],[-PX,0,PZ],[-PX,0,-PZ]].map(p=>new THREE.Vector3(...p)),mPlot,plot);
+const mStake=mat(BLUE,1,'plot');
+const stakes=[];
+[[-PX,-PZ],[PX,-PZ],[PX,PZ],[-PX,PZ]].forEach(p=>{const g=thickLine([new THREE.Vector3(p[0],0,p[1]),new THREE.Vector3(p[0],0.7,p[1])],mStake,plot);stakes.push(g)});
+
+/* building A */
+function makeBuilding(fl,w,d,fh,x0,z0,m,parent){
+  const floors=[];
+  for(let i=0;i<fl;i++){
+    const g=new THREE.Group();
+    const b=new THREE.BoxGeometry(w,fh,d);b.translate(0,fh/2,0);
+    thick(new THREE.EdgesGeometry(b),m,g);
+    const a=[];const n=Math.round(w/0.5);
+    for(let k=1;k<n;k++){const x=-w/2+k*w/n;a.push(x,0,d/2,x,fh,d/2,x,0,-d/2,x,fh,-d/2)}
+    const nd=Math.round(d/0.5);
+    for(let k=1;k<nd;k++){const z=-d/2+k*d/nd;a.push(w/2,0,z,w/2,fh,z,-w/2,0,z,-w/2,fh,z)}
+    a.push(-w/2,fh*.55,d/2,w/2,fh*.55,d/2,-w/2,fh*.55,-d/2,w/2,fh*.55,-d/2);
+    const ls=new THREE.LineSegments(segs(a),mWin);g.add(ls);
+    g.position.set(x0,i*fh,z0);g.scale.y=0.0001;g.visible=false;parent.add(g);floors.push(g);
+  }
+  return floors;
+}
+const mBld=mat(INK,1,'A');const mWin=mat(MID,.55,'A');
+const A=new THREE.Group();scene.add(A);
+const FH=0.55;
+const fA=makeBuilding(6,4,3,FH,0,0,mBld,A);
+const fW=makeBuilding(3,1.8,2.2,FH,2.9,0.3,mBld,A);
+const ROOF=new THREE.Vector3(0,6*FH,0);
+
+/* signals */
+const mSig=mat(BLUE,1,'sig');
+const SIG=[
+ {name:'Council decision',sub:'planning minutes',a:new THREE.Vector3(-3.6,4.5,1.2),t0:12.6},
+ {name:'Contractor news',sub:'press release',a:new THREE.Vector3(-1.2,6.0,-2.6),t0:14.4},
+ {name:'Completion date',sub:'stated in public',a:new THREE.Vector3(2.9,5.4,-1.2),t0:16.2}
+];
+const sigLines=[],sigNodes=[],sigDots=[];
+const dotGeo=new THREE.SphereGeometry(0.075,12,10);
+const dotMat=new THREE.MeshBasicMaterial({color:BLUE,transparent:true});
+SIG.forEach((s,i)=>{
+  const from=ROOF.clone().add(new THREE.Vector3(i*0.6-0.6,0,0));s.from=from;
+  sigLines.push(thickLine([from,s.a],mSig,scene));
+  const c=new THREE.CircleGeometry(0.13,24);const pts=[];for(let k=0;k<=24;k++){const th=k/24*Math.PI*2;pts.push(new THREE.Vector3(Math.cos(th)*.16,Math.sin(th)*.16,0))}
+  const n=thickLine(pts,mSig,scene);n.position.copy(s.a);sigNodes.push(n);
+  const d=new THREE.Mesh(dotGeo,dotMat.clone());scene.add(d);sigDots.push(d);
+});
+/* ripples */
+const mRip=mat(BLUE,1,'sig');
+const ripGeo=(()=>{const p=[];for(let k=0;k<=64;k++){const th=k/64*Math.PI*2;p.push(new THREE.Vector3(Math.cos(th),0,Math.sin(th)))}return new THREE.BufferGeometry().setFromPoints(p)})();
+const rips=[];for(let i=0;i<3;i++){const mm=mat(BLUE,1,'sig');const l=new THREE.Line(ripGeo,mm);l.position.copy(ROOF);scene.add(l);rips.push(l)}
+
+/* suppliers */
+const SUP=[
+ {name:'Furniture',pos:new THREE.Vector3(3.9,0,3.7),t0:21.5},
+ {name:'Lab equipment',pos:new THREE.Vector3(7.2,0,0.6),t0:23.0},
+ {name:'AV / IT',pos:new THREE.Vector3(3.6,0,-4.0),t0:24.5}
+];
+const mSup=mat(INK,1,'sup'),mPad=mat(BLUE,1,'sup');
+const supG=[];
+function circ(r,y,m,parent){const p=[];for(let k=0;k<=48;k++){const th=k/48*Math.PI*2;p.push(new THREE.Vector3(Math.cos(th)*r,y,Math.sin(th)*r))}return thickLine(p,m,parent)}
+SUP.forEach((s,i)=>{
+  const g=new THREE.Group();g.position.copy(s.pos);scene.add(g);supG.push(g);
+  circ(0.85,0.01,mPad,g);
+  if(i===0){ // chair
+    const seat=new THREE.BoxGeometry(0.6,0.07,0.6);seat.translate(0,0.5,0);thick(new THREE.EdgesGeometry(seat),mSup,g);
+    const back=new THREE.BoxGeometry(0.6,0.55,0.06);back.translate(0,0.82,-0.27);thick(new THREE.EdgesGeometry(back),mSup,g);
+    const a=[];[[-.25,-.25],[.25,-.25],[-.25,.25],[.25,.25]].forEach(p=>a.push(p[0],0,p[1],p[0],0.47,p[1]));thick(segs(a),mSup,g);
+  }else if(i===1){ // flask
+    const cone=new THREE.CylinderGeometry(0.12,0.4,0.65,16,1,true);cone.translate(0,0.4,0);
+    thick(new THREE.EdgesGeometry(cone,1),mSup,g);
+    const neck=new THREE.CylinderGeometry(0.12,0.12,0.4,16,1,true);neck.translate(0,0.93,0);thick(new THREE.EdgesGeometry(neck,1),mSup,g);
+    circ(0.4,0.075,mSup,g);
+  }else{ // screen
+    const scr=new THREE.BoxGeometry(1.0,0.6,0.05);scr.translate(0,0.75,0);thick(new THREE.EdgesGeometry(scr),mSup,g);
+    const inner=new THREE.BoxGeometry(0.88,0.48,0.06);inner.translate(0,0.75,0);thick(new THREE.EdgesGeometry(inner),mPad,g);
+    thick(segs([0,0.45,0,0,0.05,0,-0.25,0.02,0,0.25,0.02,0]),mSup,g);
+  }
+  g.visible=false;
+});
+/* branches */
+const mBr=mat(BLUE,1,'br');
+const brLines=[],brCurves=[],brDots=[];
+SUP.forEach((s,i)=>{
+  const from=ROOF.clone().add(new THREE.Vector3(i*0.6-0.6,0,0));
+  const to=s.pos.clone().add(new THREE.Vector3(0,1.15,0));
+  const mid=from.clone().lerp(to,0.5);mid.y+=1.3;mid.x+=0.4*(i-1);
+  const cv=new THREE.QuadraticBezierCurve3(from,mid,to);brCurves.push(cv);
+  brLines.push(thickLine(cv.getPoints(60),mBr,scene));
+  const d=new THREE.Mesh(dotGeo,new THREE.MeshBasicMaterial({color:BLUE,transparent:true}));scene.add(d);brDots.push(d);
+});
+
+/* lamp on roof */
+const lampPos=new THREE.Vector3(-1.6,6*FH,-1.0);
+const mLamp=mat(INK,1,'lamp');
+const lamp=new THREE.Group();lamp.position.copy(lampPos);scene.add(lamp);
+thickLine([new THREE.Vector3(0,0,0),new THREE.Vector3(0,1.1,0)],mLamp,lamp);
+const lampBulb=new THREE.Mesh(new THREE.SphereGeometry(0.2,24,18),new THREE.MeshBasicMaterial({color:GREEN,transparent:true,opacity:0}));lampBulb.position.y=1.3;lamp.add(lampBulb);
+const mLampRing=mat(INK,1,'lamp');
+{const p=[];for(let k=0;k<=40;k++){const th=k/40*Math.PI*2;p.push(new THREE.Vector3(Math.cos(th)*.22,1.3+Math.sin(th)*.22,0))}const r=thickLine(p,mLampRing,lamp);r.userData.billboard=true;lamp.userData.ring=r}
+const mHalo=mat(GREEN,1,'lamp');const halos=[];
+for(let i=0;i<3;i++){const mm=mat(GREEN,1,'lamp');const l=new THREE.Line(ripGeo,mm);l.position.set(lampPos.x,lampPos.y+1.3,lampPos.z);l.rotation.x=0;scene.add(l);halos.push(l)}
+lamp.visible=false;
+
+/* building B (Mankala) */
+const B=new THREE.Group();B.position.set(-11,0,-3);scene.add(B);
+const mB=mat(BLUE,1,'B'),mBw=mat(BLUE,.35,'B'),mBg=mat(GREY,.55,'B');
+{const a=[];for(let i=-5;i<=5;i++){a.push(i,0,-4,i,0,4,-5,0,i*0.8,5,0,i*0.8)}B.add(new THREE.LineSegments(segs(a),mBg))}
+const fB=[];
+function mkB(){const FHb=0.55;const parts=[[3.2,2.4,0,0,2],[1.8,2.0,-2.5,0.3,2],[1.8,2.0,2.5,0.3,1]];
+ parts.forEach(p=>{for(let i=0;i<p[4]+1;i++){const g=new THREE.Group();const b=new THREE.BoxGeometry(p[0],FHb,p[1]);b.translate(0,FHb/2,0);thick(new THREE.EdgesGeometry(b),mB,g);
+  const a=[];const n=Math.round(p[0]/0.5);for(let k=1;k<n;k++){const x=-p[0]/2+k*p[0]/n;a.push(x,0,p[1]/2,x,FHb,p[1]/2)}
+  g.add(new THREE.LineSegments(segs(a),mBw));g.position.set(p[2],i*FHb,p[3]);g.scale.y=0.0001;g.visible=false;B.add(g);fB.push(g)}})}
+mkB();
+const lampB=new THREE.Group();lampB.position.set(0,3*0.55,0);B.add(lampB);
+const mLB=mat(INK,1,'B');thickLine([new THREE.Vector3(0,0,0),new THREE.Vector3(0,1.1,0)],mLB,lampB);
+const lampBBulb=new THREE.Mesh(new THREE.SphereGeometry(0.2,24,18),new THREE.MeshBasicMaterial({color:GREEN,transparent:true,opacity:0}));lampBBulb.position.y=1.3;lampB.add(lampBBulb);
+const halosB=[];for(let i=0;i<3;i++){const mm=mat(GREEN,1,'B');const l=new THREE.Line(ripGeo,mm);l.position.set(0,1.3+3*0.55,0);B.add(l);halosB.push(l)}
+
+/* html labels */
+function mkLab(cls,html){const d=document.createElement('div');d.className='ov '+cls;d.innerHTML=html;stage.appendChild(d);return d}
+const sigLabs=SIG.map(s=>mkLab('lab','<i></i><div>'+s.name+'<small>'+s.sub+'</small></div>'));
+const clockSvg=(i)=>'<svg viewBox="-40 -40 80 80"><circle r="34" fill="#fff" stroke="#14181f" stroke-width="3"/><path class="arc" fill="none" stroke="#1f4fa3" stroke-width="7" stroke-linecap="butt" d=""/><line class="hand" x1="0" y1="0" x2="0" y2="-27" stroke="#14181f" stroke-width="3.5" stroke-linecap="round"/><circle r="3.5" fill="#14181f"/></svg>';
+const supLabs=SUP.map((s,i)=>mkLab('sup',clockSvg(i)+'<div>'+s.name+'</div>'));
+const mankLab=mkLab('lab','<i style="border-color:#1f9a57"></i><div style="font-size:26px">Mankala school<small>green since 30.10.2026</small></div>');
+mankLab.querySelector('i').style.borderColor='#1f9a57';
+const lampLab=mkLab('lab','<i style="border-color:#1f9a57;background:#1f9a57"></i><div style="color:#1f9a57">Time to act<small>fit-out calls expected</small></div>');
+
+const v3=new THREE.Vector3();
+function toScreen(p){v3.copy(p).project(cam);return [(v3.x*.5+.5)*W,(-v3.y*.5+.5)*H]}
+function place(el,p,dx=0,dy=0){const s=toScreen(p);el.style.left=(s[0]+dx)+'px';el.style.top=(s[1]+dy)+'px'}
+const $=id=>document.getElementById(id);
+const setO=(el,o)=>{el.style.opacity=o.toFixed(3)};
+function arcPath(f){if(f<=0)return '';const a=Math.min(f,0.999)*Math.PI*2;const x=34*Math.sin(a),y=-34*Math.cos(a);return 'M0,-30 A30,30 0 '+(f>0.5?1:0)+' 1 '+(30*Math.sin(a))+','+(-30*Math.cos(a))}
+const fmt=n=>n.toLocaleString('en-US');
+const rows=[...document.querySelectorAll('.row')];
+const proofVals=[270,593,1148],proofT=[42.9,45.3,47.7];
+
+const gAlpha={};
+function colorMix(c1,c2,k){const a=new THREE.Color(c1),b=new THREE.Color(c2);return a.lerp(b,k)}
+
+function render(t){
+  t=clamp(t,0,DUR);
+  /* group alphas */
+  const toProof=ease(prog(t,41.3,42.6));              // scene dims for proof
+  const toNext=ease(prog(t,51.2,52.4));                 // swap to B
+  const dim=lerp(1,0.05,toProof);
+  const AO=lerp(dim,0,toNext);
+  gAlpha.plot=lerp(1,0.08,toProof)*(1-toNext);
+  gAlpha.A=AO;
+  gAlpha.sig=AO*lerp(1,0.4,ease(prog(t,20,21.5)))*lerp(1,0.35,ease(prog(t,32,33)));
+  gAlpha.br=AO;gAlpha.sup=AO;gAlpha.lamp=AO;gAlpha.x=1;
+  gAlpha.B=ease(prog(t,51.6,52.8));
+  mats.forEach(m=>{m.opacity=m.userData.base*m.userData.local*(gAlpha[m.userData.grp]??1)});
+
+  /* camera */
+  const az=0.62+t*0.0065, el=0.42+0.04*Math.sin(t*0.1), r=27-t*0.03;
+  const pan=ease(prog(t,51.0,54.5));
+  const tgt=new THREE.Vector3(lerp(0.9,-11,pan),lerp(1.7,1.3,pan),lerp(0,-3,pan));
+  const azz=az-pan*0.35;
+  cam.position.set(tgt.x+r*Math.cos(el)*Math.sin(azz),tgt.y+r*Math.sin(el),tgt.z+r*Math.cos(el)*Math.cos(azz));
+  cam.lookAt(tgt);cam.updateMatrixWorld();
+
+  /* plot draw */
+  const pp=ease(prog(t,0.4,3.6));setDraw(plotLine,pp);
+  stakes.forEach((s,i)=>{setDraw(s,ease(prog(t,3.2+i*0.35,4.4+i*0.35)))});
+  /* building rise */
+  const rise=(floors,t0,dt,dur)=>floors.forEach((g,i)=>{const e=ease(prog(t,t0+i*dt,t0+i*dt+dur));g.scale.y=Math.max(e,0.0001);g.visible=e>0.001});
+  rise(fA,8.4,0.85,1.2);rise(fW,10.0,0.9,1.2);
+  /* signals */
+  SIG.forEach((s,i)=>{
+    const p=ease(prog(t,s.t0,s.t0+1.2));setDraw(sigLines[i],p);
+    sigNodes[i].visible=p>0.95;
+    sigNodes[i].lookAt(cam.position);
+    const d=sigDots[i];
+    const k=((t-s.t0-1.0)*0.55)%1;
+    d.visible=t>s.t0+1.0&&t<s.t0+25;
+    d.position.lerpVectors(s.from,s.a,Math.max(0,k));
+    d.material.opacity=AO*lerp(1,0.4,ease(prog(t,20,21.5)))*(1-Math.pow(Math.abs(k*2-1),6));
+    d.material.color.set(t>32.4?GREEN:BLUE);
+    const L=sigLabs[i];place(L,s.a);setO(L,fade(t,s.t0+1.0,21.5,0.6)*(1-0.0));
+  });
+  rips.forEach((l,i)=>{
+    const per=2.4;const k=(((t-12.6)/per)-i/3);const f=k-Math.floor(k);
+    l.visible=t>12.6&&t<21&&k>0;
+    const rr=0.4+f*3.2;l.scale.set(rr,1,rr);
+    l.material.userData.local=l.visible?(1-f)*0.9*(1-ease(prog(t,19.5,21))):0;
+  });
+  /* suppliers + branches */
+  SUP.forEach((s,i)=>{
+    const g=supG[i];const e=ease(prog(t,s.t0,s.t0+1.2));g.visible=e>0.001;g.scale.setScalar(Math.max(e,0.001)*1.35);
+    const bp=ease(prog(t,s.t0-0.9,s.t0+0.9));setDraw(brLines[i],bp);
+    const k=((t-s.t0-0.6)*0.45)%1;
+    const d=brDots[i];d.visible=t>s.t0+0.6;
+    d.position.copy(brCurves[i].getPoint(Math.max(0,k)));
+    d.material.opacity=AO*(1-Math.pow(Math.abs(k*2-1),6));
+    d.material.color.set(t>32.4?GREEN:BLUE);
+    const L=supLabs[i];place(L,s.pos,0,0);
+    setO(L,fade(t,s.t0+0.6,41.5,0.6)*clamp(AO*1.2));
+    // clock
+    const el0=Math.max(0,t-(s.t0+1.2));const f=(el0*0.045)%1;
+    L.querySelector('.hand').setAttribute('transform','rotate('+(f*360)+')');
+    const arc=L.querySelector('.arc');arc.setAttribute('d',arcPath(f));
+    arc.setAttribute('stroke',t>32.4?'#1f9a57':'#1f4fa3');
+  });
+  mBr.userData.base=1;
+  /* branch colors */
+  const gk=ease(prog(t,32.2,33.2));
+  mBr.color.copy(colorMix(BLUE,GREEN,gk));
+  mPad.color.copy(colorMix(BLUE,GREEN,gk));
+  /* lamp */
+  lamp.visible=t>28;
+  const lampIn=ease(prog(t,28,29.5));
+  mLamp.userData.local=lampIn;mLampRing.userData.local=lampIn;
+  const lg=ease(prog(t,32.2,33.0));
+  lampBulb.material.opacity=lg*AO;
+  lampBulb.visible=lg>0.001;
+  halos.forEach((l,i)=>{const k=((t-32.4)/2.0)-i/3;const f=k-Math.floor(k);l.visible=k>0&&t<51.5;l.rotation.set(0,0,0);
+    const rr=0.3+f*2.6;l.scale.set(rr,1,rr);l.material.userData.local=l.visible?(1-f)*0.9:0});
+  place(lampLab,new THREE.Vector3(lampPos.x,lampPos.y+1.3,lampPos.z),-190,40);
+  setO(lampLab,fade(t,33.2,40.6,0.6)*clamp(AO*1.2));
+  /* building B */
+  fB.forEach((g,i)=>{const e=ease(prog(t,52.0+i*0.1,52.0+i*0.1+1.1));g.scale.y=Math.max(e,0.0001);g.visible=e>0.001});
+  const bg=ease(prog(t,54.0,54.8));lampBBulb.material.opacity=bg*gAlpha.B;lampBBulb.visible=bg>0.001;
+  lampB.visible=t>53.4;mLB.userData.local=ease(prog(t,53.4,54.2));
+  halosB.forEach((l,i)=>{const k=((t-54.2)/2.0)-i/3;const f=k-Math.floor(k);l.visible=k>0;const rr=0.3+f*2.6;l.scale.set(rr,1,rr);l.material.userData.local=l.visible?(1-f)*0.9:0});
+  /* re-apply local opacities set above (after group pass) */
+  mats.forEach(m=>{m.opacity=m.userData.base*m.userData.local*(gAlpha[m.userData.grp]??1)});
+  const mp=new THREE.Vector3();lampB.localToWorld(mp.set(0,1.3,0));
+  place(mankLab,mp,0,-20);setO(mankLab,fade(t,54.6,56.0,0.5)*gAlpha.B);
+
+  /* captions */
+  setO($('c1'),fade(t,0.9,7.6));
+  setO($('c2'),fade(t,8.6,19.6));
+  setO($('c3'),fade(t,20.4,31.6));
+  setO($('c4'),fade(t,32.6,41.4));
+  const bo=fade(t,33.8,41.4,0.6);setO($('bars'),bo);
+  const b1=ease(prog(t,34.4,37.0)),b2=ease(prog(t,37.4,38.2));
+  $('bf1').style.width=(b1*593*1.2)+'px';$('bf2').style.width=(b2*42*1.2)+'px';
+  setO($('proof'),fade(t,42.2,51.4,0.7));
+  rows.forEach((row,i)=>{
+    const a=proofT[i]-0.8;setO(row,ease(prog(t,a,a+0.5))*1);
+    const k=ease(prog(t,proofT[i],proofT[i]+1.8));
+    row.querySelector('.v').textContent=fmt(Math.round(proofVals[i]*k));
+    row.querySelector('.tr b').style.width=(k*proofVals[i]/1148*100)+'%';
+    row.querySelector('.tick').style.opacity=k>=1?1:0;
+  });
+  setO($('next'),fade(t,52.6,55.7,0.6));
+  setO($('end'),ease(prog(t,55.6,56.6)));
+  renderer.render(scene,cam);
+}
+window.render=render;window.DUR=DUR;window.FPS=FPS;
+const go=()=>{
+  const q=new URLSearchParams(location.search);
+  if(q.has('t')){render(parseFloat(q.get('t')));window.ready=true;return}
+  window.ready=true;
+  if(q.has('frame')){render(0);return}
+  let t0=null;
+  const loop=ts=>{if(t0==null)t0=ts;const t=(ts-t0)/1000;render(t);if(t<DUR)requestAnimationFrame(loop);else render(DUR)};
+  requestAnimationFrame(loop);
+  addEventListener('click',()=>{t0=null;requestAnimationFrame(loop)});
+};
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(go);
+})();
+</script>
+</body>
+</html>

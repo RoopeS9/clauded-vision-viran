@@ -1,0 +1,43 @@
+{
+  "evidence": {
+    "id": "ev_t1_oulu_tuira",
+    "source_type": "local_news",
+    "url": "https://www.munoulu.fi/kaupunki/tuiran-monitoimitalo-valmistuu-kesalla-2025-oppilaat-paasevat-uuteen-kouluun-elokuussa/",
+    "title": "Tuiran monitoimitalo valmistuu kesällä 2025 – oppilaat pääsevät uuteen kouluun elokuussa",
+    "publisher": "Mun Oulu",
+    "language": "fi",
+    "published_at": "2024-11-15",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/2a2bf2ab1568.txt",
+    "excerpt": "Tuiran monitoimitalo valmistuu kesällä 2025 – oppilaat pääsevät uuteen kouluun elokuussa",
+    "excerpt_en": "Tuira multi-purpose building is completed in summer 2025 – pupils move into the new school in August.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "Tuira multi-purpose building is completed in summer 2025 – pupils move into the new school in August.",
+        "quote": "Tuiran monitoimitalo valmistuu kesällä 2025 – oppilaat pääsevät uuteen kouluun elokuussa"
+      },
+      {
+        "key": "other",
+        "value": "published 2024-11-15",
+        "quote": "15.11.2024"
+      },
+      {
+        "key": "scope_item",
+        "value": "Multi-purpose building: comprehensive school grades 1-9 for about 650 pupils, library, youth facilities",
+        "quote": "Yhtenäiseen peruskouluun tulevat luokka-asteet 1.–9. ja koulussa tulee opiskelemaan noin 650 lasta ja nuorta."
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-08-15",
+      "date_is_forecast": true,
+      "quote": "Tuiran monitoimitalo valmistuu kesällä 2025 – oppilaat pääsevät uuteen kouluun elokuussa"
+    }
+  ],
+  "about_project": true
+}

@@ -10,7 +10,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import verify  # noqa: E402
 
-DATASET = os.path.join(ROOT, "..", "Data", "win-before-the-tender-drops", "data", "notices.parquet")
+_CANDIDATES = [os.environ.get("VIRAN_DATASET", ""),
+               os.path.join(ROOT, "..", "Data", "win-before-the-tender-drops", "data", "notices.parquet"),
+               "/home/user/data/win-before-the-tender-drops/data/notices.parquet"]
+DATASET = next((p for p in _CANDIDATES if p and os.path.exists(p)), _CANDIDATES[1])
 
 
 @pytest.fixture(scope="module")
@@ -187,6 +190,34 @@ def test_dataset_catches_wrong_notice(alter):
 def test_dataset_catches_wrong_category(alter):
     ctx = verify.build_context(DATASET)
     alter["predictions"][0]["expected"]["cpv_division"] = "33"  # claims medical, notice is furniture
+    assert "C12" in codes(verify.verify_case(alter, ctx))
+
+
+def test_local_date_uses_the_notice_country_timezone():
+    """Portugal's BASE register: '09/08/2024' is stored as 2024-08-08T23:00Z. The notice date is the local one."""
+    import datetime as dt
+    ts = dt.datetime(2024, 8, 8, 23, 0, tzinfo=dt.timezone.utc)
+    assert verify.local_date(ts, "PT") == dt.date(2024, 8, 9)
+    assert verify.local_date(ts, None) == dt.date(2024, 8, 8)       # unknown country: UTC date
+    ted = dt.datetime(2026, 9, 28, 0, 0, tzinfo=dt.timezone.utc)    # TED rows are midnight UTC
+    assert verify.local_date(ted, "PT") == dt.date(2026, 9, 28)
+    assert verify.local_date(ted, "FI") == dt.date(2026, 9, 28)
+    late = dt.datetime(2025, 12, 21, 22, 30, tzinfo=dt.timezone.utc)  # 00:30 next day in Helsinki
+    assert verify.local_date(late, "FI") == dt.date(2025, 12, 22)
+
+
+@needs_data
+def test_dataset_utc_shift_is_not_a_false_failure(alter):
+    """Regression: the Alter do Chao call (9 Aug 2024) and furniture notice (1 Jun 2026) must match the dataset."""
+    ctx = verify.build_context(DATASET)
+    assert "C12" not in codes(verify.verify_case(alter, ctx))
+
+
+@needs_data
+def test_dataset_still_catches_a_one_day_error(alter):
+    ctx = verify.build_context(DATASET)
+    alter["evidence"][1]["published_at"] = "2024-08-10"
+    alter["evidence"][1]["retrieved_at"] = "2026-11-28"
     assert "C12" in codes(verify.verify_case(alter, ctx))
 
 

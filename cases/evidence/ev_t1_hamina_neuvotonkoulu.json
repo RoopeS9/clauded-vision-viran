@@ -1,0 +1,48 @@
+{
+  "evidence": {
+    "id": "ev_t1_hamina_neuvotonkoulu",
+    "source_type": "local_news",
+    "url": "https://yle.fi/a/74-20105065",
+    "title": "Neuvottoman uuden koulun ja päiväkodin rakennussuunnitelma sai valiokunnan hyväksynnän",
+    "publisher": "Yle",
+    "language": "fi",
+    "published_at": "2024-08-15",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/97c538e9cf2e.txt",
+    "excerpt": "Valiokunta esittää myös, että rakennus olisi aikataulun mukaisesti otettavissa käyttöön elokuussa 2025.",
+    "excerpt_en": "The committee also proposes that the building could be taken into use in August 2025, according to schedule.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "The committee also proposes that the building could be taken into use in August 2025, according to schedule.",
+        "quote": "Valiokunta esittää myös, että rakennus olisi aikataulun mukaisesti otettavissa käyttöön elokuussa 2025."
+      },
+      {
+        "key": "other",
+        "value": "published 2024-08-15",
+        "quote": "15.8.2024 5:42"
+      },
+      {
+        "key": "scope_item",
+        "value": "New modular school and daycare building at Neuvotto, leased for seven years",
+        "quote": "Valiokunta esittää, että rakennus hankitaan seitsemän vuoden leasing-sopimuksella."
+      },
+      {
+        "key": "other",
+        "value": "Annual rent 450,000 EUR",
+        "quote": "Rakennuksen vuosivuokra on 450 000 euroa."
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-08-31",
+      "date_is_forecast": true,
+      "quote": "Valiokunta esittää myös, että rakennus olisi aikataulun mukaisesti otettavissa käyttöön elokuussa 2025."
+    }
+  ],
+  "about_project": true
+}

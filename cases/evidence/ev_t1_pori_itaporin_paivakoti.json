@@ -1,0 +1,48 @@
+{
+  "evidence": {
+    "id": "ev_t1_pori_itaporin_paivakoti",
+    "source_type": "municipal_news",
+    "url": "https://www.pori.fi/uutinen/etusivun-uutiset/ahlaisten-monitoimitalon-ja-ita-porin-paivakodin-rakennushankkeet-etenevat-aikataulussa/16/04/2025",
+    "title": "Ahlaisten monitoimitalon ja Itä-Porin päiväkodin rakennushankkeet etenevät aikataulussa",
+    "publisher": "Porin kaupunki",
+    "language": "fi",
+    "published_at": "2025-04-16",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/c91fbc2b1cf9.txt",
+    "excerpt": "Päiväkoti piha-alueineen valmistuu marraskuussa 2025 ja otetaan käyttöön tammikuussa 2026.",
+    "excerpt_en": "The daycare centre and its yard are completed in November 2025 and taken into use in January 2026.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "The daycare centre and its yard are completed in November 2025 and taken into use in January 2026.",
+        "quote": "Päiväkoti piha-alueineen valmistuu marraskuussa 2025 ja otetaan käyttöön tammikuussa 2026."
+      },
+      {
+        "key": "other",
+        "value": "published 2025-04-16",
+        "quote": "16 huhtikuun, 2025"
+      },
+      {
+        "key": "scope_item",
+        "value": "Two-storey daycare building, about 3,050 m2, 12 early-childhood groups",
+        "quote": "Kerrosalaltaan noin 3050 neliömetrin suuruinen päiväkoti rakentuu samalle tontille, jossa Uudenkoiviston koulu toimii."
+      },
+      {
+        "key": "budget_eur",
+        "value": "9300000",
+        "quote": "Rakennushankkeen kokonaiskustannusarvio on noin 9,3 miljoonaa euroa."
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-11-30",
+      "date_is_forecast": true,
+      "quote": "Päiväkoti piha-alueineen valmistuu marraskuussa 2025 ja otetaan käyttöön tammikuussa 2026."
+    }
+  ],
+  "about_project": true
+}

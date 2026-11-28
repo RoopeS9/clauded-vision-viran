@@ -1,0 +1,48 @@
+{
+  "evidence": {
+    "id": "ev_t1_ylojarvi_valo",
+    "source_type": "other",
+    "url": "https://lapti.fi/ajankohtaista/koulutuskeskus-valon-laajennusosan-rakentaminen-alkaa-maaliskuussa-ylojarvella",
+    "title": "Koulutuskeskus Valon laajennusosan rakentaminen alkaa maaliskuussa Ylöjärvellä",
+    "publisher": "Lapti",
+    "language": "fi",
+    "published_at": "2025-02-03",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/19f7eedd8018.txt",
+    "excerpt": "Uudisrakennuksen rakennustyöt alkavat maaliskuussa 2025, ja uudet tilat valmistuvat kesällä 2026.",
+    "excerpt_en": "Construction of the new building starts in March 2025 and the new premises will be completed in summer 2026.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "Construction of the new building starts in March 2025 and the new premises will be completed in summer 2026.",
+        "quote": "Uudisrakennuksen rakennustyöt alkavat maaliskuussa 2025, ja uudet tilat valmistuvat kesällä 2026."
+      },
+      {
+        "key": "other",
+        "value": "published 2025-02-03",
+        "quote": "3.2.2025"
+      },
+      {
+        "key": "supplier",
+        "value": "Rakennusliike Lapti (KVR contractor), owner Tredu-Kiinteistöt Oy, developer Tampereen Tilapalvelut Oy",
+        "quote": "Rakennusliike Lapti ja Tredu-Kiinteistöt ovat allekirjoittaneet hankkeen toteutusvaiheen urakkasopimuksen."
+      },
+      {
+        "key": "scope_item",
+        "value": "New building about 2,000 m2 for Ylöjärvi upper secondary school and Tredu",
+        "quote": "Uudisrakennuksen laajuus on noin 2 000 neliötä."
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2026-06-30",
+      "date_is_forecast": true,
+      "quote": "Uudisrakennuksen rakennustyöt alkavat maaliskuussa 2025, ja uudet tilat valmistuvat kesällä 2026."
+    }
+  ],
+  "about_project": true
+}

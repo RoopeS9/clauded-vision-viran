@@ -1,0 +1,48 @@
+{
+  "evidence": {
+    "id": "ev_t1_rovaniemi_vaaranlampi",
+    "source_type": "council_minutes",
+    "url": "https://rovaniemi.cloudnc.fi/fi-FI/Toimielimet/Sivistyslautakunta/Kokous_2192023/Napsun_ja_Vaaranlammen_monitoimitalon_ka(290453)",
+    "title": "Napsun ja Vaaranlammen monitoimitalon kalustaminen ja varustaminen (Sivistyslautakunta 21.9.2023 § 88)",
+    "publisher": "Rovaniemen kaupunki, sivistyslautakunta",
+    "language": "fi",
+    "published_at": "2023-09-21",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "parallel",
+    "snapshot": "cases/sources/6bd06b5cc132.txt",
+    "excerpt": "Vaaranlammen monitoimitalo valmistuu elokuussa 2025.",
+    "excerpt_en": "The Vaaranlampi multi-purpose building will be completed in August 2025.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "The Vaaranlampi multi-purpose building will be completed in August 2025.",
+        "quote": "Vaaranlammen monitoimitalo valmistuu elokuussa 2025."
+      },
+      {
+        "key": "other",
+        "value": "published 2023-09-21",
+        "quote": "Sivistyslautakunta, kokous 21.9.2023"
+      },
+      {
+        "key": "other",
+        "value": "Furniture and equipment purchase for the new building planned for spring 2025",
+        "quote": "Kalusteiden, varusteiden ja opetusvälineiden hankinta tehdään kevään 2025 aikana."
+      },
+      {
+        "key": "budget_eur",
+        "value": "1424000",
+        "quote": "Alustava arvio hankinnnoista Napsun osalta sisältäen koko monitoimitalotarpeen on 2 902 000€ ja Vaaranlammen osalta 1 424 000€."
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-08-31",
+      "date_is_forecast": true,
+      "quote": "Vaaranlammen monitoimitalo valmistuu elokuussa 2025."
+    }
+  ],
+  "about_project": true
+}

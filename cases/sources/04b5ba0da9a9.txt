@@ -1,0 +1,302 @@
+# url: https://www.hankintailmoitukset.fi/fi/public/procedure/34817/enotice/52641/
+# retrieved_at: 2026-11-28
+# source: Hilma API /avp-eforms/external-read/v1/notice/52641 (base64 eForms XML), decoded and flattened to 'Element [attributes]: text'; contact persons omitted
+
+Hilma notice id: 52641
+Notice number: 2026-052641
+Hilma datePublished: 2026-06-29T11:05:01.238Z
+Published (Helsinki date): 2026-06-29
+
+TransmissionDate: 2026-06-27+00:00
+TransmissionTime: 10:06:47+00:00
+SubTypeCode [notice-subtype]: 16
+AcquiringCPBIndicator: false
+AwardingCPBIndicator: false
+WebsiteURI: http://www.tuni.fi
+ID [organization]: ORG-0001
+Name [ENG]: Tampere University Foundation sr
+CityName: Tampere
+PostalZone: 33100
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+CompanyID: 2844561-8
+WebsiteURI: https://www.markkinaoikeus.fi
+ID [organization]: ORG-0002
+Name [ENG]: Markkinaoikeus
+StreetName: Radanrakentajantie 5
+CityName: Helsinki
+PostalZone: 00520
+CountrySubentityCode [nuts]: FI1B1
+IdentificationCode [country]: FIN
+CompanyID: 3006157-6
+WebsiteURI: http://hankintailmoitukset.fi
+ID [organization]: ORG-0003
+Name [ENG]: Hansel Oy (Hilma)
+StreetName: Mannerheiminaukio 1a
+CityName: Helsinki
+PostalZone: 00100
+CountrySubentityCode [nuts]: FI1B1
+IdentificationCode [country]: FIN
+CompanyID: FI09880841
+UBLVersionID: 2.3
+CustomizationID: eforms-sdk-1.13
+ID [notice-id]: dbc7650d-6a1c-49c8-9c89-78c413befcbf
+ContractFolderID: 05315d9c-69e4-4823-9775-8abd68b4dd1d
+ContractNotice/IssueDate: 2026-06-27+00:00
+IssueTime: 10:06:46+00:00
+VersionID: 01
+RegulatoryDomain: 32014L0024
+NoticeTypeCode [competition]: cn-standard
+NoticeLanguageCode: ENG
+PartyTypeCode [buyer-legal-type]: body-pl
+ActivityTypeCode [authority-activity]: education
+ID [organization]: ORG-0001
+ServiceTypeCode [organisation-role]: ted-esen
+ID [organization]: ORG-0003
+TendererRequirementTypeCode [exclusion-grounds-source]: epo-sub-espd
+MaximumLotsAwardedNumeric: 3
+MaximumLotsSubmittedNumeric: 3
+Description [ENG]: The procurement complies with the Act on Public Procurement and Concession Contracts (1397/2016, the “Procurement Act”). The estimated value of the procurement, calculated in accordance with Section 27 of the Procurement Act, is estimated to remain below the EU threshold for goods procurements referred to in Section 26(1)(2) of the Procurement Act.
+
+According to Section 101 of the Procurement Act, in national procurements the contracting authority must publish the contract notice in Finnish or Swedish. However, the contracting authority considers that the statutory language requirement may potentially restrict participation in the tendering procedure by economic operators using other languages. In order to enable the widest possible competition, the contracting authority therefore publishes the contract notice in English.
+
+To ensure that the use of English as the language of the contract notice does not give rise to a procedural irregularity, the contracting authority conducts the procurement in accordance with the provisions applicable to EU procurements.
+
+The procurement procedure used is the open procedure referred to in Section 32 of the Procurement Act. The time limit for the submission of tenders has been reduced pursuant to Section 57 of the Act on Public Procurement and Concession Contracts, on the grounds set out in the contract notice.
+
+The stages of the procedure are as follows:
+
+The contracting entity
+
+1. Publishes the contract notice
+2. Receives questions
+3. Responds to the questions presented
+4. Opens the tenders
+5. Verifies the fulfilment of the tenderer’s suitability requirements on the basis of the answers provided by the tenderer in its tender
+6. Verifies the compliance of the tenders with the call for tenders
+7. Compares the tenders in all lots
+8. Selects the best tender in all lots
+9. Makes the procurement decision and notifies all tenderers of the decision
+10. Requests and verifies the certificates and clarifications concerning suitability from the tenderer who submitted the best tender in specific lot
+11. Concludes the procurement contract with the lot specific winning tenderer.
+
+If, in the tendering procedure, only tenders that do not comply with the call for tenders have been received, or if the tenders cannot be accepted, the contracting entity may, at its discretion, move to the negotiated procedure in accordance with the Procurement Act.
+
+The procurement contract is formed only upon the signing of a written contract. In procurements exceeding the EU threshold, the contract may be concluded no earlier than 14 days after the tenderer is deemed to have received such notice.
+
+The provisions of Section 96 of the Procurement Act apply to the procurement. The contracting entity may cancel the procurement for a real and justified reason (Section 125 of the Procurement Act).
+
+LANGUAGE USED IN THE TENDERING PROCEDURE
+
+The procurement documents are available in English. If the tenderer requires the documents in another language, the tenderer is responsible for the translation and the related costs. Tenders and their attachments must be submitted in English.
+
+PARTIAL TENDERS
+
+Partial tenders are permitted so that the tenderer may submit a tender for one, several or all lots. Partial tenders within a lot are not permitted. If the tenderer submits a tender for more than one lot, the tenderer must prepare a separate tender for each lot for which it wishes to submit a tender
+
+PARALLEL AND ALTERNATIVE TENDERS
+
+Parallel and alternative tenders are not permitted. If the tenderer submits more than one tender for a lot, only the tender submitted first for that lot shall be accepted and the other tenders for that lot shall be rejected.
+
+NOTIFICATION OF PROCUREMENT DECISIONS
+
+Decisions concerning the procurement are notified to all tenderers electronically to the email address provided by the tenderer in its tender.
+ProcedureCode [procurement-procedure-type]: open
+ProcessReasonCode [accelerated-procedure]: true
+ProcessReason [ENG]: The contracting authority is using an accelerated time limit in the open procedure on the grounds of urgency referred to in section 57 of the Act on Public Procurement and Concession Contracts. The incubators that are the subject of the procurement must be acquired as quickly as possible for Noodi, the new centre for experimental research to be completed on the Hervanta campus in late summer 2026.
+
+The incubators are necessary for equipping the centre’s premises and enabling their commissioning in accordance with the planned schedule. Applying the standard tendering period would jeopardise the implementation of the procurement in a manner that would allow the incubators to be delivered and taken into use within the timeframe required by the completion and commissioning of the centre.
+
+The tender period is approximately three weeks. Its duration has been determined taking into account the workload required for preparing a tender, and the contracting authority has assessed a three-week deadline as reasonable in relation to that workload. The subject matter of the procurement is clearly defined, the procurement documents are available electronically from the publication of the contract notice, and tenders may be submitted electronically. The contracting authority considers that, taking into account the nature and scope of the procurement, the shortened tendering period is sufficient and complies with the principle of proportionality.
+ID: TAU/3458/2026
+Name [ENG]: Shaking incubators and CO2 incubators (for new laboratory facility)
+Description [ENG]: The object of the procurement is the acquisition of incubators for laboratory use at Tampere University. The equipment will be placed at the Noodi research facility, which is being completed on Tampere University’s Hervanta campus. Noodi is Tampere University’s new hub for experimental research, bringing together advanced research facilities, modern learning environments and multidisciplinary collaboration in the fields of technology, medicine and information technology.
+
+The procurement is divided into three lots: two shaking incubators, one refrigerated shaking incubator, and nine CO2 incubators. Partial tenders are allowed.
+
+The equipment must meet the technical and functional requirements set out in the Call for Tenders, including CE conformity, compatibility with the 230 V electrical system used in Finland, and temperature, shaking and/or CO2 level control features suitable for laboratory use.
+
+The procurement includes delivery of the equipment to Tampere University’s Hervanta campus, to the Noodi research facility, and, depending on the lot, installation, commissioning, user manuals, technical support, warranty, and the availability of maintenance and repair services. Noodi is intended to provide modern and adaptable facilities for experimental research and to support research activities carried out by several faculties of Tampere University, including the Faculty of Medicine and Health Technology and the Faculty of Engineering and Natural Sciences.
+
+The indicative comparison price range for the procurement is EUR 150,000–180,000, excluding VAT.
+
+Two draft contracts are attached to the Call for Tenders: the MET draft contract and the ENS draft contract. The MET draft contract applies to Lot 1 and, in Lot 3, to eight units. The ENS draft contract applies to Lot 2 and, in Lot 3, to one unit.
+
+The draft contracts are substantially identical in terms of their contractual terms, but they differ with regard to the faculty representing the Customer, the invoicing details, and the Customer’s signatory. In the MET draft contract, the Customer is represented by the Faculty of Medicine and Health Technology, whereas in the ENS draft contract, the Customer is represented by the Faculty of Engineering and Natural Sciences. 
+
+The General Terms of Public Procurement in Supply Contracts, JYSE 2025 Supplies, attached to the Call for Tenders, apply to both draft contracts as set out in the respective draft contracts.
+ProcurementTypeCode [contract-nature]: supplies
+ItemClassificationCode [cpv]: 38000000
+ItemClassificationCode [cpv]: 33152000
+StreetName: Korkeakoulunkatu 7,
+CityName: Tampere
+PostalZone: 33720
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+ID [Lot]: LOT-0001
+VariantConstraintCode [permission]: not-allowed
+FundingProgramCode [eu-funded]: no-eu-funds
+MultipleTendersCode [permission]: not-allowed
+ID: Link to procurement documents
+DocumentType: non-restricted-document
+URI: https://tarjouspalvelu.fi/tuni?id=619925&tpk=86d20a7c-9621-42a3-bb1f-2579e500b9d2
+TendererRequirementTypeCode [reserved-procurement]: none
+TendererRequirementTypeCode [selection-criteria-source]: epo-sub-espd
+ExecutionRequirementCode [einvoicing]: required
+ExecutionRequirementCode [reserved-execution]: no
+ExecutionRequirementCode [ecatalog-submission]: not-allowed
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 80
+AwardingCriterionTypeCode [award-criterion-type]: price
+Name [ENG]: Price
+Description [ENG]: According to the call for tenders
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 20
+AwardingCriterionTypeCode [award-criterion-type]: quality
+Name [ENG]: Quality
+Description [ENG]: According to the call for tenders
+EndpointID: https://tarjouspalvelu.fi/tuni?id=619925&tpk=86d20a7c-9621-42a3-bb1f-2579e500b9d2
+DurationMeasure: 6
+Description [ENG]: In accordance with section 147 of the Act on Public Procurement and Concession Contracts.
+ID [organization]: ORG-0002
+ID: ENG
+ElectronicOrderUsageIndicator: true
+ElectronicPaymentUsageIndicator: true
+SubmissionMethodCode [esubmission]: required
+GovernmentAgreementConstraintIndicator: true
+TenderSubmissionDeadlinePeriod/EndDate: 2026-07-20+00:00
+TenderSubmissionDeadlinePeriod/EndTime: 10:00:00+00:00
+AdditionalInformationRequestPeriod/EndDate: 2026-07-08+00:00
+AdditionalInformationRequestPeriod/EndTime: 07:00:00+00:00
+OccurrenceDate: 2026-07-20+00:00
+OccurrenceTime: 10:01:00+00:00
+AuctionConstraintIndicator: false
+ContractingSystemTypeCode [dps-usage]: none
+ContractingSystemTypeCode [framework-agreement]: none
+ID: 1-0
+Name [ENG]: Lot 1: Shaking incubators, 2 units
+Description [ENG]: The object of Part 1 is the acquisition of two shaking incubators for laboratory use. The equipment must be CE compliant, compatible with the 230 V electrical system used in Finland, and suitable for use as independent benchtop models. The equipment must include, among other features, adjustable temperature control, orbital shaking motion, a timer function, an internal temperature display, a pull-out tray and an internal capacity of at least 50 litres. The procurement includes delivery to Tampere University’s Hervanta campus, user manuals, warranty, technical support, and the availability of maintenance and repair services. The indicative comparison price range for Part 1 is EUR 8,000–16,000, excluding VAT.
+ProcurementTypeCode [contract-nature]: supplies
+SMESuitableIndicator: true
+ItemClassificationCode [cpv]: 38000000
+ItemClassificationCode [cpv]: 33192350
+StreetName: Korkeakoulunkatu 7
+CityName: Tampere
+PostalZone: 33720
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+DescriptionCode [Duration]: UNKNOWN
+OptionsDescription [ENG]: The Contracting Authority may, under the Agreement, procure accessories intended for the incubators as specified in the Call for Tenders under the section “Criteria for the subject of the procurement.”
+ID [Lot]: LOT-0002
+FundingProgramCode [eu-funded]: no-eu-funds
+MultipleTendersCode [permission]: not-allowed
+ID: Link to procurement documents
+DocumentType: non-restricted-document
+URI: https://tarjouspalvelu.fi/tuni?id=619925&tpk=86d20a7c-9621-42a3-bb1f-2579e500b9d2
+TendererRequirementTypeCode [reserved-procurement]: none
+TendererRequirementTypeCode [selection-criteria-source]: epo-sub-espd
+ExecutionRequirementCode [einvoicing]: required
+ExecutionRequirementCode [reserved-execution]: no
+ExecutionRequirementCode [ecatalog-submission]: not-allowed
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 40
+AwardingCriterionTypeCode [award-criterion-type]: price
+Name [ENG]: Price
+Description [ENG]: According to the call for tenders
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 60
+AwardingCriterionTypeCode [award-criterion-type]: quality
+Name [ENG]: Quality
+Description [ENG]: According to the call for tenders
+EndpointID: https://tarjouspalvelu.fi/tuni?id=619925&tpk=86d20a7c-9621-42a3-bb1f-2579e500b9d2
+DurationMeasure: 6
+Description [ENG]: In accordance with section 147 of the Act on Public Procurement and Concession Contracts.
+ID [organization]: ORG-0002
+ID: ENG
+ElectronicOrderUsageIndicator: true
+ElectronicPaymentUsageIndicator: true
+SubmissionMethodCode [esubmission]: required
+GovernmentAgreementConstraintIndicator: true
+TenderSubmissionDeadlinePeriod/EndDate: 2026-07-20+00:00
+TenderSubmissionDeadlinePeriod/EndTime: 10:00:00+00:00
+AdditionalInformationRequestPeriod/EndDate: 2026-07-08+00:00
+AdditionalInformationRequestPeriod/EndTime: 07:00:00+00:00
+OccurrenceDate: 2026-07-20+00:00
+OccurrenceTime: 10:01:00+00:00
+AuctionConstraintIndicator: false
+ContractingSystemTypeCode [dps-usage]: none
+ContractingSystemTypeCode [framework-agreement]: none
+ID: 2-1
+Name [ENG]: Lot 2: Refrigerated shaking incubator, 1 unit
+Description [ENG]: The object of Part 2 is the acquisition of one refrigerated shaking incubator for laboratory use. The equipment must be CE compliant and compatible with the 230 V electrical system used in Finland. The incubator must include, among other features, orbital shaking, an adjustable operating temperature range, sufficient shaking speed and load capacity, stackability, a pull-out shaking platform, and platforms and attachments suitable for laboratory vessels of different sizes. The procurement includes delivery to Tampere University’s Hervanta campus, all parts required for operational readiness, possible installation, and warranty. The indicative comparison price range for Part 2 is EUR 26,000–30,000, excluding VAT.
+ProcurementTypeCode [contract-nature]: supplies
+SMESuitableIndicator: true
+ItemClassificationCode [cpv]: 38000000
+ItemClassificationCode [cpv]: 33192350
+StreetName: Korkeakoulunkatu 7
+CityName: Tampere
+PostalZone: 33720
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+DescriptionCode [Duration]: UNKNOWN
+OptionsDescription [ENG]: The Contracting Authority may, under the Agreement, procure accessories intended for the incubators as specified in the Call for Tenders under the section “Criteria for the subject of the procurement.”
+ID [Lot]: LOT-0003
+VariantConstraintCode [permission]: not-allowed
+FundingProgramCode [eu-funded]: no-eu-funds
+MultipleTendersCode [permission]: not-allowed
+ID: Link to procurement documents
+DocumentType: non-restricted-document
+URI: https://tarjouspalvelu.fi/tuni?id=619925&tpk=86d20a7c-9621-42a3-bb1f-2579e500b9d2
+TendererRequirementTypeCode [reserved-procurement]: none
+TendererRequirementTypeCode [selection-criteria-source]: epo-sub-espd
+ExecutionRequirementCode [einvoicing]: required
+ExecutionRequirementCode [reserved-execution]: no
+ExecutionRequirementCode [ecatalog-submission]: not-allowed
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 65
+AwardingCriterionTypeCode [award-criterion-type]: price
+Name [ENG]: Price
+Description [ENG]: According to the call for tenders
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 35
+AwardingCriterionTypeCode [award-criterion-type]: quality
+Name [ENG]: Quality
+Description [ENG]: According to the call for tenders
+EndpointID: https://tarjouspalvelu.fi/tuni?id=619925&tpk=86d20a7c-9621-42a3-bb1f-2579e500b9d2
+DurationMeasure: 6
+Description [ENG]: In accordance with section 147 of the Act on Public Procurement and Concession Contracts.
+ID [organization]: ORG-0002
+ID: ENG
+ElectronicOrderUsageIndicator: true
+ElectronicPaymentUsageIndicator: true
+SubmissionMethodCode [esubmission]: required
+GovernmentAgreementConstraintIndicator: true
+TenderSubmissionDeadlinePeriod/EndDate: 2026-07-20+00:00
+TenderSubmissionDeadlinePeriod/EndTime: 10:00:00+00:00
+AdditionalInformationRequestPeriod/EndDate: 2026-07-08+00:00
+AdditionalInformationRequestPeriod/EndTime: 07:00:00+00:00
+OccurrenceDate: 2026-07-20+00:00
+OccurrenceTime: 10:01:00+00:00
+AuctionConstraintIndicator: false
+ContractingSystemTypeCode [dps-usage]: none
+ContractingSystemTypeCode [framework-agreement]: none
+ID: 3-2
+Name [ENG]: Lot 3: CO2 incubators, 9 units
+Description [ENG]: The object of Part 3 is the acquisition of nine CO2 incubators for laboratory use. The equipment must be CE compliant, compatible with the 230 V electrical system used in Finland, and stackable in stacks of two units of the same model. The equipment must include, among other features, an internal capacity of at least 140 litres, a touch screen, temperature and CO2 level control, HEPA filtration, heated sterilisation, humidity control, and structural features that support cleanability. The procurement includes delivery to Tampere University’s Hervanta campus, installation, commissioning, test runs, inspection and elimination of CO2 leakages, user manuals, warranty, technical support, and the availability of maintenance and repair services in Finland. The indicative comparison price range for Part 3 is EUR 100,000–115,000, excluding VAT.
+ProcurementTypeCode [contract-nature]: supplies
+SMESuitableIndicator: true
+ItemClassificationCode [cpv]: 38000000
+ItemClassificationCode [cpv]: 33192350
+StreetName: Korkeakoulunkatu 7
+CityName: Tampere
+PostalZone: 33720
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+DescriptionCode [Duration]: UNKNOWN
+OptionsDescription [ENG]: The Contracting Authority may, under the Agreement, procure accessories intended for the incubators as specified in the Call for Tenders under the section “Criteria for the subject of the procurement.”
+ParentObject: LOT-0001
+Identifier: QQ/26/034817/001
+ParentObject: LOT-0002
+Identifier: QQ/26/034817/002
+ParentObject: LOT-0003
+Identifier: QQ/26/034817/003

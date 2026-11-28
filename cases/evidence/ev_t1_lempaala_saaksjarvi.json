@@ -1,0 +1,48 @@
+{
+  "evidence": {
+    "id": "ev_t1_lempaala_saaksjarvi",
+    "source_type": "other",
+    "url": "https://peab.fi/peab/ajankohtaista/peab-rakentaa-lempaalan-kunnalle-saaksjarven-alakoulun-laajennuksen",
+    "title": "Peab rakentaa Lempäälän kunnalle Sääksjärven alakoulun laajennuksen",
+    "publisher": "Peab",
+    "language": "fi",
+    "published_at": "2023-09-28",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/7050cada421d.txt",
+    "excerpt": "Rakentaminen aloitetaan loppuvuodesta 2023 ja kohde valmistuu kesällä 2025.",
+    "excerpt_en": "Construction starts at the end of 2023 and the project is completed in summer 2025.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "Construction starts at the end of 2023 and the project is completed in summer 2025.",
+        "quote": "Rakentaminen aloitetaan loppuvuodesta 2023 ja kohde valmistuu kesällä 2025."
+      },
+      {
+        "key": "other",
+        "value": "published 2023-09-28",
+        "quote": "28.9.2023"
+      },
+      {
+        "key": "supplier",
+        "value": "Peab Oy (KVR)",
+        "quote": "Peab toteuttaa Lempäälän kunnalle KVR-urakkana Sääksjärven koulukeskuksen alakoulun laajennuksen"
+      },
+      {
+        "key": "scope_item",
+        "value": "Extension of primary school, about 5,000 m2 total area",
+        "quote": "Hankkeen kokonaispinta-ala on reilut 5 000 m²"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-08-31",
+      "date_is_forecast": true,
+      "quote": "Rakentaminen aloitetaan loppuvuodesta 2023 ja kohde valmistuu kesällä 2025."
+    }
+  ],
+  "about_project": true
+}

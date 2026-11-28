@@ -1,0 +1,48 @@
+{
+  "evidence": {
+    "id": "ev_t1_kouvola_inkeroinen",
+    "source_type": "municipal_news",
+    "url": "https://www.kouvola.fi/ajankohtaiset/srv-kaynnistaa-inkeroisten-monitoimitalon-toteutuksen-kouvolassa-moderni-puukoulu-valmistuu-kevaalla-2025",
+    "title": "SRV käynnistää Inkeroisten monitoimitalon toteutuksen Kouvolassa – moderni puukoulu valmistuu kesällä 2025",
+    "publisher": "Kouvolan kaupunki",
+    "language": "fi",
+    "published_at": "2023-06-21",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/288ac83c84da.txt",
+    "excerpt": "Rakennustyöt aloitetaan kesäkuussa 2023 ja rakennus luovutetaan tilaajalle eli Kouvolan kaupungille kesällä 2025. Pihatyöt saatetaan loppuun heinäkuun 2025 loppuun mennessä. Uusi monitoimitalo otetaan käyttöön elokuussa 2025.",
+    "excerpt_en": "Construction starts in June 2023 and the building is handed to Kouvola in summer 2025. The new multi-purpose building is taken into use in August 2025.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "Construction starts in June 2023 and the building is handed to Kouvola in summer 2025. The new multi-purpose building is taken into use in August 2025.",
+        "quote": "Rakennustyöt aloitetaan kesäkuussa 2023 ja rakennus luovutetaan tilaajalle eli Kouvolan kaupungille kesällä 2025. Pihatyöt saatetaan loppuun heinäkuun 2025 loppuun mennessä. Uusi monitoimitalo otetaan käyttöön elokuussa 2025."
+      },
+      {
+        "key": "other",
+        "value": "published 2023-06-21",
+        "quote": "Artikkeli julkaistu:21.6.2023"
+      },
+      {
+        "key": "supplier",
+        "value": "SRV",
+        "quote": "Kouvolan kaupunki ja SRV ovat allekirjoittaneet toteutusvaiheen sopimuksen Inkeroisten monitoimitalon hankkeesta."
+      },
+      {
+        "key": "scope_item",
+        "value": "Wooden multi-purpose building with school and early-childhood premises for almost 700 children",
+        "quote": "Puurakenteiseen monitoimitaloon tulee koulu- ja varhaiskasvatustilat lähes 700 lapselle."
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-08-31",
+      "date_is_forecast": true,
+      "quote": "Rakennustyöt aloitetaan kesäkuussa 2023 ja rakennus luovutetaan tilaajalle eli Kouvolan kaupungille kesällä 2025. Pihatyöt saatetaan loppuun heinäkuun 2025 loppuun mennessä. Uusi monitoimitalo otetaan käyttöön elokuussa 2025."
+    }
+  ],
+  "about_project": true
+}
