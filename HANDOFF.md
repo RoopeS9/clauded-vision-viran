@@ -151,6 +151,17 @@ Source: `demos/diagnosis/` (pages + README), computed from `cases/heldout/score.
 
 **Route check in the held-out set:** of the 18 buildings with no named call, the recorded verdict was OPEN 6, UNCLEAR 4, FRAMEWORK 2, not recorded 6.
 
+## Route test (28 Nov night): construction project → open call / DPS / framework
+
+Source: `route_test/` (PROTOCOL.md, RESULTS.md, buildings.md). Ground truth is read from Hilma award notices and their linked parent notice. Prediction made 365 days before each award, using only earlier notices. Rule frozen in `00aca4c` before the test run.
+
+- **Test period (2025–2026, n = 65 published fit-out furniture purchases):** when v2 says DPS it is right **14 of 15** times, and it catches **14 of 22** DPS purchases. The old `buying_route.py` logic caught **1 of 22**.
+- **Pre-registered accuracy criterion failed:** 51% against 66% for always-OPEN. Mostly FRAMEWORK predictions, which can't be scored because call-offs go unpublished; 8 of the 13 were the buyer re-tendering its own framework. Say this openly.
+- **Building level:** v2 uses the owner's and the user's business IDs. Vanha Vaasa is DPS as of 29.8.2023 only with the hospital's ID added; Astra is DPS. v2 right on 8 of the 12 visible purchases, v1 on 6.
+- **Correction:** Vaaranlampi (Rovaniemi) was a **DPS call-off** under Hansel's school-furniture DPS, not an early open call. The diagnosis pages (`demos/diagnosis/`) still show it as an early call; fix before the pitch. Early open calls are then 3: Inkeroinen, OYS F, Saari.
+- **Not yet wired in:** `buying_route.py` and the live page still use v1. Next step: call `route_test/route_predict.predict(ids, as_of)` from `buying_route.check`, and add a user-ID field to case files.
+- **Pitch line:** "We tell a supplier which door the purchase will come through. When we say 'join the DPS', we were right 14 of 15 times, a year ahead."
+
 ## Before the pitch (open)
 
 - **Deploy the live page** behind a password and test live mode once with real keys (`curl -N -u judge:... "http://host:8080/api/run?mode=live&project=...&buyer=..."`). Live mode is untested: no Anthropic key was available in the build environment.
