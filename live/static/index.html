@@ -250,7 +250,7 @@ const STATE = { pending: "Waiting", running: "Running", done: "Done", error: "Fa
 const CASE_ORDER = ["noodi", "ikaalinen", "mankala", "kokkola", "pirha"];
 const ROUTES = {
   FRAMEWORK: "Through a framework", OPEN_CALL: "Open call", OPEN: "Open call", DPS: "Dynamic purchasing system",
-  DIRECT: "Direct purchase", UNKNOWN: "Not known yet", NONE: "Not known yet",
+  DIRECT: "Direct purchase", UNCLEAR: "No clear route yet", UNKNOWN: "Not known yet", NONE: "Not known yet",
 };
 const $ = (id) => document.getElementById(id);
 let controller = null, timer = null, started = 0, status = { live_available: false, cases: [] }, lastResult = null, animate = true;
@@ -424,7 +424,7 @@ function planSVG(r, W) {
   const gm = /Turns green on (\d{4}-\d{2}-\d{2})/.exec(r.light_reason || "");
   const marks = [{ d: r.made_as_of, name: "Today", sub: fmt(r.made_as_of), kind: "today" }];
   if (gm) marks.push({ d: gm[1], name: "Turns green on", sub: fmt(gm[1]), kind: "green" });
-  if (hs) marks.push({ d: hs.first_published_at, name: hs.status === "hit" ? "The call, a hit" : "The call", sub: fmt(hs.first_published_at) + (hs.matched_notice_refs && hs.matched_notice_refs[0] ? "  " + hs.matched_notice_refs[0].replace(/^hilma:(FI:)?/, "notice ") : ""), kind: "call" });
+  if (hs) marks.push({ d: hs.first_published_at, name: hs.status === "hit" ? "The call, a hit" : "The call", sub: fmt(hs.first_published_at) + "", kind: "call" });
   const all = [r.window.earliest, r.window.latest, ...marks.map((m) => m.d)].map((s) => D(s).getTime());
   let lo = Math.min(...all), hi = Math.max(...all);
   const pad = Math.max(25 * DAY, (hi - lo) * 0.06); lo -= pad; hi += pad;
@@ -437,22 +437,21 @@ function planSVG(r, W) {
     m.x = x(m.d); m.w = Math.max(m.name.length * 7.6, m.sub.length * CH) + 10;
     m.left = m.x + m.w > W - 4; m.a = m.left ? m.x - m.w : m.x; m.b = m.left ? m.x : m.x + m.w;
   }
-  const tiers = [];
   marks.sort((p, q) => p.x - q.x);
-  for (const m of marks) {
-    let t = 0;
-    for (; t < 6; t++) {
-      const same = marks.filter((o) => o.tier === t && o !== m);
-      const low = marks.filter((o) => o.tier != null && o.tier < t && o !== m);
-      const hiT = marks.filter((o) => o.tier != null && o.tier > t && o !== m);
-      const clash = same.some((o) => !(m.b + 10 < o.a || o.b + 10 < m.a)) || low.some((o) => m.x > o.a - 4 && m.x < o.b + 4) || hiT.some((o) => o.x > m.a - 4 && o.x < m.b + 4);
-      if (!clash) break;
-    }
-    m.tier = t;
+  const clash = (m, o) => (m.tier === o.tier && !(m.b + 10 < o.a || o.b + 10 < m.a)) ||
+    (o.tier < m.tier && m.x > o.a - 4 && m.x < o.b + 4) || (m.tier < o.tier && o.x > m.a - 4 && o.x < m.b + 4);
+  let best = null, bestScore = 1e9;
+  const n = marks.length, K = 4, total = Math.pow(K, n);
+  for (let c = 0; c < total; c++) {
+    let v = c; marks.forEach((m) => { m.tier = v % K; v = Math.floor(v / K); });
+    let bad = 0; for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) if (clash(marks[i], marks[j])) bad++;
+    const score = bad * 1000 + Math.max(...marks.map((m) => m.tier)) * 10 + marks.reduce((t, m) => t + m.tier, 0);
+    if (score < bestScore) { bestScore = score; best = marks.map((m) => m.tier); }
   }
+  marks.forEach((m, i) => { m.tier = best[i]; });
   const T = Math.max(...marks.map((m) => m.tier)) + 1, ROW = 38;
   const axisY = 12 + T * ROW + 18;
-  const winY = axisY + 78, leadY = winY + 98;
+  const winY = axisY + 84, leadY = winY + 98;
   const H = hs ? leadY + 44 : winY + 56;
   const svg = el("svg", { id: "plan", viewBox: `0 0 ${W} ${H}`, role: "img", width: W, height: H,
     "aria-label": `Time axis. Predicted tender window ${fmt(r.window.earliest)} to ${fmt(r.window.latest)}, ${monthsBetween(r.window.earliest, r.window.latest)} long. Today is ${fmt(r.made_as_of)}.` +
@@ -504,7 +503,7 @@ function planSVG(r, W) {
   const leftOK = x1 > 90;
   wg.append(wl,
     el("text", { x: leftOK ? x1 - 4 : x1 + 4 - 0, y: winY + 28, "text-anchor": leftOK ? "end" : "start", class: "t" }, fmt(r.window.earliest)),
-    el("text", { x: x2 + 4, y: winY + 28, "text-anchor": "start", class: "t" }, fmt(r.window.latest)));
+    el("text", { x: x2 + 4 + 78 > W ? W - 2 : x2 + 4, y: winY + 28, "text-anchor": x2 + 4 + 78 > W ? "end" : "start", class: "t" }, fmt(r.window.latest)));
   if (!leftOK) wg.lastChild.previousSibling.setAttribute("x", Math.max(4, x1 - 2));
   const cap = el("text", { x: (x1 + x2) / 2, y: winY + 46, "text-anchor": "middle", class: "cap" }, "predicted tender window");
   wg.append(cap);
@@ -575,13 +574,13 @@ function renderResult(r) {
   out.append(fg);
   const hs = r.hindsight;
   if (hs) out.append(h("p", { class: "col", style: "margin-top:16px" }, h("b", { text: "What happened afterwards. " }),
-    `The furniture call was published on ${fmt(hs.first_published_at)}, ${hs.lead_days} days after the prediction. `,
+    `The furniture call was published on ${fmt(hs.first_published_at)}` + ((hs.matched_notice_refs || [])[0] ? " (notice " + hs.matched_notice_refs[0].replace(/^hilma:(FI:)?/, "") + ")" : "") + `, ${hs.lead_days} days after the prediction. `,
     h("span", { class: "mark " + (hs.status === "hit" ? "ok" : "bad"), text: hs.status === "hit" ? "A hit: it landed inside the window." : "A " + String(hs.status).replace(/_/g, " ") + "." }),
     h("span", { class: "muted", text: " This comes from the case file and was not known on the prediction date." })));
   drawPlan(r);
 
   const br = r.buying_route || {}, route = h("div", { class: "sect" }, h("h3", { text: "How they buy" }),
-    h("p", {}, h("span", { class: "routeword", text: (ROUTES[br.route] || br.route || "Unknown") + ". " }), br.action));
+    h("p", {}, h("span", { class: "routeword", text: (ROUTES[br.route] || (br.route ? br.route.charAt(0) + br.route.slice(1).toLowerCase().replace(/_/g, " ") : "Unknown")) + ". " }), br.action));
   if (br.as_of) route.append(h("p", { class: "muted small", style: "margin-top:4px" }, "Hilma checked as of ", fig(fmt(br.as_of)), "."));
   if ((br.evidence || []).length) {
     const ul = h("ul", { class: "ev" });
