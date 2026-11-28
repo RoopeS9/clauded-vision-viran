@@ -93,10 +93,10 @@ table.sum th { font-weight: 600; color: var(--mute); }
     <p class="lede">In round 1, four buildings got their furniture call <b>before</b> our predicted window opened, so the rule scored them as misses. Here they are with the same view as Noodi: <b>what we saw, what we predicted, what happened</b>, and the traffic light day by day. The real question for a supplier: <b>was the light already green when the call came?</b></p>
   <section class="sheet"><h2>The four at a glance</h2><div class="tl-wrap" style="border:0"><table class="sum"><thead><tr><th>Building</th><th>Window opened</th><th>Call</th><th>Early by</th><th>Light green before the call</th><th>Inside the refitted window?</th></tr></thead><tbody>
 <tr><td>Inkeroinen, Kouvola</td><td class="fig">30.6.2024</td><td class="fig">4.6.2024</td><td class="fig">26 days</td><td class="fig ok">157 days</td><td class="ok">Yes</td></tr>
-<tr><td>Vaaranlampi, Rovaniemi</td><td class="fig">30.6.2024</td><td class="fig">award 14.5.2024</td><td class="fig">≥ 47 days</td><td class="fig ok">≥ 136 days</td><td class="ok">Yes</td></tr>
+<tr><td>Vaaranlampi, Rovaniemi</td><td class="fig">30.6.2024</td><td class="fig">award 14.5.2024</td><td class="fig">≥ 47 days</td><td class="fig ok">≤ 136 days</td><td class="ok">Yes</td></tr>
 <tr><td>OYS F building, Oulu</td><td class="fig">30.6.2024</td><td class="fig">25.5.2024</td><td class="fig">36 days</td><td class="fig ok">147 days</td><td class="ok">Yes</td></tr>
 <tr><td>Saari library, Oulu</td><td class="fig">30.9.2024</td><td class="fig">19.6.2024</td><td class="fig">103 days</td><td class="bad">Never: our statement came 274 days after the call</td><td class="bad">No, 11 days early</td></tr>
-</tbody></table></div><p>Three of the four were early by about a month, and the light had been green for 4–5 months when the call came. A supplier acting on it would have been in time. Only Saari is a real failure: the signal we used came after the call.</p></section>
+</tbody></table></div><p>Three of the four were early by about a month or more. For Inkeroinen and OYS F the light had been green for about 5 months when the call came; for Vaaranlampi only the award date is known, so at most 4.5 months. A supplier acting on it would have been in time. Only Saari is a real failure: the signal we used came after the call.</p></section>
   </header>
 
   <section class="sheet" id="caseA"></section>
@@ -146,11 +146,11 @@ const CASES = {
     predicted: 'Furniture tender between 30.6.2024 and 30.11.2025 (round-1 rule).',
     happened: 'First visible notice: an award on 14.5.2024, €580,000 to Martela Oyj. The call itself isn\'t in Hilma\'s index, so its date is unknown but earlier. A separate daycare-furniture call followed on 25.11.2024.',
     links: [['Award, 14.5.2024', H + '7199/enotice/9397/']],
-    lesson: 'The award came 47 days before the window, so the call came even earlier. The light had been green for at least 136 days. Inside the refitted window. The council minute itself mentioned furniture: a signal we could read automatically.',
+    lesson: 'The award came 47 days before the window, so the call came even earlier. The light turned green 136 days before the award, so at most 136 days before the call (and possibly not before it). Inside the refitted window. The council minute itself mentioned furniture: a signal we could read automatically.',
     tl: { start: '2023-06-01', end: '2025-12-31', statement: '2023-09-21', completion: '2025-08-31',
       window: ['2024-06-30', '2025-11-30'], refit: ['2024-03-31', '2024-12-31'],
       call: { d: '2024-05-14', label: 'Award 14.5.2024 (call earlier)', url: H + '7199/enotice/9397/', dashed: true },
-      outcome: { d: '2024-05-14', light: 'red', verdict: 'Scored a miss: the award came early', why: 'Award 47 days before the window; the call was earlier still. The light had been green for 136+ days.' } } },
+      outcome: { d: '2024-05-14', light: 'red', verdict: 'Scored a miss: the award came early', why: 'Award 47 days before the window; the call was earlier still. The light turned green 136 days before the award, so at most 136 days before the call.' } } },
   caseC: {
     title: 'OYS F building (cancer care and imaging), Oulu',
     round: 'Round 1 · early by 36 days',

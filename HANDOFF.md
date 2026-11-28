@@ -61,7 +61,7 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | ST01 coverage | 53/633 CPV 39 calls (8.4%, a floor) had a flaggable construction notice, median lead 16 mo | `analysis/results/st01_coverage.md` |
 | ST02 held-out round 1 (pre-registered) | 1/17 inside −14..+3 mo, **not shown** | `cases/heldout/score.md`, `RESULTS.md` |
 | ST02 held-out round 2 (pre-registered) | timing **3/4 inside −17..−8 mo, pass** (95% CI 30–95%); 3/12 overall | `cases/heldout/r2/score.md`, `RESULTS.md` |
-| Finnish furniture call timing | −17.4 … −2.5 months vs stated completion (11 dated calls incl. Noodi −8.3, Ikaalinen −8.6) | `cases/heldout/RESULTS.md` |
+| Finnish furniture call timing | −17.4 … −2.5 months vs stated completion (10 dated calls plus Vaaranlampi's award as an upper bound, incl. Noodi −8.3, Ikaalinen −8.6) | `cases/heldout/RESULTS.md` |
 | Named furniture call never appears | 18 of 29 held-out buildings (DPS/framework call-offs, life-cycle contracts) | `cases/heldout/RESULTS.md` |
 | Noodi completion stated | "Research Hub valmistuu kesällä 2026", 7.5.2024 | SRV release; `cases/evidence/ev_noo_srv_2024.json` |
 | Noodi lab-furniture call | published 21.12.2025 (593 days after), bids due 2.2.2026 (43 calendar days: say "six weeks"), 4 lots with 5/3/2/3 bids, ≈ €0.29M (award header €286,600; lots sum €286,800.59) | Hilma 37017 / 61695; `cases/noodi_research_hub.json` |
@@ -138,14 +138,16 @@ Source: `demos/diagnosis/` (pages + README), computed from `cases/heldout/score.
 
 | Outcome | Cases |
 |---|---|
-| Light green 4–15 months before the call/award | 8 (median ≈ 7 months; with the FI −17..−8 rule ≈ 9.5 months) |
+| Light green 4–15 months before the call/award | 8 (median ≈ 7 months; with the FI −17..−8 rule ≈ 9.5 months; for award-only cases the call came earlier, so these are upper bounds) |
 | Green 12 months before (Liminga, award only) | 1 |
 | Green only 31 days before (Uusikaupunki: the statement itself came 31 days before the call) | 1 |
 | Call before any possible green (Oulu Saari: call 19.6.2024, our statement 20.3.2025) | 1 |
 
 → **"Green with ≥ 1 month to act": 9/11** (Uusikaupunki at 31 days is borderline). This is a candidate headline metric next to the window score; it is computed post hoc, so present it as a diagnosis, not a pre-registered result.
 
-**The four round-1 "early" misses** (call before the window): Inkeroinen 26 d early, green 157 d before; Vaaranlampi ≥ 47 d early (award only, call date unknown), green ≥ 136 d; OYS F 36 d early, green 147 d; all three fall inside the refitted round-2 window. **Saari** (103 d early) is the only real failure: a late signal. The call text itself already stated the opening ("loppuvuodesta 2025"), nine months before the news story we used.
+**Strict light score (computed, `cases/heldout/light_score.*`, on the proof page):** **6/8 dated calls in time** (95% CI 41–93%); the 9/11 above counts the three award-only cases as if the award were the call. Not in time: Saari (late signal) and Uusikaupunki (statement after the window closed). False greens: 15 of 29 (5 with DPS/framework evidence a supplier could have joined). Naive "green from the statement" baseline: 7/8 in time, but suppliers wait a median 364 days on green against 200 with the timed light. Vaaranlampi: green at most 136 days before the call, not "at least" (fixed on the diagnosis page).
+
+**The four round-1 "early" misses** (call before the window): Inkeroinen 26 d early, green 157 d before; Vaaranlampi ≥ 47 d early (award only, call date unknown), green at most 136 d before the call (it came on or before the award); OYS F 36 d early, green 147 d; all three fall inside the refitted round-2 window. **Saari** (103 d early) is the only real failure: a late signal. The call text itself already stated the opening ("loppuvuodesta 2025"), nine months before the news story we used.
 
 **Vanha Vaasa (round 2, no public call):** the hospital (business ID 0244688-2), not the builder Senaatti (1503388-4), bought the first furnishing as a call-off under Hansel's Toimitilakalusteet DPS (decided 4.9.2025, €175,000, Isku Spaces; only the award was published 25.10.2025). `buying_route.py` said OPEN because it checked the builder's ID only.
 
@@ -165,7 +167,7 @@ Source: `demos/diagnosis/` (pages + README), computed from `cases/heldout/score.
 - Teaser end card still says "[team names]".
 - Pitch-map open questions: pitch language, who builds what.
 - **Teaser length:** now 70.5 s; the platform teaser was planned at under 60 s. Cut or confirm.
-- **Light-based score** (from the diagnosis): add "green with ≥ 1 month before the call: 9/11" to the proof page next to the window score, labelled as post hoc, and link the two diagnosis pages.
+- ~~Light-based score on the proof page~~ done: strict 6/8 dated calls (see Diagnosis), labelled post hoc, diagnosis pages linked.
 - **Suggested split:** technical (live page deploy + live test, proof-page score, route-check fixes, numbers check) vs business (pitch script and slides, rehearsal of the live switch with a fallback, Viran booth questions: is lab equipment a core customer group, what happens on a green light; hub write-up; Q&A prep; teaser end card; sharing the artifacts). Words owned by the business side, numbers by the technical side; freeze numbers at an agreed time Sunday morning.
 
 ## Known issues

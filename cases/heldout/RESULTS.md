@@ -22,7 +22,7 @@ call date is unknown and it counts as no hit.
 ## What the two rounds taught us
 1. **The method caught its own bad rule.** Round 1's window came from a dataset proxy and failed on Finnish cases. We
    didn't move the goalposts: we refitted on round 1 as training data, froze a new rule, and tested it on new cases.
-2. **Finnish furniture calls come about a year before completion.** All visible dated calls in both rounds:
+2. **Finnish furniture calls come about a year before completion.** All visible calls in both rounds (−15.6 is Vaaranlampi's award; its call came earlier):
    −17.4, −15.6, −15.2, −14.9, −13.6, −12.9, −12.5, −8.4, −2.5 months; Noodi −8.3, Ikaalinen −8.6. By the time a building is
    "nearly finished", the furniture spec is usually written.
 3. **Most buildings never publish a named furniture call** (18 of 29 across both rounds). They buy through framework or
