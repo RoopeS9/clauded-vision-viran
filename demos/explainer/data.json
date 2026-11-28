@@ -1,9 +1,9 @@
 {
  "title": "How we know a building will buy furniture, a year before it asks",
- "subtitle": "Six steps, walked through one real building: Noodi, Tampere University's new research building (as of 7 May 2024). Noodi is a practice building, so it shows how the steps work; the exam result is in the last box.",
+ "subtitle": "Six steps, walked through one real building: Noodi, Tampere University's new research building (as of 7 May 2024).",
  "aria": "Six steps from a building's first public trace to a traffic light, each with its rule, what it found for Noodi and why we chose it; a time line with the predicted window and the real call; five checks that keep the test honest.",
  "caption": "Read left to right. The big sentence is the idea; the small print is the rule the code runs, what it found for Noodi, and why we chose that rule. The time line below puts the same steps on the calendar.",
- "footnote": "Predictions for Noodi are made as of 7 May 2024 with evidence public by then. The route and coverage panels come from the frozen eval_v3 rules; the results line from eval_v3/RESULTS.md.",
+ "footnote": "Predictions for Noodi are made as of 7 May 2024 with evidence public by then. Noodi is a practice building (it also helped fit the Finnish window), so it illustrates the steps and is not proof. The route and coverage panels come from the frozen eval_v3 rules (668550b); the exam results from eval_v3/RESULTS.md.",
  "building": {
   "short": "Noodi",
   "name": "Noodi (SRV: Research Hub), Tampere University, Hervanta campus",
@@ -140,7 +140,7 @@
   {
    "title": "Misses are kept",
    "child": "We show what went wrong, too.",
-   "detail": "(pending: eval_v3/RESULTS.md)"
+   "detail": "Exam (frozen rules, run once): only 1 of 25 exam buildings had a findable route, and we got it; the other 24 leave no public trace, so the route rule is not yet proven. Re-tender windows: 1 of 4, a fail. Practice: 38 of 47 right."
   }
  ],
  "titleblock": {
@@ -188,5 +188,6 @@
    "text": "Rules, split and protocol:",
    "src": "eval_v3/PROTOCOL.md, eval_v3/rules.py, eval_v3/coverage.py"
   }
- ]
+ ],
+ "legend": "Each step: what it does, said simply · the rule the code runs · what it found for Noodi · why we chose it. Noodi is a practice building: it shows how the steps work; the exam result is in the last box."
 }

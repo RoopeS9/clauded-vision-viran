@@ -99,7 +99,7 @@ def build(data: dict) -> str:
     # title
     s.append(f'<text x="{X0}" y="58" class="h1">{esc(data["title"])}</text>')
     s.append(f'<text x="{X0}" y="92" class="sub">{esc(data["subtitle"])}</text>')
-    s.append(f'<text x="{X0}" y="124" class="legend">Each step: what it does, said simply · the rule the code runs · what it found for {esc(data["building"]["short"])} · why we chose it.</text>')
+    s.append(f'<text x="{X0}" y="124" class="legend">{esc(data["legend"])}</text>')
 
     y0 = 150
     col_end, verdicts = [], []
@@ -178,7 +178,7 @@ def build(data: dict) -> str:
         s.append(f'<text x="{x+12:.1f}" y="{yh+40}" class="h4">{esc(hstep["title"])}</text>')
         t, y = text_block(x + 12, yh + 62, hstep["child"], fs=14, lh=18, width=bw - 24, cls="child2")
         s.append(t)
-        t, _ = text_block(x + 12, y + 6, hstep["detail"], fs=11.5, lh=15, width=bw - 24, cls="t", maxlines=5)
+        t, _ = text_block(x + 12, y + 6, hstep["detail"], fs=11.5, lh=15, width=bw - 24, cls="t", maxlines=8)
         s.append(t)
 
     # title block
