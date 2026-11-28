@@ -40,6 +40,8 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | Live page | `live/` (FastAPI; live mode passed a real-key smoke test 28 Nov; public deploy pending a host, see `live/DEPLOY.md`) |
 | Diagnosis: early calls (4 round-1 cases replayed with timeline + light) | https://claude.ai/artifact/RLcJa2kWu4NYJgJxYrmVbb (source: `demos/diagnosis/early-calls.html`) |
 | Diagnosis: two misses (Inkeroinen timing, Vanha Vaasa route) | https://claude.ai/artifact/NCTzj5pRDmZYXzqZ4REVRH (source: `demos/diagnosis/misses.html`) |
+| **One-picture explainer** (six steps on Noodi, rule + evidence + why, exam result) | https://claude.ai/artifact/Gnm3o96uZzbGXwgmZKRwjc (source: `demos/explainer/`, PNG `demos/explainer/explainer.png`) |
+| Test scorecard (every test, incl. the eval_v3 night run) | https://claude.ai/artifact/X7sWsEWCkK19wf9h9YQ9YS (source: `demos/diagnosis/test-scorecard.html`) |
 
 ## Pitch (5–10 min)
 
@@ -78,7 +80,7 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | Completion dates mined from tender documents (automatic) | 5,589 documents of 466 construction tenders scanned; 294 dated statements; 102 tenders state a completion date (22%; FI whole-building 45%); precision 27/30 hand-checked; backtest 0 hits / 2 resolved, 8 windows still open (documents start June 2026) | `analysis/doc_completion_mining.py`, `analysis/results/doc_completion_*`, `cases/auto/` |
 | Medical equipment (new industry) | health buildings: 16/69 = 23% followed by a CPV 331 call within 36 mo vs 9% placebo | `industries/medical_equipment_st01_check.out.txt` |
 
-**Retired numbers:** "52% / 45 of 86" (matcher v2 merged buyers), "≥ €0.98M" (mixed a budget with awards), "€45B" (2022), "10 tenders, 8 inside" (one was an inferred link), "42 days" (it is 43 calendar days). "Halkokari: route OPEN, expect an open call" (route v2 says DPS since 29 Nov; join the DPS).
+**Retired numbers:** "52% / 45 of 86" (matcher v2 merged buyers), "≥ €0.98M" (mixed a budget with awards), "€45B" (2022), "10 tenders, 8 inside" (one was an inferred link), "42 days" (it is 43 calendar days). "Halkokari: route OPEN, expect an open call" (route v2 says DPS since 29 Nov; join the DPS). "Noodi green 18 months before the call" (arithmetic error: 30 Sep 2024 → 21 Dec 2025 is 447 days, about 15 months; corrected 29 Nov).
 
 ## Live predictions (as of 28 Nov 2026)
 
@@ -180,12 +182,23 @@ An earlier exploratory re-score with the interim `buying_route.py` fix (`cases/h
 3. ~~Kokkola Halkokari's route → DPS everywhere~~ done: case file (`cases/live/kokkola_halkokari.json`), `cases/live/README.md`, proof page (v12), the live-page replay (already route v2) and the teaser's closing shot. The light stays green: a DPS learned from purchase history can be joined any time, so no ST09 cap (same as the live page); the action changed from "expect an open call" to "join the DPS", with the office-furniture caveat.
 4. ~~Teaser under 60 s with team names~~ done: 58.0 s, 18.4 MB; end card "Clauded Vision · Foresee → Collect → Match → Qualify · Roope S. and Matias A."; Halkokari shot says "Green today: Kokkola has bought through Hansel's DPS. Join it now."
 
-## Night of 29 Nov: eval_v3 (in progress; full report in `eval_v3/NIGHT_REPORT.md` by 07:00)
+## Night of 29 Nov: eval_v3 (done; full report `eval_v3/NIGHT_REPORT.md`)
 
-- **Priority 1 done (00:2x):** `eval_v3/pipeline.py` fixes the six data defects, each with unit tests (77): notice classes (`building_purchase` / `framework_setup` / `call_off` / `other`), a labeller that resolves the linked parent (Vaaranlampi → DPS via 581697-2021) and keeps the award's decision date (Vaaranlampi decided 21.3.2024, published 14.5.2024), owner + user IDs in the case schema, a per-industry product filter, leakage guards (the outcome's own procedure excluded; every Hilma result filtered by date in code, because the index sometimes ignores the date filter), and links without `procedure/0`. The new labeller agrees with the old one on all 98 route-test purchases.
-- **Docker:** the live image builds and runs as documented (non-root, health check healthy, basic auth enforced, replay smoke test passes); the build here needs the sandbox's proxy CA, added only in a check-only copy of the Dockerfile.
-- **Live page:** industry selector (furniture default; lab and medical equipment "draft"), Noodi lab-equipment replay; furniture caches rebuild identical.
-- **Protocol:** `eval_v3/PROTOCOL.md`, committed before any test investigation.
+- **What it is:** route, coverage and re-tender prediction for building fit-outs, evaluated with buildings split by **buyer**
+  (sha1 of the business ID; all 76 previously studied buyers forced into practice), rules frozen in git before the exam
+  (`668550b`, 29 Nov 01:43; `eval_v3/FREEZES.md`), one exam run, exam answers looked up blind to the predictions.
+- **Results:** practice (development) v3 **38/47** (v2 32/47, always-OPEN 18/47; DPS 7/7, framework call-off 16/18). Exam: only
+  **1 of 25** buildings had a findable route (v3 right) → route rule **not testable** on the exam; v3 commits on 13/25. Re-tender
+  window **1 of 4, fail**. Coverage check: "yes" meant a call-off 21/25 times on practice; it never says "no" (Hansel is open to all).
+  Sources: `eval_v3/TRAIN.md`, `eval_v3/RESULTS.md`; scorecard section added (link below).
+- **Live page:** coverage line ("Covered by X's framework …, expires Y; holders A, B") and re-tender window from the frozen
+  coverage check (`live/route_v3.py`, furniture only); replays rebuilt, light/window/quotes/route unchanged; Docker image fixed
+  (`industries/` + eval_v3 modules copied) and re-verified; live-mode smoke test with real keys passed again 29 Nov 01:51 (exit 0,
+  live run 70 s of 90, quotes 29/29).
+- **One-picture explainer:** `demos/explainer/` (PNG + page; link below): six steps on Noodi, each with a plain sentence, the
+  rule, the real evidence and why we chose it, plus the exam result.
+- **The route the live page shows is still v2** (frozen; it drives the light). v3 is in `eval_v3/` and the explainer; for Noodi
+  they differ (v2: office framework; v3: own open call, which matches the real lab-furniture call).
 
 ## Before the pitch (open)
 
