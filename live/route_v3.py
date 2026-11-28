@@ -50,9 +50,12 @@ def summarize(cov: dict) -> dict:
         summary = (f"Covered by {s['owner']}'s {_kind(s['kind'])} \"{s['title'][:80]}\", expires {s['end']}"
                    + (f"; holders {_names(s.get('holders') or [])}." if s.get("holders") else "; holders not published."))
     elif cov.get("covered") == "possible":
-        s = top[0]
-        summary = (f"Possible: {s['owner']}'s {_kind(s['kind'])} \"{s['title'][:80]}\" (expires {s['end']}) could be used, "
-                   f"but there is no sign this buyer has used it.")
+        # name the national system first (Hansel is open to every Finnish public buyer), then say how many exist
+        s = sorted(systems, key=lambda x: ("hansel" not in str(x.get("owner", "")).lower(), x.get("end") or ""))[0]
+        more = len(systems) - 1
+        summary = (f"Possible: {s['owner']}'s {_kind(s['kind'])} \"{s['title'][:80]}\" (expires {s['end']})"
+                   + (f" and {more} other framework{'s' if more > 1 else ''} or DPS" if more else "")
+                   + " could be used, but there is no sign this buyer has used one.")
     else:
         summary = "No active framework or DPS for this product: expect the buyer's own call."
     keep = []

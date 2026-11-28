@@ -261,7 +261,7 @@
    "as_of": "2025-08-31",
    "coverage": {
     "covered": "possible",
-    "summary": "Possible: Sarastia Oy's framework \"Irtokalusteet\" (expires 2025-10-03) could be used, but there is no sign this buyer has used it.",
+    "summary": "Possible: Hansel Oy's dynamic purchasing system \"Toimitilakalusteet 2021–2025 (DPS)\" (expires 2027-11-11) and 11 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
     "systems": [
      {
       "scope": "central",

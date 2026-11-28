@@ -78,24 +78,6 @@
   {
    "step": "read",
    "status": "running",
-   "title": "Read: Halkokarin koulun ja päiväkodin rakennusurakka",
-   "detail": "Construction call for the Halkokari school and daycare, published 2026-06-11.",
-   "data": {
-    "facts": 0,
-    "milestones": 1
-   },
-   "sources": [
-    {
-     "url": "https://ted.europa.eu/en/notice/401493-2026/html",
-     "title": "Halkokarin koulun ja päiväkodin rakennusurakka",
-     "published_at": "2026-06-11",
-     "date_basis": "official_register"
-    }
-   ]
-  },
-  {
-   "step": "read",
-   "status": "running",
    "title": "Read: Lujatalo valittu Halkokarin koulu- ja päiväkotihankkeen toteuttajaksi",
    "detail": "Preparations are under way. The old buildings have been demolished and the actual construction work is due to start in September 2026. The building will be completed in spring 2028.",
    "data": {
@@ -108,6 +90,24 @@
      "title": "Lujatalo valittu Halkokarin koulu- ja päiväkotihankkeen toteuttajaksi",
      "published_at": "2026-08-27",
      "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "read",
+   "status": "running",
+   "title": "Read: Halkokarin koulun ja päiväkodin rakennusurakka",
+   "detail": "Construction call for the Halkokari school and daycare, published 2026-06-11.",
+   "data": {
+    "facts": 0,
+    "milestones": 1
+   },
+   "sources": [
+    {
+     "url": "https://ted.europa.eu/en/notice/401493-2026/html",
+     "title": "Halkokarin koulun ja päiväkodin rakennusurakka",
+     "published_at": "2026-06-11",
+     "date_basis": "official_register"
     }
    ]
   },
