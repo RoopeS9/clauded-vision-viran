@@ -71,14 +71,23 @@ def predict(ids: list[str], as_of: dt.date, exclude_procedure: int | None = None
     else: v1 = "UNCLEAR"
 
     # v2: add the buyer's most recent past purchase route
+    basis = None
     if own_sys:
         v2, why = v1, f"own active {'DPS' if v1 == 'DPS' else 'framework'}: {own_sys[0]['titleFi'][:80]}"
+        basis = own_sys[0]
     elif awards:
         last = awards[0]
         lab = label(last, a)
         v2, why = lab["route"], f"last furniture purchase {last['datePublished'][:10]} went {lab['route']}: {last['titleFi'][:80]} ({lab['basis']})"
+        basis = last
     elif calls:
         v2, why = "OPEN", f"own furniture calls before, latest {calls[0]['datePublished'][:10]}"
+        basis = calls[0]
     else:
         v2, why = "UNCLEAR", "no furniture notices by these buyers before this date"
-    return {"v1": v1, "v2": v2, "why": why, "evidence": ev}
+    b = None
+    if basis is not None:
+        b = {"date": basis["datePublished"][:10], "title": (basis.get("titleFi") or "")[:120], "buyer": basis.get("organisationNameFi"),
+             "notice": basis.get("id"), "type": basis.get("mainType"),
+             "url": f"https://www.hankintailmoitukset.fi/fi/public/procedure/{basis.get('procedureId')}/enotice/{str(basis.get('id', '')).split('-')[-1]}/"}
+    return {"v1": v1, "v2": v2, "why": why, "evidence": ev, "basis_notice": b}

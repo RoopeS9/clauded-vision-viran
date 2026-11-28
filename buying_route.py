@@ -134,7 +134,19 @@ def resolve_buyer(name: str) -> str:
     return max(set(ids), key=ids.count)
 
 
-def check(buyer: str, cpv: str, as_of: dt.date) -> dict:
+ACTIONS = {
+    "DPS": "The buyer bought furniture through a DPS before: join that DPS before the invitation (a mini-competition gives at least 10 days to bid).",
+    "FRAMEWORK": "A furniture framework covers the buyer: orders go to its holders, usually without a public notice. Partner with a holder now, and predict the framework's re-tender.",
+    "OPEN": "The buyer runs its own furniture competitions: talk to it before the spec is written, then bid in the open call.",
+    "UNCLEAR": "No furniture purchases by this buyer on Hilma. Most likely an open call (2 in 3 of published fit-outs); join the relevant DPS as insurance and ask the buyer.",
+}
+
+
+def check(buyer: str, cpv: str, as_of: dt.date, user_ids: list[str] | None = None) -> dict:
+    """Route verdict for a building's furniture. The verdict is route v2 (route_test/PROTOCOL.md, frozen in 00aca4c):
+    the buyer's own active furniture DPS/framework, else the route of its most recent furniture purchase (DPS call-offs
+    included), else its own past calls. user_ids: business IDs of the organisations that will use the building and may
+    buy for it (e.g. the hospital in a Senaatti building). The v1 lists below stay as evidence."""
     bid = resolve_buyer(buyer)
     cpv_q = {"search": f"{cpv}*", "searchFields": "cpvCodes", "queryType": "full"}
     until = f"datePublished le {as_of.isoformat()}T23:59:59Z and isCancelled eq false"
@@ -174,7 +186,19 @@ def check(buyer: str, cpv: str, as_of: dt.date) -> dict:
     else:
         verdict, action = "UNCLEAR", "Nothing found either way: ask the buyer how they plan to buy."
 
-    return {"buyer": buyer, "business_id": bid, "cpv": cpv, "as_of": as_of.isoformat(), "verdict": verdict, "action": action,
+    v1_verdict = verdict
+    v2 = None
+    if cpv == "39":
+        sys.path.insert(0, os.path.join(ROOT, "route_test"))
+        from route_predict import predict  # noqa: E402  (lazy: route_predict imports this module)
+        v2 = predict([bid] + list(user_ids or []), as_of)
+        verdict = v2["v2"]
+        action = v2["why"][:1].upper() + v2["why"][1:] + ". " + ACTIONS[verdict]
+        if verdict == "UNCLEAR" and central:
+            action += " Central frameworks/DPSs the buyer could use: " + "; ".join(c["title"][:60] for c in central[:3]) + "."
+    return {"buyer": buyer, "business_id": bid, "user_ids": list(user_ids or []), "cpv": cpv, "as_of": as_of.isoformat(),
+            "verdict": verdict, "action": action, "verdict_v1": v1_verdict, "rule": "route v2" if v2 else "v1",
+            "last_purchase": ([dict(v2["basis_notice"], kind=verdict)] if v2 and v2.get("basis_notice") else []),
             "own_frameworks_or_dps": [brief(n) for n in own_fw],
             "joint_frameworks_naming_buyer": [brief(n) for n in joint_fw][:10],
             "procurement_plans": [brief(n) for n in plans][:10],
@@ -188,15 +212,16 @@ def main(argv=None) -> int:
     ap.add_argument("--buyer", required=True, help="organisation name exactly as in Hilma, e.g. 'Ikaalisten kaupunki'")
     ap.add_argument("--cpv", default="39", help="CPV prefix of the product (39 = furniture)")
     ap.add_argument("--as-of", default=dt.date.today().isoformat(), help="only use notices published by this date (for backtests)")
+    ap.add_argument("--user-id", action="append", default=[], help="business ID of an organisation that will use the building and may buy for it (repeatable)")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args(argv)
     load_env()
-    r = check(args.buyer, args.cpv, dt.date.fromisoformat(args.as_of))
+    r = check(args.buyer, args.cpv, dt.date.fromisoformat(args.as_of), args.user_id)
     if args.json:
         print(json.dumps(r, ensure_ascii=False, indent=2))
         return 0
     print(f"{r['buyer']}  CPV {r['cpv']}*  as of {r['as_of']}:  {r['verdict']}\n  {r['action']}")
-    for key, label in [("own_frameworks_or_dps", "own frameworks/DPS"), ("joint_frameworks_naming_buyer", "joint frameworks naming the buyer"),
+    for key, label in [("last_purchase", "evidence behind the verdict"), ("own_frameworks_or_dps", "own frameworks/DPS"), ("joint_frameworks_naming_buyer", "joint frameworks naming the buyer"),
                        ("procurement_plans", "procurement plans"), ("past_open_calls", "past open calls"),
                        ("central_routes_available", "central routes the buyer could use")]:
         print(f"  {label}: {len(r[key])}")

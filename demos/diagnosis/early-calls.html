@@ -90,13 +90,13 @@ table.sum th { font-weight: 600; color: var(--mute); }
   <header>
     <div><span class="stamp">Held-out round 1 · early calls</span></div>
     <h1>When the call came before the window</h1>
-    <p class="lede">In round 1, four buildings got their furniture call <b>before</b> our predicted window opened, so the rule scored them as misses. Here they are with the same view as Noodi: <b>what we saw, what we predicted, what happened</b>, and the traffic light day by day. The real question for a supplier: <b>was the light already green when the call came?</b></p>
+    <p class="lede">In round 1, four buildings got their furniture call <b>before</b> our predicted window opened, so the rule scored them as misses. <b>Correction, 28.11.2026:</b> a later route test showed that one of them, Vaaranlampi, was not an early call at all. It was a call-off under Hansel's school-furniture DPS. Here they are with the same view as Noodi: <b>what we saw, what we predicted, what happened</b>, and the traffic light day by day. The real question for a supplier: <b>was the light already green when the call came?</b></p>
   <section class="sheet"><h2>The four at a glance</h2><div class="tl-wrap" style="border:0"><table class="sum"><thead><tr><th>Building</th><th>Window opened</th><th>Call</th><th>Early by</th><th>Light green before the call</th><th>Inside the refitted window?</th></tr></thead><tbody>
 <tr><td>Inkeroinen, Kouvola</td><td class="fig">30.6.2024</td><td class="fig">4.6.2024</td><td class="fig">26 days</td><td class="fig ok">157 days</td><td class="ok">Yes</td></tr>
-<tr><td>Vaaranlampi, Rovaniemi</td><td class="fig">30.6.2024</td><td class="fig">award 14.5.2024</td><td class="fig">≥ 47 days</td><td class="fig ok">≥ 136 days</td><td class="ok">Yes</td></tr>
+<tr><td>Vaaranlampi, Rovaniemi</td><td class="fig">30.6.2024</td><td class="fig">DPS award 14.5.2024</td><td class="fig">n/a</td><td class="fig">≤ 136 days (green 136 days before the award)</td><td class="bad">Not an open call: a DPS call-off</td></tr>
 <tr><td>OYS F building, Oulu</td><td class="fig">30.6.2024</td><td class="fig">25.5.2024</td><td class="fig">36 days</td><td class="fig ok">147 days</td><td class="ok">Yes</td></tr>
 <tr><td>Saari library, Oulu</td><td class="fig">30.9.2024</td><td class="fig">19.6.2024</td><td class="fig">103 days</td><td class="bad">Never: our statement came 274 days after the call</td><td class="bad">No, 11 days early</td></tr>
-</tbody></table></div><p>Three of the four were early by about a month, and the light had been green for 4–5 months when the call came. A supplier acting on it would have been in time. Only Saari is a real failure: the signal we used came after the call.</p></section>
+</tbody></table></div><p>Of the three real early calls, Inkeroinen and OYS F were early by about a month, and the light had been green for 4–5 months when the call came. A supplier acting on it would have been in time. Only Saari is a real failure: the signal we used came after the call.</p></section>
   </header>
 
   <section class="sheet" id="caseA"></section>
@@ -107,7 +107,8 @@ table.sum th { font-weight: 600; color: var(--mute); }
   <section class="sheet">
     <h2>What the early calls tell us</h2>
     <ol class="notes">
-      <li><b>The round-1 window started too late.</b> Finnish furniture calls come about a year before completion, earlier than the mostly German data behind round 1. The refitted window (17 to 8 months before completion), frozen in git before round 2, covers three of these four.</li>
+      <li><b>The round-1 window started too late.</b> Finnish furniture calls come about a year before completion, earlier than the mostly German data behind round 1. The refitted window (17 to 8 months before completion), frozen in git before round 2, covers Inkeroinen and OYS F.</li>
+      <li><b>One "early call" was the wrong route.</b> Vaaranlampi's award links to the same parent notice as 32 other buyers' purchases under Hansel's school-furniture DPS, though its own DPS flag is unset. There was never a public call to be early for. The route check now reads the linked parent notice.</li>
       <li><b>"Early" is not the failure that hurts.</b> In three cases the light was green 4–5 months before the call. Score the light, not just the window: was it green with at least a month to act?</li>
       <li><b>The failure that hurts is a late signal.</b> At Saari the call itself said the library would open "at the end of 2025", nine months before the news story we used. Monitoring a project, and reading the buyer's own notices, would have caught it earlier.</li>
     </ol>
@@ -140,17 +141,17 @@ const CASES = {
       outcome: { d: '2024-06-04', light: 'red', verdict: 'Scored a miss: 26 days early', why: 'The light had been green for 157 days. A supplier acting on it was in time; the rule\'s window was not.' } } },
   caseB: {
     title: 'Vaaranlampi multipurpose building, Rovaniemi',
-    round: 'Round 1 · early by at least 47 days',
-    facts: [['Buyer', 'Rovaniemen kaupunki'], ['Building', 'School, daycare, library and youth facilities (new build)'], ['Route', 'The check said open']],
+    round: 'Round 1 · scored early · actually a DPS call-off',
+    facts: [['Buyer', 'Rovaniemen kaupunki'], ['Building', 'School, daycare, library and youth facilities (new build)'], ['Route', 'The check said open: wrong, it was a DPS']],
     saw: { date: '21.9.2023', quote: 'Vaaranlammen monitoimitalo valmistuu elokuussa 2025.', en: 'The building will be finished in August 2025. The same council minute already planned furniture purchasing.', url: 'https://rovaniemi.cloudnc.fi/fi-FI/Toimielimet/Sivistyslautakunta/Kokous_2192023/Napsun_ja_Vaaranlammen_monitoimitalon_ka(290453)', src: 'Rovaniemi education board minutes' },
     predicted: 'Furniture tender between 30.6.2024 and 30.11.2025 (round-1 rule).',
-    happened: 'First visible notice: an award on 14.5.2024, €580,000 to Martela Oyj. The call itself isn\'t in Hilma\'s index, so its date is unknown but earlier. A separate daycare-furniture call followed on 25.11.2024.',
+    happened: 'Award 14.5.2024, €580,000 to Martela Oyj, with no public call. Its linked parent notice (581697-2021) is shared with 32 other buyers\' call-offs under Hansel\'s Päiväkoti- ja koulukalusteet 2021–2025 DPS: Jyväskylä, Salo, Mäntyharju and others. A separate daycare-furniture call followed on 25.11.2024.',
     links: [['Award, 14.5.2024', H + '7199/enotice/9397/']],
-    lesson: 'The award came 47 days before the window, so the call came even earlier. The light had been green for at least 136 days. Inside the refitted window. The council minute itself mentioned furniture: a signal we could read automatically.',
+    lesson: 'Not a timing miss but a route miss: the furniture went through Hansel\'s school-furniture DPS, so the right advice on the green light was "join the DPS". Our first scoring missed it because the award\'s own DPS flag is unset. The route test now reads the linked parent notice. Rovaniemi had no earlier published DPS call-off, so even the new route check would have said OPEN here.',
     tl: { start: '2023-06-01', end: '2025-12-31', statement: '2023-09-21', completion: '2025-08-31',
       window: ['2024-06-30', '2025-11-30'], refit: ['2024-03-31', '2024-12-31'],
       call: { d: '2024-05-14', label: 'Award 14.5.2024 (call earlier)', url: H + '7199/enotice/9397/', dashed: true },
-      outcome: { d: '2024-05-14', light: 'red', verdict: 'Scored a miss: the award came early', why: 'Award 47 days before the window; the call was earlier still. The light had been green for 136+ days.' } } },
+      outcome: { d: '2024-05-14', light: 'red', verdict: 'Route miss: bought through a DPS', why: 'DPS call-off awarded 14.5.2024, with no public call. The light turned green 136 days before the award, but the advice should have been: join the DPS.' } } },
   caseC: {
     title: 'OYS F building (cancer care and imaging), Oulu',
     round: 'Round 1 · early by 36 days',

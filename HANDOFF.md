@@ -86,11 +86,11 @@ Finnish ST02 window (completion − 17 .. − 8 months, furniture), light per `s
 
 | Project | Buyer | Completion stated | Furniture window | Route | Light |
 |---|---|---|---|---|---|
-| **Halkokari school + daycare** (€28M, Lujatalo) | Kokkolan kaupunki | April 2028 | 30.11.2026 – 30.8.2027 (opens in 2 days) | OPEN | **green** |
+| **Halkokari school + daycare** (€28M, Lujatalo) | Kokkolan kaupunki | April 2028 | 30.11.2026 – 30.8.2027 (opens in 2 days) | **DPS** (route v2: Kokkola's last furniture purchase, 5.5.2023, was a Hansel DPS call-off; v1 said OPEN) | **green** |
 | **Tays child psychiatry building** (SRV) | Pirkanmaan hyvinvointialue | early 2028 | 31.10.2026 – 31.7.2027 (open) | OPEN (thin history) | **green** |
 | Mankala school, Järvenpää (renovation) | Järvenpään kaupunki | in use 1/2028 | 31.8.2026 – 31.5.2027 (open) | UNCLEAR (Hansel/Tuomi DPSs exist) | green |
-| OYS L-building (child psychiatry + hospital school, NCC) | Pohjois-Pohjanmaan hyvinvointialue | autumn 2027 | 30.6.2026 – 30.3.2027 | FRAMEWORK (Monetra Oulu) | yellow for outsiders (ST09) |
-| Valtari school, Ii (Skanska) | Iin kunta | autumn term 2027 | 31.3.2026 – 31.12.2026 | FRAMEWORK (Monetra) | yellow for outsiders (ST09) |
+| OYS L-building (child psychiatry + hospital school, NCC) | Pohjois-Pohjanmaan hyvinvointialue | autumn 2027 | 30.6.2026 – 30.3.2027 | OPEN in route v2 (OYS F went to an own open call, 2024); v1 said FRAMEWORK (Monetra joint framework, which v2 doesn't consider) | yellow for outsiders (ST09) |
+| Valtari school, Ii (Skanska) | Iin kunta | autumn term 2027 | 31.3.2026 – 31.12.2026 | OPEN in route v2 (own calls, latest 2022); v1 said FRAMEWORK (Monetra) | yellow for outsiders (ST09) |
 | Kamppi health centre, Helsinki (YIT) | Helsingin kaupunki | spring 2027 | 31.12.2025 – 30.9.2026 (closed) | FRAMEWORK | red: no named call, likely a framework call-off |
 
 Kauramäki, Jyväskylä (opens Aug 2028) has a route file (Jyväskylä buys daycare furniture through its own DPS) but no saved evidence yet, so it isn't on the live page.
@@ -159,7 +159,10 @@ Source: `route_test/` (PROTOCOL.md, RESULTS.md, buildings.md). Ground truth is r
 - **Pre-registered accuracy criterion failed:** 51% against 66% for always-OPEN. Mostly FRAMEWORK predictions, which can't be scored because call-offs go unpublished; 8 of the 13 were the buyer re-tendering its own framework. Say this openly.
 - **Building level:** v2 uses the owner's and the user's business IDs. Vanha Vaasa is DPS as of 29.8.2023 only with the hospital's ID added; Astra is DPS. v2 right on 8 of the 12 visible purchases, v1 on 6.
 - **Correction:** Vaaranlampi (Rovaniemi) was a **DPS call-off** under Hansel's school-furniture DPS, not an early open call. The diagnosis pages (`demos/diagnosis/`) still show it as an early call; fix before the pitch. Early open calls are then 3: Inkeroinen, OYS F, Saari.
-- **Not yet wired in:** `buying_route.py` and the live page still use v1. Next step: call `route_test/route_predict.predict(ids, as_of)` from `buying_route.check`, and add a user-ID field to case files.
+- **Wired in (28 Nov late):** `buying_route.check(buyer, cpv, as_of, user_ids=[...])` now returns the route v2 verdict (`verdict`), the old one (`verdict_v1`), the notice behind it (`last_purchase`) and a route-specific action. CLI: `--user-id` (repeatable). The live page shows the evidence behind the verdict first. Replays rebuilt for Kokkola (route now DPS), Tays (OPEN) and Mankala (UNCLEAR): light, window and quotes unchanged; 18/18 live tests pass; `verify.py` 0 failures. Noodi and Ikaalinen replays unchanged (v2 gives the same verdicts).
+- **Dated route predictions:** `cases/live/routes/ROUTE_PREDICTIONS.json` (made 28.11.2026), one JSON per project. Check them as purchases appear: this is the prospective test.
+- **Diagnosis page fixed:** Vaaranlampi is shown as a DPS call-off (artifact v3). The local `demos/early-calls.html` and `demos/diagnosis/early-calls.html` match.
+- **Caveat on Kokkola DPS:** the evidence is an office-furniture DPS call-off; Halkokari is a school. Hansel's school furniture sits in a separate DPS, and a new joint procurement for it is being prepared ("Päiväkoti- ja koulukalusteet 2027"). Say "Kokkola has bought furniture through Hansel's DPS; join the school-furniture DPS" rather than claim certainty.
 - **Pitch line:** "We tell a supplier which door the purchase will come through. When we say 'join the DPS', we were right 14 of 15 times, a year ahead."
 
 ## Before the pitch (open)

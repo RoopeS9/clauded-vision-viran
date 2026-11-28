@@ -1,0 +1,123 @@
+{
+ "made": "2026-11-28",
+ "rule": "route v2, frozen in 00aca4c (route_test/PROTOCOL.md)",
+ "predictions": [
+  {
+   "id": "kokkola_halkokari",
+   "project": "Halkokari school + daycare",
+   "buyer": "Kokkolan kaupunki",
+   "business_id": "0179377-8",
+   "predicted_on": "2026-11-28",
+   "as_of": "2026-11-28",
+   "route_v2": "DPS",
+   "route_v1": "OPEN",
+   "because": "Last furniture purchase 2023-05-05 went DPS: Kokkolan kaupunki - Luokka 1/2 Toimitilakalusteet 2021–2025 (DPS) - Kokkolan suo (DPS flag or '(DPS)' in title)",
+   "evidence_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/0/enotice/127471/",
+   "check_after": "first furniture call or award for the building"
+  },
+  {
+   "id": "pirha_psykiatria",
+   "project": "Tays child psychiatry building",
+   "buyer": "Pirkanmaan hyvinvointialue",
+   "business_id": "3221308-6",
+   "predicted_on": "2026-11-28",
+   "as_of": "2026-11-28",
+   "route_v2": "OPEN",
+   "route_v1": "OPEN",
+   "because": "Own furniture calls before, latest 2024-02-01",
+   "evidence_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/0/enotice/141733/",
+   "check_after": "first furniture call or award for the building"
+  },
+  {
+   "id": "jarvenpaa_mankala",
+   "project": "Mankala school renovation",
+   "buyer": "Järvenpään kaupunki",
+   "business_id": "0126541-4",
+   "predicted_on": "2026-11-28",
+   "as_of": "2026-11-28",
+   "route_v2": "UNCLEAR",
+   "route_v1": "UNCLEAR",
+   "because": "No furniture notices by these buyers before this date",
+   "evidence_url": null,
+   "check_after": "first furniture call or award for the building"
+  },
+  {
+   "id": "pohde_oys_l",
+   "project": "OYS L-building",
+   "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+   "business_id": "3221326-2",
+   "predicted_on": "2026-11-28",
+   "as_of": "2026-11-28",
+   "route_v2": "OPEN",
+   "route_v1": "FRAMEWORK",
+   "because": "Last furniture purchase 2024-11-19 went OPEN: Tulevaisuuden sairaala OYS2030 - F-rakennuksen irtokalusteet (own competition (procedure open))",
+   "evidence_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/7231/enotice/16896/",
+   "check_after": "first furniture call or award for the building"
+  },
+  {
+   "id": "ii_valtari",
+   "project": "Valtari school, Ii",
+   "buyer": "Iin kunta",
+   "business_id": "2054621-1",
+   "predicted_on": "2026-11-28",
+   "as_of": "2026-11-28",
+   "route_v2": "OPEN",
+   "route_v1": "FRAMEWORK",
+   "because": "Own furniture calls before, latest 2022-03-31",
+   "evidence_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/0/enotice/97436/",
+   "check_after": "first furniture call or award for the building"
+  },
+  {
+   "id": "helsinki_kamppi",
+   "project": "Kamppi health centre",
+   "buyer": "Helsingin kaupunki",
+   "business_id": "0201256-6",
+   "predicted_on": "2026-11-28",
+   "as_of": "2026-11-28",
+   "route_v2": "FRAMEWORK",
+   "route_v1": "FRAMEWORK",
+   "because": "Own active framework: Erityisasumisen kalusteet. A furniture framework covers the buyer: orders go to its holders, usually without a public notice. Partner with a holder now, and predict the framework",
+   "evidence_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/30386/enotice/45552/",
+   "check_after": "first furniture call or award for the building"
+  },
+  {
+   "id": "jyvaskyla_kauramaki",
+   "project": "Kauramäki daycare/school",
+   "buyer": "Jyväskylän kaupunki",
+   "business_id": "0174666-4",
+   "predicted_on": "2026-11-28",
+   "as_of": "2026-11-28",
+   "route_v2": "DPS",
+   "route_v1": "DPS",
+   "because": "Last furniture purchase 2026-09-11 went DPS: SIVI - Päiväkotikalusteet Keskustan päiväkoti (DPS) (DPS flag or '(DPS)' in title)",
+   "evidence_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/36996/enotice/56741/",
+   "check_after": "first furniture call or award for the building"
+  },
+  {
+   "id": "ikaalinen_valkea_ruusu",
+   "project": "Valkean ruusun koulun laajennus (replay)",
+   "buyer": "Ikaalisten kaupunki",
+   "business_id": "0203797-4",
+   "predicted_on": "2026-11-28",
+   "as_of": "2025-09-01",
+   "route_v2": "UNCLEAR",
+   "route_v1": "UNCLEAR",
+   "because": "No furniture notices by these buyers before this date",
+   "evidence_url": null,
+   "check_after": "first furniture call or award for the building"
+  },
+  {
+   "id": "tampere_uni_noodi",
+   "project": "Noodi Research Hub (replay)",
+   "buyer": "Tampereen korkeakoulusäätiö sr",
+   "business_id": "2844561-8",
+   "predicted_on": "2026-11-28",
+   "as_of": "2024-05-07",
+   "route_v2": "FRAMEWORK",
+   "route_v1": "FRAMEWORK",
+   "because": "Own active framework: Toimistokalusteiden puitejärjestely. A furniture framework covers the buyer: orders go to its holders, usually without a public notice. Partner with a holder now, and predict the",
+   "evidence_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/0/enotice/114152/",
+   "check_after": "first furniture call or award for the building"
+  }
+ ]
+}

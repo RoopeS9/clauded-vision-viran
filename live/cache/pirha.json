@@ -9,7 +9,7 @@
   "evidence_files": [
    "cases/evidence/ev_live_pirha_psykiatria.json"
   ],
-  "route_file": "cases/evidence/route_live_pirha_psykiatria.json"
+  "route_file": "cases/live/routes/route_v2_pirha_psykiatria.json"
  },
  "events": [
   {
@@ -173,6 +173,16 @@
    "route": "OPEN",
    "evidence": [
     {
+     "group": "evidence behind the verdict",
+     "date": "2024-02-01",
+     "kind": "OPEN",
+     "buyer": "Pirkanmaan hyvinvointialue",
+     "title": "Terassikalusteet Taysin T-sairaalaan HANT/7884/24",
+     "notice": "OLD-141733",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/0/enotice/141733/",
+     "period": null
+    },
+    {
      "group": "past open call",
      "date": "2024-02-01",
      "kind": "call",
@@ -233,10 +243,10 @@
      "period": "2021-01-01..2027-12-31"
     }
    ],
-   "action": "The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+   "action": "Own furniture calls before, latest 2024-02-01. The buyer runs its own furniture competitions: talk to it before the spec is written, then bid in the open call.",
    "as_of": "2026-11-28"
   },
-  "supplier_action": "Act now: contact Pirkanmaan hyvinvointialue about furniture for this building. The tender is expected 2026-10-31 to 2027-07-31. The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+  "supplier_action": "Act now: contact Pirkanmaan hyvinvointialue about furniture for this building. The tender is expected 2026-10-31 to 2027-07-31. Own furniture calls before, latest 2024-02-01. The buyer runs its own furniture competitions: talk to it before the spec is written, then bid in the open call.",
   "quotes": [
    {
     "text": "Construction on the new child and adolescent psychiatry building at Tampere University Hospital (Tays) has reached ridge height, and services are scheduled to begin in early 2028, Tamperelainen reports.",

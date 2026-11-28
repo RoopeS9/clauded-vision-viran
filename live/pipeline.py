@@ -175,7 +175,7 @@ def decide_light(pred: dict, as_of: dt.date, prof: dict, route: dict | None) -> 
 
 def route_evidence(route: dict) -> list[dict]:
     out = []
-    for key, label in [("own_frameworks_or_dps", "own framework/DPS"), ("joint_frameworks_naming_buyer", "joint framework naming the buyer"),
+    for key, label in [("last_purchase", "evidence behind the verdict"), ("own_frameworks_or_dps", "own framework/DPS"), ("joint_frameworks_naming_buyer", "joint framework naming the buyer"),
                        ("procurement_plans", "procurement plan"), ("past_open_calls", "past open call"),
                        ("central_routes_available", "central route the buyer could use")]:
         for n in route.get(key, [])[:5]:
