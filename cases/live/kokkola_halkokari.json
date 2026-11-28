@@ -88,18 +88,28 @@
       "window": "2028-04-30 minus 17 months = 2026-11-30; 2028-04-30 minus 8 months = 2027-08-30",
       "rule": "stage L4 >= L3 and window start 0.07 months away <= 6 (verify.py triage_light has no minimum) -> green"
     },
-    "reason": "The window opens 2026-11-30, in 2 days, inside the 6-month runway."
+    "reason": "The window opens 2026-11-30, in 2 days, inside the 6-month runway.",
+    "light_note": "Route v2 says DPS (from purchase history, not an own DPS), so no ST09 cap: a DPS can be joined at any time, so green means act now by joining it. Same as the live page."
   },
   "buying_route": {
-    "file": "cases/evidence/route_live_kokkola_halkokari.json",
-    "verdict": "OPEN",
-    "note": "No framework or DPS of Kokkola's own and none naming it; it has bought furniture-type goods by open call before (Vingen päiväkodin kalusteet 2020; Piispanmäki teaching supplies 2025-03). Central frameworks exist as insurance."
+    "file": "cases/live/routes/route_v2_kokkola_halkokari.json",
+    "verdict": "DPS",
+    "verdict_v1": "OPEN",
+    "rule": "route v2, frozen in 00aca4c (route_test/PROTOCOL.md)",
+    "because": "Kokkola's last furniture purchase (2023-05-05) went through Hansel's Toimitilakalusteet DPS: loose furniture for Kokkolan suomalainen lukio (Hilma OLD-127471).",
+    "caveat": "That evidence is an office-furniture DPS call-off; Halkokari is a school. Hansel's school and daycare furniture is outside Toimitilakalusteet and a separate joint procurement is being prepared (Päiväkoti- ja koulukalusteet 2027). Say 'Kokkola has bought furniture through Hansel's DPS; join the school-furniture DPS', not that the route is certain.",
+    "previous": {
+      "file": "cases/evidence/route_live_kokkola_halkokari.json",
+      "verdict": "OPEN",
+      "note": "route v1, superseded 29 Nov 2026"
+    }
   },
   "no_tender_yet_check": "Hilma search by business id 0179377-8, CPV 39*, since 2025-06-01: 2 notices (Astiat ja keittiövälineet 39220000, 2026-06-12; siivousaineet 39800000, 2025-06-26). No furniture call for Halkokari. Dataset: only the 3 construction calls (2026-06-11).",
-  "supplier_action": "Now: the window opens 30 Nov 2026. Put Kokkola education services (sivistystoimi) and Lujatalo's site manager on the account list and ask the city when the furniture package is planned; expect an open call (route OPEN) between 30 Nov 2026 and 30 Aug 2027. Contractors AV/electrics are already contracted (Sähköpalvelu Walberg), so only loose furniture is open.",
-  "pitch_sentence": "Kokkola is building a EUR 28M, 9,700 m2 school and daycare (Lujatalo, ready April 2028) and has not yet tendered a single chair: on the Finnish window the furniture call should land between 30 November 2026 and 30 August 2027, and the light is green today.",
+  "supplier_action": "Now: join Hansel's school-furniture DPS (and the office-furniture DPS Kokkola used before) so you are invited to the mini-competition; a DPS call-off gives at least 10 days to bid. The window opens 30 Nov 2026 and runs to 30 Aug 2027. Also put Kokkola education services and Lujatalo's site manager on the account list in case the city runs an open call instead.",
+  "pitch_sentence": "Kokkola is building a EUR 28M, 9,700 m2 school and daycare (Lujatalo, ready April 2028) and has not yet tendered a single chair: on the Finnish window the furniture purchase should come between 30 November 2026 and 30 August 2027, and because Kokkola has bought furniture through Hansel's DPS before, the move today is to join the school-furniture DPS.",
   "caveats": [
-    "ST02 window uses the Finnish round-2 override (8..17 months before completion; registry lag.by_country.FI). It is still a hypothesis: held-out round 2 hit 3/4 on dated calls (3/12 overall) and round 1 with the old rule failed (1/17). Live prediction, not a scored case. made_as_of 2026-11-28; only evidence published on or before that date is used."
+    "ST02 window uses the Finnish round-2 override (8..17 months before completion; registry lag.by_country.FI). It is still a hypothesis: held-out round 2 hit 3/4 on dated calls (3/12 overall) and round 1 with the old rule failed (1/17). Live prediction, not a scored case. made_as_of 2026-11-28; only evidence published on or before that date is used.",
+    "Route changed from OPEN (v1) to DPS (route v2) on 29 Nov 2026; the light stays green (a DPS learned from purchase history is joinable, so no ST09 cap), but the action changed from 'expect an open call' to 'join the DPS'. The DPS evidence is an office-furniture call-off, not a school one: see buying_route.caveat."
   ],
   "slug": "kokkola_halkokari"
 }

@@ -10,7 +10,7 @@ Before = the old 0..9 month window and its light; after = the Finnish window.
 
 | Slug | Completion anchor | Window before | Light before | Window now | Timing light | Route | Light now |
 |---|---|---|---|---|---|---|---|
-| `kokkola_halkokari` | 2028-04-30 | 2027-07-30 to 2028-04-30 | yellow | 2026-11-30 to 2027-08-30 | green | OPEN | **green** |
+| `kokkola_halkokari` | 2028-04-30 | 2027-07-30 to 2028-04-30 | yellow | 2026-11-30 to 2027-08-30 | green | DPS (route v2; was OPEN) | **green**: join the DPS |
 | `pirha_psykiatria` | 2028-03-31 | 2027-06-30 to 2028-03-31 | yellow | 2026-10-31 to 2027-07-31 | green | OPEN | **green** |
 | `pohde_l_talo` | 2027-11-30 | 2027-02-28 to 2027-11-30 | yellow | 2026-06-30 to 2027-03-30 | green | FRAMEWORK likely (manual) | yellow (ST09 cap) |
 | `ii_valtari` | 2027-08-31 | 2026-11-30 to 2027-08-31 | yellow | 2026-03-31 to 2026-12-31 | green | FRAMEWORK | yellow (ST09 cap) |
@@ -18,17 +18,17 @@ Before = the old 0..9 month window and its light; after = the Finnish window.
 
 ## Arithmetic (today 2026-11-28, runway 6 months)
 
-- **kokkola_halkokari**: 2028-04-30 - 17 mo = 2026-11-30; - 8 mo = 2027-08-30. Opens in 2 days (0.07 months <= 6), stage L4 >= L3 -> green. Route OPEN, no cap.
+- **kokkola_halkokari**: 2028-04-30 - 17 mo = 2026-11-30; - 8 mo = 2027-08-30. Opens in 2 days (0.07 months <= 6), stage L4 >= L3 -> green. Route OPEN, no cap. **Route update 29 Nov:** route v2 says DPS (Kokkola's last furniture purchase, 2023, went through Hansel's Toimitilakalusteet DPS); the light stays green because a DPS can be joined at any time, and the action is to join it. Caveat: that was an office-furniture DPS; Hansel's school furniture sits in a separate procurement being prepared (Päiväkoti- ja koulukalusteet 2027).
 - **pirha_psykiatria**: 2028-03-31 - 17 = 2026-10-31; - 8 = 2027-07-31. Open since 28 days, 245 days left -> green. Route OPEN (thin history, confirm with the buyer).
 - **pohde_l_talo**: 2027-11-30 - 17 = 2026-06-30; - 8 = 2027-03-30. Open since 151 days, 122 left -> timing green; route is FRAMEWORK likely (Monetra Oulu names Pohde), ST09 caps an outsider at yellow. Green for a holder.
 - **ii_valtari**: 2027-08-31 - 17 = 2026-03-31; - 8 = 2026-12-31. Open since 242 days, 33 left -> timing green; Monetra framework names Ii, ST09 cap -> yellow. Green for a holder; the window closes in 33 days.
 - **kampin_thk**: 2027-05-31 - 17 = 2025-12-31; - 8 = 2026-09-30. Window closed 59 days ago and no named furniture call is visible -> red (check Hilma: a framework call-off or a late call). This is the honest result of the rule, and it is a test of it: if the call turns up inside Helsinki's frameworks it will be invisible, as in 18 of 29 held-out buildings.
 
-**Green now (as of 2026-11-28): Kokkola Halkokari and Pirha psychiatry.** Pohde and Ii are green on timing but yellow for an outsider (framework); Kampin is red.
+**Green now (as of 2026-11-28): Kokkola Halkokari and Pirha psychiatry.** Halkokari's route is DPS since 29 Nov (route v2), so its green means: join the DPS now. Pohde and Ii are green on timing but yellow for an outsider (framework); Kampin is red.
 
 ## One line each
 
-- **kokkola_halkokari**: Kokkola is building a EUR 28M, 9,700 m2 school and daycare (Lujatalo, ready April 2028) and has not yet tendered a single chair: on the Finnish window the furniture call should land between 30 November 2026 and 30 August 2027, and the light is green today.
+- **kokkola_halkokari**: Kokkola is building a EUR 28M, 9,700 m2 school and daycare (Lujatalo, ready April 2028) and has not yet tendered a single chair: the furniture purchase should come between 30 November 2026 and 30 August 2027, and because Kokkola has bought furniture through Hansel's DPS before, the move today is to join the school-furniture DPS.
 - **pirha_psykiatria**: Tampere University Hospital's child psychiatry building topped out in September; services start early 2028 and Pirkanmaa has not tendered the furniture: on the Finnish window the call is due between 31 October 2026 and 31 July 2027, so the light is green today (route OPEN, thin history).
 - **pohde_l_talo**: OYS's EUR 10M child psychiatry and hospital-school building (NCC) opens autumn 2027; its furniture window opened 30 June 2026 and closes 30 March 2027, and the twist is that Pohde may buy it through a framework, which is exactly the check the route step makes.
 - **ii_valtari**: Ii's new 450-pupil school (Skanska) is ready for the autumn 2027 term and its furniture window has been open since 31 March 2026 and closes on 31 December, but the municipality sits in a Monetra framework: the live demo shows 'who can bid' rather than 'when'.

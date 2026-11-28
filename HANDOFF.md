@@ -78,7 +78,7 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | Completion dates mined from tender documents (automatic) | 5,589 documents of 466 construction tenders scanned; 294 dated statements; 102 tenders state a completion date (22%; FI whole-building 45%); precision 27/30 hand-checked; backtest 0 hits / 2 resolved, 8 windows still open (documents start June 2026) | `analysis/doc_completion_mining.py`, `analysis/results/doc_completion_*`, `cases/auto/` |
 | Medical equipment (new industry) | health buildings: 16/69 = 23% followed by a CPV 331 call within 36 mo vs 9% placebo | `industries/medical_equipment_st01_check.out.txt` |
 
-**Retired numbers:** "52% / 45 of 86" (matcher v2 merged buyers), "≥ €0.98M" (mixed a budget with awards), "€45B" (2022), "10 tenders, 8 inside" (one was an inferred link), "42 days" (it is 43 calendar days).
+**Retired numbers:** "52% / 45 of 86" (matcher v2 merged buyers), "≥ €0.98M" (mixed a budget with awards), "€45B" (2022), "10 tenders, 8 inside" (one was an inferred link), "42 days" (it is 43 calendar days). "Halkokari: route OPEN, expect an open call" (route v2 says DPS since 29 Nov; join the DPS).
 
 ## Live predictions (as of 28 Nov 2026)
 
@@ -173,7 +173,7 @@ An earlier exploratory re-score with the interim `buying_route.py` fix (`cases/h
 
 1. Deploy `live/` behind basic auth and run one live-mode smoke test with real keys. **Partly done (29 Nov):** `bash live/run_live_smoke.sh` starts the page behind basic auth on localhost and runs `live/smoke.py --live`. In the cloud build session the replay part passes and the live path runs up to the Anthropic API (401 with a dummy key), but a real key can't be used there: Anthropic keys can't be stored as network secrets, and the environment variable is not exposed to commands. **To finish:** on a machine with the keys (`export ANTHROPIC_API_KEY=... HILMA_API_KEY=...`), run `bash live/run_live_smoke.sh`; then deploy with `live/DEPLOY.md` (VPS + Caddy, or Fly.io) once a host is chosen, and run `python live/smoke.py --url https://HOST --user judge --password ... --live` against it.
 2. ~~Route-test results and the light-based score on the proof page; `demos/diagnosis/` linked~~ done (proof page v11): route-test frame with the 14/15 DPS line and the failed accuracy criterion beside it, building-level table, diagnosis links, Vaaranlampi labelled a DPS call-off.
-3. Kokkola Halkokari's route → DPS everywhere, with the caveat above.
+3. ~~Kokkola Halkokari's route → DPS everywhere~~ done: case file (`cases/live/kokkola_halkokari.json`), `cases/live/README.md`, proof page (v12), the live-page replay (already route v2) and the teaser's closing shot. The light stays green: a DPS learned from purchase history can be joined any time, so no ST09 cap (same as the live page); the action changed from "expect an open call" to "join the DPS", with the office-furniture caveat.
 4. Teaser under 60 s; end card "Clauded Vision" with Roope S. and Matias A.
 
 ## Before the pitch (open)
