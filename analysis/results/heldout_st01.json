@@ -1,0 +1,744 @@
+{
+ "protocol": "heldout_st01_protocol.md",
+ "dataset_end": "2026-11-26",
+ "frozen": {
+  "dataset_end": "2026-11-26",
+  "train": {
+   "first": "earliest",
+   "last": "2021-12-31",
+   "n": 41,
+   "followed": 26
+  },
+  "p10": 255.5,
+  "p25": 348.0,
+  "median": 648.0,
+  "p75": 851.25,
+  "p90": 943.0,
+  "cap_days": 1100,
+  "w8090": {
+   "lo": 255.5,
+   "hi": 943.0,
+   "train_in_window": 20,
+   "likelihood": 0.4878048780487805
+  },
+  "wIQR": {
+   "lo": 348.0,
+   "hi": 851.25,
+   "train_in_window": 12,
+   "likelihood": 0.2926829268292683
+  },
+  "followed_rate": 0.6341463414634146,
+  "by_type": {
+   "new build": {
+    "n": 8,
+    "in_p10_p90": 7,
+    "followed": 7
+   },
+   "extension": {
+    "n": 14,
+    "in_p10_p90": 4,
+    "followed": 8
+   },
+   "renovation": {
+    "n": 19,
+    "in_p10_p90": 9,
+    "followed": 11
+   }
+  },
+  "test_split": {
+   "first": "2022-01-01",
+   "last": "2023-11-22"
+  }
+ },
+ "n_train": 41,
+ "n_test": 20,
+ "primary_p10_p90": {
+  "window_days": [
+   255.5,
+   943.0
+  ],
+  "window_months": [
+   8.4,
+   31.0
+  ],
+  "n_test": 20,
+  "stated_likelihood": 0.4878048780487805,
+  "hit_in_window_first": {
+   "k": 6,
+   "rate": 0.3,
+   "wilson": [
+    0.14547527396899385,
+    0.5189767762289793
+   ],
+   "boot": [
+    0.1,
+    0.5
+   ]
+  },
+  "hit_in_window_any": {
+   "k": 6,
+   "rate": 0.3,
+   "wilson": [
+    0.14547527396899385,
+    0.5189767762289793
+   ]
+  },
+  "hit_in_window_first_cpv39only": {
+   "k": 5,
+   "rate": 0.25,
+   "wilson": [
+    0.11186005278940306,
+    0.4687050099580635
+   ]
+  },
+  "followed_within_cap": {
+   "k": 11,
+   "rate": 0.55,
+   "wilson": [
+    0.34208200830759966,
+    0.741804979142907
+   ]
+  },
+  "conditional_in_window_given_followed": {
+   "k": 6,
+   "n": 11,
+   "rate": 0.5454545454545454
+  },
+  "lead_time_days_in_window": {
+   "n": 6,
+   "median": 858.5,
+   "median_months": 28.2,
+   "boot_median": [
+    399.0,
+    870.0
+   ]
+  },
+  "lead_time_days_all_followed": {
+   "n": 11,
+   "median": 867,
+   "median_months": 28.5,
+   "boot_median": [
+    492,
+    989
+   ],
+   "train_median_days": 648.0
+  },
+  "baseline_placebo_random_offset": {
+   "expected_rate": 0.27035
+  },
+  "baseline_buyer_only_any_fitout_in_window": {
+   "k": 8,
+   "rate": 0.4
+  },
+  "baseline_naive_no_window_followed_within_36mo": {
+   "rate": 0.55
+  },
+  "negative_control_shuffled_buyer": {
+   "expected_rate": 0.00025
+  },
+  "calibration": {
+   "stated": 0.4878048780487805,
+   "observed": 0.3,
+   "abs_gap": 0.1878048780487805,
+   "brier_stated": 0.2452706722189173,
+   "brier_always_0.5": 0.25,
+   "brier_base_rate_of_naive_followed": 0.32165377751338486
+  },
+  "by_type": {
+   "new build": {
+    "n": 9,
+    "hit": 4,
+    "wilson": [
+     0.188775429471914,
+     0.7333526542559703
+    ]
+   },
+   "extension": {
+    "n": 4,
+    "hit": 2,
+    "wilson": [
+     0.15003570882017145,
+     0.8499642911798285
+    ]
+   },
+   "renovation": {
+    "n": 7,
+    "hit": 0,
+    "wilson": [
+     0.0,
+     0.35433884297520657
+    ]
+   }
+  },
+  "placebo_boot": [
+   0.13852499999999998,
+   0.41390000000000005
+  ],
+  "p_value_vs_placebo": 0.4761,
+  "by_country": {
+   "IT": 2,
+   "FI": 2,
+   "AT": 3,
+   "NO": 3,
+   "ES": 3,
+   "FR": 7
+  },
+  "rows": [
+   {
+    "country": "IT",
+    "start": "2022-12-29",
+    "type": "new build",
+    "buyer": "comune di mantova",
+    "title": "procedura aperta per l\u2019 affidamento dell\u2019appalto integrato, ai sensi dell\u2019art. 5",
+    "lags_days": [
+     945
+    ],
+    "hit": 0
+   },
+   {
+    "country": "IT",
+    "start": "2023-08-06",
+    "type": "new build",
+    "buyer": "asst papa giovanni xxiii",
+    "title": "pnrr m6. c1-1.1 procedura aperta per l\u2019affidamento dell\u2019appalto relativo ai lavo",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "FI",
+    "start": "2023-06-28",
+    "type": "new build",
+    "buyer": "pohjois-pohjanmaan hyvinvointialue",
+    "title": "tulevaisuuden sairaala oys 2030, 2-vaiheen toteuttamiseen liittyvien optioiden k",
+    "lags_days": [
+     989
+    ],
+    "hit": 0
+   },
+   {
+    "country": "FI",
+    "start": "2023-10-15",
+    "type": "renovation",
+    "buyer": "helsingin kaupunki, kaupunkiymp\u00e4rist\u00f6n toimiala",
+    "title": "pihlajiston ala-asteen ja p\u00e4iv\u00e4kodin perusparannus ja toiminnallinen muutos, pro",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "AT",
+    "start": "2023-10-03",
+    "type": "renovation",
+    "buyer": "\u00f6sterreichische nationalbibliothek",
+    "title": "austausch der l\u00fcftungsanlage lz 2 im tiefspeicher der \u00f6sterreichischen nationalb",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "AT",
+    "start": "2022-11-16",
+    "type": "extension",
+    "buyer": "bundesimmobiliengesellschaft m.b.h.",
+    "title": "2700 wiener neustadt, gr\u00f6hrm\u00fchlgasse 27, brg, schulerweiterung und sanierung, ba",
+    "lags_days": [
+     492
+    ],
+    "hit": 1
+   },
+   {
+    "country": "AT",
+    "start": "2022-07-19",
+    "type": "renovation",
+    "buyer": "\u00f6sterreichische nationalbibliothek",
+    "title": "austausch der l\u00fcftungsanlage lz 1 im tiefspeicher der \u00f6sterreichischen nationalb",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "NO",
+    "start": "2022-11-08",
+    "type": "new build",
+    "buyer": "troms\u00f8 kommune",
+    "title": "ny ungdomsskole kval\u00f8ysletta - prekvalifisering for totalentreprise",
+    "lags_days": [
+     1088
+    ],
+    "hit": 0
+   },
+   {
+    "country": "NO",
+    "start": "2023-02-01",
+    "type": "new build",
+    "buyer": "eigersund kommune",
+    "title": "oppf\u00f8ring av nye husab\u00f8 ungdomsskole",
+    "lags_days": [
+     306
+    ],
+    "hit": 1
+   },
+   {
+    "country": "NO",
+    "start": "2023-06-29",
+    "type": "new build",
+    "buyer": "troms\u00f8 kommune",
+    "title": "ny ungdomsskole kval\u00f8ysletta - prekvalifisering for totalentreprise",
+    "lags_days": [
+     855
+    ],
+    "hit": 1
+   },
+   {
+    "country": "ES",
+    "start": "2023-03-01",
+    "type": "new build",
+    "buyer": "rectorado de la universidad miguel hern\u00e1ndez de el",
+    "title": "obras del nuevo aulario perleta en el campus de elche de la universidad miguel h",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "ES",
+    "start": "2023-06-14",
+    "type": "renovation",
+    "buyer": "hospital universitario 12 de octubre",
+    "title": "obras de reforma de la planta s\u00f3tano 2 y nuevo radioquir\u00f3fano en el edificio de ",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "FR",
+    "start": "2023-01-15",
+    "type": "extension",
+    "buyer": "ville de clichy-sous-bois",
+    "title": "travaux de restructuration et d'extension du groupe scolaire paul vaillant coutu",
+    "lags_days": [
+     873,
+     896
+    ],
+    "hit": 1
+   },
+   {
+    "country": "FR",
+    "start": "2022-07-07",
+    "type": "extension",
+    "buyer": "ville de clichy-sous-bois",
+    "title": "travaux de restruturation et d'extension du groupe scolaire paul vaillant coutur",
+    "lags_days": [
+     1065,
+     1088
+    ],
+    "hit": 0
+   },
+   {
+    "country": "FR",
+    "start": "2023-02-06",
+    "type": "renovation",
+    "buyer": "departement de la savoie",
+    "title": "travaux de r\u00e9novation du mus\u00e9e savoisien - lot no17 bis 'maquette'",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "FR",
+    "start": "2023-02-21",
+    "type": "extension",
+    "buyer": "commune de villeneuve les avignon",
+    "title": "extension des \u00e9coles joseph lhermitte et thomas david",
+    "lags_days": [
+     223
+    ],
+    "hit": 0
+   },
+   {
+    "country": "FR",
+    "start": "2023-01-19",
+    "type": "renovation",
+    "buyer": "conseil r\u00e9gional des pays de la loire",
+    "title": "restructuration des internats lycee fernand renaudeau a cholet (49)",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "FR",
+    "start": "2022-12-02",
+    "type": "renovation",
+    "buyer": "departement de la savoie",
+    "title": "travaux de r\u00e9novation du mus\u00e9e savoisien - lot no17 bis 'maquette'",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "FR",
+    "start": "2022-04-14",
+    "type": "new build",
+    "buyer": "d\u00e9partement de la haute-savoie",
+    "title": "travaux de construction d'un coll\u00e8ge de 700 \u00e9l\u00e8ves sur le territoire de la commu",
+    "lags_days": [
+     867,
+     930,
+     1032
+    ],
+    "hit": 1
+   },
+   {
+    "country": "ES",
+    "start": "2023-05-17",
+    "type": "new build",
+    "buyer": "rectorado de la universidad de sevilla",
+    "title": "obra del aulario del nuevo centro de andaluc\u00eda tech, escuela polit\u00e9cnica superio",
+    "lags_days": [
+     862
+    ],
+    "hit": 1
+   }
+  ]
+ },
+ "secondary_iqr": {
+  "window_days": [
+   348.0,
+   851.25
+  ],
+  "window_months": [
+   11.4,
+   28.0
+  ],
+  "n_test": 20,
+  "stated_likelihood": 0.2926829268292683,
+  "hit_in_window_first": {
+   "k": 1,
+   "rate": 0.05,
+   "wilson": [
+    0.008881219432873143,
+    0.23613589351256678
+   ],
+   "boot": [
+    0.0,
+    0.15
+   ]
+  },
+  "hit_in_window_any": {
+   "k": 1,
+   "rate": 0.05,
+   "wilson": [
+    0.008881219432873143,
+    0.23613589351256678
+   ]
+  },
+  "hit_in_window_first_cpv39only": {
+   "k": 0,
+   "rate": 0.0,
+   "wilson": [
+    -1.1641658116749259e-17,
+    0.1611301254949332
+   ]
+  },
+  "followed_within_cap": {
+   "k": 11,
+   "rate": 0.55,
+   "wilson": [
+    0.34208200830759966,
+    0.741804979142907
+   ]
+  },
+  "conditional_in_window_given_followed": {
+   "k": 1,
+   "n": 11,
+   "rate": 0.09090909090909091
+  },
+  "lead_time_days_in_window": {
+   "n": 1,
+   "median": 492,
+   "median_months": 16.2,
+   "boot_median": null
+  },
+  "lead_time_days_all_followed": {
+   "n": 11,
+   "median": 867,
+   "median_months": 28.5,
+   "boot_median": [
+    492,
+    989
+   ],
+   "train_median_days": 648.0
+  },
+  "baseline_placebo_random_offset": {
+   "expected_rate": 0.19505
+  },
+  "baseline_buyer_only_any_fitout_in_window": {
+   "k": 3,
+   "rate": 0.15
+  },
+  "baseline_naive_no_window_followed_within_36mo": {
+   "rate": 0.55
+  },
+  "negative_control_shuffled_buyer": {
+   "expected_rate": 0.0005
+  },
+  "calibration": {
+   "stated": 0.2926829268292683,
+   "observed": 0.05,
+   "abs_gap": 0.2426829268292683,
+   "brier_stated": 0.10639500297441998,
+   "brier_always_0.5": 0.25,
+   "brier_base_rate_of_naive_followed": 0.38872694824509224
+  },
+  "by_type": {
+   "new build": {
+    "n": 9,
+    "hit": 0,
+    "wilson": [
+     0.0,
+     0.2991527535509594
+    ]
+   },
+   "extension": {
+    "n": 4,
+    "hit": 1,
+    "wilson": [
+     0.045586062644636216,
+     0.6993639475573634
+    ]
+   },
+   "renovation": {
+    "n": 7,
+    "hit": 0,
+    "wilson": [
+     0.0,
+     0.35433884297520657
+    ]
+   }
+  },
+  "placebo_boot": [
+   0.099175,
+   0.30522499999999997
+  ],
+  "p_value_vs_placebo": 0.9966,
+  "by_country": {
+   "IT": 2,
+   "FI": 2,
+   "AT": 3,
+   "NO": 3,
+   "ES": 3,
+   "FR": 7
+  },
+  "rows": [
+   {
+    "country": "IT",
+    "start": "2022-12-29",
+    "type": "new build",
+    "buyer": "comune di mantova",
+    "title": "procedura aperta per l\u2019 affidamento dell\u2019appalto integrato, ai sensi dell\u2019art. 5",
+    "lags_days": [
+     945
+    ],
+    "hit": 0
+   },
+   {
+    "country": "IT",
+    "start": "2023-08-06",
+    "type": "new build",
+    "buyer": "asst papa giovanni xxiii",
+    "title": "pnrr m6. c1-1.1 procedura aperta per l\u2019affidamento dell\u2019appalto relativo ai lavo",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "FI",
+    "start": "2023-06-28",
+    "type": "new build",
+    "buyer": "pohjois-pohjanmaan hyvinvointialue",
+    "title": "tulevaisuuden sairaala oys 2030, 2-vaiheen toteuttamiseen liittyvien optioiden k",
+    "lags_days": [
+     989
+    ],
+    "hit": 0
+   },
+   {
+    "country": "FI",
+    "start": "2023-10-15",
+    "type": "renovation",
+    "buyer": "helsingin kaupunki, kaupunkiymp\u00e4rist\u00f6n toimiala",
+    "title": "pihlajiston ala-asteen ja p\u00e4iv\u00e4kodin perusparannus ja toiminnallinen muutos, pro",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "AT",
+    "start": "2023-10-03",
+    "type": "renovation",
+    "buyer": "\u00f6sterreichische nationalbibliothek",
+    "title": "austausch der l\u00fcftungsanlage lz 2 im tiefspeicher der \u00f6sterreichischen nationalb",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "AT",
+    "start": "2022-11-16",
+    "type": "extension",
+    "buyer": "bundesimmobiliengesellschaft m.b.h.",
+    "title": "2700 wiener neustadt, gr\u00f6hrm\u00fchlgasse 27, brg, schulerweiterung und sanierung, ba",
+    "lags_days": [
+     492
+    ],
+    "hit": 1
+   },
+   {
+    "country": "AT",
+    "start": "2022-07-19",
+    "type": "renovation",
+    "buyer": "\u00f6sterreichische nationalbibliothek",
+    "title": "austausch der l\u00fcftungsanlage lz 1 im tiefspeicher der \u00f6sterreichischen nationalb",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "NO",
+    "start": "2022-11-08",
+    "type": "new build",
+    "buyer": "troms\u00f8 kommune",
+    "title": "ny ungdomsskole kval\u00f8ysletta - prekvalifisering for totalentreprise",
+    "lags_days": [
+     1088
+    ],
+    "hit": 0
+   },
+   {
+    "country": "NO",
+    "start": "2023-02-01",
+    "type": "new build",
+    "buyer": "eigersund kommune",
+    "title": "oppf\u00f8ring av nye husab\u00f8 ungdomsskole",
+    "lags_days": [
+     306
+    ],
+    "hit": 0
+   },
+   {
+    "country": "NO",
+    "start": "2023-06-29",
+    "type": "new build",
+    "buyer": "troms\u00f8 kommune",
+    "title": "ny ungdomsskole kval\u00f8ysletta - prekvalifisering for totalentreprise",
+    "lags_days": [
+     855
+    ],
+    "hit": 0
+   },
+   {
+    "country": "ES",
+    "start": "2023-03-01",
+    "type": "new build",
+    "buyer": "rectorado de la universidad miguel hern\u00e1ndez de el",
+    "title": "obras del nuevo aulario perleta en el campus de elche de la universidad miguel h",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "ES",
+    "start": "2023-06-14",
+    "type": "renovation",
+    "buyer": "hospital universitario 12 de octubre",
+    "title": "obras de reforma de la planta s\u00f3tano 2 y nuevo radioquir\u00f3fano en el edificio de ",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "FR",
+    "start": "2023-01-15",
+    "type": "extension",
+    "buyer": "ville de clichy-sous-bois",
+    "title": "travaux de restructuration et d'extension du groupe scolaire paul vaillant coutu",
+    "lags_days": [
+     873,
+     896
+    ],
+    "hit": 0
+   },
+   {
+    "country": "FR",
+    "start": "2022-07-07",
+    "type": "extension",
+    "buyer": "ville de clichy-sous-bois",
+    "title": "travaux de restruturation et d'extension du groupe scolaire paul vaillant coutur",
+    "lags_days": [
+     1065,
+     1088
+    ],
+    "hit": 0
+   },
+   {
+    "country": "FR",
+    "start": "2023-02-06",
+    "type": "renovation",
+    "buyer": "departement de la savoie",
+    "title": "travaux de r\u00e9novation du mus\u00e9e savoisien - lot no17 bis 'maquette'",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "FR",
+    "start": "2023-02-21",
+    "type": "extension",
+    "buyer": "commune de villeneuve les avignon",
+    "title": "extension des \u00e9coles joseph lhermitte et thomas david",
+    "lags_days": [
+     223
+    ],
+    "hit": 0
+   },
+   {
+    "country": "FR",
+    "start": "2023-01-19",
+    "type": "renovation",
+    "buyer": "conseil r\u00e9gional des pays de la loire",
+    "title": "restructuration des internats lycee fernand renaudeau a cholet (49)",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "FR",
+    "start": "2022-12-02",
+    "type": "renovation",
+    "buyer": "departement de la savoie",
+    "title": "travaux de r\u00e9novation du mus\u00e9e savoisien - lot no17 bis 'maquette'",
+    "lags_days": [],
+    "hit": 0
+   },
+   {
+    "country": "FR",
+    "start": "2022-04-14",
+    "type": "new build",
+    "buyer": "d\u00e9partement de la haute-savoie",
+    "title": "travaux de construction d'un coll\u00e8ge de 700 \u00e9l\u00e8ves sur le territoire de la commu",
+    "lags_days": [
+     867,
+     930,
+     1032
+    ],
+    "hit": 0
+   },
+   {
+    "country": "ES",
+    "start": "2023-05-17",
+    "type": "new build",
+    "buyer": "rectorado de la universidad de sevilla",
+    "title": "obra del aulario del nuevo centro de andaluc\u00eda tech, escuela polit\u00e9cnica superio",
+    "lags_days": [
+     862
+    ],
+    "hit": 0
+   }
+  ]
+ },
+ "exploratory_forward_2025plus": {
+  "n": 295,
+  "observed_followed_so_far": 36,
+  "expected_under_train_distribution": 31.9,
+  "by_year": {
+   "2026": 216,
+   "2025": 54,
+   "2024": 23,
+   "2023": 2
+  },
+  "note": "Windows not closed; right-censored. Dataset coverage is denser after Dec 2025 (TED), so observed may exceed expected for coverage reasons."
+ }
+}

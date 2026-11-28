@@ -1,0 +1,84 @@
+{
+  "schema": "live_prediction.v1",
+  "made_as_of": "2026-11-28",
+  "split": "live",
+  "status": "open (not scored)",
+  "project": {
+    "name": "Tays child and adolescent psychiatry building (Tampere University Hospital, Kauppi)",
+    "asset_type": "hospital_psychiatry",
+    "work_type": "new_build",
+    "scope": "All child and adolescent psychiatry functions in one building, next to the adult psychiatry T building",
+    "contractor": "SRV",
+    "value_basis": "no value stated in the source",
+    "construction_start": "2025-01",
+    "completion_stated": "services begin early 2028; topped out 2026-09-11"
+  },
+  "buyer": {
+    "name": "Pirkanmaan hyvinvointialue",
+    "business_id": "3221308-6",
+    "country": "FI"
+  },
+  "evidence_ids": [
+    "ev_live_pirha_psykiatria"
+  ],
+  "signals": [
+    {
+      "id": "sig_pirha_completion",
+      "type": "ST02",
+      "knowable_at": "2026-09-11",
+      "evidence": [
+        "ev_live_pirha_psykiatria"
+      ],
+      "rule_trace": [
+        "Tampere Today (citing Tamperelainen) dated September 11, 2026: 'services are scheduled to begin in early 2028'",
+        "Names the contractor SRV and the client Pirkanmaa wellbeing services county",
+        "'Early 2028' mapped to end of Q1 = 2028-03-31 (convention; the source gives no month)"
+      ]
+    }
+  ],
+  "prediction": {
+    "cpv_division": "39",
+    "label": "Loose furniture for the new building",
+    "window": {
+      "earliest": "2027-06-30",
+      "latest": "2028-03-31"
+    },
+    "window_basis": "ST02: expected completion (early 2028) minus 0..9 months",
+    "anchor": {
+      "signal": "ST02",
+      "date": "2028-03-31",
+      "basis": "services begin early 2028"
+    },
+    "stage_level": "L4"
+  },
+  "traffic_light": {
+    "supplier_profile": "sup_demo_furniture_fi",
+    "as_of": "2026-11-28",
+    "light": "yellow",
+    "timing_light": null,
+    "arithmetic": {
+      "today": "2026-11-28",
+      "days_to_window_start": 214,
+      "months_to_window_start": 7.03,
+      "runway_months": [
+        1,
+        6
+      ],
+      "green_from": "2026-12-30",
+      "rule": "7.03 > 6 -> yellow; green in 32 days"
+    },
+    "reason": "Window opens in 7.0 months (30 Jun 2027); green from 30 Dec 2026, 32 days away."
+  },
+  "buying_route": {
+    "file": "cases/evidence/route_live_pirha_psykiatria.json",
+    "verdict": "OPEN",
+    "note": "No framework or DPS of Pirha's own and none naming it in Hilma; only one past furniture-type call (Terassikalusteet T-sairaala, 2024-02). Thin history: treat OPEN with low confidence and confirm with the buyer."
+  },
+  "no_tender_yet_check": "Hilma search by business id 3221308-6, CPV 39*, since 2025-06-01: 2 notices, both air purifiers (39811200). No furniture call for the psychiatry building. Dataset: nothing under the project.",
+  "supplier_action": "Until 30 Dec 2026: map who buys for Pirha's property and facility services. From 30 Dec: hand to Viran; ask Pirha when ward and outpatient furniture will be tendered. Source is secondary (a news site quoting a local paper): look for a Pirha or SRV primary statement before outreach.",
+  "pitch_sentence": "Tampere University Hospital's child psychiatry building topped out in September; services start early 2028 and Pirkanmaa has not tendered the furniture: window opens June 2027, our light turns green on 30 December.",
+  "caveats": [
+    "ST02 window (0..9 months before completion) is a registry hypothesis; this is a live prediction, not a scored case. Prediction made_as_of 2026-11-28; only evidence published on or before that date is used."
+  ],
+  "slug": "pirha_psykiatria"
+}

@@ -1,0 +1,65 @@
+{
+  "evidence": {
+    "id": "ev_live_pirha_psykiatria",
+    "source_type": "local_news",
+    "url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
+    "title": "Tays Child and Adolescent Psychiatry Building Tops Out, Set to Open in Early 2028",
+    "publisher": "Tampere Today (citing Tamperelainen)",
+    "language": "en",
+    "published_at": "2026-09-11",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/e94699c488ae.txt",
+    "excerpt": "Construction on the new child and adolescent psychiatry building at Tampere University Hospital (Tays) has reached ridge height, and services are scheduled to begin in early 2028, Tamperelainen reports.",
+    "excerpt_en": "Tampere Today, citing Tamperelainen: the Tays child and adolescent psychiatry building has topped out; services are scheduled to begin in early 2028.",
+    "facts": [
+      {
+        "key": "supplier",
+        "value": "SRV (contractor), client Pirkanmaa wellbeing services county",
+        "quote": "SRV is building the unit for the Pirkanmaa wellbeing services county."
+      },
+      {
+        "key": "stage_reached",
+        "value": "Construction began Jan 2025",
+        "quote": "Work began in January 2025 after a residential building on the plot was demolished."
+      },
+      {
+        "key": "scope_item",
+        "value": "Brings all child and adolescent psychiatry functions into one location",
+        "quote": "The new facility will bring all child and adolescent psychiatry functions into a single location."
+      },
+      {
+        "key": "expected_completion",
+        "value": "2028 early",
+        "quote": "services are scheduled to begin in early 2028"
+      },
+      {
+        "key": "other",
+        "value": "published 2026-09-11",
+        "quote": "September 11, 2026"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "groundbreaking",
+      "date": "2025-01-31",
+      "date_is_forecast": false,
+      "quote": "Work began in January 2025 after a residential building on the plot was demolished."
+    },
+    {
+      "stage": "topping_out",
+      "date": "2026-09-11",
+      "date_is_forecast": false,
+      "quote": "Construction on the new child and adolescent psychiatry building at Tampere University Hospital (Tays) has reached ridge height"
+    },
+    {
+      "stage": "opening",
+      "date": "2028-03-31",
+      "date_is_forecast": true,
+      "quote": "services are scheduled to begin in early 2028"
+    }
+  ],
+  "about_project": true
+}

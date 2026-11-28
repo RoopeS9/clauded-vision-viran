@@ -1,0 +1,132 @@
+# DRAFT, hand-written on 28 Nov 2026 as the scaling demo (see industries/ONBOARDING_DEMO.md). Same shape as onboard_industry.py output:
+# status draft, every clock a hypothesis. The numbers in the 'source' fields are measurements to be reviewed, not calibrated clocks.
+# Evidence: industries/medical_equipment_st01_check.py (output in medical_equipment_st01_check.out.txt), Viran dataset notices.parquet.
+id: medical_equipment
+name: Medical equipment for new and renovated hospitals and health centres
+status: draft
+description: Imaging, diagnostic, surgical, anaesthesia, beds and other durable medical equipment (CPV 331, not consumables 3314) bought by hospital districts,
+  health authorities and municipalities when a hospital, health centre or clinic is built, extended or renovated, or through equipment frameworks.
+  It is the largest equipment group in the Viran dataset (2,108 competition notices with a 331 code, 93 of them from before 2025).
+cpv_divisions:
+- '33'
+positions:
+- position: medical_equipment_vendor
+  sells_to: public_buyer
+  target:
+    what: The equipment call (or package of lots) for a new, extended or renovated hospital, health centre or clinic. Named devices are usually
+      specified by the clinical users, so the call follows the building's room programme and fit-out by months.
+    cpv_divisions:
+    - '33'
+  families:
+  - family: money
+    used: true
+    why: EU or national health-infrastructure funding often names the equipment in the scope text, and a funded date caps the purchase. 13% of
+      the TED medical-equipment calls in the dataset (123 of 937) are flagged EU-funded.
+    signals:
+    - ST04
+    clocks:
+    - signal: ST04
+      anchor: funding_secured
+      window_months:
+      - 3
+      - 18
+      status: hypothesis
+      source: Set on reasoning only. Calibrate by matching health-infrastructure funding records (RRF/PRR, ERDF) to later CPV 331 calls by the
+        same buyer; programme deadlines cap the window.
+  - family: change
+    used: true
+    why: A hospital or health-centre project creates the equipment need; the construction call dates the project and the stated completion
+      date times the call. Medical devices also need installation, commissioning and training before opening, so calls come before handover.
+    signals:
+    - ST01
+    - ST02
+    clocks:
+    - signal: ST01
+      anchor: construction_call
+      window_months:
+      - 3
+      - 13
+      status: hypothesis
+      source: 'Measured, not calibrated. Viran dataset, strict buyer match (same business ID or same full normalised name), first whole-building
+        notice per buyer: 16 of 69 health buildings (23%) were followed by a same-buyer CPV 331 call within 36 months, against 6 of 69 (9%) with a
+        call in the 36 months before (placebo). Lag among the followed (right-censored, biased short): median 8.0 months, IQR 2.9-12.5, range
+        1.6-21.8. Buyers with at least 24 months of follow-up: 3 of 12 followed, median 11.3 months, IQR 7.2-16.6, which is n=3. The window here is the
+        censored IQR rounded; it is NOT the furniture 13..29 clock. Calibrate when the post-2025 cohort matures.'
+    - signal: ST02
+      anchor: expected_completion
+      window_months:
+      - -12
+      - 3
+      status: hypothesis
+      source: Set on reasoning only (equipment is installed and commissioned before opening; some devices arrive after handover). No dated case
+        yet. Calibrate on CPV 331 calls against stated completion dates in the training split.
+  - family: expiry
+    used: true
+    why: Device service and maintenance contracts and equipment frameworks end and are re-tendered. 34% of TED medical-equipment calls in the dataset
+      (317 of 939) are frameworks or framework-with-competition lots, so framework coverage (ST09) decides whether a project becomes an open call.
+    signals:
+    - ST05
+    - ST06
+    - ST09
+    clocks:
+    - signal: ST05
+      anchor: framework_end
+      window_months:
+      - -12
+      - -3
+      status: hypothesis
+      source: Registry rule for ST05. To be backtested on CPV 331 frameworks using ted_fields duration_end and renewal_max.
+    - signal: ST05
+      anchor: contract_end
+      window_months:
+      - -12
+      - -3
+      status: hypothesis
+      source: Registry rule for ST05, applied to service and maintenance contracts of installed devices. To be backtested on lots with explicit
+        end dates. ST06 (single-bid incumbent) raises priority.
+  - family: intent
+    used: true
+    why: Hospital districts and health authorities publish procurement plans or planned-procurement notices for large equipment packages. The
+      notice confirms the call and often lists the devices.
+    signals:
+    - ST10
+    clocks:
+    - signal: ST10
+      anchor: plan_published
+      window_months:
+      - 0
+      - 12
+      status: hypothesis
+      source: Registry rule; the dataset prior_info to call median is 56 days (n=146) across all CPVs. Calibrate on prior_info notices with CPV 331.
+  buying_route:
+    check_with:
+    - Hilma includesFrameworkAgreement / includesDynamicPurcharingSystem
+    - TED ted_fields framework (none | fa-wo-rc | fa-w-rc | fa-mix), duration_end, renewal_max
+    - 'Equipment frameworks of the buyer or its central purchasing body (ST09). Dataset: 34% of TED medical-equipment calls are frameworks, 30% fa-wo-rc, which
+      goes straight to the holders'
+    none:
+      action: Expect an open call, usually split into lots by device. Meet the clinical and biomedical-engineering leads before the specification
+        is written, and prepare to bid on the lots you can fully cover.
+      loop_to: none
+    framework:
+      action: The equipment will be a call-off or a holders-only mini-competition. Partner with a framework holder for this project now, and predict
+        the framework's own re-tender to get on it.
+      loop_to: expiry
+    dps:
+      action: Join the DPS now; it is open to join at any time.
+      loop_to: none
+  actions:
+    yellow: Watch the project. Note the building's room programme and stated completion date; re-check monthly for the construction call, an equipment
+      plan notice and the buyer's frameworks.
+    green: Hand to Viran to qualify. Contact the buyer's clinical lead or biomedical engineering while the device list is still open, and offer
+      demonstration, installation and training that fits the opening date.
+customer_questions:
+- Which countries, regions or hospital districts do you deliver, install and service in?
+- Which device groups do you supply (imaging, diagnostics, surgery and anaesthesia, beds and furniture, monitoring, sterilisation)?
+- Which frameworks or DPSs are you on, directly or through a distributor, and with which purchasing bodies? When do they end?
+- Do you sell directly to public buyers, or through a distributor or main contractor?
+- Which installed-device service contracts with public buyers end in the next 24 months?
+- What is the smallest deal or lot worth bidding for?
+- What lead time do you need between a device list and delivery, installation and training?
+- Which certifications and local regulatory registrations do you hold in each country?
+- How many months before a call do you need to influence the specification?

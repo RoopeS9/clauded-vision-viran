@@ -1,10 +1,13 @@
 # DRAFT written by onboard_industry.py (claude-opus-5-5). Review every clock and question before use.
+# 28 Nov 2026 hand fix: the draft assumed AV/IT sits in the builder's contract. At Noodi (Tampereen korkeakoulusaati, Hilma) CCTV and
+# gas/condition monitoring were tendered separately; the design-and-build subcontract clocks were dropped as unevidenced.
 id: av_it_integration
 name: AV, IT and security integration for public buildings
 status: draft
 description: Design and installation of AV, data networks, access control, CCTV and building automation in public buildings
-  that are built, extended or renovated. The work is usually a subcontract under the main contractor in design-and-build (KVR)
-  projects, sometimes a separate public call near completion, and sometimes a call-off or maintenance contract under a framework.
+  that are built, extended or renovated. Evidence from one case (Noodi, Tampere University) shows the building's owner or
+  tenant tendered these systems separately from the construction contract, shortly before handover; the design-and-build subcontract
+  route is a possibility we have not seen in the data. Also call-offs and maintenance contracts under frameworks.
 cpv_divisions:
 - '32'
 - '30'
@@ -13,10 +16,12 @@ cpv_divisions:
 - '45'
 positions:
 - position: system_integrator
-  sells_to: main_contractor
+  sells_to: public_buyer
   target:
-    what: The AV/IT/security/building-automation subcontract in a design-and-build construction project. Where the buyer splits
-      the work out, the target is the separate AV/IT or security call issued near completion.
+    what: 'The separate AV/IT/security/building-automation call the building''s owner or tenant publishes a few months before
+      handover (Noodi: CCTV call 8 May 2026 and gas and condition monitoring call 20 Mar 2026, against an August 2026 handover).
+      Only if the construction call documents put these systems inside the main contract is the target a subcontract under
+      the contractor.'
     cpv_divisions:
     - '32'
     - '30'
@@ -40,44 +45,32 @@ positions:
         same buyer. RRF projects are capped by the Aug 2026 spend deadline.
   - family: change
     used: true
-    why: A construction project creates the systems need. The construction call starts the contractors' quote round, the award
-      starts the winner's subcontract round, and a stated completion date times any separate call.
+    why: A construction project creates the systems need. At Noodi the buyer tendered CCTV and monitoring systems itself,
+      separately from the builder, so the stated completion date and the buyer's own notices time the call; the contractor's
+      subcontract round is an unconfirmed alternative.
     signals:
     - ST01
     - ST02
     clocks:
-    - signal: ST01
-      anchor: construction_call
-      window_months:
-      - 0
-      - 2
-      status: hypothesis
-      source: In design-and-build, bidding contractors collect subcontractor quotes while the construction call is open. To
-        calibrate, compare customers' quote-request dates with call deadlines in Hilma/TED.
-    - signal: ST01
-      anchor: construction_award
-      window_months:
-      - 1
-      - 9
-      status: hypothesis
-      source: The winning contractor's detailed subcontract round. It is not visible in public data, so calibrate on customers'
-        subcontract win dates against award dates.
-    - signal: ST01
-      anchor: construction_call
-      window_months:
-      - 13
-      - 29
-      status: calibrated
-      source: Registry ST01 lag, n=45, Viran dataset, matcher_v2, middle half. It covers all fit-out notices, which are mostly
-        CPV 39, and applies to separate AV/IT calls. A recut on CPV 30/32/35/48 only would sharpen it.
     - signal: ST02
       anchor: expected_completion
       window_months:
       - -9
       - 0
       status: hypothesis
-      source: Copied from the furniture worked examples (Neumarkt, Ikaalinen). Calibrate on separate AV/IT/security calls
-        against stated completion dates in the training split.
+      source: 'Noodi (n=1): Hilma EF-44344 (gas and condition monitoring, 20 Mar 2026) and EF-48563
+        (CCTV, 8 May 2026, ''noin 20 kappaletta'') were published about 5 and 3 months before the premises were handed over
+        in August 2026 (tuni.fi, 10 Sep 2026), inside this window. One case is evidence, not a calibration; calibrate on separate
+        CPV 32/35/45312 calls against stated completion dates in the training split.'
+    - signal: ST01
+      anchor: construction_call
+      window_months:
+      - 13
+      - 29
+      status: calibrated
+      source: 'Registry ST01 lag, n=45, Viran dataset, matcher_v2, middle half. It covers all fit-out notices, mostly CPV
+        39, and is applied here to separate AV/IT calls. Noodi (n=1) sits inside it: SRV''s contract was announced 7 May 2024
+        and the CCTV call followed 24 months later. A recut on CPV 30/32/35/48 only would sharpen it.'
   - family: expiry
     used: true
     why: Buyers' AV, IT and security frameworks re-tender on a cycle, and so do maintenance contracts for access control,
@@ -119,16 +112,17 @@ positions:
         Previous Planning Identifier.
   buying_route:
     check_with:
-    - 'Construction call documents: contract form (design-and-build/KVR vs. separate contracts) and whether AV/IT/security
-      are inside the main contract scope'
+    - 'Construction call documents: whether AV/IT/security are inside the main contract scope, or reserved to the buyer (''ei
+      sisälly'', ''tilaajan hankinta''); at Noodi the CCTV call said exterior cameras would be bought by the property owner'
     - Hilma includesFrameworkAgreement / includesDynamicPurcharingSystem
     - TED ted_fields framework, duration_end, renewal_max
     - 'Active AV/IT/security frameworks at the buyer or its central purchasing body (ST09: Hansel, KL-Kuntahankinnat, Tuomi
       Logistiikka, Numera)'
     none:
-      action: If design-and-build, quote to every bidding contractor while the construction call is open, then work with the
-        winner on the subcontract. If the work is split out, expect an open AV/IT or security call near completion and meet
-        the buyer's ICT/security lead before the spec is written.
+      action: Expect a separate open call from the buyer 3 to 9 months before handover, with the supplier working under the
+        project-management contractor's site rules. Meet the buyer's ICT, security or facilities lead before the spec is written.
+        Where the construction call documents put the systems inside the main contract, quote to every bidding contractor
+        instead.
       loop_to: none
     framework:
       action: The systems work will be a call-off or a holders-only mini-competition. Partner with a framework holder now,
@@ -138,17 +132,16 @@ positions:
       action: Join the DPS now; it is open to join at any time.
       loop_to: none
   actions:
-    yellow: Watch the project. When the construction call appears, identify the likely bidding contractors and offer quotes.
-      Re-check project pages monthly for a completion date and for any split-out systems call.
-    green: Hand to Viran to qualify. Contact the winning contractor's procurement lead, or the buyer's ICT, security or facilities
-      lead, while the systems design is still open.
+    yellow: Watch the project. Re-check its pages monthly for a completion date and for the buyer's own systems calls (kameravalvonta,
+      kulunvalvonta, AV, rakennusautomaatio). Read the construction call for what is in and out of the main contract.
+    green: Hand to Viran to qualify. Contact the buyer's ICT, security or facilities lead while the systems design is open;
+      contact the contractor only if the documents show the systems are in its scope.
 customer_questions:
 - Which regions (municipalities or NUTS areas) do you deliver and service in?
 - 'Which systems do you design and install: AV, data networks, access control, CCTV/intrusion, building automation?'
 - Which building types do you work in (schools, offices, healthcare, culture, sports)?
-- Which main contractors do you already subcontract to, and do you price design-and-build (KVR) bids for them?
 - Which AV, IT or security frameworks or DPSs are you on, directly or through a holder, and when do they end?
 - Do you hold or want maintenance contracts for installed systems, and which ones end soon?
 - Which manufacturer certifications or security clearances do you hold?
 - What is the smallest deal worth quoting or bidding for?
-- How many weeks do you need to prepare a subcontract quote during a construction call?
+- Do you win these systems from the building's owner or tenant directly, from main contractors, or both? Which share is which?

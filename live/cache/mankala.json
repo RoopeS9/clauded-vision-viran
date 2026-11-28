@@ -1,0 +1,298 @@
+{
+ "meta": {
+  "id": "mankala",
+  "title": "Mankala school, Järvenpää (as of 28 Nov 2026)",
+  "project": "Mankalan koulun peruskorjaus",
+  "buyer": "Järvenpään kaupunki",
+  "made_as_of": "2026-11-28",
+  "built_at": "2026-11-28",
+  "evidence_files": [
+   "cases/evidence/ev_jar_award_news.json",
+   "cases/evidence/ev_jar_project_page.json"
+  ],
+  "route_file": "cases/evidence/route_jarvenpaa.json"
+ },
+ "events": [
+  {
+   "step": "find",
+   "status": "running",
+   "title": "Finding public sources",
+   "detail": "Searching for public pages about Mankalan koulun peruskorjaus",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "find",
+   "status": "done",
+   "title": "Found 2 candidate sources",
+   "detail": "Replay: these are the sources saved with the case (cached from the original search). Kaupunginhallitus päätti erityisopetustilan toteuttamisesta Mankalan koulun peruskorjauksessa; Mankalan kouluhanke",
+   "data": {
+    "buyer": "Järvenpään kaupunki"
+   },
+   "sources": [
+    {
+     "url": "https://www.jarvenpaa.fi/a/kaupunginhallitus-paatti-erityisopetustilan-toteuttamisesta-mankalan-koulun-peruskorjauksessa",
+     "title": "Kaupunginhallitus päätti erityisopetustilan toteuttamisesta Mankalan koulun peruskorjauksessa",
+     "published_at": "2026-07-28"
+    },
+    {
+     "url": "https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke",
+     "title": "Mankalan kouluhanke",
+     "published_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "step": "read",
+   "status": "running",
+   "title": "Reading and saving snapshots",
+   "detail": "2 pages: fetch, save text, extract quotes and dates",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "read",
+   "status": "running",
+   "title": "Read: Kaupunginhallitus päätti erityisopetustilan toteuttamisesta Mankalan koulun peruskorjauksessa",
+   "detail": "The aim is for construction work to proceed so that school activities in the renovated premises can begin at the start of 2028.",
+   "data": {
+    "facts": 9,
+    "milestones": 2
+   },
+   "sources": [
+    {
+     "url": "https://www.jarvenpaa.fi/a/kaupunginhallitus-paatti-erityisopetustilan-toteuttamisesta-mankalan-koulun-peruskorjauksessa",
+     "title": "Kaupunginhallitus päätti erityisopetustilan toteuttamisesta Mankalan koulun peruskorjauksessa",
+     "published_at": "2026-07-28",
+     "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "read",
+   "status": "running",
+   "title": "Read: Mankalan kouluhanke",
+   "detail": "The entire renovation contract is scheduled for the period 6/2026–12/2027, and the building will be taken into use in 1/2028.",
+   "data": {
+    "facts": 6,
+    "milestones": 5
+   },
+   "sources": [
+    {
+     "url": "https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke",
+     "title": "Mankalan kouluhanke",
+     "published_at": "2026-11-28",
+     "date_basis": "inferred"
+    }
+   ]
+  },
+  {
+   "step": "read",
+   "status": "done",
+   "title": "Read 2 sources",
+   "detail": "",
+   "data": {
+    "sources": 2
+   },
+   "sources": [
+    {
+     "url": "https://www.jarvenpaa.fi/a/kaupunginhallitus-paatti-erityisopetustilan-toteuttamisesta-mankalan-koulun-peruskorjauksessa",
+     "title": "Kaupunginhallitus päätti erityisopetustilan toteuttamisesta Mankalan koulun peruskorjauksessa",
+     "published_at": "2026-07-28",
+     "date_basis": "in_document"
+    },
+    {
+     "url": "https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke",
+     "title": "Mankalan kouluhanke",
+     "published_at": "2026-11-28",
+     "date_basis": "inferred"
+    }
+   ]
+  },
+  {
+   "step": "check",
+   "status": "running",
+   "title": "Checking every quote word for word against its saved snapshot",
+   "detail": "",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "check",
+   "status": "done",
+   "title": "24 of 24 quotes found verbatim in their snapshot",
+   "detail": "",
+   "data": {
+    "verified": 24,
+    "total": 24
+   },
+   "sources": []
+  },
+  {
+   "step": "predict",
+   "status": "running",
+   "title": "Predicting the tender window from the signal registry",
+   "detail": "",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "predict",
+   "status": "done",
+   "title": "Tender window 2027-04-30 to 2028-01-31",
+   "detail": "ST02: expected completion 2028-01-31 minus 0..9 months. Source says: \"Rakennustöiden tavoitteena on edetä siten, että koulutoiminta peruskorjatuissa tiloissa voi alkaa vuoden 2028 alussa.\"",
+   "data": {
+    "signal": "ST02",
+    "earliest": "2027-04-30",
+    "latest": "2028-01-31"
+   },
+   "sources": [
+    {
+     "url": "https://www.jarvenpaa.fi/a/kaupunginhallitus-paatti-erityisopetustilan-toteuttamisesta-mankalan-koulun-peruskorjauksessa",
+     "title": "Kaupunginhallitus päätti erityisopetustilan toteuttamisesta Mankalan koulun peruskorjauksessa",
+     "published_at": "2026-07-28",
+     "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "decide",
+   "status": "running",
+   "title": "Checking the buying route on Hilma and the supplier rules",
+   "detail": "",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "decide",
+   "status": "done",
+   "title": "Light: GREEN; route: UNCLEAR",
+   "detail": "Window opens in 5.0 months, inside this supplier's 1-6 month runway, and the stage (L4) is at least L3.",
+   "data": {
+    "light": "green",
+    "route": "UNCLEAR"
+   },
+   "sources": []
+  }
+ ],
+ "result": {
+  "project": "Mankalan koulun peruskorjaus",
+  "buyer": "Järvenpään kaupunki",
+  "made_as_of": "2026-11-28",
+  "signals": [
+   {
+    "id": "ST02",
+    "name": "Completion date announced",
+    "status": "hypothesis",
+    "knowable_at": "2026-07-28",
+    "evidence_url": "https://www.jarvenpaa.fi/a/kaupunginhallitus-paatti-erityisopetustilan-toteuttamisesta-mankalan-koulun-peruskorjauksessa",
+    "rule_trace": [
+     "ST02: expected completion 2028-01-31 minus 0..9 months",
+     "Anchor: Rakennustöiden tavoitteena on edetä siten, että koulutoiminta peruskorjatuissa tiloissa voi alkaa vuoden 2028 alussa."
+    ]
+   }
+  ],
+  "window": {
+   "earliest": "2027-04-30",
+   "latest": "2028-01-31",
+   "basis": "ST02: expected completion 2028-01-31 minus 0..9 months"
+  },
+  "light": "green",
+  "light_reason": "Window opens in 5.0 months, inside this supplier's 1-6 month runway, and the stage (L4) is at least L3.",
+  "buying_route": {
+   "route": "UNCLEAR",
+   "evidence": [
+    {
+     "group": "central route the buyer could use",
+     "date": "2026-05-13",
+     "kind": "framework",
+     "buyer": "Tuomi Logistiikka Oy",
+     "title": "Toimistokalusteet",
+     "notice": "2026-048920",
+     "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=590003&tpk=1eba3a15-69b7-47ea-b8b9-5c9e9a07818d",
+     "period": "2026-05-13..2030-05-13"
+    },
+    {
+     "group": "central route the buyer could use",
+     "date": "2025-10-22",
+     "kind": "framework",
+     "buyer": "Tuomi Logistiikka Oy",
+     "title": "Hoivakalusteet",
+     "notice": "2025-032476",
+     "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=561496&tpk=4b5d5629-d4ed-4298-8754-80980a9c2573",
+     "period": "2025-10-22..2029-10-22"
+    },
+    {
+     "group": "central route the buyer could use",
+     "date": "2024-10-29",
+     "kind": "framework",
+     "buyer": "Tuomi Logistiikka Oy",
+     "title": "Lastenkalusteet",
+     "notice": "2024-015981",
+     "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+     "period": "2024-10-29..2028-10-28"
+    },
+    {
+     "group": "central route the buyer could use",
+     "date": "2024-10-08",
+     "kind": "DPS",
+     "buyer": "Hansel Oy",
+     "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+     "notice": "2024-014972",
+     "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+     "period": "2021-01-01..2027-12-31"
+    },
+    {
+     "group": "central route the buyer could use",
+     "date": "2024-10-06",
+     "kind": "DPS",
+     "buyer": "Hansel Oy",
+     "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+     "notice": "2024-014945",
+     "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+     "period": "2021-01-01..2027-12-31"
+    }
+   ],
+   "action": "No route of the buyer's own found. Central frameworks/DPSs it could use exist: join the open DPS as insurance and ask the buyer which route it will use.",
+   "as_of": "2026-11-28"
+  },
+  "supplier_action": "Act now: contact Järvenpään kaupunki about furniture for this building. The tender is expected 2027-04-30 to 2028-01-31. No route of the buyer's own found. Central frameworks/DPSs it could use exist: join the open DPS as insurance and ask the buyer which route it will use.",
+  "quotes": [
+   {
+    "text": "Rakennustöiden tavoitteena on edetä siten, että koulutoiminta peruskorjatuissa tiloissa voi alkaa vuoden 2028 alussa.",
+    "text_en": "The aim is for construction work to proceed so that school activities in the renovated premises can begin at the start of 2028.",
+    "url": "https://www.jarvenpaa.fi/a/kaupunginhallitus-paatti-erityisopetustilan-toteuttamisesta-mankalan-koulun-peruskorjauksessa",
+    "title": "Kaupunginhallitus päätti erityisopetustilan toteuttamisesta Mankalan koulun peruskorjauksessa",
+    "published_at": "2026-07-28",
+    "label": "excerpt",
+    "verified": true
+   },
+   {
+    "text": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028.",
+    "text_en": "The entire renovation contract is scheduled for the period 6/2026–12/2027, and the building will be taken into use in 1/2028.",
+    "url": "https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke",
+    "title": "Mankalan kouluhanke",
+    "published_at": "2026-11-28",
+    "label": "excerpt",
+    "verified": true
+   },
+   {
+    "text": "Kaupunginhallitus on kuitenkin päättänyt esittää kaupunginvaltuustolle (Kaupunginhallitus, § 149, 19.05.2025), että se päättää aikaistaa Mankalan toisen vaiheen toteutuksen tehtäväksi samanaikaisesti 1. vaiheen kanssa ja hyväksyy uuden hankebudjetin 9,95 miljoonaa euroa.",
+    "text_en": null,
+    "url": "https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke",
+    "title": "Mankalan kouluhanke",
+    "published_at": "2026-11-28",
+    "label": "fact:budget_eur",
+    "verified": true
+   }
+  ],
+  "quote_check": {
+   "verified": 24,
+   "total": 24
+  },
+  "caveats": [
+   "ST02 is a hypothesis in the registry (window set on worked examples, not yet calibrated)."
+  ],
+  "profile": "sup_demo_furniture_fi"
+ }
+}

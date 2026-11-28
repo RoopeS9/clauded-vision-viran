@@ -1,0 +1,50 @@
+{
+  "evidence": {
+    "id": "ev_live_ii_valtari",
+    "source_type": "municipal_news",
+    "url": "https://www.ii.fi/ajankohtaista/valtarin-ylakoulun-rakentaminen-kaynnistyy-helmikuussa-2026",
+    "title": "Valtarin yläkoulun rakentaminen käynnistyy helmikuussa 2026",
+    "publisher": "Iin kunta",
+    "language": "fi",
+    "published_at": "2026-07-16",
+    "date_basis": "archive_snapshot",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "archive_url": "http://web.archive.org/web/20260716204406/https://www.ii.fi/ajankohtaista/valtarin-ylakoulun-rakentaminen-kaynnistyy-helmikuussa-2026",
+    "snapshot": "cases/sources/2e7e3dce8a58.txt",
+    "excerpt": "Rakentaminen käynnistyy helmikuussa 2026, ja koulu valmistuu syyslukukaudelle 2027.",
+    "excerpt_en": "Construction starts in February 2026, and the school will be completed for the autumn term of 2027.",
+    "facts": [
+      {
+        "key": "supplier",
+        "value": "Skanska (contractor), client Iin kunta",
+        "quote": "Skanska ja Iin kunta ovat allekirjoittaneet urakkasopimuksen Valtarin uuden yläkoulun rakentamisesta."
+      },
+      {
+        "key": "scope_item",
+        "value": "Two-storey school for 450 pupils, also used by residents",
+        "quote": "Kaksikerroksinen koulurakennus tarjoaa muuntojoustavat tilat 450 oppilaalle ja palvelee samalla kuntalaisten muita tarpeita."
+      },
+      {
+        "key": "expected_completion",
+        "value": "2027 autumn term",
+        "quote": "koulu valmistuu syyslukukaudelle 2027"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "construction_award",
+      "date": "2026-01-31",
+      "date_is_forecast": false,
+      "quote": "Skanska ja Iin kunta ovat allekirjoittaneet urakkasopimuksen Valtarin uuden yläkoulun rakentamisesta."
+    },
+    {
+      "stage": "expected_completion",
+      "date": "2027-08-31",
+      "date_is_forecast": true,
+      "quote": "koulu valmistuu syyslukukaudelle 2027"
+    }
+  ],
+  "about_project": true
+}

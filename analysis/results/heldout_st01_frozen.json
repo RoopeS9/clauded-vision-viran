@@ -1,0 +1,49 @@
+{
+ "dataset_end": "2026-11-26",
+ "train": {
+  "first": "earliest",
+  "last": "2021-12-31",
+  "n": 41,
+  "followed": 26
+ },
+ "p10": 255.5,
+ "p25": 348.0,
+ "median": 648.0,
+ "p75": 851.25,
+ "p90": 943.0,
+ "cap_days": 1100,
+ "w8090": {
+  "lo": 255.5,
+  "hi": 943.0,
+  "train_in_window": 20,
+  "likelihood": 0.4878048780487805
+ },
+ "wIQR": {
+  "lo": 348.0,
+  "hi": 851.25,
+  "train_in_window": 12,
+  "likelihood": 0.2926829268292683
+ },
+ "followed_rate": 0.6341463414634146,
+ "by_type": {
+  "new build": {
+   "n": 8,
+   "in_p10_p90": 7,
+   "followed": 7
+  },
+  "extension": {
+   "n": 14,
+   "in_p10_p90": 4,
+   "followed": 8
+  },
+  "renovation": {
+   "n": 19,
+   "in_p10_p90": 9,
+   "followed": 11
+  }
+ },
+ "test_split": {
+  "first": "2022-01-01",
+  "last": "2023-11-22"
+ }
+}

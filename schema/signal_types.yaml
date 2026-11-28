@@ -136,3 +136,27 @@ ST10:
   sources: [procurement_notice]
   note: Hilma's search index carries procurement plans (isPlan) and links calls to them ("Previous Planning Identifier"). Kauramäki had a planned-procurement notice on 15 Mar 2026, two months before its call.
   lag: { rule: "call 0..12 months after the plan", source: "to be calibrated; dataset prior_info -> call median 56 days (n=146)" }
+
+ST11:
+  name: Temporary premises needed
+  stage: temporary_premises_needed
+  status: hypothesis
+  fires_when: >
+    A council report, project plan, school or daycare news item or construction notice states that a building will be
+    emptied for renovation or replacement and its users must move to temporary premises (väistötilat) before work starts,
+    ideally with a move-out date, a pupil/child/staff count or a stated rental period.
+  sources: [council_minutes, municipal_news, project_plan, procurement_notice, needs_assessment]
+  cues:
+    fi: [väistötila, väistötilat, väistötilaratkaisu, "siirtyvät väistötiloihin", moduulitilat, paviljonki, "tilapäiset tilat"]
+    sv: [evakueringslokaler, "tillfälliga lokaler", paviljong, moduler]
+    de: [Ausweichquartier, Interimsgebäude, Containerlösung, Übergangslösung, Modulbau, Schulcontainer]
+    en: ["temporary premises", "swing space", decant, "modular classrooms", "temporary accommodation"]
+    no: [midlertidige lokaler, paviljong, brakke]
+  follow_on:            # CPV division -> what
+    "44": modular and prefabricated buildings (rental or purchase; 44211)
+    "45": site preparation, foundations, connections for the units
+    "70": rental of the premises when the units are leased as a service
+  note: >
+    Distinct from ST07 (a later phase mentioned in tender documents). ST11 dates the need for temporary premises itself,
+    which must be in place before the vacated building's construction can start, so it usually precedes the ST01 construction call.
+  lag: { rule: "temporary-premises call 3..12 months before the planned move-out date", source: "hypothesis set on reasoning only; backtest on Hilma/Viran väistötila calls matched to the same buyer's later construction call" }

@@ -1,0 +1,85 @@
+{
+  "schema": "live_prediction.v1",
+  "made_as_of": "2026-11-28",
+  "split": "live",
+  "status": "open (not scored)",
+  "project": {
+    "name": "OYS L-rakennus: child psychiatry and hospital school (Oulu University Hospital campus)",
+    "asset_type": "hospital_school_and_child_psychiatry",
+    "work_type": "new_build",
+    "scope": "c. 3,000 gross m2, replaces old children's clinic, joined to protected L4 part",
+    "contractor": "NCC",
+    "value_eur": 10000000,
+    "value_basis": "NCC release 2026-06-16: target cost 'noin 10 miljoonaa euroa'",
+    "construction_start": "summer 2026",
+    "completion_stated": "in use autumn 2027"
+  },
+  "buyer": {
+    "name": "Pohjois-Pohjanmaan hyvinvointialue (Pohde)",
+    "business_id": "3221326-2",
+    "country": "FI"
+  },
+  "evidence_ids": [
+    "ev_live_pohde_l_talo"
+  ],
+  "signals": [
+    {
+      "id": "sig_pohde_completion",
+      "type": "ST02",
+      "knowable_at": "2026-06-16",
+      "evidence": [
+        "ev_live_pohde_l_talo"
+      ],
+      "rule_trace": [
+        "NCC press release dated 16.6.2026 names buyer Pohde and the L building",
+        "States 'Uudisrakennus on tarkoitus ottaa käyttöön syksyllä 2027'",
+        "Autumn mapped to 2027-11-30 (same convention as the Ikaalinen case)"
+      ]
+    }
+  ],
+  "prediction": {
+    "cpv_division": "39",
+    "label": "Loose furniture for the new building",
+    "window": {
+      "earliest": "2027-02-28",
+      "latest": "2027-11-30"
+    },
+    "window_basis": "ST02: expected completion (autumn 2027) minus 0..9 months",
+    "anchor": {
+      "signal": "ST02",
+      "date": "2027-11-30",
+      "basis": "in use autumn 2027"
+    },
+    "stage_level": "L4"
+  },
+  "traffic_light": {
+    "supplier_profile": "sup_demo_furniture_fi",
+    "as_of": "2026-11-28",
+    "light": "yellow",
+    "timing_light": "green",
+    "arithmetic": {
+      "today": "2026-11-28",
+      "days_to_window_start": 92,
+      "months_to_window_start": 3.02,
+      "runway_months": [
+        1,
+        6
+      ],
+      "green_from": "2026-08-28",
+      "rule": "timing alone: stage L4, 3.02 months is inside 1..6 -> green since 2026-08-28"
+    },
+    "reason": "Timing is green (window opens in 3.0 months). Held at yellow for a supplier outside the buyer's framework: ST09 caps the light at yellow, and a manual check found Pohde named in Monetra Oulu's 'Irtokalusteiden hankinta' framework (see route). For a framework holder it is green now."
+  },
+  "buying_route": {
+    "file": "cases/evidence/route_live_pohde_l_talo.json",
+    "verdict": "OPEN (tool output) -> FRAMEWORK likely (manual correction)",
+    "note": "buying_route.py returned OPEN: Pohde ran 7 own open furniture calls 2023-2024 (e.g. OYS2030 F-rakennuksen irtokalusteet, 2024-05-25). It missed that Monetra Oulu Oy's framework 'Irtokalusteiden hankinta' (Hilma 2024-012969 / 2024-015758, period assumed 2024-08..2028-08) lists 'Pohjois-Pohjanmaan hyvinvointialue' among participating buyers (the tool's joint search stops at the hyphen in the first name word). So the L building may be a call-off. Unconfirmed: ask Pohde."
+  },
+  "no_tender_yet_check": "Hilma search by business id 3221326-2, CPV 39*, since 2025-06-01: 2 notices (a lab-supplies award with 39 sub-codes 2026-04-15; Pukukaapit 2025-09-30). No furniture call for the L building.",
+  "supplier_action": "Ask Pohde (OYS 2030 programme) whether L-building furniture goes through the Monetra framework or an open call, same day. Not a holder: partner with a Monetra holder now and watch the framework's re-tender (period ends about Aug 2028). Holder: act now, window opens 28 Feb 2027.",
+  "pitch_sentence": "OYS's EUR 10M child psychiatry and hospital-school building (NCC) opens autumn 2027; its furniture window opens 28 Feb 2027, and the twist is that Pohde may buy it through a framework, which is exactly the check the route step makes.",
+  "caveats": [
+    "ST02 window (0..9 months before completion) is a registry hypothesis; this is a live prediction, not a scored case. Prediction made_as_of 2026-11-28; only evidence published on or before that date is used."
+  ],
+  "slug": "pohde_l_talo"
+}

@@ -1,0 +1,32 @@
+data end 2026-11-26; whole-building notices 721; medical-equipment calls 2108 (of which published before 2025: 93)
+
+first whole-building notice per buyer; maturity enforced per horizon
+  all buildings    12 mo: n=131  followed= 4 (3%)  placebo (same buyer, call in the 12 months BEFORE)=0 (0%) lag median 9.8 mo, IQR 6.9-11.5
+  all buildings    24 mo: n= 90  followed= 3 (3%)  placebo (same buyer, call in the 24 months BEFORE)=1 (1%) lag median 11.3 mo, IQR 7.2-16.6
+  all buildings    36 mo: n= 70  followed= 3 (4%)  placebo (same buyer, call in the 36 months BEFORE)=0 (0%) lag median 11.3 mo, IQR 7.2-20.4
+  health buildings 12 mo: n= 23  followed= 3 (13%)  placebo (same buyer, call in the 12 months BEFORE)=0 (0%) lag median 11.3 mo, IQR 7.2-11.6
+  health buildings 24 mo: n= 12  followed= 3 (25%)  placebo (same buyer, call in the 24 months BEFORE)=0 (0%) lag median 11.3 mo, IQR 7.2-16.6
+  health buildings 36 mo: n= 10  followed= 2 (20%)  placebo (same buyer, call in the 36 months BEFORE)=0 (0%) lag median 7.2 mo, IQR 5.1-9.2
+
+all first notices, no maturity filter (right-censored: lags are biased short, rates are floors)
+  all buildings   : n=359 followed within 36 mo=31 (9%) placebo=13 (4%); lag median 6.6 mo, IQR 2.3-12.0, range 0.3-29.4
+  health buildings: n=69 followed within 36 mo=16 (23%) placebo=6 (9%); lag median 8.0 mo, IQR 2.9-12.5, range 1.6-21.8
+
+countries of health first notices: {'IT': 13, 'FR': 12, 'ES': 11, 'PT': 4, 'NO': 4, 'FI': 4}
+followed health cases (country, published, buyer, lag months):
+  PT 2017-07-23 Santa Casa da Misericórdia de Lisboa           11.3
+  FI 2023-08-27 Kanta-Hämeen hyvinvointialue                    3.1
+  ES 2024-11-06 Secretaria General del Servicio de Salud de C  21.8
+  NO 2025-03-05 Helse Sør-Øst RHF                              15.9
+  FR 2025-05-16 HUS-Etablissement support du GHT 10            14.1
+  IT 2025-05-21 ASL BA                                         12.0
+  ES 2025-07-01 Rectorado de la Universidad de Castilla-La Ma  15.6
+  ES 2025-08-18 Servicio Andaluz de Salud                      11.9
+  SE 2025-12-11 Västra Götalandsregionen                        2.2
+  FI 2025-12-13 Pohjois-Pohjanmaan hyvinvointialue              2.5
+  SE 2026-01-14 Region Västmanland                              9.0
+  NO 2026-02-06 SYKEHUSINNKJØP HF                               6.6
+  ES 2026-03-12 Consellería de Sanidade- SERGAS                 7.0
+  FR 2026-03-23 CHU de Clermont-Ferrand                         2.3
+  IE 2026-07-20 Beaumont Hospital_403                           3.0
+  SE 2026-08-18 Region Kalmar Län                               1.6

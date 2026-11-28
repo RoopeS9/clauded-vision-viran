@@ -1,0 +1,173 @@
+{
+ "definition": "CPV 39 tenders (no CPV 45 in same tender), same-buyer (matcher_v3) whole-building construction tender 20-1100 days earlier with title-stem match (matcher_v2)",
+ "eligible_rule(ST01 as scored)": {
+  "cpv39_calls": 633,
+  "flagged": 53,
+  "share": 0.0837,
+  "median_lead_days_earliest_flag": 495,
+  "median_lead_months_earliest_flag": 16.3,
+  "median_lead_months_nearest_flag": 15.7,
+  "iqr_months_earliest": [
+   9.1,
+   27.8
+  ]
+ },
+ "any_whole_building": {
+  "cpv39_calls": 633,
+  "flagged": 78,
+  "share": 0.1232,
+  "median_lead_days_earliest_flag": 622.5,
+  "median_lead_months_earliest_flag": 20.5,
+  "median_lead_months_nearest_flag": 19.0,
+  "iqr_months_earliest": [
+   10.1,
+   28.0
+  ]
+ },
+ "calls_2024_eligible": {
+  "cpv39_calls": 24,
+  "flagged": 2,
+  "share": 0.0833,
+  "median_lead_days_earliest_flag": 967.0,
+  "median_lead_months_earliest_flag": 31.8,
+  "median_lead_months_nearest_flag": 31.8,
+  "iqr_months_earliest": null
+ },
+ "calls_2025_eligible": {
+  "cpv39_calls": 52,
+  "flagged": 11,
+  "share": 0.2115,
+  "median_lead_days_earliest_flag": 862,
+  "median_lead_months_earliest_flag": 28.3,
+  "median_lead_months_nearest_flag": 28.1,
+  "iqr_months_earliest": [
+   12.5,
+   35.0
+  ]
+ },
+ "calls_2026_eligible": {
+  "cpv39_calls": 426,
+  "flagged": 20,
+  "share": 0.0469,
+  "median_lead_days_earliest_flag": 305.5,
+  "median_lead_months_earliest_flag": 10.0,
+  "median_lead_months_nearest_flag": 8.1,
+  "iqr_months_earliest": [
+   4.9,
+   21.0
+  ]
+ },
+ "calls_<=2024_eligible": {
+  "cpv39_calls": 155,
+  "flagged": 22,
+  "share": 0.1419,
+  "median_lead_days_earliest_flag": 624.0,
+  "median_lead_months_earliest_flag": 20.5,
+  "median_lead_months_nearest_flag": 19.7,
+  "iqr_months_earliest": [
+   10.8,
+   28.2
+  ]
+ },
+ "by_country_top": {
+  "FI": {
+   "cpv39_calls": 110,
+   "flagged": 9,
+   "share": 0.0818,
+   "median_lead_days_earliest_flag": 379,
+   "median_lead_months_earliest_flag": 12.5,
+   "median_lead_months_nearest_flag": 12.5,
+   "iqr_months_earliest": [
+    9.0,
+    15.7
+   ]
+  },
+  "NO": {
+   "cpv39_calls": 77,
+   "flagged": 13,
+   "share": 0.1688,
+   "median_lead_days_earliest_flag": 834,
+   "median_lead_months_earliest_flag": 27.4,
+   "median_lead_months_nearest_flag": 27.4,
+   "iqr_months_earliest": [
+    16.2,
+    30.5
+   ]
+  },
+  "FR": {
+   "cpv39_calls": 62,
+   "flagged": 9,
+   "share": 0.1452,
+   "median_lead_days_earliest_flag": 759,
+   "median_lead_months_earliest_flag": 24.9,
+   "median_lead_months_nearest_flag": 24.9,
+   "iqr_months_earliest": [
+    9.6,
+    34.4
+   ]
+  },
+  "ES": {
+   "cpv39_calls": 37,
+   "flagged": 4,
+   "share": 0.1081,
+   "median_lead_days_earliest_flag": 531.0,
+   "median_lead_months_earliest_flag": 17.4,
+   "median_lead_months_nearest_flag": 17.4,
+   "iqr_months_earliest": [
+    3.9,
+    30.7
+   ]
+  },
+  "PL": {
+   "cpv39_calls": 37,
+   "flagged": 0,
+   "share": 0.0,
+   "median_lead_days_earliest_flag": null,
+   "median_lead_months_earliest_flag": null,
+   "median_lead_months_nearest_flag": null,
+   "iqr_months_earliest": null
+  },
+  "LV": {
+   "cpv39_calls": 33,
+   "flagged": 0,
+   "share": 0.0,
+   "median_lead_days_earliest_flag": null,
+   "median_lead_months_earliest_flag": null,
+   "median_lead_months_nearest_flag": null,
+   "iqr_months_earliest": null
+  },
+  "PT": {
+   "cpv39_calls": 33,
+   "flagged": 6,
+   "share": 0.1818,
+   "median_lead_days_earliest_flag": 649.5,
+   "median_lead_months_earliest_flag": 21.3,
+   "median_lead_months_nearest_flag": 20.6,
+   "iqr_months_earliest": [
+    19.0,
+    23.9
+   ]
+  },
+  "SE": {
+   "cpv39_calls": 30,
+   "flagged": 2,
+   "share": 0.0667,
+   "median_lead_days_earliest_flag": 277.5,
+   "median_lead_months_earliest_flag": 9.1,
+   "median_lead_months_nearest_flag": 9.1,
+   "iqr_months_earliest": null
+  }
+ },
+ "building_named_calls_eligible": {
+  "cpv39_calls": 191,
+  "flagged": 42,
+  "share": 0.2199,
+  "median_lead_days_earliest_flag": 627.0,
+  "median_lead_months_earliest_flag": 20.6,
+  "median_lead_months_nearest_flag": 19.6,
+  "iqr_months_earliest": [
+   11.6,
+   28.4
+  ]
+ }
+}

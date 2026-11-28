@@ -1,0 +1,79 @@
+{
+ "old_3word_name": {
+  "n_furniture_relevant": 86,
+  "n_followed": 45,
+  "rate": 0.523,
+  "median_months": 22.1,
+  "iqr_months": [
+   13.5,
+   28.6
+  ],
+  "median_days": 673,
+  "by_type": {
+   "new build": {
+    "n": 23,
+    "followed": 15,
+    "rate": 0.652,
+    "median_months": 27.4
+   },
+   "extension": {
+    "n": 26,
+    "followed": 17,
+    "rate": 0.654,
+    "median_months": 20.9
+   },
+   "renovation": {
+    "n": 37,
+    "followed": 13,
+    "rate": 0.351,
+    "median_months": 22.1
+   }
+  },
+  "first_followon_divisions": {
+   "39": 37,
+   "33": 4,
+   "44": 4,
+   "30": 2,
+   "37": 1,
+   "38": 1
+  }
+ },
+ "new_id_or_fullname": {
+  "n_furniture_relevant": 86,
+  "n_followed": 50,
+  "rate": 0.581,
+  "median_months": 22.0,
+  "iqr_months": [
+   12.7,
+   28.5
+  ],
+  "median_days": 669.0,
+  "by_type": {
+   "new build": {
+    "n": 23,
+    "followed": 17,
+    "rate": 0.739,
+    "median_months": 24.6
+   },
+   "extension": {
+    "n": 26,
+    "followed": 19,
+    "rate": 0.731,
+    "median_months": 20.9
+   },
+   "renovation": {
+    "n": 37,
+    "followed": 14,
+    "rate": 0.378,
+    "median_months": 23.5
+   }
+  },
+  "first_followon_divisions": {
+   "39": 42,
+   "33": 5,
+   "44": 4,
+   "32": 2,
+   "30": 2
+  }
+ }
+}

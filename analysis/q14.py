@@ -1,8 +1,33 @@
 exec(open(__import__('os').path.join(__import__('os').path.dirname(__file__), 'q11.py')).read().split("cnt=collections.Counter")[0])
 import unicodedata
 def norm(s): return re.sub(r'[^a-z ]','',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()).split()
-# buyer key by normalized name only (first 3 words) -> merges id/spelling variants
-def bkey(b): return ' '.join(norm(b.split('|',1)[1])[:3])
+# Buyer identity (v3): two buyers are the same if they share a normalised business ID
+# (country prefix, spaces, dashes stripped) or the same full normalised name. Union-find over both.
+# Replaces the v2 rule (first 3 name words), which merged three Spanish universities.
+PLACEHOLDER_ID=re.compile(r'^(ORG\d+|COM|PUBL|EP|NA|NONE|NULL|TBD|0+)$')
+def norm_id(i,cc=None):
+    if not i: return None
+    s=re.sub(r'[\s\-./]','',i.upper())
+    s=re.sub(r'^[A-Z]{2}(?=\d)','',s)       # strip a country prefix (FI0201256 -> 0201256)
+    if len(s)<5 or PLACEHOLDER_ID.match(s) or not re.search(r'\d',s): return None
+    return (cc or '')+':'+s
+def norm_name(n): return ' '.join(norm(n or ''))
+_uf={}
+def _find(x):
+    _uf.setdefault(x,x)
+    while _uf[x]!=x: _uf[x]=_uf[_uf[x]]; x=_uf[x]
+    return x
+def _union(a,b): _uf[_find(a)]=_find(b)
+for _bid,_bn,_cc in c.sql("select buyer_id,buyer_name,country from 'data/notices.parquet' where buyer_name is not null or buyer_id is not null").fetchall():
+    _n=norm_name(_bn); _i=norm_id(_bid,_cc)
+    if _n: _find('n:'+_n)
+    if _i: _find('i:'+_i)
+    if _n and _i: _union('n:'+_n,'i:'+_i)
+def bkey(b,cc=None):
+    i,n=b.split('|',1); k=norm_id(i,cc) if i else None
+    nn=norm_name(n)
+    if nn: return _find('n:'+nn)
+    return _find('i:'+k) if k else ''
 df=collections.Counter()
 alltitles=[ttl for *_,ttl,txt,cp in rows]
 for t in alltitles: df.update(set(stems(t)))

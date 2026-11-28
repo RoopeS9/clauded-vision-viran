@@ -1,0 +1,19 @@
+{
+  "evidence": {
+    "id": "ev_live_kampin_thk_gym",
+    "source_type": "procurement_notice",
+    "url": "https://tarjouspalvelu.fi/helsinki?id=618470&tpk=45c9d1d9-4113-4ccf-87e5-ba78bfbb8e65",
+    "title": "Kuntosalilaitekokonaisuus Kampin terveys- ja hyvinvointikeskukseen",
+    "publisher": "Hilma (Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala)",
+    "language": "fi",
+    "published_at": "2026-07-10",
+    "date_basis": "official_register",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "excerpt": "Hilma notice 2026-053423 (EF-53423), ContractNotices, CPV 37440000, 2026-07-10; award notice 2026-057399 on 2026-09-18",
+    "excerpt_en": "Helsinki already tendered the gym equipment for the Kamppi centre (CPV 37, not furniture) in July 2026: the fit-out is being bought piece by piece.",
+    "facts": []
+  },
+  "milestones": [],
+  "about_project": true
+}

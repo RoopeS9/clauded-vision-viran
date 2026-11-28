@@ -1,0 +1,84 @@
+{
+  "schema": "live_prediction.v1",
+  "made_as_of": "2026-11-28",
+  "split": "live",
+  "status": "open (not scored)",
+  "project": {
+    "name": "Valtarin yläkoulu (new lower-secondary school), Ii",
+    "asset_type": "school",
+    "work_type": "new_build",
+    "scope": "Two-storey school for 450 pupils, also used by residents; replaces the current school",
+    "contractor": "Skanska",
+    "value_basis": "no value in the release; prior-information notice 2025-01-29 (Hilma 19743_20250129) carries an estimate of EUR 8,000,000 (register value, not quoted)",
+    "construction_start": "2026-02",
+    "completion_stated": "ready for the autumn term of 2027"
+  },
+  "buyer": {
+    "name": "Iin kunta",
+    "business_id": "2054621-1",
+    "country": "FI"
+  },
+  "evidence_ids": [
+    "ev_live_ii_valtari"
+  ],
+  "signals": [
+    {
+      "id": "sig_ii_completion",
+      "type": "ST02",
+      "knowable_at": "2026-07-16",
+      "evidence": [
+        "ev_live_ii_valtari"
+      ],
+      "rule_trace": [
+        "Municipal release (no date in the page; Wayback snapshot of 2026-07-16 is the proof date) names Skanska and the school",
+        "States 'koulu valmistuu syyslukukaudelle 2027'",
+        "Autumn term mapped to 2027-08-31"
+      ]
+    }
+  ],
+  "prediction": {
+    "cpv_division": "39",
+    "label": "Loose furniture for the new building",
+    "window": {
+      "earliest": "2026-11-30",
+      "latest": "2027-08-31"
+    },
+    "window_basis": "ST02: expected completion (autumn term 2027) minus 0..9 months",
+    "anchor": {
+      "signal": "ST02",
+      "date": "2027-08-31",
+      "basis": "completion for autumn term 2027"
+    },
+    "stage_level": "L4"
+  },
+  "traffic_light": {
+    "supplier_profile": "sup_demo_furniture_fi",
+    "as_of": "2026-11-28",
+    "light": "yellow",
+    "timing_light": "window opens 2026-11-30",
+    "arithmetic": {
+      "today": "2026-11-28",
+      "days_to_window_start": 2,
+      "months_to_window_start": 0.07,
+      "days_to_window_end": 276,
+      "runway_months": [
+        1,
+        6
+      ],
+      "rule": "window opens in 2 days. Literal verify.py rule needs 1..6 months, so 0.07 gives yellow; with ST09 below it is yellow either way."
+    },
+    "reason": "Window opens in 2 days. Held at yellow for an outsider: Ii is named in Monetra Oulu's 'Irtokalusteiden hankinta' framework (Hilma 2024-012969 / 2024-015758, period assumed 2024-08..2028-08), so the school's furniture may be a call-off."
+  },
+  "buying_route": {
+    "file": "cases/evidence/route_live_ii_valtari.json",
+    "verdict": "FRAMEWORK",
+    "note": "Joint framework by Monetra Oulu Oy lists Iin kunta among participating buyers; Ii itself has one past own call (dishwashing equipment and furniture for Valtari school, 2022-03). Framework period assumed 4 years from publication."
+  },
+  "no_tender_yet_check": "Hilma search by business id 2054621-1, CPV 39*, since 2025-06-01: 2 notices (dishwasher/freezer 2025-07, a small direct award 2025-06). No furniture call for the new school. Dataset: only the 2025-01-29 prior-information notice (CPV 45000000, EUR 8M).",
+  "supplier_action": "Ask Ii's technical director (yhdyskuntajohtaja) whether Valtari furniture is a Monetra call-off. Outsider: partner with a Monetra furniture holder now; the school opens Aug 2027, so any call-off is imminent. Watch Hilma for a mini-competition.",
+  "pitch_sentence": "Ii's new 450-pupil school (Skanska) is ready for the autumn 2027 term and its furniture window opens this Monday, but the municipality sits in a Monetra framework: the live demo shows 'who can bid' rather than 'when'.",
+  "caveats": [
+    "ST02 window (0..9 months before completion) is a registry hypothesis; this is a live prediction, not a scored case. Prediction made_as_of 2026-11-28; only evidence published on or before that date is used."
+  ],
+  "slug": "ii_valtari"
+}

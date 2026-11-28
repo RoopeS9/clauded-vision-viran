@@ -1,0 +1,319 @@
+{
+ "meta": {
+  "id": "ikaalinen",
+  "title": "Valkean ruusun school, Ikaalinen (as of 1 Sep 2025)",
+  "project": "Valkean ruusun koulun laajennus",
+  "buyer": "Ikaalisten kaupunki",
+  "made_as_of": "2025-09-01",
+  "built_at": "2026-11-28",
+  "evidence_files": [
+   "cases/evidence/ev_ika_city_page.json",
+   "cases/evidence/ev_ika_peab.json",
+   "cases/evidence/ev_ika_yle.json"
+  ],
+  "route_file": "cases/evidence/route_ikaalinen_2025-08-31.json"
+ },
+ "events": [
+  {
+   "step": "find",
+   "status": "running",
+   "title": "Finding public sources",
+   "detail": "Searching for public pages about Valkean ruusun koulun laajennus",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "find",
+   "status": "done",
+   "title": "Found 2 candidate sources",
+   "detail": "Replay: these are the sources saved with the case (cached from the original search). Peab rakentaa Valkean Ruusun koulun laajennusosan Ikaalisten kaupungille; Ikaalisiin rakennetaan uusi yläkoulu – miljoonaurakka alkaa elokuussa",
+   "data": {
+    "buyer": "Ikaalisten kaupunki"
+   },
+   "sources": [
+    {
+     "url": "https://peab.fi/peab/ajankohtaista/peab-rakentaa-valkean-ruusun-koulun-laajennusosan-ikaalisten-kaupungille/",
+     "title": "Peab rakentaa Valkean Ruusun koulun laajennusosan Ikaalisten kaupungille",
+     "published_at": "2025-06-16"
+    },
+    {
+     "url": "https://yle.fi/a/74-20174077",
+     "title": "Ikaalisiin rakennetaan uusi yläkoulu – miljoonaurakka alkaa elokuussa",
+     "published_at": "2025-07-24"
+    }
+   ]
+  },
+  {
+   "step": "read",
+   "status": "running",
+   "title": "Reading and saving snapshots",
+   "detail": "2 pages: fetch, save text, extract quotes and dates",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "read",
+   "status": "running",
+   "title": "Read: Peab rakentaa Valkean Ruusun koulun laajennusosan Ikaalisten kaupungille",
+   "detail": "The project starts in autumn 2025 and will be completed in autumn 2026.",
+   "data": {
+    "facts": 7,
+    "milestones": 3
+   },
+   "sources": [
+    {
+     "url": "https://peab.fi/peab/ajankohtaista/peab-rakentaa-valkean-ruusun-koulun-laajennusosan-ikaalisten-kaupungille/",
+     "title": "Peab rakentaa Valkean Ruusun koulun laajennusosan Ikaalisten kaupungille",
+     "published_at": "2025-06-16",
+     "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "read",
+   "status": "running",
+   "title": "Read: Ikaalisiin rakennetaan uusi yläkoulu – miljoonaurakka alkaa elokuussa",
+   "detail": "The two-storey school will be completed next to Valkea ruusu school a year from now, in the autumn.",
+   "data": {
+    "facts": 8,
+    "milestones": 3
+   },
+   "sources": [
+    {
+     "url": "https://yle.fi/a/74-20174077",
+     "title": "Ikaalisiin rakennetaan uusi yläkoulu – miljoonaurakka alkaa elokuussa",
+     "published_at": "2025-07-24",
+     "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "read",
+   "status": "done",
+   "title": "Read 2 sources",
+   "detail": "",
+   "data": {
+    "sources": 2
+   },
+   "sources": [
+    {
+     "url": "https://peab.fi/peab/ajankohtaista/peab-rakentaa-valkean-ruusun-koulun-laajennusosan-ikaalisten-kaupungille/",
+     "title": "Peab rakentaa Valkean Ruusun koulun laajennusosan Ikaalisten kaupungille",
+     "published_at": "2025-06-16",
+     "date_basis": "in_document"
+    },
+    {
+     "url": "https://yle.fi/a/74-20174077",
+     "title": "Ikaalisiin rakennetaan uusi yläkoulu – miljoonaurakka alkaa elokuussa",
+     "published_at": "2025-07-24",
+     "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "check",
+   "status": "running",
+   "title": "Checking every quote word for word against its saved snapshot",
+   "detail": "",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "check",
+   "status": "done",
+   "title": "23 of 23 quotes found verbatim in their snapshot",
+   "detail": "",
+   "data": {
+    "verified": 23,
+    "total": 23
+   },
+   "sources": []
+  },
+  {
+   "step": "predict",
+   "status": "running",
+   "title": "Predicting the tender window from the signal registry",
+   "detail": "",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "predict",
+   "status": "done",
+   "title": "Tender window 2026-02-28 to 2026-11-30",
+   "detail": "ST02: expected completion 2026-11-30 minus 0..9 months. Source says: \"Kaksikerroksinen koulu valmistuu Valkean ruusun koulun viereen vuoden kuluttua syksyllä.\"",
+   "data": {
+    "signal": "ST02",
+    "earliest": "2026-02-28",
+    "latest": "2026-11-30"
+   },
+   "sources": [
+    {
+     "url": "https://yle.fi/a/74-20174077",
+     "title": "Ikaalisiin rakennetaan uusi yläkoulu – miljoonaurakka alkaa elokuussa",
+     "published_at": "2025-07-24",
+     "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "decide",
+   "status": "running",
+   "title": "Checking the buying route on Hilma and the supplier rules",
+   "detail": "",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "decide",
+   "status": "done",
+   "title": "Light: GREEN; route: UNCLEAR",
+   "detail": "Window opens in 5.9 months, inside this supplier's 1-6 month runway, and the stage (L4) is at least L3.",
+   "data": {
+    "light": "green",
+    "route": "UNCLEAR"
+   },
+   "sources": []
+  }
+ ],
+ "result": {
+  "project": "Valkean ruusun koulun laajennus",
+  "buyer": "Ikaalisten kaupunki",
+  "made_as_of": "2025-09-01",
+  "signals": [
+   {
+    "id": "ST02",
+    "name": "Completion date announced",
+    "status": "hypothesis",
+    "knowable_at": "2025-07-24",
+    "evidence_url": "https://yle.fi/a/74-20174077",
+    "rule_trace": [
+     "ST02: expected completion 2026-11-30 minus 0..9 months",
+     "Anchor: Kaksikerroksinen koulu valmistuu Valkean ruusun koulun viereen vuoden kuluttua syksyllä."
+    ]
+   }
+  ],
+  "window": {
+   "earliest": "2026-02-28",
+   "latest": "2026-11-30",
+   "basis": "ST02: expected completion 2026-11-30 minus 0..9 months"
+  },
+  "light": "green",
+  "light_reason": "Window opens in 5.9 months, inside this supplier's 1-6 month runway, and the stage (L4) is at least L3.",
+  "buying_route": {
+   "route": "UNCLEAR",
+   "evidence": [
+    {
+     "group": "central route the buyer could use",
+     "date": "2024-10-29",
+     "kind": "framework",
+     "buyer": "Tuomi Logistiikka Oy",
+     "title": "Lastenkalusteet",
+     "notice": "2024-015981",
+     "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+     "period": "2024-10-29..2028-10-28"
+    },
+    {
+     "group": "central route the buyer could use",
+     "date": "2024-10-08",
+     "kind": "DPS",
+     "buyer": "Hansel Oy",
+     "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+     "notice": "2024-014972",
+     "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+     "period": "2021-01-01..2027-12-31"
+    },
+    {
+     "group": "central route the buyer could use",
+     "date": "2024-10-06",
+     "kind": "DPS",
+     "buyer": "Hansel Oy",
+     "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+     "notice": "2024-014945",
+     "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+     "period": "2021-01-01..2027-12-31"
+    },
+    {
+     "group": "central route the buyer could use",
+     "date": "2024-10-04",
+     "kind": "DPS",
+     "buyer": "Hansel Oy",
+     "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+     "notice": "2024-014909",
+     "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+     "period": "2021-01-01..2025-12-31"
+    },
+    {
+     "group": "central route the buyer could use",
+     "date": "2024-10-02",
+     "kind": "DPS",
+     "buyer": "Hansel Oy",
+     "title": "Toimitilakalusteet 2021–2025 (DPS)",
+     "notice": "2024-014789",
+     "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+     "period": "2021-01-01..2025-12-31"
+    }
+   ],
+   "action": "No route of the buyer's own found. Central frameworks/DPSs it could use exist: join the open DPS as insurance and ask the buyer which route it will use.",
+   "as_of": "2025-08-31"
+  },
+  "supplier_action": "Act now: contact Ikaalisten kaupunki about furniture for this building. The tender is expected 2026-02-28 to 2026-11-30. No route of the buyer's own found. Central frameworks/DPSs it could use exist: join the open DPS as insurance and ask the buyer which route it will use.",
+  "quotes": [
+   {
+    "text": "Projekti käynnistyy syksyllä 2025 ja valmistuu syksyllä 2026.",
+    "text_en": "The project starts in autumn 2025 and will be completed in autumn 2026.",
+    "url": "https://peab.fi/peab/ajankohtaista/peab-rakentaa-valkean-ruusun-koulun-laajennusosan-ikaalisten-kaupungille/",
+    "title": "Peab rakentaa Valkean Ruusun koulun laajennusosan Ikaalisten kaupungille",
+    "published_at": "2025-06-16",
+    "label": "excerpt",
+    "verified": true
+   },
+   {
+    "text": "Urakkasumma on 4,8 miljoonaa euroa.",
+    "text_en": null,
+    "url": "https://peab.fi/peab/ajankohtaista/peab-rakentaa-valkean-ruusun-koulun-laajennusosan-ikaalisten-kaupungille/",
+    "title": "Peab rakentaa Valkean Ruusun koulun laajennusosan Ikaalisten kaupungille",
+    "published_at": "2025-06-16",
+    "label": "fact:budget_eur",
+    "verified": true
+   },
+   {
+    "text": "Kaksikerroksinen koulu valmistuu Valkean ruusun koulun viereen vuoden kuluttua syksyllä.",
+    "text_en": "The two-storey school will be completed next to Valkea ruusu school a year from now, in the autumn.",
+    "url": "https://yle.fi/a/74-20174077",
+    "title": "Ikaalisiin rakennetaan uusi yläkoulu – miljoonaurakka alkaa elokuussa",
+    "published_at": "2025-07-24",
+    "label": "excerpt",
+    "verified": true
+   },
+   {
+    "text": "Urakkasumma on lähes viisi miljoonaa euroa.",
+    "text_en": null,
+    "url": "https://yle.fi/a/74-20174077",
+    "title": "Ikaalisiin rakennetaan uusi yläkoulu – miljoonaurakka alkaa elokuussa",
+    "published_at": "2025-07-24",
+    "label": "fact:budget_eur",
+    "verified": true
+   }
+  ],
+  "quote_check": {
+   "verified": 23,
+   "total": 23
+  },
+  "caveats": [
+   "ST02 is a hypothesis in the registry (window set on worked examples, not yet calibrated)."
+  ],
+  "profile": "sup_demo_furniture_fi",
+  "hindsight": {
+   "what": "What actually happened (from the case file, known only after the prediction date)",
+   "status": "hit",
+   "first_published_at": "2026-03-13",
+   "lead_days": 270,
+   "matched_notice_refs": [
+    "hilma:FI:43609_20260313"
+   ],
+   "checked_at": "2026-11-28",
+   "verified_by_human": false
+  }
+ }
+}
