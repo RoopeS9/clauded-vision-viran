@@ -1,0 +1,542 @@
+{
+ "precision_sample": {
+  "n": 30,
+  "correct": 27,
+  "building_level_correct": 21,
+  "contract_level_correct": 6,
+  "population": 43,
+  "note": "Random sample (seed 42) of 30 of the best-statement-per-tender extractions on whole-building construction tenders; hand-checked against the surrounding document text. Correct = the sentence states a planned completion/handover date of the contracted works or building. Wrong: a fiesta supply contract, a truck-traffic period, building-part start dates.",
+  "items": [
+   {
+    "tender_id": "01a18e40-e4c9-7ca2-8d63-23e0ea80ab0f",
+    "title": "Contrato mixto, suministro y servicios, por lotes, consistente en el Apoyo Técnico a la or",
+    "country": "ES",
+    "date": "2026-07-31",
+    "file": "PPT Fiestas julio.pdf",
+    "page": 20,
+    "correct": false,
+    "level": "-",
+    "note": "Spanish summer fiesta supply contract, not construction"
+   },
+   {
+    "tender_id": "01a18def-1fdf-7be3-a5c9-4892fa218a5d",
+    "title": "Zlepšovanie energetickej hospodárnosti a obnova verejných budov – STVR Bratislava, ŠB Mlyn",
+    "country": "SK",
+    "date": "2028-01-31",
+    "file": "E.1_OBCHODN&Eacute; PODMIENKY VEREJN&Eacute;HO OBSTAR&Aacute;VATEĽA_pre časť 1.docx",
+    "page": null,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18deb-dc7b-70bc-8d22-1fb6f3831a7e",
+    "title": "S-gården, sanering/renovering vån 1 Södra delen",
+    "country": "SE",
+    "date": "2027-06-14",
+    "file": "AF AMA Ombyggnad S-gården Södra.pdf",
+    "page": 17,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e2f-30a2-764b-9535-f2fa305bf85e",
+    "title": "Valkean ruusun koulun laajennus kvr-urakkana",
+    "country": "FI",
+    "date": "2026-09-30",
+    "file": "130134peab_sopimus1979565029.pdf",
+    "page": 6,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e1e-3688-7aaa-9fb9-ae0aedb6d4fe",
+    "title": "Generalsanierung Mittelschule Marktheidenfeld - Einrichtung Fachräume Werken / Handarbeit ",
+    "country": "DE",
+    "date": "2027-08-06",
+    "file": "3971646.pdf",
+    "page": 9,
+    "correct": true,
+    "level": "contract",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e1d-c548-7c8f-890a-cf389064b229",
+    "title": "Gebäudeautomation - Beachvolleyballhalle Münster - Bauwerke Münster GmbH",
+    "country": "DE",
+    "date": "2028-01-17",
+    "file": "2026-0652-BW_VVB 214 - Besondere Vertragsbedingungen 07-2019.docx",
+    "page": null,
+    "correct": true,
+    "level": "contract",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18df8-6c63-745b-bc7e-5a222dccdcb0",
+    "title": "Keila Kooli Pargimaja liginullenergia korpuse ehitustööd",
+    "country": "EE",
+    "date": "2028-07-02",
+    "file": "RH315399_Hankelepingu_projekt.docx",
+    "page": null,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18dee-7113-7f99-b6d9-74a367ce4f30",
+    "title": "Immersive Theater Installation and Exhibition Alterations",
+    "country": "GB",
+    "date": "2027-03-31",
+    "file": "Lot 1 - SSC ITT and ERs - Base Build Contractor - Exhibition alterations and immersive space installation.zip/ITT Instructions - D+B - BB - Exhibition alterations and immersive space installation (PCS).pdf",
+    "page": 7,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e40-5a15-7257-9100-fac228841c9c",
+    "title": "Invitasjon til markedsdialog i forbindelse med Nytt Mjøssykehus, på vegne av Helse Sør-Øst",
+    "country": "NO",
+    "date": "2032-12-31",
+    "file": "2026-04-22 Invitasjon markedsdialog, med lenker.pdf",
+    "page": 1,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18dee-13d9-7e61-a164-156da9b57d9b",
+    "title": "Travaux d'installation de piscine - bassin en inox à exécuter dans l’intérêt de la constru",
+    "country": "LU",
+    "date": "2026-06-30",
+    "file": "19.036_SOU_G.03.2.A - Grues et base de vie.pdf",
+    "page": 1,
+    "correct": false,
+    "level": "-",
+    "note": "truck movements 06/2026-05/2030, not a completion"
+   },
+   {
+    "tender_id": "01a18e33-fbbf-7c26-8756-ebeb7dc01389",
+    "title": "Joutsan päiväkoti, uudisrakennushanke - tekninen KVR-urakka",
+    "country": "FI",
+    "date": "2027-07-30",
+    "file": "0055-08 Joutsan päiväkoti, urakkaohjelma.pdf",
+    "page": 15,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18deb-eb20-767f-b19c-95c9d2052485",
+    "title": "Samverkansentreprenad för tillbyggnad och ombyggnad av I-huset Huddinge Sjukhus",
+    "country": "SE",
+    "date": "2030-12-31",
+    "file": "Kontrakt samverkansentreprenad LOC2026-3669.pdf",
+    "page": 17,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18deb-dc76-7eb9-83d5-603e2af49c2f",
+    "title": "Applicering av Liner - Bara Badsjö",
+    "country": "SE",
+    "date": "2027-05-14",
+    "file": "6.1 Administrativa föreskrifter.docx",
+    "page": null,
+    "correct": true,
+    "level": "contract",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e34-49da-7f7a-a330-cdcf2c8886e1",
+    "title": "Liedon keskuskoulun uusi pajarakennus ja vanhan purku, kokonaisurakka",
+    "country": "FI",
+    "date": "2027-11-30",
+    "file": "Liedon_keskuskoulun_uusi_pajarakennus_urakkaohjelma.pdf",
+    "page": 19,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e40-6171-78d9-b5a7-73c8e49ef6bc",
+    "title": "Brundalen skole - Nytt autismetilbud - Invitasjon til konkurranse med samspill",
+    "country": "NO",
+    "date": "2027-05-01",
+    "file": "Del II-Kontraktsgrunnlag _Brundalen skole autismetilbud.docx.pdf",
+    "page": 18,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a1aa81-fc5b-7713-b58e-f3ff65749af4",
+    "title": "Sallilan uusi koulu- ja päiväkotirakennus",
+    "country": "FI",
+    "date": "2027-11-26",
+    "file": "TarjouspyyntoRaportti633861.pdf",
+    "page": 2,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e21-74f2-7416-9330-e167968813d0",
+    "title": "Modernizacja oświetlenia oraz sanitariatów w Powiatowym Międzyszkolnym Ośrodku Sportowym w",
+    "country": "PL",
+    "date": "2026-12-30",
+    "file": "Załączniki 1-7 do SWZ.zip/Załączniki 1-7 do SWZ/załącznik_nr_2_Wzór_umowy.docx",
+    "page": null,
+    "correct": true,
+    "level": "contract",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e30-50a0-7cab-91af-01f2129feb75",
+    "title": "Suomi – Rakennustyöt – Hyvinkään ikääntyneiden asumispalveluyksikkö - rakennettavan vuokra",
+    "country": "FI",
+    "date": "2028-03-31",
+    "file": "Vuokrasopimus Hyvinkää.pdf",
+    "page": 11,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e34-49d8-7491-b5f8-e2dfafd76ab5",
+    "title": "Suomi – Aitojen, kaiteiden ja turvalaitteiden asennustyöt – Tikkurilan osaamiskampusalueen",
+    "country": "FI",
+    "date": "2028-10-18",
+    "file": "Liite 6_Urakkasopimusluonnos (1).pdf",
+    "page": 12,
+    "correct": true,
+    "level": "contract",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e40-9ac1-7f9d-8b2d-afa5682a1467",
+    "title": "EL-26-08 Totalentreprise for nytt tilbygg ved Vestad skole",
+    "country": "NO",
+    "date": "2026-07-01",
+    "file": "Vedlegg 3 - SHA-plan.docx",
+    "page": null,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e33-fbc4-7170-83f8-5743725357bb",
+    "title": "Uusi ympärivuorokautisen palveluasumisen yksikkö vuokramallilla",
+    "country": "FI",
+    "date": "2028-10-31",
+    "file": "TarjouspyyntoRaportti613116.pdf",
+    "page": 2,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e30-50a2-71af-b6b3-44959b502bb3",
+    "title": "Suomi – Rakennustyöt – Noljakan uusi päiväkoti, KVR-urakka",
+    "country": "FI",
+    "date": "2027-11-30",
+    "file": "Rakennuttajan asiakirjat.zip/Rakennuttajan asiakirjat/Urakkaohjelma_Noljakan päiväkoti.pdf",
+    "page": 12,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e30-9e58-7962-ad6e-c1942c331275",
+    "title": "Suomi – Rakennustyöt – Turun yliopiston kasvitieteellisen puutarhan perusparannusurakat",
+    "country": "FI",
+    "date": "2027-03-30",
+    "file": "TarjouspyyntoRaportti604361.pdf",
+    "page": 2,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e1d-c043-707c-a57b-07d7cd42b6d3",
+    "title": "Sanierung Gymnasium Heepen - Geb. 10 - Fassadenarbeiten Aluminium",
+    "country": "DE",
+    "date": "2028-09-30",
+    "file": "0307 Vergabeunterlagen.pdf",
+    "page": 17,
+    "correct": false,
+    "level": "-",
+    "note": "Bauteil start dates, not completion"
+   },
+   {
+    "tender_id": "01a18e34-5331-7d12-8af3-236d60690b93",
+    "title": "Ristipellontien porttaalin rakennusurakka",
+    "country": "FI",
+    "date": "2026-11-30",
+    "file": "01_Urakkasopimusmalli_Ristipellontien porttaalin rakennusurakka.pdf",
+    "page": 4,
+    "correct": true,
+    "level": "contract",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e40-8515-71d1-a269-b63f56da76d3",
+    "title": "KK - Prekvalifisering - 63242 Ny barneskole, Omsundet",
+    "country": "NO",
+    "date": "2028-07-31",
+    "file": "I.10 Del I - Konkurransegjennomføring (8407, FAO del III).pdf",
+    "page": 20,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e40-850f-7dbe-aadd-5c003eed898d",
+    "title": "Ny sjukeheim Bråvolltunet",
+    "country": "NO",
+    "date": "2029-11-30",
+    "file": "NS8407_Del I - Bråvolltunet - Ny sjukeheim Kinsarvik.pdf",
+    "page": 4,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e30-b52c-77ec-a3e9-abcaa7f2abf4",
+    "title": "Suomi – Rakennustyöt – Jämsän sosiaali- ja terveyskeskus, KVR-urakka",
+    "country": "FI",
+    "date": "2028-10-31",
+    "file": "Kosteudenhallintaselvitys.pdf",
+    "page": 7,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e1d-2c1f-75a1-a414-bc4e0bfed60d",
+    "title": "Umbau und Erweiterung der Katharinengrundschule in Straelen - Heizung, Klima, Sanitär",
+    "country": "DE",
+    "date": "2027-12-31",
+    "file": "Anlage 3a - VOB-B-Vertrag.pdf",
+    "page": 1,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   },
+   {
+    "tender_id": "01a18e30-68a4-79ca-9c77-f90bbbbab86d",
+    "title": "Uudisrakennus Borgå Gymnasiums gymnastiksal",
+    "country": "FI",
+    "date": "2027-06-18",
+    "file": "URAKKAOHJELMA_BoGy 18.3.2026.pdf",
+    "page": 11,
+    "correct": true,
+    "level": "building",
+    "note": ""
+   }
+  ]
+ },
+ "predictions": {
+  "01a18deb-dc76-7eb9-83d5-603e2af49c2f": {
+   "statement_correct": true,
+   "level": "contract",
+   "furniture_plausible": false,
+   "note": "sewer relining"
+  },
+  "01a18deb-dc7b-70bc-8d22-1fb6f3831a7e": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "Aland government property, furniture route unknown"
+  },
+  "01a18deb-eb20-767f-b19c-95c9d2052485": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "preliminary Q4 2030"
+  },
+  "01a18dec-59f5-77ac-ac3d-b345aa707861": {
+   "statement_correct": false,
+   "level": "-",
+   "furniture_plausible": false,
+   "note": "equipment supply, not a building"
+  },
+  "01a18dee-13d9-7e61-a164-156da9b57d9b": {
+   "statement_correct": false,
+   "level": "-",
+   "furniture_plausible": false,
+   "note": "truck movements, not completion"
+  },
+  "01a18dee-7113-7f99-b6d9-74a367ce4f30": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "non-EU buyer (UK), dataset only"
+  },
+  "01a18dfb-61de-732c-b6bc-e85c1f8ee25b": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": false,
+   "note": "castle renovation, furniture implausible"
+  },
+  "01a18e1c-d712-7e4e-9c74-a08ea2ce8cab": {
+   "statement_correct": true,
+   "level": "contract",
+   "furniture_plausible": false,
+   "note": "building type and scope unclear (site code only)"
+  },
+  "01a18e1d-2c1f-75a1-a414-bc4e0bfed60d": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "date is the whole-project grant deadline; this tender is a trade (heating)"
+  },
+  "01a18e1e-3688-7aaa-9fb9-ae0aedb6d4fe": {
+   "statement_correct": true,
+   "level": "contract",
+   "furniture_plausible": false,
+   "note": "this tender IS the furniture fit-out of the school, not a prediction"
+  },
+  "01a18e2f-30a2-764b-9535-f2fa305bf85e": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "01a18e30-49d6-7eb9-aa13-d34d154dd63f": {
+   "statement_correct": true,
+   "level": "contract",
+   "furniture_plausible": false,
+   "note": "cooling installation in a library, no furniture"
+  },
+  "01a18e30-50a0-7cab-91af-01f2129feb75": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "phrase says: if the lease object is completed after Q1/2028 (schedule Q1/2028)"
+  },
+  "01a18e30-50a2-71af-b6b3-44959b502bb3": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "01a18e30-8694-7279-ad1e-856826a2398b": {
+   "statement_correct": true,
+   "level": "contract",
+   "furniture_plausible": false,
+   "note": "facade renovation"
+  },
+  "01a18e30-9e58-7962-ad6e-c1942c331275": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": false,
+   "note": "greenhouse renovation, excluded as furniture-implausible"
+  },
+  "01a18e30-b52c-77ec-a3e9-abcaa7f2abf4": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "01a18e33-ea49-75ef-9ac0-7eb58129605f": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "occupation 06/2029"
+  },
+  "01a18e33-f26d-75ef-8320-4f5fc3b36dd8": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "01a18e33-fbbf-7c26-8756-ebeb7dc01389": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "01a18e33-fbc4-7170-83f8-5743725357bb": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "01a18e34-069d-7786-baf3-f24e8ee31af3": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "lease model: premises handed over to the municipality as tenant"
+  },
+  "01a18e34-49d8-7491-b5f8-e2dfafd76ab5": {
+   "statement_correct": true,
+   "level": "contract",
+   "furniture_plausible": false,
+   "note": "fences and railings"
+  },
+  "01a18e34-49da-7f7a-a330-cdcf2c8886e1": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "workshop building at a school"
+  },
+  "01a18e40-4cd3-790a-acb0-2b1eed2b24a2": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "market survey, deadline August 2027"
+  },
+  "01a18e40-5a15-7257-9100-fac228841c9c": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "range 2032-2033, first year used"
+  },
+  "01a18e40-6171-78d9-b5a7-73c8e49ef6bc": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "01a18e40-850f-7dbe-aadd-5c003eed898d": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "01a18e40-8515-71d1-a269-b63f56da76d3": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "01a18e40-9ac1-7f9d-8b2d-afa5682a1467": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "completion 1.7.2026 already passed; statement published after window closed"
+  },
+  "01a18e40-e4c9-7ca2-8d63-23e0ea80ab0f": {
+   "statement_correct": false,
+   "level": "-",
+   "furniture_plausible": false,
+   "note": "not construction"
+  },
+  "01a1aa81-fc5b-7713-b58e-f3ff65749af4": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "handover for the buyer's furnishing stated"
+  },
+  "01a18df8-6c63-745b-bc7e-5a222dccdcb0": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  }
+ }
+}

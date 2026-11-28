@@ -33,7 +33,7 @@ BUILDING_WORDS = re.compile(
     r"nemocnic|škol|budova|"
     r"gebouw|school\b|ziekenhuis|scuola|ospedale|edificio|palestra", re.I)
 FURNITURE_RELEVANT = re.compile(
-    r"koulu|päiväkot|sairaal|terveys|kirjasto|kaupungintalo|toimisto|kampus|hoiva|palvelukot|opisto|oppimis|"
+    r"koulu|päiväkot|sairaal|terveys|kirjasto|kaupungintalo|toimisto|kampus|hoiva|palvelukot|palveluasum|asumispalvelu|opisto|oppimis|"
     r"skole|barnehage|sykehus|sjukhus|skola|förskola|vårdbo|vård|omsorg|helse|"
     r"school|daycare|kindergarten|hospital|library|town hall|clinic|college|campus|office|care home|"
     r"schule|kita\b|krankenhaus|rathaus|feuerwehr|kindergarten|"
@@ -144,7 +144,7 @@ def resolve(m: re.Match):
 
 # ---------------------------------------------------------------- cues
 STRONG = re.compile(
-    r"valmistu\w*|valmiiksi|valmis(?:ta|ksi)?\s+(?:viimeistään|mennessä)|luovut\w*|urakka-?aika\w*|käyttöönot\w*|työn?\s+(?:päättymis|loppu)\w*|"
+    r"valmistu\w*|\bvalmis\b|vastaanotettu|valmiiksi|valmis(?:ta|ksi)?\s+(?:viimeistään|mennessä)|luovut\w*|urakka-?aika\w*|käyttöönot\w*|työn?\s+(?:päättymis|loppu)\w*|"
     r"vastaanotto\w*|takuuaika\s+alkaa|"
     r"fertigstell\w*|fertiggestellt|bauende|bauzeit\w*|ausführungs(?:ende|frist|zeit\w*)|übergabe|uebergabe|inbetriebnahme|bezugsfertig\w*|"
     r"abnahme|vertragsende|baufertigstellung|"
@@ -170,11 +170,11 @@ NEGATIVE = re.compile(
     r"maksu\w*|payment\w*|zahlung\w*|betal\w*|invoice\w*|lasku\w*|factura\w*|pago|paiement|"
     r"voimassa|valid\s+(?:until|for)|gültig|bindande|julkaisu\w*|publication|osallistumis\w*|hakemu\w*|ilmoittaudu\w*|"
     r"vakuutus\w*|insurance|hinnat?\s|indeksi|index\w*|kustannus\w*|vuosikertomus|tilinpäätös|"
-    r"vuokran\s+tarkist\w*|rent\s+review|tarkistetaan|licen[sc]e|certificat\w*|todistus\w*|expir\w*|päättyy\s+(?:\w+\s+){0,3}(?:vuosi|vuotta)|dpo|gdpr|"
+    r"referens\w*|viimeisten\s+\w+\s+\(?\d*\)?\s*vuo\w*|viimeisen\s+\w+\s+\(?\d*\)?\s*vuo\w*|vuoden\s+aikana|last\s+\d+\s+years|past\s+\w+\s+years|vuokran\s+tarkist\w*|rent\s+review|tarkistetaan|licen[sc]e|certificat\w*|todistus\w*|expir\w*|päättyy\s+(?:\w+\s+){0,3}(?:vuosi|vuotta)|dpo|gdpr|"
     r"tarjouspyyntö|tilaisuus|tutustumis\w*|katselmus|besiktning\s+av\s+tomten|site\s+visit|infomøte|informasjons\w*|"
     r"opening\s+date|avaamis\w*|tilbudsåpn\w*|åpning\s+av|apertura\s+de\s+(?:ofertas|plicos)|ouverture\s+des\s+(?:plis|offres)|"
     r"tarjouskilpailu|tarjousaika|ilmoitus\w*|ilmoitettu|päivämäärä:?\s*\d", re.I)
-PHASE = re.compile(r"vaihe\w*|phase\w*|bauabschnitt\w*|etapp\w*|delmilepæl\w*|milestone\w*|välitavoit\w*|osa-?alue\w*|osa\s+\d|stage\s+\d|"
+PHASE = re.compile(r"\bvaihe\w*|\bphase\w*|bauabschnitt\w*|etapp\w*|delmilepæl\w*|milestone\w*|välitavoit\w*|osa-?alue\w*|osa\s+\d|stage\s+\d|"
                    r"delleverans\w*|delomleveranse\w*|section\s+\d|lot\s+\d|osaurakka|option\w*|optio\w*|vaihtoehto\w*|"
                    r"tilaajan\s+toimitus|ennakkotyö\w*|väliaik\w*|interim", re.I)
 PROJECT = re.compile(r"urakka\w*|hanke\w*|kohde\w*|rakennus\w*|työ(?:t|n|)\b|koko\s+\w+|bauvorhaben|baumaßnahme|bauleistung\w*|bauvertrag|"
@@ -281,12 +281,14 @@ def scan_text(text: str, filename: str):
             other = PAT.search(between)
             if other and not re.fullmatch(r"\s*(?:[–—-]|bis|to|until|till|päättyy|mennessä|til|innen|au|hasta|até|do|asti|saakka|\s)*", between[other.end():], re.I):
                 continue   # a nearer date follows the cue: this one belongs to something else
+        if re.match(r"\s*(?:[–—-]+|\b(?:bis|to|until|till|asti|saakka|til|innen)\b)\s*[^.;]{0,25}?20[2-3]\d", ctx[rel + (b - a):]) and prec in ("day", "month"):
+            continue   # start of a range 'A - B': the end B is the completion
         near = ctx[max(0, rel - 90):rel + (b - a) + 50]
         if NEGATIVE.search(near):
             continue
         cuetxt = (cue or post_cue).group(0)
         sc = 0.0
-        sc += 2.0 if prec == "day" else 1.6 if prec == "month" else 1.2 if prec in ("quarter", "season", "half") else 0.6
+        sc += 2.0 if prec == "day" else 1.6 if prec == "month" else 1.2 if prec in ("quarter", "season", "half") else 0.9
         sc += 1.5 if cue_pos <= 60 else 0.5
         if re.search(r"(?:bis|until|till|to|päättyy|mennessä|viimeistään|senest|innen|au|hasta|até|do|asti|saakka|–|-)\s*$", before.rstrip()[-14:] + " ", re.I):
             sc += 0.7
@@ -304,7 +306,8 @@ def scan_text(text: str, filename: str):
             sc -= 1.0
         out.append({
             "date": anchor.isoformat(), "precision": prec, "kind": kind, "matched": m.group(0), "cue": cuetxt,
-            "ctx": re.sub(r"\s+", " ", ctx).strip(), "pos": a, "score": round(sc, 2),
+            "ctx": re.sub(r"\s+", " ", ctx).strip(),
+            "quote": re.sub(r"\s+", " ", text[max(s, a - 230):min(e, b + 110)]).strip(), "pos": a, "score": round(sc, 2),
             "page": page_of(pages, a), "n_dates_in_sentence": n_other + 1,
         })
     return out
@@ -317,7 +320,7 @@ def load(dataset: str):
     d = os.path.join(dataset, "data", "documents.parquet")
     con.sql(f"""create view tn as select tender_id, any_value(country) country, any_value(buyer_name) buyer,
         any_value(buyer_id) buyer_id, arg_min(title, published_at) title, min(published_at) first_pub,
-        max(published_at) last_pub, list_distinct(flatten(list(cpv_codes))) cpvs, list(notice_ref) refs,
+        max(published_at) last_pub, max(value) value, any_value(currency) currency, list_distinct(flatten(list(cpv_codes))) cpvs, list(notice_ref) refs,
         arg_min(url, published_at) url
         from '{n}' group by 1""")
     tenders = con.sql("""select tn.* from tn where len(list_filter(cpvs, lambda x: x like '45%'))>0
@@ -347,17 +350,17 @@ def scan(dataset: str, outdir: str):
         classify(t)
     by_id = {str(t["tender_id"]): t for t in tenders}
     ids = ",".join(f"'{i}'" for i in by_id)
-    rows = con.execute(f"select tender_id, document_id, filename, text from '{dpath}' where tender_id in ({ids})").fetchall()
+    rows = con.execute(f"select tender_id, document_id, filename, file_path, text from '{dpath}' where tender_id in ({ids})").fetchall()
     stmts = []
     n_docs = 0
     docs_per_tender = Counter()
-    for tid, did, fn, text in rows:
+    for tid, did, fn, fpath, text in rows:
         if not text:
             continue
         n_docs += 1
         docs_per_tender[str(tid)] += 1
-        for s in scan_text(text, fn or ""):
-            s.update(tender_id=str(tid), document_id=int(did), filename=fn)
+        for s in scan_text(text, fpath or fn or ""):
+            s.update(tender_id=str(tid), document_id=int(did), filename=fn, file_path=fpath)
             stmts.append(s)
     return tenders, by_id, stmts, n_docs, docs_per_tender
 
@@ -380,11 +383,218 @@ def jdump(obj, path):
         json.dump(obj, fh, indent=1, ensure_ascii=False, default=str)
 
 
+# ---------------------------------------------------------------- stage 2: predictions, backtest, coverage
+def _sig_entry():
+    import yaml
+    reg = yaml.safe_load(open(os.path.join(ROOT, "schema", "signal_types.yaml")))
+    return reg["ST02"]
+
+
+def furniture_window(anchor: dt.date, country: str):
+    """ST02 window via the registry (verify.registry_window): FI + CPV 39 -> anchor-17..anchor-8 months, else anchor-9..anchor-0."""
+    import verify as vf
+    lo, hi = vf.registry_window(_sig_entry(), -1, country, "39")
+    return vf.add_months(anchor, -int(hi)), vf.add_months(anchor, -int(lo)), (lo, hi)
+
+
+def light_for(anchor: dt.date, country: str, earliest: dt.date, latest: dt.date) -> str:
+    """verify.triage_light on a synthetic case: generic furniture supplier in the buyer's country, stage L4 (completion stated)."""
+    import verify as vf, yaml
+    prof = yaml.safe_load(open(os.path.join(ROOT, "schema", "supplier_profile.fi_furniture.yaml")))
+    prof["regions"] = [country]
+    case = {"project": {"buyer": {"country": country, "nuts": country}}}
+    p = {"expected": {"cpv_division": "39"}, "window": {"earliest": earliest.isoformat(), "latest": latest.isoformat()}}
+    t = {"as_of": AS_OF.isoformat(), "stage_level": "L4", "expected_call": earliest.isoformat()}
+    return vf.triage_light(case, p, t, prof)
+
+
+def hilma_calls(business_id: str, since: dt.date):
+    """Finnish buyer's CPV 39 calls for competition on Hilma since a date (buying_route.search), or None if unavailable."""
+    try:
+        import buying_route as br
+        br.load_env()
+        rows = br.search({"search": "39*", "searchFields": "cpvCodes", "queryType": "full",
+                          "filter": f"organisationNationalRegistrationNumber eq '{br.odata(business_id)}' and datePublished ge {since.isoformat()}T00:00:00Z and isCancelled eq false",
+                          "orderby": "datePublished asc"})
+        return [{"id": r.get("noticeNumber") or r.get("id"), "published": (r.get("datePublished") or "")[:10], "title": r.get("titleFi"),
+                 "cpv": r.get("cpvCodes"), "mainType": r.get("mainType"), "isPlan": r.get("isPlan"),
+                 "framework_or_dps": bool(r.get("includesFrameworkAgreement") or r.get("includesDynamicPurcharingSystem"))}
+                for r in rows if br.is_product(r, "39") and not r.get("isPlan") and r.get("mainType") == "ContractNotices"]
+    except Exception as e:  # network / key problems must not break the run
+        return {"error": str(e)[:120]}
+
+
+def dataset_calls(con, dataset: str, buyer_name: str, tender_id: str, since: dt.date):
+    """Same-buyer CPV 39 calls for competition in the dataset since a date. Matched on the buyer NAME (buyer_id can be a platform
+    id, e.g. German bkms), never on the tender itself."""
+    n = os.path.join(dataset, "data", "notices.parquet")
+    rows = con.execute(f"""select published_at::date, notice_ref, title, cpv_codes from '{n}'
+        where lower(trim(buyer_name)) = lower(trim(?)) and notice_type='competition' and published_at::date >= ?
+        and tender_id::varchar <> ? and len(list_filter(cpv_codes, lambda x: x like '39%'))>0 order by 1""", [buyer_name, since, tender_id]).fetchall()
+    return [{"published": str(r[0]), "ref": r[1], "title": r[2]} for r in rows]
+
+
+def predict(dataset: str, outdir: str, auto_dir: str):
+    data = json.load(open(os.path.join(outdir, "doc_completion_statements.json")))
+    T, best, stmts = data["tenders"], data["best"], data["statements"]
+    hand = {}
+    hp = os.path.join(outdir, "doc_completion_handcheck.json")
+    if os.path.exists(hp):
+        hand = json.load(open(hp))
+    qen = {}
+    qp = os.path.join(outdir, "doc_completion_quote_en.json")
+    if os.path.exists(qp):
+        qen = json.load(open(qp))
+    con = duckdb.connect()
+    preds = []
+    for k, st in best.items():
+        t = T[k]
+        if not (t["whole_building"] and t["furniture_relevant"]):
+            continue
+        if st["precision"] == "year" and st["score"] < 3.5:
+            continue
+        anchor = dt.date.fromisoformat(st["date"])
+        made = dt.datetime.fromisoformat(str(t["first_pub"])).date()
+        earliest, latest, (lo, hi) = furniture_window(anchor, t["country"])
+        light = light_for(anchor, t["country"], earliest, latest) if anchor > AS_OF else "n/a (completion date already passed)"
+        pr = {
+            "tender_id": k, "tender": (t["title"] or "")[:140], "buyer": t["buyer"], "buyer_id": t["buyer_id"], "country": t["country"],
+            "made_as_of": made.isoformat(), "quote": st["quote"], "quote_en": qen.get(k[:8], {}).get("en"),
+            "completion": st["date"], "completion_precision": st["precision"], "completion_matched_text": st["matched"], "cue": st["cue"],
+            "predicted_window": {"earliest": earliest.isoformat(), "latest": latest.isoformat(), "months_before_completion": [lo, hi],
+                                 "rule": "registry ST02 " + ("lag.by_country.FI (CPV 39)" if t["country"] == "FI" else "default lag 0..9 months")},
+            "light": light, "stage_level": "L4", "score": st["score"],
+            "source": {"document_id": st["document_id"], "file": st["file_path"] or st["filename"], "page": st["page"],
+                       "notice_url": t["url"], "page_marker": f"--- page {st['page']} ---" if st["page"] else None},
+            "hand_check": hand.get("predictions", {}).get(k[:8], {}),
+        }
+        # furniture calls already visible (same buyer, CPV 39, after the tender was published)
+        pr["furniture_calls_since_made_as_of"] = {"dataset": dataset_calls(con, dataset, t["buyer"], k, made) if t["buyer"] else []}
+        if t["country"] == "FI" and t["buyer_id"]:
+            pr["furniture_calls_since_made_as_of"]["hilma"] = hilma_calls(t["buyer_id"], made)
+        preds.append(pr)
+    return preds
+
+
+STOP = {"urakka", "rakennus", "uusi", "suomi", "rakennustyöt", "kvr", "koulun", "koulu", "ennakkoilmoitus", "uudisrakennus", "hanke"}
+
+
+def _tokens(s: str):
+    return {w for w in re.findall(r"[^\W\d_]{5,}", (s or "").lower()) if w not in STOP}
+
+
+def backtest(preds):
+    """Eligible = hand-checked: correct completion statement, building-level, furniture plausible. Evaluated when the window has opened
+    by the dataset end (AS_OF) and the tender (the statement) was public before the window closed."""
+    rows = []
+    for p in preds:
+        h = p["hand_check"]
+        if not (h.get("statement_correct") and h.get("level") == "building" and h.get("furniture_plausible")):
+            continue
+        earliest, latest = (dt.date.fromisoformat(p["predicted_window"][k]) for k in ("earliest", "latest"))
+        made = dt.date.fromisoformat(p["made_as_of"])
+        if earliest > AS_OF:
+            continue
+        r = {"tender": p["tender"], "buyer": p["buyer"], "country": p["country"], "completion": p["completion"],
+             "window": [earliest.isoformat(), latest.isoformat()], "made_as_of": made.isoformat()}
+        if made > latest:
+            r.update(outcome="not_predictive", note="statement published after the window had closed")
+            rows.append(r); continue
+        calls = list(p["furniture_calls_since_made_as_of"]["dataset"])
+        hil = p["furniture_calls_since_made_as_of"].get("hilma")
+        seen = {c["published"] + c["title"] for c in calls}
+        for c in (hil if isinstance(hil, list) else []):
+            if c["published"] + (c["title"] or "") not in seen and not c["framework_or_dps"]:
+                calls.append({"published": c["published"], "title": c["title"], "ref": "hilma:" + str(c["id"])})
+        tk = _tokens(p["tender"])
+        named = [c for c in calls if tk & _tokens(c["title"])]
+        r["same_buyer_cpv39_calls"] = [{"published": c["published"], "title": (c["title"] or "")[:90]} for c in calls]
+        if named:
+            c = sorted(named, key=lambda c: c["published"])[0]
+            pub = dt.date.fromisoformat(c["published"])
+            r["project_named_call"] = {"published": c["published"], "title": (c["title"] or "")[:90]}
+            r["months_before_completion"] = round((dt.date.fromisoformat(p["completion"]) - pub).days / 30.44, 1)
+            r["outcome"] = "hit" if earliest <= pub <= latest else ("early" if pub < earliest else "late")
+        else:
+            r["outcome"] = "no_named_call_window_closed" if latest < AS_OF else "pending_window_open_no_call_yet"
+        rows.append(r)
+    return rows
+
+
+def finalize(dataset: str, outdir: str, auto_dir: str):
+    data = json.load(open(os.path.join(outdir, "doc_completion_statements.json")))
+    T, best = data["tenders"], data["best"]
+    hand = json.load(open(os.path.join(outdir, "doc_completion_handcheck.json")))
+    preds = predict(dataset, outdir, auto_dir)
+    for pr in preds:
+        pr["hand_check"] = hand["predictions"].get(pr["tender_id"], {})
+    order = {"green": 0, "yellow": 1, "red": 2}
+    prec = {"day": 0, "month": 1, "quarter": 2, "season": 2, "half": 2, "year": 3}
+
+    def eligible(p):
+        h = p["hand_check"]
+        return bool(h.get("statement_correct") and h.get("level") == "building" and h.get("furniture_plausible")
+                    and dt.date.fromisoformat(p["completion"]) > AS_OF)
+    preds.sort(key=lambda p: (not eligible(p), order.get(p["light"], 3), prec[p["completion_precision"]], p["completion"]))
+    bt = backtest(preds)
+    # coverage by country over all CPV-45 tenders with documents, and over the whole-building subset
+    cov = defaultdict(lambda: Counter())
+    for k, t in T.items():
+        for key, ok in (("construction_with_docs", True), ("whole_building_with_docs", t["whole_building"])):
+            if ok:
+                cov[t["country"]][key] += 1
+                if k in best:
+                    cov[t["country"]][key.replace("_with_docs", "_with_statement")] += 1
+                    if best[k]["date"] > AS_OF.isoformat():
+                        cov[t["country"]][key.replace("_with_docs", "_with_future_statement")] += 1
+    tot = Counter()
+    for c in cov.values():
+        tot.update(c)
+    cov_out = {cc: dict(v) for cc, v in sorted(cov.items(), key=lambda x: -x[1]["construction_with_docs"])}
+    cov_out["ALL"] = dict(tot)
+    for v in cov_out.values():
+        for a, b in (("construction_with_statement", "construction_with_docs"), ("whole_building_with_statement", "whole_building_with_docs")):
+            v[a.replace("with_statement", "share")] = round(v.get(a, 0) / v[b], 3) if v.get(b) else None
+    n_stmt = len(data["statements"])
+    sample = hand["precision_sample"]
+    qen = json.load(open(os.path.join(outdir, "doc_completion_quote_en.json")))
+    top = [p for p in preds if eligible(p)]
+    res = [r for r in bt if r["outcome"] in ("hit", "early", "late", "no_named_call_window_closed")]
+    summary = {
+        "n_docs_scanned": data["n_docs_scanned"], "n_statements": n_stmt, "n_projects": len(best),
+        "n_construction_tenders_with_docs": data["n_tenders"],
+        "n_whole_building_projects": sum(1 for k in best if T[k]["whole_building"]),
+        "n_predictions_furniture_relevant": len(preds), "n_predictions_hand_checked_good": len(top),
+        "precision_sample": {"n": sample["n"], "correct": sample["correct"],
+                             "building_level_correct": sample["building_level_correct"], "contract_level_correct": sample["contract_level_correct"],
+                             "population": sample["population"], "note": sample["note"]},
+        "examples": [{"tender": p["tender"], "buyer": p["buyer"], "country": p["country"], "quote": p["quote"],
+                      "quote_en": p.get("quote_en"), "completion": p["completion"], "predicted_window": p["predicted_window"],
+                      "light": p["light"], "source": p["source"]} for p in top[:10]],
+        "backtest": {"n": len(bt), "n_resolved": len(res), "hits": sum(1 for r in bt if r["outcome"] == "hit"),
+                     "pending_window_open": sum(1 for r in bt if r["outcome"].startswith("pending")),
+                     "rows": bt,
+                     "note": "Documents exist only for procedures from ~June 2026, so almost every window is still open. Of the resolved cases none is a hit: "
+                             "Ikaalinen's furniture call came 6 weeks after the window closed (-6.6 months vs the document's 30.9.2026; it would sit at -8.6 against the news anchor 'autumn 2026'), "
+                             "Mantsala Anttila has no named call (lease model)."},
+        "coverage_by_country": cov_out,
+    }
+    jdump(summary, os.path.join(outdir, "doc_completion_summary.json"))
+    os.makedirs(auto_dir, exist_ok=True)
+    jdump(preds, os.path.join(auto_dir, "predictions.json"))
+    return summary, preds, top, bt
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dataset", default="/home/user/data/win-before-the-tender-drops")
     ap.add_argument("--out", default=os.path.join(ROOT, "analysis", "results"))
+    ap.add_argument("--stage", default="all", choices=["scan", "predict", "all"])
     a = ap.parse_args()
+    if a.stage == "predict":
+        summary, preds, top, bt = finalize(a.dataset, a.out, os.path.join(ROOT, "cases", "auto"))
+        print(f"predictions {len(preds)} good {len(top)} backtest rows {len(bt)}")
+        return
     tenders, by_id, stmts, n_docs, dpt = scan(a.dataset, a.out)
     best = rank(stmts)
     jdump({"n_docs_scanned": n_docs, "n_tenders": len(tenders), "statements": stmts,
