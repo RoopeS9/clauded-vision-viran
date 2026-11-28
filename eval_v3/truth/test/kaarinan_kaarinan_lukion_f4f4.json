@@ -1,0 +1,27 @@
+{
+ "unit_id": "kaarinan_kaarinan_lukion_f4f4",
+ "label": "OPEN",
+ "value_eur": 200000,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37731/enotice/58678/",
+   "date": "2026-10-05",
+   "quote": "Hankinta toteutetaan avoimena menettelynä. Tarjousten valintaperusteena käytetään yksinomaan laatua. Hankinnalle on varattu investointimäärärahaa yhteensä 200 000 euroa (alv 0 %).",
+   "opened": true,
+   "source_type": "hilma"
+  },
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37731/enotice/58678/",
+   "date": "2026-10-05",
+   "quote": "Kaarinan kaupunki hankkii Kaarinan lukion peruskorjaushankkeen yhteydessä uusia irtokalusteita.",
+   "opened": true,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "Contract notice EF-58678 (open procedure, quality-only, ceiling 200k EUR). Award not yet published (as of 2026-11-28); value_eur is the budget cap, not an award. Notice date used as decided_on=null. Renovation of the whole building; some existing furniture reused.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner 0133226-9 (opened via API)"
+ ]
+}

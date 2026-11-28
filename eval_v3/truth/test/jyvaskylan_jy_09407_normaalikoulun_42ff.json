@@ -1,0 +1,22 @@
+{
+ "unit_id": "jyvaskylan_jy_09407_normaalikoulun_42ff",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10913/enotice/15452/",
+   "date": "2024-10-16",
+   "quote": "Tämä tarjouspyyntö perustuu Hansel Oy:n Toimitilakalusteet 2021–2025 (DPS) dynaamiseen hankintajärjestelmään ... Hankinnan ennakoitu sitoumukseton arvo/sopimuskausi on noin 500 000 - 600 000 euroa.",
+   "opened": true,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "inferred_label DPS (weak): University of Jyväskylä DPS call-off EF-15452 (Hansel Toimitilakalusteet DPS class 1, award 60 000 EUR, Vepsäläinen Oy, 2024-10-16) does not name the normaalikoulu building; project JY-09407 is a renovation/tilamuutos of the normaalikoulu yläkoulu. Not attributable. Pass 2: EF-15452 XML fetched and read (opened): only JY procedure no. 630/02.03.00.00/2024, DPS class 1 call-off for the whole university, Vepsäläinen Oy; no building/lot/address naming the normaalikoulu. Normaalikoulu yläkoulu address Yliopistonkatu 1. Web search of norssi.jyu.fi / jyvaskyla.fi found nothing on the furnishing.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner 0245894-7 (opened via API)",
+  "Hilma XML EF-15452 (opened)",
+  "web search norssi/jyu"
+ ]
+}

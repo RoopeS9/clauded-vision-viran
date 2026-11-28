@@ -1,0 +1,21 @@
+{
+ "unit_id": "tervon_tervon_yhtenaiskoulu_cf56",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://hakemisto.kirjastot.fi/tervo/tervon-kunnankirjasto",
+   "date": null,
+   "quote": "Rakennus: Tervon Yhtenäiskoulu ja kirjasto Rakennettu: 2025",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "Hilma owner 0173081-4 has only the KVR contract/award notices (EF-8073, EF-13254); no furniture notice found. Completion 2026-07 from contract period; not verified whether option for loose furniture is in the KVR. Library directory lists building as built 2025 (unit date 2026-07 is likely wrong). Searched web for Tervo irtokalusteet: nothing found.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner and free text",
+  "web search (Parallel, 2nd pass)"
+ ]
+}

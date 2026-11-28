@@ -1,0 +1,15 @@
+{
+ "unit_id": "sipoon_sipoon_pelastusasema_fd4c",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "Hilma owner 0203533-8: no furniture notice for the rescue station (only Nikkilä school and Topeliussali furniture). Station users (Itä-Uudenmaan pelastuslaitos / hyvinvointialue) not checked beyond title text search. Likely user-bought or inside construction contract; no evidence. User organisation Hilma check (Itä-Uudenmaan hva 3221339-3, Pohjois-Savon hva 3221316-6, Raahen seudun hyvinvointikuntayhtymä 0210286-0): no furniture notice naming the building.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner (CPV 39 and free text)",
+  "Hilma title text search",
+  "web search (Parallel)",
+  "Hilma by user org ID"
+ ]
+}

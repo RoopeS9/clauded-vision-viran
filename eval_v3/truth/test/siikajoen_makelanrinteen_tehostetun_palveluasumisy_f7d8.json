@@ -1,0 +1,22 @@
+{
+ "unit_id": "siikajoen_makelanrinteen_tehostetun_palveluasumisy_f7d8",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "hilma:2023-118030",
+   "date": "2023-01-20",
+   "quote": "Siikajoen kunta pyytää tarjouksia keittiölaitteista ja -kalusteista Mäkelänrinteen ja Paavolan monitoimitalon kohteisiin.",
+   "opened": true,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "Only kitchen equipment/fixtures (OLD-118030) and electrical equipment (OLD-126712) tenders cover Mäkelänrinne; these are not loose furniture. The separate 2022-12 'Paavolan monitoimitalon ensikertaisen kalustuksen' tender (open, reverse French, 220k, winner Lekolar-Printel) is a different building (Paavola). Loose furniture for Mäkelänrinne not found. User organisation Hilma check (Itä-Uudenmaan hva 3221339-3, Pohjois-Savon hva 3221316-6, Raahen seudun hyvinvointikuntayhtymä 0210286-0): no furniture notice naming the building.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner 2047359-3 (opened via API)",
+  "web search (Parallel)",
+  "Hilma by user org ID"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "unit_id": "kalajoen_kalajoen_varhaiskasvatuskeskus_ba87",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.kalajoki.fi/fi/ajankohtaista/pohjankylan-paivakodin-avajaisia-juhlittiin-eilen-uusi-varhaiskasvatuskeskus-otettu-lampimasti-vastaan",
+   "date": "2025-09-30",
+   "quote": "Suunnitteluun on osallistunut myös varhaiskasvatuksen henkilöstö, joka on vastannut tilojen sisustuksen suunnittelusta ja irtokalusteiden valinnasta",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "Building = Pohjankylän päiväkoti (central-area varhaiskasvatuskeskus), opened 2025-09-29. No Hilma furniture notice by Kalajoen kaupunki (no CPV 39 notices at all since 2021 except playground design); purchase route not found (decisions not located). Likely below-threshold or direct purchase, unverified. 2nd-pass web search (supplier references/decisions) found nothing naming the furniture route.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner (CPV and free text)",
+  "web search (Parallel)",
+  "web search (Parallel, 2nd pass)"
+ ]
+}

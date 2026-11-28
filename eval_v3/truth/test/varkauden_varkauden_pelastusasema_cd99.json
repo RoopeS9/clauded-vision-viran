@@ -1,0 +1,22 @@
+{
+ "unit_id": "varkauden_varkauden_pelastusasema_cd99",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://varkaus.fi/en/node/4040",
+   "date": "2024-10-10",
+   "quote": "Varkauden uusi pelastusasema on nyt valmistunut ja pelastuslaitos muuttaa uudelle asemalle torstaina 10.10.2024",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "Station finished and occupied 2024-10-10 (user: Pohjois-Savon hyvinvointialue; city owner). No furniture notice by Varkauden kaupunki (0173416-1); user org not searched by ID. User organisation Hilma check (Itä-Uudenmaan hva 3221339-3, Pohjois-Savon hva 3221316-6, Raahen seudun hyvinvointikuntayhtymä 0210286-0): no furniture notice naming the building.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner",
+  "web search (Parallel)",
+  "Hilma by user org ID"
+ ]
+}

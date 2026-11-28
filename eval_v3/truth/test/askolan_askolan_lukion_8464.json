@@ -1,0 +1,22 @@
+{
+ "unit_id": "askolan_askolan_lukion_8464",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://askola.fi/varhaiskasvatus-ja-opetus/lukio",
+   "date": "2026-10-30",
+   "quote": "Syksyllä 2025 valmistunut moderni koulurakennus on valoisa, turvallinen ja muunneltava.",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "New lukio building finished autumn 2025 (unit completion 2024-05 was the demolition date; real completion ~2025-08). Hilma owner 9000162-0 has only the KVR contract notice (OLD-143601) and no furniture notice. Inside-KVR or small direct purchase plausible but unverified. 2nd-pass web search (supplier references/decisions) found nothing naming the furniture route.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner",
+  "web search (Parallel)",
+  "web search (Parallel, 2nd pass)"
+ ]
+}

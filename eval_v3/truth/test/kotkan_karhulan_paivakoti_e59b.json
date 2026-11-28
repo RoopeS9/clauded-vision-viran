@@ -1,0 +1,14 @@
+{
+ "unit_id": "kotkan_karhulan_paivakoti_e59b",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "No Hilma furniture notice for Karhulan päiväkoti by Kotka (0160225-7); completion unconfirmed (weak date 2026-10). Not found whether building is finished. 2nd-pass web search found no Karhulan päiväkoti building project page; Karhula koulukeskus (not daycare) due 2027. Unit may be a refurbishment; not NOT_YET without source.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner",
+  "web search (Parallel)",
+  "web search (Parallel, 2nd pass)"
+ ]
+}

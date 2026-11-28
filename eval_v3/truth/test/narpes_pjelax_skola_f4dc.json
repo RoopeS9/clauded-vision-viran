@@ -1,0 +1,20 @@
+{
+ "unit_id": "narpes_pjelax_skola_f4dc",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "hilma:2025-154706",
+   "date": "2025-03-07",
+   "quote": "Närpes stads tekniska avdelning anhåller om anbud på köksutrustning till Pjelax skola och daghem.",
+   "opened": true,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "Only kitchen equipment tender (OLD-154706, 2025-03-07) found for Pjelax; no loose-furniture notice. Not furniture. Building completion 2026-03 is from eForms contract period.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner 0181367-9 (CPV and text, opened via API)"
+ ]
+}

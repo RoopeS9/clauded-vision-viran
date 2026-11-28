@@ -1,0 +1,22 @@
+{
+ "unit_id": "kuopion_riistaveden_yhtenaiskoulu_ad5d",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://cdn.hankintailmoitukset.fi/public-attachments/12234700-d6b6-4674-9f25-08d8ed2be3fd",
+   "date": "2021-03-23",
+   "quote": "Hankintaan sisältyy seuraavat optiot ja niiden suunnittelu: - koulun irtokalusteet",
+   "opened": false,
+   "source_type": "construction_doc"
+  }
+ ],
+ "notes": "inferred_label INSIDE_CONSTRUCTION_CONTRACT (unconfirmed): cooperative KVR (Jalon) tender hankekuvaus lists 'koulun irtokalusteet' as an option; exercise of the option not verified. No separate furniture notice by Kuopio in Hilma. Building opened Aug 2023. Pass 2: Kuopion Tilapalvelut slide (lci.fi 2024) says Riistavesi monitoimijatalo completed autumn 2023, realised cost 13.6 M EUR (vs 12.5-13.1 M target); web search found no decision on whether the irtokalusteet option was exercised.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner 0171450-7",
+  "web search (Parallel)",
+  "web search Kuopio Tilapalvelut"
+ ]
+}

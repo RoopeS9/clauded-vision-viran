@@ -1,0 +1,21 @@
+{
+ "unit_id": "kotkan_hovinsaaren_paivakoti_0c96",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.kotka.fi/2026/05/hovinsaaren-paivakoti-valmistuu-kesakuussa",
+   "date": "2026-05-19",
+   "quote": "Hovinsaaren päiväkoti aloittaa toimintansa 29.6.2026",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "New modular daycare opened 2026-06-29 (unit completion date 2025-08 is wrong). Hilma owner 0160225-7 has no furniture notice for it (only Pihkoo school furniture 2022 cancelled). Route unknown.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner",
+  "web search (Parallel)"
+ ]
+}
