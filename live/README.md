@@ -13,6 +13,7 @@ is used when a dated completion/opening is found, else ST01 (construction + 13..
 | `LIVE_USER`, `LIVE_PASSWORD` | always | Basic auth; the app refuses to start without them |
 | `ANTHROPIC_API_KEY`, `HILMA_API_KEY` | live mode only | Claude web search + extraction (`claude-opus-5-5`), Hilma. Without them the UI offers replay only and says why |
 | `LIVE_DATA_DIR` | no | where live runs save page snapshots (default `live/data`; `/data` in Docker) |
+| `SSE_HEARTBEAT` | no | seconds between keep-alive comments in live streams (default 15) |
 | `REPLAY_SPEED` | no | multiplier for replay delays (default 1, `0` = instant) |
 
 ## Run
@@ -32,7 +33,15 @@ python -m pytest -q live/tests
 # first live test on the server (needs both keys); the project is the Ikaalinen example, URL is the Peab press release
 curl -N -u judge:secret "http://localhost:8080/api/run?mode=live&project=Valkean%20ruusun%20koulun%20laajennus&buyer=Ikaalisten%20kaupunki"
 ```
-In live mode a run past 90 s makes the UI offer the cached backup.
+`GET /healthz` answers `ok` without auth (platform health checks); every other route needs the password.
+
+**Deploy:** see [DEPLOY.md](DEPLOY.md) (Docker + Caddy on any VPS, or Fly.io with `fly.toml`). **Smoke test** a running instance:
+```bash
+python live/smoke.py --url https://HOST --user judge --password secret          # auth + replay end to end
+python live/smoke.py --url https://HOST --user judge --password secret --live   # plus one real run, 90 s budget
+ANTHROPIC_API_KEY=... HILMA_API_KEY=... python -m pytest -q live/tests/test_live_smoke.py -s   # same, in-process; skipped without both keys
+```
+In live mode the server sends an SSE comment every 15 s (`SSE_HEARTBEAT`) so proxies do not cut a quiet stream. A run past 90 s makes the UI offer the cached backup.
 
 ## SSE contract
 `GET /api/run?project=&buyer=&url=&mode=live|replay`, `text/event-stream`. Events:

@@ -1,0 +1,28 @@
+# Fly.io config. Deploy from the repo root:
+#   fly deploy --config live/fly.toml --dockerfile live/Dockerfile --remote-only
+# (create the app first with `fly apps create <name>` and set the name below, see live/DEPLOY.md)
+app = "pretender-live"
+primary_region = "arn"          # Stockholm, closest to Helsinki
+
+[env]
+  PORT = "8080"
+  LIVE_DATA_DIR = "/data"       # snapshots of live runs; ephemeral is fine, mount a volume only if you want to keep them
+  SSE_HEARTBEAT = "15"          # seconds; keeps the stream alive through proxies while a step is silent
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "off"    # a stopped machine means a cold start in front of the judges
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [[http_service.checks]]
+    method = "GET"
+    path = "/healthz"           # no auth, answers "ok"
+    interval = "30s"
+    timeout = "3s"
+    grace_period = "15s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"

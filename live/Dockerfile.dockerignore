@@ -1,0 +1,11 @@
+# BuildKit reads this next to live/Dockerfile; the image only needs what its COPY lines name
+*
+!extract_evidence.py
+!verify.py
+!buying_route.py
+!schema
+!live
+live/tests
+live/data
+live/screenshots
+**/__pycache__
