@@ -190,7 +190,7 @@ const M={
   leaf:std(0xffffff,.85),
   spruce:std(0x3b5839,.9),
   ctx:std(0xe4e0d8,.9),
-  ctxB:std(0xd5cfc4,.9),
+  ctxB:std(0xa9644a,.9),
   ctxWin:std(0x46525c,.25,.2,{envMapIntensity:1.3}),
   nb:std(0xd9d2c6,.9),
   nbWin:std(0x3e4a55,.25,.2,{envMapIntensity:1.3}),
@@ -244,7 +244,16 @@ class IA{constructor(geo,mat,parent,cast=true,recv=true){Object.assign(this,{geo
 const skyU={top:{value:new THREE.Color(0x5f93cc)},hor:{value:new THREE.Color(0xe3ebf2)},gnd:{value:new THREE.Color(0xc9ccc4)}};
 const skyMat=new THREE.ShaderMaterial({uniforms:skyU,side:THREE.BackSide,depthWrite:false,depthTest:false,fog:false,
   vertexShader:'varying vec3 vd;void main(){vd=position;vec4 p=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_Position=p.xyww;}',
-  fragmentShader:'uniform vec3 top,hor,gnd;varying vec3 vd;void main(){vec3 d=normalize(vd);float h=d.y;vec3 c=h>0.?mix(hor,top,pow(clamp(h*1.25,0.,1.),.62)):mix(hor,gnd,clamp(-h*5.,0.,1.));gl_FragColor=vec4(c,1.);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}'});
+  fragmentShader:`uniform vec3 top,hor,gnd;varying vec3 vd;
+ float hs(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+ float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hs(i),hs(i+vec2(1,0)),f.x),mix(hs(i+vec2(0,1)),hs(i+vec2(1,1)),f.x),f.y);}
+ float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*vn(p);p=p*2.03+vec2(17.1,9.2);a*=.5;}return s;}
+ void main(){vec3 d=normalize(vd);float h=d.y;vec3 c=h>0.?mix(hor,top,pow(clamp(h*1.25,0.,1.),.62)):mix(hor,gnd,clamp(-h*5.,0.,1.));
+  if(h>0.){vec2 uv=d.xz/(h+.12)*1.6+vec2(3.,1.);float n=fbm(uv);float m=smoothstep(.5,.78,n)*smoothstep(0.,.18,h);vec3 cc=mix(vec3(1.,.985,.97),hor*.92,smoothstep(.62,.95,n)*.5);c=mix(c,cc,m*.85);}
+  gl_FragColor=vec4(c,1.);
+#include <tonemapping_fragment>
+#include <colorspace_fragment>
+}`});
 const sky=new THREE.Mesh(new THREE.SphereGeometry(1500,32,16),skyMat);sky.renderOrder=-10;sky.frustumCulled=false;ext.add(sky);
 ext.fog=new THREE.Fog(0xe6ebef,260,1500);
 
@@ -300,6 +309,11 @@ const CTX=[[-150,-80,70,26,5],[-80,-95,40,24,4],[ -10,-110,60,20,3],[80,-110,50,
   CTX.forEach(([x,z,sx,sz,n],i)=>{const h=n*3.6;(i%3?b:bb).push(bxb(sx,h,sz,x,0,z));
     for(let f=0;f<n;f++){const y=f*3.6+1.1;w.push(bxb(sx-2,1.5,sz+.12,x,y,z));w.push(bxb(sx+.12,1.5,sz-2,x,y,z))}});
   mesh(mg(b),M.ctx,world);mesh(mg(bb),M.ctxB,world);mesh(mg(w),M.ctxWin,world,false,true)}
+/* traffic on the main road, a function of t */
+const carB=new THREE.InstancedMesh(mg([bxb(4.4,.75,1.85,0,.32,0),bxb(2.5,.62,1.7,-.25,1.07,0)]),std(0xffffff,.35,.4),14),carW=new THREE.InstancedMesh(mg([bxb(2.3,.5,1.74,-.25,1.12,0),...[[-1.4,-.85],[1.4,-.85],[-1.4,.85],[1.4,.85]].map(([x,z])=>{const g=new THREE.CylinderGeometry(.34,.34,.22,12);g.rotateX(Math.PI/2);g.translate(x,.34,z);return g})]),M.black,14);
+[carB,carW].forEach(m=>{m.castShadow=m.receiveShadow=true;m.frustumCulled=false;world.add(m)});
+const CARS=[];{const r=rng(55);const cols=[0xb8bec6,0x2b3440,0xe9e9e6,0x8c2f2a,0x2f5d8a,0x4a4f55,0xd9d6cf];for(let i=0;i<14;i++){CARS.push({x0:r()*700-350,v:(i%2?-1:1)*(11+r()*4),z:i%2?40.4:35.6});carB.setColorAt(i,new THREE.Color(cols[(r()*cols.length)|0]))}}
+function cars(t){CARS.forEach((c,i)=>{let x=c.x0+c.v*t;x=((x+350)%700+700)%700-350;_m4.compose(V(x,0,c.z),Q(0,c.v>0?0:Math.PI,0),V(1,1,1));carB.setMatrixAt(i,_m4);carW.setMatrixAt(i,_m4)});carB.instanceMatrix.needsUpdate=carW.instanceMatrix.needsUpdate=true}
 
 /* neighbour: the existing building Noodi links to (renovated, so it stays) */
 const NB={x0:47,x1:118,z0:-30,z1:16,n:4,fh:3.8};
@@ -443,7 +457,7 @@ const slings=[0,1].map(()=>mesh(slingG,M.black,noodi,false,false));
 const liftUnit=new THREE.Group();noodi.add(liftUnit);
 {const f=mesh(unitFrame.clone(),M.frame,liftUnit),g=mesh(unitGlass.clone(),M.glass,liftUnit,false,false);liftUnit.children.forEach(c=>c.position.y=-UH/2)}
 // laydown area: unit stack on bearers, rebar bundles
-const STACK=V(-17,0,-33.5);
+const STACK=V(-22,0,-18);
 {const s=[];[-1.3,0,1.3].forEach(dx=>s.push(bxb(.2,.2,4.2,STACK.x+dx,0,STACK.z)));mesh(mg(s),M.timber,noodi);
   for(let i=0;i<3;i++){const u=new THREE.Group();u.position.set(STACK.x,.2+.13+i*.26,STACK.z);u.rotation.x=Math.PI/2;noodi.add(u);mesh(unitFrame.clone(),M.frame,u).position.y=-UH/2;mesh(unitGlass.clone(),M.glass,u,false,false).position.y=-UH/2}
   const rb=[];for(let b=0;b<4;b++)for(let i=0;i<14;i++){const g=new THREE.CylinderGeometry(.03,.03,11,5);g.rotateZ(Math.PI/2);g.translate(-6+(i%5)*.07,.1+Math.floor(i/5)*.07+b*.32,-26+b*.0+((i*7)%5)*.07);rb.push(g)}
@@ -465,12 +479,12 @@ mesh(bx(3.1,.36,.3,1.55,0,0),M.exc,exc.stick);
 exc.bucket=new THREE.Group();exc.bucket.position.set(3.1,0,0);exc.stick.add(exc.bucket);
 mesh(mg([bx(.08,1.0,1.1,.0,-.5,0),bx(.9,.08,1.1,.45,-1.0,0),bx(.9,1.0,.06,.45,-.5,.55),bx(.9,1.0,.06,.45,-.5,-.55)]),M.track,exc.bucket);
 exc.tip=new THREE.Object3D();exc.tip.position.set(.45,-.55,0);exc.bucket.add(exc.tip);
-const EXK=[[0,0,-.32,-1.25,.2],[.26,0,-.5,-1.9,-1.2],[.42,.85,.3,-1.45,-1.6],[.56,1.6,.42,-1.0,-1.65],[.66,1.6,.42,-1.0,-.05],[.78,1.1,.2,-1.1,.0],[1,0,-.32,-1.25,.2]];
+const EXK=[[0,0,-.32,-1.25,.2],[.26,0,-.5,-1.9,-1.2],[.42,.85,.4,-1.3,-1.6],[.56,1.6,.62,-.8,-1.65],[.66,1.6,.62,-.8,-.05],[.78,1.1,.3,-1.0,.0],[1,0,-.32,-1.25,.2]];
 const EXP=2.5,EX0=11.6;
 function excPose(t){let ph=((t-EX0)/EXP);ph=ph<0?0:ph-Math.floor(ph);let a=EXK[0],b=EXK[1];for(let i=0;i<EXK.length-1;i++)if(ph>=EXK[i][0]&&ph<=EXK[i+1][0]){a=EXK[i];b=EXK[i+1];break}
   const k=sm((ph-a[0])/(b[0]-a[0]||1));exc.up.rotation.y=lerp(a[1],b[1],k);exc.boom.rotation.z=lerp(a[2],b[2],k);exc.stick.rotation.z=lerp(a[3],b[3],k);exc.bucket.rotation.z=lerp(a[4],b[4],k)}
 const truck={g:new THREE.Group()};truck.g.position.set(-35.6,0,17.2);noodi.add(truck.g);
-const BED={w:2.5,l:5.2,y:1.45,h:1.0,z:-.6};
+const BED={w:2.5,l:5.2,y:1.45,h:.6,z:-.6};
 mesh(mg([bxb(2.5,.5,7.4,0,.55,.5),bxb(2.5,2.2,1.9,0,1.0,3.3)]),M.truck,truck.g);mesh(bxb(2.3,.8,.06,0,2.2,4.26),M.glassDark,truck.g,false);
 mesh(mg([bxb(BED.w,.12,BED.l,0,BED.y-.12,BED.z),bxb(BED.w,BED.h,.1,0,BED.y,BED.z-BED.l/2),bxb(BED.w,BED.h,.1,0,BED.y,BED.z+BED.l/2),bxb(.1,BED.h,BED.l,BED.w/2,BED.y,BED.z),bxb(.1,BED.h,BED.l,-BED.w/2,BED.y,BED.z)]),M.bed,truck.g);
 {const w=[];[[-1.15,-1.7],[1.15,-1.7],[-1.15,-.3],[1.15,-.3],[-1.15,3.2],[1.15,3.2]].forEach(([x,z])=>{const g=new THREE.CylinderGeometry(.55,.55,.4,14);g.rotateZ(Math.PI/2);g.translate(x,.55,z);w.push(g)});mesh(mg(w),M.track,truck.g)}
@@ -555,13 +569,19 @@ slatTex.repeat.set(1,1);
     for(let i=0;i<n;i++){const a=a0+(i+.5)/n*span;const ux=Math.cos(a),uz=Math.sin(a);const px=C0.x+ux*r,pz=C0.z+uz*r;const ry=-a+Math.PI/2;
       const sw=r*span/n-.04;const top=bx(sw,.05,.62,0,.76+ty,0),pan=bx(sw,.72,.05,0,.36+ty,-.29);
       [top,pan].forEach(q=>{q.rotateY(ry);q.translate(px,0,pz)});desk.push(top);deskD.push(pan);
-      ch.userData.seats.push({p:V(px+ux*.95,ty,pz+uz*.95),ry,lamp:V(px+ux*.12,.8+ty,pz+uz*.12),mic:V(px-ux*.05,.79+ty,pz-uz*.05),ux,uz})}});
+      ch.userData.seats.push({p:V(px+ux*.95,ty,pz+uz*.95),ry,lamp:V(px-ux*.2+uz*.3,.8+ty,pz-uz*.2-ux*.3),mic:V(px-ux*.1-uz*.25,.79+ty,pz-uz*.1+ux*.25),lap:V(px+ux*.1,.785+ty,pz+uz*.1),ux,uz})}});
   mesh(mg(desk),RM.wood,g);mesh(mg(deskD),RM.woodD,g);if(tiers.length)mesh(mg(tiers),RM.floor,g,false,true);
   const S=ch.userData.seats;const ci=new THREE.InstancedMesh(mg([bxb(.52,.1,.5,0,.46,0),bxb(.5,.62,.08,0,.5,.24),cyl(.03,.03,.44,0,0,0,6),bxb(.6,.04,.06,0,.02,0),bxb(.06,.04,.6,0,.02,0)]),RM.chair,S.length);
   const mi=new THREE.InstancedMesh(mg([cyl(.012,.012,.42,0,0,0,5),bx(.04,.04,.12,0,.44,-.04),cyl(.05,.06,.03,0,0,0,10)]),RM.black,S.length);
   const la=new THREE.InstancedMesh(new THREE.CylinderGeometry(.028,.028,.02,10),RM.lampOn,S.length);
   S.forEach((s,i)=>{_m4.compose(s.p,Q(0,s.ry,0),V(1,1,1));ci.setMatrixAt(i,_m4);_m4.compose(s.mic,Q(-.25*0,s.ry,0),V(1,1,1));mi.setMatrixAt(i,_m4);_m4.compose(s.lamp,new THREE.Quaternion(),V(1,1,1));la.setMatrixAt(i,_m4)});
-  [ci,mi].forEach(m=>{m.castShadow=m.receiveShadow=true;g.add(m)});la.frustumCulled=false;g.add(la);ch.userData.lamps=la;
+  const lp2=new THREE.InstancedMesh(mg([bx(.34,.02,.24,0,.01,0),(()=>{const q=bx(.34,.23,.012,0,.115,0);q.rotateX(-.28);q.translate(0,.01,-.12);return q})()]),RM.frame,S.length);
+  const lps=new THREE.InstancedMesh((()=>{const q=bx(.31,.2,.002,0,.115,.008);q.rotateX(-.28);q.translate(0,.01,-.12);return q})(),new THREE.MeshBasicMaterial({color:0x9db6d8}),S.length);
+  S.forEach((st,i)=>{_m4.compose(st.lap,Q(0,st.ry,0),V(1,1,1));lp2.setMatrixAt(i,_m4);lps.setMatrixAt(i,_m4)});
+  [ci,mi,lp2].forEach(m=>{m.castShadow=m.receiveShadow=true;g.add(m)});g.add(lps);la.frustumCulled=false;g.add(la);ch.userData.lamps=la;
+  // potted plants in the front corners
+  const pot=[],fol=[];[[-8.6,-5.6],[8.4,-5.6],[-8.6,5.6]].forEach(([x,z])=>{pot.push(cyl(.32,.26,.6,x,0,z,16));for(let i=0;i<9;i++){const b=new THREE.IcosahedronGeometry(.34+((i*7)%4)*.06,1);b.translate(x+Math.cos(i*2.4)*.32,.95+(i%4)*.32,z+Math.sin(i*2.4)*.32);fol.push(b)}});
+  mesh(mg(pot),RM.woodD,g);mesh(mg(fol),std(0x4f7a3c,.8),g);
   // chair's podium with the decision document and a stamp
   mesh(bxb(7.4,.3,2.4,0,0,-5.3),RM.floor,g);mesh(mg([bxb(6.4,.06,.9,0,1.06,-4.9),bxb(6.4,1.0,.06,0,.06,-4.48)]),RM.wood,g);mesh(bxb(6.4,1.0,.8,0,.06,-4.95),RM.woodD,g);
   const doc=mesh(bxb(.42,.004,.594,.9,1.12,-4.85),RM.paper,g,false,true);doc.rotation.y=0;ch.userData.doc=doc;
@@ -624,13 +644,15 @@ const PH={dt:1/240,rate:60};
 const LIFT={f0:21.6,speed:2.0,dur:11.6};
 const liftTarget={p:V(GAP.x,GAP.k*FH+UH/2,-(BZ-.25)),q:new THREE.Quaternion()};
 const A0=V(STACK.x,STACK_TOP+.13,STACK.z+UH/2);            // top-edge centre of the unit lying on the stack
-const approach=V(GAP.x,0,-(BZ-.25)-1.0);
+const approach=V(GAP.x,0,-(BZ-.25)-1.5),finalXZ=V(GAP.x,0,-(BZ-.25));
 const polar=p=>{const dx=p.x-CR.c.x,dz=p.z-CR.c.z;return {r:Math.hypot(dx,dz),th:Math.atan2(-dz,dx)}};
-const P0=polar(A0),P1=polar(approach);if(P1.th<P0.th)P1.th+=Math.PI*2;
-const L0=CR.trolY-A0.y,Ltr=CR.trolY-(liftTarget.p.y+UH/2+.85),Lfin=Math.hypot(CR.trolY-(liftTarget.p.y+UH/2),1.0);
-function craneK(s){ // crane controls in sim seconds
-  const th=lerp(P0.th,P1.th,smr(prog(s,3.9,8.3))),r=lerp(P0.r,P1.r,smr(prog(s,3.9,8.3)));
-  let L=lerp(L0,Ltr,smr(prog(s,.6,4.6)));L=lerp(L,Lfin,smr(prog(s,8.4,10.2)));return {th,r,L}}
+const P0=polar(A0),P1=polar(approach),P2=polar(finalXZ);if(P1.th<P0.th-Math.PI)P1.th+=Math.PI*2;if(P2.th<P1.th-Math.PI)P2.th+=Math.PI*2;
+const L0=CR.trolY-A0.y,Ltr=CR.trolY-(liftTarget.p.y+UH/2+.9),Lfin=CR.trolY-(liftTarget.p.y+UH/2);
+const LK={tilt:[.3,2.8],hoist:[2.6,4.6],travel:[4.0,9.0],guide:[8.4,9.6],lower:[9.0,10.2],into:[10.0,11.0]};
+function craneK(s){ // crane controls in sim seconds: tilt-up, hoist, slew+trolley, lower, trolley in
+  const a=smr(prog(s,...LK.travel)),b=smr(prog(s,...LK.into));
+  const th=lerp(lerp(P0.th,P1.th,a),P2.th,b),r=lerp(lerp(P0.r,P1.r,a),P2.r,b);
+  let L=lerp(L0,L0-4.3,sm(prog(s,...LK.tilt)));L=lerp(L,Ltr,smr(prog(s,...LK.hoist)));L=lerp(L,Lfin,smr(prog(s,...LK.lower)));return {th,r,L}}
 function trolleyPos(th,r){return V(CR.c.x+r*Math.cos(th),CR.trolY,CR.c.z-r*Math.sin(th))}
 function bakeLift(){
   const w=new CANNON.World({gravity:new CANNON.Vec3(0,-9.81,0)});w.solver.iterations=40;w.allowSleep=false;
@@ -639,35 +661,35 @@ function bakeLift(){
   const stack=new CANNON.Body({mass:0,material:mat});stack.addShape(new CANNON.Box(new CANNON.Vec3(1.6,STACK_TOP/2,UH/2+.1)));stack.position.set(STACK.x,STACK_TOP/2,STACK.z);w.addBody(stack);
   const k0=craneK(0);const T0=trolleyPos(k0.th,k0.r);
   const trol=new CANNON.Body({mass:0,type:CANNON.Body.KINEMATIC});trol.position.set(T0.x,T0.y,T0.z);w.addBody(trol);
-  const unit=new CANNON.Body({mass:1100,material:mat,linearDamping:.03,angularDamping:.12});unit.addShape(new CANNON.Box(new CANNON.Vec3(UNIT/2-.01,UH/2,.08)));
+  const unit=new CANNON.Body({mass:1100,material:mat,linearDamping:.06,angularDamping:.4});unit.addShape(new CANNON.Box(new CANNON.Vec3(UNIT/2-.01,UH/2,.08)));
   unit.position.set(STACK.x,STACK_TOP+.13,STACK.z);unit.quaternion.setFromEuler(Math.PI/2,0,0);w.addBody(unit);
   const hk=new CANNON.Body({mass:40,linearDamping:.05});hk.addShape(new CANNON.Sphere(.2));hk.collisionFilterMask=0;hk.collisionFilterGroup=2;hk.position.set(A0.x,A0.y,A0.z);w.addBody(hk);
   const dc=new CANNON.DistanceConstraint(trol,hk,L0,1e7);w.addConstraint(dc);
   w.addConstraint(new CANNON.PointToPointConstraint(hk,new CANNON.Vec3(0,0,0),unit,new CANNON.Vec3(0,UH/2,0),1e7));
   const n=Math.ceil(LIFT.dur*PH.rate)+1,steps=Math.round(1/PH.dt/PH.rate);
   const out={n,pos:new Float32Array(n*3),quat:new Float32Array(n*4),hook:new Float32Array(n*3),trol:new Float32Array(n*3)};
-  const tmp=new CANNON.Vec3();let prevT=T0.clone();
+  const tmp=new CANNON.Vec3(),nz=new CANNON.Vec3(0,0,1);let prevT=T0.clone();
   for(let i=0;i<n;i++){
-    for(let s=0;s<(i===0?0:steps);s++){
-      const simT=((i-1)*steps+s+1)*PH.dt;const k=craneK(simT);const Tp=trolleyPos(k.th,k.r);
+    for(let st=0;st<(i===0?0:steps);st++){
+      const simT=((i-1)*steps+st+1)*PH.dt;const k=craneK(simT);const Tp=trolleyPos(k.th,k.r);
       trol.velocity.set((Tp.x-prevT.x)/PH.dt,0,(Tp.z-prevT.z)/PH.dt);trol.position.set(Tp.x,Tp.y,Tp.z);prevT=Tp;dc.distance=k.L;
-      // tag lines: the crew steadies the unit and guides it into the opening
-      const g=sm(prog(simT,7.8,9.0));if(g>0){const into=sm(prog(simT,9.6,10.9));const tx=approach.x,tz=lerp(approach.z,liftTarget.p.z,into);
-        const kp=2600*g,kd=2600*g;unit.applyForce(new CANNON.Vec3(-kp*(unit.position.x-tx)-kd*unit.velocity.x,0,-kp*(unit.position.z-tz)-kd*unit.velocity.z),unit.position);
-        const nz=new CANNON.Vec3(0,0,1);unit.quaternion.vmult(nz,tmp);const yaw=Math.atan2(tmp.x,tmp.z);const e=Math.atan2(Math.sin(2*yaw),Math.cos(2*yaw))/2;
-        unit.torque.y+=(-9000*e-4000*unit.angularVelocity.y)*g;unit.torque.x+=-3000*unit.angularVelocity.x*g;unit.torque.z+=-3000*unit.angularVelocity.z*g}
+      // tag lines: once airborne the crew keeps the unit from spinning; at the opening they steady it and guide it in
+      if(simT>2.5){unit.torque.y+=-6000*unit.angularVelocity.y;unit.torque.x+=-3000*unit.angularVelocity.x;unit.torque.z+=-3000*unit.angularVelocity.z}
+      const g=sm(prog(simT,...LK.guide));if(g>0){const into=sm(prog(simT,...LK.into));const tx=approach.x,tz=lerp(approach.z,finalXZ.z,into);
+        unit.force.x+=(-1500*(unit.position.x-tx)-2600*unit.velocity.x)*g;unit.force.z+=(-1500*(unit.position.z-tz)-2600*unit.velocity.z)*g;
+        unit.quaternion.vmult(nz,tmp);const yaw=Math.atan2(tmp.x,tmp.z);const e=Math.atan2(Math.sin(2*yaw),Math.cos(2*yaw))/2;unit.torque.y+=-9000*e*g}
       w.step(PH.dt)}
     out.pos.set([unit.position.x,unit.position.y,unit.position.z],i*3);out.quat.set([unit.quaternion.x,unit.quaternion.y,unit.quaternion.z,unit.quaternion.w],i*4);
     out.hook.set([hk.position.x,hk.position.y,hk.position.z],i*3);out.trol.set([trol.position.x,trol.position.y,trol.position.z],i*3)}
-  // the last half second: seat it exactly in the opening (shims and bolts)
-  const qT=new THREE.Quaternion(),qa=new THREE.Quaternion();const i0=Math.floor((LIFT.dur-.9)*PH.rate);
+  // the last stretch: shims and bolts seat it exactly in the opening
+  const qT=new THREE.Quaternion(),qa=new THREE.Quaternion();const i0=Math.floor((LIFT.dur-1.0)*PH.rate);
   const qEnd=new THREE.Quaternion(out.quat[(n-1)*4],out.quat[(n-1)*4+1],out.quat[(n-1)*4+2],out.quat[(n-1)*4+3]);
   const fz=V(0,0,1).applyQuaternion(qEnd);qT.setFromAxisAngle(V(0,1,0),fz.z<0?Math.PI:0);
   for(let i=i0;i<n;i++){const k=sm((i-i0)/(n-1-i0));qa.set(out.quat[i*4],out.quat[i*4+1],out.quat[i*4+2],out.quat[i*4+3]).slerp(qT,k);out.quat.set([qa.x,qa.y,qa.z,qa.w],i*4);
     for(let c=0;c<3;c++)out.pos[i*3+c]=lerp(out.pos[i*3+c],liftTarget.p.getComponent(c),k)}
   liftTarget.q.copy(qT);return out}
 // (2) spoil: the bucket opens over the truck; chunks fall, tumble and settle
-const DUMPS=[EX0+EXP*.57,EX0+EXP*1.57];const NCH=26;
+const DUMPS=[EX0+EXP*.57,EX0+EXP*1.57];const NCH=27;
 function bakeSpoil(){
   const w=new CANNON.World({gravity:new CANNON.Vec3(0,-9.81,0)});w.solver.iterations=20;w.allowSleep=true;
   const mat=new CANNON.Material('s');w.addContactMaterial(new CANNON.ContactMaterial(mat,mat,{friction:.7,restitution:.08}));
@@ -680,9 +702,10 @@ function bakeSpoil(){
   const r=rng(99);const bodies=[],size=[];const t0=DUMPS[0],t1=EX0+EXP*2.2;const n=Math.ceil((t1-t0)*PH.rate)+1,steps=Math.round(1/PH.dt/PH.rate);
   const out={t0,n,pos:new Float32Array(n*NCH*2*3),quat:new Float32Array(n*NCH*2*4),born:[]};
   const spawn=(tt)=>{excPose(tt);exc.g.updateMatrixWorld(true);const tip=exc.tip.getWorldPosition(V());excPose(tt-.05);exc.g.updateMatrixWorld(true);const tip0=exc.tip.getWorldPosition(V());const vel=tip.clone().sub(tip0).multiplyScalar(20);
-    for(let i=0;i<NCH;i++){const hx=.14+r()*.16,hy=.12+r()*.12,hz=.14+r()*.16;const b=new CANNON.Body({mass:200,material:mat,linearDamping:.05,angularDamping:.1,sleepSpeedLimit:.15,sleepTimeLimit:.4});
-      b.addShape(new CANNON.Box(new CANNON.Vec3(hx,hy,hz)));b.position.set(tip.x+(r()-.5)*.8,tip.y+(r()-.3)*.6,tip.z+(r()-.5)*.8);b.quaternion.setFromEuler(r()*6,r()*6,r()*6);
-      b.velocity.set(vel.x*.6+(r()-.5)*.8,-.5-r()*1.2,vel.z*.6+(r()-.5)*.8);b.angularVelocity.set((r()-.5)*4,(r()-.5)*4,(r()-.5)*4);w.addBody(b);bodies.push(b);size.push([hx,hy,hz]);out.born.push(tt)}};
+    for(let i=0;i<NCH;i++){const hx=.1+r()*.1,hy=.08+r()*.1,hz=.1+r()*.1;const b=new CANNON.Body({mass:150,material:mat,linearDamping:.05,angularDamping:.1,sleepSpeedLimit:.15,sleepTimeLimit:.4});
+      const gx=i%3-1,gy=Math.floor(i/9),gz=Math.floor(i/3)%3-1;   // a loose clump, no overlaps at release
+      b.addShape(new CANNON.Box(new CANNON.Vec3(hx,hy,hz)));b.position.set(tip.x+gx*.5+(r()-.5)*.06,tip.y+.15+gy*.45,tip.z+gz*.5+(r()-.5)*.06);b.quaternion.setFromEuler(r()*6,r()*6,r()*6);
+      b.velocity.set(vel.x*.5+(r()-.5)*.5,-.3-r()*.6,vel.z*.5+(r()-.5)*.5);b.angularVelocity.set((r()-.5)*3,(r()-.5)*3,(r()-.5)*3);w.addBody(b);bodies.push(b);size.push([hx,hy,hz]);out.born.push(tt)}};
   let di=0;
   for(let i=0;i<n;i++){const tt=t0+i/PH.rate;while(di<DUMPS.length&&tt>=DUMPS[di]){spawn(DUMPS[di]);di++}
     for(let s=0;s<(i===0?0:steps);s++)w.step(PH.dt);
@@ -790,9 +813,9 @@ const SHOTS=[
   pos:[V(-6.4,3.05,6.0),V(-3.0,2.75,2.0),V(.5,2.02,-3.5),V(5.2,2.55,.25),V(9.7,2.6,0)],
   tgt:[V(.4,2.9,-6.5),V(.1,2.95,-6.6),V(.93,1.08,-4.86),V(10,2.45,-.1),V(16,2.3,0)],fov:[46,46]},
  {t0:8.4,t1:11.75,ts:[8.4,10.0,11.75],h0:false,pos:[null,V(-92,26,46),V(-63,8.6,16.5)],tgt:[null,V(-46,4,8),V(-43,2.5,4.4)],fov:[46,40]},
- {t0:11.75,t1:15.6,ts:[11.75,15.6],pos:[V(-9.5,7.6,34.5),V(-13,6.6,32.2)],tgt:[V(-29.5,1.9,15.6),V(-30,1.6,15.2)],fov:[38,38],lin:true},
+ {t0:11.75,t1:15.6,ts:[11.75,15.6],pos:[V(-11,7.8,35.5),V(-14,6.9,33.2)],tgt:[V(-31,2.2,15.6),V(-31.5,2.0,15.2)],fov:[38,38],lin:true,sx:.13},
  {t0:15.6,t1:21.6,ts:[15.6,18.6,21.6],pos:[V(-62,44,84),V(-96,46,26),V(-90,44,-46)],tgt:[V(2,6,-2),V(2,7,-2),V(0,8,-6)],fov:[32,32],sx:.07},
- {t0:21.6,t1:27.4,ts:[21.6,27.4],pos:[V(-60,16,-70),V(-53,17,-65)],tgt:[V(-15,12.5,-23),V(-14.5,12,-21)],fov:[40,38],lin:true},
+ {t0:21.6,t1:27.4,ts:[21.6,27.4],pos:[V(-47,11.5,-47),V(-42.5,12.5,-43.5)],tgt:[V(-17.5,12.8,-15.5),V(-16.5,12.4,-14.5)],fov:[42,40],lin:true},
  {t0:27.4,t1:31.9,ts:[27.4,31.9],h1:false,pos:[V(-70,5.5,64),V(-52,8.5,62)],tgt:[V(-6,9.5,0),V(-3,9.5,0)],fov:[34,34],sx:.05},
  {t0:31.9,t1:52.9,ts:[31.9,35.6,43.3,45.3,52.9],h0:false,pos:[V(-52,8.5,62),V(-16,13.5,50),V(-6,12.8,41),V(4,19.5,64),V(7,20,66)],tgt:[V(-3,9.5,0),V(-3,9.6,-3),V(-4,9.4,-3),V(0,5.2,-4),V(-1,5.2,-4)],fov:[34,34]},
  {t0:52.9,t1:61.7,ts:[52.9,61.7],pos:[V(0,30,54),V(0,29.4,52.6)],tgt:[V(0,0,-2),V(0,0,-2)],fov:[26,26],off:PROOF,lin:true},
@@ -827,7 +850,7 @@ function render(t){
   if(inProof)aimSun(PROOF,48);else if(inHK)aimSun(V(HK.x-6,0,HK.z),70);else aimSun(V(2,0,-4),76);
   ext.fog.near=inProof?1e5:260;
   /* --- construction state --- */
-  IAS.forEach(a=>a.update(t));
+  IAS.forEach(a=>a.update(t));cars(t);
   const d=2.6*sm(prog(t,T.exc0,T.exc1));
   pitLid.visible=t<T.exc0;pit.visible=t>=T.exc0&&t<T.fdn1+.2;pit.userData.floor.position.y=-d;pit.userData.walls.scale.y=Math.max(d,.001);
   const rk=eo(prog(t,T.fdn0,T.fdn1-.25));raft.visible=rk>0;raft.scale.y=Math.max(rk,.001);
@@ -850,7 +873,7 @@ function render(t){
   const s=(t-LIFT.f0)*LIFT.speed;
   if(t<LIFT.f0){const u=prog(t,15.6,LIFT.f0);th=P0.th+.95*Math.sin(u*Math.PI*2)*sm(prog(t,15.6,16.4));r=P0.r-6*Math.sin(u*Math.PI*4)*sm(prog(t,15.6,16.4));L=L0-9*Math.pow(Math.sin(u*Math.PI*2),2)}
   else if(s<=LIFT.dur){sampleLift(s,LS);const pp=polar(LS.t);th=pp.th;r=pp.r;unitOn=true}
-  else{th=P1.th;r=P1.r;L=lerp(Lfin,7,sm(prog(t,27.45,28.1)))}
+  else{th=P2.th;r=P2.r;L=lerp(Lfin,7,sm(prog(t,27.45,28.1)))}
   crane.slew.rotation.y=th;crane.trolley.position.x=r;
   trolP=trolleyPos(th,r);
   if(unitOn){hookP.copy(LS.h);liftUnit.position.copy(LS.p);liftUnit.quaternion.copy(LS.q)}else hookP.copy(trolP).setY(trolP.y-L);
@@ -898,7 +921,7 @@ function render(t){
 function overlay(t){
   setO($('veil'),Math.max(fade(t,52.35,53.4,.5),fade(t,61.15,62.25,.5),prog(t,66.3,66.9)));
   // captions
-  setO($('c1'),fade(t,.8,6.9));setO($('c2'),fade(t,9.6,26.9));setO($('c3'),fade(t,32.4,43.4));setO($('c4'),fade(t,43.7,52.4));
+  setO($('c1'),fade(t,.8,6.9));setO($('c2'),fade(t,9.6,21.35));setO($('c3'),fade(t,32.4,43.4));setO($('c4'),fade(t,43.7,52.4));
   // leaders on the 3D world
   const docW=ch.localToWorld(V(.9,1.13,-4.85));
   placeLeader(LBL.decision,proj(docW),560,150,fade(t,4.5,7.4,.4),t,4.35);
