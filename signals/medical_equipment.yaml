@@ -1,0 +1,33 @@
+id: medical_equipment
+name: Whole-building health construction -> medical-equipment call (CPV 331)
+registry_status: hypothesis          # from industries/medical_equipment_st01_check.py, never held out
+hypothesis: >
+  When a buyer's first whole-building construction notice is for a health building (hospital, clinic, health centre),
+  the same buyer publishes a medical-equipment call (CPV 331, not consumables 3314) afterwards, inside a window learned
+  from earlier buildings.
+trigger:
+  notice_types: [competition, award]
+  cpv_prefixes: ["4521", "45453", "45454"]
+  exclude_cpv_prefixes: ["331"]
+  title_regex: "hospital|sairaala|terveys|health|klinik|clinic|sykehus|sykehjem|sjukhus|vårdcentral|ospedal|hôpital|hopital|ziekenhuis|szpital|spital|krankenhaus|lääkäri|poliklin|centre hospitalier|\\bchu\\b|\\bchr\\b|salud|sanit|saude|saúde"
+  title_regex_or_cpv_prefixes: ["452151"]
+  first_per_buyer: true
+  anchor: notice_date
+follow_on:
+  notice_types: [competition]
+  cpv_prefixes: ["331"]
+  match_exclude_code_prefixes: ["3314"]
+  exclude_cpv_prefixes: ["4521", "45453", "45454"]
+linkage:
+  buyer: matcher_v3
+  project: title_tokens              # strict level: also repeat a distinctive project word
+  primary: buyer                     # H's check is buyer-level; project level is shown in the tuning table
+horizon: { min_lag_days: 20, max_lag_days: 365 }
+observable_from: 2025-12-01          # TED history starts Dec 2025; only 39 CPV-331 calls exist before 2026
+# Only 12 whole-building health first notices exist before 2025 (2 followed), so a window cannot be fitted on a train split.
+# The window is a stated PRIOR (5..12 months), set before scoring. Disclosure: the author had seen the descriptive lag
+# summary in industries/medical_equipment_st01_check.out.txt (median ~11 months), so the prior is informed by the same
+# dataset; treat the result as a first look, not an independent test.
+window: { mode: fixed, lo_days: 150, hi_days: 365 }
+split:
+  test:  { first: 2025-01-01, last: auto }

@@ -1,0 +1,28 @@
+id: st01_furniture
+name: Construction notice -> fit-out call (furniture and other fit-out)
+registry_status: calibrated          # ST01 in schema/signal_types.yaml; this lab run re-tests it
+hypothesis: >
+  When a buyer publishes a whole-building construction notice for a furniture-relevant building (new build,
+  extension or renovation), the same buyer later publishes a fit-out call (CPV 39, 30, 32, 33, 37, 38, 44)
+  for the same project, inside a window learned from earlier buildings.
+trigger:
+  notice_types: [prior_info, competition, award]
+  cpv_prefixes: ["4521", "45453", "45454"]
+  work_type: [new build, extension, renovation]
+  title_exclude_regex: "piscin|swimming|uimahal|svømme|schwimm|piscina|palestra|sports|sport|idrett|liikunta|areena|stadion|gymnase|polideport|parking|garage|depot|varikko|bridge|silta"
+  anchor: notice_date
+  cpv_scope: notice
+follow_on:
+  notice_types: [prior_info, competition, award]
+  cpv_prefixes: ["39", "30", "32", "38", "33", "44", "37"]
+  exclude_cpv_prefixes: ["45"]
+  cpv_scope: notice
+linkage:
+  buyer: matcher_v3
+  project: title_tokens
+  primary: project
+horizon: { min_lag_days: 20, max_lag_days: 1100 }
+window: { mode: fitted, quantiles: [0.10, 0.90], min_train_followed: 10 }
+split:
+  train: { last: 2021-12-31 }
+  test:  { first: 2022-01-01, last: auto }

@@ -1,0 +1,25 @@
+id: retender_contract_end
+name: Contract end date -> same-buyer, same-division re-tender
+registry_status: hypothesis          # Viran's own signal; not in schema/signal_types.yaml yet
+hypothesis: >
+  A buyer who has awarded a contract that ends on date E publishes a new call in the same CPV division, inside a
+  window around E (typically some months before it). The end date is read from award lots (contract_end, or
+  contract_start + duration). The window is a stated PRIOR (-180..+90 days around the end), not fitted: the dataset
+  has no contract end dates before 2026 to train on.
+trigger:
+  notice_types: [award]
+  anchor: contract_end
+  include_max_renewals: false        # base end is the anchor; the renewals variant is a diagnostic below
+linkage:
+  buyer: matcher_v3
+  same_cpv_division: true
+  project: title_tokens
+  primary: buyer
+follow_on:
+  notice_types: [competition, prior_info]
+horizon: { min_lag_days: -365, max_lag_days: 90 }
+observable_from: 2025-12-01          # TED history starts Dec 2025; earlier follow-ons are mostly not in the dataset
+window: { mode: fixed, lo_days: -180, hi_days: 90 }
+renewals_diagnostic: true
+split:
+  test: { first: 2025-12-01, last: auto }
