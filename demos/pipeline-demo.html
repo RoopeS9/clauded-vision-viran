@@ -170,7 +170,7 @@ footer { font-size: 12.5px; color: var(--muted); }
     <ul class="notes">
       <li><b>Real:</b> notices from the Viran dataset and Hilma's live API, pages read by Claude, every quote checked word for word against a saved copy, and windows computed by the frozen rules. The Ikaalinen case passes all verifier checks, including the cross-check against Hilma.</li>
       <li><b>Noodi:</b> 23 quotes from three Noodi pages (the 2024 contract news, the 2026 completion news and the university's 2024 news) were extracted and checked. The university's own 2024 news dates the whole programme to 2027, while SRV dates the new building to summer 2026. The clock uses the building's date.</li>
-      <li><b>Honest limits:</b> Ikaalinen helped set the finish-date rule, so it shows the idea works but doesn't prove how often. The construction-only rule missed it (the tender came 2 months before its window). The AV/IT branch uses a draft playbook that hasn't been tested.</li>
+      <li><b>Honest limits:</b> Noodi and Ikaalinen were training points for the Finnish furniture window (17 to 8 months before completion), so they show the idea works but do not prove how often. On new Finnish cases (held-out round 2) 3 of 4 dated calls fell inside it; ST02 stays a hypothesis until there are 20. The construction-only rule missed Ikaalinen (the tender came 2 months before its window). The AV/IT branch uses a draft playbook that hasn't been tested.</li>
       <li><b>Buying route:</b> Hilma tells us whether the buyer has its own framework or DPS, and which central ones exist. It can't tell us whether a city actually uses Hansel's or Tuomi's systems. That stays a question for the buyer.</li>
     </ul>
   </section>
@@ -192,13 +192,13 @@ const CASES = {
     },
     positions: [
       { id: 'furn', name: 'Furniture supplier', light: 'green', text: 'Lab furniture: open call 21.12.2025, inside the window ✓. Office furniture: the university\'s own framework.' },
-      { id: 'lab', name: 'Lab instrument vendor', light: 'green', text: '10 equipment tenders, Mar–Oct 2026: 8 inside the window, 2 right after handover.',
-        list: [['2026-03-17', 'Lab washers (for the new laboratory facility)', 'https://www.hankintailmoitukset.fi/fi/public/procedure/29325/enotice/43988/'], ['2026-04-22', 'Cold storage, 61 units, €351k → Labo Line Oy', 'https://www.hankintailmoitukset.fi/fi/public/procedure/31374/enotice/47032/'],
+      { id: 'lab', name: 'Lab instrument vendor', light: 'green', text: '9 Noodi-named equipment tenders, Mar–Oct 2026: 7 inside the window, 2 right after handover.',
+        list: [['2026-03-17', 'Lab washers (for the new laboratory facility)', 'https://www.hankintailmoitukset.fi/fi/public/procedure/29325/enotice/43988/'], ['2026-04-22', 'Cold storage, 61 units, €323k awarded (budget €351k) → Labo Line Oy', 'https://www.hankintailmoitukset.fi/fi/public/procedure/31374/enotice/47032/'],
                ['2026-05-17', 'Biosafety cabinets and glove boxes, €212k', 'https://www.hankintailmoitukset.fi/fi/public/procedure/32751/enotice/49199/'], ['2026-06-01', 'Grinding and polishing machines', 'https://www.hankintailmoitukset.fi/fi/public/procedure/33554/enotice/50452/'],
-               ['2026-06-16', 'Metallographic sample preparation', 'https://www.hankintailmoitukset.fi/fi/public/procedure/34340/enotice/51789/'], ['2026-06-29', 'Shaking and CO2 incubators, €130k', 'https://www.hankintailmoitukset.fi/fi/public/procedure/34817/enotice/52641/'],
+               ['2026-06-29', 'Shaking and CO2 incubators, €130k', 'https://www.hankintailmoitukset.fi/fi/public/procedure/34817/enotice/52641/'],
                ['2026-07-08', 'Heating cabinets and chamber furnaces', 'https://www.hankintailmoitukset.fi/fi/public/procedure/35190/enotice/53315/'], ['2026-08-08', 'Sterilizing and drying devices', 'https://www.hankintailmoitukset.fi/fi/public/procedure/35760/enotice/54453/'],
                ['2026-09-28', 'Vibration isolation tables (optical tables)', 'https://www.hankintailmoitukset.fi/fi/public/procedure/37784/enotice/58041/'], ['2026-10-19', 'Freeze dryers and vacuum ovens', 'https://www.hankintailmoitukset.fi/fi/public/procedure/38853/enotice/59741/']],
-        note: 'Instruments keep coming for a few months after handover. That supports the lab playbook\'s longer clock (9 months before to 3 months after completion).' },
+        note: 'Instruments keep coming for a few months after handover. That supports the lab playbook\'s longer clock (9 months before to 3 months after completion); the Finnish 17-to-8-month window was fitted on furniture only. A tenth tender (metallographic, 16 Jun 2026) is not listed: its text never says Noodi.' },
       { id: 'av', name: 'AV / IT / security integrator', light: 'green', text: 'Tendered separately by the university, inside the window.',
         list: [['2026-03-20', 'Gas and environmental monitoring system', 'https://www.hankintailmoitukset.fi/fi/public/procedure/28584/enotice/44344/'], ['2026-05-08', 'Surveillance cameras, installed', 'https://www.hankintailmoitukset.fi/fi/public/procedure/31862/enotice/48563/']],
         note: 'The draft AV/IT playbook assumed this work would sit inside the builder\'s contract. Here it was tendered separately: a correction for the reviewer.' },
@@ -219,7 +219,7 @@ const CASES = {
                 ['framework', 'Toimistokalusteiden puitejärjestely (university, 2022/2023)', 'https://tarjouspalvelu.fi/tampereenamk?id=413640&tpk=e6a3785b-202d-4c96-9e4b-35e2a9c7353a']],
         after: 'The loop: for office furniture, the move is to partner with a framework holder now and get ready for the framework\'s re-tender (around 2027).' },
       access: 'Lab furniture: meet the faculties\' lab coordinators from mid-2025, while the lab layouts are being fixed. Office furniture: partner with a framework holder.',
-      contract: { big: '593 days', text: 'From the first finish date (7.5.2024) to the lab-furniture call (21.12.2025), inside the predicted window (30 Nov 2025 – 31 Aug 2026). Awarded 12.11.2026 to Visu Kaluste Oy, Ergotekniikka Oy Tuolitalo and Putkiaivot Oy.',
+      contract: { big: '593 days', text: 'From the first finish date (7.5.2024) to the lab-furniture call (21.12.2025), inside the predicted furniture window (31 Mar – 31 Dec 2025, completion minus 17 to 8 months). Noodi was a training point for that window, so this illustrates the method and does not prove it. Awarded 12.11.2026 to Visu Kaluste Oy, Ergotekniikka Oy Tuolitalo and Putkiaivot Oy.',
         award: ['Award notice (12.11.2026)', 'https://www.hankintailmoitukset.fi/fi/public/procedure/24827/enotice/61695/'] },
     },
   },
@@ -233,7 +233,7 @@ const CASES = {
       intent: { sub: 'Procurement plans', ev: [] },
     },
     positions: [
-      { id: 'furn', name: 'Furniture supplier', light: 'green', text: 'Window Feb–Nov 2026. Green from Aug 2025. The tender came in Mar 2026 ✓' },
+      { id: 'furn', name: 'Furniture supplier', light: 'green', text: 'Window 30 Jun 2025 – 30 Mar 2026. Green from the day Peab gave the finish date (16 Jun 2025). The tender came 13 Mar 2026 ✓' },
       { id: 'mod', name: 'Modular building seller', light: 'off', text: 'No temporary premises needed: the extension was built next to the working school.' },
       { id: 'av', name: 'AV / IT integrator', light: 'off', text: 'Draft playbook: systems sit in Peab\'s design-and-build contract. Outcome not checked.' },
       { id: 'build', name: 'Builder', light: 'off', text: 'Done: Peab Oy won against 3 other bids (6.9.2025).', link: H('15867/enotice/29350') },
@@ -253,8 +253,8 @@ const CASES = {
                 ['framework', 'Tuomi Logistiikka: Oppimistilojen kalusteet (2024)', 'https://tarjouspalvelu.fi/tuomilogistiikka?id=521799&tpk=6e28d412-86ef-4492-a5ea-c6c99c3a903a'],
                 ['framework', 'Tuomi Logistiikka: Lastenkalusteet (2024)', 'https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6']],
         after: 'What happened: the city ran its own open call, so the route was OPEN.' },
-      access: 'Open call expected. From September 2025, meet the city\'s education office about the new building\'s furniture, before the specification is written.',
-      contract: { big: '270 days', text: 'From the first finish date (16.6.2025) to the furniture call (13.3.2026). Inside the predicted window (28 Feb – 30 Nov 2026). The construction-only rule would have expected it from May 2026, too late.' },
+      access: 'Open call expected. From June 2025, meet the city\'s education office about the new building\'s furniture, before the specification is written.',
+      contract: { big: '270 days', text: 'From the first finish date (16.6.2025) to the furniture call (13.3.2026). Inside the predicted window (30 Jun 2025 – 30 Mar 2026). Ikaalinen was a training point for that window, so this illustrates the method and does not prove it. The construction-only rule would have expected it from May 2026, too late.' },
     },
   },
   jar: {
@@ -267,7 +267,7 @@ const CASES = {
       intent: { sub: 'Procurement plans', ev: [] },
     },
     positions: [
-      { id: 'furn', name: 'Furniture supplier', light: 'green', text: 'Window Apr 2027 – Jan 2028. Green since 30 Oct 2026: act now.' },
+      { id: 'furn', name: 'Furniture supplier', light: 'green', text: 'Window 31 Aug 2026 – 31 May 2027, open now. Green: act now.' },
       { id: 'mod', name: 'Modular building seller', light: 'red', text: 'No module need: pupils move to the empty Vihtakatu school.', link: 'https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke' },
       { id: 'av', name: 'AV / IT integrator', light: 'green', text: 'Draft playbook: building systems are in Raspal\'s contract. Ask Raspal about its subcontracts now.' },
       { id: 'build', name: 'Builder', light: 'off', text: 'Done: Raspal Oy won against 11 other bids.', link: H('32371/enotice/60890') },
@@ -287,7 +287,7 @@ const CASES = {
                 ['framework', 'Tuomi Logistiikka: Lastenkalusteet (2024)', 'https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6']],
         after: 'Next step: ask the city whether it will run its own call or use a central system. Renovations also often reuse old furniture: about a third were followed by a furniture tender.' },
       access: 'Join the Hansel school-furniture DPS now (it\'s open to new suppliers at any time), and contact the city\'s education office about the renovation\'s furniture.',
-      contract: { big: 'pending', text: 'Expected between the end of April 2027 and January 2028. We\'ll know if the prediction was right in 2027.' },
+      contract: { big: 'pending', text: 'Expected between 31 Aug 2026 and 31 May 2027 (completion early 2028 minus 17 to 8 months). We\'ll know if the prediction was right in 2027.' },
     },
   },
 };
@@ -305,7 +305,7 @@ const fmtM = d => d.toLocaleDateString('en-GB', { month: 'short', year: 'numeric
 const addM = (d, m) => { const x = new Date(d); const day = x.getDate(); x.setDate(1); x.setMonth(x.getMonth() + m); const last = new Date(x.getFullYear(), x.getMonth() + 1, 0).getDate(); x.setDate(Math.min(day, last)); return x; };
 const months = (a, b) => (b - a) / (864e5 * 30.44);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const ST01 = [13, 29], ST02 = [-9, 0], RUNWAY = 6;
+const ST01 = [13, 29], ST02 = [-17, -8], RUNWAY = 6;
 
 let cur = 'noo', pos = 'furn';
 
@@ -348,7 +348,7 @@ function renderProcess() {
       <p class="eli5">Furniture listens to <b>Change</b> (the building and its finish date), <b>Expiry</b> (a furniture system ending) and <b>Intent</b> (a procurement plan). Money reaches it through the building budget.</p></div>
     <div class="vwire"></div>
     <div class="step"><div class="step-h"><span class="n">2</span><h2>Clock: when will the furniture tender come?</h2></div>
-      <p class="eli5">Rough rule: 13–29 months after the construction tender. Sharp rule: in the last 9 months before the building is finished. Drag the slider to replay what we knew on each day.</p>
+      <p class="eli5">Rough rule: 13–29 months after the construction tender. Sharp rule for Finnish furniture: 17 to 8 months before the building is finished. Drag the slider to replay what we knew on each day.</p>
       <div class="legend"><span><i style="background:var(--win-wide)"></i>rough window</span><span><i style="background:var(--win-tight)"></i>sharp window</span>${F.outcome ? '<span><i style="background:var(--contract-line)"></i>the real tender</span>' : ''}</div>
       <div class="tl-wrap"><div class="tl" id="timeline"></div></div>
       <div class="player"><div class="light" aria-hidden="true"><i class="r"></i><i class="y"></i><i class="g"></i></div>
@@ -404,7 +404,7 @@ function drawTimeline(F, asof) {
     g += `<a href="${e.url}" target="_blank"><line x1="${xx}" x2="${xx}" y1="${yy}" y2="84" stroke="${css('--line')}"/><circle cx="${xx}" cy="${yy}" r="6" fill="${on ? css('--accent') : css('--surface')}" stroke="${css('--accent')}" stroke-width="2"><title>${esc(e.label)} (${fmt(D(e.d))})</title></circle><text x="${xx + 9}" y="${yy + 4}" style="fill:${on ? css('--fg') : css('--muted')}">${e.short}</text></a>`;
   });
   const call = F.events.find(e => e.st01), comp = F.events.find(e => e.completion);
-  const w1 = [addM(D(call.d), ST01[0]), addM(D(call.d), ST01[1])], c = D(comp.completion), w2 = [addM(c, ST02[0]), c];
+  const w1 = [addM(D(call.d), ST01[0]), addM(D(call.d), ST01[1])], c = D(comp.completion), w2 = [addM(c, ST02[0]), addM(c, ST02[1])];
   g += `<rect x="${x(w1[0])}" y="104" width="${Math.max(2, x(w1[1]) - x(w1[0]))}" height="13" rx="4" fill="${css('--win-wide')}"/>`;
   g += `<rect x="${x(w2[0])}" y="124" width="${x(w2[1]) - x(w2[0])}" height="13" rx="4" fill="${css('--win-tight')}"/>`;
   const gf = addM(w2[0], -RUNWAY);

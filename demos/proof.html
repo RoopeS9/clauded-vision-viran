@@ -61,6 +61,7 @@ code { font-family: var(--mono); font-size: 12px; overflow-wrap: anywhere; }
 .tl { position: relative; height: 64px; margin: 4px 6px 0; }
 .tl .axis { position: absolute; left: 0; right: 0; top: 30px; height: 2px; background: var(--wire); }
 .tl .win { position: absolute; top: 18px; height: 26px; background: var(--win-wide); border-radius: 4px; opacity: .85; }
+.tl .win.w2 { background: var(--contract); border: 1px solid var(--contract-line); opacity: 1; }
 .tl .tick { position: absolute; top: 44px; width: 1px; height: 8px; background: var(--wire); }
 .tl .tick b { position: absolute; top: 9px; left: 0; transform: translateX(-50%); font: 400 10.5px var(--mono); color: var(--muted); white-space: nowrap; }
 .tl .mk { position: absolute; top: 31px; width: 12px; height: 12px; transform: translate(-50%, -50%) rotate(45deg); border: 2px solid var(--surface); }
@@ -106,7 +107,7 @@ th { font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-tr
 tr:last-child td { border-bottom: 0; }
 td.mono, td .mono { font-family: var(--mono); font-size: 12px; white-space: nowrap; }
 td .pill { white-space: normal; } td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
-.t-tune { min-width: 640px; } .t-reg { min-width: 640px; } .t-chk { min-width: 560px; } .t-steps { min-width: 600px; } .t-ho { min-width: 760px; }
+.t-live { min-width: 760px; } .t-tune { min-width: 640px; } .t-reg { min-width: 640px; } .t-chk { min-width: 560px; } .t-steps { min-width: 600px; } .t-ho { min-width: 760px; }
 
 ol.loop { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; counter-reset: l; }
 ol.loop li { counter-increment: l; border: 1px solid var(--line); border-radius: 9px; padding: 10px; display: grid; gap: 3px; align-content: start; font-size: 13px; }
@@ -254,7 +255,22 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
     </div>
     <div id="cases" style="display:grid;gap:14px"></div>
 
-    <div class="callout"><b>Read this before the numbers.</b> These four are <i>worked examples</i>: we studied them by hand while building the rules, so they show the method works but never count in a score. A person has not yet confirmed the hits. The scored tests are the held-out ones below.</div>
+    <article class="node lead" id="live">
+      <div class="node-h"><h3>Live now: six predictions made today, 28 Nov 2026</h3><span class="pill p-off">not scored</span></div>
+      <p class="note">Public buildings with a stated completion and no named furniture call yet. Finnish window (17 to 8 months before completion), light per the supplier profile. The call has not happened, so these are predictions, and each is a future test of the rule.</p>
+      <div class="tbl-wrap"><table class="t-live"><thead><tr><th>Project</th><th>Buyer</th><th>Completion stated</th><th>Furniture window</th><th>Buying route</th><th>Light today</th></tr></thead><tbody>
+        <tr><td>Halkokari school and daycare, EUR 28M</td><td>Kokkolan kaupunki</td><td>April 2028</td><td class="num">30 Nov 2026 to 30 Aug 2027 (opens in 2 days)</td><td>Open</td><td><span class="pill p-go">green</span></td></tr>
+        <tr><td>Tays child psychiatry building</td><td>Pirkanmaan hyvinvointialue</td><td>early 2028</td><td class="num">31 Oct 2026 to 31 Jul 2027 (open)</td><td>Open (thin history)</td><td><span class="pill p-go">green</span></td></tr>
+        <tr><td>Mankala school renovation, Järvenpää</td><td>Järvenpään kaupunki</td><td>in use Jan 2028</td><td class="num">31 Aug 2026 to 31 May 2027 (open)</td><td>Unclear (Hansel and Tuomi DPSs exist)</td><td><span class="pill p-go">green</span></td></tr>
+        <tr><td>OYS L-building, child psychiatry and hospital school</td><td>Pohjois-Pohjanmaan hyvinvointialue</td><td>autumn 2027</td><td class="num">30 Jun 2026 to 30 Mar 2027</td><td>Framework (Monetra Oulu)</td><td><span class="pill p-wait">yellow for outsiders</span></td></tr>
+        <tr><td>Valtari school, Ii</td><td>Iin kunta</td><td>autumn term 2027</td><td class="num">31 Mar to 31 Dec 2026 (closes in 33 days)</td><td>Framework (Monetra)</td><td><span class="pill p-wait">yellow for outsiders</span></td></tr>
+        <tr><td>Kamppi health centre, Helsinki</td><td>Helsingin kaupunki</td><td>spring 2027</td><td class="num">31 Dec 2025 to 30 Sep 2026 (closed)</td><td>Framework</td><td><span class="pill p-stop">red</span></td></tr>
+      </tbody></table></div>
+      <p class="note">Pohde and Ii are green for a supplier already on the framework; for an outsider a framework caps the light at yellow (ST09). Kamppi is red because the window closed with no named call. If the call turns up inside Helsinki's frameworks it stays invisible, as in 18 of 29 held-out buildings. That is a test of the rule, not a tuning.</p>
+      <p class="src">Source: cases/live/README.md and the six files beside it; HANDOFF.md. Today = 28 Nov 2026, six-month runway.</p>
+    </article>
+
+    <div class="callout"><b>Read this before the numbers.</b> These four are <i>worked examples</i>: we studied them by hand while building the rules, so they show the method works but never count in a score. Noodi and Ikaalinen were also training points for the Finnish furniture window (17 to 8 months before completion), so their hits illustrate and do not prove it. A person has not yet confirmed the hits. The scored tests are the held-out ones below.</div>
 
   </section>
 
@@ -398,29 +414,29 @@ const days = (a, b) => Math.round((D(b) - D(a)) / 864e5);
 const CASES = [
   { id: 'noodi', lead: true, name: 'Noodi, Tampere University lab building', buyer: 'Tampereen korkeakoulusäätiö', tag: ['p-go', 'hit · 593 days'],
     range: ['2024-03-01', '2026-12-31'],
-    say: '2024-05-07', win: ['2025-11-30', '2026-08-31'], handover: ['2026-08-31', 'handover Aug 2026'],
+    say: '2024-05-07', win: ['2025-03-31', '2025-12-31'], win2: ['2025-11-30', '2026-08-31'], handover: ['2026-08-31', 'handover Aug 2026'],
     calls: [['2025-12-21', 'in', 'lg'],
       ['2026-03-17', 'in'], ['2026-04-22', 'in'], ['2026-05-17', 'in'], ['2026-06-01', 'in'], ['2026-06-29', 'in'], ['2026-07-08', 'in'], ['2026-08-08', 'in'], ['2026-09-28', 'out'], ['2026-10-19', 'out']],
     supplier: 'Tender for lab furniture (CPV 39) and lab equipment (CPV 38).',
     quote: 'Uudisosan rakennustyöt aloitetaan syksyllä 2024 ja Research Hub valmistuu kesällä 2026.',
     en: 'Construction of the new building will begin in autumn 2024 and the Research Hub will be completed in summer 2026.',
     quoteSrc: ['SRV investor release, 7 May 2024', 'https://www.srv.fi/srv-yrityksena/ajankohtaista/sijoittajauutinen/srv-toteuttaa-research-hubin-tampereen-sahkotalon-yhteyteen-ja-peruskorjaa-vanhan-rakennuksen-4814210'],
-    winText: '30 Nov 2025 to 31 Aug 2026', winWhy: 'stated completion (summer 2026) minus 0 to 9 months. Light turned green 1 Jun 2025.',
-    call: '<b>Lab furniture:</b> call published 21 Dec 2025, inside the window. <b>Lab equipment:</b> 9 tenders naming Noodi, <b>7 inside the window, 2 after it</b> (28 Sep, 19 Oct; the building was handed over in Aug).',
+    winText: 'Furniture: 31 Mar to 31 Dec 2025', winWhy: 'stated completion (summer 2026) minus 17 to 8 months, the Finnish furniture window. Light green from 30 Sep 2024, when the window was 6 months away. Lab equipment keeps 30 Nov 2025 to 31 Aug 2026 (0 to 9 months before completion), because the Finnish window was fitted on furniture only.',
+    call: '<b>Lab furniture:</b> call published 21 Dec 2025, inside the furniture window (10 days before it closed). <b>Lab equipment:</b> 9 tenders naming Noodi, <b>7 inside its window, 2 after it</b> (28 Sep, 19 Oct; the building was handed over in Aug).',
     callSrc: [['Hilma 37017', H(24827, 37017)], ['43988', H(29325, 43988)], ['59741', H(38853, 59741)]],
     lead_days: 593, bid: 43, bidText: 'Furniture call: published 21 Dec 2025, bids due 2 Feb 2026, 43 calendar days (six weeks). Bids received per lot: 5, 3, 2, 3.',
-    foot: 'A tenth equipment tender (metallographic, 16 Jun 2026) is left out of the 9: its text never says Noodi, the link is inferred. Noodi-named awards total EUR 1.28M (13 calls, 40 lots; 4 calls not yet awarded), lab furniture about EUR 0.29M (analysis/money/money_line.md). Two Noodi-named tenders for CCTV and gas monitoring are not lab equipment, so not scored. Source: cases/noodi_summary.md, cases/noodi_research_hub.json.' },
+    foot: 'Noodi was also a training point for the Finnish furniture window, so its furniture hit illustrates, not proves. A tenth equipment tender (metallographic, 16 Jun 2026) is left out of the 9: its text never says Noodi, the link is inferred. Noodi-named awards total EUR 1.28M (13 calls, 40 lots; 4 calls not yet awarded), lab furniture about EUR 0.29M (analysis/money/money_line.md). Two Noodi-named tenders for CCTV and gas monitoring are not lab equipment, so not scored. Source: cases/noodi_summary.md, cases/noodi_research_hub.json.' },
   { id: 'ikaalinen', name: 'Valkean ruusun koulu extension, Ikaalinen', buyer: 'Ikaalisten kaupunki', tag: ['p-go', 'hit · 270 days'],
     range: ['2025-04-01', '2026-12-31'],
-    say: '2025-06-16', win: ['2026-02-28', '2026-11-30'], calls: [['2026-03-13', 'in', 'lg']],
+    say: '2025-06-16', win: ['2025-06-30', '2026-03-30'], calls: [['2026-03-13', 'in', 'lg']],
     supplier: 'Tender for loose school furniture (CPV 39).',
     quote: 'Projekti käynnistyy syksyllä 2025 ja valmistuu syksyllä 2026.',
     en: 'The project starts in autumn 2025 and will be completed in autumn 2026.',
     quoteSrc: ['Peab press release, 16 Jun 2025', 'https://peab.fi/peab/ajankohtaista/peab-rakentaa-valkean-ruusun-koulun-laajennusosan-ikaalisten-kaupungille/'],
-    winText: '28 Feb to 30 Nov 2026', winWhy: 'completion (autumn 2026) minus 0 to 9 months. Green from 1 Sep 2025.',
-    call: '<b>School furniture</b> call published 13 Mar 2026, inside the window.', callSrc: [['dataset hilma:FI:43609_20260313', null]],
+    winText: '30 Jun 2025 to 30 Mar 2026', winWhy: 'completion (autumn 2026) minus 17 to 8 months, the Finnish furniture window. Light green from the day of the statement, because the window opened 0.5 months later.',
+    call: '<b>School furniture</b> call published 13 Mar 2026, inside the window (17 days before it closed).', callSrc: [['dataset hilma:FI:43609_20260313', null]],
     lead_days: 270, bid: 16, bidText: 'Bids due 29 Mar 2026: 16 days.',
-    foot: 'Ikaalinen helped set the ST02 rule, so it illustrates the method and does not prove the rate. Source: cases/ikaalinen_school.json (passes verify.py with the dataset cross-check).' },
+    foot: 'Ikaalinen was one of the training points for the Finnish window, so its hit illustrates the method and does not prove it. Source: cases/ikaalinen_school.json (passes verify.py with the dataset cross-check).' },
   { id: 'neumarkt', name: 'Main fire station, Neumarkt i.d.OPf. (Germany)', buyer: 'Stadt Neumarkt', tag: ['p-go', 'hit · 1,148 days'],
     range: ['2023-07-01', '2026-12-31'],
     say: '2023-09-22', win: ['2026-02-28', '2026-11-30'], calls: [['2026-11-13', 'in', 'lg']],
@@ -446,14 +462,16 @@ const CASES = [
 
 function timeline(c) {
   const a = D(c.range[0]), b = D(c.range[1]), pc = s => ((D(s) - a) / (b - a) * 100).toFixed(2) + '%';
-  let h = `<div class="tl" role="img" aria-label="Timeline for ${esc(c.name)}"><div class="axis"></div>`;
-  h += `<div class="win" style="left:${pc(c.win[0])};width:calc(${pc(c.win[1])} - ${pc(c.win[0])})" title="Predicted window ${fmt(c.win[0])} to ${fmt(c.win[1])}"></div>`;
+  let h = `<div class="tl" style="${c.win2 ? 'height:84px' : ''}" role="img" aria-label="Timeline for ${esc(c.name)}"><div class="axis"></div>`;
+  const two = !!c.win2;
+  h += `<div class="win" style="left:${pc(c.win[0])};width:calc(${pc(c.win[1])} - ${pc(c.win[0])})${two ? ';top:8px;height:16px' : ''}" title="Predicted window ${fmt(c.win[0])} to ${fmt(c.win[1])}"></div>`;
+  if (two) h += `<div class="win w2" style="left:${pc(c.win2[0])};width:calc(${pc(c.win2[1])} - ${pc(c.win2[0])});top:38px;height:16px" title="Lab equipment window ${fmt(c.win2[0])} to ${fmt(c.win2[1])}"></div>`;
   for (let y = +c.range[0].slice(0, 4) + 1; y <= +c.range[1].slice(0, 4); y++) h += `<div class="tick" style="left:${pc(y + '-01-01')}"><b>${y}</b></div>`;
   if (c.handover) h += `<div class="vline" style="left:${pc(c.handover[0])}" title="${c.handover[1]}"></div>`;
   h += `<div class="mk say" style="left:${pc(c.say)}" title="First public statement ${fmt(c.say)}"></div>`;
   c.calls.forEach(k => h += `<div class="mk ${k[1]} ${k[2] ? '' : 'sm'}" style="left:${pc(k[0])}" title="Call ${fmt(k[0])}"></div>`);
   h += '</div>';
-  h += `<div class="legend"><span><i class="l-say"></i>first public statement, ${fmt(c.say)}</span><span><i class="l-win"></i>predicted window</span><span><i class="l-in"></i>call inside the window</span>${c.calls.some(k => k[1] === 'out') ? '<span><i class="l-out"></i>call after the window</span>' : ''}${c.handover ? '<span><i class="l-h"></i>building handed over</span>' : ''}</div>`;
+  h += `<div class="legend"><span><i class="l-say"></i>first public statement, ${fmt(c.say)}</span><span><i class="l-win"></i>${c.win2 ? 'furniture window' : 'predicted window'}</span>${c.win2 ? '<span><i class="l-win" style="background:var(--contract);border:1px solid var(--contract-line)"></i>lab equipment window</span>' : ''}<span><i class="l-in"></i>call inside the window</span>${c.calls.some(k => k[1] === 'out') ? '<span><i class="l-out"></i>call after the window</span>' : ''}${c.handover ? '<span><i class="l-h"></i>building handed over</span>' : ''}</div>`;
   return h;
 }
 function caseCard(c) {
@@ -547,7 +565,7 @@ renderTuning(TUNING);
 /* ---- registry ---- */
 const REG = [
   ['ST01', 'Construction leads to fit-out', 'cal', '58% followed within 36 mo; median 22 mo (held-out: 28.5). Horizon only, no dated window', 'Procurement notices, award lists'],
-  ['ST02', 'Completion date announced', 'hyp', '0 to 9 months before completion (set on examples; tested above)', 'Municipal news, local news, council minutes'],
+  ['ST02', 'Completion date announced', 'hyp', 'Finnish furniture: 17 to 8 months before completion (round 2: 3/4 dated calls). Everything else: 0 to 9 months (round 1: 1/17)', 'Municipal news, local news, council minutes'],
   ['ST03', 'Political decision with budget', 'hyp', 'Design 0 to 12 mo, construction 12 to 36 mo (to calibrate)', 'Council decisions, budgets'],
   ['ST04', 'EU funding granted with scope', 'hyp', 'Bounded by the programme deadline', 'EU funding registers'],
   ['ST05', 'Contract runs out', 'cal', 'Re-tender 3 to 12 months before the end (5,545 lots with end dates; timing to backtest)', 'Notices, dataset'],
@@ -598,9 +616,9 @@ const TRACE = [
   ['Saved snapshot', 'The page text is stored so the quote can be re-checked later, even if the page changes.', 'cases/sources/a7d846abe285.txt', 'C16, C05'],
   ['Evidence record', 'ev_noo_srv_2024: publisher SRV, published 7 May 2024, date basis "in_document" (the date is printed in the page, not guessed from metadata).', 'cases/noodi_research_hub.json', 'C07 proof-grade date'],
   ['Signal', 'sig_noo_completion, type ST02 "completion date announced". Knowable on 7 May 2024, the evidence date. Rule trace: names the building and buyer, states a completion, scope is an 8,800 m² laboratory building.', 'cases/noodi_research_hub.json', 'C04 knowable date, C06 nothing from the future'],
-  ['Window', 'Anchor: "summer" means 31 Aug 2026. Registry lag 0 to 9 months before completion, so <b>30 Nov 2025 to 31 Aug 2026</b>. The verifier recomputes the dates from the anchor and the frozen lag.', 'schema/signal_types.yaml (ST02)', 'C08, C09, C10'],
-  ['Traffic light', 'On 1 Jun 2025 the expected call (30 Nov 2025) is within six months, so the light is <span class="light"><i class="g"></i></span> green for a furniture supplier. Computed by the triage rule, not placed by hand.', 'triage in the case file', 'C14'],
-  ['Outcome', 'Lab-furniture call published 21 Dec 2025: inside the window, 593 days after the prediction (7 May 2024 to 21 Dec 2025). Hilma notice 37017 is not in the dataset sample, so C12 checks it against the saved API snapshot and warns. No person has confirmed the hit yet (C13 warns).', 'Hilma notice 37017', 'C11 lead days, C12, C13'],
+  ['Window', 'Anchor: "summer" means 31 Aug 2026. Registry lag for Finnish furniture is 17 to 8 months before completion, so <b>31 Mar to 31 Dec 2025</b>. The verifier recomputes the dates from the anchor and the frozen lag (C10). Noodi was a training point for this lag, so this trace shows the mechanism, not a test.', 'schema/signal_types.yaml (ST02, by_country FI)', 'C08, C09, C10'],
+  ['Traffic light', 'The window opens 31 Mar 2025. From 30 Sep 2024 that is within six months, so the light is <span class="light"><i class="g"></i></span> green for a furniture supplier. Computed by the triage rule, not placed by hand.', 'triage in the case file', 'C14'],
+  ['Outcome', 'Lab-furniture call published 21 Dec 2025: inside the window (it closed 31 Dec 2025), 593 days after the prediction (7 May 2024 to 21 Dec 2025). Hilma notice 37017 is not in the dataset sample, so C12 checks it against the saved API snapshot and warns. No person has confirmed the hit yet (C13 warns).', 'Hilma notice 37017', 'C11 lead days, C12, C13'],
 ];
 document.getElementById('trace').innerHTML = TRACE.map((t, i) => `<div class="tstep"><div class="rail"><div class="no">${i + 1}</div></div><div class="body"><div class="t">${t[0]}</div><div>${t[1]}</div><div class="src">${t[2]}</div><div class="chk">verified by ${t[3]}</div></div></div>`).join('');
 </script>
