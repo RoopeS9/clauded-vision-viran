@@ -48,7 +48,7 @@ def text_block(x, y, text, fs=12, lh=None, width=COLW - 16, cls="t", maxlines=No
 
 
 # ---------- small drawings (one per step), drawn in a 120x110 box at (cx-60, y) ----------
-def icon(kind: str, cx: float, y: float) -> str:
+def icon(kind: str, cx: float, y: float, pick: str = "") -> str:
     x = cx - 60
     if kind == "find":      # a notice sheet with a building on it
         return (f'<rect x="{x+18}" y="{y+4}" width="84" height="104" class="ln" fill="var(--paper)"/>'
@@ -75,7 +75,7 @@ def icon(kind: str, cx: float, y: float) -> str:
             return (f'<rect x="{x+dx}" y="{y+22}" width="30" height="62" class="{c}" fill="var(--paper)"/>'
                     f'<circle cx="{x+dx+24}" cy="{y+56}" r="2" class="dot{"-draft" if hi else ""}"/>'
                     f'<text x="{x+dx+15}" y="{y+100}" class="lbl{" draft" if hi else ""}" text-anchor="middle">{lab}</text>')
-        return door(4, "open") + door(45, "club", True) + door(86, "inside")
+        return door(4, "open", pick == "open") + door(45, "club", pick == "club") + door(86, "inside", pick == "inside")
     if kind == "club":      # a ring of shops with a tag
         dots = "".join(f'<rect x="{cx-6+38*__import__("math").cos(a)-0:.1f}" y="{y+52+34*__import__("math").sin(a)-6:.1f}" width="12" height="12" class="ln" fill="var(--paper)"/>'
                        for a in [i * 6.2832 / 6 for i in range(6)])
@@ -108,7 +108,7 @@ def build(data: dict) -> str:
         cx = x + COLW / 2
         s.append(f'<circle cx="{x+24}" cy="{y0+26}" r="15" class="bubble"/><text x="{x+24}" y="{y0+31}" class="bl" text-anchor="middle">{esc(st["letter"])}</text>')
         s.append(f'<text x="{x+48}" y="{y0+33}" class="h3">{esc(st["verb"])}</text>')
-        s.append(icon(st["icon"], cx, y0 + 52))
+        s.append(icon(st["icon"], cx, y0 + 52, st.get("pick", "")))
         t, y = text_block(x + 10, y0 + 196, st["child"], fs=16, lh=21, width=COLW - 20, cls="child")
         s.append(t)
         y = max(y, y0 + 300)
