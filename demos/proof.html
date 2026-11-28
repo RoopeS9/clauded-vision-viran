@@ -299,6 +299,13 @@ ul.angles { margin: 0; padding: 0; list-style: none; display: grid; border-top: 
 ul.angles li { padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 17px; line-height: 1.5; }
 ul.angles b { font-stretch: 112%; font-weight: 700; margin-right: 6px; }
 .cell { display: block; }
+.route-claim { display: grid; gap: 14px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); padding: 24px 0; }
+.route-line { font-stretch: 112%; font-weight: 700; font-size: clamp(26px, 4vw, 40px); line-height: 1.15; max-width: 24ch; letter-spacing: -0.01em; }
+.route-fail { font-size: 17px; max-width: 62ch; }
+.route-fail b { color: var(--stop); }
+.h4 { margin: 0; font-stretch: 112%; font-weight: 700; font-size: 17px; border-top: 1px solid var(--line); padding-top: 12px; }
+.t-route { min-width: 0; } .t-route td.num { white-space: normal; } .t-bld { min-width: 620px; }
+.t-bld .verdict { font-size: 15px; white-space: nowrap; }
 .ho-head[style] > :last-child { display: none; }
 @media (max-width: 900px) { .ho-head { display: grid; grid-template-columns: minmax(0,1fr) !important; } .ho-head > :not(.ho-axis) { display: none; } }
 </style>
@@ -585,11 +592,71 @@ ul.angles b { font-stretch: 112%; font-weight: 700; margin-right: 6px; }
     <ul class="angles">
       <li><b>Completion dates in contractor and municipal news.</b> A builder's press release or a city's news item states when a building will be finished. That is the start of the clock. Noodi (SRV), Ikaalinen (Peab) and Neumarkt (city news) each began this way. Tested in two held-out rounds above.</li>
       <li><b>Construction notice, then fit-out.</b> A whole-building construction notice by a buyer is followed by a same-project fit-out call within about three years. A horizon, not a date (ST01, 11/20).</li>
-      <li><b>The buying route is half the prediction.</b> 18 of 29 held-out buildings never publish a named furniture call. They buy through frameworks, DPS call-offs or another body. A supplier outside the route cannot bid, so for outsiders a framework caps the light at yellow (ST09).</li>
+      <li><b>The buying route is half the prediction.</b> 18 of 29 held-out buildings never publish a named furniture call. They buy through frameworks, DPS call-offs or another body. A supplier outside the route cannot bid, so for outsiders a framework caps the light at yellow (ST09). Tested on 65 purchases: when we say "join the DPS" we were right 14 of 15 times, a year ahead. The overall accuracy test failed. <a href="#route">Route test below.</a></li>
       <li><b>Temporary premises needed (ST11).</b> A council report or project plan shows premises must be vacated; the call for temporary buildings is expected 3 to 12 months before move-out. Reasoned, not measured: a hypothesis.</li>
       <li><b>The signal lab.</b> Any idea written as one sentence is turned into a frozen spec and tested against two placebos in about 2 seconds. It also tested Viran's own re-tender signal: 11/38, beats both placebos.</li>
       <li><b>A new industry in one session.</b> Medical equipment was onboarded from dataset counts, with every clock left as a hypothesis. See the last section.</li>
     </ul>
+    <div class="frame ink stack-lg" id="route">
+      <div class="stack">
+        <div class="head-row"><h3>Route test: which door will the furniture purchase come through?</h3><span class="verdict v-stop">accuracy criterion failed</span></div>
+        <p class="note col">Does a construction project tell us a year ahead whether its furniture will be bought through an <b>open call</b>, a <b>DPS</b> or a <b>framework</b>? The route sets the supplier's action: talk to the buyer first (open), join the DPS before the invitation, or partner with a framework holder. We predicted the route <b>365 days before each award notice</b>, using only notices published by then. The rule was <b>frozen in commit 00aca4c before the test run</b>, which ran once on the 65 published fit-out furniture purchases of 2025-01-01 to 2026-11-28 (43 open, 22 DPS).</p>
+      </div>
+      <div class="route-claim">
+        <p class="route-line">When we say "join the DPS", we were right 14 of 15 times, a year ahead.</p>
+        <p class="route-fail"><b>The pre-registered accuracy criterion failed.</b> Across all 65 purchases v2 was right 51% of the time; always guessing OPEN gives 66%. The DPS signal held up; the overall accuracy did not beat the baseline.</p>
+      </div>
+      <div class="stack">
+        <p class="note col">One square is one purchase. Version v2 adds the owner's and the user's business IDs and the buyer's past call-offs to the check we had before (v1).</p>
+        <div class="runs" id="route-runs"></div>
+        <div class="cell-legend"><span><i class="cell hit"></i>right, or caught</span><span><i class="cell miss"></i>wrong, or missed</span></div>
+      </div>
+      <div class="fact"><h4>The three criteria, fixed before the test run</h4>
+        <div class="tbl-wrap"><table class="t-route"><thead><tr><th>Criterion</th><th>Result</th><th>Outcome</th></tr></thead><tbody>
+          <tr><td>1. v2 beats always-OPEN on accuracy</td><td class="num">51% against 66%</td><td><span class="verdict v-stop">Fail</span></td></tr>
+          <tr><td>2. v2 catches more DPS purchases than v1</td><td class="num">14 against 1 of 22</td><td><span class="verdict v-go">Pass</span></td></tr>
+          <tr><td>3. At least half of v2's DPS calls are right</td><td class="num">14 of 15</td><td><span class="verdict v-go">Pass</span></td></tr>
+        </tbody></table></div>
+        <p class="note">Dev period, 2023-08-01 to 2024-12-31 (n = 33, rule changed once after looking, before the freeze): always-OPEN 17/33, v1 7/33, v2 12/33; v2 caught 5 of 16 DPS purchases and 5 of its 6 DPS calls were right.</p>
+      </div>
+      <div class="two">
+        <div class="fact"><h4>Why criterion 1 failed (after the fact, not part of the test)</h4>
+          <ul class="tight">
+            <li><b>FRAMEWORK predictions cannot be scored.</b> Framework call-offs are usually never published, so every FRAMEWORK prediction counts as wrong by construction.</li>
+            <li>13 of the 32 errors were v2 saying FRAMEWORK when the purchase was the buyer's own competition. In 8 of those 13 the buyer was <b>re-tendering its own furniture framework</b> (Espoo's 2021 framework, then its 2026 re-tender; Savonlinna, Numera and Oulu University show the same pattern). The framework call was right; what came next was its re-tender.</li>
+            <li>13 purchases had no furniture history before the date, so v2 said UNCLEAR.</li>
+            <li>A few purchases are not building fit-outs, which is noise from the title filter.</li>
+          </ul></div>
+        <div class="fact"><h4>What it means for the method</h4>
+          <ul class="tight">
+            <li>Connect each construction project to <b>all</b> the organisations that may buy for it, owner and user, and read how they bought furniture before, call-offs included. That gives a reliable "join the DPS" signal.</li>
+            <li>Open against framework needs another source: buyers' procurement plans, or invoice data.</li>
+            <li>Blind spot: unpublished call-offs are missing from the test population, so the test measures route prediction among <b>published</b> purchases only.</li>
+          </ul></div>
+      </div>
+      <div class="stack">
+        <h4 class="h4">Building level: 12 held-out buildings with a visible furniture purchase</h4>
+        <p class="note col">A worked check, not a score: we studied these 29 buildings by hand. Of 29 buildings, 12 have a visible purchase. v1 got the route right for 6, v2 for 8.</p>
+        <div class="tbl-wrap"><table class="t-bld"><thead><tr><th>Building</th><th>What it was</th><th>v1 said</th><th>v2 said</th></tr></thead><tbody id="route-bld"></tbody></table></div>
+        <ul class="tight">
+          <li><b>Vanha Vaasa:</b> v2 says DPS as of 29 Aug 2023, but only with the hospital's own business ID added to the owner's (Senaatti). It was a DPS. v1 said OPEN.</li>
+          <li><b>Astra, Åbo Akademi:</b> v2 says DPS from a call-off a month earlier. It was a DPS.</li>
+          <li><b>Missed DPS:</b> Riihikallio (Tuusula), Vaaranlampi (Rovaniemi) and Liminga. These buyers had no earlier published DPS call-off.</li>
+          <li><b>Correction:</b> Vaaranlampi was not an early open call. It was a call-off under Hansel's school-furniture DPS (parent notice 581697-2021, shared with 32 other buyers' DPS notices); the award's own DPS flag is unset.</li>
+          <li><b>Saari:</b> its prediction date (20 Mar 2025) is after its own award, so ignore its route row. It is a late-signal case.</li>
+        </ul>
+      </div>
+      <div class="fact"><h4>Diagnosis pages and the light score</h4>
+        <ul class="tight">
+          <li><a href="https://claude.ai/artifact/RLcJa2kWu4NYJgJxYrmVbb" target="_blank" rel="noopener">Early calls</a>: round-1 buildings whose furniture call came before the predicted window, replayed with the same timeline and light as Noodi. Vaaranlampi is shown there as a DPS call-off.</li>
+          <li><a href="https://claude.ai/artifact/NCTzj5pRDmZYXzqZ4REVRH" target="_blank" rel="noopener">Two misses</a>: Inkeroinen (timing, round 1) and Vanha Vaasa (route: bought through Hansel's DPS by the hospital, not the builder).</li>
+          <li>Both pages and their notes are in the repository folder <code>demos/diagnosis/</code>.</li>
+          <li>The light score, defined after the outcomes were seen and labelled <b>exploratory, not pre-registered</b>, is <a href="#light">in the round-2 evidence above</a>.</li>
+        </ul>
+        <p class="src">Source: route_test/PROTOCOL.md, RESULTS.md, buildings.md; raw rows in results_test.json and results_dev.json. Ground truth is read from Hilma award notices and their linked parent notice. Rule frozen in 00aca4c. Route test results are on published purchases only.</p>
+      </div>
+    </div>
+
     <div class="sub" id="auto">
       <h3>Finding completion dates automatically</h3>
       <p class="note col">Mining completion dates from the construction tenders' own documents in Viran's dataset, so that nobody has to read news by hand.</p>
@@ -656,9 +723,9 @@ ul.angles b { font-stretch: 112%; font-weight: 700; margin-right: 6px; }
     <div class="titleblock" id="titleblock" role="group" aria-label="Title block">
       <div><span class="k">Project</span><span class="v">Viran: foresee, collect, match, qualify</span></div>
       <div><span class="k">Sheet</span><span class="v">Proof and scaling (the proof step; the pipeline demo shows the method)</span></div>
-      <div><span class="k">Revision</span><span class="v">ca67075</span></div>
+      <div><span class="k">Revision</span><span class="v">78ce2f8</span></div>
       <div><span class="k">Checked</span><span class="v">28 Nov 2026</span></div>
-      <div class="wide"><span class="k">Sources</span><span class="src" style="font-size:15px">All figures come from the Viran dataset (<code>notices.parquet</code>, 28,524 notices, last notice 26 Nov 2026), the Hilma API, and pages quoted word for word from saved copies. File paths refer to the project repository: VERIFY.md, schema/signal_types.yaml, cases/heldout/ (PROTOCOL.md, RESULTS.md, score.json, r2/), cases/noodi_summary.md, analysis/results/, industries/ONBOARDING_DEMO.md, SIGNAL_LAB.md.</span></div>
+      <div class="wide"><span class="k">Sources</span><span class="src" style="font-size:15px">All figures come from the Viran dataset (<code>notices.parquet</code>, 28,524 notices, last notice 26 Nov 2026), the Hilma API, and pages quoted word for word from saved copies. File paths refer to the project repository: VERIFY.md, schema/signal_types.yaml, cases/heldout/ (PROTOCOL.md, RESULTS.md, score.json, r2/), cases/noodi_summary.md, analysis/results/, route_test/ (PROTOCOL.md, RESULTS.md, buildings.md), demos/diagnosis/, industries/ONBOARDING_DEMO.md, SIGNAL_LAB.md.</span></div>
     </div>
   </footer>
 </div>
@@ -906,6 +973,7 @@ renderCases();
 
 /* ---- held-out rounds on dimension-line rows (months from stated completion) ---- */
 const CAT = { hit: ['v-go', 'Hit'], early: ['v-stop', 'Miss, call before the window'], late: ['v-stop', 'Miss, call after the window'], none: ['v-off', 'No named call found'], none_window_open: ['v-off', 'Window still open, no call yet'], unknown_call_date: ['v-off', 'Award only, call date unknown'] };
+const catOf = c => /^Vaaranlammen/.test(c.name) ? ['v-stop', 'Miss: DPS call-off award before the window'] : (CAT[c.category] || ['v-off', c.category]);
 const LO = -34, HI = 10, X = m => ((m - LO) / (HI - LO) * 100).toFixed(2) + '%';
 const mo = (s, anchor) => (D(s) - D(anchor)) / MO;
 function axisHead(lo, hi, step, cols) {
@@ -938,7 +1006,7 @@ function renderRound(d, outId, pillId, waitMsg, round2) {
   stats.push(`<div><div class="n">${d.followed} / ${d.n}</div><div class="l">show a named furniture call or award in Hilma (${pc(d.followed, d.n)})</div></div>`);
   if (d.median_lead_days != null) stats.push(`<div><div class="n">${Math.round(d.median_lead_days).toLocaleString('en')} d</div><div class="l">median days from statement to call (bid window: 30)</div></div>`);
   const rows = d.cases.map(c => {
-    const k = CAT[c.category] || ['v-off', c.category];
+    const k = catOf(c);
     const when = c.call_date ? `${fmt(c.call_date)}${c.award ? ' (award)' : ''}` : '';
     return `<div class="ho-row"><div class="ho-name"><b>${esc(c.name)}</b><span>${esc(c.buyer)}</span><span class="fig">Statement ${fmt(c.made_as_of)}, completion stated ${fmt(c.anchor)}; window ${fmt(c.window[0])} to ${fmt(c.window[1])}</span></div>${hoBar(c)}<div class="ho-res"><span class="verdict ${k[0]}">${k[1]}</span><span class="fig">${c.call_date ? 'Call ' + when + ', ' + (days(c.made_as_of, c.call_date) < 0 ? -days(c.made_as_of, c.call_date) + ' days before the statement' : days(c.made_as_of, c.call_date) + ' days after the statement') : 'No call to date'}</span></div></div>`;
   }).join('');
@@ -1012,7 +1080,7 @@ renderRound(HELDOUT_ST02_R2, 'r2out', 'r2pill', 'Collecting cases, scoring tonig
   const held = (d, t, src) => {
     grp(t);
     d.cases.forEach(c => {
-      const k = CAT[c.category] || ['v-off', c.category];
+      const k = catOf(c);
       h += `<tr><td>${esc(c.name)}<span class="sub2">${esc(c.buyer)}</span></td><td class="num">${fmt(c.made_as_of)}</td><td class="num">${c.call_date ? fmt(c.call_date) + (c.award ? ' (award)' : '') : (c.category === 'none_window_open' ? 'none yet' : 'none found')}</td><td class="num">${c.call_date ? days(c.made_as_of, c.call_date).toLocaleString('en') : ''}</td><td>${res(k[0], k[1])}</td></tr>`;
     });
   };
@@ -1045,6 +1113,25 @@ $('trace').innerHTML = TRACE.map(t => `<div class="tstep"><div class="t">${t[0]}
   const ex = (d.examples || []).map(e => `<tr><td>${esc(e.tender)}<span class="sub2" style="display:block">${esc(e.buyer)}${e.country ? ', ' + esc(e.country) : ''}</span></td><td>${esc(e.quote)}${e.quote_en ? '<span class="sub2" style="display:block">' + esc(e.quote_en) + '</span>' : ''}</td><td class="num">${esc(e.completion)}</td><td class="num">${esc(typeof e.predicted_window === 'object' && e.predicted_window ? (fmt(e.predicted_window.earliest) + ' to ' + fmt(e.predicted_window.latest)) : e.predicted_window)}</td></tr>`).join('');
   out.innerHTML = `<div class="figs"><div><div class="n">${(+d.n_docs_scanned).toLocaleString('en')}</div><div class="l">tender documents scanned</div></div><div><div class="n">${(+d.n_statements).toLocaleString('en')}</div><div class="l">stated a completion date</div></div><div><div class="n">${(+d.n_projects).toLocaleString('en')}</div><div class="l">projects with a predicted window</div></div>${d.backtest ? `<div><div class="n">${d.backtest.hits} / ${d.backtest.n}</div><div class="l">backtest: ${esc(d.backtest.note || '')}</div></div>` : ''}</div>
   ${ex ? `<div class="tbl-wrap"><table class="t-auto" style="min-width:680px"><thead><tr><th>Tender</th><th>Quote</th><th>Completion</th><th>Predicted window</th></tr></thead><tbody>${ex}</tbody></table></div>` : ''}`;
+})();
+
+/* ---- route test (route_test/RESULTS.md, buildings.md) ---- */
+(function () {
+  const rep = (n, k) => Array(k).fill('hit').concat(Array(n - k).fill('miss'));
+  const row = (t, sub, cells, v, fig) => `<div class="run"><div><h4>${t}</h4><span class="note">${sub}</span></div><div class="cells" role="img" aria-label="${esc(t)}: ${cells.filter(c => c === 'hit').length} of ${cells.length}">${cells.map(c => `<i class="cell ${c}"></i>`).join('')}</div><div class="res">${v}<span class="fig">${fig}</span></div></div>`;
+  $('route-runs').innerHTML =
+    row('v2: when it says DPS', '15 DPS calls', rep(15, 14), '<span class="verdict v-go">Right 14 of 15</span>', 'v1 said DPS once, and was right') +
+    row('v2: DPS purchases caught', '22 DPS purchases', rep(22, 14), '<span class="verdict v-go">Caught 14 of 22</span>', 'The other 8 were called OPEN, FRAMEWORK or UNCLEAR') +
+    row('v1: DPS purchases caught', 'the check we had before', rep(22, 1), '<span class="verdict v-stop">Caught 1 of 22</span>', 'v1 only sees a DPS the buyer runs itself') +
+    row('v2: all 65 purchases', 'accuracy, three routes', rep(65, 33), '<span class="verdict v-stop">Right 33 of 65, 51%</span>', 'Always OPEN: 43 of 65, 66%. v1: 20 of 65, 31%');
+  const B = [
+    ['Riihikallion koulu, Tuusula', 'DPS', 'OPEN', 'OPEN'], ['Vanhan Vaasan sairaala', 'DPS', 'OPEN', 'DPS'], ['Astra campus, Åbo Akademi', 'DPS', 'UNCLEAR', 'DPS'],
+    ['Vaaranlammen monitoimitalo, Rovaniemi', 'DPS call-off (Hansel school-furniture DPS)', 'OPEN', 'OPEN'], ['Limingan koulukoti', 'DPS', 'OPEN', 'OPEN'],
+    ['Inkeroisten monitoimitalo', 'OPEN', 'OPEN', 'OPEN'], ['Liedon Keskuskoulu', 'OPEN', 'OPEN', 'OPEN'], ['Lappeenrannan pääkirjasto', 'OPEN', 'OPEN', 'OPEN'],
+    ['Uudenkaupungin pääkirjasto', 'OPEN', 'OPEN', 'OPEN'], ['OYS F, hospital building', 'OPEN', 'OPEN', 'OPEN'], ['Oulun pääkirjasto Saari (late signal, ignore)', 'OPEN', 'OPEN', 'OPEN'],
+    ['Ähtärin kampus', 'OPEN', 'UNCLEAR', 'UNCLEAR']];
+  const m = (a, p) => `<span class="verdict ${p.startsWith(a.split(' ')[0]) ? 'v-go' : 'v-stop'}">${p}</span>`;
+  $('route-bld').innerHTML = B.map(b => `<tr><td>${esc(b[0])}</td><td>${esc(b[1])}</td><td>${m(b[1], b[2])}</td><td>${m(b[1], b[3])}</td></tr>`).join('');
 })();
 
 </script>

@@ -5,3 +5,4 @@ __pycache__/
 *.pkl
 data/
 analysis/money/.cache/
+.venv-live/

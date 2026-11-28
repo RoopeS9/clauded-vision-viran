@@ -172,7 +172,7 @@ An earlier exploratory re-score with the interim `buying_route.py` fix (`cases/h
 ## In progress (lead session, 29 Nov night; ticked when committed)
 
 1. Deploy `live/` behind basic auth and run one live-mode smoke test with real keys. **Partly done (29 Nov):** `bash live/run_live_smoke.sh` starts the page behind basic auth on localhost and runs `live/smoke.py --live`. In the cloud build session the replay part passes and the live path runs up to the Anthropic API (401 with a dummy key), but a real key can't be used there: Anthropic keys can't be stored as network secrets, and the environment variable is not exposed to commands. **To finish:** on a machine with the keys (`export ANTHROPIC_API_KEY=... HILMA_API_KEY=...`), run `bash live/run_live_smoke.sh`; then deploy with `live/DEPLOY.md` (VPS + Caddy, or Fly.io) once a host is chosen, and run `python live/smoke.py --url https://HOST --user judge --password ... --live` against it.
-2. Route-test results and the light-based score on the proof page; `demos/diagnosis/` linked.
+2. ~~Route-test results and the light-based score on the proof page; `demos/diagnosis/` linked~~ done (proof page v11): route-test frame with the 14/15 DPS line and the failed accuracy criterion beside it, building-level table, diagnosis links, Vaaranlampi labelled a DPS call-off.
 3. Kokkola Halkokari's route → DPS everywhere, with the caveat above.
 4. Teaser under 60 s; end card "Clauded Vision" with Roope S. and Matias A.
 
