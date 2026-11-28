@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Re-score the 29 held-out cases with the fixed buying_route.py. EXPLORATORY: defined after the outcomes were seen.
+"""SUPERSEDED (29 Nov): written for an interim buying_route.py API (check(parties=...)) that the frozen route v2 replaced;
+only --offline still works. Use route_test/ for route results.
+
+Re-score the 29 held-out cases with the fixed buying_route.py. EXPLORATORY: defined after the outcomes were seen.
 
 Not pre-registered and not a replacement for score.py / r2/score.py. It reads the frozen score files (made_as_of, anchors,
 windows, pre-registered call dates) and the raw case files (buyer, parties, notes), calls Hilma through buying_route.py, and

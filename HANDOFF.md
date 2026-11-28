@@ -86,11 +86,11 @@ Finnish ST02 window (completion − 17 .. − 8 months, furniture), light per `s
 
 | Project | Buyer | Completion stated | Furniture window | Route | Light |
 |---|---|---|---|---|---|
-| **Halkokari school + daycare** (€28M, Lujatalo) | Kokkolan kaupunki | April 2028 | 30.11.2026 – 30.8.2027 (opens in 2 days) | OPEN | **green** |
+| **Halkokari school + daycare** (€28M, Lujatalo) | Kokkolan kaupunki | April 2028 | 30.11.2026 – 30.8.2027 (opens in 2 days) | **DPS** (route v2: Kokkola's last furniture purchase, 5.5.2023, was a Hansel DPS call-off; v1 said OPEN) | **green** |
 | **Tays child psychiatry building** (SRV) | Pirkanmaan hyvinvointialue | early 2028 | 31.10.2026 – 31.7.2027 (open) | OPEN (thin history) | **green** |
 | Mankala school, Järvenpää (renovation) | Järvenpään kaupunki | in use 1/2028 | 31.8.2026 – 31.5.2027 (open) | UNCLEAR (Hansel/Tuomi DPSs exist) | green |
-| OYS L-building (child psychiatry + hospital school, NCC) | Pohjois-Pohjanmaan hyvinvointialue | autumn 2027 | 30.6.2026 – 30.3.2027 | FRAMEWORK (Monetra Oulu) | yellow for outsiders (ST09) |
-| Valtari school, Ii (Skanska) | Iin kunta | autumn term 2027 | 31.3.2026 – 31.12.2026 | FRAMEWORK (Monetra) | yellow for outsiders (ST09) |
+| OYS L-building (child psychiatry + hospital school, NCC) | Pohjois-Pohjanmaan hyvinvointialue | autumn 2027 | 30.6.2026 – 30.3.2027 | OPEN in route v2 (OYS F went to an own open call, 2024); v1 said FRAMEWORK (Monetra joint framework, which v2 doesn't consider) | yellow for outsiders (ST09) |
+| Valtari school, Ii (Skanska) | Iin kunta | autumn term 2027 | 31.3.2026 – 31.12.2026 | OPEN in route v2 (own calls, latest 2022); v1 said FRAMEWORK (Monetra) | yellow for outsiders (ST09) |
 | Kamppi health centre, Helsinki (YIT) | Helsingin kaupunki | spring 2027 | 31.12.2025 – 30.9.2026 (closed) | FRAMEWORK | red: no named call, likely a framework call-off |
 
 Kauramäki, Jyväskylä (opens Aug 2028) has a route file (Jyväskylä buys daycare furniture through its own DPS) but no saved evidence yet, so it isn't on the live page.
@@ -153,22 +153,28 @@ Source: `demos/diagnosis/` (pages + README), computed from `cases/heldout/score.
 
 **Route check in the held-out set:** of the 18 buildings with no named call, the recorded verdict was OPEN 6, UNCLEAR 4, FRAMEWORK 2, not recorded 6.
 
-**Route re-score after the fix (exploratory, `cases/heldout/route_rescore.*`).** `buying_route.py` now takes owner and user IDs, keeps only furniture frameworks/DPS (CPV 391xx or furniture words), and counts call-off awards as purchases. Predicted route (as of each case's statement) vs what happened, 29 cases:
+## Route test (28 Nov night): construction project → open call / DPS / framework
 
-| Predicted \ actual | open call | call-off | nothing visible |
-|---|---|---|---|
-| open call | 4 | 0 | 8 |
-| call-off (DPS/framework) | 3 | 3 | 5 |
-| unclear | 1 | 0 | 5 |
+Source: `route_test/` (PROTOCOL.md, RESULTS.md, buildings.md). Ground truth is read from Hilma award notices and their linked parent notice. Prediction made 365 days before each award, using only earlier notices. Rule frozen in `00aca4c` before the test run.
 
-7 of 23 committed verdicts match (old tool: 4 of 12). **The route is still weak**: the commonest error is "open call" for a building where nothing visible ever appears. Owner + user IDs turn 0 of the 18 "no named call" buildings into a call naming the building; counting any furniture purchase by the user inside the window adds 3 (Tuira, Astra, Turku Päihde), none naming the building. Hilma shows a call-off's award, not its call. Pre-registered numbers unchanged.
+- **Test period (2025–2026, n = 65 published fit-out furniture purchases):** when v2 says DPS it is right **14 of 15** times, and it catches **14 of 22** DPS purchases. The old `buying_route.py` logic caught **1 of 22**.
+- **Pre-registered accuracy criterion failed:** 51% against 66% for always-OPEN. Mostly FRAMEWORK predictions, which can't be scored because call-offs go unpublished; 8 of the 13 were the buyer re-tendering its own framework. Say this openly.
+- **Building level:** v2 uses the owner's and the user's business IDs. Vanha Vaasa is DPS as of 29.8.2023 only with the hospital's ID added; Astra is DPS. v2 right on 8 of the 12 visible purchases, v1 on 6.
+- **Correction:** Vaaranlampi (Rovaniemi) was a **DPS call-off** under Hansel's school-furniture DPS, not an early open call. The diagnosis pages (`demos/diagnosis/`) still show it as an early call; fix before the pitch. Early open calls are then 3: Inkeroinen, OYS F, Saari.
+- **Wired in (28 Nov late):** `buying_route.check(buyer, cpv, as_of, user_ids=[...])` now returns the route v2 verdict (`verdict`), the old one (`verdict_v1`), the notice behind it (`last_purchase`) and a route-specific action. CLI: `--user-id` (repeatable). The live page shows the evidence behind the verdict first. Replays rebuilt for Kokkola (route now DPS), Tays (OPEN) and Mankala (UNCLEAR): light, window and quotes unchanged; 18/18 live tests pass; `verify.py` 0 failures. Noodi and Ikaalinen replays unchanged (v2 gives the same verdicts).
+- **Dated route predictions:** `cases/live/routes/ROUTE_PREDICTIONS.json` (made 28.11.2026), one JSON per project. Check them as purchases appear: this is the prospective test.
+- **Diagnosis page fixed:** Vaaranlampi is shown as a DPS call-off (artifact v3). The local `demos/early-calls.html` and `demos/diagnosis/early-calls.html` match.
+- **Caveat on Kokkola DPS:** the evidence is an office-furniture DPS call-off; Halkokari is a school. Hansel's school furniture sits in a separate DPS, and a new joint procurement for it is being prepared ("Päiväkoti- ja koulukalusteet 2027"). Say "Kokkola has bought furniture through Hansel's DPS; join the school-furniture DPS" rather than claim certainty.
+- **Pitch line:** "We tell a supplier which door the purchase will come through. When we say 'join the DPS', we were right 14 of 15 times, a year ahead."
 
-## In progress tonight (lead session, agents; results land here when committed)
+An earlier exploratory re-score with the interim `buying_route.py` fix (`cases/heldout/route_rescore.*`, 7 of 23 verdicts right) is **superseded** by the frozen route test above; keep it only as history.
 
-1. ~~Live page deploy~~ done: auth on every route, `/healthz`, `live/DEPLOY.md` (VPS + Fly.io), `live/smoke.py` (replay passes; live part needs keys, still untested).
-2. ~~Light score~~ done: 6/8 dated calls in time (see Diagnosis).
-3. ~~`buying_route.py` fix and route re-score~~ done (see Diagnosis: still weak, 7 of 23).
-4. Next if time: windows shown as bands (plausible −18..−2 months, most likely −15..−8, from 11 Finnish calls), project monitoring as above, build-time heuristics from the mined tender documents tested in the signal lab.
+## In progress (lead session, 29 Nov night; ticked when committed)
+
+1. Deploy `live/` behind basic auth and run one live-mode smoke test with real keys.
+2. Route-test results and the light-based score on the proof page; `demos/diagnosis/` linked.
+3. Kokkola Halkokari's route → DPS everywhere, with the caveat above.
+4. Teaser under 60 s; end card "Clauded Vision" with Roope S. and Matias A.
 
 ## Before the pitch (open)
 

@@ -1,0 +1,119 @@
+{
+ "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+ "business_id": "3221326-2",
+ "user_ids": [],
+ "cpv": "39",
+ "as_of": "2026-11-28",
+ "verdict": "OPEN",
+ "action": "Last furniture purchase 2024-11-19 went OPEN: Tulevaisuuden sairaala OYS2030 - F-rakennuksen irtokalusteet (own competition (procedure open)). The buyer runs its own furniture competitions: talk to it before the spec is written, then bid in the open call.",
+ "verdict_v1": "FRAMEWORK",
+ "rule": "route v2",
+ "last_purchase": [
+  {
+   "date": "2024-11-19",
+   "title": "Tulevaisuuden sairaala OYS2030 - F-rakennuksen irtokalusteet",
+   "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+   "notice": "EF-16896",
+   "type": "ContractAwardNotices",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/7231/enotice/16896/",
+   "kind": "OPEN"
+  }
+ ],
+ "own_frameworks_or_dps": [],
+ "joint_frameworks_naming_buyer": [
+  {
+   "date": "2024-10-23",
+   "kind": "framework",
+   "notice": "2024-015758",
+   "buyer": "Monetra Oulu Oy",
+   "title": " Jälki-ilmoitus Irtokalusteiden hankinta",
+   "url": null,
+   "type": "ContractAwardNotices",
+   "period": "2024-10-23..2028-10-23",
+   "period_basis": "assumed 4 years from publication",
+   "winners": "Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Isku Interior Oy (1831497-2)//DUO Interior Oy (3298034-9)//Modeo Oy (2028267-4)//Martela Oyj (0114891-2)//Framery oy (2352713-9)//Smartblock Oy (2725173-1)//Kitman Thulema AS (2616866-1)"
+  },
+  {
+   "date": "2024-08-18",
+   "kind": "framework",
+   "notice": "2024-012969",
+   "buyer": "Monetra Oulu Oy",
+   "title": "Irtokalusteiden hankinta",
+   "url": "https://tarjouspalvelu.fi/monetra?id=495836&tpk=2151eca4-50ff-44cc-80c0-21bf2009748e",
+   "type": "ContractNotices",
+   "period": "2024-08-18..2028-08-18",
+   "period_basis": "assumed 4 years from publication"
+  }
+ ],
+ "procurement_plans": [],
+ "past_open_calls": [
+  {
+   "date": "2025-09-30",
+   "kind": "call",
+   "notice": "2025-030977",
+   "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+   "title": "Pukukaapit",
+   "url": "https://tarjouspalvelu.fi/pohjois-pohjanmaanhyvinvointialue?id=574542&tpk=a7091e21-16cc-4f20-842c-78cfdce4357d",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2024-05-25",
+   "kind": "call",
+   "notice": "2024-010180",
+   "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+   "title": "Tulevaisuuden sairaala OYS2030 - F-rakennuksen irtokalusteet",
+   "url": "https://tarjouspalvelu.fi/pohjois-pohjanmaanhyvinvointialue?id=507474&tpk=01dd8cf6-6317-40c4-822a-d286b460666d",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2023-08-12",
+   "kind": "call",
+   "notice": "2023-134129",
+   "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+   "title": "Reisjärven sote-keskuksen uudisrakennusosan irtokalusteet Pohjois-Pohjanmaan hyvinvointialueelle",
+   "url": "https://tarjouspalvelu.fi/monetra?id=466705&tpk=aa5e27bd-1426-4d80-9bc1-5eabbcf36d3f",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2023-07-06",
+   "kind": "call",
+   "notice": "2023-132550",
+   "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+   "title": "Siikajoen palvelutalon uudisrakennuksen irtokalusteet Pohjois-Pohjanmaan hyvinvointialueelle",
+   "url": "https://tarjouspalvelu.fi/monetra?id=466728&tpk=028ec60b-4e94-4c2f-922d-8fc1c3f028ea",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2023-07-02",
+   "kind": "call",
+   "notice": "2023-132447",
+   "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+   "title": "Merijärven palvelutalon irtokalusteet Pohjois-Pohjanmaan hyvinvointialueelle",
+   "url": "https://tarjouspalvelu.fi/monetra?id=466692&tpk=a182efe5-96ae-45cc-ab9a-d8b68d7ec09e",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2023-07-02",
+   "kind": "call",
+   "notice": "2023-132446",
+   "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+   "title": "Lumijoen sote-keskuksen irtokalusteet Pohjois-Pohjanmaan hyvinvointialueelle",
+   "url": "https://tarjouspalvelu.fi/monetra?id=466690&tpk=4c64d39a-edf1-426f-8155-407497a74f8b",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2023-07-02",
+   "kind": "call",
+   "notice": "2023-132445",
+   "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+   "title": "Haapajärven sote-keskuksen uudisrakennusosan irtokalusteet Pohjois-Pohjanmaan hyvinvointialueelle",
+   "url": "https://tarjouspalvelu.fi/monetra?id=463058&tpk=b970a350-a45a-46b4-b3bc-d9cbd63e9cbe",
+   "type": "ContractNotices"
+  }
+ ],
+ "central_routes_available": [],
+ "searched": {
+  "own_notices": 15,
+  "joint_candidates": 3
+ }
+}

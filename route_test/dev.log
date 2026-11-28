@@ -1,0 +1,52 @@
+1/33 DPS       v1 UNCLEAR   v2 UNCLEAR   Åbo Akademi                    Åbo Akademi - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - 
+2/33 DPS       v1 OPEN      v2 DPS       Valteri-koulu, Tervaväylä      Tervaväylä K6 - Päiväkoti- ja koulutilakalusteet 2021–2025 (
+3/33 DPS       v1 OPEN      v2 DPS       Valteri-koulu, Tervaväylä      Tervaväylä K6  - toimitilakalusteet (DPS) Valteri-koulu
+4/33 OPEN      v1 UNCLEAR   v2 UNCLEAR   Pohjois-Pohjanmaan hyvinvointi Siikajoen palvelutalon uudisrakennuksen irtokalusteet Pohjoi
+5/33 OPEN      v1 FRAMEWORK v2 FRAMEWORK Vantaan kaupunki               Vantaan kaupungin kirjastokalusteiden hankinta
+6/33 DPS       v1 FRAMEWORK v2 FRAMEWORK Tuusulan kunta                 Tuusulan kunta - Päiväkoti- ja koulutilakalusteet 2021–2025 
+7/33 DPS       v1 FRAMEWORK v2 FRAMEWORK Tuusulan kunta                 Tuusulan kunta - Luokka 1 Toimitilakalusteet 2021–2025 (DPS)
+8/33 DPS       v1 OPEN      v2 OPEN      Salon kaupunki                 Salon kaupunki - Päiväkoti- ja koulutilakalusteet 2021–2025 
+9/33 DPS       v1 OPEN      v2 OPEN      Salon kaupunki                 Salon kaupunki - Päiväkoti- ja koulutilakalusteet 2021–2025 
+10/33 DPS       v1 OPEN      v2 OPEN      Salon kaupunki                 Salon kaupunki - Päiväkoti- ja koulutilakalusteet 2021–2025 
+11/33 OPEN      v1 UNCLEAR   v2 UNCLEAR   Hämeen ammattikorkeakoulu Oy   Laboratoriokalusteet, Smart Bio -uudisrakennus
+12/33 OPEN      v1 UNCLEAR   v2 DPS       Tuomioistuinlaitos             Oulun Oikeustalon työtuolihankinnat
+13/33 OPEN      v1 FRAMEWORK v2 FRAMEWORK Haaga-Helia ammattikorkeakoulu Haaga-Helia ammattikorkeakoulun toimitilakalusteiden kilpail
+14/33 OPEN      v1 UNCLEAR   v2 UNCLEAR   KOY Runosmäen monitoimitalo    Runosmäen monitoimitalon kalusteet
+15/33 DPS       v1 FRAMEWORK v2 FRAMEWORK Tuusulan kunta                 Tuusulan kunta - Päiväkoti- ja koulukalusteet 2021–2025 (DPS
+16/33 OPEN      v1 UNCLEAR   v2 UNCLEAR   Seinäjoen koulutuskuntayhtymä  Irtokalusteiden hankinta
+17/33 DPS       v1 OPEN      v2 OPEN      Rovaniemen kaupunki            Vaaranlammen monitoimitalon ensikertaiskalustus
+18/33 DPS       v1 OPEN      v2 OPEN      Rovaniemen kaupunki            Napsun monitoimitalon ensikertaiskalustus
+19/33 OPEN      v1 OPEN      v2 OPEN      Seinäjoen kaupunki             Törnävän koulun irtokalusteet, 23107
+20/33 OPEN      v1 OPEN      v2 OPEN      Seinäjoen kaupunki             Kärjen koulun irtokalusteet, 23078
+21/33 OPEN      v1 FRAMEWORK v2 FRAMEWORK Lahden kaupunki                Jälki-ilmoitus Lahden kaupungin irtokalusteiden puitesopimus
+22/33 DPS       v1 UNCLEAR   v2 DPS       Yleisradio Oy                  Yleisradio Oy - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) 
+23/33 OPEN      v1 OPEN      v2 OPEN      Rovaniemen kaupunki            Koulu-, askartelu- ja päiväkotitarvikkeet
+24/33 OPEN      v1 OPEN      v2 OPEN      Oulun kaupunki                 Oulun pääkirjaston irtaimistohankinnat 2024-2026; kirjahylly
+25/33 OPEN      v1 OPEN      v2 OPEN      Tammelan kunta                 Tammelan yhtenäiskoulun ensikertainen kalustus
+26/33 OPEN      v1 OPEN      v2 OPEN      Kouvolan kaupunki              Inkeroisten monitoimitalon irtokalusteet ja kalustesuunnitte
+27/33 DPS       v1 FRAMEWORK v2 FRAMEWORK Tuusulan kunta                 Tuusulan kunta - Päiväkoti- ja koulukalusteet 2021–2025 (DPS
+28/33 DPS       v1 FRAMEWORK v2 FRAMEWORK Tuusulan kunta                 Tuusulan kunta - Luokka 1: Toimitilakalusteet 2021–2025 (DPS
+29/33 OPEN      v1 OPEN      v2 OPEN      Pohjois-Pohjanmaan hyvinvointi Tulevaisuuden sairaala OYS2030 - F-rakennuksen irtokalusteet
+30/33 DPS       v1 OPEN      v2 DPS       Salon kaupunki                 Salon kaupunki - Päiväkoti- ja koulutilakalusteet 2021–2025 
+31/33 OPEN      v1 FRAMEWORK v2 FRAMEWORK Pohjois-Karjalan hankintatoimi Toimisto-, koulu-, päiväkoti-, hoiva- sekä kierrätyskalustee
+32/33 OPEN      v1 UNCLEAR   v2 UNCLEAR   Institutum Romanum Finlandiae  Villa Lanten irtokalusteiden hankinta
+33/33 DPS       v1 OPEN      v2 DPS       Salon kaupunki                 Salon kaupunki - Päiväkoti- ja koulutilakalusteet 2021–2025 
+# Route test, dev period (2023-08-01 to 2024-12-31)
+
+n = 33 fit-out furniture purchases; prediction made 365 days before the award notice.
+
+Actual routes: OPEN 17, DPS 16, FRAMEWORK 0
+
+| Predictor | Correct | Accuracy | DPS caught | DPS predicted, right | Said UNCLEAR |
+|---|---|---|---|---|---|
+| Always OPEN (baseline) | 17/33 | 52% | 0/16 | 0/0 | 0 |
+| v1 (own notices) | 7/33 | 21% | 0/16 | 0/0 | 8 |
+| v2 (+ past call-offs) | 12/33 | 36% | 5/16 | 5/6 | 6 |
+
+Confusion, v2 (rows = actual, columns = predicted):
+
+| actual \ predicted | OPEN | DPS | FRAMEWORK | UNCLEAR |
+|---|---|---|---|---|
+| OPEN | 7 | 1 | 4 | 5 |
+| DPS | 5 | 5 | 5 | 1 |
+| FRAMEWORK | 0 | 0 | 0 | 0 |

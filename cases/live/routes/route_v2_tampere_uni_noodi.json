@@ -1,0 +1,55 @@
+{
+ "buyer": "Tampereen korkeakoulusäätiö sr",
+ "business_id": "2844561-8",
+ "user_ids": [],
+ "cpv": "39",
+ "as_of": "2024-05-07",
+ "verdict": "FRAMEWORK",
+ "action": "Own active framework: Toimistokalusteiden puitejärjestely. A furniture framework covers the buyer: orders go to its holders, usually without a public notice. Partner with a holder now, and predict the framework's re-tender.",
+ "verdict_v1": "FRAMEWORK",
+ "rule": "route v2",
+ "last_purchase": [
+  {
+   "date": "2022-11-27",
+   "title": "Toimistokalusteiden puitejärjestely",
+   "buyer": "Tampereen korkeakoulusäätiö sr",
+   "notice": "OLD-114152",
+   "type": "ContractNotices",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/0/enotice/114152/",
+   "kind": "FRAMEWORK"
+  }
+ ],
+ "own_frameworks_or_dps": [
+  {
+   "date": "2023-06-11",
+   "kind": "framework",
+   "notice": "2023-130637",
+   "buyer": "Tampereen korkeakoulusäätiö sr",
+   "title": "Toimistokalusteiden puitejärjestely",
+   "url": null,
+   "type": "ContractAwardNotices",
+   "period": "2023-06-11..2027-06-11",
+   "period_basis": "assumed 4 years from publication",
+   "winners": "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Vepsäläinen Oy (2111755-8)//Input interior Oy (2447489-2)//Isku Interior Oy (1831497-2)//Martela Oyj (0114891-2)//Vepsäläinen Oy (2111755-8)//Modeo Oy (2028267-4)//Isku Interior Oy (1831497-2)//Smartblock Oy (2725173-1)"
+  },
+  {
+   "date": "2022-11-27",
+   "kind": "framework",
+   "notice": "2022-114152",
+   "buyer": "Tampereen korkeakoulusäätiö sr",
+   "title": "Toimistokalusteiden puitejärjestely",
+   "url": "https://tarjouspalvelu.fi/tampereenamk?id=413640&tpk=e6a3785b-202d-4c96-9e4b-35e2a9c7353a",
+   "type": "ContractNotices",
+   "period": "2022-11-27..2026-11-27",
+   "period_basis": "assumed 4 years from publication"
+  }
+ ],
+ "joint_frameworks_naming_buyer": [],
+ "procurement_plans": [],
+ "past_open_calls": [],
+ "central_routes_available": [],
+ "searched": {
+  "own_notices": 2,
+  "joint_candidates": 0
+ }
+}

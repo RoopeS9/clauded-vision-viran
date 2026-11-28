@@ -1,0 +1,76 @@
+{
+ "buyer": "Iin kunta",
+ "business_id": "2054621-1",
+ "user_ids": [],
+ "cpv": "39",
+ "as_of": "2026-11-28",
+ "verdict": "OPEN",
+ "action": "Own furniture calls before, latest 2022-03-31. The buyer runs its own furniture competitions: talk to it before the spec is written, then bid in the open call.",
+ "verdict_v1": "FRAMEWORK",
+ "rule": "route v2",
+ "last_purchase": [
+  {
+   "date": "2022-03-31",
+   "title": "Astianpesuosaston koneiden ja kalusteiden hankinta Valtarin koululle",
+   "buyer": "Iin kunta",
+   "notice": "OLD-97436",
+   "type": "ContractNotices",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/0/enotice/97436/",
+   "kind": "OPEN"
+  }
+ ],
+ "own_frameworks_or_dps": [],
+ "joint_frameworks_naming_buyer": [
+  {
+   "date": "2026-11-27",
+   "kind": "framework",
+   "notice": "2026-058525",
+   "buyer": "Sevas Kodit Oy",
+   "title": "Rautakauppatavaran ja -palvelun hankinta - Sevas kodit Oy, Seinäjoki",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/38084/enotice/58525",
+   "type": "ContractNotices",
+   "period": "2026-11-27..2030-11-27",
+   "period_basis": "assumed 4 years from publication"
+  },
+  {
+   "date": "2024-10-23",
+   "kind": "framework",
+   "notice": "2024-015758",
+   "buyer": "Monetra Oulu Oy",
+   "title": " Jälki-ilmoitus Irtokalusteiden hankinta",
+   "url": null,
+   "type": "ContractAwardNotices",
+   "period": "2024-10-23..2028-10-23",
+   "period_basis": "assumed 4 years from publication",
+   "winners": "Tevella Oy (2575744-8)//Kuopion Woodi Oy (0974444-4)//Lekolar-Printel Oy (1546343-8)//Isku Interior Oy (1831497-2)//DUO Interior Oy (3298034-9)//Modeo Oy (2028267-4)//Martela Oyj (0114891-2)//Framery oy (2352713-9)//Smartblock Oy (2725173-1)//Kitman Thulema AS (2616866-1)"
+  },
+  {
+   "date": "2024-08-18",
+   "kind": "framework",
+   "notice": "2024-012969",
+   "buyer": "Monetra Oulu Oy",
+   "title": "Irtokalusteiden hankinta",
+   "url": "https://tarjouspalvelu.fi/monetra?id=495836&tpk=2151eca4-50ff-44cc-80c0-21bf2009748e",
+   "type": "ContractNotices",
+   "period": "2024-08-18..2028-08-18",
+   "period_basis": "assumed 4 years from publication"
+  }
+ ],
+ "procurement_plans": [],
+ "past_open_calls": [
+  {
+   "date": "2022-03-31",
+   "kind": "call",
+   "notice": "2022-097436",
+   "buyer": "Iin kunta",
+   "title": "Astianpesuosaston koneiden ja kalusteiden hankinta Valtarin koululle",
+   "url": "https://tarjouspalvelu.fi/ii?id=394578&tpk=63a3a9fd-35ea-4077-b98d-8e75d3acb8b7",
+   "type": "ContractNotices"
+  }
+ ],
+ "central_routes_available": [],
+ "searched": {
+  "own_notices": 2,
+  "joint_candidates": 5
+ }
+}

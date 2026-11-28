@@ -10,7 +10,7 @@
    "cases/evidence/ev_jar_award_news.json",
    "cases/evidence/ev_jar_project_page.json"
   ],
-  "route_file": "cases/evidence/route_jarvenpaa.json"
+  "route_file": "cases/live/routes/route_v2_jarvenpaa_mankala.json"
  },
  "events": [
   {
@@ -253,10 +253,10 @@
      "period": "2021-01-01..2027-12-31"
     }
    ],
-   "action": "No route of the buyer's own found. Central frameworks/DPSs it could use exist: join the open DPS as insurance and ask the buyer which route it will use.",
+   "action": "No furniture notices by these buyers before this date. No furniture purchases by this buyer on Hilma. Most likely an open call (2 in 3 of published fit-outs); join the relevant DPS as insurance and ask the buyer. Central frameworks/DPSs the buyer could use: Toimistokalusteet; Hoivakalusteet; Lastenkalusteet.",
    "as_of": "2026-11-28"
   },
-  "supplier_action": "Act now: contact Järvenpään kaupunki about furniture for this building. The tender is expected 2026-08-31 to 2027-05-31. No route of the buyer's own found. Central frameworks/DPSs it could use exist: join the open DPS as insurance and ask the buyer which route it will use.",
+  "supplier_action": "Act now: contact Järvenpään kaupunki about furniture for this building. The tender is expected 2026-08-31 to 2027-05-31. No furniture notices by these buyers before this date. No furniture purchases by this buyer on Hilma. Most likely an open call (2 in 3 of published fit-outs); join the relevant DPS as insurance and ask the buyer. Central frameworks/DPSs the buyer could use: Toimistokalusteet; Hoivakalusteet; Lastenkalusteet.",
   "quotes": [
    {
     "text": "Rakennustöiden tavoitteena on edetä siten, että koulutoiminta peruskorjatuissa tiloissa voi alkaa vuoden 2028 alussa.",

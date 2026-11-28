@@ -1,0 +1,111 @@
+{
+ "buyer": "Jyväskylän kaupunki",
+ "business_id": "0174666-4",
+ "user_ids": [],
+ "cpv": "39",
+ "as_of": "2026-11-28",
+ "verdict": "DPS",
+ "action": "Last furniture purchase 2026-09-11 went DPS: SIVI - Päiväkotikalusteet Keskustan päiväkoti (DPS) (DPS flag or '(DPS)' in title). The buyer bought furniture through a DPS before: join that DPS before the invitation (a mini-competition gives at least 10 days to bid).",
+ "verdict_v1": "DPS",
+ "rule": "route v2",
+ "last_purchase": [
+  {
+   "date": "2026-09-11",
+   "title": "SIVI - Päiväkotikalusteet Keskustan päiväkoti (DPS)",
+   "buyer": "Jyväskylän kaupunki",
+   "notice": "EF-56741",
+   "type": "ContractAwardNotices",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/36996/enotice/56741/",
+   "kind": "DPS"
+  }
+ ],
+ "own_frameworks_or_dps": [
+  {
+   "date": "2026-09-11",
+   "kind": "DPS",
+   "notice": "2026-056741",
+   "buyer": "Jyväskylän kaupunki",
+   "title": "SIVI - Päiväkotikalusteet Keskustan päiväkoti (DPS)",
+   "url": null,
+   "type": "ContractAwardNotices",
+   "period": "2026-09-11..2030-09-11",
+   "period_basis": "assumed 4 years from publication",
+   "winners": "Kuopion Woodi Oy (0974444-4)"
+  },
+  {
+   "date": "2026-02-04",
+   "kind": "DPS",
+   "notice": "2026-039997",
+   "buyer": "Jyväskylän kaupunki",
+   "title": "SIVI - Päiväkotikalusteet Kivistön päiväkoti (DPS)",
+   "url": null,
+   "type": "ContractAwardNotices",
+   "period": "2026-02-04..2030-02-04",
+   "period_basis": "assumed 4 years from publication",
+   "winners": "Lekolar-Printel Oy (1546343-8)"
+  }
+ ],
+ "joint_frameworks_naming_buyer": [],
+ "procurement_plans": [],
+ "past_open_calls": [
+  {
+   "date": "2023-02-23",
+   "kind": "call",
+   "notice": "2023-121165",
+   "buyer": "Jyväskylän kaupunki",
+   "title": "SIVI Vaajakosken aluekirjaston kalusteet",
+   "url": "https://tarjouspalvelu.fi/jyvaskyla?id=431016&tpk=06507e17-3084-4407-bbc0-0ddea5e90dde",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2022-09-28",
+   "kind": "call",
+   "notice": "2022-109193",
+   "buyer": "Jyväskylän kaupunki",
+   "title": "D/12213/02.08.00.00/2022 Pohjanlammen ja Haukkamäen päiväkotien irtokalusteet",
+   "url": "https://tarjouspalvelu.fi/jyvaskyla?id=416244&tpk=04b880cb-1cf6-429b-977b-eb7e4a497a89",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2022-03-29",
+   "kind": "call",
+   "notice": "2022-097180",
+   "buyer": "Jyväskylän kaupunki",
+   "title": "SIVI Kortepohjan lähikirjaston kalusteet",
+   "url": "https://tarjouspalvelu.fi/jyvaskyla?id=392922&tpk=df9d89e0-d59c-446c-8273-554b06f8bf8c",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2021-03-30",
+   "kind": "call",
+   "notice": "2021-069277",
+   "buyer": "Jyväskylän kaupunki",
+   "title": "Keljonkankaan yhtenäiskoulun luonnontieteiden opetusvälineet",
+   "url": "https://tarjouspalvelu.fi/jyvaskyla?id=337733&tpk=c9b34273-78be-4175-b9cd-a1b6ccbad9dc",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2021-03-11",
+   "kind": "call",
+   "notice": "2021-067272",
+   "buyer": "Jyväskylän kaupunki",
+   "title": "Keljonkankaan lähikirjaston kalusteet",
+   "url": "https://tarjouspalvelu.fi/jyvaskyla?id=333952&tpk=c8f6b8dd-f95d-4db9-810f-01fbf43b2c66",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2019-11-01",
+   "kind": "call",
+   "notice": "2019-022586",
+   "buyer": "Jyväskylän kaupunki",
+   "title": "Keskusarkiston siirtohyllyt (pienhankinta)",
+   "url": null,
+   "type": "ContractNotices"
+  }
+ ],
+ "central_routes_available": [],
+ "searched": {
+  "own_notices": 15,
+  "joint_candidates": 0
+ }
+}

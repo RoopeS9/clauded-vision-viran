@@ -1,0 +1,268 @@
+{
+ "buyer": "Helsingin kaupunki",
+ "business_id": "0201256-6",
+ "user_ids": [],
+ "cpv": "39",
+ "as_of": "2026-11-28",
+ "verdict": "FRAMEWORK",
+ "action": "Own active framework: Erityisasumisen kalusteet. A furniture framework covers the buyer: orders go to its holders, usually without a public notice. Partner with a holder now, and predict the framework's re-tender.",
+ "verdict_v1": "FRAMEWORK",
+ "rule": "route v2",
+ "last_purchase": [
+  {
+   "date": "2026-04-03",
+   "title": "Erityisasumisen kalusteet",
+   "buyer": "Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala",
+   "notice": "EF-45552",
+   "type": "ContractNotices",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/30386/enotice/45552/",
+   "kind": "FRAMEWORK"
+  }
+ ],
+ "own_frameworks_or_dps": [
+  {
+   "date": "2026-07-01",
+   "kind": "framework",
+   "notice": "2026-052809",
+   "buyer": "Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala",
+   "title": "Erityisasumisen kalusteet",
+   "url": null,
+   "type": "ContractAwardNotices",
+   "period": "2026-07-01..2030-07-01",
+   "period_basis": "assumed 4 years from publication",
+   "winners": "Isku Spaces Oy (0790532-0)//Modeo Oy (2028267-4)//Junet Oy (0948902-5)//Kuopion Woodi Oy (0974444-4)"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "framework",
+   "notice": "2026-052271",
+   "buyer": "Helsingin kaupunki, kasvatuksen ja koulutuksen toimiala",
+   "title": "Erilaisten teknisen työn tietokoneohjattujen laitteiden, muovintyöstökoneiden, ja sähkötyöpisteiden hankinta perusopetuk",
+   "url": null,
+   "type": "ContractAwardNotices",
+   "period": "2026-06-25..2030-06-25",
+   "period_basis": "assumed 4 years from publication",
+   "winners": "Step Systems Oy (0909748-6)//Rensi Finland Oy (0932478-1)//Festo Oy (0221878-3)//AIP Pikamallinnus Oy (2466384-5)//Scantima Maskin Oy (0920808-6)"
+  },
+  {
+   "date": "2026-04-03",
+   "kind": "framework",
+   "notice": "2026-045552",
+   "buyer": "Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala",
+   "title": "Erityisasumisen kalusteet",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=592389&tpk=98da67fd-16c3-4816-9c0e-d3bb8b95be32",
+   "type": "ContractNotices",
+   "period": "2026-04-03..2030-04-03",
+   "period_basis": "assumed 4 years from publication"
+  },
+  {
+   "date": "2026-03-10",
+   "kind": "framework",
+   "notice": "2026-043074",
+   "buyer": "Helsingin kaupunki, kasvatuksen ja koulutuksen toimiala",
+   "title": "Erilaisten teknisen työn tietokoneohjattujen laitteiden, muovintyöstökoneiden, ja sähkötyöpisteiden hankinta perusopetuk",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=583622&tpk=a513aa77-2d0b-424f-a61e-2eceec60188a",
+   "type": "ContractNotices",
+   "period": "2026-03-10..2030-03-10",
+   "period_basis": "assumed 4 years from publication"
+  },
+  {
+   "date": "2026-01-23",
+   "kind": "framework",
+   "notice": "2026-038819",
+   "buyer": "Helsingin kaupunki, kasvatuksen ja koulutuksen toimiala",
+   "title": "Kasvatuksen ja koulutuksen toimialan kohteille hankittavien irtokalusteiden puitejärjestely",
+   "url": null,
+   "type": "ContractAwardNotices",
+   "period": "2026-01-23..2030-01-23",
+   "period_basis": "assumed 4 years from publication",
+   "winners": "Input interior Oy (2447489-2)//Lekolar-Printel Oy (1546343-8)//Modeo Oy (2028267-4)//Arvo Piiroinen Oy (0139391-8)//Tevella Oy (2575744-8)//Martela Oyj (0114891-2)//Kinnarps Oy (0789249-4)//Kuopion Woodi Oy (0974444-4)//Niemen Tehtaat Finland Oy (3337244-1)"
+  },
+  {
+   "date": "2025-11-06",
+   "kind": "framework",
+   "notice": "2025-033394",
+   "buyer": "Helsingin kaupunki, kasvatuksen ja koulutuksen toimiala",
+   "title": "Kasvatuksen ja koulutuksen toimialan kohteille hankittavien irtokalusteiden puitejärjestely",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=540699&tpk=00668dce-9011-4fd1-b40a-dda62bce0ba4",
+   "type": "ContractNotices",
+   "period": "2025-11-06..2029-11-06",
+   "period_basis": "assumed 4 years from publication"
+  },
+  {
+   "date": "2025-06-26",
+   "kind": "framework",
+   "notice": "2025-026706",
+   "buyer": "Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala",
+   "title": "Sairaalakalusteet",
+   "url": null,
+   "type": "ContractAwardNotices",
+   "period": "2025-06-26..2029-06-26",
+   "period_basis": "assumed 4 years from publication",
+   "winners": "Medihealth Oy (3131118-6)//Lojer Oy (2552542-8)//Respecta Oy (1623211-3)//Algol Trehab Oy (2031642-4)"
+  },
+  {
+   "date": "2025-05-28",
+   "kind": "framework",
+   "notice": "2025-025358",
+   "buyer": "Helsingin kaupunki",
+   "title": "Leikki-  ja virikemateriaali",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=533476&tpk=23d91491-397a-41a4-a30d-8adc55a030c0",
+   "type": "ContractNotices",
+   "period": "2025-05-28..2029-05-28",
+   "period_basis": "assumed 4 years from publication"
+  },
+  {
+   "date": "2025-03-26",
+   "kind": "framework",
+   "notice": "2025-022361",
+   "buyer": "Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala",
+   "title": "Sairaalakalusteet",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=554492&tpk=c9ad4887-6c4a-4337-a7db-551d3be76951",
+   "type": "ContractNotices",
+   "period": "2025-03-26..2029-03-26",
+   "period_basis": "assumed 4 years from publication"
+  },
+  {
+   "date": "2025-03-21",
+   "kind": "framework",
+   "notice": "2025-022176",
+   "buyer": "Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala",
+   "title": "Sairaalakalusteet",
+   "url": null,
+   "type": "ContractAwardNotices",
+   "period": "2025-03-21..2029-03-21",
+   "period_basis": "assumed 4 years from publication"
+  },
+  {
+   "date": "2025-02-19",
+   "kind": "framework",
+   "notice": "2025-020716",
+   "buyer": "Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala",
+   "title": "Sairaalakalusteet",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=513289&tpk=f1117abe-e4e2-47b3-8ea2-796c834bc857",
+   "type": "ContractNotices",
+   "period": "2025-02-19..2029-02-19",
+   "period_basis": "assumed 4 years from publication"
+  },
+  {
+   "date": "2024-11-28",
+   "kind": "framework",
+   "notice": "2024-017283",
+   "buyer": "Helsingin kaupunki",
+   "title": "Varastokalusteet",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=523969&tpk=f9f34500-a42c-43ed-a931-100ff2906216",
+   "type": "ContractNotices",
+   "period": "2024-11-28..2028-11-28",
+   "period_basis": "assumed 4 years from publication"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "framework",
+   "notice": "2024-014127",
+   "buyer": "Helsingin kaupunki",
+   "title": "Toimisto- ja julkitilakalusteet",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=498612&tpk=4254bfde-a71d-46d6-8969-13e6e1326571",
+   "type": "ContractNotices",
+   "period": "2024-09-18..2028-09-18",
+   "period_basis": "assumed 4 years from publication"
+  },
+  {
+   "date": "2024-09-17",
+   "kind": "framework",
+   "notice": "2024-014075",
+   "buyer": "Helsingin kaupunki, kasvatuksen ja koulutuksen toimiala",
+   "title": "Luonnontieteiden ja matematiikan opetuksessa käytettävien opetusvälineiden ja -tarvikkeiden hankinta",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=521604&tpk=f6fb3b26-9499-4aaa-96e7-71115494c5e4",
+   "type": "ContractNotices",
+   "period": "2024-09-17..2028-09-17",
+   "period_basis": "assumed 4 years from publication"
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "framework",
+   "notice": "2023-131627",
+   "buyer": "Kulttuurin ja vapaa-ajan toimiala, Helsingin kaupunki",
+   "title": "Helsingin kaupungin kirjastojen lainausautomaatit sekä niiden huolto- ja ylläpitopalvelut",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=459979&tpk=5360dc64-97e4-45a6-9c49-57351805b6bd",
+   "type": "ContractNotices",
+   "period": "2023-06-21..2027-06-21",
+   "period_basis": "assumed 4 years from publication"
+  },
+  {
+   "date": "2023-06-08",
+   "kind": "framework",
+   "notice": "2023-130266",
+   "buyer": "Helsingin kaupungin sosiaali- ja terveystoimiala",
+   "title": "Suun terveydenhuollon pienlaitteiden ja työtuolien (aputuolien) hankinta",
+   "url": null,
+   "type": "ContractAwardNotices",
+   "period": "2023-06-08..2027-06-08",
+   "period_basis": "assumed 4 years from publication",
+   "winners": "ERGOTEKNIIKKA OY TUOLITALO (06586989)//Flinno Oy (2599595-6)//Hammasväline Oy (0881266-0)//JH Hammastuote Oy (2184134-3)//Kuomed Oy (1448041-2)//Plandent Oy (0112771-6)//Unident Oy (2823729-6)"
+  }
+ ],
+ "joint_frameworks_naming_buyer": [],
+ "procurement_plans": [],
+ "past_open_calls": [
+  {
+   "date": "2026-02-23",
+   "kind": "call",
+   "notice": "2026-041839",
+   "buyer": "Kulttuurin ja vapaa-ajan toimiala, Helsingin kaupunki",
+   "title": "Ulkokäyttöön tulevat infonäyttö-toteemit",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=593823&tpk=74fd7f67-ba73-4859-85e4-a993255cdb57",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "call",
+   "notice": "2025-036008",
+   "buyer": "Stara (Helsingin kaupungin rakentamispalveluliikelaitos)",
+   "title": "Siirtohyllystöt, Kallion virastotalo",
+   "url": "https://tarjouspalvelu.fi/stara?id=585994&tpk=ff7ddc4a-40ac-4d1e-b89d-b7a068fbea60",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "call",
+   "notice": "2025-035887",
+   "buyer": "Kulttuurin ja vapaa-ajan toimiala, Helsingin kaupunki",
+   "title": "Ulkokäyttöön tulevat infonäyttö-toteemit",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=574868&tpk=927378c4-074d-4aa0-bfab-0fdef5cf8f41",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2025-08-08",
+   "kind": "call",
+   "notice": "2025-028043",
+   "buyer": "Helsingin kaupunki, kasvatuksen ja koulutuksen toimiala",
+   "title": "Sähkötyöpisteiden hankinta Stadin ammattiopistolle sähkötekniikan opetukseen 2025",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=558676&tpk=6028cb37-d871-4d14-89e2-359a562b3965",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2024-12-13",
+   "kind": "call",
+   "notice": "2024-017995",
+   "buyer": "Helsingin kaupunki, kasvatuksen ja koulutuksen toimiala",
+   "title": "Teknisen työn työkalut ja tarvikkeet, peruskoulujen ala- ja yläkoulut",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=527719&tpk=1d9c5443-28bf-48b1-9124-b01ed999d3bb",
+   "type": "ContractNotices"
+  },
+  {
+   "date": "2024-08-12",
+   "kind": "call",
+   "notice": "2024-148318",
+   "buyer": "Kulttuurin ja vapaa-ajan toimiala, Helsingin kaupunki",
+   "title": "Maunula-talon liikuteltava katsomo",
+   "url": "https://tarjouspalvelu.fi/helsinki?id=516183&tpk=05f722d2-4a25-4340-a850-5fb565ff5190",
+   "type": "ContractNotices"
+  }
+ ],
+ "central_routes_available": [],
+ "searched": {
+  "own_notices": 32,
+  "joint_candidates": 0
+ }
+}

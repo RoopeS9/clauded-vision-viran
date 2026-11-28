@@ -1,3 +1,5 @@
+> **Superseded (29 Nov):** this exploratory re-score used an interim `buying_route.py` fix that was replaced by the frozen route v2 (`route_test/`, wired into `buying_route.py` in 2837afa). The script's live mode calls the old API and no longer runs; `--offline` reads the saved JSON. See `route_test/RESULTS.md` for the route results to use.
+
 # Held-out cases re-scored with the fixed `buying_route.py` (exploratory)
 
 **Exploratory. Defined after the outcomes were seen. It does not replace the pre-registered numbers** (round 1: 1/17 hit; round 2: timing 3/4, 3/12 overall; `score.md`, `r2/score.md`). Script `route_rescore.py`, data `route_rescore.json`. Hilma queried on 2026-11-28; the route is computed as of each case's `made_as_of`.
