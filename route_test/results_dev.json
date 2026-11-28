@@ -1,0 +1,703 @@
+{
+ "period": "dev",
+ "range": [
+  "2023-08-01",
+  "2024-12-31"
+ ],
+ "lead_days": 365,
+ "rows": [
+  {
+   "notice": "OLD-134448",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/0/enotice/134448/",
+   "award_published": "2023-08-17",
+   "as_of": "2022-08-17",
+   "buyer": "Åbo Akademi",
+   "buyer_id": "0246312-1",
+   "title": "Åbo Akademi - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - 3U koulutustilat",
+   "value_eur": null,
+   "truth": "DPS",
+   "truth_basis": "DPS flag or '(DPS)' in title",
+   "own_framework": false,
+   "v1": "UNCLEAR",
+   "v2": "UNCLEAR",
+   "why_v2": "no furniture notices by these buyers before this date",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 0
+   }
+  },
+  {
+   "notice": "EF-1472",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/1311/enotice/1472/",
+   "award_published": "2023-11-03",
+   "as_of": "2022-11-03",
+   "buyer": "Valteri-koulu, Tervaväylä",
+   "buyer_id": "2718015-2",
+   "title": "Tervaväylä K6 - Päiväkoti- ja koulutilakalusteet 2021–2025 (DPS)",
+   "value_eur": 76058.0,
+   "truth": "DPS",
+   "truth_basis": "DPS flag or '(DPS)' in title",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "DPS",
+   "why_v2": "last furniture purchase 2022-01-29 went DPS: Valteri-koulu, Ruskis - Toimistokalusteet 2019-2025 (DPS) - Kalustehankinta oppi (DPS flag or '(DPS)' in title)",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 1,
+    "past_calls": 1
+   }
+  },
+  {
+   "notice": "EF-1476",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/1315/enotice/1476/",
+   "award_published": "2023-11-03",
+   "as_of": "2022-11-03",
+   "buyer": "Valteri-koulu, Tervaväylä",
+   "buyer_id": "2718015-2",
+   "title": "Tervaväylä K6  - toimitilakalusteet (DPS) Valteri-koulu",
+   "value_eur": 336187.0,
+   "truth": "DPS",
+   "truth_basis": "DPS flag or '(DPS)' in title",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "DPS",
+   "why_v2": "last furniture purchase 2022-01-29 went DPS: Valteri-koulu, Ruskis - Toimistokalusteet 2019-2025 (DPS) - Kalustehankinta oppi (DPS flag or '(DPS)' in title)",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 1,
+    "past_calls": 1
+   }
+  },
+  {
+   "notice": "EF-1831",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/1609/enotice/1831/",
+   "award_published": "2023-11-12",
+   "as_of": "2022-11-12",
+   "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+   "buyer_id": "3221326-2",
+   "title": "Siikajoen palvelutalon uudisrakennuksen irtokalusteet Pohjois-Pohjanmaan hyvinvointialueelle",
+   "value_eur": 70500.0,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": false,
+   "v1": "UNCLEAR",
+   "v2": "UNCLEAR",
+   "why_v2": "no furniture notices by these buyers before this date",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 0
+   }
+  },
+  {
+   "notice": "EF-2176",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/1899/enotice/2176/",
+   "award_published": "2023-11-22",
+   "as_of": "2022-11-22",
+   "buyer": "Vantaan kaupunki",
+   "buyer_id": "0124610-9",
+   "title": "Vantaan kaupungin kirjastokalusteiden hankinta",
+   "value_eur": 250000.0,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": true,
+   "v1": "FRAMEWORK",
+   "v2": "FRAMEWORK",
+   "why_v2": "own active framework: Sairaalakalusteiden, kuntosalilaitteiden ja fysioterapian mittausvälineiden hank",
+   "evidence": {
+    "own_active_systems": 5,
+    "past_awards": 7,
+    "past_calls": 8
+   }
+  },
+  {
+   "notice": "EF-3138",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/2679/enotice/3138/",
+   "award_published": "2023-12-15",
+   "as_of": "2022-12-15",
+   "buyer": "Tuusulan kunta",
+   "buyer_id": "0131661-3",
+   "title": "Tuusulan kunta - Päiväkoti- ja koulutilakalusteet 2021–2025 (DPS) - Lukio ja kulttuuritalo Monio, irtokalustus",
+   "value_eur": 268373.07,
+   "truth": "DPS",
+   "truth_basis": "DPS flag or '(DPS)' in title",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "own furniture calls before, latest 2021-02-21",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 3
+   }
+  },
+  {
+   "notice": "EF-3206",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/2736/enotice/3206/",
+   "award_published": "2023-12-17",
+   "as_of": "2022-12-17",
+   "buyer": "Tuusulan kunta",
+   "buyer_id": "0131661-3",
+   "title": "Tuusulan kunta - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Lukio ja kulttuuritalo Monio, irtokalustus",
+   "value_eur": 362445.0,
+   "truth": "DPS",
+   "truth_basis": "DPS flag or '(DPS)' in title",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "own furniture calls before, latest 2021-02-21",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 3
+   }
+  },
+  {
+   "notice": "EF-4097",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/3405/enotice/4097/",
+   "award_published": "2024-01-13",
+   "as_of": "2023-01-13",
+   "buyer": "Salon kaupunki",
+   "buyer_id": "0139533-1",
+   "title": "Salon kaupunki - Päiväkoti- ja koulutilakalusteet 2021–2025 (DPS) - Tupurin koulun kalusteet",
+   "value_eur": 26996.0,
+   "truth": "DPS",
+   "truth_basis": "DPS flag or '(DPS)' in title",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "own furniture calls before, latest 2022-06-23",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 1
+   }
+  },
+  {
+   "notice": "EF-4164",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/3457/enotice/4164/",
+   "award_published": "2024-01-16",
+   "as_of": "2023-01-16",
+   "buyer": "Salon kaupunki",
+   "buyer_id": "0139533-1",
+   "title": "Salon kaupunki - Päiväkoti- ja koulutilakalusteet 2021–2025 (DPS) - Päiväkotien ja Uskelan koulun kalusteet, syksy 2023",
+   "value_eur": 4037.0,
+   "truth": "DPS",
+   "truth_basis": "DPS flag or '(DPS)' in title",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "own furniture calls before, latest 2022-06-23",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 1
+   }
+  },
+  {
+   "notice": "EF-4608",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/3769/enotice/4608/",
+   "award_published": "2024-01-25",
+   "as_of": "2023-01-25",
+   "buyer": "Salon kaupunki",
+   "buyer_id": "0139533-1",
+   "title": "Salon kaupunki - Päiväkoti- ja koulutilakalusteet 2021–2025 (DPS) - Salon lukion ja Kärävuoren päiväkodin kalusteet",
+   "value_eur": 11450.0,
+   "truth": "DPS",
+   "truth_basis": "DPS flag or '(DPS)' in title",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "own furniture calls before, latest 2022-06-23",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 1
+   }
+  },
+  {
+   "notice": "EF-5192",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/1572/enotice/5192/",
+   "award_published": "2024-02-07",
+   "as_of": "2023-02-07",
+   "buyer": "Hämeen ammattikorkeakoulu Oy",
+   "buyer_id": "2617489-3",
+   "title": "Laboratoriokalusteet, Smart Bio -uudisrakennus",
+   "value_eur": 304500.0,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": false,
+   "v1": "UNCLEAR",
+   "v2": "UNCLEAR",
+   "why_v2": "no furniture notices by these buyers before this date",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 0
+   }
+  },
+  {
+   "notice": "EF-6150",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/4910/enotice/6150/",
+   "award_published": "2024-02-28",
+   "as_of": "2023-02-28",
+   "buyer": "Tuomioistuinlaitos",
+   "buyer_id": "3006157-6",
+   "title": "Oulun Oikeustalon työtuolihankinnat",
+   "value_eur": 176685.49,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure oth-single)",
+   "own_framework": false,
+   "v1": "UNCLEAR",
+   "v2": "DPS",
+   "why_v2": "last furniture purchase 2020-04-01 went DPS: Etelä-Karjalan käräjäoikeus - Toimistokalusteet 2019-2025 (DPS)  - Lappeenranta  (DPS flag or '(DPS)' in title)",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 1,
+    "past_calls": 0
+   }
+  },
+  {
+   "notice": "EF-6202",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/3121/enotice/6202/",
+   "award_published": "2024-02-29",
+   "as_of": "2023-03-01",
+   "buyer": "Haaga-Helia ammattikorkeakoulu Oy",
+   "buyer_id": "2029188-8",
+   "title": "Haaga-Helia ammattikorkeakoulun toimitilakalusteiden kilpailutus",
+   "value_eur": 400000.0,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": true,
+   "v1": "FRAMEWORK",
+   "v2": "FRAMEWORK",
+   "why_v2": "own active framework: Kalustehankinta",
+   "evidence": {
+    "own_active_systems": 1,
+    "past_awards": 0,
+    "past_calls": 0
+   }
+  },
+  {
+   "notice": "EF-7176",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/2177/enotice/7176/",
+   "award_published": "2024-03-20",
+   "as_of": "2023-03-21",
+   "buyer": "KOY Runosmäen monitoimitalo",
+   "buyer_id": "3152976-7",
+   "title": "Runosmäen monitoimitalon kalusteet",
+   "value_eur": 500000.0,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": false,
+   "v1": "UNCLEAR",
+   "v2": "UNCLEAR",
+   "why_v2": "no furniture notices by these buyers before this date",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 0
+   }
+  },
+  {
+   "notice": "EF-7926",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6212/enotice/7926/",
+   "award_published": "2024-04-07",
+   "as_of": "2023-04-08",
+   "buyer": "Tuusulan kunta",
+   "buyer_id": "0131661-3",
+   "title": "Tuusulan kunta - Päiväkoti- ja koulukalusteet 2021–2025 (DPS) - Tuusulanjärven kampuksen ja Peltokaaren päiväkodin kalustehankinnat ",
+   "value_eur": 619427.39,
+   "truth": "DPS",
+   "truth_basis": "DPS flag or '(DPS)' in title",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "own furniture calls before, latest 2021-02-21",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 3
+   }
+  },
+  {
+   "notice": "EF-8864",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/2453/enotice/8864/",
+   "award_published": "2024-04-26",
+   "as_of": "2023-04-27",
+   "buyer": "Seinäjoen koulutuskuntayhtymä",
+   "buyer_id": "1007629-5",
+   "title": "Irtokalusteiden hankinta",
+   "value_eur": 330000.0,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": false,
+   "v1": "UNCLEAR",
+   "v2": "UNCLEAR",
+   "why_v2": "no furniture notices by these buyers before this date",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 0
+   }
+  },
+  {
+   "notice": "EF-9397",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/7199/enotice/9397/",
+   "award_published": "2024-05-14",
+   "as_of": "2023-05-15",
+   "buyer": "Rovaniemen kaupunki",
+   "buyer_id": "1978283-1",
+   "title": "Vaaranlammen monitoimitalon ensikertaiskalustus",
+   "value_eur": 580000.0,
+   "truth": "DPS",
+   "truth_basis": "linked parent 581697-2021 is a DPS (shared with 32 other buyers' notices)",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "own furniture calls before, latest 2022-10-26",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 5
+   }
+  },
+  {
+   "notice": "EF-10059",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/7606/enotice/10059/",
+   "award_published": "2024-05-23",
+   "as_of": "2023-05-24",
+   "buyer": "Rovaniemen kaupunki",
+   "buyer_id": "1978283-1",
+   "title": "Napsun monitoimitalon ensikertaiskalustus",
+   "value_eur": 1565000.0,
+   "truth": "DPS",
+   "truth_basis": "linked parent 581697-2021 is a DPS (shared with 32 other buyers' notices)",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "own furniture calls before, latest 2022-10-26",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 5
+   }
+  },
+  {
+   "notice": "EF-12062",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/3053/enotice/12062/",
+   "award_published": "2024-07-10",
+   "as_of": "2023-07-11",
+   "buyer": "Seinäjoen kaupunki",
+   "buyer_id": "1928736-3",
+   "title": "Törnävän koulun irtokalusteet, 23107",
+   "value_eur": 146535.2,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "own furniture calls before, latest 2023-02-28",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 10
+   }
+  },
+  {
+   "notice": "EF-12156",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/933/enotice/12156/",
+   "award_published": "2024-07-14",
+   "as_of": "2023-07-15",
+   "buyer": "Seinäjoen kaupunki",
+   "buyer_id": "1928736-3",
+   "title": "Kärjen koulun irtokalusteet, 23078",
+   "value_eur": 248126.36,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "own furniture calls before, latest 2023-02-28",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 10
+   }
+  },
+  {
+   "notice": "EF-12303",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9015/enotice/12303/",
+   "award_published": "2024-07-23",
+   "as_of": "2023-07-24",
+   "buyer": "Lahden kaupunki",
+   "buyer_id": "0149669-3",
+   "title": "Jälki-ilmoitus Lahden kaupungin irtokalusteiden puitesopimus 02/2024- 02/2026 (2028)",
+   "value_eur": 10420000.0,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": true,
+   "v1": "FRAMEWORK",
+   "v2": "FRAMEWORK",
+   "why_v2": "own active framework: Lahden kaupungin kalusteiden puitesopimus",
+   "evidence": {
+    "own_active_systems": 1,
+    "past_awards": 3,
+    "past_calls": 6
+   }
+  },
+  {
+   "notice": "EF-13095",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9405/enotice/13095/",
+   "award_published": "2024-08-21",
+   "as_of": "2023-08-22",
+   "buyer": "Yleisradio Oy",
+   "buyer_id": "0215438-8",
+   "title": "Yleisradio Oy - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Tapahtumatorin ja kokouskorttelin irtokalusteet",
+   "value_eur": 200000.0,
+   "truth": "DPS",
+   "truth_basis": "DPS flag or '(DPS)' in title",
+   "own_framework": false,
+   "v1": "UNCLEAR",
+   "v2": "DPS",
+   "why_v2": "last furniture purchase 2023-04-21 went DPS: Yleisradio Oy - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - UA tilamuutokset,  (DPS flag or '(DPS)' in title)",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 7,
+    "past_calls": 0
+   }
+  },
+  {
+   "notice": "EF-14907",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/7018/enotice/14907/",
+   "award_published": "2024-10-04",
+   "as_of": "2023-10-05",
+   "buyer": "Rovaniemen kaupunki",
+   "buyer_id": "1978283-1",
+   "title": "Koulu-, askartelu- ja päiväkotitarvikkeet",
+   "value_eur": 1700000.0,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "own furniture calls before, latest 2022-10-26",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 5
+   }
+  },
+  {
+   "notice": "EF-15646",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8386/enotice/15646/",
+   "award_published": "2024-10-20",
+   "as_of": "2023-10-21",
+   "buyer": "Oulun kaupunki",
+   "buyer_id": "0187690-1",
+   "title": "Oulun pääkirjaston irtaimistohankinnat 2024-2026; kirjahylly-, asiakaspalvelukaluste-, lainauskaluste-. palautuskaluste-, lehtikaluste- ja kiinteä istuinkalustehankinta",
+   "value_eur": 447575.0,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": false,
+   "v1": "UNCLEAR",
+   "v2": "UNCLEAR",
+   "why_v2": "no furniture notices by these buyers before this date",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 0
+   }
+  },
+  {
+   "notice": "EF-16036",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8421/enotice/16036/",
+   "award_published": "2024-10-30",
+   "as_of": "2023-10-31",
+   "buyer": "Tammelan kunta",
+   "buyer_id": "0153179-4",
+   "title": "Tammelan yhtenäiskoulun ensikertainen kalustus",
+   "value_eur": 320000.0,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "own furniture calls before, latest 2019-04-17",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 1
+   }
+  },
+  {
+   "notice": "EF-16400",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/7924/enotice/16400/",
+   "award_published": "2024-11-07",
+   "as_of": "2023-11-08",
+   "buyer": "Kouvolan kaupunki",
+   "buyer_id": "0161075-9",
+   "title": "Inkeroisten monitoimitalon irtokalusteet ja kalustesuunnittelu",
+   "value_eur": 800000.0,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "last furniture purchase 2023-06-21 went OPEN: Valkealan monitoimitalon irtokalusteet (own competition (procedure open))",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 3,
+    "past_calls": 4
+   }
+  },
+  {
+   "notice": "EF-16738",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/11747/enotice/16738/",
+   "award_published": "2024-11-15",
+   "as_of": "2023-11-16",
+   "buyer": "Tuusulan kunta",
+   "buyer_id": "0131661-3",
+   "title": "Tuusulan kunta - Päiväkoti- ja koulukalusteet 2021–2025 (DPS) - Riihikallion ja Rykmentinpuiston kampusten kalustehankinnat",
+   "value_eur": null,
+   "truth": "DPS",
+   "truth_basis": "DPS flag or '(DPS)' in title",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "own furniture calls before, latest 2021-02-21",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 3
+   }
+  },
+  {
+   "notice": "EF-16739",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/11748/enotice/16739/",
+   "award_published": "2024-11-15",
+   "as_of": "2023-11-16",
+   "buyer": "Tuusulan kunta",
+   "buyer_id": "0131661-3",
+   "title": "Tuusulan kunta - Luokka 1: Toimitilakalusteet 2021–2025 (DPS) - Riihikallion ja Rykmentinpuiston kampusten kalustehankinnat",
+   "value_eur": null,
+   "truth": "DPS",
+   "truth_basis": "DPS flag or '(DPS)' in title",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "own furniture calls before, latest 2021-02-21",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 3
+   }
+  },
+  {
+   "notice": "EF-16896",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/7231/enotice/16896/",
+   "award_published": "2024-11-19",
+   "as_of": "2023-11-20",
+   "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+   "buyer_id": "3221326-2",
+   "title": "Tulevaisuuden sairaala OYS2030 - F-rakennuksen irtokalusteet",
+   "value_eur": 637666.9,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "last furniture purchase 2023-11-12 went OPEN: Siikajoen palvelutalon uudisrakennuksen irtokalusteet Pohjois-Pohjanmaan hyvinvo (own competition (procedure open))",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 7,
+    "past_calls": 5
+   }
+  },
+  {
+   "notice": "EF-16950",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/11885/enotice/16950/",
+   "award_published": "2024-11-20",
+   "as_of": "2023-11-21",
+   "buyer": "Salon kaupunki",
+   "buyer_id": "0139533-1",
+   "title": "Salon kaupunki - Päiväkoti- ja koulutilakalusteet 2021–2025 (DPS) - Armfeltin koulun kalusteet",
+   "value_eur": 267797.0,
+   "truth": "DPS",
+   "truth_basis": "DPS flag or '(DPS)' in title",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "DPS",
+   "why_v2": "last furniture purchase 2023-08-30 went DPS: Salon kaupunki - Päiväkoti- ja koulutilakalusteet 2021–2025 (DPS) - Armfeltin ko (DPS flag or '(DPS)' in title)",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 6,
+    "past_calls": 1
+   }
+  },
+  {
+   "notice": "EF-17153",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6339/enotice/17153/",
+   "award_published": "2024-11-26",
+   "as_of": "2023-11-27",
+   "buyer": "Pohjois-Karjalan hankintatoimi",
+   "buyer_id": "0242746-2",
+   "title": "Toimisto-, koulu-, päiväkoti-, hoiva- sekä kierrätyskalusteet",
+   "value_eur": 7316650.0,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": true,
+   "v1": "OPEN",
+   "v2": "OPEN",
+   "why_v2": "last furniture purchase 2020-07-04 went OPEN: Riveria-talon tarjoilu- ja keittiökalusteet, Riveria (own competition (procedure open))",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 1,
+    "past_calls": 10
+   }
+  },
+  {
+   "notice": "EF-17887",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9123/enotice/17887/",
+   "award_published": "2024-12-13",
+   "as_of": "2023-12-14",
+   "buyer": "Institutum Romanum Finlandiae sr",
+   "buyer_id": "0288750-6",
+   "title": "Villa Lanten irtokalusteiden hankinta",
+   "value_eur": 244617.0,
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "own_framework": false,
+   "v1": "UNCLEAR",
+   "v2": "UNCLEAR",
+   "why_v2": "no furniture notices by these buyers before this date",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 0,
+    "past_calls": 0
+   }
+  },
+  {
+   "notice": "EF-18333",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/12747/enotice/18333/",
+   "award_published": "2024-12-20",
+   "as_of": "2023-12-21",
+   "buyer": "Salon kaupunki",
+   "buyer_id": "0139533-1",
+   "title": "Salon kaupunki - Päiväkoti- ja koulutilakalusteet 2021–2025 (DPS) - Päiväkotien ja koulujen kalusteet, syksy 2024",
+   "value_eur": 25299.0,
+   "truth": "DPS",
+   "truth_basis": "DPS flag or '(DPS)' in title",
+   "own_framework": false,
+   "v1": "OPEN",
+   "v2": "DPS",
+   "why_v2": "last furniture purchase 2023-08-30 went DPS: Salon kaupunki - Päiväkoti- ja koulutilakalusteet 2021–2025 (DPS) - Armfeltin ko (DPS flag or '(DPS)' in title)",
+   "evidence": {
+    "own_active_systems": 0,
+    "past_awards": 6,
+    "past_calls": 1
+   }
+  }
+ ]
+}
