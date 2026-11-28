@@ -447,7 +447,7 @@ function makeCrane(parent,mat){
   const head=[];const ht=6.5;[[-1,-1],[1,-1],[1,1],[-1,1]].forEach(([a,b])=>head.push(strut(V(a*.95,0,b*.95),V(0,ht,0),.13)));
   head.push(strut(V(0,ht,0),V(24,1.4,0),.05),strut(V(0,ht,0),V(-14,.3,0),.05));
   head.push(cyl(1.4,1.4,.8,0,-.8,0,20));
-  slew.add(mesh(mg(j),mat,slew).parent===slew?new THREE.Group():new THREE.Group());
+  mesh(mg(j),mat,slew);
   const kk=mesh(mg(k.slice(0,3)),mat,slew),cwt=mesh(mg(k.slice(3)),M.conc,slew),hh=mesh(mg(head),mat,slew);
   const cab=mesh(mg([bxb(2.2,2.2,1.9,1.5,-.9,1.7)]),M.white,slew);const cabG=mesh(bxb(.06,1.2,1.7,2.62,0,1.7),M.glassDark,slew,false);
   const trolley=new THREE.Group();slew.add(trolley);mesh(mg([bx(1.6,.5,1.8,0,-.25,0),cyl(.25,.25,.15,-.5,-.65,0,10),cyl(.25,.25,.15,.5,-.65,0,10)]),M.craneDk,trolley);
@@ -995,9 +995,9 @@ async function boot(){
   docC=cv(600,848);docTex=texOf(docC[0]);ch.userData.doc.material=new THREE.MeshStandardMaterial({map:docTex,roughness:.8});
   drawBoard(0);drawDoc(0);drawSign();drawScreen();
   const lc=M.leaf;lc.color.set(0xffffff);
-  {excPose(DUMPS[0]);exc.g.updateMatrixWorld(true);const tip=exc.tip.getWorldPosition(V());truck.g.position.set(tip.x,0,tip.z-BED.z);truck.g.updateMatrixWorld(true);console.log('dump tip',tip.x.toFixed(2),tip.y.toFixed(2),tip.z.toFixed(2))}
+  // park the truck under the bucket at the first dump, then bake both simulations
+  {excPose(DUMPS[0]);exc.g.updateMatrixWorld(true);const tip=exc.tip.getWorldPosition(V());truck.g.position.set(tip.x,0,tip.z-BED.z);truck.g.updateMatrixWorld(true)}
   liftBake=bakeLift();spoilBake=bakeSpoil();
-  {const n=liftBake.n-1;console.log('lift end',liftBake.pos[n*3].toFixed(2),liftBake.pos[n*3+1].toFixed(2),liftBake.pos[n*3+2].toFixed(2));const B=spoilBake,last=B.n-1;let mx=0,my=0;for(let c=0;c<B.size.length;c++){const y=B.pos[(last*NCH*2+c)*3+1];my=Math.max(my,y)}console.log('spoil max y at end',my.toFixed(2))}
   const rockG=(()=>{const g=new THREE.IcosahedronGeometry(1,0);const p=g.attributes.position;const r=rng(4);for(let i=0;i<p.count;i++)p.setXYZ(i,p.getX(i)*(.8+r()*.3),p.getY(i)*(.8+r()*.3),p.getZ(i)*(.8+r()*.3));g.computeVertexNormals();return g})();
   spoilMesh=new THREE.InstancedMesh(rockG,M.rock,spoilBake.size.length);spoilMesh.castShadow=spoilMesh.receiveShadow=true;spoilMesh.frustumCulled=false;
   const rr=rng(12);for(let i=0;i<spoilBake.size.length;i++){spoilMesh.setColorAt(i,new THREE.Color().setHSL(.08+rr()*.03,.28+rr()*.1,.28+rr()*.12))}noodi.add(spoilMesh);
@@ -1008,7 +1008,7 @@ async function boot(){
   let t0=null;const loop=ts=>{if(t0==null)t0=ts;const t=(ts-t0)/1000;render(t);if(t<DUR)requestAnimationFrame(loop)};requestAnimationFrame(loop);
   addEventListener('click',()=>{t0=null;requestAnimationFrame(loop)});
 }
-window.render=render;window.DUR=DUR;window.FPS=FPS;window.__dbg={renderer,ext,room,sun,cam,M,fitLights,IAS,THREE};
+window.render=render;window.DUR=DUR;window.FPS=FPS;
 boot();
 </script>
 </body>
