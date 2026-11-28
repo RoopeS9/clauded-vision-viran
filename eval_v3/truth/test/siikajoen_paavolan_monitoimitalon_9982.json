@@ -1,0 +1,13 @@
+{
+ "unit_id": "siikajoen_paavolan_monitoimitalon_9982",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "Hilma: no CPV 39 notices by Siikajoen kunta since 2023-06. Not researched on the web (time/token budget). || Second pass: Hilma full-text 'Paavolan' + Siikajoen kunta: no furniture notice; Pohde bought Siikajoen palvelutalo irtokalusteet (EF-1831, 70 500 EUR) which is a different building.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner ID, CPV 39* (opened via cached API search)",
+  "Hilma full-text by building name/alias + user-organisation (hyvinvointialue) IDs"
+ ]
+}

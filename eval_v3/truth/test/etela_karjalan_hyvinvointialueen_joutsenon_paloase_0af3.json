@@ -1,0 +1,14 @@
+{
+ "unit_id": "etela_karjalan_hyvinvointialueen_joutsenon_paloase_0af3",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "Hilma by Etelä-Karjalan hyvinvointialue: no furniture notice naming Joutseno paloasema (only patjat, chemicals). Web search found nothing about the station furnishing. || Second pass: Hilma full-text 'Joutsenon' since 2025-01 lists no furniture notice for the paloasema (only unrelated Migri/Lappeenranta items).",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner ID, CPV 39* (opened via cached API search)",
+  "web search (Parallel; extracts only)",
+  "Hilma full-text by building name/alias + user-organisation (hyvinvointialue) IDs"
+ ]
+}

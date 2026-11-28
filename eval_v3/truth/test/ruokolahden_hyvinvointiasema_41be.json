@@ -1,0 +1,12 @@
+{
+ "unit_id": "ruokolahden_hyvinvointiasema_41be",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "Not researched on web (time/token budget); Hilma by Ruokolahden kunta: no CPV 39 notices since 2025-06. Completion planned 2026-09, completion not verified.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner ID, CPV 39* (opened via cached API search)"
+ ]
+}

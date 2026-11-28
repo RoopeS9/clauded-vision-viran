@@ -1,0 +1,14 @@
+{
+ "unit_id": "kalajoen_kalajoen_terveyskeskus_33bc",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "Hilma: no CPV 39 notices by Kalajoen kaupunki since 2022; web search found no furniture procurement for the terveyskeskus extension. Building owner/user may have changed (Pohde runs the centre). || Second pass: Pohjois-Pohjanmaan hyvinvointialue (3221326-2, user) since 2023-10 publishes building-named 'irtokalusteet' award notices for other centres (Lumijoki, Merijärvi, Reisjärvi, Haapajärvi, Siikajoki palvelutalo, OYS F-building: Hilma OLD-138664/5/72/75, EF-1831, EF-16896) but none for Kalajoki; full-text 'Kalajoen/Kalajoki AND irtokaluste*' = 0. Inferred only: Pohde as user may have bought it, but not shown.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner ID, CPV 39* (opened via cached API search)",
+  "web search (Parallel; extracts only)",
+  "Hilma full-text by building name/alias + user-organisation (hyvinvointialue) IDs"
+ ]
+}

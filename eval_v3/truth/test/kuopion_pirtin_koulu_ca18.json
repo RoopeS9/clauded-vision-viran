@@ -1,0 +1,22 @@
+{
+ "unit_id": "kuopion_pirtin_koulu_ca18",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.kuopio.fi/2026/08/11/uusi-pirtin-koulu-avaa-ovensa-oppilaille",
+   "date": "2026-08-11",
+   "quote": "Kuopion uusi Pirtin koulu aloittaa toimintansa lukuvuoden käynnistyessä 12.8.2026.",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "School opened 2026-08-12 (KVR, Jalon Rakentajat). Hilma by Kuopion kaupunki (0171450-7): no loose-furniture notice since 2025-01 (only air purifier rental framework). Furniture route not found; old school furniture was donated to Rotary (no bearing). || Second pass: Hilma full-text 'Pirtin AND kaluste*' gives only the KVR notice; no loose-furniture notice.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner ID, CPV 39* (opened via cached API search)",
+  "web search (Parallel; extracts only)",
+  "Hilma full-text by building name/alias + user-organisation (hyvinvointialue) IDs"
+ ]
+}

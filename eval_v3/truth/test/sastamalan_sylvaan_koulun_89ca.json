@@ -1,0 +1,12 @@
+{
+ "unit_id": "sastamalan_sylvaan_koulun_89ca",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "Renovation (A-talon remontti, to 2026-08). Not researched beyond Hilma (no CPV 39 notices by Sastamalan kaupunki since 2025-06). The 'Sylvään Taitotalo' (9.1 M€, first furnishing 301 k€) is a different building.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner ID, CPV 39* (opened via cached API search)"
+ ]
+}

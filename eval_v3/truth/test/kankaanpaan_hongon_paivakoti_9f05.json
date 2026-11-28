@@ -1,0 +1,22 @@
+{
+ "unit_id": "kankaanpaan_hongon_paivakoti_9f05",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/102923/notice/149983",
+   "date": "2024-10-11",
+   "quote": "Tavoitteena on, että Hongon päiväkoti voidaan luovuttaa kalustettavaksi lokakuussa 2025 ja ottaa käyttöön marraskuussa 2025.",
+   "opened": false,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "Building is a 6-year lease project (vuokrahanke) but the tender says the tenant furnishes it ('luovutetaan kalustettavaksi'), so lease does not cover the furniture. Hilma by Kankaanpään kaupunki: no CPV 39 notices since 2025-01. Furniture route not found. || Second pass: Hilma full-text 'Hongon' shows only the lease build notice and cleaning; no furniture.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner ID, CPV 39* (opened via cached API search)",
+  "web search (Parallel; extracts only)",
+  "Hilma full-text by building name/alias + user-organisation (hyvinvointialue) IDs"
+ ]
+}

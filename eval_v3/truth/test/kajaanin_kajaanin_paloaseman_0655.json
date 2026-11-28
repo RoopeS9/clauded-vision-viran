@@ -1,0 +1,22 @@
+{
+ "unit_id": "kajaanin_kajaanin_paloaseman_0655",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://kajaani.fi/tiedotteet/kajaanin-uusi-paloasema-ja-kaupungin-varikko-valmiina-kayttoon-kustannustehokkuutta-ja-laatua-palveluihin-tilojen-yhteiskaytolla",
+   "date": "2024-10-10",
+   "quote": "Rakennus vastaanotettiin lokakuun alussa ja parhaillaan on käynnissä tilojen kalustaminen ja varustelu",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "Building handed over Oct 2024, furnishing under way then. Hilma by Kajaanin kaupunki shows no notice naming the paloasema; inferred only (not a label): Kajaani office-furniture framework 'toimistokalusteiden hankinta 2023-2025 (1+1)' OLD-115700 may be call-off route. || Second pass: Hilma by Kajaanin kaupunki, and by Kainuun hyvinvointialue (3221331-8, rescue-service user) since 2024-04: no furniture notice naming the fire station; full-text 'paloaseman AND kaluste*' = 0 hits. Kajaani office-furniture framework 2023-2025 (OLD-115700) lead NOT verified (no building-named document).",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner ID, CPV 39* (opened via cached API search)",
+  "web search (Parallel; extracts only)",
+  "Hilma full-text by building name/alias + user-organisation (hyvinvointialue) IDs"
+ ]
+}

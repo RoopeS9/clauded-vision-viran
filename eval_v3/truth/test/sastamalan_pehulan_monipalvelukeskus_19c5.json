@@ -1,0 +1,22 @@
+{
+ "unit_id": "sastamalan_pehulan_monipalvelukeskus_19c5",
+ "label": "UNKNOWN",
+ "value_eur": 369000,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://sastamala.fi/wp-content/uploads/2026/03/tilinpaatos-2025-esittelydiat.pdf",
+   "date": "2026-03-25",
+   "quote": "Pehulan päiväkotikoulu, 9,1 milj. euroa (käyttöön otettu, pihatyöt v. 2026) 4 819; Päiväkotikoulun ensikertainen kalustaminen 369",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "Pehula (Keikyän päiväkotikoulu Helmi) completed and taken into use 2025; the city's 2025 financial statement lists first-time furnishing at 369 k€ but not the route. Hilma by Sastamalan kaupunki: no CPV 39 notices since 2025-01 (route likely Hansel/other not visible in Hilma or below threshold). inferred_label: none. || Second pass: Hilma full-text 'Pehula*' gives only the KVR contract (EF-4180); no furniture notice. Dynasty/Kuntamonitori search did not surface the furnishing decision (found only a 2026-10-28 technical committee transfer of 130 000 EUR from the Pehula project budget to Sylvään A-talo, i.e. Pehula finished under budget). Route of the 369 kEUR first-time furnishing not found.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner ID, CPV 39* (opened via cached API search)",
+  "web search (Parallel; extracts only)",
+  "Hilma full-text by building name/alias + user-organisation (hyvinvointialue) IDs"
+ ]
+}

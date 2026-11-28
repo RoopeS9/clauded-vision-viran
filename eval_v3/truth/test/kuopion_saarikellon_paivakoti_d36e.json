@@ -1,0 +1,22 @@
+{
+ "unit_id": "kuopion_saarikellon_paivakoti_d36e",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.kuopio.fi/kuopionkaupunki/tilapalvelut/hankkeet-2/saarikellon-paivakodin-hanke",
+   "date": "2026-10-22",
+   "quote": "Päiväkoti aloitti toimintansa 19.10.2026.",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "Day-care started operating 2026-10-19 (KVR). In June 2026 'sisäovien ja kalusteiden asennuksia' was under way (built-in). Hilma by Kuopion kaupunki: no loose-furniture notice since 2025-01. Route not found. || Second pass: Hilma full-text 'Saarikellon' gives only KVR notices and Servica's 'Ammattikeittiölaitteet Saarikellon päiväkotiin' (OLD-157918, 2025-05-28; kitchen equipment bought by the food-service company, not loose furniture, route not stated).",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner ID, CPV 39* (opened via cached API search)",
+  "web search (Parallel; extracts only)",
+  "Hilma full-text by building name/alias + user-organisation (hyvinvointialue) IDs"
+ ]
+}

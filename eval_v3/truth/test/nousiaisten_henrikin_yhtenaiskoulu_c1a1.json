@@ -1,0 +1,21 @@
+{
+ "unit_id": "nousiaisten_henrikin_yhtenaiskoulu_c1a1",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://nousiainen.fi/varhaiskasvatus-ja-opetus/perusopetus/koulun-tyo-ja-loma-ajat",
+   "date": "2026",
+   "quote": "Koulu alkaa Henrikin yhtenäiskoulussa keskiviikkona 12.8.2026 ... 8.– 9. luokat menevät suoraan kotiluokkiin (uuden B-osan pääsisäänkäynnille ...)",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "B-osa opened 2026-08-12. Hilma notice 2025-153969 is only the technical-work machinery contract (not loose furniture). No loose-furniture procurement found (Hilma by Nousiaisten kunta: no CPV 39 since 2025-01).",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner ID, CPV 39* (opened via cached API search)",
+  "web search (Parallel; extracts only)"
+ ]
+}

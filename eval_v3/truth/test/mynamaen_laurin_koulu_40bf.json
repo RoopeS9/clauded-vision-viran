@@ -1,0 +1,14 @@
+{
+ "unit_id": "mynamaen_laurin_koulu_40bf",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "Hilma: no CPV 39 notices by Mynämäen kunta (2048364-4) since 2022-01; one web search found nothing on Laurin koulu furniture. Building completed ~2023-03. || Second pass: Hilma full-text 'Laurin' shows only construction/renovation (phase 4 saneeraus EF-37524, 2026-01) and transport notices; no furniture notice.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner ID, CPV 39* (opened via cached API search)",
+  "web search (Parallel; extracts only)",
+  "Hilma full-text by building name/alias + user-organisation (hyvinvointialue) IDs"
+ ]
+}
