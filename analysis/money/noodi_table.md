@@ -15,3 +15,7 @@
 | 2026-11-05 EF-61246 |   | Freeze dryers and vacuum ovens (for new laboratory facility) | 38000000 42300000 | 3 | no award notice found |   |
 
 packages 13, awarded 9, sum of notice totals 1,459,200, sum using lot amounts where available 1,459,400.59
+
+Note (lead, 28 Nov): for three procedures the call date above is a later notice in the same Hilma procedure. The first calls were
+earlier: biosafety cabinets 2026-05-17 (notice 49199, procedure 32751), sterilizing and drying devices 2026-08-08 (54453),
+freeze dryers 2026-10-19 (59741). Timing claims use the first call (`cases/noodi_research_hub.json`); values are unaffected.

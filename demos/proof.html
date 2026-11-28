@@ -65,13 +65,13 @@ code { font-family: var(--mono); font-size: 12px; overflow-wrap: anywhere; }
 .tl .tick b { position: absolute; top: 9px; left: 0; transform: translateX(-50%); font: 400 10.5px var(--mono); color: var(--muted); white-space: nowrap; }
 .tl .mk { position: absolute; top: 31px; width: 12px; height: 12px; transform: translate(-50%, -50%) rotate(45deg); border: 2px solid var(--surface); }
 .tl .mk.sm { width: 9px; height: 9px; }
-.tl .mk.in { background: var(--go); } .tl .mk.out { background: var(--wait); }
+.tl .mk.r2 { background: var(--accent); } .tl .mk.in { background: var(--go); } .tl .mk.out { background: var(--wait); }
 .tl .mk.say { width: 14px; height: 14px; border-radius: 50%; transform: translate(-50%, -50%); background: var(--fg); }
 .tl .vline { position: absolute; width: 2px; height: 38px; top: 12px; background: var(--contract-line); }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 12px; color: var(--muted); margin-top: 10px; }
 .legend i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; vertical-align: -1px; }
 .legend .l-say { border-radius: 50%; background: var(--fg); } .legend .l-win { background: var(--win-wide); border-radius: 3px; width: 18px; height: 10px; vertical-align: 0; }
-.legend .l-in { background: var(--go); transform: rotate(45deg) scale(.75); } .legend .l-out { background: var(--wait); transform: rotate(45deg) scale(.75); } .legend .l-h { background: var(--contract-line); width: 2px; height: 12px; }
+.legend .l-in { background: var(--go); transform: rotate(45deg) scale(.75); } .legend .l-r2 { background: var(--accent); transform: rotate(45deg) scale(.75); } .legend .l-out { background: var(--wait); transform: rotate(45deg) scale(.75); } .legend .l-h { background: var(--contract-line); width: 2px; height: 12px; }
 .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
 @media (max-width: 900px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .facts { grid-template-columns: minmax(0, 1fr); } }
@@ -170,7 +170,7 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
       <p class="src">Source: VERIFY.md, schema/signal_types.yaml (status rules R01 to R03), cases/heldout/PROTOCOL.md and r2/PROTOCOL.md.</p>
     </article>
     <div class="sec-head" style="border-top-width:1px;margin-top:6px">
-      <div class="q">OUR OWN RUN OF THE LOOP · three tests, one failed outright, one pending</div>
+      <div class="q">OUR OWN RUN OF THE LOOP · four tests: one dataset test, one failed, one passed on few calls, one lab</div>
       <h2>What the loop has told us so far</h2>
     </div>
     <div class="two">
@@ -206,14 +206,14 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
       <p class="note">ST01 fixed the horizon. ST02 asks whether a <i>stated completion date</i> gives a usable window, on 17 Finnish public buildings picked by announcement only, never by outcome. We pre-registered the rule, it failed, and the failure taught us something.</p>
       <div id="st02out"></div>
       <div class="two">
-        <div class="fact"><div class="k">Where the visible calls actually fell (months from stated completion)</div>
+        <div class="fact"><div class="k">All visible dated calls, both rounds (months from stated completion)</div>
           <div id="offsets"></div>
-          <p class="note">Five named furniture calls with dates came 13.6 to 17.4 months <i>before</i> the stated completion. The frozen round-1 window (blue, 14 months before to 3 after) came from a mostly German proxy and sat too late. The two Finnish worked examples sit at about 8 months before.</p></div>
+          <p class="note">Nine visible dated calls came 17.4 to 2.5 months before the stated completion, most of them about a year before. The round-1 window (blue, 14 months before to 3 after) sat too late. The round-2 window catches 3 of the 4 new calls. The two Finnish worked examples sit at about 8 months before.</p></div>
         <div class="fact"><div class="k">What it taught us</div>
           <ul class="tight">
             <li><b>Finnish calls come about 15 months before completion</b>, much earlier than the German proxy suggested.</li>
-            <li><b>11 of 17 buildings showed no named furniture call in Hilma at all.</b> They buy through frameworks or DPS, lessors or other bodies. The buying route matters as much as the date.</li>
-            <li>Counting only cases with a visible call: 1 hit, 4 early, 1 with an unknown call date (award only).</li>
+            <li><b>18 of 29 buildings never publish a named furniture call</b> (11 of 17 in round 1, 7 of 12 in round 2). They buy through framework or DPS call-offs (Hansel's school-furniture DPS appears repeatedly), life-cycle contracts or another body. <b>The buying route is half the prediction</b>: a supplier not on the DPS or framework a year before completion cannot bid.</li>
+            <li>The method caught its own bad rule, and we refitted on round 1 instead of moving the goalposts. Round 2 then passed on 4 dated calls.</li>
           </ul></div>
       </div>
       <div class="fact">
@@ -230,15 +230,16 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
 
     <article class="node lead" id="st02r2">
       <div class="node-h"><h3>ST02 held-out news test, round 2: Finnish window, new cases</h3><span class="pill p-wait" id="r2pill">collecting cases</span></div>
-      <p class="note">Round 2 uses a window fitted on round 1 plus Noodi and Ikaalinen: <b>stated completion minus 17 months to minus 8 months</b> (p10 to p90 of 7 Finnish points, -16.3 to -8.5, rounded outward). It was frozen in commit 45c5385 <i>before</i> any round-2 case was collected, on new buildings (round-1 and worked-example projects excluded).</p>
+      <p class="note">We did not move the goalposts. Round 1 became training data: the window was refitted on it plus Noodi and Ikaalinen to <b>17 to 8 months before the stated completion</b> (7 Finnish points, rounded outward), frozen in commit 45c5385 <i>before</i> any round-2 case was collected, then tested on 12 new buildings (round-1 and worked-example projects excluded).</p>
       <div id="r2out"></div>
-      <div class="fact"><div class="k">Pre-registered measures</div>
+      <div class="fact"><div class="k">Pre-registered test and what it says</div>
         <ul class="tight">
-          <li><b>Primary, timing:</b> among cases with a visible named call and known call date, the share inside the window. <b>Pass: at least 60%.</b></li>
-          <li>Overall hit rate over all cases, and visibility: how many cases show a named call at all, split by the buying-route verdict known on the prediction date (does OPEN predict a visible call, FRAMEWORK or DPS an invisible one?).</li>
-          <li>Median lead time from statement to call, against the 30-day median bid window.</li>
+          <li><b>Timing, pass at 60%:</b> among cases with a visible named call and a known call date, 3 of 4 fell inside the window (75%, 95% interval 30 to 95%). <b>Passed, but on four calls.</b></li>
+          <li><b>Overall 3/12</b>, because only 5 of 12 buildings showed a named furniture call or award in Hilma.</li>
+          <li><b>Sensitivity:</b> without Tuusula (the agent saw a council agenda naming furniture suppliers before selecting it, declared in the log) timing is 2/3. Kokkola's CPV 39 call was teaching supplies, not furniture, so excluded by the protocol; counting it gives 4/5. Uusikaupunki's completion statement came 3 months before completion, after its window had closed, so it is a miss. Vanha Vaasa bought through Hansel's furniture DPS; only the award is public, so its call date is unknown and it counts as no hit.</li>
+          <li><b>Status: ST02 stays a hypothesis.</b> It is promoted when a third round reaches at least 20 visible dated calls. We have 9 so far (5 in round 1, 4 in round 2).</li>
         </ul>
-        <p class="src">Source: cases/heldout/r2/PROTOCOL.md. This block fills in from the scorer's output when it finishes.</p>
+        <p class="src">Source: cases/heldout/RESULTS.md, r2/PROTOCOL.md, r2/score.md and r2/score.json. The round-2 window is what the live page uses for Finnish buyers.</p>
       </div>
     </article>
 
@@ -264,6 +265,18 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
       <h2>3. What to tune for fewer false positives or false negatives</h2>
       <p class="muted">Earlier is better. A missed tender (false negative) costs more than a false alarm, but too many false alarms make the light worthless. Each row is one setting of the same signal. Precision is the share of predictions that came true. Recall is the share of real follow-ups the setting caught.</p>
     </div>
+    <article class="node">
+      <div class="node-h"><h3>The signal lab: how a customer's signal idea gets tested</h3><span class="pill p-off">about 2 seconds</span></div>
+      <ol class="loop">
+        <li><b>Say it in a sentence</b><span>"When X appears, buyer B tenders Y within N months." We write it as a spec file.</span></li>
+        <li><b>Run it</b><span><code>python signal_lab.py signals/&lt;id&gt;.yaml</code></span></li>
+        <li><b>Frozen and hashed</b><span>The window is fitted on the train split only, and the spec is hashed before the test split is scored.</span></li>
+        <li><b>Placebos</b><span>A random-offset window and a random other buyer. The signal must beat both.</span></li>
+        <li><b>Tuning table</b><span>The same test alerts under other settings, with what to turn for fewer misses or fewer false alarms.</span></li>
+      </ol>
+      <p class="note">Three signals measured so far, each on windows that had closed: ST01 furniture (6/20, timing unproven), re-tender on contract end (11/38, beats both placebos), medical equipment (1/4, too few alerts for a verdict). A signal that beats both placebos can be promoted to calibrated; one that does not stays a hypothesis and we state a horizon, not a date.</p>
+      <p class="src">Source: SIGNAL_LAB.md; analysis/results/signal_lab_*.md.</p>
+    </article>
     <div id="tuning-out" style="display:grid;gap:14px"></div>
   </section>
 
@@ -373,7 +386,7 @@ const HELDOUT_ST02 = {"n": 17, "hit_primary": 1, "hit_secondary": 0, "followed":
 /* Round 2: set when scored; null shows "collecting cases". Same shape plus timing_hits, timing_n (hits among cases with a visible call).
    {n, hit_primary, hit_secondary, followed, median_lead_days, baseline, pass, timing_hits, timing_n,
     cases:[{name, buyer, made_as_of, anchor, window:[a,b], call_date|null, category}]} */
-const HELDOUT_ST02_R2 = null;
+const HELDOUT_ST02_R2 = {"n": 12, "hit_primary": 3, "hit_secondary": 0, "followed": 5, "median_lead_days": null, "baseline": null, "pass": true, "timing_hits": 3, "timing_n": 4, "cases": [{"name": "Gesterbyn koulukeskus", "buyer": "Kirkkonummen kunta", "made_as_of": "2024-05-23", "anchor": "2025-12-31", "window": ["2024-07-31", "2025-04-30"], "call_date": null, "award": false, "category": "none"}, {"name": "Piispanmäen koulu ja päiväkoti (uudisrakennus)", "buyer": "Kokkolan kaupunki", "made_as_of": "2023-02-21", "anchor": "2025-11-30", "window": ["2024-06-30", "2025-03-30"], "call_date": null, "award": false, "category": "none"}, {"name": "Lepsämän koulu- ja päiväkotirakennus (modular, Parmaco)", "buyer": "Nurmijärven kunta", "made_as_of": "2025-05-30", "anchor": "2025-09-30", "window": ["2024-04-30", "2025-01-30"], "call_date": null, "award": false, "category": "none"}, {"name": "Ahmon koulukeskus, vaihe 1 (yläkoulu ja lukio)", "buyer": "Siilinjärven kunta", "made_as_of": "2024-11-28", "anchor": "2025-12-31", "window": ["2024-07-31", "2025-04-30"], "call_date": null, "award": false, "category": "none"}, {"name": "Riihikallion koulu (uudisrakennus)", "buyer": "Tuusulan kunta", "made_as_of": "2023-08-08", "anchor": "2025-11-30", "window": ["2024-06-30", "2025-03-30"], "call_date": "2024-11-15", "award": false, "category": "hit"}, {"name": "Kurun yhtenäiskoulu (uusi koulurakennus)", "buyer": "Ylöjärven kaupunki", "made_as_of": "2024-07-31", "anchor": "2025-12-31", "window": ["2024-07-31", "2025-04-30"], "call_date": null, "award": false, "category": "none"}, {"name": "Ähtärin kampus", "buyer": "Seinäjoen koulutuskuntayhtymä (Sedu)", "made_as_of": "2023-08-02", "anchor": "2025-11-30", "window": ["2024-06-30", "2025-03-30"], "call_date": "2025-03-20", "award": false, "category": "hit"}, {"name": "Karhulan paloasema", "buyer": "Kymenlaakson hyvinvointialue", "made_as_of": "2024-12-23", "anchor": "2025-08-31", "window": ["2024-03-31", "2024-12-31"], "call_date": null, "award": false, "category": "none"}, {"name": "Lappeenrannan pääkirjasto", "buyer": "Lappeenrannan kaupunki", "made_as_of": "2024-04-08", "anchor": "2025-11-30", "window": ["2024-06-30", "2025-03-30"], "call_date": "2024-11-01", "award": false, "category": "hit"}, {"name": "Toholammin paloasema", "buyer": "Keski-Pohjanmaan hyvinvointialue (Soite)", "made_as_of": "2025-05-23", "anchor": "2026-06-30", "window": ["2025-01-30", "2025-10-30"], "call_date": null, "award": false, "category": "none"}, {"name": "Uudenkaupungin pääkirjasto, renovation (about 1,200 m2)", "buyer": "Uudenkaupungin kaupunki", "made_as_of": "2025-01-13", "anchor": "2025-04-30", "window": ["2023-11-30", "2024-08-30"], "call_date": "2025-02-13", "award": false, "category": "late"}, {"name": "Vanhan Vaasan sairaala, new forensic psychiatry building", "buyer": "Senaatti-kiinteistöt", "made_as_of": "2023-08-29", "anchor": "2025-11-30", "window": ["2024-06-30", "2025-03-30"], "call_date": "2025-10-25", "award": true, "category": "unknown_call_date"}]};
 
 const H = (p, n) => `https://www.hankintailmoitukset.fi/fi/public/procedure/${p}/enotice/${n}/`;
 const D = s => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10));
@@ -396,7 +409,7 @@ const CASES = [
     call: '<b>Lab furniture:</b> call published 21 Dec 2025, inside the window. <b>Lab equipment:</b> 9 tenders naming Noodi, <b>7 inside the window, 2 after it</b> (28 Sep, 19 Oct; the building was handed over in Aug).',
     callSrc: [['Hilma 37017', H(24827, 37017)], ['43988', H(29325, 43988)], ['59741', H(38853, 59741)]],
     lead_days: 593, bid: 43, bidText: 'Furniture call: published 21 Dec 2025, bids due 2 Feb 2026, 43 calendar days (six weeks). Bids received per lot: 5, 3, 2, 3.',
-    foot: 'A tenth equipment tender (16 Jun 2026) is left out: its text never says Noodi, the link is inferred. Two Noodi-named tenders for CCTV and gas monitoring are not lab equipment, so not scored. Source: cases/noodi_summary.md, cases/noodi_research_hub.json.' },
+    foot: 'A tenth equipment tender (metallographic, 16 Jun 2026) is left out of the 9: its text never says Noodi, the link is inferred. Noodi-named awards total EUR 1.28M (13 calls, 40 lots; 4 calls not yet awarded), lab furniture about EUR 0.29M (analysis/money/money_line.md). Two Noodi-named tenders for CCTV and gas monitoring are not lab equipment, so not scored. Source: cases/noodi_summary.md, cases/noodi_research_hub.json.' },
   { id: 'ikaalinen', name: 'Valkean ruusun koulu extension, Ikaalinen', buyer: 'Ikaalisten kaupunki', tag: ['p-go', 'hit · 270 days'],
     range: ['2025-04-01', '2026-12-31'],
     say: '2025-06-16', win: ['2026-02-28', '2026-11-30'], calls: [['2026-03-13', 'in', 'lg']],
@@ -466,11 +479,11 @@ const CAT = { hit: ['p-go', 'hit'], early: ['p-wait', 'call before window'], lat
 function renderRound(d, outId, pillId, waitMsg, round2) {
   const out = document.getElementById(outId), pill = document.getElementById(pillId);
   if (!d) { out.innerHTML = `<div class="callout" style="background:var(--off-bg);border-color:var(--line)"><b style="color:var(--muted)">${waitMsg}</b></div>`; return; }
-  const pc = (x, n) => n ? Math.round(x / n * 100) + '%' : 'n/a', base = Math.round(d.baseline * 100) + '%';
+  const pc = (x, n) => n ? Math.round(x / n * 100) + '%' : 'n/a', base = d.baseline == null ? '' : Math.round(d.baseline * 100) + '%';
   const ok = round2 ? (d.timing_n && d.timing_hits / d.timing_n >= 0.6) : d.pass;
   pill.className = 'pill ' + (ok ? 'p-go' : 'p-stop'); pill.textContent = ok ? 'passed' : 'not shown';
-  const stats = [`<div class="stat"><div class="n">${d.hit_primary} / ${d.n}</div><div class="l">inside the primary window (${pc(d.hit_primary, d.n)}); random window ${base}</div></div>`];
-  if (round2) stats.unshift(`<div class="stat"><div class="n">${d.timing_hits} / ${d.timing_n}</div><div class="l">timing: inside the window, among cases with a visible call (${pc(d.timing_hits, d.timing_n)}; pass needs 60%)</div></div>`);
+  const stats = [`<div class="stat"><div class="n">${d.hit_primary} / ${d.n}</div><div class="l">${round2 ? 'overall: a visible call inside the window' : 'inside the primary window'} (${pc(d.hit_primary, d.n)})${base ? '; random window ' + base : ''}</div></div>`];
+  if (round2) stats.unshift(`<div class="stat"><div class="n">${d.timing_hits} / ${d.timing_n}</div><div class="l">timing: inside the window, among cases with a visible call (${pc(d.timing_hits, d.timing_n)}, 95% interval 30 to 95%; pass needs 60%)</div></div>`);
   else stats.push(`<div class="stat"><div class="n">0 / ${d.n}</div><div class="l">inside the secondary window (9 months before to 0)</div></div>`);
   stats.push(`<div class="stat"><div class="n">${d.followed} / ${d.n}</div><div class="l">show a named furniture call or award in Hilma (${pc(d.followed, d.n)})</div></div>`);
   if (d.median_lead_days != null) stats.push(`<div class="stat"><div class="n">${Math.round(d.median_lead_days).toLocaleString('en')} d</div><div class="l">median days from statement to call (bid window: 30)</div></div>`);
@@ -483,13 +496,14 @@ renderRound(HELDOUT_ST02_R2, 'r2out', 'r2pill', 'Collecting cases, scoring tonig
 /* months-from-completion strip: visible calls from round 1 and the two worked examples */
 (function () {
   const lo = -20, hi = 4, pos = m => ((m - lo) / (hi - lo) * 100).toFixed(2) + '%';
-  const pts = [[-17.4, 'Oulu library'], [-15.6, 'Rovaniemi (award)'], [-15.2, 'OYS'], [-14.9, 'Inkeroinen'], [-13.6, 'Lieto'], [-8.6, 'Ikaalinen'], [-8.3, 'Noodi']];
-  let h = '<div class="tl" style="height:92px" role="img" aria-label="Calls by months from stated completion"><div class="axis"></div>';
+  const pts = [[-17.4, 'Oulu library', 'out'], [-15.6, 'Rovaniemi (award)', 'out'], [-15.2, 'OYS', 'out'], [-14.9, 'Inkeroinen', 'out'], [-13.6, 'Lieto', 'out'],
+    [-12.9, 'round 2', 'r2'], [-12.5, 'round 2', 'r2'], [-8.4, 'round 2', 'r2'], [-2.5, 'round 2', 'r2'], [-8.6, 'Ikaalinen', 'in'], [-8.3, 'Noodi', 'in']];
+  let h = '<div class="tl" style="height:92px" role="img" aria-label="Visible dated calls by months from stated completion"><div class="axis"></div>';
   h += `<div class="win" style="left:${pos(-14)};width:calc(${pos(3)} - ${pos(-14)});top:10px;height:14px" title="Round 1 window -14 to +3"></div>`;
   h += `<div class="win" style="left:${pos(-17)};width:calc(${pos(-8)} - ${pos(-17)});top:36px;height:14px;background:var(--accent);opacity:.55" title="Round 2 window -17 to -8"></div>`;
   for (let m = -18; m <= 0; m += 6) h += `<div class="tick" style="left:${pos(m)}"><b>${m}</b></div>`;
-  pts.forEach((p, i) => h += `<div class="mk ${i < 5 ? 'out' : 'in'}" style="left:${pos(p[0])}" title="${p[1]}: ${p[0]} months"></div>`);
-  h += '</div><div class="legend"><span><i class="l-win"></i>round 1 window (-14 to +3)</span><span><i class="l-win" style="background:var(--accent);opacity:.55"></i>round 2 window (-17 to -8)</span><span><i class="l-out"></i>round-1 calls</span><span><i class="l-in"></i>worked examples (Ikaalinen, Noodi)</span></div>';
+  pts.forEach(p => h += `<div class="mk ${p[2]}" style="left:${pos(p[0])}" title="${p[1]}: ${p[0]} months"></div>`);
+  h += '</div><div class="legend"><span><i class="l-win"></i>round 1 window (-14 to +3)</span><span><i class="l-win" style="background:var(--accent);opacity:.55"></i>round 2 window (-17 to -8)</span><span><i class="l-out"></i>round-1 calls</span><span><i class="l-r2"></i>round-2 calls</span><span><i class="l-in"></i>worked examples (Ikaalinen, Noodi)</span></div>';
   document.getElementById('offsets').innerHTML = h;
 })();
 
@@ -497,19 +511,28 @@ renderRound(HELDOUT_ST02_R2, 'r2out', 'r2pill', 'Collecting cases, scoring tonig
 /* Another agent writes analysis/results/signal_lab_*.md; when its table is ready, replace this with the same shape.
    Shape: [{signal, rows:[{setting, precision, recall, note}], fewer_fn, fewer_fp, source}]. null shows "computing". */
 const TUNING = [
-  { signal: 'ST01 construction leads to fit-out (20 held-out buildings, 11 of them followed)', source: 'analysis/results/heldout_st01.md',
+  { signal: 'ST01 construction leads to fit-out: 20 held-out buildings (the lab reproduces the held-out test exactly)', source: 'analysis/results/signal_lab_st01_furniture.md and .json. Precision = alerts with a follow-on in the window. Recall = follow-on tenders of the alerted buyers that were foreseen (58 in all). Tuning rows are descriptive: same test alerts, other settings.',
     rows: [
-      { setting: 'Narrow window, IQR 11.4 to 28 months', precision: '1/20 = 5%', recall: '1/11 = 9%', note: 'Random window of the same kind: 20%. Not usable.' },
-      { setting: 'Frozen window, 8.4 to 31 months (p10 to p90)', precision: '6/20 = 30%', recall: '6/11 = 55%', note: 'Random window of the same width: 27%. Not shown to beat chance.' },
-      { setting: 'No date: any fit-out within 36 months', precision: '11/20 = 55%', recall: '11/11 = 100%', note: 'Gives a horizon, not a date. Median 28.5 months.' }],
-    fewer_fn: 'Widen the window or drop the date and state the horizon (36 months). Buyer-only matching catches more (8/20) but without a project match it cannot say which building.',
-    fewer_fp: 'Filter out building types that never need furniture (library ventilation, a museum model lot): 9 of the 20 were never followed. Not applied after seeing results, so it stays a hypothesis for the next test. Renovations were 0/7, new builds 4/9.' },
-  { signal: 'ST02 completion date announced (round 1, 17 Finnish buildings)', source: 'cases/heldout/score.md; round 2 protocol cases/heldout/r2/PROTOCOL.md',
+      { setting: 'Frozen: same project, 8.4 to 31 months', precision: '6/20 = 30%', recall: '8/58 = 14%', note: 'Random window 27%, random buyer 0%. The linkage is real, the timing is unproven.' },
+      { setting: 'Loosen linkage: buyer only, same window', precision: '8/20 = 40%', recall: '20/58 = 34%', note: 'Random window 35%, random buyer 10%. More alerts that are really "this buyer buys things".' },
+      { setting: 'Widen to the full horizon, same project', precision: '11/20 = 55%', recall: '12/58 = 21%', note: 'Random window also 55%, so the gain is not real.' },
+      { setting: 'Narrow to the IQR, 11.4 to 28 months', precision: '1/20 = 5%', recall: '1/58 = 2%', note: 'Too narrow. Fewer false alarms, but nearly every tender is missed.' }],
+    fewer_fn: 'Loosen the linkage to buyer only: recall 14% to 34%, precision 30% to 40%. Do not widen the window; a wider window raises precision only against a random window that rises equally. Report the same-project subset as "high confidence".',
+    fewer_fp: 'Keep the project match (random-buyer control 0%), and filter building types that never need furniture (9 of the 20 were never followed; not applied after seeing results, so it is a hypothesis for the next test). Narrowing the window does not help: IQR precision falls to 5%.' },
+  { signal: "Viran's own re-tender signal: contract end date to a same-buyer, same-CPV-division call", source: 'analysis/results/signal_lab_retender_contract_end.md and .json. Window -180 to +90 days around the end, a stated prior, not fitted. 38 scoreable alerts from 27 buyers; frozen spec hash 1f406787ad001d20.',
     rows: [
-      { setting: 'Frozen round-1 window, 14 months before to 3 after completion', precision: '1/17 = 6%', recall: '1/5 visible calls', note: 'Pre-registered, not shown. Of 5 visible dated calls, 4 came before the window.' },
-      { setting: 'Round-2 window, 17 to 8 months before completion', precision: '4/17 (in-sample)', recall: '4/5 visible calls (in-sample; one is an award date)', note: 'Fitted on these same cases, so this row proves nothing. The new cases in round 2 are the test.' }],
-    fewer_fn: '11 of 17 buildings showed no named furniture call in Hilma. Add the buying route (framework, DPS, lessor) so those become "buys through a framework" instead of silent misses.',
-    fewer_fp: 'Shift the window earlier (Finnish calls come about 15 months before completion) so a light is not green for the wrong months.' }
+      { setting: 'Frozen: buyer and division, -6 to +3 months around the end', precision: '11/38 = 29%', recall: '11/41 = 27%', note: 'Random window 13% (p<0.01), random buyer 6%. Median lead 3.5 months. Beats both placebos.' },
+      { setting: 'Narrow to the middle half, -112 to +22 days', precision: '7/38 = 18%', recall: '6/41 = 15%', note: 'Loses a third of the hits.' },
+      { setting: 'Require the same project as well', precision: '10/38 = 26%', recall: '10/41 = 24%', note: 'Random buyer 0%. Small loss of recall.' },
+      { setting: 'Widen to -365 to +90 days', precision: '11/38 = 29%', recall: '11/41 = 27%', note: 'No gain; random window rises to 29%.' }],
+    fewer_fn: 'Little to gain from the window on this data. Back-filling older award end dates from TED would give more alerts to train on. Renewal options cannot be tested yet (only 3 alerts carry one, 0 of 3 followed).',
+    fewer_fp: 'Require the same project in the title as well as the same buyer (precision 29% to 26%, recall 27% to 24%) when a supplier wants only direct re-tenders of the same job.' },
+  { signal: 'ST02 completion date announced (two rounds of 17 and 12 Finnish buildings)', source: 'cases/heldout/RESULTS.md, score.md, r2/score.md',
+    rows: [
+      { setting: 'Round 1 window, 14 months before to 3 after completion', precision: '1/17 = 6%', recall: '1/5 visible dated calls', note: 'Pre-registered, not shown. Four of the five calls came before the window.' },
+      { setting: 'Round 2 window, 17 to 8 months before completion', precision: '3/12 = 25% overall; 3/4 timing', recall: '3/4 visible dated calls', note: 'Passed the timing test on new cases, but four calls is few. Still a hypothesis.' }],
+    fewer_fn: '18 of 29 buildings showed no named furniture call at all. Add the buying route (framework, DPS, lessor) so these become "buys through a framework" instead of silent misses. Statements made late (Uusikaupunki, 3 months before completion) cannot be predicted from.',
+    fewer_fp: 'Anchor on the earliest completion statement, and use the Finnish window (17 to 8 months before) so the light is not green in the wrong months.' }
 ];
 function renderTuning(t) {
   const out = document.getElementById('tuning-out');
@@ -564,7 +587,7 @@ document.getElementById('chk').innerHTML = CHK.map(r => `<tr><td class="mono"><b
 const CAUGHT = [
   ['Timezone off-by-one (C12)', 'The dataset stores dates in UTC. A Portuguese notice stored as 31 May 2026 23:00 UTC was published on 1 June local time, so the check disagreed with the case file by one day. C12 now compares dates in the notice country\'s timezone.', 'verify.py, commit beea050'],
   ['Registry and Neumarkt disagreed (C10)', 'The registry said the ST02 window was 3 to 9 months before completion. The Neumarkt call came 2 weeks before completion. The registry was wrong and is now 0 to 9.', 'VERIFY.md'],
-  ['A money line that did not add up', 'The Noodi lab-furniture award header says EUR 286,600, but the four winning tenders sum to EUR 286,800.59, and our "at least EUR 0.98M" follow-on figure mixed an estimate (cold storage 351,000) with awards (323,300). On awarded values the same four sum to EUR 951,900; all Noodi-named awards so far to about EUR 1.28M. We use "about EUR 0.29M" for furniture.', 'cases/noodi_summary.md; found in a hand check of the notices, not by verify.py'],
+  ['A money line that did not add up', 'The old line said "at least EUR 0.98M" of Noodi follow-on tenders. It added a call estimate (cold storage 351,000) to awards (323,300). Noodi-named awards now total EUR 1.28M (13 calls, 40 lots; EUR 1.46M with one inferred sibling; 4 calls not yet awarded). The lab-furniture award header says EUR 286,600 but its four lots sum to EUR 286,800.59, so we say about EUR 0.29M.', 'analysis/money/money_line.md, noodi_table.md; found in a hand check of the notices, not by verify.py'],
   ['Two sources from different years in one milestone', 'It made "what was known in 2023" unclear. Now one milestone per source.', 'VERIFY.md'],
 ];
 document.getElementById('caught').innerHTML = CAUGHT.map(c => `<div><div class="h">${esc(c[0])}</div><div>${esc(c[1])}</div><div class="src">${esc(c[2])}</div></div>`).join('');
