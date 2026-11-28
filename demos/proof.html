@@ -212,7 +212,7 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
           <p class="note">Nine visible dated calls came 17.4 to 2.5 months before the stated completion, most of them about a year before. The round-1 window (blue, 14 months before to 3 after) sat too late. The round-2 window catches 3 of the 4 new calls. The two Finnish worked examples sit at about 8 months before.</p></div>
         <div class="fact"><div class="k">What it taught us</div>
           <ul class="tight">
-            <li><b>Finnish calls come about 15 months before completion</b>, much earlier than the German proxy suggested.</li>
+            <li><b>Finnish calls come about a year before completion</b> (median 12.9 months across 11 dated calls), much earlier than the German proxy suggested.</li>
             <li><b>18 of 29 buildings never publish a named furniture call</b> (11 of 17 in round 1, 7 of 12 in round 2). They buy through framework or DPS call-offs (Hansel's school-furniture DPS appears repeatedly), life-cycle contracts or another body. <b>The buying route is half the prediction</b>: a supplier not on the DPS or framework a year before completion cannot bid.</li>
             <li>The method caught its own bad rule, and we refitted on round 1 instead of moving the goalposts. Round 2 then passed on 4 dated calls.</li>
           </ul></div>
@@ -256,7 +256,7 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
     <div id="cases" style="display:grid;gap:14px"></div>
 
     <article class="node lead" id="live">
-      <div class="node-h"><h3>Live now: six predictions made today, 28 Nov 2026</h3><span class="pill p-off">not scored</span></div>
+      <div class="node-h"><h3>Live now: predictions made today, 28 Nov 2026</h3><span class="pill p-off">not scored</span></div>
       <p class="note">Public buildings with a stated completion and no named furniture call yet. Finnish window (17 to 8 months before completion), light per the supplier profile. The call has not happened, so these are predictions, and each is a future test of the rule.</p>
       <div class="tbl-wrap"><table class="t-live"><thead><tr><th>Project</th><th>Buyer</th><th>Completion stated</th><th>Furniture window</th><th>Buying route</th><th>Light today</th></tr></thead><tbody>
         <tr><td>Halkokari school and daycare, EUR 28M</td><td>Kokkolan kaupunki</td><td>April 2028</td><td class="num">30 Nov 2026 to 30 Aug 2027 (opens in 2 days)</td><td>Open</td><td><span class="pill p-go">green</span></td></tr>
@@ -267,7 +267,7 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
         <tr><td>Kamppi health centre, Helsinki</td><td>Helsingin kaupunki</td><td>spring 2027</td><td class="num">31 Dec 2025 to 30 Sep 2026 (closed)</td><td>Framework</td><td><span class="pill p-stop">red</span></td></tr>
       </tbody></table></div>
       <p class="note">Pohde and Ii are green for a supplier already on the framework; for an outsider a framework caps the light at yellow (ST09). Kamppi is red because the window closed with no named call. If the call turns up inside Helsinki's frameworks it stays invisible, as in 18 of 29 held-out buildings. That is a test of the rule, not a tuning.</p>
-      <p class="src">Source: cases/live/README.md and the six files beside it; HANDOFF.md. Today = 28 Nov 2026, six-month runway.</p>
+      <p class="src">Source: the five case files in cases/live/ (README.md) plus the Mankala replay in live/cache/mankala.json; HANDOFF.md. Today = 28 Nov 2026, six-month runway.</p>
     </article>
 
     <div class="callout"><b>Read this before the numbers.</b> These four are <i>worked examples</i>: we studied them by hand while building the rules, so they show the method works but never count in a score. Noodi and Ikaalinen were also training points for the Finnish furniture window (17 to 8 months before completion), so their hits illustrate and do not prove it. A person has not yet confirmed the hits. The scored tests are the held-out ones below.</div>
@@ -316,12 +316,12 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
 
     <div class="two">
       <article class="node">
-        <h3>The checks, 20 rules that run on every case file</h3>
+        <h3>The checks, 21 rules that run on every case file</h3>
         <div class="tbl-wrap"><table class="t-chk">
           <thead><tr><th>Check</th><th>It fails when</th></tr></thead>
           <tbody id="chk"></tbody>
         </table></div>
-        <p class="src">Source: VERIFY.md and verify.py (C16, C17 are in the code and not yet in VERIFY.md). 41 tests in tests/ each break one rule.</p>
+        <p class="src">Source: VERIFY.md and verify.py 76 tests in tests/ each break one rule (R01–R04, C01–C17).</p>
       </article>
       <article class="node">
         <h3>What it caught</h3>
@@ -425,7 +425,7 @@ const CASES = [
     call: '<b>Lab furniture:</b> call published 21 Dec 2025, inside the furniture window (10 days before it closed). <b>Lab equipment:</b> 9 tenders naming Noodi, <b>7 inside its window, 2 after it</b> (28 Sep, 19 Oct; the building was handed over in Aug).',
     callSrc: [['Hilma 37017', H(24827, 37017)], ['43988', H(29325, 43988)], ['59741', H(38853, 59741)]],
     lead_days: 593, bid: 43, bidText: 'Furniture call: published 21 Dec 2025, bids due 2 Feb 2026, 43 calendar days (six weeks). Bids received per lot: 5, 3, 2, 3.',
-    foot: 'Noodi was also a training point for the Finnish furniture window, so its furniture hit illustrates, not proves. A tenth equipment tender (metallographic, 16 Jun 2026) is left out of the 9: its text never says Noodi, the link is inferred. Noodi-named awards total EUR 1.28M (13 calls, 40 lots; 4 calls not yet awarded), lab furniture about EUR 0.29M (analysis/money/money_line.md). Two Noodi-named tenders for CCTV and gas monitoring are not lab equipment, so not scored. Source: cases/noodi_summary.md, cases/noodi_research_hub.json.' },
+    foot: 'Noodi was also a training point for the Finnish furniture window, so its furniture hit illustrates, not proves. A tenth equipment tender (metallographic, 16 Jun 2026) is left out of the 9: its text never says Noodi, the link is inferred. Noodi-named awards total EUR 1.28M (12 calls, 36 lots; 13 calls, 40 lots and EUR 1.46M with one inferred sibling; 4 calls not yet awarded), lab furniture about EUR 0.29M (analysis/money/money_line.md). Two Noodi-named tenders for CCTV and gas monitoring are not lab equipment, so not scored. Source: cases/noodi_summary.md, cases/noodi_research_hub.json.' },
   { id: 'ikaalinen', name: 'Valkean ruusun koulu extension, Ikaalinen', buyer: 'Ikaalisten kaupunki', tag: ['p-go', 'hit · 270 days'],
     range: ['2025-04-01', '2026-12-31'],
     say: '2025-06-16', win: ['2025-06-30', '2026-03-30'], calls: [['2026-03-13', 'in', 'lg']],
@@ -456,7 +456,7 @@ const CASES = [
     quoteSrc: ['Diário da República notice 16711/2024, 9 Aug 2024', 'https://my.alertaconcursospublicos.pt/concursos/73211'],
     winText: '9 Sep 2025 to 9 Jan 2027', winWhy: 'construction call plus 13 to 29 months (ST01). A 16-month window, so a weak test.',
     call: '<b>School furniture</b> 1 Jun 2026, <b>AV equipment</b> 28 Sep 2026, <b>IT equipment</b> 2 Nov 2026. All three inside the window.', callSrc: [['dataset base_pt:PT:419962527', null]],
-    lead_days: 661, bid: 27, bidText: 'Furniture bids due 27 Jun 2026: 27 days.',
+    lead_days: 661, bid: 27, bidText: 'Furniture bids due 28 Jun 2026 (local time): 27 days.',
     foot: 'Lead shown is for furniture (AV 780 days, IT 815). The notice rows give no quote; the page-metadata funding record cannot be checked against a snapshot (C16 warns). Source: schema/examples/alter_do_chao_school.json.' },
 ];
 
@@ -605,7 +605,7 @@ document.getElementById('chk').innerHTML = CHK.map(r => `<tr><td class="mono"><b
 const CAUGHT = [
   ['Timezone off-by-one (C12)', 'The dataset stores dates in UTC. A Portuguese notice stored as 31 May 2026 23:00 UTC was published on 1 June local time, so the check disagreed with the case file by one day. C12 now compares dates in the notice country\'s timezone.', 'verify.py, commit beea050'],
   ['Registry and Neumarkt disagreed (C10)', 'The registry said the ST02 window was 3 to 9 months before completion. The Neumarkt call came 2 weeks before completion. The registry was wrong and is now 0 to 9.', 'VERIFY.md'],
-  ['A money line that did not add up', 'The old line said "at least EUR 0.98M" of Noodi follow-on tenders. It added a call estimate (cold storage 351,000) to awards (323,300). Noodi-named awards now total EUR 1.28M (13 calls, 40 lots; EUR 1.46M with one inferred sibling; 4 calls not yet awarded). The lab-furniture award header says EUR 286,600 but its four lots sum to EUR 286,800.59, so we say about EUR 0.29M.', 'analysis/money/money_line.md, noodi_table.md; found in a hand check of the notices, not by verify.py'],
+  ['A money line that did not add up', 'The old line said "at least EUR 0.98M" of Noodi follow-on tenders. It added a call estimate (cold storage 351,000) to awards (323,300). Noodi-named awards now total EUR 1.28M (12 calls, 36 lots; 13 calls, 40 lots and EUR 1.46M with one inferred sibling; 4 calls not yet awarded). The lab-furniture award header says EUR 286,600 but its four lots sum to EUR 286,800.59, so we say about EUR 0.29M.', 'analysis/money/money_line.md, noodi_table.md; found in a hand check of the notices, not by verify.py'],
   ['Two sources from different years in one milestone', 'It made "what was known in 2023" unclear. Now one milestone per source.', 'VERIFY.md'],
 ];
 document.getElementById('caught').innerHTML = CAUGHT.map(c => `<div><div class="h">${esc(c[0])}</div><div>${esc(c[1])}</div><div class="src">${esc(c[2])}</div></div>`).join('');

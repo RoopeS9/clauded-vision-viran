@@ -33,13 +33,13 @@ Viran judges on: **creativity, proof on real dated cases, interpretability (no b
 2. **Keitä olemme** (10 s).
 3. **Mitä rakensimme** (2–3 min, LIVE): replay Noodi on the live page as of 7.5.2024: find → read → check (every quote verbatim) → predict window + route → decide light. Hindsight: the lab-furniture call came 593 days later, inside the window; 9 Noodi-named lab tenders followed.
 4. **How we test a signal** (60–90 s): the loop (idea → registry → backtest → freeze in git → held-out by announcement only → score → promote or not). Our own run: ST01 dataset test (horizon yes, date no), ST02 round 1 failed (1/17), we refitted and round 2 passed timing (3/4, tiny n). Finding: most Finnish buildings never publish a named furniture call, so the buying route is half the prediction. Signal lab: any idea, including Viran's re-tender signal, gets a frozen backtest + placebo + FP/FN tuning table. Scaling: medical equipment onboarded from the template.
-5. **Predict the next tender live** (30–60 s): a new Finnish project → window, light, route. Backups below. Impact line: Finnish buyers published ~€32M of furniture contracts in 2025, 60–70% tied to a building project, all tendered after the spec was written; Finland's competition authority links one extra bidder on a single-bid tender to ~9% lower cost.
+5. **Predict the next tender live** (30–60 s): a new Finnish project → window, light, route. Backups below. Impact line: Finnish buyers published ~€32M of furniture contracts in 2025, about 69% tied to a building project (60% in 2024), all tendered after the spec was written; Finland's competition authority links one extra bidder on a single-bid tender to ~9% lower cost.
 
 ## Verified numbers (with sources)
 
 | Claim | Number | Source |
 |---|---|---|
-| Single-bid share | 36% of awarded lots with a bid count (n=14,418) | Viran dataset `notices.parquet` |
+| Single-bid share | 36% of lot-awards with a bid count (5,376/14,793; other dedups give 33–37%) | `analysis/single_bid.py` on `notices.parquet` |
 | Bid window | median 30 days call → deadline | Viran dataset |
 | Call → award | median 95 days (107 for open calls Dec 2025–Mar 2026) | Viran dataset |
 | Fit-out follows construction (ST01) | **50/86 = 58%** within 36 mo, median 22 mo (IQR 13–29); 18/20 spot-checked matches correct | `analysis/results/st01_recomputed.md` (matcher v3: business ID or full name) |
@@ -52,8 +52,8 @@ Viran judges on: **creativity, proof on real dated cases, interpretability (no b
 | Noodi completion stated | "Research Hub valmistuu kesällä 2026", 7.5.2024 | SRV release; `cases/evidence/ev_noo_srv_2024.json` |
 | Noodi lab-furniture call | published 21.12.2025 (593 days after), bids due 2.2.2026 (43 calendar days: say "six weeks"), 4 lots with 5/3/2/3 bids, ≈ €0.29M (award header €286,600; lots sum €286,800.59) | Hilma 37017 / 61695; `cases/noodi_research_hub.json` |
 | Noodi lab equipment | 9 Noodi-named tenders Mar–Oct 2026, 7 inside the default ST02 window (0..9 months; the FI window is for furniture only), 2 just after | `cases/noodi_summary.md` |
-| Noodi follow-on value | 13 calls, 40 lots, Dec 2025–Nov 2026; **€1.28M awarded** on Noodi-named tenders (€1.46M incl. one inferred sibling); 4 calls not yet awarded | `analysis/money/money_line.md`, `noodi_table.md` |
-| Ikaalinen | completion stated 16.6.2025 → furniture call 13.3.2026, 270 days | `cases/ikaalinen_school.json` |
+| Noodi follow-on value | **€1.28M awarded** on Noodi-named tenders (12 calls, 36 lots); 13 calls, 40 lots and €1.46M with one inferred sibling; Dec 2025–Nov 2026; 4 calls not yet awarded | `analysis/money/money_line.md`, `noodi_table.md` |
+| Ikaalinen | completion ("autumn 2026") stated 16.6.2025 → furniture call 13.3.2026, 270 days | `cases/ikaalinen_school.json` |
 | Neumarkt (DE) | city news 22.9.2023 "Herbst 2026" → furniture calls 13.11.2026, 1,148 days | `schema/examples/neumarkt_fire_station.json` |
 | Finnish furniture spend | 2025: 81 award notices, **€32.1M** contract value (+€33.0M framework/DPS ceilings, separate); 60–69% tied to a building | Hilma; `analysis/money/money_line.md` |
 | Finland public procurement | **~€38B a year** (2024: €38.3B). Do not use €45B (2022 level) | State Treasury 4.7.2025; TEM 16.6.2026 |
@@ -79,7 +79,7 @@ Finnish ST02 window (completion − 17 .. − 8 months, furniture), light per `s
 | Kamppi health centre, Helsinki (YIT) | Helsingin kaupunki | spring 2027 | 31.12.2025 – 30.9.2026 (closed) | FRAMEWORK | red: no named call, likely a framework call-off |
 
 Kauramäki, Jyväskylä (opens Aug 2028) has a route file (Jyväskylä buys daycare furniture through its own DPS) but no saved evidence yet, so it isn't on the live page.
-Live-page replays: Noodi (as of 7.5.2024), Ikaalinen, Mankala, Kokkola, Tays psychiatry.
+Live-page replays: Noodi (as of 7.5.2024), Ikaalinen, Mankala, Kokkola, Tays psychiatry. Mankala has a replay (`live/cache/mankala.json`) and evidence (`cases/evidence/ev_jar_*`) but no file in `cases/live/`.
 
 ## Repo map
 
@@ -93,7 +93,7 @@ Live-page replays: Noodi (as of 7.5.2024), Ikaalinen, Mankala, Kokkola, Tays psy
 | `analysis/` | DuckDB scripts and `results/` (matcher v3, held-out ST01, ST02 proxy, coverage, signal lab); `money/` money line |
 | `extract_evidence.py` | Fetch page/PDF → snapshot → Claude extracts an Evidence record (verbatim quotes only) |
 | `buying_route.py` | Hilma eForms API → OPEN / DPS / FRAMEWORK / UNCLEAR |
-| `verify.py` + `VERIFY.md` | 20 checks (C01–C17, R01–R03): schema, no future evidence, frozen windows, honest outcomes, quotes in snapshot, dataset cross-check in local time |
+| `verify.py` + `VERIFY.md` | 21 checks (R01–R04, C01–C17): schema, no future evidence, frozen windows, honest outcomes, quotes in snapshot, dataset cross-check in local time |
 | `onboard_industry.py`, `industries/` | Playbooks: furniture, lab (reviewed); modular buildings, AV/IT, medical equipment (drafts); `ONBOARDING_DEMO.md` |
 | `schema/` | Case-file schema, signal registry (`signal_types.yaml`, ST01–ST11), supplier profiles, examples |
 | `demos/` | Artifact sources (`proof.html`, `pipeline-demo.html`, `field-guide.html`) and `teaser/` |

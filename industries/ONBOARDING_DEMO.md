@@ -34,7 +34,7 @@ The shared buyer matcher is being fixed elsewhere, so this check uses its own st
 | All building types, same rule | 359 | 31 (9%) | 13 (4%) | median 6.6 mo |
 | Health buildings, at least 24 months of follow-up | 12 | 3 | 0 | median 11.3 mo (n=3) |
 
-Reading: the link exists and is above the placebo, and medical equipment appears to follow construction sooner than furniture does (furniture: 52%, median 22 months). But the dataset is too young to calibrate it: most construction notices are from 2025-26, and the mature cohort is 10-12 buildings. So the playbook carries these numbers as evidence and keeps every clock a `hypothesis`. Output: `industries/medical_equipment_st01_check.out.txt`.
+Reading: the link exists and is above the placebo, and medical equipment appears to follow construction sooner than furniture does (furniture: 58%, 50 of 86, median 22 months). But the dataset is too young to calibrate it: most construction notices are from 2025-26, and the mature cohort is 10-12 buildings. So the playbook carries these numbers as evidence and keeps every clock a `hypothesis`. Output: `industries/medical_equipment_st01_check.out.txt`.
 
 ## Time taken
 Roughly one working session for a single agent, from picking the industry to a passing draft (the measurement and its checks were most of it). The automated path, `onboard_industry.py`, is one model call for the draft plus the verifier, which should be minutes; I could not run it here (no API key), so that timing is unverified.
