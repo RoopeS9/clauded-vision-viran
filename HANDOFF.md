@@ -37,7 +37,7 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | Pipeline demo (framework tree, 3 cases, traffic light) | https://claude.ai/artifact/9q1cr7sbqPVPL6SLbZNERx (source: `demos/pipeline-demo.html`) |
 | Dataset field guide (ELI5 + charts) | https://claude.ai/artifact/DEmtSq1gh8kG1xcEwwYmzv (source: `demos/field-guide.html`) |
 | Teaser video (70.5 s, 1080p, colour + physics: council decision → construction with crane physics → cutaway → green light → proof → Halkokari) | `demos/teaser/teaser.mp4` (re-render: `demos/teaser/render.js`) |
-| Live page | `live/` (FastAPI; not deployed yet, see Running it) |
+| Live page | `live/` (FastAPI; live mode passed a real-key smoke test 28 Nov; public deploy pending a host, see `live/DEPLOY.md`) |
 | Diagnosis: early calls (4 round-1 cases replayed with timeline + light) | https://claude.ai/artifact/RLcJa2kWu4NYJgJxYrmVbb (source: `demos/diagnosis/early-calls.html`) |
 | Diagnosis: two misses (Inkeroinen timing, Vanha Vaasa route) | https://claude.ai/artifact/NCTzj5pRDmZYXzqZ4REVRH (source: `demos/diagnosis/misses.html`) |
 
@@ -171,14 +171,14 @@ An earlier exploratory re-score with the interim `buying_route.py` fix (`cases/h
 
 ## In progress (lead session, 29 Nov night; ticked when committed)
 
-1. Deploy `live/` behind basic auth and run one live-mode smoke test with real keys. **Partly done (29 Nov):** `bash live/run_live_smoke.sh` starts the page behind basic auth on localhost and runs `live/smoke.py --live`. In the cloud build session the replay part passes and the live path runs up to the Anthropic API (401 with a dummy key), but a real key can't be used there: Anthropic keys can't be stored as network secrets, and the environment variable is not exposed to commands. **To finish:** on a machine with the keys (`export ANTHROPIC_API_KEY=... HILMA_API_KEY=...`), run `bash live/run_live_smoke.sh`; then deploy with `live/DEPLOY.md` (VPS + Caddy, or Fly.io) once a host is chosen, and run `python live/smoke.py --url https://HOST --user judge --password ... --live` against it.
+1. ~~Live-mode smoke test with real keys~~ **passed (28 Nov, 22:33):** `bash live/run_live_smoke.sh` in a fresh cloud session of this environment (the key is stored as `ANTH_API_KEY`, because cloud sessions hide `ANTHROPIC_API_KEY`; the script maps it). All checks passed: healthz open, auth refuses missing/wrong credentials, replay five steps in order (Noodi, quotes 20/20), **live run on Valkean ruusun koulun laajennus / Ikaalisten kaupunki in 40 s of the 90 s budget, quotes 30/30 verified, window 30.6.2025–30.3.2026, light red** (correct as of today: the window has closed; the furniture call came 13.3.2026, inside it). **Still open: the public deploy** needs a host (VPS + Caddy or Fly.io, `live/DEPLOY.md`); then run `python live/smoke.py --url https://HOST --user judge --password ... --live` against it.
 2. ~~Route-test results and the light-based score on the proof page; `demos/diagnosis/` linked~~ done (proof page v11): route-test frame with the 14/15 DPS line and the failed accuracy criterion beside it, building-level table, diagnosis links, Vaaranlampi labelled a DPS call-off.
 3. ~~Kokkola Halkokari's route → DPS everywhere~~ done: case file (`cases/live/kokkola_halkokari.json`), `cases/live/README.md`, proof page (v12), the live-page replay (already route v2) and the teaser's closing shot. The light stays green: a DPS learned from purchase history can be joined any time, so no ST09 cap (same as the live page); the action changed from "expect an open call" to "join the DPS", with the office-furniture caveat.
 4. Teaser under 60 s; end card "Clauded Vision" with Roope S. and Matias A.
 
 ## Before the pitch (open)
 
-- **Deploy the live page** behind a password and test live mode once with real keys (`curl -N -u judge:... "http://host:8080/api/run?mode=live&project=...&buyer=..."`). Live mode is untested: no Anthropic key was available in the build environment.
+- **Deploy the live page** behind a password (host still to choose). Live mode itself passed a real-key smoke test on 28 Nov (40 s, quotes 30/30).
 - **Share the artifacts** (proof page, pipeline demo, field guide) from their Share menus; they are private.
 - Teaser end card still says "[team names]".
 - Pitch-map open questions: pitch language, who builds what.
