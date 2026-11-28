@@ -1,0 +1,85 @@
+{
+  "schema": "live_prediction.v1",
+  "made_as_of": "2026-11-28",
+  "split": "live",
+  "status": "open (not scored)",
+  "project": {
+    "name": "Tays child and adolescent psychiatry building (Tampere University Hospital, Kauppi)",
+    "asset_type": "hospital_psychiatry",
+    "work_type": "new_build",
+    "scope": "All child and adolescent psychiatry functions in one building, next to the adult psychiatry T building",
+    "contractor": "SRV",
+    "value_basis": "no value stated in the source",
+    "construction_start": "2025-01",
+    "completion_stated": "services begin early 2028; topped out 2026-09-11"
+  },
+  "buyer": {
+    "name": "Pirkanmaan hyvinvointialue",
+    "business_id": "3221308-6",
+    "country": "FI"
+  },
+  "evidence_ids": [
+    "ev_live_pirha_psykiatria"
+  ],
+  "signals": [
+    {
+      "id": "sig_pirha_completion",
+      "type": "ST02",
+      "knowable_at": "2026-09-11",
+      "evidence": [
+        "ev_live_pirha_psykiatria"
+      ],
+      "rule_trace": [
+        "Tampere Today (citing Tamperelainen) dated September 11, 2026: 'services are scheduled to begin in early 2028'",
+        "Names the contractor SRV and the client Pirkanmaa wellbeing services county",
+        "'Early 2028' mapped to end of Q1 = 2028-03-31 (convention; the source gives no month)"
+      ]
+    }
+  ],
+  "prediction": {
+    "cpv_division": "39",
+    "label": "Loose furniture for the new building",
+    "window": {
+      "earliest": "2026-10-31",
+      "latest": "2027-07-31"
+    },
+    "window_basis": "ST02: expected completion (early 2028) minus 8..17 months (Finnish round-2 window, registry ST02 lag.by_country.FI)",
+    "anchor": {
+      "signal": "ST02",
+      "date": "2028-03-31",
+      "basis": "services begin early 2028"
+    },
+    "stage_level": "L4"
+  },
+  "traffic_light": {
+    "supplier_profile": "sup_demo_furniture_fi",
+    "as_of": "2026-11-28",
+    "light": "green",
+    "timing_light": "green",
+    "arithmetic": {
+      "today": "2026-11-28",
+      "days_to_window_start": -28,
+      "months_to_window_start": -0.92,
+      "days_to_window_end": 245,
+      "runway_months": [
+        1,
+        6
+      ],
+      "window": "2028-03-31 minus 17 months = 2026-10-31; 2028-03-31 minus 8 months = 2027-07-31",
+      "rule": "window opened 2026-10-31 (28 days ago) and closes 2027-07-31 (245 days left); verify.py triage_light: stage L4 >= L3 and window start -0.92 months away <= 6 -> green while the window is open"
+    },
+    "reason": "The window opened 2026-10-31 and closes 2027-07-31: no call seen, act now."
+  },
+  "buying_route": {
+    "file": "cases/evidence/route_live_pirha_psykiatria.json",
+    "verdict": "OPEN",
+    "note": "No framework or DPS of Pirha's own and none naming it in Hilma; only one past furniture-type call (Terassikalusteet T-sairaala, 2024-02). Thin history: treat OPEN with low confidence and confirm with the buyer."
+  },
+  "no_tender_yet_check": "Hilma search by business id 3221308-6, CPV 39*, since 2025-06-01: 2 notices, both air purifiers (39811200). No furniture call for the psychiatry building. Dataset: nothing under the project.",
+  "supplier_action": "Now: the window has been open since 31 Oct 2026 and runs to 31 Jul 2027. Hand to Viran and ask Pirha when ward and outpatient furniture will be tendered. Source is secondary (a news site quoting a local paper): look for a Pirha or SRV primary statement before outreach.",
+  "pitch_sentence": "Tampere University Hospital's child psychiatry building topped out in September; services start early 2028 and Pirkanmaa has not tendered the furniture: on the Finnish window the call is due between 31 October 2026 and 31 July 2027, so the light is green today (route OPEN, thin history).",
+  "caveats": [
+    "ST02 window uses the Finnish round-2 override (8..17 months before completion; registry lag.by_country.FI). It is still a hypothesis: held-out round 2 hit 3/4 on dated calls (3/12 overall) and round 1 with the old rule failed (1/17). Live prediction, not a scored case. made_as_of 2026-11-28; only evidence published on or before that date is used."
+  ],
+  "slug": "pirha_psykiatria"
+}

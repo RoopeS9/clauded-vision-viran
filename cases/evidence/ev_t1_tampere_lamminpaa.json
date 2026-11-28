@@ -1,0 +1,48 @@
+{
+  "evidence": {
+    "id": "ev_t1_tampere_lamminpaa",
+    "source_type": "municipal_news",
+    "url": "https://www.tampere.fi/ajankohtaista/2024/02/15/lamminpaan-uuden-koulun-rakentaminen-alkaa-maaliskuussa",
+    "title": "Lamminpään uuden koulun rakentaminen alkaa maaliskuussa",
+    "publisher": "Tampereen kaupunki",
+    "language": "fi",
+    "published_at": "2024-02-15",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "parallel",
+    "snapshot": "cases/sources/ddd8dc070129.txt",
+    "excerpt": "Lamminpään koulun uudisrakennuksen rakentaminen alkaa maaliskuussa ja valmistuu kesäkuun lopussa 2025.",
+    "excerpt_en": "Construction of the new Lamminpää school building starts in March and finishes at the end of June 2025.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "Construction of the new Lamminpää school building starts in March and finishes at the end of June 2025.",
+        "quote": "Lamminpään koulun uudisrakennuksen rakentaminen alkaa maaliskuussa ja valmistuu kesäkuun lopussa 2025."
+      },
+      {
+        "key": "other",
+        "value": "published 2024-02-15",
+        "quote": "15.2.2024 18.31"
+      },
+      {
+        "key": "budget_eur",
+        "value": "11650000",
+        "quote": "Uudisrakennuksen toteutuskustannukset ovat yhteensä 11 650 000 euroa."
+      },
+      {
+        "key": "scope_item",
+        "value": "New two-storey school building for pre-primary and early primary, 225 pupils",
+        "quote": "Uuteen koulurakennukseen tulee esi- ja alkuopetuksen opetustilat 225 oppilaalle."
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-06-30",
+      "date_is_forecast": true,
+      "quote": "Lamminpään koulun uudisrakennuksen rakentaminen alkaa maaliskuussa ja valmistuu kesäkuun lopussa 2025."
+    }
+  ],
+  "about_project": true
+}

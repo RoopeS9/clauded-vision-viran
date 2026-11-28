@@ -1,0 +1,130 @@
+{
+ "lab_version": "1.0",
+ "spec": {
+  "id": "st01_furniture",
+  "name": "Construction notice -> fit-out call (furniture and other fit-out)",
+  "hypothesis": "When a buyer publishes a whole-building construction notice for a furniture-relevant building (new build, extension or renovation), the same buyer later publishes a fit-out call (CPV 39, 30, 32, 33, 37, 38, 44) for the same project, inside a window learned from earlier buildings.\n",
+  "registry_status": "calibrated",
+  "trigger": {
+   "notice_types": [
+    "prior_info",
+    "competition",
+    "award"
+   ],
+   "cpv_prefixes": [
+    "4521",
+    "45453",
+    "45454"
+   ],
+   "exclude_cpv_prefixes": [],
+   "title_regex": null,
+   "title_regex_or_cpv_prefixes": [],
+   "title_exclude_regex": "piscin|swimming|uimahal|sv\u00f8mme|schwimm|piscina|palestra|sports|sport|idrett|liikunta|areena|stadion|gymnase|polideport|parking|garage|depot|varikko|bridge|silta",
+   "work_type": [
+    "new build",
+    "extension",
+    "renovation"
+   ],
+   "first_per_buyer": false,
+   "anchor": "notice_date",
+   "include_max_renewals": false,
+   "cpv_scope": "notice"
+  },
+  "follow_on": {
+   "notice_types": [
+    "prior_info",
+    "competition",
+    "award"
+   ],
+   "cpv_prefixes": [
+    "39",
+    "30",
+    "32",
+    "38",
+    "33",
+    "44",
+    "37"
+   ],
+   "match_exclude_code_prefixes": [],
+   "exclude_cpv_prefixes": [
+    "45"
+   ],
+   "cpv_scope": "notice"
+  },
+  "linkage": {
+   "buyer": "matcher_v3",
+   "same_cpv_division": false,
+   "project": "title_tokens",
+   "primary": "project"
+  },
+  "horizon": {
+   "min_lag_days": 20,
+   "max_lag_days": 1100
+  },
+  "window": {
+   "mode": "fitted",
+   "quantiles": [
+    0.1,
+    0.9
+   ],
+   "min_train_followed": 10
+  },
+  "observable_from": null,
+  "split": {
+   "train": {
+    "first": null,
+    "last": "2021-12-31"
+   },
+   "test": {
+    "first": "2022-01-01",
+    "last": "auto"
+   }
+  },
+  "renewals_diagnostic": false
+ },
+ "spec_hash": "3e84ca1789a1160a67eab0c2505fb1575839d32827f5478198e5b23f2a837b42",
+ "dataset": {
+  "end": "2026-11-26",
+  "n_notices": 25355
+ },
+ "split_resolved": {
+  "train": {
+   "first": null,
+   "last": "2021-12-31"
+  },
+  "test_first": "2022-01-01",
+  "test_last": "2023-11-22",
+  "closed_last": "2023-11-22"
+ },
+ "fit": {
+  "mode": "fitted",
+  "n_train_alerts": 41,
+  "lo": 255.5,
+  "hi": 943.0,
+  "source": "fitted p10..p90 of the first matched lag on train alerts",
+  "quantiles": {
+   "p10": 255.5,
+   "p25": 348.0,
+   "median": 648.0,
+   "p75": 851.25,
+   "p90": 943.0
+  },
+  "train_followed": 26,
+  "followed_rate": 0.6341463414634146,
+  "stated_likelihood": 0.4878048780487805,
+  "stated_likelihood_k": 20,
+  "iqr": [
+   348.0,
+   851.25
+  ],
+  "p1090": [
+   255.5,
+   943.0
+  ],
+  "strict_asof": false
+ },
+ "hash": "05c7a726dde943b458ff342f04f2c64d3bbbae888112fee8a9ad3f23919d43d2",
+ "frozen_at": "2026-11-28T15:58:11+00:00",
+ "test_split_touched_before_freeze": false,
+ "superseded": []
+}

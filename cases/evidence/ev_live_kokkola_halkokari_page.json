@@ -1,0 +1,54 @@
+{
+  "evidence": {
+    "id": "ev_live_kokkola_halkokari_page",
+    "source_type": "municipal_news",
+    "url": "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/kaupunkirakentaminen/halkokarin-koulu-ja-paivakoti-rakennusprojekti/",
+    "title": "Halkokarin koulu ja päiväkoti – rakennusprojekti",
+    "publisher": "Kokkolan kaupunki",
+    "language": "fi",
+    "published_at": "2026-11-13",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/9332ce02ad3e.txt",
+    "excerpt": "04/2028 Rakennustyöt valmistuvat Käyttäjien muutto uusiin tiloihin kesällä 2028",
+    "excerpt_en": "Construction works complete 04/2028; users move into the new premises in summer 2028.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "2028-04",
+        "quote": "04/2028 Rakennustyöt valmistuvat"
+      },
+      {
+        "key": "stage_reached",
+        "value": "Foundation works started 15 Oct 2026",
+        "quote": "Halkokarin koulun ja päiväkodin perustustyöt on aloitettu 15.10."
+      },
+      {
+        "key": "supplier",
+        "value": "Lujatalo Oy main contractor",
+        "quote": "Pääurakoitsija: Lujatalo Oy"
+      },
+      {
+        "key": "other",
+        "value": "page updated 2026-11-13",
+        "quote": "Sivu on päivitetty 13.11.2026."
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "groundbreaking",
+      "date": "2026-10-15",
+      "date_is_forecast": false,
+      "quote": "Halkokarin koulun ja päiväkodin perustustyöt on aloitettu 15.10."
+    },
+    {
+      "stage": "expected_completion",
+      "date": "2028-04-30",
+      "date_is_forecast": true,
+      "quote": "04/2028 Rakennustyöt valmistuvat"
+    }
+  ],
+  "about_project": true
+}

@@ -1,0 +1,105 @@
+{
+  "schema": "live_prediction.v1",
+  "made_as_of": "2026-11-28",
+  "split": "live",
+  "status": "open (not scored)",
+  "project": {
+    "name": "Halkokarin koulu ja päiväkoti (new build)",
+    "asset_type": "school_and_daycare",
+    "work_type": "new_build",
+    "scope": "c. 9,700 m2, three storeys, early childhood + pre-primary + grades 1-9",
+    "contractor": "Lujatalo Oy",
+    "value_eur": 28000000,
+    "value_basis": "contractor press release 2026-08-27: 'Hankkeen arvo on noin 28 miljoonaa euroa.'",
+    "construction_start": "2026-09 (foundations started 2026-10-15)",
+    "completion_stated": "04/2028 (spring 2028); users move in summer 2028"
+  },
+  "buyer": {
+    "name": "Kokkolan kaupunki",
+    "business_id": "0179377-8",
+    "country": "FI"
+  },
+  "evidence_ids": [
+    "ev_live_kokkola_halkokari",
+    "ev_live_kokkola_halkokari_page",
+    "ev_live_kokkola_halkokari_call"
+  ],
+  "signals": [
+    {
+      "id": "sig_kok_construction",
+      "type": "ST01",
+      "knowable_at": "2026-06-11",
+      "evidence": [
+        "ev_live_kokkola_halkokari_call"
+      ],
+      "rule_trace": [
+        "Construction call on Hilma 2026-06-11, CPV 45000000, buyer Kokkolan kaupunki (0179377-8)",
+        "Project name 'Halkokarin koulun ja päiväkodin rakennusurakka' = whole-building school, new build"
+      ]
+    },
+    {
+      "id": "sig_kok_completion",
+      "type": "ST02",
+      "knowable_at": "2026-08-27",
+      "evidence": [
+        "ev_live_kokkola_halkokari",
+        "ev_live_kokkola_halkokari_page"
+      ],
+      "rule_trace": [
+        "Contractor release dated 27.08.2026 names the buyer and project: 'Valmistuminen: 04/2028'",
+        "City project page (updated 13.11.2026) repeats '04/2028 Rakennustyöt valmistuvat', users move in summer 2028",
+        "Anchor = 2028-04-30"
+      ]
+    }
+  ],
+  "prediction": {
+    "cpv_division": "39",
+    "label": "Loose furniture for the new building",
+    "window": {
+      "earliest": "2026-11-30",
+      "latest": "2027-08-30"
+    },
+    "window_basis": "ST02: expected completion (04/2028) minus 8..17 months (Finnish round-2 window, registry ST02 lag.by_country.FI)",
+    "anchor": {
+      "signal": "ST02",
+      "date": "2028-04-30",
+      "basis": "completion 04/2028"
+    },
+    "stage_level": "L4",
+    "cross_check_st01": {
+      "window": "2027-07-11..2028-11-11",
+      "basis": "ST01: construction call 2026-06-11 + 13..29 months (matcher_v2 IQR); overlaps the Finnish ST02 window only from 2027-07-11 to 2027-08-30; ST02 (Finnish window) is the one used, since ST01's dated window did not beat random in held-out"
+    }
+  },
+  "traffic_light": {
+    "supplier_profile": "sup_demo_furniture_fi",
+    "as_of": "2026-11-28",
+    "light": "green",
+    "timing_light": "green",
+    "arithmetic": {
+      "today": "2026-11-28",
+      "days_to_window_start": 2,
+      "months_to_window_start": 0.07,
+      "days_to_window_end": 275,
+      "runway_months": [
+        1,
+        6
+      ],
+      "window": "2028-04-30 minus 17 months = 2026-11-30; 2028-04-30 minus 8 months = 2027-08-30",
+      "rule": "stage L4 >= L3 and window start 0.07 months away <= 6 (verify.py triage_light has no minimum) -> green"
+    },
+    "reason": "The window opens 2026-11-30, in 2 days, inside the 6-month runway."
+  },
+  "buying_route": {
+    "file": "cases/evidence/route_live_kokkola_halkokari.json",
+    "verdict": "OPEN",
+    "note": "No framework or DPS of Kokkola's own and none naming it; it has bought furniture-type goods by open call before (Vingen päiväkodin kalusteet 2020; Piispanmäki teaching supplies 2025-03). Central frameworks exist as insurance."
+  },
+  "no_tender_yet_check": "Hilma search by business id 0179377-8, CPV 39*, since 2025-06-01: 2 notices (Astiat ja keittiövälineet 39220000, 2026-06-12; siivousaineet 39800000, 2025-06-26). No furniture call for Halkokari. Dataset: only the 3 construction calls (2026-06-11).",
+  "supplier_action": "Now: the window opens 30 Nov 2026. Put Kokkola education services (sivistystoimi) and Lujatalo's site manager on the account list and ask the city when the furniture package is planned; expect an open call (route OPEN) between 30 Nov 2026 and 30 Aug 2027. Contractors AV/electrics are already contracted (Sähköpalvelu Walberg), so only loose furniture is open.",
+  "pitch_sentence": "Kokkola is building a EUR 28M, 9,700 m2 school and daycare (Lujatalo, ready April 2028) and has not yet tendered a single chair: on the Finnish window the furniture call should land between 30 November 2026 and 30 August 2027, and the light is green today.",
+  "caveats": [
+    "ST02 window uses the Finnish round-2 override (8..17 months before completion; registry lag.by_country.FI). It is still a hypothesis: held-out round 2 hit 3/4 on dated calls (3/12 overall) and round 1 with the old rule failed (1/17). Live prediction, not a scored case. made_as_of 2026-11-28; only evidence published on or before that date is used."
+  ],
+  "slug": "kokkola_halkokari"
+}

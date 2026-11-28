@@ -1,103 +1,146 @@
 # Handoff: Win before the tender drops (Viran challenge)
 
-State on 28 Nov 2026, Prompt Strategy Hackathon (`hackathon-05`). Submission is **strict: Sun 29 Nov, 15:00 Helsinki**, then a 5–10 min demo with Viran's judges.
+State on 28 Nov 2026, evening, Prompt Strategy Hackathon (`hackathon-05`). Submission is **strict: Sun 29 Nov, 15:00 Helsinki**, then a 5–10 min demo with Viran's judges.
 
 ## What we're building, in one line
 
-**Foresee → Collect → Match → Qualify.** Viran reads every public tender the day it's published; by then the spec is written. We add the step before Collect: read the public traces a project leaves (council decisions, contractor news, construction notices), predict which tender is coming, for which supplier type and when, check every claim word for word against its source, and turn green when it's time to act.
+**Foresee → Collect → Match → Qualify.** Viran reads every public tender the day it's published; by then the spec is written. We add the step before Collect: read the public traces a project leaves (council decisions, contractor news, construction notices), predict which tender is coming, for which supplier type, when and **through which buying route**, check every claim word for word against its source, and turn green when it's time to act. Underneath sits **a trustworthy way to test any signal idea**: frozen rules, held-out cases, placebos, misses shown.
 
 Viran judges on: **creativity, proof on real dated cases, interpretability (no black box)**. They explicitly don't judge dashboards.
 
-## Links (claude.ai artifacts, private to the owner unless shared)
+## What Viran told us on 28 Nov (Discord, #viran)
+
+- "Excellent way for testing/finding signals > excellently proven 1 signal. But poor/untrustful way for testing/finding signal < excellently proven 1 signal." → lead section 4 with **how we test a signal**, and show our own misses.
+- FP vs FN: "the earlier the better", too many FPs is bad, "False negatives are, until some extent, worse … Best if you just explain what to tune if we want to get less FP or FN." → the tuning table (signal lab).
+- Contract end dates: they already track them (incl. max renewals). Re-tenders are more certain; new demand avoids specs overfit to the incumbent. → we focus on new demand and show the lab can test their re-tender signal too.
+- Proof format: "what data you saw, what you predicted out of it, and what was the actual outcome." → every case card uses exactly that.
+- Data: "do whatever you want, its public domain."
+
+## Grading criteria and where we answer each
+
+Viran: "We judge creativity, proof on real dated cases, and interpretability (no black boxes). We don't judge dashboards or tooling."
+
+| Criterion (pts) | Their words | Our answer | Where |
+|---|---|---|---|
+| Creativity (10) | "An angle or a source of signal we haven't thought of. Ways to find them automatically." | Completion dates stated in contractor/municipal news (ST02) and, mined automatically, in the construction tenders' own documents; construction → fit-out (ST01); the buying route as half the prediction (18 of 29 buildings never publish a named furniture call); temporary premises (ST11); the signal lab that backtests any idea, incl. Viran's re-tender signal | `cases/auto/`, `analysis/results/doc_completion_*`, `cases/heldout/RESULTS.md`, `SIGNAL_LAB.md` |
+| Proof (10) | "Real cases: the signal was public on date X, the tender came on date Y." | Noodi 7.5.2024 → 21.12.2025 (593 d); Ikaalinen 16.6.2025 → 13.3.2026 (270 d); Neumarkt 22.9.2023 → 13.11.2026 (1,148 d); 29 held-out Finnish cases in two pre-registered rounds with every miss shown | proof page, `cases/heldout/` |
+| Interpretability | "Explicit rules, playbooks, traceable steps. No black box." | Signal registry with frozen lags, industry playbooks, 21 verifier checks, every quote verbatim in a saved snapshot, the live page streaming find → read → check → predict → decide | `schema/signal_types.yaml`, `industries/`, `verify.py`, `live/` |
+
+Not judged: dashboards and tooling. Show the live page as a traceable walk through one prediction, not as a product.
+
+## Links (claude.ai artifacts, private to the owner until shared from the Share menu)
 
 | What | Link |
 |---|---|
-| Pitch map (whiteboard, shared with the team; the source of truth for the pitch) | https://claude.ai/artifact/2PrGCHZp9vpenJZLgR1CGF |
+| Pitch map (whiteboard, the source of truth for the pitch) | https://claude.ai/artifact/2PrGCHZp9vpenJZLgR1CGF |
+| **Proof page** (how we test a signal, held-out rounds, cases, tuning, verifier, onboarding) | https://claude.ai/artifact/AH35U6aAgGPZhLiEAqo7VP (source: `demos/proof.html`) |
 | Pipeline demo (framework tree, 3 cases, traffic light) | https://claude.ai/artifact/9q1cr7sbqPVPL6SLbZNERx (source: `demos/pipeline-demo.html`) |
 | Dataset field guide (ELI5 + charts) | https://claude.ai/artifact/DEmtSq1gh8kG1xcEwwYmzv (source: `demos/field-guide.html`) |
+| Teaser video (59.5 s, 1080p; closes on Kokkola Halkokari) | `demos/teaser/teaser.mp4` (re-render: `demos/teaser/render.js`) |
+| Live page | `live/` (FastAPI; not deployed yet, see Running it) |
 
-## Decisions made
+## Pitch (5–10 min)
 
-- **Pitch (5–10 min):** 1 Ongelma (20–30 s) → 2 Keitä olemme (10 s) → 3 Mitä rakensimme, live replay of Noodi (2–3 min) → 4 Todisteet ja skaalautuminen (held-out score, onboarding a new industry) → 5 Predict the next tender live, plus the impact line.
-- **Framing:** the problem is not a short bid window. It's that *by publication the spec is already written*. One lead case: **Noodi**. Our own numbers only. Materials in English.
-- **The five-sentence pitch** is on the pitch map (editable).
-- **Demonstrator:** a Claude artifact for the story and proof, plus a **simple deployed web page** for live predictions. It runs on our server behind a password (judges get access), moving to Maritime if there's time.
-- **Teaser:** under 60 s. A 3D building rises, signals fire, branches go to suppliers, the light turns green. Style: white scene, dark lines, one blue accent.
-
-## Build list (priority order; also on the pitch map)
-
-1. Live page backend: wrap the pipeline, stream each step (FastAPI)
-2. Live page front: one input, step stream, result card
-3. Deploy behind a password; cache 2–3 backup runs
-4. **Held-out test**: frozen rules on unseen post-cutoff cases → a score (the Proof slide)
-5. Fix buyer matching (see Known issues), recompute 52% / 22 mo
-6. Noodi as a verified case file + artifact proof/rules views
-7. Money line: Noodi ≥ €0.98M of follow-on tenders; € a year of fit-out tenders
-8. Teaser video
-9. Hub write-up + this repo's README polished
+1. **Ongelma** (20–30 s): by publication the spec is written. 36% of contracts in the data get one bid; across the EU bidders per procedure fell from 5.7 to 3.2 and single bids rose from 23.5% to 41.8% (2011–2021, ECA SR 28/2023). Noodi lab furniture: six weeks to bid on a finished spec.
+2. **Keitä olemme** (10 s).
+3. **Mitä rakensimme** (2–3 min, LIVE): replay Noodi on the live page as of 7.5.2024: find → read → check (every quote verbatim) → predict window + route → decide light. Hindsight: the lab-furniture call came 593 days later, inside the window; 9 Noodi-named lab tenders followed.
+4. **How we test a signal** (60–90 s): the loop (idea → registry → backtest → freeze in git → held-out by announcement only → score → promote or not). Our own run: ST01 dataset test (horizon yes, date no), ST02 round 1 failed (1/17), we refitted and round 2 passed timing (3/4, tiny n). Finding: most Finnish buildings never publish a named furniture call, so the buying route is half the prediction. Signal lab: any idea, including Viran's re-tender signal, gets a frozen backtest + placebo + FP/FN tuning table. Scaling: medical equipment onboarded from the template.
+5. **Predict the next tender live** (30–60 s): a new Finnish project → window, light, route. Backups below. Impact line: Finnish buyers published ~€32M of furniture contracts in 2025, about 69% tied to a building project (60% in 2024), all tendered after the spec was written; Finland's competition authority links one extra bidder on a single-bid tender to ~9% lower cost.
 
 ## Verified numbers (with sources)
 
 | Claim | Number | Source |
 |---|---|---|
-| Single-bid share | 36% of awarded lots with a bid count (n=14,418) | Viran dataset `notices.parquet` |
+| Single-bid share | 36% of lot-awards with a bid count (5,376/14,793; other dedups give 33–37%) | `analysis/single_bid.py` on `notices.parquet` |
 | Bid window | median 30 days call → deadline | Viran dataset |
 | Call → award | median 95 days (107 for open calls Dec 2025–Mar 2026) | Viran dataset |
-| Fit-out follows construction | 45/86 furniture-relevant buildings (52%) within 36 mo, median 22 mo (IQR 13–29) | Viran dataset, matcher_v2 (`analysis/q16.py`); a floor, being recomputed |
-| Noodi completion stated | "Research Hub valmistuu kesällä 2026", 7.5.2024 | SRV release; quote verified (`cases/evidence/ev_noo_srv_2024.json`) |
-| Noodi lab-furniture call | published 21.12.2025, bids due 2.2.2026 (42 days), 4 lots with 5/3/2/3 bids, €286,800 | Hilma notices 37017 (call) and 61695 (award) |
-| Noodi lab equipment | 10 tenders Mar–Oct 2026, 8 inside the window, 2 just after handover | Hilma / Viran dataset |
-| Noodi follow-on value | ≥ €0.98M (lab furniture 286,600 + cold storage 351,000 + biosafety 212,000 + incubators 130,000; 4 of 12 notices state a value) | Hilma |
-| Ikaalinen | completion stated 16.6.2025 → furniture call 13.3.2026, inside the window, 270 days | `cases/ikaalinen_school.json` (passes verifier incl. dataset cross-check) |
+| Fit-out follows construction (ST01) | **50/86 = 58%** within 36 mo, median 22 mo (IQR 13–29); 18/20 spot-checked matches correct | `analysis/results/st01_recomputed.md` (matcher v3: business ID or full name) |
+| ST01 held-out (2022–23 starts, pre-registered) | 11/20 followed within 36 mo, median 28.5 mo; dated window 6/20 = 30% vs 27% random → **horizon, not a date** | `analysis/results/heldout_st01.md` |
+| ST01 coverage | 53/633 CPV 39 calls (8.4%, a floor) had a flaggable construction notice, median lead 16 mo | `analysis/results/st01_coverage.md` |
+| ST02 held-out round 1 (pre-registered) | 1/17 inside −14..+3 mo, **not shown** | `cases/heldout/score.md`, `RESULTS.md` |
+| ST02 held-out round 2 (pre-registered) | timing **3/4 inside −17..−8 mo, pass** (95% CI 30–95%); 3/12 overall | `cases/heldout/r2/score.md`, `RESULTS.md` |
+| Finnish furniture call timing | −17.4 … −2.5 months vs stated completion (11 dated calls incl. Noodi −8.3, Ikaalinen −8.6) | `cases/heldout/RESULTS.md` |
+| Named furniture call never appears | 18 of 29 held-out buildings (DPS/framework call-offs, life-cycle contracts) | `cases/heldout/RESULTS.md` |
+| Noodi completion stated | "Research Hub valmistuu kesällä 2026", 7.5.2024 | SRV release; `cases/evidence/ev_noo_srv_2024.json` |
+| Noodi lab-furniture call | published 21.12.2025 (593 days after), bids due 2.2.2026 (43 calendar days: say "six weeks"), 4 lots with 5/3/2/3 bids, ≈ €0.29M (award header €286,600; lots sum €286,800.59) | Hilma 37017 / 61695; `cases/noodi_research_hub.json` |
+| Noodi lab equipment | 9 Noodi-named tenders Mar–Oct 2026, 7 inside the default ST02 window (0..9 months; the FI window is for furniture only), 2 just after | `cases/noodi_summary.md` |
+| Noodi follow-on value | **€1.28M awarded** on Noodi-named tenders (12 calls, 36 lots); 13 calls, 40 lots and €1.46M with one inferred sibling; Dec 2025–Nov 2026; 4 calls not yet awarded | `analysis/money/money_line.md`, `noodi_table.md` |
+| Ikaalinen | completion ("autumn 2026") stated 16.6.2025 → furniture call 13.3.2026, 270 days | `cases/ikaalinen_school.json` |
 | Neumarkt (DE) | city news 22.9.2023 "Herbst 2026" → furniture calls 13.11.2026, 1,148 days | `schema/examples/neumarkt_fire_station.json` |
-| Finland public procurement | ~€45B a year | publicprocurement.fi (Public Procurement Advisory Unit) |
-| EU public procurement | ~€2.6T a year; a 1% efficiency gain ≈ €20B a year | European Commission, single-market-economy.ec.europa.eu |
-| Less competition in EU procurement | fewer bids in the 10 years to 2021 | European Court of Auditors, Special report 28/2023 |
+| Finnish furniture spend | 2025: 81 award notices, **€32.1M** contract value (+€33.0M framework/DPS ceilings, separate); 60–69% tied to a building | Hilma; `analysis/money/money_line.md` |
+| Finland public procurement | **~€38B a year** (2024: €38.3B). Do not use €45B (2022 level) | State Treasury 4.7.2025; TEM 16.6.2026 |
+| EU public procurement | ~€2.6T a year; "even a 1% efficiency gain could save €20 billion per year" (quote it as the Commission's) | European Commission, single-market-economy.ec.europa.eu |
+| Less competition in EU procurement | bidders per procedure 5.7 → 3.2; single bids 23.5% → 41.8% (2011–2021) | European Court of Auditors, SR 28/2023, para 36 |
+| More bidders, lower cost | one extra bidder on a single-bid tender ≈ 9% lower cost (association; weaker for products) | KKV working paper, 25.2.2026 |
+| Re-tender signal (Viran's) in the lab | 11/38 = 29% vs 13% random-offset placebo; median lead 3.5 mo (stated prior window) | `analysis/results/signal_lab_retender_contract_end.md` |
+| Completion dates mined from tender documents (automatic) | 5,589 documents of 466 construction tenders scanned; 294 dated statements; 102 tenders state a completion date (22%; FI whole-building 45%); precision 27/30 hand-checked; backtest 0 hits / 2 resolved, 8 windows still open (documents start June 2026) | `analysis/doc_completion_mining.py`, `analysis/results/doc_completion_*`, `cases/auto/` |
+| Medical equipment (new industry) | health buildings: 16/69 = 23% followed by a CPV 331 call within 36 mo vs 9% placebo | `industries/medical_equipment_st01_check.out.txt` |
 
-Live predictions: **Mankala school, Järvenpää** (renovation, in use from 1/2028) → furniture tender Apr 2027 – Jan 2028, green since 30.10.2026; buying route UNCLEAR (no own framework; Hansel/Tuomi DPSs exist). **Kauramäki, Jyväskylä** (new build, opens Aug 2028) → yellow; Jyväskylä buys daycare furniture through its own DPS, so join it.
+**Retired numbers:** "52% / 45 of 86" (matcher v2 merged buyers), "≥ €0.98M" (mixed a budget with awards), "€45B" (2022), "10 tenders, 8 inside" (one was an inferred link), "42 days" (it is 43 calendar days).
+
+## Live predictions (as of 28 Nov 2026)
+
+Finnish ST02 window (completion − 17 .. − 8 months, furniture), light per `schema/supplier_profile.fi_furniture.yaml`; details and arithmetic in `cases/live/README.md`. None of these is scored (`live`).
+
+| Project | Buyer | Completion stated | Furniture window | Route | Light |
+|---|---|---|---|---|---|
+| **Halkokari school + daycare** (€28M, Lujatalo) | Kokkolan kaupunki | April 2028 | 30.11.2026 – 30.8.2027 (opens in 2 days) | OPEN | **green** |
+| **Tays child psychiatry building** (SRV) | Pirkanmaan hyvinvointialue | early 2028 | 31.10.2026 – 31.7.2027 (open) | OPEN (thin history) | **green** |
+| Mankala school, Järvenpää (renovation) | Järvenpään kaupunki | in use 1/2028 | 31.8.2026 – 31.5.2027 (open) | UNCLEAR (Hansel/Tuomi DPSs exist) | green |
+| OYS L-building (child psychiatry + hospital school, NCC) | Pohjois-Pohjanmaan hyvinvointialue | autumn 2027 | 30.6.2026 – 30.3.2027 | FRAMEWORK (Monetra Oulu) | yellow for outsiders (ST09) |
+| Valtari school, Ii (Skanska) | Iin kunta | autumn term 2027 | 31.3.2026 – 31.12.2026 | FRAMEWORK (Monetra) | yellow for outsiders (ST09) |
+| Kamppi health centre, Helsinki (YIT) | Helsingin kaupunki | spring 2027 | 31.12.2025 – 30.9.2026 (closed) | FRAMEWORK | red: no named call, likely a framework call-off |
+
+Kauramäki, Jyväskylä (opens Aug 2028) has a route file (Jyväskylä buys daycare furniture through its own DPS) but no saved evidence yet, so it isn't on the live page.
+Live-page replays: Noodi (as of 7.5.2024), Ikaalinen, Mankala, Kokkola, Tays psychiatry. Mankala has a replay (`live/cache/mankala.json`) and evidence (`cases/evidence/ev_jar_*`) but no file in `cases/live/`.
 
 ## Repo map
 
 | Path | What |
 |---|---|
-| `extract_evidence.py` | Fetch page/PDF → text snapshot → Claude Opus 5.5 extracts an Evidence record (verbatim quotes only) |
-| `buying_route.py` | Hilma eForms API: own frameworks/DPS, joint ones, plans, past calls, central routes → OPEN / DPS / FRAMEWORK / UNCLEAR |
-| `verify.py` + `VERIFY.md` | 17 checks: schema, references, no future evidence, frozen windows, honest outcomes, quotes in source (C16), money in quote (C17), triage rule, dataset cross-check, industry playbooks |
-| `onboard_industry.py` | Few-shot (furniture + lab) → draft playbook for a new industry, always `draft` + hypothesis clocks |
-| `schema/` | Case-file schema, signal registry (`signal_types.yaml`), industry schema, supplier profiles, worked examples |
-| `industries/` | Playbooks: furniture, lab_equipment (reviewed); modular_buildings, av_it_integration (drafts); `positions.yaml` |
-| `cases/` | Ikaalinen case file, extracted evidence, buying-route results, page snapshots (`sources/`, needed for C16) |
-| `tests/` | 41 tests, one broken rule each |
-| `analysis/` | The DuckDB scripts behind our numbers (run from the dataset folder; see below) |
-| `demos/` | HTML sources of the two artifacts |
+| `live/` | Live page: FastAPI SSE pipeline (find → read → check → predict → decide), replay cache, basic auth, Dockerfile, tests |
+| `signal_lab.py`, `signals/`, `SIGNAL_LAB.md` | Signal lab: YAML signal idea → frozen + hashed backtest → placebos → FP/FN tuning table |
+| `cases/heldout/` | Held-out ST02 rounds: protocols, frozen rules, anchors, raw cases, candidate logs, scorers, `RESULTS.md` |
+| `cases/live/` | Live predictions with evidence and buying routes |
+| `cases/auto/`, `analysis/doc_completion_mining.py` | Completion dates mined automatically from construction tenders' own documents → furniture predictions with verbatim quotes |
+| `cases/noodi_research_hub.json`, `cases/noodi_summary.md` | Noodi verified case file and dated timeline |
+| `analysis/` | DuckDB scripts and `results/` (matcher v3, held-out ST01, ST02 proxy, coverage, signal lab); `money/` money line |
+| `extract_evidence.py` | Fetch page/PDF → snapshot → Claude extracts an Evidence record (verbatim quotes only) |
+| `buying_route.py` | Hilma eForms API → OPEN / DPS / FRAMEWORK / UNCLEAR |
+| `verify.py` + `VERIFY.md` | 21 checks (R01–R04, C01–C17): schema, no future evidence, frozen windows, honest outcomes, quotes in snapshot, dataset cross-check in local time |
+| `onboard_industry.py`, `industries/` | Playbooks: furniture, lab (reviewed); modular buildings, AV/IT, medical equipment (drafts); `ONBOARDING_DEMO.md` |
+| `schema/` | Case-file schema, signal registry (`signal_types.yaml`, ST01–ST11), supplier profiles, examples |
+| `demos/` | Artifact sources (`proof.html`, `pipeline-demo.html`, `field-guide.html`) and `teaser/` |
 
 ## Running it
 
 ```bash
-python3 -m venv .venv && . .venv/bin/activate
-pip install -r requirements.txt
-python -m pytest -q tests            # 41 tests
+pip install -r requirements.txt fastapi uvicorn
+python -m pytest -q tests live/tests
 python verify.py --dataset <path>/win-before-the-tender-drops/data/notices.parquet
-python buying_route.py --buyer "Järvenpään kaupunki"
-python extract_evidence.py <url> --project "<name>" --buyer "<buyer>" --id ev_xxx --out cases/evidence/ev_xxx.json
+python signal_lab.py signals/st01_furniture.yaml --dataset <path>/data/notices.parquet
+python cases/heldout/score.py && python cases/heldout/r2/score.py
+LIVE_USER=judge LIVE_PASSWORD=... uvicorn app:app --app-dir live --port 8080      # replay works without keys
+docker build -f live/Dockerfile -t pretender-live . && docker run -p 8080:8080 -e LIVE_USER=.. -e LIVE_PASSWORD=.. -e ANTHROPIC_API_KEY=.. -e HILMA_API_KEY=.. pretender-live
 ```
 
-Secrets go in `.env` (git-ignored) or the environment: `ANTHROPIC_API_KEY`, `HILMA_API_KEY` (Hilma avp-read subscription key, free self-service at hns-hilma-prod-apim.developer.azure-api.net).
+Secrets go in `.env` (git-ignored) or the environment: `ANTHROPIC_API_KEY`, `HILMA_API_KEY` (free self-service at hns-hilma-prod-apim.developer.azure-api.net). Dataset: `viran-ai/win-before-the-tender-drops` on Hugging Face (gated; accept terms, then `hf download ... --repo-type dataset`). `analysis/*.py` expect the dataset folder as the working directory.
 
-Dataset: `viran-ai/win-before-the-tender-drops` on Hugging Face (gated; accept terms, then `hf download ... --repo-type dataset`). Not in this repo (300 MB). Analysis scripts expect to run with the dataset folder as the working directory (`data/notices.parquet`).
+Hilma API: search `POST https://api.hankintailmoitukset.fi/avp/eformnotices/docs/search` (filter on `organisationNationalRegistrationNumber`; quote hyphenated names as phrases); full notice `GET https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/{noticeId}` (base64 eForms XML). Expect 429s under load; retry with backoff. Some English-only notices have no Finnish title in the index: search by business ID.
 
-Hilma API endpoints that work:
-- Search (live, eForms): `POST https://api.hankintailmoitukset.fi/avp/eformnotices/docs/search`. Filter on `organisationNationalRegistrationNumber`; `organisationNameFi` is searchable but not filterable.
-- Full notice: `GET https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/{noticeId}` returns a base64 eForms XML. Bid counts are in `efac:ReceivedSubmissionsStatistics`.
-- The old index `avp/notices/docs/search` stops at Aug 2023. Don't use it.
+## Before the pitch (open)
+
+- **Deploy the live page** behind a password and test live mode once with real keys (`curl -N -u judge:... "http://host:8080/api/run?mode=live&project=...&buyer=..."`). Live mode is untested: no Anthropic key was available in the build environment.
+- **Share the artifacts** (proof page, pipeline demo, field guide) from their Share menus; they are private.
+- Teaser end card still says "[team names]".
+- Pitch-map open questions: pitch language, who builds what.
 
 ## Known issues
 
-- **Matcher bug:** `analysis/q14.py` `bkey()` matches buyers by their first 3 name words. It merged three Spanish universities ("rectorado de la universidad…"). Fix: match on business ID, then the full normalised name. The 52% / 22 mo figures may shift slightly.
-- **ST02 window (0–9 months before completion) is a hypothesis**, set on worked examples. The verifier refuses to score it in a `test` case until it is calibrated.
-- **All current cases are `worked_example`s**: studied by hand, never scored. The held-out test (build #4) is the real proof.
-- **Page-metadata dates don't count as proof** (C07). Prefer in-document dates or Wayback snapshots.
-- Hilma notice web pages are rendered by JavaScript, so fetch through the API, not the HTML.
-- **Office-furniture framework periods** in `buying_route.py` are assumed to be 4 years when a title has no years.
-- **Draft playbooks need review:** modular_buildings borrowed ST07 for "temporary premises needed" (needs its own signal type). av_it_integration assumed AV/IT work sits in the builder's contract, but at Noodi it was tendered separately.
-- Local shell gotcha: a stale `ANTHROPIC_API_KEY` inherited by the terminal gave 401s; the working key was in `~/.zshrc`.
+- **ST02 is still a hypothesis.** Round 2 passed on 4 dated calls; promote at ≥ 20. The FI window (−17..−8 months) is in the registry as an override for Finnish buyers and furniture (CPV 39) only; other countries and divisions keep 0..9.
+- **ST01 gives a horizon, not a date** (held-out window no better than random).
+- **`buying_route.py` false positives:** it matched unrelated frameworks (library machines, bus parts, museum showcases) in several held-out cases. Needs a CPV/title filter and its own held-out test.
+- **Re-tender signal** in the lab uses a stated prior window (no train split: contract ends are mostly 2026–30); renewals untested (n=3). Back-fill award end dates from the TED API to score it properly.
+- **Medical equipment** playbook is a draft; its lab run has n=4.
+- **Neumarkt and Alter do Chão** quotes have no saved snapshots (C16 warns).
+- Page-metadata dates don't count as proof (C07). Hilma notice web pages are JS-rendered: use the API.

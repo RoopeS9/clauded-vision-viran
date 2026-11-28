@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Predict the next tender</title>
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+:root {
+  --paper: #FFFFFF; --ink: #17202C; --line: #C8D0DB; --wash: #F2F5F9; --draft: #1F4FA3;
+  --go: #1F8A4C; --wait: #A86A0A; --stop: #B4372B;
+  --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --gutter: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0E2442; --ink: #E9EFF8; --line: #3D5A82; --wash: #14305A; --draft: #8CB6FF;
+    --go: #5FD39A; --wait: #F0B54D; --stop: #FF8A7A;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0E2442; --ink: #E9EFF8; --line: #3D5A82; --wash: #14305A; --draft: #8CB6FF;
+  --go: #5FD39A; --wait: #F0B54D; --stop: #FF8A7A;
+}
+* { box-sizing: border-box; }
+html { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.55; font-stretch: 100%; -webkit-text-size-adjust: 100%; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 24px var(--gutter) 72px; }
+.col { max-width: 720px; }
+p { margin: 0; max-width: 68ch; }
+a { color: var(--draft); text-underline-offset: 3px; }
+h1, h2, h3 { font-stretch: 112%; font-weight: 700; margin: 0; line-height: 1.15; letter-spacing: -0.01em; }
+h1 { font-size: clamp(40px, 8vw, 64px); line-height: 1.02; }
+h2 { font-size: 28px; }
+h3 { font-size: 21px; }
+.fig, .num { font-stretch: 75%; font-weight: 600; font-variant-numeric: tabular-nums; }
+.muted { color: color-mix(in srgb, var(--ink) 68%, var(--paper)); }
+.small { font-size: 15px; }
+:focus-visible { outline: 3px solid var(--draft); outline-offset: 2px; }
+[hidden] { display: none !important; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* top bar */
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 28px; }
+.top .sheet { font-stretch: 75%; font-weight: 600; color: var(--draft); font-size: 15px; }
+button, input { font: inherit; }
+.btn { font-weight: 600; font-stretch: 100%; padding: 10px 18px; min-height: 44px; border: 1px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer; border-radius: 0; }
+.btn:hover { background: var(--wash); }
+.btn.primary { background: var(--draft); border-color: var(--draft); color: var(--paper); }
+.btn.primary:hover { filter: brightness(1.08); background: var(--draft); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn.quiet { border-color: var(--line); font-size: 15px; min-height: 36px; padding: 4px 12px; }
+
+header.hero { display: grid; gap: 16px; padding-bottom: 32px; }
+.lede { font-size: 21px; line-height: 1.45; max-width: 36em; }
+
+/* form */
+form#f { border: 1px solid var(--line); padding: 32px; display: grid; gap: 28px; margin-bottom: 40px; }
+@media (max-width: 600px) { form#f { padding: 20px 16px; } }
+.field { display: grid; gap: 6px; font-weight: 600; }
+.field .opt { font-weight: 400; }
+input[type=text], input[type=url] { padding: 10px 12px; min-height: 46px; border: 1px solid var(--ink); border-radius: 0; background: var(--paper); color: var(--ink); width: 100%; font-weight: 400; }
+input::placeholder { color: color-mix(in srgb, var(--ink) 55%, var(--paper)); }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 600px) { .row { grid-template-columns: 1fr; } }
+.actions { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+.modes { display: inline-flex; border: 1px solid var(--ink); }
+.modes label { position: relative; display: block; }
+.modes input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.modes span { display: block; padding: 10px 18px; min-height: 44px; font-weight: 600; }
+.modes input:checked + span { background: var(--ink); color: var(--paper); }
+.modes input:disabled + span { color: color-mix(in srgb, var(--ink) 50%, var(--paper)); text-decoration: line-through; }
+.modes input:disabled { cursor: not-allowed; }
+.modes input:focus-visible + span { outline: 3px solid var(--draft); outline-offset: 2px; }
+.notice { border: 1px solid var(--ink); border-left-width: 6px; padding: 12px 16px; background: var(--wash); max-width: 68ch; }
+.notice b { font-weight: 700; }
+.picker h3 { margin-bottom: 4px; }
+.cases { list-style: none; margin: 12px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.cases li { border-bottom: 1px solid var(--line); }
+.case { all: unset; box-sizing: border-box; display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: baseline; width: 100%; padding: 12px 8px; min-height: 52px; cursor: pointer; }
+.case:hover { background: var(--wash); }
+.case:focus-visible { outline: 3px solid var(--draft); outline-offset: -3px; }
+.case b { font-weight: 700; }
+.case .fig { font-size: 16px; white-space: nowrap; }
+.case.on { background: var(--wash); box-shadow: inset 4px 0 0 var(--draft); }
+
+/* stages */
+#run { margin-bottom: 48px; }
+.runhead { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; border-bottom: 1px solid var(--ink); padding-bottom: 8px; margin-bottom: 8px; }
+#clock { font-size: 24px; }
+.stages { list-style: none; margin: 0; padding: 0; }
+.stage { display: grid; grid-template-columns: 44px 1fr; gap: 16px; position: relative; padding-bottom: 24px; }
+.stage::before { content: ""; position: absolute; left: 21px; top: 44px; bottom: 0; width: 0; border-left: 1px dashed var(--line); }
+.stage:last-child::before { display: none; }
+.stage.done::before { border-left: 2px solid var(--ink); }
+.bubble { position: relative; width: 44px; height: 44px; border-radius: 50%; border: 1.5px dashed var(--line); display: grid; place-items: center; font-stretch: 112%; font-weight: 700; font-size: 20px; color: color-mix(in srgb, var(--ink) 55%, var(--paper)); background: var(--paper); z-index: 1; margin-top: 12px; }
+.stage.running .bubble { border: 2px solid var(--ink); color: var(--ink); }
+.stage.running .bubble::after { content: ""; position: absolute; inset: -7px; border-radius: 50%; border: 2px dashed var(--draft); animation: spin 2.4s linear infinite; }
+.stage.done .bubble { background: var(--ink); border: 1.5px solid var(--ink); color: var(--paper); }
+.stage.error .bubble { border: 2px solid var(--stop); color: var(--stop); }
+.stage.error .bubble::after { content: ""; position: absolute; left: 4px; right: 4px; top: 50%; border-top: 3px solid var(--stop); transform: rotate(-45deg); }
+@keyframes spin { to { transform: rotate(360deg); } }
+.stage .body { padding-top: 6px; min-width: 0; }
+.stage .head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.stage .head h3 { font-size: 28px; }
+.stage .state { font-size: 17px; }
+.stage.pending .head h3, .stage.pending .body > p { color: color-mix(in srgb, var(--ink) 55%, var(--paper)); }
+.stage.running .state { color: var(--draft); }
+.stage.error .state { color: var(--stop); }
+.stage .title { font-weight: 600; margin-top: 2px; }
+.stage .detail { overflow-wrap: anywhere; font-size: 15px; }
+.srcs { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
+.srcs li { font-size: 15px; display: grid; grid-template-columns: 96px 1fr; gap: 12px; overflow-wrap: anywhere; }
+.srcs .fig { font-size: 15px; }
+@media (max-width: 600px) { .srcs li { grid-template-columns: 1fr; gap: 0; } .stage { gap: 12px; } }
+.banner, .err { border: 1px solid var(--ink); border-left-width: 6px; padding: 12px 16px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; background: var(--wash); margin-top: 8px; max-width: 68ch; }
+.err { border-left-color: var(--stop); display: grid; justify-items: start; }
+.err b { color: var(--stop); }
+
+/* result */
+#out { border-top: 1px solid var(--ink); padding-top: 32px; }
+.res-head { display: grid; gap: 8px; margin-bottom: 32px; }
+.res-head .meta { font-size: 17px; }
+.verdict { display: grid; grid-template-columns: auto 1fr; gap: 20px; align-items: start; margin-bottom: 32px; max-width: 720px; }
+.lamps { display: grid; gap: 6px; padding: 8px; border: 1.5px solid var(--ink); background: var(--paper); }
+.lamp { width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid var(--line); background: transparent; }
+.lamp.on { border-color: var(--ink); }
+.lamp.g.on { background: var(--go); } .lamp.y.on { background: var(--wait); } .lamp.r.on { background: var(--stop); }
+.verdict h3 { font-size: 28px; }
+.verdict .why { margin-top: 6px; }
+.todo { margin: 0 0 32px; max-width: 720px; }
+.todo h3 { margin-bottom: 6px; }
+.figure { margin: 0 0 24px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 20px 0 8px; }
+.figure h3 { margin-bottom: 4px; }
+#plan { display: block; width: 100%; height: auto; overflow: visible; }
+#plan text { font-family: var(--font); fill: var(--ink); font-stretch: 75%; font-weight: 600; font-size: 13px; paint-order: stroke; stroke: var(--paper); stroke-width: 4px; stroke-linejoin: round; }
+#plan .big { font-weight: 800; font-size: 30px; fill: var(--ink); }
+#plan .cap { font-weight: 500; font-size: 13px; fill: color-mix(in srgb, var(--ink) 70%, var(--paper)); }
+#plan .draft { fill: var(--draft); }
+#plan .t { font-weight: 800; }
+.figcap { max-width: 68ch; margin-top: 12px; }
+.sw { display: inline-block; vertical-align: -2px; width: 20px; height: 14px; margin-right: 6px; border: 1px solid var(--draft); background: repeating-linear-gradient(135deg, var(--draft) 0 1.5px, transparent 1.5px 6px); }
+@media (prefers-reduced-motion: no-preference) {
+  .go-anim .ln { stroke-dasharray: 1; stroke-dashoffset: 1; animation: drawln .9s ease-out forwards; animation-delay: var(--d, 0s); }
+  .go-anim .band { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: wipe .8s ease-out .7s forwards; }
+  .go-anim .late { opacity: 0; animation: show .4s ease-out forwards; animation-delay: var(--d, 1.3s); }
+}
+@keyframes drawln { to { stroke-dashoffset: 0; } }
+@keyframes wipe { to { transform: scaleX(1); } }
+@keyframes show { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .stage.running .bubble::after { animation: none; } }
+
+.sect { margin-top: 48px; }
+.sect > h3 { margin-bottom: 12px; }
+.routeword { font-weight: 700; font-stretch: 112%; }
+ul.ev { list-style: none; padding: 0; margin: 16px 0 0; border-top: 1px solid var(--line); max-width: 860px; }
+ul.ev li { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 16px; overflow-wrap: anywhere; }
+@media (max-width: 600px) { ul.ev li { grid-template-columns: 1fr; gap: 0; } }
+.quotes { display: grid; gap: 28px; margin-top: 20px; max-width: 760px; }
+figure.quote { margin: 0; border-left: 1px solid var(--ink); padding-left: 20px; }
+figure.quote blockquote { margin: 0; font-size: 19px; line-height: 1.5; overflow-wrap: anywhere; }
+figure.quote .en { margin-top: 4px; }
+figure.quote figcaption { margin-top: 10px; display: grid; gap: 4px; font-size: 15px; overflow-wrap: anywhere; }
+.mark { font-weight: 700; }
+.mark.ok { color: var(--go); }
+.mark.bad { color: var(--stop); }
+figure.quote.unv { border-left: 4px double var(--stop); background: repeating-linear-gradient(135deg, transparent 0 8px, color-mix(in srgb, var(--stop) 10%, transparent) 8px 9px); padding: 12px 12px 12px 20px; }
+details.more > summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+details.more > summary:focus-visible { outline: 3px solid var(--draft); outline-offset: 2px; }
+details.more .quotes { margin-top: 12px; }
+.sig { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 16px; max-width: 760px; }
+.sig b { font-weight: 700; }
+.sig .tr { font-size: 15px; overflow-wrap: anywhere; }
+.titleblock { margin-top: 56px; border: 1px solid var(--ink); display: grid; grid-template-columns: 2fr 1fr 1fr; font-size: 14px; }
+.titleblock > div { padding: 10px 14px; border-right: 1px solid var(--ink); border-bottom: 1px solid var(--ink); min-width: 0; overflow-wrap: anywhere; }
+.titleblock > div:nth-child(3n) { border-right: 0; }
+.titleblock > div:nth-last-child(-n+3) { border-bottom: 0; }
+.titleblock dt { font-size: 13px; }
+.titleblock dd { margin: 0; font-weight: 600; font-stretch: 85%; }
+@media (max-width: 600px) { .titleblock { grid-template-columns: 1fr 1fr; } .titleblock > div:nth-child(3n) { border-right: 1px solid var(--ink); } .titleblock > div:nth-child(2n) { border-right: 0; } .titleblock > div:nth-last-child(-n+3) { border-bottom: 1px solid var(--ink); } .titleblock > div:nth-last-child(-n+2) { border-bottom: 0; } }
+footer.foot { margin-top: 32px; max-width: 68ch; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <span class="sheet">Live prediction</span>
+    <button type="button" class="btn quiet" id="theme" aria-pressed="false">Dark theme</button>
+  </div>
+
+  <header class="hero">
+    <h1>Predict the next tender</h1>
+    <p class="lede">Name a public building project. We read the public traces it leaves, place the window when its furniture tender will be published, check every quote word for word against its source, and say whether to act now.</p>
+  </header>
+
+  <form id="f" autocomplete="off">
+    <label class="field">Project
+      <input type="text" id="project" required placeholder="For example: Mankalan koulun peruskorjaus">
+    </label>
+    <div class="row">
+      <label class="field">Buyer <span class="opt muted">Optional</span>
+        <input type="text" id="buyer" placeholder="For example: Järvenpään kaupunki">
+      </label>
+      <label class="field">Page address <span class="opt muted">Optional, skips the web search</span>
+        <input type="url" id="url" placeholder="https://">
+      </label>
+    </div>
+    <div class="actions">
+      <div class="modes" role="radiogroup" aria-label="Run mode">
+        <label><input type="radio" name="mode" value="live" id="m-live"><span>Live run</span></label>
+        <label><input type="radio" name="mode" value="replay" id="m-replay" checked><span>Replay</span></label>
+      </div>
+      <button class="btn primary" type="submit" id="go">Predict</button>
+    </div>
+    <p class="notice" id="modenote" role="status"></p>
+    <div class="picker">
+      <h3 id="pick-h">Replay a recorded run</h3>
+      <p class="muted small">Each one ran the real pipeline over saved page snapshots, so it works without keys.</p>
+      <ul class="cases" id="cases" aria-labelledby="pick-h"></ul>
+    </div>
+  </form>
+
+  <section id="run" aria-labelledby="run-h" hidden>
+    <div class="runhead"><h2 id="run-h">The five steps</h2><span id="clock" class="fig muted" aria-hidden="true"></span></div>
+    <ol class="stages" id="steps" aria-live="polite"></ol>
+    <div class="banner" id="slow" hidden><span>This live run has taken longer than 90 seconds.</span><button type="button" class="btn" id="backup">Show the recorded backup run</button></div>
+    <div class="err" id="err" role="alert" hidden></div>
+  </section>
+
+  <section id="out" aria-labelledby="out-h" hidden></section>
+
+  <footer class="foot muted small">Windows come from schema/signal_types.yaml, the light from rule C14 in verify.py with a demo furniture-maker profile, the buying route from Hilma. Replays are recorded by the same code over saved page snapshots.</footer>
+</div>
+
+<script>
+"use strict";
+const STEPS = [
+  ["find", "A", "Find", "Search for public pages about the project"],
+  ["read", "B", "Read", "Pull out the dates and the exact quotes"],
+  ["check", "C", "Check", "Match every quote word for word to its page"],
+  ["predict", "D", "Predict", "Place the tender window on the calendar"],
+  ["decide", "E", "Decide", "Set the traffic light and find the buying route"],
+];
+const STATE = { pending: "Waiting", running: "Running", done: "Done", error: "Failed" };
+const CASE_ORDER = ["noodi", "ikaalinen", "mankala", "kokkola", "pirha"];
+const ROUTES = {
+  FRAMEWORK: "Through a framework", OPEN_CALL: "Open call", OPEN: "Open call", DPS: "Dynamic purchasing system",
+  DIRECT: "Direct purchase", UNCLEAR: "No clear route yet", UNKNOWN: "Not known yet", NONE: "Not known yet",
+};
+const $ = (id) => document.getElementById(id);
+let controller = null, timer = null, started = 0, status = { live_available: false, cases: [] }, lastResult = null, animate = true;
+
+function h(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else e.setAttribute(k, v);
+  }
+  for (const k of kids.flat()) if (k != null) e.append(k.nodeType ? k : document.createTextNode(String(k)));
+  return e;
+}
+function link(url, text) {
+  return /^https?:\/\//i.test(url || "") ? h("a", { href: url, target: "_blank", rel: "noopener noreferrer", text: text || url }) : h("span", { text: text || url || "" });
+}
+const short = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return u; } };
+const fig = (text) => h("span", { class: "fig", text });
+
+/* ---------- theme ---------- */
+function currentTheme() {
+  const t = document.documentElement.dataset.theme;
+  return t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+}
+function paintThemeButton() {
+  const dark = currentTheme() === "dark", b = $("theme");
+  b.textContent = dark ? "Paper theme" : "Blueprint theme";
+  b.setAttribute("aria-pressed", String(dark));
+}
+try { const t = localStorage.getItem("live-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) { /* storage blocked */ }
+$("theme").addEventListener("click", () => {
+  const next = currentTheme() === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem("live-theme", next); } catch (e) { /* ignore */ }
+  paintThemeButton();
+});
+paintThemeButton();
+
+/* ---------- status and picker ---------- */
+async function loadStatus() {
+  try { status = await (await fetch("/api/status")).json(); } catch (e) { /* replay still works */ }
+  const live = $("m-live");
+  live.disabled = !status.live_available;
+  if (status.live_available) { live.checked = true; $("m-replay").checked = false; }
+  setNote();
+  const box = $("cases");
+  box.replaceChildren();
+  const cases = [...(status.cases || [])].sort((a, b) => (CASE_ORDER.indexOf(a.id) + 99) % 99 - (CASE_ORDER.indexOf(b.id) + 99) % 99);
+  for (const c of cases) {
+    const b = h("button", { type: "button", class: "case", "data-id": c.id }, h("b", { text: c.title.split(" (")[0] }), fig("as of " + fmt(c.made_as_of)));
+    b.addEventListener("click", () => {
+      $("project").value = c.project; $("buyer").value = c.buyer; $("url").value = ""; $("m-replay").checked = true; setNote();
+      start({ project: c.id, mode: "replay" });
+    });
+    box.append(h("li", {}, b));
+  }
+}
+function markCase(id) { document.querySelectorAll(".case").forEach((b) => b.classList.toggle("on", b.dataset.id === id)); }
+function setNote() {
+  const mode = document.querySelector("input[name=mode]:checked").value, n = $("modenote");
+  n.replaceChildren();
+  if (!status.live_available) {
+    n.append(h("b", { text: "Live runs are switched off. " }), (status.reason || "The API keys are missing on this server.") + " Pick a recorded run below to replay it instead.");
+  } else if (mode === "live") {
+    n.append("Live run: Claude searches the web, the pages are read and checked, and Hilma is queried. It takes up to a minute.");
+  } else {
+    n.append("Replay: streams a recorded run. Type a recorded project name, or pick one below.");
+  }
+}
+document.querySelectorAll("input[name=mode]").forEach((r) => r.addEventListener("change", setNote));
+$("f").addEventListener("submit", (ev) => {
+  ev.preventDefault();
+  start({ project: $("project").value, buyer: $("buyer").value, url: $("url").value, mode: document.querySelector("input[name=mode]:checked").value });
+});
+$("backup").addEventListener("click", () => replayBackup());
+function replayBackup() {
+  const p = $("project").value.toLowerCase();
+  const cs = status.cases || [];
+  const match = cs.find((c) => p && (c.project.toLowerCase().includes(p) || p.includes(c.project.toLowerCase()))) || cs[0];
+  if (match) start({ project: match.id, mode: "replay" });
+}
+
+/* ---------- stages ---------- */
+function resetUI() {
+  $("run").hidden = false; $("out").hidden = true; $("out").replaceChildren(); $("err").hidden = true; $("slow").hidden = true; lastResult = null;
+  const box = $("steps"); box.replaceChildren();
+  for (const [id, letter, name, hint] of STEPS) {
+    box.append(h("li", { class: "stage pending", id: "s-" + id },
+      h("div", { class: "bubble", "aria-hidden": "true", text: letter }),
+      h("div", { class: "body" },
+        h("div", { class: "head" }, h("h3", { text: name }), h("span", { class: "state fig", text: STATE.pending })),
+        h("p", { class: "title muted", text: hint }), h("p", { class: "detail muted" }), h("ul", { class: "srcs" }))));
+  }
+}
+function paintStep(e) {
+  const el = $("s-" + e.step); if (!el) return;
+  el.className = "stage " + e.status;
+  el.querySelector(".state").textContent = STATE[e.status] || e.status;
+  const t = el.querySelector(".title"); t.textContent = e.title || ""; t.classList.remove("muted");
+  el.querySelector(".detail").textContent = e.detail || "";
+  const subs = el.querySelector(".srcs");
+  for (const s of e.sources || []) {
+    if ([...subs.children].some((c) => c.dataset.u === s.url)) continue;
+    const row = h("li", {}, fig(s.published_at ? fmt(String(s.published_at).slice(0, 10)) : "undated"), h("span", {}, link(s.url, s.title || short(s.url)), h("span", { class: "muted", text: "  " + short(s.url) })));
+    row.dataset.u = s.url; subs.append(row);
+  }
+}
+
+async function start(q) {
+  if (controller) controller.abort();
+  controller = new AbortController();
+  resetUI(); markCase(q.mode === "replay" ? q.project : null); animate = true;
+  started = Date.now(); clearInterval(timer);
+  $("clock").textContent = "0 s";
+  timer = setInterval(() => {
+    const s = Math.round((Date.now() - started) / 1000);
+    $("clock").textContent = s + " s";
+    if (q.mode === "live" && s >= 90) $("slow").hidden = false;
+  }, 500);
+  $("go").disabled = true;
+  $("run").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+  const params = new URLSearchParams({ project: q.project || "", buyer: q.buyer || "", url: q.url || "", mode: q.mode });
+  try {
+    const resp = await fetch("/api/run?" + params, { signal: controller.signal });
+    if (!resp.ok) throw new Error("The server answered " + resp.status + ".");
+    const reader = resp.body.getReader(), dec = new TextDecoder();
+    let buf = "";
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      let i;
+      while ((i = buf.indexOf("\n\n")) >= 0) { handle(buf.slice(0, i)); buf = buf.slice(i + 2); }
+    }
+  } catch (e) {
+    if (e.name !== "AbortError") showError(e.message);
+  } finally {
+    clearInterval(timer); $("slow").hidden = true; $("go").disabled = false;
+  }
+}
+function handle(block) {
+  let ev = "message", data = "";
+  for (const line of block.split("\n")) { if (line.startsWith("event: ")) ev = line.slice(7); else if (line.startsWith("data: ")) data += line.slice(6); }
+  if (!data) return;
+  const obj = JSON.parse(data);
+  if (ev === "step") paintStep(obj); else if (ev === "result") renderResult(obj); else if (ev === "error") showError(obj.message);
+}
+function showError(msg) {
+  const e = $("err"); e.hidden = false; e.replaceChildren(h("p", {}, h("b", { text: "The run stopped. " }), msg));
+  if ((status.cases || []).length) {
+    const b = h("button", { type: "button", class: "btn", text: "Replay a recorded run" });
+    b.addEventListener("click", () => replayBackup()); e.append(b);
+  }
+}
+
+/* ---------- dates ---------- */
+const D = (s) => new Date(s + "T00:00:00Z");
+const fmt = (s) => D(s).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+const DAY = 86400000;
+function monthsBetween(a, b) {
+  const m = Math.round((D(b) - D(a)) / DAY / 30.44);
+  return m === 1 ? "1 month" : m + " months";
+}
+const LIGHT = { green: ["Green: act now", "g"], yellow: ["Yellow: not yet", "y"], red: ["Red: check Hilma", "r"], none: ["No signal", ""] };
+
+/* ---------- the dimension-line drawing ---------- */
+function planSVG(r, W) {
+  const NS = "http://www.w3.org/2000/svg";
+  const el = (tag, a, text) => { const n = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(a || {})) n.setAttribute(k, v); if (text != null) n.textContent = text; return n; };
+  const hs = r.hindsight && r.hindsight.first_published_at ? r.hindsight : null;
+  const gm = /Turns green on (\d{4}-\d{2}-\d{2})/.exec(r.light_reason || "");
+  const marks = [{ d: r.made_as_of, name: "Today", sub: fmt(r.made_as_of), kind: "today" }];
+  if (gm) marks.push({ d: gm[1], name: "Turns green on", sub: fmt(gm[1]), kind: "green" });
+  if (hs) marks.push({ d: hs.first_published_at, name: hs.status === "hit" ? "The call, a hit" : "The call", sub: fmt(hs.first_published_at) + "", kind: "call" });
+  const all = [r.window.earliest, r.window.latest, ...marks.map((m) => m.d)].map((s) => D(s).getTime());
+  let lo = Math.min(...all), hi = Math.max(...all);
+  const pad = Math.max(25 * DAY, (hi - lo) * 0.06); lo -= pad; hi += pad;
+  const PX = 16, x = (s) => PX + ((D(s).getTime() - lo) / (hi - lo)) * (W - 2 * PX);
+  const xd = (t) => PX + ((t - lo) / (hi - lo)) * (W - 2 * PX);
+
+  // flag labels: two lines, anchored right or left of their leader; tiers so labels and leaders never cross
+  const CH = 7.2;
+  for (const m of marks) {
+    m.x = x(m.d); m.w = Math.max(m.name.length * 7.6, m.sub.length * CH) + 10;
+    m.left = m.x + m.w > W - 4; m.a = m.left ? m.x - m.w : m.x; m.b = m.left ? m.x : m.x + m.w;
+  }
+  marks.sort((p, q) => p.x - q.x);
+  const clash = (m, o) => (m.tier === o.tier && !(m.b + 10 < o.a || o.b + 10 < m.a)) ||
+    (o.tier < m.tier && m.x > o.a - 4 && m.x < o.b + 4) || (m.tier < o.tier && o.x > m.a - 4 && o.x < m.b + 4);
+  let best = null, bestScore = 1e9;
+  const n = marks.length, K = 4, total = Math.pow(K, n);
+  for (let c = 0; c < total; c++) {
+    let v = c; marks.forEach((m) => { m.tier = v % K; v = Math.floor(v / K); });
+    let bad = 0; for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) if (clash(marks[i], marks[j])) bad++;
+    const score = bad * 1000 + Math.max(...marks.map((m) => m.tier)) * 10 + marks.reduce((t, m) => t + m.tier, 0);
+    if (score < bestScore) { bestScore = score; best = marks.map((m) => m.tier); }
+  }
+  marks.forEach((m, i) => { m.tier = best[i]; });
+  const T = Math.max(...marks.map((m) => m.tier)) + 1, ROW = 38;
+  const axisY = 12 + T * ROW + 18;
+  const winY = axisY + 84, leadY = winY + 98;
+  const H = hs ? leadY + 44 : winY + 56;
+  const svg = el("svg", { id: "plan", viewBox: `0 0 ${W} ${H}`, role: "img", width: W, height: H,
+    "aria-label": `Time axis. Predicted tender window ${fmt(r.window.earliest)} to ${fmt(r.window.latest)}, ${monthsBetween(r.window.earliest, r.window.latest)} long. Today is ${fmt(r.made_as_of)}.` +
+      (gm ? ` Turns green on ${fmt(gm[1])}.` : "") + (hs ? ` The call was published ${fmt(hs.first_published_at)}, ${hs.lead_days} days after the prediction.` : "") });
+  const defs = el("defs");
+  const pat = el("pattern", { id: "hatch", width: 7, height: 7, patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)" });
+  pat.append(el("line", { x1: 0, y1: 0, x2: 0, y2: 7, stroke: "var(--draft)", "stroke-width": 1.8 })); defs.append(pat); svg.append(defs);
+  const line = (x1, y1, x2, y2, a) => el("line", { x1, y1, x2, y2, stroke: "var(--ink)", "stroke-width": 1, ...(a || {}) });
+  const path = (d, a) => el("path", { d, fill: "none", stroke: "var(--ink)", "stroke-width": 1.5, pathLength: 1, class: "ln", ...(a || {}) });
+
+  // ticks and axis
+  const px = (W - 2 * PX) / ((hi - lo) / (30.44 * DAY));
+  const stepM = [1, 3, 6, 12, 24].find((s) => px * s >= 72) || 24;
+  const g = el("g");
+  let cur = new Date(lo); cur = new Date(Date.UTC(cur.getUTCFullYear(), cur.getUTCMonth(), 1));
+  for (; cur.getTime() < hi; cur = new Date(Date.UTC(cur.getUTCFullYear(), cur.getUTCMonth() + 1, 1))) {
+    if (cur.getTime() < lo) continue;
+    const mi = cur.getUTCMonth();
+    const major = (stepM >= 12 ? mi === 0 : mi % stepM === 0);
+    const xx = xd(cur.getTime());
+    g.append(line(xx, axisY, xx, axisY + (major ? 12 : 6), { stroke: "var(--line)", "stroke-width": major ? 1.5 : 1 }));
+    if (major && stepM <= 12) {
+      const jan = mi === 0;
+      g.append(el("text", { x: xx, y: axisY + 28, "text-anchor": "middle", class: "cap" }, cur.toLocaleDateString("en-GB", { month: "short", year: jan || stepM >= 6 ? "numeric" : undefined, timeZone: "UTC" })));
+    }
+  }
+  svg.append(g);
+  svg.append(path(`M${PX} ${axisY} H${W - PX}`, { style: "--d:0s", stroke: "var(--line)", "stroke-width": 1.5 }));
+
+  // hatched predicted window on the axis
+  const x1 = x(r.window.earliest), x2 = Math.max(x(r.window.latest), x1 + 3);
+  const band = el("g", { class: "band" });
+  band.append(el("rect", { x: x1, y: axisY - 12, width: x2 - x1, height: 24, fill: "url(#hatch)", stroke: "var(--draft)", "stroke-width": 1.5 }));
+  svg.append(band);
+
+  // window dimension line
+  const dim = (xa, xb, y, up) => {
+    const gg = el("g", { class: "late", style: "--d:1.3s" });
+    gg.append(line(xa, up, xa, y + 8, { stroke: "var(--draft)", "stroke-dasharray": "3 3" }), line(xb, up, xb, y + 8, { stroke: "var(--draft)", "stroke-dasharray": "3 3" }),
+      line(xa, y, xb, y, { stroke: "var(--draft)", "stroke-width": 1.5 }));
+    for (const xx of [xa, xb]) gg.append(line(xx - 6, y + 6, xx + 6, y - 6, { stroke: "var(--draft)", "stroke-width": 2.5 }));
+    return gg;
+  };
+  const wg = dim(x1, x2, winY, axisY + 12);
+  const wide = x2 - x1;
+  const fs = Math.max(18, Math.min(34, wide / 4.2));
+  const wl = el("text", { x: (x1 + x2) / 2, y: winY - 8, "text-anchor": "middle", class: "big draft", style: `font-size:${fs}px` }, monthsBetween(r.window.earliest, r.window.latest));
+  wl.setAttribute("fill", "var(--draft)");
+  const leftOK = x1 > 90;
+  wg.append(wl,
+    el("text", { x: leftOK ? x1 - 4 : x1 + 4 - 0, y: winY + 28, "text-anchor": leftOK ? "end" : "start", class: "t" }, fmt(r.window.earliest)),
+    el("text", { x: x2 + 4 + 78 > W ? W - 2 : x2 + 4, y: winY + 28, "text-anchor": x2 + 4 + 78 > W ? "end" : "start", class: "t" }, fmt(r.window.latest)));
+  if (!leftOK) wg.lastChild.previousSibling.setAttribute("x", Math.max(4, x1 - 2));
+  const cap = el("text", { x: (x1 + x2) / 2, y: winY + 46, "text-anchor": "middle", class: "cap" }, "predicted tender window");
+  wg.append(cap);
+  svg.append(wg);
+
+  // lead dimension line, only when the call is known
+  if (hs) {
+    const xa = x(r.made_as_of), xb = x(hs.first_published_at);
+    const lg = dim(xa, xb, leadY, axisY + 14);
+    lg.setAttribute("style", "--d:1.6s");
+    lg.querySelectorAll("line").forEach((l) => { l.setAttribute("stroke", "var(--ink)"); });
+    const t = el("text", { x: (xa + xb) / 2, y: leadY - 8, "text-anchor": "middle", class: "big" }, hs.lead_days + " days");
+    t.style.fontSize = Math.max(18, Math.min(34, (xb - xa) / 5)) + "px";
+    lg.append(t, el("text", { x: (xa + xb) / 2, y: leadY + 26, "text-anchor": "middle", class: "cap" }, "from the prediction to the published call"));
+    svg.append(lg);
+  }
+
+  // markers
+  for (const m of marks) {
+    const top = 12 + (T - 1 - m.tier) * ROW, mg = el("g", { class: "late", style: "--d:" + (m.kind === "call" ? 1.2 : 0.5) + "s" });
+    const col = m.kind === "green" ? "var(--draft)" : "var(--ink)";
+    mg.append(el("line", { x1: m.x, y1: top, x2: m.x, y2: axisY, stroke: col, "stroke-width": m.kind === "call" ? 3 : 1.5, ...(m.kind === "today" ? { "stroke-dasharray": "5 3" } : {}) }));
+    if (m.kind === "call") mg.append(el("path", { d: `M${m.x} ${axisY + 1} l-8 -16 h16 z`, fill: "var(--ink)" }));
+    else if (m.kind === "green") mg.append(el("rect", { x: m.x - 5, y: axisY - 5, width: 10, height: 10, fill: "var(--paper)", stroke: col, "stroke-width": 2 }));
+    else mg.append(el("circle", { cx: m.x, cy: axisY, r: 5, fill: "var(--paper)", stroke: col, "stroke-width": 2 }));
+    const tx = m.left ? m.x - 6 : m.x + 6, an = m.left ? "end" : "start";
+    mg.append(el("text", { x: tx, y: top + 13, "text-anchor": an, class: "t", fill: col }, m.name), el("text", { x: tx, y: top + 29, "text-anchor": an, class: "cap" }, m.sub));
+    if (m.kind === "green") mg.lastChild.previousSibling.setAttribute("fill", "var(--draft)");
+    svg.append(mg);
+  }
+  return svg;
+}
+function drawPlan(r) {
+  const host = $("planhost"); if (!host) return;
+  const W = Math.max(300, Math.floor(host.clientWidth));
+  host.replaceChildren(planSVG(r, W));
+  if (animate) { host.classList.add("go-anim"); animate = false; } else host.classList.remove("go-anim");
+}
+let rz = null;
+new ResizeObserver(() => { clearTimeout(rz); rz = setTimeout(() => { if (lastResult && $("planhost") && Math.abs($("planhost").clientWidth - ($("plan") ? +$("plan").getAttribute("width") : 0)) > 2) drawPlan(lastResult); }, 120); }).observe(document.body);
+
+/* ---------- result ---------- */
+function quoteFig(x) {
+  const f = h("figure", { class: "quote" + (x.verified ? "" : " unv") });
+  f.append(h("blockquote", { lang: "fi", text: x.text }));
+  if (x.text_en) f.append(h("p", { class: "en muted small", text: "In English: " + x.text_en }));
+  f.append(h("figcaption", {},
+    h("span", {}, fig(x.published_at ? fmt(String(x.published_at).slice(0, 10)) : "undated"), "  ", link(x.url, x.title || short(x.url)), "  ", h("span", { class: "muted", text: short(x.url) })),
+    x.verified ? h("span", { class: "mark ok", text: "Verified: found word for word in the saved page" })
+      : h("span", { class: "mark bad", text: "Unverified: not found word for word in the saved page, so we do not rely on it" })));
+  return f;
+}
+function renderResult(r) {
+  lastResult = r;
+  const out = $("out"); out.hidden = false; out.replaceChildren();
+  const q = r.quote_check || { verified: 0, total: 0 };
+  const [lname, lk] = LIGHT[r.light] || [r.light, ""];
+  out.append(h("div", { class: "res-head" }, h("h2", { id: "out-h", tabindex: "-1", text: r.project }),
+    h("p", { class: "meta muted" }, (r.buyer ? r.buyer + ". " : ""), "Prediction as of ", fig(fmt(r.made_as_of)), r.mode === "replay" ? ", replayed from a recorded run." : ", run live.")));
+
+  out.append(h("div", { class: "verdict" },
+    h("div", { class: "lamps", role: "img", "aria-label": "Traffic light: " + r.light }, ["r", "y", "g"].map((c) => h("div", { class: "lamp " + c + (c === lk ? " on" : "") }))),
+    h("div", {}, h("h3", { text: lname }), h("p", { class: "why", text: r.light_reason }))));
+  out.append(h("div", { class: "todo" }, h("h3", { text: "What to do" }), h("p", { text: r.supplier_action })));
+
+  const fg = h("figure", { class: "figure" }, h("h3", { text: "When the tender should appear" }), h("div", { id: "planhost" }),
+    h("figcaption", { class: "figcap muted small" }, h("span", { class: "sw", "aria-hidden": "true" }), r.window.basis + ". The hatched band is the predicted window."));
+  out.append(fg);
+  const hs = r.hindsight;
+  if (hs) out.append(h("p", { class: "col", style: "margin-top:16px" }, h("b", { text: "What happened afterwards. " }),
+    `The furniture call was published on ${fmt(hs.first_published_at)}` + ((hs.matched_notice_refs || [])[0] ? " (notice " + hs.matched_notice_refs[0].replace(/^hilma:(FI:)?/, "") + ")" : "") + `, ${hs.lead_days} days after the prediction. `,
+    h("span", { class: "mark " + (hs.status === "hit" ? "ok" : "bad"), text: hs.status === "hit" ? "A hit: it landed inside the window." : "A " + String(hs.status).replace(/_/g, " ") + "." }),
+    h("span", { class: "muted", text: " This comes from the case file and was not known on the prediction date." })));
+  drawPlan(r);
+
+  const br = r.buying_route || {}, route = h("div", { class: "sect" }, h("h3", { text: "How they buy" }),
+    h("p", {}, h("span", { class: "routeword", text: (ROUTES[br.route] || (br.route ? br.route.charAt(0) + br.route.slice(1).toLowerCase().replace(/_/g, " ") : "Unknown")) + ". " }), br.action));
+  if (br.as_of) route.append(h("p", { class: "muted small", style: "margin-top:4px" }, "Hilma checked as of ", fig(fmt(br.as_of)), "."));
+  if ((br.evidence || []).length) {
+    const ul = h("ul", { class: "ev" });
+    for (const n of br.evidence) ul.append(h("li", {}, fig(n.date ? fmt(n.date) : ""), h("span", {}, h("b", { text: n.group + ". " }), n.url ? link(n.url, n.title) : (n.title || ""), n.period ? h("span", { class: "muted", text: "  runs " + n.period.replace("..", " to ") }) : null)));
+    route.append(ul);
+  }
+  out.append(route);
+
+  const qs = h("div", { class: "sect" }, h("h3", { text: "What the sources say" }),
+    h("p", {}, h("b", { text: q.verified + " of " + q.total }), " quotes were found word for word in the saved pages." + (q.verified < q.total ? " The rest are marked unverified below." : "")));
+  const shown = r.quotes.filter((x, i) => i < 3 || !x.verified), rest = r.quotes.filter((x, i) => !(i < 3 || !x.verified));
+  const list = h("div", { class: "quotes" }); shown.forEach((x) => list.append(quoteFig(x))); qs.append(list);
+  if (rest.length) { const d = h("details", { class: "more" }, h("summary", { text: "Show " + rest.length + " more verified quote" + (rest.length > 1 ? "s" : "") }), h("div", { class: "quotes" }, rest.map(quoteFig))); qs.append(d); }
+  out.append(qs);
+
+  const sg = h("div", { class: "sect" }, h("h3", { text: "Signals behind the window" }), h("ul", { class: "sig" }, (r.signals || []).map((s) =>
+    h("li", {}, h("b", { text: s.id + " " + s.name }), "  ", h("span", { class: "muted", text: s.status }), (s.rule_trace || []).map((t) => h("div", { class: "tr muted", text: t }))))));
+  if ((r.caveats || []).length) sg.append(h("p", { class: "small", style: "margin-top:16px" }, h("b", { text: "Caveats. " }), r.caveats.join(" ")));
+  out.append(sg);
+
+  const cell = (k, v) => h("div", {}, h("dt", { class: "muted", text: k }), h("dd", { text: v }));
+  out.append(h("dl", { class: "titleblock", style: "margin-bottom:0" },
+    cell("Project", r.project), cell("Sheet", "Live prediction"), cell("Prediction as of", fmt(r.made_as_of)),
+    cell("Rules", (r.signals || []).map((s) => s.id).join(", ") + " and C14"), cell("Run", r.mode === "replay" ? "Replay of a recorded run" : "Live run"), cell("Sources", "schema/signal_types.yaml, verify.py, Hilma")));
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  out.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+  $("out-h").focus({ preventScroll: true });
+}
+loadStatus();
+</script>
+</body>
+</html>

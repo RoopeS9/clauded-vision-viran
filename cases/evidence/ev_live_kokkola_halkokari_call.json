@@ -1,0 +1,26 @@
+{
+  "evidence": {
+    "id": "ev_live_kokkola_halkokari_call",
+    "source_type": "procurement_notice",
+    "url": "https://ted.europa.eu/en/notice/401493-2026/html",
+    "title": "Halkokarin koulun ja päiväkodin rakennusurakka",
+    "publisher": "Hilma / TED",
+    "language": "fi",
+    "published_at": "2026-06-11",
+    "date_basis": "official_register",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "viran_dataset",
+    "excerpt": "notice_ref hilma:FI:51303_20260611 (= ted:FI:401493-2026), competition, CPV 45000000, Kokkolan kaupunki (0179377-8)",
+    "excerpt_en": "Construction call for the Halkokari school and daycare, published 2026-06-11.",
+    "facts": []
+  },
+  "milestones": [
+    {
+      "stage": "construction_call",
+      "date": "2026-06-11",
+      "date_is_forecast": false,
+      "quote": "notice_ref hilma:FI:51303_20260611"
+    }
+  ],
+  "about_project": true
+}

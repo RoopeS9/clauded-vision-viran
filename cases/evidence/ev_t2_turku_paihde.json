@@ -1,0 +1,48 @@
+{
+  "evidence": {
+    "id": "ev_t2_turku_paihde",
+    "source_type": "other",
+    "url": "https://www.sttinfo.fi/tiedote/70261272/uusi-paihdehuollon-monipalvelukeskus-turkuun-palveluiden-sujuvuus-avainasemassa?publisherId=40274770&lang=fi",
+    "title": "Uusi päihdehuollon monipalvelukeskus Turkuun – palveluiden sujuvuus avainasemassa",
+    "publisher": "Hemsö",
+    "language": "fi",
+    "published_at": "2024-05-30",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/9f46e9201341.txt",
+    "excerpt": "Uudisrakennus valmistuu syksyllä 2025, ja sen urakoi Skanska.",
+    "excerpt_en": "The new building will be completed in autumn 2025 and is built by Skanska.",
+    "facts": [
+      {
+        "key": "budget_eur",
+        "value": "15000000",
+        "quote": "Hemsön investointi on noin 15 miljoonaa euroa."
+      },
+      {
+        "key": "expected_completion",
+        "value": "autumn 2025",
+        "quote": "Uudisrakennus valmistuu syksyllä 2025, ja sen urakoi Skanska."
+      },
+      {
+        "key": "other",
+        "value": "Tenant: Varsinais-Suomen hyvinvointialue Varha, 20-year lease",
+        "quote": "Varsinais-Suomen hyvinvointialue Varha vuokraa tilat 20 vuoden määräaikaisella vuokrasopimuksella."
+      },
+      {
+        "key": "other",
+        "value": "published 2024-05-30",
+        "quote": "30.5.2024 09:39:40 EEST"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-09-30",
+      "date_is_forecast": true,
+      "quote": "Uudisrakennus valmistuu syksyllä 2025, ja sen urakoi Skanska."
+    }
+  ],
+  "about_project": true
+}

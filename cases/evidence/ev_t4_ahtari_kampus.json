@@ -1,0 +1,43 @@
+{
+  "evidence": {
+    "id": "ev_t4_ahtari_kampus",
+    "source_type": "local_news",
+    "url": "https://yle.fi/a/74-20043560",
+    "title": "Ähtärin uuden kampuksen rakentaminen alkaa",
+    "publisher": "Yle",
+    "language": "fi",
+    "published_at": "2023-08-02",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "parallel",
+    "snapshot": "cases/sources/e5ca031071ee.txt",
+    "excerpt": "Rakennustöiden on tarkoitus valmistua syksyllä 2025.",
+    "excerpt_en": "The construction work is meant to be completed in autumn 2025.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "The construction work is meant to be completed in autumn 2025.",
+        "quote": "valmistua syksyllä 2025"
+      },
+      {
+        "key": "scope_item",
+        "value": "New campus for Ähtäri upper secondary school and Sedu's Ähtäri vocational operations; investment about EUR 18 million",
+        "quote": "Uudelle kampukselle sijoittuvat Ähtärin lukio ja Seinäjoen koulutuskuntayhtymä Sedun Ähtärin toiminnot."
+      },
+      {
+        "key": "other",
+        "value": "published 2023-08-02",
+        "quote": "2.8.2023 17:08"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-11-30",
+      "date_is_forecast": true,
+      "quote": "valmistua syksyllä 2025"
+    }
+  ],
+  "about_project": true
+}

@@ -1,0 +1,99 @@
+{
+  "schema": "live_prediction.v1",
+  "made_as_of": "2026-11-28",
+  "split": "live",
+  "status": "open (not scored)",
+  "project": {
+    "name": "Kampin terveys- ja hyvinvointikeskus, Helsinki (8 floors + 2 basements, over the Kamppi metro)",
+    "asset_type": "health_centre",
+    "work_type": "new_build",
+    "scope": "Health station, social services for youth and adults, physio and occupational therapy, basic mental health and substance services; serves about 122,000 residents",
+    "contractor": "YIT",
+    "value_basis": "no value stated in the source",
+    "construction_start": "before 2026",
+    "completion_stated": "building completed 2026-09-15; services open spring 2027"
+  },
+  "buyer": {
+    "name": "Helsingin kaupunki",
+    "business_id": "0201256-6",
+    "country": "FI",
+    "note": "client unit: sosiaali-, terveys- ja pelastustoimiala (the gym-equipment notices); building owned by the city"
+  },
+  "evidence_ids": [
+    "ev_live_kampin_thk",
+    "ev_live_kampin_thk_gym"
+  ],
+  "signals": [
+    {
+      "id": "sig_kampi_completion",
+      "type": "ST02",
+      "knowable_at": "2026-09-16",
+      "evidence": [
+        "ev_live_kampin_thk"
+      ],
+      "rule_trace": [
+        "City of Helsinki release dated 16.9.2026: services start 'keväällä 2027'",
+        "Building handed over 15.9.2026, commissioning phase from October",
+        "Spring 2027 mapped to 2027-05-31"
+      ]
+    },
+    {
+      "id": "sig_kampi_fitout_started",
+      "type": "ST10",
+      "knowable_at": "2026-07-10",
+      "evidence": [
+        "ev_live_kampin_thk_gym"
+      ],
+      "rule_trace": [
+        "Hilma call 2026-053423 on 2026-07-10: gym equipment for the Kamppi centre (CPV 37440000), award 2026-09-18",
+        "Shows the fit-out is being bought piece by piece; no CPV 39 call for the centre found"
+      ]
+    }
+  ],
+  "prediction": {
+    "cpv_division": "39",
+    "label": "Loose furniture for the new building",
+    "window": {
+      "earliest": "2025-12-31",
+      "latest": "2026-09-30"
+    },
+    "window_basis": "ST02: expected completion (spring 2027) minus 8..17 months (Finnish round-2 window, registry ST02 lag.by_country.FI)",
+    "anchor": {
+      "signal": "ST02",
+      "date": "2027-05-31",
+      "basis": "services open spring 2027"
+    },
+    "stage_level": "L5"
+  },
+  "traffic_light": {
+    "supplier_profile": "sup_demo_furniture_fi",
+    "as_of": "2026-11-28",
+    "light": "red",
+    "timing_light": "red",
+    "arithmetic": {
+      "today": "2026-11-28",
+      "days_to_window_start": -332,
+      "months_to_window_start": -10.91,
+      "days_to_window_end": -59,
+      "runway_months": [
+        1,
+        6
+      ],
+      "window": "2027-05-31 minus 17 months = 2025-12-31; 2027-05-31 minus 8 months = 2026-09-30",
+      "rule": "window closed 2026-09-30 (59 days ago); verify.py triage_light: window latest < today -> red"
+    },
+    "reason": "The window closed on 2026-09-30 and no named furniture call is visible: check Hilma, a call-off or a late call is likely. ST09: route is a framework, so the call may be a call-off."
+  },
+  "buying_route": {
+    "file": "cases/evidence/route_live_kampin_thk.json",
+    "verdict": "FRAMEWORK",
+    "note": "Own frameworks: Sairaalakalusteet (4 notices Feb-Jun 2025, to 2029), Toimisto- ja julkitilakalusteet (2024-09, to 2028-09), Varastokalusteet (2024-11, to 2028-11), Erityisasumisen kalusteet (2026). Periods assumed 4 years from publication."
+  },
+  "no_tender_yet_check": "Hilma search by business id 0201256-6, CPV 39*, since 2025-06-01: 39 notices; none names Kampin/Kamppi centre furniture (frameworks and unrelated goods only). The centre's gym equipment (CPV 37) was tendered 2026-07-10.",
+  "supplier_action": "Check Hilma today for a furniture call or call-off from Helsinki's frameworks: the Finnish window for a spring 2027 opening closed on 30 Sep 2026 and no named furniture call is visible. Most likely a framework call-off (route FRAMEWORK). Outsider: find which Helsinki framework covers health-centre loose furniture, partner with its holder, and note the re-tender dates (Sairaalakalusteet about 2029, Toimisto- ja julkitilakalusteet about Sept 2028). Holder: contact the SOTE premises unit now; the building opens in spring 2027.",
+  "pitch_sentence": "Helsinki's EUR-scale Kamppi health centre (8 floors, 122,000 residents, YIT) opens in spring 2027 and the gym equipment is already tendered; the Finnish window for its furniture closed on 30 September 2026 with no named call, so the light is red and the route step says 'framework': the play is partnering with a holder, not waiting for a call.",
+  "caveats": [
+    "ST02 window uses the Finnish round-2 override (8..17 months before completion; registry lag.by_country.FI). It is still a hypothesis: held-out round 2 hit 3/4 on dated calls (3/12 overall) and round 1 with the old rule failed (1/17). Live prediction, not a scored case. made_as_of 2026-11-28; only evidence published on or before that date is used."
+  ],
+  "slug": "kampin_thk"
+}

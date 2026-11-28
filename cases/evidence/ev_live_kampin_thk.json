@@ -1,0 +1,59 @@
+{
+  "evidence": {
+    "id": "ev_live_kampin_thk",
+    "source_type": "municipal_news",
+    "url": "https://www.hel.fi/fi/uutiset/kampin-uusi-terveys-ja-hyvinvointikeskus-valmistui-kulku-kampin-metroasemalle-avautuu-lokakuussa",
+    "title": "Kampin uusi terveys- ja hyvinvointikeskus valmistui – kulku Kampin metroasemalle avautuu lokakuussa",
+    "publisher": "Helsingin kaupunki",
+    "language": "fi",
+    "published_at": "2026-09-16",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/c6d51c1dd2c5.txt",
+    "excerpt": "Henkilöstö ja asiakkaat pääsevät uusiin tiloihin keväällä 2027, jolloin talossa avautuvat palvelut noin 122 000 helsinkiläiselle.",
+    "excerpt_en": "Staff and customers move into the new premises in spring 2027, when services open for about 122,000 Helsinki residents.",
+    "facts": [
+      {
+        "key": "supplier",
+        "value": "YIT (main contractor), client Helsingin kaupunki",
+        "quote": "Pääurakoitsijana hankkeessa toimii YIT."
+      },
+      {
+        "key": "scope_item",
+        "value": "Eight floors and two basement levels, health station and social, rehabilitation and mental health services",
+        "quote": "Rakennuksen kahdeksan kerrosta ja kaksi kellarikerrosta on sovitettu keskelle vilkkainta Helsinkiä"
+      },
+      {
+        "key": "stage_reached",
+        "value": "Building completed 15 Sep 2026; commissioning phase from October",
+        "quote": "Kampin sydämeen on 15. syyskuuta valmistunut yksi Helsingin keskustan merkittävimmistä uudisrakennuksista yli vuoden etuajassa."
+      },
+      {
+        "key": "expected_completion",
+        "value": "2027 spring (services open)",
+        "quote": "terveys- ja hyvinvointikeskuksen palvelut käynnistyvät keväällä 2027"
+      },
+      {
+        "key": "other",
+        "value": "published 2026-09-16",
+        "quote": "Julkaistu 16.9.2026 16:55"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2026-09-15",
+      "date_is_forecast": false,
+      "quote": "Kampin sydämeen on 15. syyskuuta valmistunut yksi Helsingin keskustan merkittävimmistä uudisrakennuksista yli vuoden etuajassa."
+    },
+    {
+      "stage": "opening",
+      "date": "2027-05-31",
+      "date_is_forecast": true,
+      "quote": "terveys- ja hyvinvointikeskuksen palvelut käynnistyvät keväällä 2027"
+    }
+  ],
+  "about_project": true
+}

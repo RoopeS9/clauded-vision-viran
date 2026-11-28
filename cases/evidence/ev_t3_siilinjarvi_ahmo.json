@@ -1,0 +1,38 @@
+{
+  "evidence": {
+    "id": "ev_t3_siilinjarvi_ahmo",
+    "source_type": "other",
+    "url": "https://www.ains.fi/uutiset/ahmon-koulukeskus-palkittiin-ita-suomen-parhaana-yhteistyohankkeena",
+    "title": "Koulusta rakentuu monitoimitalo – Ahmon koulukeskus palkittiin Itä-Suomen parhaana yhteistyöhankkeena",
+    "publisher": "A-Insinöörit Oy",
+    "language": "fi",
+    "published_at": "2024-11-28",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/a6b1bf29497e.txt",
+    "excerpt": "Ahmon koulukeskus on tarkoitus avata 1. vaiheen osalta 2025 ja 2. vaiheen osalta 2027.",
+    "excerpt_en": "Ahmo school centre is to be opened in 2025 for phase 1 and in 2027 for phase 2.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "Ahmo school centre is to be opened in 2025 for phase 1 and in 2027 for phase 2.",
+        "quote": "Ahmon koulukeskus on tarkoitus avata 1. vaiheen osalta 2025 ja 2. vaiheen osalta 2027."
+      },
+      {
+        "key": "other",
+        "value": "published 2024-11-28",
+        "quote": "28.11.2024"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-12-31",
+      "date_is_forecast": true,
+      "quote": "Ahmon koulukeskus on tarkoitus avata 1. vaiheen osalta 2025 ja 2. vaiheen osalta 2027."
+    }
+  ],
+  "about_project": true
+}

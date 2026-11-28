@@ -1,0 +1,473 @@
+{
+  "project": "Turku substance-abuse services multi-service centre (Mäntymäki, Luolavuorentie 2)",
+  "buyer": "Varsinais-Suomen hyvinvointialue (Varha)",
+  "buyer_business_id": "3221065-1",
+  "other_parties": [
+    {
+      "name": "Hemsö (owner/developer, builds and leases to Varha)",
+      "business_id": null,
+      "note": "not found as a buyer id in Hilma; owner, not the furniture buyer"
+    }
+  ],
+  "building_type": "social services centre (wellbeing services county)",
+  "work_type": "new build (2 storeys), leased to Varha for 20 years",
+  "evidence_ids": [
+    "ev_t2_turku_paihde"
+  ],
+  "stated_completion": {
+    "text": "Uudisrakennus valmistuu syksyllä 2025",
+    "month": "2025-09",
+    "month_note": "season 'autumn' (syksy) = Sep-Nov 2025; month set to season start, ambiguous",
+    "quote": "Uudisrakennus valmistuu syksyllä 2025, ja sen urakoi Skanska."
+  },
+  "signal_knowable_at": "2024-05-30",
+  "signal_date_basis": "in_document (dateline in saved snapshot)",
+  "search_window": {
+    "cpv_prefix": "39",
+    "buyer_ids_searched": [
+      "3221065-1"
+    ],
+    "from": "24 months before stated completion month (first of month)",
+    "to": "2026-11-28"
+  },
+  "candidate_notices": [
+    {
+      "id": "EF-16485",
+      "notice_number": "2024-016485",
+      "date": "2024-11-09",
+      "type": "ContractNotices",
+      "title": "TP48/24EU Laitosmalliset kodinkoneet",
+      "cpv": "39700000 33000000",
+      "value_eur": null,
+      "buyer": "Varsinais-Suomen hyvinvointialue",
+      "buyer_business_id": "3221065-1",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/16485",
+      "documents_url": "https://tarjouspalvelu.fi/varsinaissuomenhva?id=510106&tpk=70c5fbe7-b075-4bce-8ed8-b8eaa0976693",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product"
+    },
+    {
+      "id": "EF-17666",
+      "notice_number": "2024-017666",
+      "date": "2024-12-05",
+      "type": "PriorInformationNotices",
+      "title": "ETD- ja ETD PRO-kemikaalit ETD-mallisiin endoskooppien pesukoneisiin",
+      "cpv": "39831000",
+      "value_eur": 820000.0,
+      "buyer": "Varsinais-Suomen hyvinvointialue",
+      "buyer_business_id": "3221065-1",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/17666",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product"
+    },
+    {
+      "id": "EF-18806",
+      "notice_number": "2025-018806",
+      "date": "2025-01-08",
+      "type": "ContractAwardNotices",
+      "title": "ETD- ja ETD PRO-kemikaalit ETD-mallisiin endoskooppien pesukoneisiin",
+      "cpv": "39831000",
+      "value_eur": 820000.0,
+      "buyer": "Varsinais-Suomen hyvinvointialue",
+      "buyer_business_id": "3221065-1",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/18806",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product"
+    },
+    {
+      "id": "EF-22547",
+      "notice_number": "2025-022547",
+      "date": "2025-03-30",
+      "type": "ContractAwardNotices",
+      "title": "TP48/24EU Laitosmalliset kodinkoneet",
+      "cpv": "39700000",
+      "value_eur": 1650000.0,
+      "buyer": "Varsinais-Suomen hyvinvointialue",
+      "buyer_business_id": "3221065-1",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/22547",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product"
+    },
+    {
+      "id": "EF-24012",
+      "notice_number": "2025-024012",
+      "date": "2025-04-30",
+      "type": "ContractNotices",
+      "title": "Kalusteet",
+      "cpv": "39000000",
+      "value_eur": null,
+      "buyer": "Varsinais-Suomen hyvinvointialue",
+      "buyer_business_id": "3221065-1",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/24012",
+      "documents_url": "https://tarjouspalvelu.fi/varsinaissuomenhva?id=538048&tpk=8c5de99d-6bb1-4bc1-a606-23f179cdf58e",
+      "names_project": false,
+      "relevance": "generic_buyer_furniture"
+    },
+    {
+      "id": "EF-29061",
+      "notice_number": "2025-029061",
+      "date": "2025-09-02",
+      "type": "ContractNotices",
+      "title": "TP23/25EU Kalusteet",
+      "cpv": "39000000",
+      "value_eur": null,
+      "buyer": "Varsinais-Suomen hyvinvointialue",
+      "buyer_business_id": "3221065-1",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/29061",
+      "documents_url": "https://tarjouspalvelu.fi/varsinaissuomenhva?id=564320&tpk=05feed01-a222-4b38-af5a-5da12af6d5f9",
+      "names_project": false,
+      "relevance": "generic_buyer_furniture"
+    },
+    {
+      "id": "EF-33879",
+      "notice_number": "2025-033879",
+      "date": "2025-11-12",
+      "type": "ContractAwardNotices",
+      "title": "TP23/25EU Kalusteet",
+      "cpv": "39000000",
+      "value_eur": 4500000.0,
+      "buyer": "Varsinais-Suomen hyvinvointialue",
+      "buyer_business_id": "3221065-1",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/33879",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "generic_buyer_furniture"
+    },
+    {
+      "id": "EF-41557",
+      "notice_number": "2026-041557",
+      "date": "2026-02-20",
+      "type": "ContractNotices",
+      "title": "Painehaavapatjat ja istuintyynyt kotikäyttöön",
+      "cpv": "33000000 33193221 39143112",
+      "value_eur": null,
+      "buyer": "Varsinais-Suomen hyvinvointialue",
+      "buyer_business_id": "3221065-1",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/41557",
+      "documents_url": "https://tarjouspalvelu.fi/varsinaissuomenhva?id=574817&tpk=329e6f54-872b-457f-93f1-77dcc46dc8e9",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product"
+    },
+    {
+      "id": "EF-45340",
+      "notice_number": "2026-045340",
+      "date": "2026-04-01",
+      "type": "ContractNotices",
+      "title": "TP12/26EU Kodinkoneet",
+      "cpv": "39700000",
+      "value_eur": null,
+      "buyer": "Varsinais-Suomen hyvinvointialue",
+      "buyer_business_id": "3221065-1",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/45340",
+      "documents_url": "https://tarjouspalvelu.fi/varsinaissuomenhva?id=595107&tpk=17726d31-0b1d-4f2c-a5b3-ed3178ce8e19",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product"
+    },
+    {
+      "id": "EF-50481",
+      "notice_number": "2026-050481",
+      "date": "2026-06-02",
+      "type": "ContractNotices",
+      "title": "TP16/26EU Sairaalasängyt ja potilaspöydät",
+      "cpv": "33100000 39120000",
+      "value_eur": null,
+      "buyer": "Varsinais-Suomen hyvinvointialue",
+      "buyer_business_id": "3221065-1",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/50481",
+      "documents_url": "https://tarjouspalvelu.fi/varsinaissuomenhva?id=595828&tpk=13b2b9ed-344f-4b1e-9cb3-0d13b8b8f67a",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product"
+    },
+    {
+      "id": "EF-53312",
+      "notice_number": "2026-053312",
+      "date": "2026-07-09",
+      "type": "ContractAwardNotices",
+      "title": "TP12/26EU Kodinkoneet",
+      "cpv": "39700000",
+      "value_eur": 330000.0,
+      "buyer": "Varsinais-Suomen hyvinvointialue",
+      "buyer_business_id": "3221065-1",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/53312",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product"
+    },
+    {
+      "id": "EF-62895",
+      "notice_number": "2026-062895",
+      "date": "2026-11-24",
+      "type": "ContractAwardNotices",
+      "title": "TP16/26EU Sairaalasängyt ja potilaspöydät",
+      "cpv": "33100000 39120000",
+      "value_eur": 1341040.0,
+      "buyer": "Varsinais-Suomen hyvinvointialue",
+      "buyer_business_id": "3221065-1",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/62895",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product"
+    }
+  ],
+  "first_match": null,
+  "first_match_note": "No notice names the project. Generic Varha furniture calls exist ('Kalusteet' EF-24012 30.4.2025: 'Uudisrakennusten ym. kalusteet' position 1; 'TP23/25EU Kalusteet' EF-29061 2.9.2025, awarded 12.11.2025 for EUR 4.5M). Whether they cover the multi-service centre is not stated in the notice text (attachments not read).",
+  "dataset_check": {
+    "viran_dataset_notices_cpv39_or_furniture_title_for_buyer_since_window_start": [
+      {
+        "notice_ref": "ted:FI:143227-2026",
+        "notice_type": "competition",
+        "d": "2026-03-02T00:00:00.000",
+        "source": "ted",
+        "title": "Suomi – Muut sairaalakalusteet kuin vuoteet ja pöydät – TP5/26EU Antibakteeriset väliverhot (452)",
+        "buyer_name": "Varsinais-Suomen hyvinvointialue",
+        "buyer_id": "3221065-1",
+        "cpv_codes": [
+          "33192300"
+        ],
+        "value": null,
+        "currency": null,
+        "url": "https://ted.europa.eu/en/notice/-/detail/143227-2026"
+      },
+      {
+        "notice_ref": "ted:FI:274265-2026",
+        "notice_type": "competition",
+        "d": "2026-04-22T00:00:00.000",
+        "source": "ted",
+        "title": "Suomi – Lääketieteelliset laitteet – TP16/26EU Sairaalasängyt ja potilaspöydät",
+        "buyer_name": "Varsinais-Suomen hyvinvointialue",
+        "buyer_id": "3221065-1",
+        "cpv_codes": [
+          "33100000",
+          "39120000"
+        ],
+        "value": 1269000.0,
+        "currency": "EUR",
+        "url": "https://ted.europa.eu/en/notice/-/detail/274265-2026"
+      },
+      {
+        "notice_ref": "hilma:FI:47064_20260422",
+        "notice_type": "competition",
+        "d": "2026-04-22T00:00:00.000",
+        "source": "hilma",
+        "title": "TP16/26EU Sairaalasängyt ja potilaspöydät",
+        "buyer_name": "Varsinais-Suomen hyvinvointialue",
+        "buyer_id": "3221065-1",
+        "cpv_codes": [
+          "33100000",
+          "39120000"
+        ],
+        "value": 1405000.0,
+        "currency": "EUR",
+        "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/31390/enotice/47064/"
+      },
+      {
+        "notice_ref": "ted:FI:376541-2026",
+        "notice_type": "award",
+        "d": "2026-06-02T00:00:00.000",
+        "source": "ted",
+        "title": "Suomi – Muut sairaalakalusteet kuin vuoteet ja pöydät – TP5/26EU Antibakteeriset väliverhot (452)",
+        "buyer_name": "Varsinais-Suomen hyvinvointialue",
+        "buyer_id": "3221065-1",
+        "cpv_codes": [
+          "33192300"
+        ],
+        "value": 217000.0,
+        "currency": "EUR",
+        "url": "https://ted.europa.eu/en/notice/-/detail/376541-2026"
+      },
+      {
+        "notice_ref": "ted:FI:376919-2026",
+        "notice_type": "competition",
+        "d": "2026-06-02T00:00:00.000",
+        "source": "ted",
+        "title": "Suomi – Lääketieteelliset laitteet – TP16/26EU Sairaalasängyt ja potilaspöydät",
+        "buyer_name": "Varsinais-Suomen hyvinvointialue",
+        "buyer_id": "3221065-1",
+        "cpv_codes": [
+          "33100000",
+          "39120000"
+        ],
+        "value": 1269000.0,
+        "currency": "EUR",
+        "url": "https://ted.europa.eu/en/notice/-/detail/376919-2026"
+      },
+      {
+        "notice_ref": "hilma:FI:50481_20260602",
+        "notice_type": "modification",
+        "d": "2026-06-02T00:00:00.000",
+        "source": "hilma",
+        "title": "TP16/26EU Sairaalasängyt ja potilaspöydät",
+        "buyer_name": "Varsinais-Suomen hyvinvointialue",
+        "buyer_id": "3221065-1",
+        "cpv_codes": [
+          "33100000",
+          "39120000"
+        ],
+        "value": 1405000.0,
+        "currency": "EUR",
+        "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/31390/enotice/50481/"
+      },
+      {
+        "notice_ref": "ted:FI:816564-2026",
+        "notice_type": "award",
+        "d": "2026-11-24T00:00:00.000",
+        "source": "ted",
+        "title": "Suomi – Lääketieteelliset laitteet – TP16/26EU Sairaalasängyt ja potilaspöydät",
+        "buyer_name": "Varsinais-Suomen hyvinvointialue",
+        "buyer_id": "3221065-1",
+        "cpv_codes": [
+          "33100000",
+          "39120000"
+        ],
+        "value": 1268800.0,
+        "currency": "EUR",
+        "url": "https://ted.europa.eu/en/notice/-/detail/816564-2026"
+      },
+      {
+        "notice_ref": "hilma:FI:62895_20261124",
+        "notice_type": "award",
+        "d": "2026-11-24T00:00:00.000",
+        "source": "hilma",
+        "title": "TP16/26EU Sairaalasängyt ja potilaspöydät",
+        "buyer_name": "Varsinais-Suomen hyvinvointialue",
+        "buyer_id": "3221065-1",
+        "cpv_codes": [
+          "33100000",
+          "39120000"
+        ],
+        "value": 1404800.0,
+        "currency": "EUR",
+        "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/31390/enotice/62895/"
+      }
+    ],
+    "note": "Viran dataset FI coverage is thin before Dec 2025 (21 FI notices in June 2024); none of the Hilma notices above for Oulu/OYS/Tampere/Liminga/Varha/ÅA are in it. Hilma API is the primary source."
+  },
+  "buying_route": {
+    "tool": "buying_route.py --buyer (as-of today)",
+    "tool_verdict": "OPEN",
+    "assessed_route": "OPEN",
+    "assessment_note": "Tool verdict OPEN: no furniture framework/DPS of its own found; Varha ran open calls (EF-24012, EF-29061).",
+    "own_frameworks_or_dps": [],
+    "joint_frameworks_naming_buyer": [],
+    "past_open_calls": [
+      {
+        "date": "2026-06-02",
+        "kind": "call",
+        "notice": "2026-050481",
+        "buyer": "Varsinais-Suomen hyvinvointialue",
+        "title": "TP16/26EU Sairaalasängyt ja potilaspöydät",
+        "url": "https://tarjouspalvelu.fi/varsinaissuomenhva?id=595828&tpk=13b2b9ed-344f-4b1e-9cb3-0d13b8b8f67a",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2026-02-20",
+        "kind": "call",
+        "notice": "2026-041557",
+        "buyer": "Varsinais-Suomen hyvinvointialue",
+        "title": "Painehaavapatjat ja istuintyynyt kotikäyttöön",
+        "url": "https://tarjouspalvelu.fi/varsinaissuomenhva?id=574817&tpk=329e6f54-872b-457f-93f1-77dcc46dc8e9",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2025-09-02",
+        "kind": "call",
+        "notice": "2025-029061",
+        "buyer": "Varsinais-Suomen hyvinvointialue",
+        "title": "TP23/25EU Kalusteet",
+        "url": "https://tarjouspalvelu.fi/varsinaissuomenhva?id=564320&tpk=05feed01-a222-4b38-af5a-5da12af6d5f9",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2025-04-30",
+        "kind": "call",
+        "notice": "2025-024012",
+        "buyer": "Varsinais-Suomen hyvinvointialue",
+        "title": "Kalusteet",
+        "url": "https://tarjouspalvelu.fi/varsinaissuomenhva?id=538048&tpk=8c5de99d-6bb1-4bc1-a606-23f179cdf58e",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2023-08-22",
+        "kind": "call",
+        "notice": "2023-134864",
+        "buyer": "Varsinais-Suomen hyvinvointialue",
+        "title": "Psykiatrisen sairaalan parveke- ja kattokalusteet",
+        "url": "https://tarjouspalvelu.fi/varsinaissuomenhva?id=468498&tpk=e49f5a9c-6f48-4d93-b68f-fa19b45cc8d0",
+        "type": "ContractNotices"
+      }
+    ],
+    "central_routes_available": [
+      {
+        "date": "2026-05-13",
+        "kind": "framework",
+        "notice": "2026-048920",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Toimistokalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=590003&tpk=1eba3a15-69b7-47ea-b8b9-5c9e9a07818d",
+        "type": "ContractNotices",
+        "period": "2026-05-13..2030-05-13",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2025-10-22",
+        "kind": "framework",
+        "notice": "2025-032476",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Hoivakalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=561496&tpk=4b5d5629-d4ed-4298-8754-80980a9c2573",
+        "type": "ContractNotices",
+        "period": "2025-10-22..2029-10-22",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-29",
+        "kind": "framework",
+        "notice": "2024-015981",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Lastenkalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+        "type": "ContractNotices",
+        "period": "2024-10-29..2028-10-28",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-08",
+        "kind": "DPS",
+        "notice": "2024-014972",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-06",
+        "kind": "DPS",
+        "notice": "2024-014945",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      }
+    ]
+  },
+  "notes": "Varha awarded the construction ('Turun päihdehuollon monipalvelukeskus projektinjohtourakka', EF-10374, 2.6.2024, EUR 10,995,000) as buyer, while Hemsö announced itself as developer: roles are mixed, check which party furnishes. Generic furniture calls could be the match; a human must read the tender attachments."
+}

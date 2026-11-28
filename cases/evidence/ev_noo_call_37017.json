@@ -1,0 +1,40 @@
+{
+  "evidence": {
+    "id": "ev_noo_call_37017",
+    "source_type": "procurement_notice",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/24827/enotice/37017/",
+    "title": "Noodin laboratoriokalusteiden hankinta",
+    "publisher": "Hilma",
+    "language": "fi",
+    "published_at": "2025-12-21",
+    "date_basis": "official_register",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/204b6b6db48c.txt",
+    "excerpt": "Hankinnassa on neljä (4) osa-aluetta:",
+    "excerpt_en": "The procurement has four (4) lots.",
+    "facts": [
+      {
+        "key": "scope_item",
+        "value": "Four lots: lab chairs, lab tables, lab trolleys, lab cabinets",
+        "quote": "Osa-alue: Laboratoriotuolit"
+      },
+      {
+        "key": "other",
+        "value": "Bid deadline 2026-02-02 10:00 UTC (notice published 2025-12-21)",
+        "quote": "TenderSubmissionDeadlinePeriod/EndDate: 2026-02-02+00:00"
+      },
+      {
+        "key": "other",
+        "value": "Building named in the call as the delivery site, due for completion in 2026",
+        "quote": "Kokeellisen tutkimuksen keskittymä Noodin uudisrakennus valmistuu Hervannan kampukselle"
+      },
+      {
+        "key": "other",
+        "value": "Delivery planned for the end of May 2026, with the building's completion",
+        "quote": "Kalusteiden toimituksen aikataulu on vuoden 2026 toukokuun lopulla kohteen valmistumisen yhteydessä."
+      }
+    ]
+  },
+  "about_project": true
+}

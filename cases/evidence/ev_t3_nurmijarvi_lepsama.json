@@ -1,0 +1,38 @@
+{
+  "evidence": {
+    "id": "ev_t3_nurmijarvi_lepsama",
+    "source_type": "other",
+    "url": "https://parmaco.fi/uusi-dynaaminen-koulu-ja-paivakotirakennus-valmistuu-nurmijarven-lepsamaan-syksylla-2025/",
+    "title": "Uusi dynaaminen koulu- ja päiväkotirakennus valmistuu Nurmijärven Lepsämään syksyllä 2025",
+    "publisher": "Parmaco Finland",
+    "language": "fi",
+    "published_at": "2025-05-30",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/33942efe1ae7.txt",
+    "excerpt": "Lepsämän koulu- ja päiväkotirakennuksen työt ovat jo alkaneet tontilla ja rakennus valmistuu syyskuussa 2025",
+    "excerpt_en": "Work on the Lepsämä school and daycare building has already started on site and the building is completed in September 2025.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "Work on the Lepsämä school and daycare building has already started on site and the building is completed in September 2025.",
+        "quote": "Lepsämän koulu- ja päiväkotirakennuksen työt ovat jo alkaneet tontilla ja rakennus valmistuu syyskuussa 2025"
+      },
+      {
+        "key": "other",
+        "value": "published 2025-05-30",
+        "quote": "30.5.2025"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-09-30",
+      "date_is_forecast": true,
+      "quote": "Lepsämän koulu- ja päiväkotirakennuksen työt ovat jo alkaneet tontilla ja rakennus valmistuu syyskuussa 2025"
+    }
+  ],
+  "about_project": true
+}

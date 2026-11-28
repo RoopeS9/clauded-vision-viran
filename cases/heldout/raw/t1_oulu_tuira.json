@@ -1,0 +1,896 @@
+{
+  "slug": "oulu_tuira",
+  "project": "Tuiran monitoimitalo (Tuiran koulu)",
+  "buyer": "Oulun kaupunki",
+  "buyer_business_id": "0187690-1",
+  "building_type": "school (grades 1-9, about 650 pupils) with library and youth facilities",
+  "work_type": "new build next to old wooden school",
+  "municipality": "Oulun kaupunki",
+  "evidence_ids": [
+    "ev_t1_oulu_tuira"
+  ],
+  "stated_completion": {
+    "text": "Tuiran monitoimitalo valmistuu kesällä 2025 – oppilaat pääsevät uuteen kouluun elokuussa",
+    "month": "2025-08",
+    "month_range": [
+      "2025-06",
+      "2025-08"
+    ],
+    "precision": "season (summer) / month (school start)"
+  },
+  "signal_knowable_at": "2024-11-15",
+  "signal_knowable_basis": "in_document publication date of the evidence text",
+  "search": {
+    "filter": "organisationNationalRegistrationNumber eq '0187690-1', cpvCodes 39*, datePublished >= 2023-06-01 (24 months before the earliest month of the stated completion) to 2026-11-28, all notice types",
+    "extra": "plus text search of title/description for kalust*/irtokalust*/huonekalu*/sisustu* and project name, to list non-39 notices",
+    "dataset_check": "Viran notices.parquet checked by buyer_id; see notes"
+  },
+  "candidate_notices": [
+    {
+      "notice_number": "2023-133561",
+      "hilma_id": "OLD-133561",
+      "date_published": "2023-07-28",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Kirjaston automaattihankinta Oulun kaupungin Oulunsalon kirjastoon ",
+      "cpv": "39155100 30132300 50324100 72250000 50530000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/133561",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2023-134004",
+      "hilma_id": "OLD-134004",
+      "date_published": "2023-08-08",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Lounas- ja väliaikalinjasto ravintolaan",
+      "cpv": "39315000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/134004",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2023-135824",
+      "hilma_id": "OLD-135824",
+      "date_published": "2023-09-04",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Lounas- ja väliaikalinjasto ravintolaan",
+      "cpv": "39315000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/135824",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-006396",
+      "hilma_id": "EF-6396",
+      "date_published": "2024-03-05",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Maikkulan alakoulun ammattikeittiölaitteet",
+      "cpv": "39314000 39141000 39141200 45421151",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 222000.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/6396",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-146218",
+      "hilma_id": "OLD-146218",
+      "date_published": "2024-05-16",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Maikkulan koulun palvelukeittiön ammattikeittiölaitteet ja -kalusteet",
+      "cpv": "39314000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/146218",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-011277",
+      "hilma_id": "EF-11277",
+      "date_published": "2024-06-19",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Oulun pääkirjaston irtaimistohankinnat 2024-2026; kirjahylly-, asiakaspalvelukaluste-, lainauskaluste-. palautuskaluste-, lehtikaluste- ja kiinteä istuinkalustehankinta",
+      "cpv": "39100000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 600000.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/11277",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-148022",
+      "hilma_id": "OLD-148022",
+      "date_published": "2024-07-19",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Oulun kaupunginkirjaston automaattien puitejärjestely 2024-2026",
+      "cpv": "39155100 30132000 72250000 30238000 50324100 50530000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": true,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/148022",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-014299",
+      "hilma_id": "EF-14299",
+      "date_published": "2024-09-20",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Tiedekeskus Tietomaan uuden ydinnäyttelyn suunnittelu ja toteutus",
+      "cpv": "92500000 32330000 39154000 48984000 71220000 79822500",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 1000000.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/14299",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-014335",
+      "hilma_id": "EF-14335",
+      "date_published": "2024-09-22",
+      "main_type": "PriorInformationNotices",
+      "type_code": "4",
+      "title": "TIETOPYYNTÖ/ Oulun Museo- ja tiedekeskuksen Metallikausi näyttely",
+      "cpv": "92500000 32330000 39154000 71220000 79822500",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/14335",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-015646",
+      "hilma_id": "EF-15646",
+      "date_published": "2024-10-20",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Oulun pääkirjaston irtaimistohankinnat 2024-2026; kirjahylly-, asiakaspalvelukaluste-, lainauskaluste-. palautuskaluste-, lehtikaluste- ja kiinteä istuinkalustehankinta",
+      "cpv": "39100000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 600000.0,
+        "result_total_amount": 447575.0
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/15646",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-016504",
+      "hilma_id": "EF-16504",
+      "date_published": "2024-11-10",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "KESKEYTYSILMOITUS: Tiedekeskus Tietomaan uuden ydinnäyttelyn suunnittelu ja toteutus",
+      "cpv": "92500000 32330000 39154000 48984000 71220000 79822500",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 1000000.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/16504",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-016966",
+      "hilma_id": "EF-16966",
+      "date_published": "2024-11-21",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Tiedekeskus Tietomaan uuden ydinnäyttelyn suunnittelu ja toteutus",
+      "cpv": "92500000 32330000 39154000 48984000 71220000 79822500",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 1000000.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/16966",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-152931",
+      "hilma_id": "OLD-152931",
+      "date_published": "2025-01-28",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Tiedekeskus Tietomaan Aurora Revelare-näyttelyn  kohteiden suunnittelu ja toteutus",
+      "cpv": "79950000 32330000 72000000 39150000 92500000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/152931",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-022261",
+      "hilma_id": "EF-22261",
+      "date_published": "2025-03-23",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Jälki-ilmoitus Tiedekeskus Tietomaan uuden ydinnäyttelyn suunnittelu ja toteutus",
+      "cpv": "92500000 32330000 39154000 48984000 71220000 79822500",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 1000000.0,
+        "result_total_amount": 1000000.0
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/22261",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-024545",
+      "hilma_id": "EF-24545",
+      "date_published": "2025-05-11",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Oulun Museo- ja tiedekeskuksen Metallikausi - Pohjoista  metallimusiikkia 1980-luvulta nykyhetkeen -näyttelyn rakenteiden toteutus",
+      "cpv": "39154000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 300000.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/24545",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-025353",
+      "hilma_id": "EF-25353",
+      "date_published": "2025-05-28",
+      "main_type": "PriorInformationNotices",
+      "type_code": "4",
+      "title": "Tietopyyntö, Markkinakartoitus Pohjois-Pohjanmaan museon ydinnäyttelyn rakenteiden toteutukseen ja rakentamiseen",
+      "cpv": "39000000 92520000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/25353",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-159130",
+      "hilma_id": "OLD-159130",
+      "date_published": "2025-08-04",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Tiedekeskus Tietomaan Aurora revelare näyttelyn rakentaminen ",
+      "cpv": "39154000 92500000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/159130",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-028616",
+      "hilma_id": "EF-28616",
+      "date_published": "2025-08-22",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Pohjois-Pohjanmaan museon tuottaman ydinnäyttelyn rakenteiden ja kalusteiden toteutus asennettuina museotilaan",
+      "cpv": "39000000 92520000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/28616",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-032979",
+      "hilma_id": "EF-32979",
+      "date_published": "2025-10-30",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Pohjois-Pohjanmaan museon tuottaman ydinnäyttelyn rakenteiden ja kalusteiden toteutus asennettuina museotilaan",
+      "cpv": "39000000 92520000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": 354250.0
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/32979",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-033361",
+      "hilma_id": "EF-33361",
+      "date_published": "2025-11-04",
+      "main_type": "ContractNotices",
+      "type_code": "E3",
+      "title": "Eläinten jäljillä 2026 näyttelyn pystytys ja lisärakenteiden toteutus",
+      "cpv": "92500000 39154000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/33361",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-033996",
+      "hilma_id": "EF-33996",
+      "date_published": "2025-11-12",
+      "main_type": "ContractNotices",
+      "type_code": "E3",
+      "title": "OUKA/11919/02.08.00/2025 Värkkäämö -tilaan hankittavien tiedekeskuskohteiden kilpailutus",
+      "cpv": "39162000 37524100 39154000 79950000 92500000 92520000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 120000.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/33996",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-040614",
+      "hilma_id": "EF-40614",
+      "date_published": "2026-02-10",
+      "main_type": "ContractNotices",
+      "type_code": "E3",
+      "title": "Aleksinkulman perusparannus 2024-2026 varusteet",
+      "cpv": "39000000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/40614",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-045909",
+      "hilma_id": "EF-45909",
+      "date_published": "2026-04-08",
+      "main_type": "ContractAwardNotices",
+      "type_code": "E4",
+      "title": "Kansallinen jälki-ilmoitus: OUKA/11919/02.08.00/2025 Värkkäämö -tilaan hankittavien tiedekeskuskohteiden kilpailutus",
+      "cpv": "39162000 37524100 39154000 79950000 92500000 92520000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 120000.0,
+        "result_total_amount": 100016.0
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/45909",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2023-138556",
+      "hilma_id": null,
+      "date_published": "2023-10-19",
+      "main_type": "ContractAwardNotices",
+      "type_code": "300",
+      "title": "Tuiran monitoimitalo 2023-2025",
+      "cpv": "45000000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": 22284000.0
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2023-138767",
+      "hilma_id": "OLD-138767",
+      "date_published": "2023-10-19",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Oulun tilapalvelut - Maikkulan alakoulun keittölaitteet, -kalusteet ja -varusteet",
+      "cpv": "45000000",
+      "cpv_39": false,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/138767",
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-013983",
+      "hilma_id": "EF-13983",
+      "date_published": "2024-09-13",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Pääkirjaston kunnostettavat kalusteet   ",
+      "cpv": "50850000",
+      "cpv_39": false,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/13983",
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-150738",
+      "hilma_id": null,
+      "date_published": "2024-11-06",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Tuiran monitoimitalon teknisen työn laitteiden, koneiden ja työkalujen hankinta",
+      "cpv": "42600000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-018880",
+      "hilma_id": "EF-18880",
+      "date_published": "2025-01-09",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Pääkirjaston kunnostettavat kalusteet   ",
+      "cpv": "50850000",
+      "cpv_39": false,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": 109500.0
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/18880",
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-158774",
+      "hilma_id": "OLD-158774",
+      "date_published": "2025-07-01",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Luovat katukalusteet kävelykeskustaan",
+      "cpv": "34928400",
+      "cpv_39": false,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/158774",
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-044048",
+      "hilma_id": null,
+      "date_published": "2026-03-19",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Kokonaissuunnittelu (KS) Tuiran puukoulun peruskorjaus",
+      "cpv": "71000000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word; refers to the old wooden Tuira school renovation (a different building), not the new multi-purpose building",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-045200",
+      "hilma_id": null,
+      "date_published": "2026-03-31",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Kokonaissuunnittelu (KS) Tuiran puukoulun peruskorjaus",
+      "cpv": "71000000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word; refers to the old wooden Tuira school renovation (a different building), not the new multi-purpose building",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-045474",
+      "hilma_id": null,
+      "date_published": "2026-04-02",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Kokonaissuunnittelu (KS) Tuiran puukoulun peruskorjaus",
+      "cpv": "71000000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word; refers to the old wooden Tuira school renovation (a different building), not the new multi-purpose building",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-048809",
+      "hilma_id": null,
+      "date_published": "2026-05-13",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Kokonaissuunnittelu (KS) Tuiran puukoulun peruskorjaus",
+      "cpv": "71000000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word; refers to the old wooden Tuira school renovation (a different building), not the new multi-purpose building",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-048896",
+      "hilma_id": null,
+      "date_published": "2026-05-13",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Uusi Kokonaissuunnittelu (KS) Tuiran puukoulun peruskorjaus",
+      "cpv": "71000000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word; refers to the old wooden Tuira school renovation (a different building), not the new multi-purpose building",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-055458",
+      "hilma_id": null,
+      "date_published": "2026-08-25",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Uusi Kokonaissuunnittelu (KS) Tuiran puukoulun peruskorjaus",
+      "cpv": "71000000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": 235150.0
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word; refers to the old wooden Tuira school renovation (a different building), not the new multi-purpose building",
+      "mentions_project_in_description": false
+    }
+  ],
+  "first_match": null,
+  "buying_route": {
+    "verdict": "FRAMEWORK",
+    "action": "A framework covers this: the order goes to framework holders. Partner with one now, and predict the framework's re-tender.",
+    "own_frameworks_or_dps": [
+      {
+        "date": "2024-07-19",
+        "kind": "framework",
+        "notice": "2024-148022",
+        "buyer": "Oulun kaupunki, Oulun kaupunginkirjasto",
+        "title": "Oulun kaupunginkirjaston automaattien puitejärjestely 2024-2026",
+        "url": "https://tarjouspalvelu.fi/ouka?id=506969&tpk=1453ffb4-bb0c-4445-b2e6-058e551e5365",
+        "type": "ContractNotices",
+        "period": "2024-01-01..2026-12-31",
+        "period_basis": "years in title"
+      }
+    ],
+    "joint_frameworks_naming_buyer": [],
+    "procurement_plans": [],
+    "past_open_calls_listed": [
+      {
+        "date": "2025-11-12",
+        "kind": "call",
+        "notice": "2025-033996",
+        "buyer": "Oulun kaupunki",
+        "title": "OUKA/11919/02.08.00/2025 Värkkäämö -tilaan hankittavien tiedekeskuskohteiden kilpailutus",
+        "url": "https://tarjouspalvelu.fi/ouka?id=580068&tpk=094a5264-1ce1-4136-b8fa-a2cc3169d1dc",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2025-11-04",
+        "kind": "call",
+        "notice": "2025-033361",
+        "buyer": "Oulun kaupunki",
+        "title": "Eläinten jäljillä 2026 näyttelyn pystytys ja lisärakenteiden toteutus",
+        "url": "https://tarjouspalvelu.fi/ouka?id=581670&tpk=9dbb4664-9b6c-427f-a473-29767eb3b5da",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2025-08-22",
+        "kind": "call",
+        "notice": "2025-028616",
+        "buyer": "Oulun kaupunki",
+        "title": "Pohjois-Pohjanmaan museon tuottaman ydinnäyttelyn rakenteiden ja kalusteiden toteutus asennettuina museotilaan",
+        "url": "https://tarjouspalvelu.fi/ouka?id=567732&tpk=7aef55ce-2415-47d5-91d6-552e171131e4",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2025-08-04",
+        "kind": "call",
+        "notice": "2025-159130",
+        "buyer": "Oulun kaupunki",
+        "title": "Tiedekeskus Tietomaan Aurora revelare näyttelyn rakentaminen ",
+        "url": "https://tarjouspalvelu.fi/ouka?id=562872&tpk=5c584a1b-a675-45bb-918e-4a1a4f8e0748",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2025-05-11",
+        "kind": "call",
+        "notice": "2025-024545",
+        "buyer": "Oulun kaupunki",
+        "title": "Oulun Museo- ja tiedekeskuksen Metallikausi - Pohjoista  metallimusiikkia 1980-luvulta nykyhetkeen -näyttelyn rakenteide",
+        "url": "https://tarjouspalvelu.fi/ouka?id=558188&tpk=701667d0-701f-4fed-af5a-0771c1c2750f",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2025-01-28",
+        "kind": "call",
+        "notice": "2025-152931",
+        "buyer": "Oulun kaupunki",
+        "title": "Tiedekeskus Tietomaan Aurora Revelare-näyttelyn  kohteiden suunnittelu ja toteutus",
+        "url": "https://tarjouspalvelu.fi/ouka?id=543580&tpk=3601bfee-9db7-4495-a318-966572b45cb4",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2024-11-21",
+        "kind": "call",
+        "notice": "2024-016966",
+        "buyer": "Oulun kaupunki",
+        "title": "Tiedekeskus Tietomaan uuden ydinnäyttelyn suunnittelu ja toteutus",
+        "url": "https://tarjouspalvelu.fi/ouka?id=534788&tpk=06046928-c83a-4257-9b45-9382f9d56178",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2024-09-20",
+        "kind": "call",
+        "notice": "2024-014299",
+        "buyer": "Oulun kaupunki",
+        "title": "Tiedekeskus Tietomaan uuden ydinnäyttelyn suunnittelu ja toteutus",
+        "url": "https://tarjouspalvelu.fi/ouka?id=521641&tpk=83e97f55-811b-47af-b9af-7f722f24732c",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2024-06-19",
+        "kind": "call",
+        "notice": "2024-011277",
+        "buyer": "Oulun kaupunki",
+        "title": "Oulun pääkirjaston irtaimistohankinnat 2024-2026; kirjahylly-, asiakaspalvelukaluste-, lainauskaluste-. palautuskaluste-",
+        "url": "https://tarjouspalvelu.fi/ouka?id=512960&tpk=744b00da-6b7d-49d3-85a4-a9704a540b60",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2024-05-16",
+        "kind": "call",
+        "notice": "2024-146218",
+        "buyer": "Oulun kaupunki",
+        "title": "Maikkulan koulun palvelukeittiön ammattikeittiölaitteet ja -kalusteet",
+        "url": "https://tarjouspalvelu.fi/ouka?id=512088&tpk=0dcfdcbb-e387-4c93-b70d-fb2662b914ff",
+        "type": "ContractNotices"
+      }
+    ],
+    "central_routes_available": [],
+    "as_of": "2026-11-28",
+    "caveat": "verdict FRAMEWORK comes from frameworks that are not for furniture (library machines, bus parts) caught by the CPV 39 title filter; no furniture framework of the buyer was found"
+  },
+  "notes": "Completion summer 2025, school start August 2025 (month = August). A notice naming the project exists for technical-work equipment (CPV 42600000, not furniture) and is listed for transparency. Oulun tilapalvelut or Oulun kaupunki entities may buy under other IDs; only the city ID was searched.",
+  "candidate_notices_count": 35,
+  "dataset_check": "Dataset (45 Oulu notices) has no notice naming Tuira or any CPV 39 school-furniture notice in the period.",
+  "first_match_note": "No CPV 39 notice names the project. Notice 2024-150738 (2024-11-06, CPV 42600000, technical-work equipment for Tuiran monitoimitalo) names it but is outside CPV 39. The 2024-2026 library machine framework (2024-07-19) mentions the Tuira library in its description only."
+}

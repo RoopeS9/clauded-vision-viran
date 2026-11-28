@@ -1,0 +1,214 @@
+{
+  "slug": "lieto_keskuskoulu",
+  "project": "Liedon uusi Keskuskoulu (Taatilan yhtenäiskoulun yläkoulu)",
+  "buyer": "Liedon kaupunki",
+  "buyer_business_id": "0134698-6",
+  "building_type": "lower secondary school (about 500 pupils)",
+  "work_type": "new build",
+  "municipality": "Liedon kaupunki",
+  "evidence_ids": [
+    "ev_t1_lieto_keskuskoulu"
+  ],
+  "stated_completion": {
+    "text": "uusi noin 500 oppilaan koulurakennus valmistuu keväällä 2026",
+    "month": "2026-04",
+    "month_range": [
+      "2026-03",
+      "2026-05"
+    ],
+    "precision": "season (spring)"
+  },
+  "signal_knowable_at": "2024-03-28",
+  "signal_knowable_basis": "in_document publication date of the evidence text",
+  "search": {
+    "filter": "organisationNationalRegistrationNumber eq '0134698-6', cpvCodes 39*, datePublished >= 2024-03-01 (24 months before the earliest month of the stated completion) to 2026-11-28, all notice types",
+    "extra": "plus text search of title/description for kalust*/irtokalust*/huonekalu*/sisustu* and project name, to list non-39 notices",
+    "dataset_check": "Viran notices.parquet checked by buyer_id; see notes"
+  },
+  "candidate_notices": [
+    {
+      "notice_number": "2024-149565",
+      "hilma_id": "OLD-149565",
+      "date_published": "2024-09-27",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "LIEDON KAUPUNGIN ILMANPUHDISTIMIEN VUOKRAUS- JA HUOLTOPALVELUT ",
+      "cpv": "90900000 39811200",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": true,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/149565",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": true
+    },
+    {
+      "notice_number": "2025-023195",
+      "hilma_id": "EF-23195",
+      "date_published": "2025-04-11",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Taatilan yhtenäiskoulun yläkoulun ensikertainen kalustus",
+      "cpv": "39160000 39110000 39130000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/23195",
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-028052",
+      "hilma_id": "EF-28052",
+      "date_published": "2025-08-08",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Taatilan yhtenäiskoulun yläkoulun ensikertainen kalustus",
+      "cpv": "39160000 39110000 39130000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": 530000.0
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/28052",
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "mentions_project_in_description": false
+    }
+  ],
+  "first_match": {
+    "notice_number": "2025-023195",
+    "hilma_id": "EF-23195",
+    "date_published": "2025-04-11",
+    "main_type": "ContractNotices",
+    "type_code": "16",
+    "title": "Taatilan yhtenäiskoulun yläkoulun ensikertainen kalustus",
+    "cpv": "39160000 39110000 39130000",
+    "cpv_39": true,
+    "furniture_like": true,
+    "value": {
+      "estimated_value": null,
+      "result_total_amount": null
+    },
+    "framework_or_dps": false,
+    "cancelled": false,
+    "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/23195",
+    "names_project": true,
+    "names_project_basis": "project name in notice title",
+    "mentions_project_in_description": false
+  },
+  "buying_route": {
+    "verdict": "OPEN",
+    "action": "The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+    "own_frameworks_or_dps": [],
+    "joint_frameworks_naming_buyer": [],
+    "procurement_plans": [],
+    "past_open_calls_listed": [
+      {
+        "date": "2025-04-11",
+        "kind": "call",
+        "notice": "2025-023195",
+        "buyer": "Liedon kaupunki",
+        "title": "Taatilan yhtenäiskoulun yläkoulun ensikertainen kalustus",
+        "url": "https://tarjouspalvelu.fi/juhaconsulting?id=557386&tpk=a30c99a1-c938-47e4-86fd-aa8bfcd28b4a",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2024-02-26",
+        "kind": "call",
+        "notice": "2024-142784",
+        "buyer": "Liedon kaupunki",
+        "title": "Keskikankareen päiväkodin ensikertainen kalustus",
+        "url": "https://tarjouspalvelu.fi/juhaconsulting?id=496175&tpk=c84d4bc8-2ccc-4845-855f-442968489640",
+        "type": "ContractNotices"
+      }
+    ],
+    "central_routes_available": [
+      {
+        "date": "2026-05-13",
+        "kind": "framework",
+        "notice": "2026-048920",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Toimistokalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=590003&tpk=1eba3a15-69b7-47ea-b8b9-5c9e9a07818d",
+        "type": "ContractNotices",
+        "period": "2026-05-13..2030-05-13",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2025-10-22",
+        "kind": "framework",
+        "notice": "2025-032476",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Hoivakalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=561496&tpk=4b5d5629-d4ed-4298-8754-80980a9c2573",
+        "type": "ContractNotices",
+        "period": "2025-10-22..2029-10-22",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-29",
+        "kind": "framework",
+        "notice": "2024-015981",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Lastenkalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+        "type": "ContractNotices",
+        "period": "2024-10-29..2028-10-28",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-08",
+        "kind": "DPS",
+        "notice": "2024-014972",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-06",
+        "kind": "DPS",
+        "notice": "2024-014945",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-04",
+        "kind": "DPS",
+        "notice": "2024-014909",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2025-12-31",
+        "period_basis": "years in title"
+      }
+    ],
+    "as_of": "2026-11-28"
+  },
+  "notes": "Season given, not a month. The first-furnishing call names Taatilan yhtenäiskoulun yläkoulu, which the evidence text says is the official name of the school built as the new Keskuskoulu.",
+  "candidate_notices_count": 3,
+  "dataset_check": "Dataset Lieto coverage starts 2025-06-21, after the 2025-04-11 call; the call and award are not in the dataset (award 2025-08-08 neither). Dataset has only construction notices (Pajarakennus, 2026-08).",
+  "first_match_note": "Call 2025-04-11 (CPV 39160000/39110000/39130000), award 2025-08-08 530,000 EUR to Lekolar-Printel. Notice 2024-149565 (air purifier rental for the same school, CPV 39811200) mentions the school only in its description and is not furniture."
+}

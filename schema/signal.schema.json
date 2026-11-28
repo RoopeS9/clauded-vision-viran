@@ -56,7 +56,7 @@
           "enum": ["in_document", "archive_snapshot", "official_register", "page_metadata", "inferred"]
         },
         "retrieved_at": { "$ref": "#/$defs/Date" },
-        "retrieved_via": { "enum": ["parallel", "context_dev", "oxylabs", "ted_api", "viran_dataset", "manual"] },
+        "retrieved_via": { "enum": ["parallel", "context_dev", "oxylabs", "ted_api", "viran_dataset", "hilma_api", "manual"] },
         "snapshot": { "type": "string", "description": "Path (relative to the project root) of the saved page text. verify.py C16 checks every quote against it." },
         "excerpt": { "type": "string", "description": "Verbatim quote, original language, that supports the facts extracted from this source." },
         "excerpt_en": { "type": "string" },
@@ -198,7 +198,8 @@
         "first_published_at": { "$ref": "#/$defs/Date" },
         "lead_days": { "type": "integer", "description": "first_published_at minus the prediction's made_as_of." },
         "match_method": { "enum": ["alias_in_title", "buyer_and_cpv", "manual"] },
-        "verified_by_human": { "type": "boolean" }
+        "verified_by_human": { "type": "boolean" },
+        "notes": { "type": "string", "description": "Free text: how the outcome was checked, caveats." }
       }
     }
   }

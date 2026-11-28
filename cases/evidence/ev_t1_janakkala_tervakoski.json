@@ -1,0 +1,48 @@
+{
+  "evidence": {
+    "id": "ev_t1_janakkala_tervakoski",
+    "source_type": "other",
+    "url": "https://www.yitgroup.com/en/news-repository/press-release/yit-to-build-tervakoski-school-in-janakkala",
+    "title": "YIT to build Tervakoski school in Janakkala",
+    "publisher": "YIT",
+    "language": "en",
+    "published_at": "2023-05-05",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/06c3f53d60e5.txt",
+    "excerpt": "The construction will begin in the summer of 2023, and the aim is that users have access to the new facilities in the summer of 2025.",
+    "excerpt_en": "The construction will begin in the summer of 2023, and the aim is that users have access to the new facilities in the summer of 2025.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "The construction will begin in the summer of 2023, and the aim is that users have access to the new facilities in the summer of 2025.",
+        "quote": "The construction will begin in the summer of 2023, and the aim is that users have access to the new facilities in the summer of 2025."
+      },
+      {
+        "key": "other",
+        "value": "published 2023-05-05",
+        "quote": "05.05.2023 09:00 CET"
+      },
+      {
+        "key": "supplier",
+        "value": "YIT",
+        "quote": "The municipality of Janakkala has chosen YIT to build the new school and multipurpose centre in Tervakoski."
+      },
+      {
+        "key": "scope_item",
+        "value": "Secondary and upper secondary school premises, about 5,400 gross m2",
+        "quote": "The property’s area is approximately 5,400 gross square metres."
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-08-31",
+      "date_is_forecast": true,
+      "quote": "The construction will begin in the summer of 2023, and the aim is that users have access to the new facilities in the summer of 2025."
+    }
+  ],
+  "about_project": true
+}

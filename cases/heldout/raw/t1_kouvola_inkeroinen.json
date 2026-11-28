@@ -1,0 +1,477 @@
+{
+  "slug": "kouvola_inkeroinen",
+  "project": "Inkeroisten monitoimitalo",
+  "buyer": "Kouvolan kaupunki",
+  "buyer_business_id": "0161075-9",
+  "building_type": "school and early-childhood multi-purpose building (about 700 children)",
+  "work_type": "new build (wooden)",
+  "municipality": "Kouvolan kaupunki",
+  "evidence_ids": [
+    "ev_t1_kouvola_inkeroinen"
+  ],
+  "stated_completion": {
+    "text": "Rakennus luovutetaan tilaajalle eli Kouvolan kaupungille kesällä 2025 ... Uusi monitoimitalo otetaan käyttöön elokuussa 2025.",
+    "month": "2025-08",
+    "month_range": [
+      "2025-06",
+      "2025-08"
+    ],
+    "precision": "month (use) / season (handover)"
+  },
+  "signal_knowable_at": "2023-06-21",
+  "signal_knowable_basis": "in_document publication date of the evidence text",
+  "search": {
+    "filter": "organisationNationalRegistrationNumber eq '0161075-9', cpvCodes 39*, datePublished >= 2023-06-01 (24 months before the earliest month of the stated completion) to 2026-11-28, all notice types",
+    "extra": "plus text search of title/description for kalust*/irtokalust*/huonekalu*/sisustu* and project name, to list non-39 notices",
+    "dataset_check": "Viran notices.parquet checked by buyer_id; see notes"
+  },
+  "candidate_notices": [
+    {
+      "notice_number": "2023-131395",
+      "hilma_id": "OLD-131395",
+      "date_published": "2023-06-21",
+      "main_type": "ContractAwardNotices",
+      "type_code": "300",
+      "title": "Valkealan monitoimitalon irtokalusteet",
+      "cpv": "39000000 39160000 39161000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": 948600.0
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/131395",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-010530",
+      "hilma_id": "EF-10530",
+      "date_published": "2024-06-04",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Inkeroisten monitoimitalon irtokalusteet ja kalustesuunnittelu",
+      "cpv": "39000000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/10530",
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-016400",
+      "hilma_id": "EF-16400",
+      "date_published": "2024-11-07",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Inkeroisten monitoimitalon irtokalusteet ja kalustesuunnittelu",
+      "cpv": "39000000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": 800000.0
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/16400",
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-157663",
+      "hilma_id": "OLD-157663",
+      "date_published": "2025-05-21",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Katsomopenkit Kouvolan jäähalliin",
+      "cpv": "39110000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/157663",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-026007",
+      "hilma_id": "EF-26007",
+      "date_published": "2025-06-11",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Hygieniatuotteet, siivous- ja suurkeittiöaineet, siivousvälineet sekä jätesäkit ja pehmopaperit 2025-2027",
+      "cpv": "39800000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": true,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/26007",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-042128",
+      "hilma_id": "EF-42128",
+      "date_published": "2026-02-25",
+      "main_type": "PriorInformationNotices",
+      "type_code": "E1",
+      "title": "Tietopyyntö koskien mobiililavaa (Esiintymislava, siirrettävä)",
+      "cpv": "39150000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/42128",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-055694",
+      "hilma_id": "EF-55694",
+      "date_published": "2026-08-27",
+      "main_type": "ContractNotices",
+      "type_code": "E3",
+      "title": "Kaunisnurmen päiväkodin irtokalustehankinta",
+      "cpv": "39160000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/55694",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-055766",
+      "hilma_id": "EF-55766",
+      "date_published": "2026-08-28",
+      "main_type": "ContractNotices",
+      "type_code": "E3",
+      "title": "Urheilupuiston uimahallin irtokalustehankinta",
+      "cpv": "39000000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/55766",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-060102",
+      "hilma_id": "EF-60102",
+      "date_published": "2026-10-22",
+      "main_type": "ContractNotices",
+      "type_code": "E3",
+      "title": "Teatterin irtokalusteet",
+      "cpv": "39160000 39000000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/60102",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-061444",
+      "hilma_id": "EF-61444",
+      "date_published": "2026-11-08",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Keskuskeittiön keittiölaitteet ja kalusteet",
+      "cpv": "39700000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/61444",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-150318",
+      "hilma_id": null,
+      "date_published": "2024-10-24",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Koulukuljetukset Anjala-Inkeroinen-Ummeljoki 31.5.2025 saakka",
+      "cpv": "60000000 60140000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "title contains Inkeroinen as a place name only (school transport, winter maintenance)",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-057292",
+      "hilma_id": null,
+      "date_published": "2026-09-17",
+      "main_type": "ContractNotices",
+      "type_code": "E3",
+      "title": "Kouvolan kaupungin liikennealueiden talvikunnossapitotyöt 2026- 2027 (+1 optiovuosi) Anjala ja Inkeroinen länsi",
+      "cpv": "90620000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "title contains Inkeroinen as a place name only (school transport, winter maintenance)",
+      "mentions_project_in_description": false
+    }
+  ],
+  "first_match": {
+    "notice_number": "2024-010530",
+    "hilma_id": "EF-10530",
+    "date_published": "2024-06-04",
+    "main_type": "ContractNotices",
+    "type_code": "16",
+    "title": "Inkeroisten monitoimitalon irtokalusteet ja kalustesuunnittelu",
+    "cpv": "39000000",
+    "cpv_39": true,
+    "furniture_like": true,
+    "value": {
+      "estimated_value": null,
+      "result_total_amount": null
+    },
+    "framework_or_dps": false,
+    "cancelled": false,
+    "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/10530",
+    "names_project": true,
+    "names_project_basis": "project name in notice title",
+    "mentions_project_in_description": false
+  },
+  "buying_route": {
+    "verdict": "OPEN",
+    "action": "The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+    "own_frameworks_or_dps": [],
+    "joint_frameworks_naming_buyer": [],
+    "procurement_plans": [],
+    "past_open_calls_listed": [
+      {
+        "date": "2026-11-08",
+        "kind": "call",
+        "notice": "2026-061444",
+        "buyer": "Kouvolan kaupunki",
+        "title": "Keskuskeittiön keittiölaitteet ja kalusteet",
+        "url": "https://tarjouspalvelu.fi/kouvola?id=632718&tpk=e7e39597-c1de-4f13-ba31-ecc72f8ae5ee",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2026-10-22",
+        "kind": "call",
+        "notice": "2026-060102",
+        "buyer": "Kouvolan kaupunki",
+        "title": "Teatterin irtokalusteet",
+        "url": "https://tarjouspalvelu.fi/kouvola?id=628889&tpk=2ee4785d-9313-4e0e-b48c-5075fe7bafe9",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2026-08-28",
+        "kind": "call",
+        "notice": "2026-055766",
+        "buyer": "Kouvolan kaupunki",
+        "title": "Urheilupuiston uimahallin irtokalustehankinta",
+        "url": "https://tarjouspalvelu.fi/kouvola?id=599128&tpk=a64b30a9-0f65-42be-b6ed-5383db3f3c03",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2026-08-27",
+        "kind": "call",
+        "notice": "2026-055694",
+        "buyer": "Kouvolan kaupunki",
+        "title": "Kaunisnurmen päiväkodin irtokalustehankinta",
+        "url": "https://tarjouspalvelu.fi/kouvola?id=609263&tpk=b6b45388-ffcf-4376-94e9-eb741402a437",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2025-05-21",
+        "kind": "call",
+        "notice": "2025-157663",
+        "buyer": "Kouvolan kaupunki",
+        "title": "Katsomopenkit Kouvolan jäähalliin",
+        "url": "https://tarjouspalvelu.fi/kouvola?id=476398&tpk=67243695-ff59-4f3b-b8b3-15ed5eb08314",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2024-06-04",
+        "kind": "call",
+        "notice": "2024-010530",
+        "buyer": "Kouvolan kaupunki",
+        "title": "Inkeroisten monitoimitalon irtokalusteet ja kalustesuunnittelu",
+        "url": "https://tarjouspalvelu.fi/kouvola?id=500937&tpk=dd6d4a7c-466d-4444-a1bf-00fa96927039",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2023-03-19",
+        "kind": "call",
+        "notice": "2023-123256",
+        "buyer": "Kouvolan kaupunki",
+        "title": "Valkealan monitoimitalon irtokalusteet",
+        "url": "https://tarjouspalvelu.fi/kouvola?id=450352&tpk=9565792e-e744-4709-b571-7ac77e19b27a",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2023-03-11",
+        "kind": "call",
+        "notice": "2023-122488",
+        "buyer": "Kouvolan kaupunki",
+        "title": "Valkealan monitoimitalon irtokalusteet",
+        "url": "https://tarjouspalvelu.fi/kouvola?id=426946&tpk=cb88f283-b770-4fda-902f-f052730c64fd",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2022-06-22",
+        "kind": "call",
+        "notice": "2022-104091",
+        "buyer": "Kouvolan kaupunki",
+        "title": "Naukion päiväkodin irtokalusteet",
+        "url": "https://tarjouspalvelu.fi/kouvola?id=398732&tpk=415daf81-f187-4f7c-b7f3-f3c0ab695f16",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2021-09-09",
+        "kind": "call",
+        "notice": "2021-081571",
+        "buyer": "Kouvolan kaupunki",
+        "title": "KSAO:n lentokonealan monitoimityöpisteet sähkö- ja elektroniikkaopetukseen",
+        "url": "https://tarjouspalvelu.fi/kouvola?id=362766&tpk=56cd1418-7813-4914-a552-742ee0e41f03",
+        "type": "ContractNotices"
+      }
+    ],
+    "central_routes_available": [
+      {
+        "date": "2026-05-13",
+        "kind": "framework",
+        "notice": "2026-048920",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Toimistokalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=590003&tpk=1eba3a15-69b7-47ea-b8b9-5c9e9a07818d",
+        "type": "ContractNotices",
+        "period": "2026-05-13..2030-05-13",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2025-10-22",
+        "kind": "framework",
+        "notice": "2025-032476",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Hoivakalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=561496&tpk=4b5d5629-d4ed-4298-8754-80980a9c2573",
+        "type": "ContractNotices",
+        "period": "2025-10-22..2029-10-22",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-29",
+        "kind": "framework",
+        "notice": "2024-015981",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Lastenkalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+        "type": "ContractNotices",
+        "period": "2024-10-29..2028-10-28",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-08",
+        "kind": "DPS",
+        "notice": "2024-014972",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-06",
+        "kind": "DPS",
+        "notice": "2024-014945",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-04",
+        "kind": "DPS",
+        "notice": "2024-014909",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2025-12-31",
+        "period_basis": "years in title"
+      }
+    ],
+    "as_of": "2026-11-28"
+  },
+  "notes": "Handover stated as summer 2025, use from August 2025; month = August 2025.",
+  "candidate_notices_count": 12,
+  "dataset_check": "Dataset contains both notices: hilma:FI:10530_20240604 (competition) and hilma:FI:16400_20241107 (award), title names Inkeroinen, CPV 39000000.",
+  "first_match_note": "Call 2024-06-04 states 'Monitoimitalon käyttöönotto on 31.07.2025'. Award 2024-11-07: 800,000 EUR total, winners Lekolar-Printel, Martela-Keskus Offimar, F-inno (4 lots). Valkealan monitoimitalon irtokalusteet (2023-06-21) is a different project."
+}

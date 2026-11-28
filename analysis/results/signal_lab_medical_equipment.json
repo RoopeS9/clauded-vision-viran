@@ -1,0 +1,273 @@
+{
+ "id": "medical_equipment",
+ "hash": "612b26b4cfcc5b8651de16847ac1f08f9275da6936bfacc690db1e0c3576cba0",
+ "window": [
+  150.0,
+  365.0
+ ],
+ "n_test_candidates": 12,
+ "n_scored": 4,
+ "status": {
+  "left-censored (window opens before the dataset covers this source)": 8
+ },
+ "primary_level": "buyer",
+ "primary": {
+  "n_alerts": 4,
+  "n_buyers": 4,
+  "hits": 1,
+  "precision": 0.25,
+  "precision_wilson": [
+   0.045586062644636216,
+   0.6993639475573634
+  ],
+  "hits_first_match_only": 1,
+  "median_lead_days": 363,
+  "median_lead_ci": null,
+  "median_lag_from_anchor_days": 363,
+  "recall_universe": 1207,
+  "recall_foreseen": 1,
+  "recall": 0.0008285004142502071,
+  "recall_wilson": [
+   0.0001462618782553801,
+   0.004678151158098839
+  ],
+  "recall_buyers_universe": 1,
+  "recall_buyers_foreseen": 1,
+  "recall_buyers": 1.0,
+  "recall_buyers_wilson": [
+   0.20654329147389294,
+   1.0
+  ],
+  "placebo_random_offset": 0.005,
+  "placebo_shuffled_buyer": 0.645,
+  "p_vs_placebo": 0.0215
+ },
+ "coverage_of_alerts": {
+  "total_alerts": 72,
+  "before_test_period": 12,
+  "test_period": 12,
+  "scored": 4,
+  "right_censored_window_still_open": 48,
+  "right_censored_by_year": {
+   "2025": 2,
+   "2026": 46
+  }
+ },
+ "levels": {},
+ "table": [
+  {
+   "level": "buyer",
+   "window": "frozen window, middle half",
+   "lo": 203.75,
+   "hi": 311.25,
+   "n_alerts": 4,
+   "n_buyers": 4,
+   "hits": 0,
+   "precision": 0.0,
+   "precision_wilson": [
+    0.0,
+    0.48990002040399916
+   ],
+   "hits_first_match_only": 0,
+   "median_lead_days": null,
+   "median_lead_ci": null,
+   "median_lag_from_anchor_days": null,
+   "recall_universe": 1207,
+   "recall_foreseen": 0,
+   "recall": 0.0,
+   "recall_wilson": [
+    0.0,
+    0.0031726693235514867
+   ],
+   "recall_buyers_universe": 1,
+   "recall_buyers_foreseen": 0,
+   "recall_buyers": 0.0,
+   "recall_buyers_wilson": [
+    0.0,
+    0.7934567085261071
+   ],
+   "placebo_random_offset": 0.0025,
+   "placebo_shuffled_buyer": 0.335,
+   "p_vs_placebo": 1.0
+  },
+  {
+   "level": "buyer",
+   "window": "frozen window",
+   "lo": 150.0,
+   "hi": 365.0,
+   "n_alerts": 4,
+   "n_buyers": 4,
+   "hits": 1,
+   "precision": 0.25,
+   "precision_wilson": [
+    0.045586062644636216,
+    0.6993639475573634
+   ],
+   "hits_first_match_only": 1,
+   "median_lead_days": 363,
+   "median_lead_ci": null,
+   "median_lag_from_anchor_days": 363,
+   "recall_universe": 1207,
+   "recall_foreseen": 1,
+   "recall": 0.0008285004142502071,
+   "recall_wilson": [
+    0.0001462618782553801,
+    0.004678151158098839
+   ],
+   "recall_buyers_universe": 1,
+   "recall_buyers_foreseen": 1,
+   "recall_buyers": 1.0,
+   "recall_buyers_wilson": [
+    0.20654329147389294,
+    1.0
+   ],
+   "placebo_random_offset": 0.005,
+   "placebo_shuffled_buyer": 0.645,
+   "p_vs_placebo": 0.0215
+  },
+  {
+   "level": "buyer",
+   "window": "full horizon (20..365)",
+   "lo": 20.0,
+   "hi": 365.0,
+   "n_alerts": 4,
+   "n_buyers": 4,
+   "hits": 1,
+   "precision": 0.25,
+   "precision_wilson": [
+    0.045586062644636216,
+    0.6993639475573634
+   ],
+   "hits_first_match_only": 1,
+   "median_lead_days": 363,
+   "median_lead_ci": null,
+   "median_lag_from_anchor_days": 363,
+   "recall_universe": 1207,
+   "recall_foreseen": 1,
+   "recall": 0.0008285004142502071,
+   "recall_wilson": [
+    0.0001462618782553801,
+    0.004678151158098839
+   ],
+   "recall_buyers_universe": 1,
+   "recall_buyers_foreseen": 1,
+   "recall_buyers": 1.0,
+   "recall_buyers_wilson": [
+    0.20654329147389294,
+    1.0
+   ],
+   "placebo_random_offset": 0.25,
+   "placebo_shuffled_buyer": 0.6625,
+   "p_vs_placebo": 1.0
+  },
+  {
+   "level": "project",
+   "window": "frozen window, middle half",
+   "lo": 203.75,
+   "hi": 311.25,
+   "n_alerts": 4,
+   "n_buyers": 4,
+   "hits": 0,
+   "precision": 0.0,
+   "precision_wilson": [
+    0.0,
+    0.48990002040399916
+   ],
+   "hits_first_match_only": 0,
+   "median_lead_days": null,
+   "median_lead_ci": null,
+   "median_lag_from_anchor_days": null,
+   "recall_universe": 1207,
+   "recall_foreseen": 0,
+   "recall": 0.0,
+   "recall_wilson": [
+    0.0,
+    0.0031726693235514867
+   ],
+   "recall_buyers_universe": 1,
+   "recall_buyers_foreseen": 0,
+   "recall_buyers": 0.0,
+   "recall_buyers_wilson": [
+    0.0,
+    0.7934567085261071
+   ],
+   "placebo_random_offset": 0.0025,
+   "placebo_shuffled_buyer": 0.0,
+   "p_vs_placebo": 1.0
+  },
+  {
+   "level": "project",
+   "window": "frozen window",
+   "lo": 150.0,
+   "hi": 365.0,
+   "n_alerts": 4,
+   "n_buyers": 4,
+   "hits": 1,
+   "precision": 0.25,
+   "precision_wilson": [
+    0.045586062644636216,
+    0.6993639475573634
+   ],
+   "hits_first_match_only": 1,
+   "median_lead_days": 363,
+   "median_lead_ci": null,
+   "median_lag_from_anchor_days": 363,
+   "recall_universe": 1207,
+   "recall_foreseen": 1,
+   "recall": 0.0008285004142502071,
+   "recall_wilson": [
+    0.0001462618782553801,
+    0.004678151158098839
+   ],
+   "recall_buyers_universe": 1,
+   "recall_buyers_foreseen": 1,
+   "recall_buyers": 1.0,
+   "recall_buyers_wilson": [
+    0.20654329147389294,
+    1.0
+   ],
+   "placebo_random_offset": 0.005,
+   "placebo_shuffled_buyer": 0.0,
+   "p_vs_placebo": 0.0215
+  },
+  {
+   "level": "project",
+   "window": "full horizon (20..365)",
+   "lo": 20.0,
+   "hi": 365.0,
+   "n_alerts": 4,
+   "n_buyers": 4,
+   "hits": 1,
+   "precision": 0.25,
+   "precision_wilson": [
+    0.045586062644636216,
+    0.6993639475573634
+   ],
+   "hits_first_match_only": 1,
+   "median_lead_days": 363,
+   "median_lead_ci": null,
+   "median_lag_from_anchor_days": 363,
+   "recall_universe": 1207,
+   "recall_foreseen": 1,
+   "recall": 0.0008285004142502071,
+   "recall_wilson": [
+    0.0001462618782553801,
+    0.004678151158098839
+   ],
+   "recall_buyers_universe": 1,
+   "recall_buyers_foreseen": 1,
+   "recall_buyers": 1.0,
+   "recall_buyers_wilson": [
+    0.20654329147389294,
+    1.0
+   ],
+   "placebo_random_offset": 0.25,
+   "placebo_shuffled_buyer": 0.0,
+   "p_vs_placebo": 1.0
+  }
+ ],
+ "guidance": [
+  "For fewer false negatives (missed follow-on tenders), widen the window to full horizon (20..365) (recall 100% -> 100% - no gain on this data; precision 25% -> 25%, placebo 0% -> 25%). Cost: more alerts that fire without a matching tender, and each extra point of precision gained that the placebo also reaches is not real.",
+  "For fewer false positives (alerts with no follow-on), narrow the window to frozen window, middle half (precision 25% -> 0%, recall 100% -> 0%) or require the same project (title tokens) as well as the same buyer (precision 25% -> 25%, recall 100% -> 100%). Cost: recall falls, so more follow-on tenders are missed."
+ ]
+}

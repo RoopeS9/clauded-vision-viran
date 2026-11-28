@@ -1,0 +1,88 @@
+{
+  "project": "Karhulan paloasema (main fire station of southern Kymenlaakso), new build (about EUR 16 million)",
+  "buyer": "Kymenlaakson hyvinvointialue",
+  "buyer_business_id": "3221311-5",
+  "other_parties": [],
+  "building_type": "fire and rescue station",
+  "work_type": "new build",
+  "evidence_ids": [
+    "ev_t4_karhula_paloasema"
+  ],
+  "stated_completion": {
+    "text": "Karhulan paloasema valmistuu elokuussa",
+    "month": "2025-08",
+    "month_note": "year 2025 from 'Karhulassa valmistuu vuonna 2025 ... uusi paloasema', month from 'Karhulan paloasema valmistuu elokuussa'",
+    "quote": "Karhulassa valmistuu vuonna 2025 uimahallin peruskorjaus ja hyvinvointialueen uusi paloasema."
+  },
+  "signal_knowable_at": "2024-12-23",
+  "signal_date_basis": "in_document (dateline in saved snapshot)",
+  "search_window": {
+    "cpv_prefix": "39",
+    "buyer_ids_searched": [
+      "3221311-5"
+    ],
+    "from": "30 months before stated completion month (2023-02-01)",
+    "to": "2026-11-28"
+  },
+  "searches_run": [
+    "Hilma eforms search by organisationNationalRegistrationNumber with cpvCodes 39* from the window start to 2026-11-28",
+    "Hilma full-text searches across all buyers for the project and building names, address and furniture words (kalust*, irtokalust*, huonekalu*, sisustu*)",
+    "full notice (base64 eForms XML) read for the award-only case and for the one ambiguous earlier Sedu call (EF-3601)",
+    "buying_route.py as of 2026-11-28 and as of the signal date",
+    "Viran dataset (notices.parquet) by buyer id, project name and furniture title words"
+  ],
+  "candidate_notices": [],
+  "first_match": null,
+  "first_match_note": "No furniture or fit-out call naming the Karhula fire station found: no CPV 39 notices at all by Kymenlaakson hyvinvointialue (302 notices since 2023-02 checked by business ID 3221311-5; only vehicle, alarm and oil-spill items from the rescue service); Hilma full-text searches for the station name and for fire-station plus furniture words across all buyers found nothing. A call-off under Hansel's DPS would not be visible.",
+  "dataset_check": {
+    "viran_dataset_hits": [],
+    "note": "Viran dataset FI coverage is thin before Dec 2025; none of the Hilma furniture notices above for these projects are in it. Hilma API is the primary source."
+  },
+  "buying_route": {
+    "tool": "buying_route.py --buyer (as-of 2026-11-28) and as-of the signal date",
+    "tool_verdict": "UNCLEAR",
+    "tool_verdict_as_of_signal_date": "UNCLEAR",
+    "own_frameworks_or_dps_as_of_signal": [],
+    "past_open_calls_as_of_signal": [],
+    "central_routes_as_of_signal": [
+      {
+        "date": "2024-10-29",
+        "kind": "framework",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Lastenkalusteet",
+        "period": "2024-10-29..2028-10-28"
+      },
+      {
+        "date": "2024-10-08",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+        "period": "2021-01-01..2027-12-31"
+      },
+      {
+        "date": "2024-10-06",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+        "period": "2021-01-01..2027-12-31"
+      },
+      {
+        "date": "2024-10-04",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "period": "2021-01-01..2025-12-31"
+      },
+      {
+        "date": "2024-10-02",
+        "kind": "DPS",
+        "buyer": "Hansel Oy",
+        "title": "Toimitilakalusteet 2021–2025 (DPS)",
+        "period": "2021-01-01..2025-12-31"
+      }
+    ],
+    "assessed_route": "UNCLEAR",
+    "assessment_note": "Tool verdict UNCLEAR: no route of the buyer's own, only central routes (Hansel DPS, Tuomi) that it could use."
+  },
+  "notes": "Fire station; furniture needs are small and may be bought outside Hilma or via DPS."
+}

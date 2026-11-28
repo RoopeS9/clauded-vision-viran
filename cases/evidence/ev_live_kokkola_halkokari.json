@@ -1,0 +1,59 @@
+{
+  "evidence": {
+    "id": "ev_live_kokkola_halkokari",
+    "source_type": "other",
+    "url": "https://www.luja.fi/2026/08/27/lujatalo-valittu-halkokarin-koulu-ja-paivakotihankkeen-toteuttajaksi/",
+    "title": "Lujatalo valittu Halkokarin koulu- ja päiväkotihankkeen toteuttajaksi",
+    "publisher": "Luja-yhtiöt (Lujatalo)",
+    "language": "fi",
+    "published_at": "2026-08-27",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/7fe2dc39de07.txt",
+    "excerpt": "Hankkeen valmistelut ovat jo käynnissä alueella. Vanhojen rakennusten purkutyöt on jo tehty ja varsinaisten rakennustöiden on tarkoitus alkaa syyskuussa 2026. Kohde valmistuu keväällä 2028.",
+    "excerpt_en": "Preparations are under way. The old buildings have been demolished and the actual construction work is due to start in September 2026. The building will be completed in spring 2028.",
+    "facts": [
+      {
+        "key": "supplier",
+        "value": "Lujatalo Oy (main contractor), client Kokkolan kaupunki",
+        "quote": "Rakennuttaja: Kokkolan kaupunki Toteuttaja: Lujatalo Oy"
+      },
+      {
+        "key": "budget_eur",
+        "value": "28000000",
+        "quote": "Hankkeen arvo on noin 28 miljoonaa euroa."
+      },
+      {
+        "key": "scope_item",
+        "value": "New three-storey school and daycare, c. 9,700 m2, early childhood, pre-primary and grades 1-9 under one roof",
+        "quote": "Noin 9 700 neliömetrin laajuinen uudisrakennus kokoaa saman katon alle varhaiskasvatuksen, esiopetuksen sekä perusopetuksen luokat 1-9."
+      },
+      {
+        "key": "expected_completion",
+        "value": "2028-04",
+        "quote": "Valmistuminen: 04/2028"
+      },
+      {
+        "key": "other",
+        "value": "published 2026-08-27",
+        "quote": "Julkaistu: 27.08.2026"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "groundbreaking",
+      "date": "2026-09-01",
+      "date_is_forecast": false,
+      "quote": "varsinaisten rakennustöiden on tarkoitus alkaa syyskuussa 2026"
+    },
+    {
+      "stage": "expected_completion",
+      "date": "2028-04-30",
+      "date_is_forecast": true,
+      "quote": "Valmistuminen: 04/2028"
+    }
+  ],
+  "about_project": true
+}

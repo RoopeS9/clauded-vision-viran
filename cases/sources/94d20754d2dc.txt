@@ -1,0 +1,242 @@
+# url: https://www.hankintailmoitukset.fi/fi/public/procedure/38853/enotice/59741/
+# retrieved_at: 2026-11-28
+# source: Hilma API /avp-eforms/external-read/v1/notice/59741 (base64 eForms XML), decoded and flattened to 'Element [attributes]: text'; contact persons omitted
+
+Hilma notice id: 59741
+Notice number: 2026-059741
+Hilma datePublished: 2026-10-19T07:31:18Z
+Published (Helsinki date): 2026-10-19
+
+TransmissionDate: 2026-10-19+00:00
+TransmissionTime: 07:16:17+00:00
+SubTypeCode [notice-subtype]: E3
+WebsiteURI: http://www.oikeus.fi/markkinaoikeus
+ID [organization]: ORG-0001
+Name [ENG]: Markkinaoikeus
+StreetName: Radanrakentajantie 5
+CityName: Helsinki
+PostalZone: 00520
+CountrySubentityCode [nuts]: FI1B1
+IdentificationCode [country]: FIN
+CompanyID: 3006157-6
+AcquiringCPBIndicator: false
+AwardingCPBIndicator: false
+WebsiteURI: http://www.tuni.fi/en
+ID [organization]: ORG-0002
+Name [ENG]: Tampere University Foundation sr
+CityName: Tampere
+PostalZone: 33100
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+CompanyID: 2844561-8
+WebsiteURI: http://hankintailmoitukset.fi
+ID [organization]: ORG-0003
+Name [ENG]: Hansel Oy (Hilma)
+StreetName: Mannerheiminaukio 1a
+CityName: Helsinki
+PostalZone: 00100
+CountrySubentityCode [nuts]: FI1B1
+IdentificationCode [country]: FIN
+CompanyID: FI09880841
+UBLVersionID: 2.3
+CustomizationID: eforms-sdk-1.13
+ID [notice-id]: 5a1605c6-9981-4994-b0de-9715deb4b69d
+ContractFolderID: 5267e235-c776-4cda-bc5e-f5d7cb9f0c4e
+ContractNotice/IssueDate: 2026-10-19+03:00
+IssueTime: 10:31:18+03:00
+VersionID: 01
+RegulatoryDomain: other
+NoticeTypeCode [competition]: cn-standard
+NoticeLanguageCode: ENG
+PartyTypeCode [buyer-legal-type]: body-pl
+ID [organization]: ORG-0002
+ServiceTypeCode [organisation-role]: ted-esen
+ID [organization]: ORG-0003
+TendererRequirementTypeCode [exclusion-grounds-source]: epo-procurement-document
+MaximumLotsAwardedNumeric: 3
+MaximumLotsSubmittedNumeric: 3
+ProcedureCode [procurement-procedure-type]: open
+ID: TAU/6180/2026
+Name [ENG]: Freeze dryers and vacuum ovens (for new laboratory facility)
+Description [ENG]: Tampere University Foundation sr is inviting tenders,
+for Freeze dryers and vacuum ovens.
+ProcurementTypeCode [contract-nature]: supplies
+Note [ENG]: Tampere University wants to procure:
+
+= = =
+
+Part 1: Freeze dryer, type #1 (1 unit)
+Part 2: Freeze dryer, type #2 (1 unit)
+Part 3: Vacuum ovens with vacuum pumps (4 units)
+
+= = =
+
+Independent, partial bids for all parts are allowed.
+When bidding to more than one part, individual bids for parts are requested to be included in tender materials, for comparison and documentation purpose.
+
+Separate contracts will be prepared with the winning party of each part. 
+
+Equipment is going to be located in brand new laboratory facility called 'Noodi' (new building at Hervanta campus, Tampere).
+
+= = =
+
+PRICING:
+
+Guidance / contracting authority's indicative expectation for all parts in total: 
+95 000 - 115 000 € (excl. VAT).
+ItemClassificationCode [cpv]: 38000000
+ItemClassificationCode [cpv]: 42300000
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+ID [Lot]: LOT-0001
+FundingProgramCode [eu-funded]: no-eu-funds
+MultipleTendersCode [permission]: allowed
+GuaranteeTypeCode [tender-guarantee-required]: false
+ID: Link to procurement documents
+DocumentType: non-restricted-document
+URI: https://tarjouspalvelu.fi/tuni?id=632329&tpk=fc2ca9f7-a45e-4fc0-8ded-45c8b59c5f6c
+TendererRequirementTypeCode [selection-criteria-source]: epo-procurement-document
+ExecutionRequirementCode [einvoicing]: allowed
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 50
+AwardingCriterionTypeCode [award-criterion-type]: price
+Name [ENG]: Price
+Description [ENG]: Comparison price
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 30
+AwardingCriterionTypeCode [award-criterion-type]: quality
+Name [ENG]: Warranty and support
+Description [ENG]: Warranty and support
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 20
+AwardingCriterionTypeCode [award-criterion-type]: quality
+Name [ENG]: Technical properties
+Description [ENG]: Technical properties
+EndpointID: https://tarjouspalvelu.fi/tuni?id=632329&tpk=fc2ca9f7-a45e-4fc0-8ded-45c8b59c5f6c
+DurationMeasure: 3
+ID [organization]: ORG-0001
+ID: ENG
+ElectronicOrderUsageIndicator: false
+ElectronicPaymentUsageIndicator: true
+SubmissionMethodCode [esubmission]: required
+TenderSubmissionDeadlinePeriod/EndDate: 2026-11-10+00:00
+TenderSubmissionDeadlinePeriod/EndTime: 10:00:00+00:00
+AdditionalInformationRequestPeriod/EndDate: 2026-11-02+00:00
+AdditionalInformationRequestPeriod/EndTime: 10:00:00+00:00
+AuctionConstraintIndicator: false
+ContractingSystemTypeCode [dps-usage]: none
+ContractingSystemTypeCode [framework-agreement]: none
+ID: 1-0
+Name [ENG]: Freeze dryer (#1)
+Description [ENG]: Freeze dryer, type #1
+ProcurementTypeCode [contract-nature]: supplies
+SMESuitableIndicator: true
+ItemClassificationCode [cpv]: 38000000
+ItemClassificationCode [cpv]: 42300000
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+PlannedPeriod/StartDate: 2026-12-01+02:00
+DescriptionCode [Duration]: UNLIMITED
+ID [Lot]: LOT-0002
+FundingProgramCode [eu-funded]: no-eu-funds
+MultipleTendersCode [permission]: allowed
+GuaranteeTypeCode [tender-guarantee-required]: false
+ID: Link to procurement documents
+DocumentType: non-restricted-document
+URI: https://tarjouspalvelu.fi/tuni?id=632329&tpk=fc2ca9f7-a45e-4fc0-8ded-45c8b59c5f6c
+TendererRequirementTypeCode [selection-criteria-source]: epo-procurement-document
+ExecutionRequirementCode [einvoicing]: allowed
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 50
+AwardingCriterionTypeCode [award-criterion-type]: price
+Name [ENG]: Price
+Description [ENG]: Comparison price
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 20
+AwardingCriterionTypeCode [award-criterion-type]: quality
+Name [ENG]: Warranty and support
+Description [ENG]: Warranty and support
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 30
+AwardingCriterionTypeCode [award-criterion-type]: quality
+Name [ENG]: Technical properties
+Description [ENG]: Technical properties
+EndpointID: https://tarjouspalvelu.fi/tuni?id=632329&tpk=fc2ca9f7-a45e-4fc0-8ded-45c8b59c5f6c
+DurationMeasure: 3
+ID [organization]: ORG-0001
+ID: ENG
+ElectronicOrderUsageIndicator: false
+ElectronicPaymentUsageIndicator: true
+SubmissionMethodCode [esubmission]: required
+TenderSubmissionDeadlinePeriod/EndDate: 2026-11-10+00:00
+TenderSubmissionDeadlinePeriod/EndTime: 10:00:00+00:00
+AdditionalInformationRequestPeriod/EndDate: 2026-11-02+00:00
+AdditionalInformationRequestPeriod/EndTime: 10:00:00+00:00
+AuctionConstraintIndicator: false
+ContractingSystemTypeCode [dps-usage]: none
+ContractingSystemTypeCode [framework-agreement]: none
+ID: 2-1
+Name [ENG]: Freeze dryer (#2)
+Description [ENG]: Freeze dryer, type #2
+ProcurementTypeCode [contract-nature]: supplies
+SMESuitableIndicator: true
+ItemClassificationCode [cpv]: 38000000
+ItemClassificationCode [cpv]: 42300000
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+PlannedPeriod/StartDate: 2026-12-01+02:00
+DescriptionCode [Duration]: UNLIMITED
+ID [Lot]: LOT-0003
+FundingProgramCode [eu-funded]: no-eu-funds
+MultipleTendersCode [permission]: allowed
+GuaranteeTypeCode [tender-guarantee-required]: false
+ID: Link to procurement documents
+DocumentType: non-restricted-document
+URI: https://tarjouspalvelu.fi/tuni?id=632329&tpk=fc2ca9f7-a45e-4fc0-8ded-45c8b59c5f6c
+TendererRequirementTypeCode [selection-criteria-source]: epo-procurement-document
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 50
+AwardingCriterionTypeCode [award-criterion-type]: price
+Name [ENG]: Price
+Description [ENG]: Comparison price
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 10
+AwardingCriterionTypeCode [award-criterion-type]: quality
+Name [ENG]: Warranty
+Description [ENG]: Warranty
+ParameterNumeric: 40
+AwardingCriterionTypeCode [award-criterion-type]: quality
+Name [ENG]: Technical properties
+Description [ENG]: Technical properties
+EndpointID: https://tarjouspalvelu.fi/tuni?id=632329&tpk=fc2ca9f7-a45e-4fc0-8ded-45c8b59c5f6c
+DurationMeasure: 3
+ID [organization]: ORG-0001
+ID: ENG
+SubmissionMethodCode [esubmission]: required
+TenderSubmissionDeadlinePeriod/EndDate: 2026-11-10+00:00
+TenderSubmissionDeadlinePeriod/EndTime: 10:00:00+00:00
+AdditionalInformationRequestPeriod/EndDate: 2026-11-02+00:00
+AdditionalInformationRequestPeriod/EndTime: 10:00:00+00:00
+AuctionConstraintIndicator: false
+ContractingSystemTypeCode [dps-usage]: none
+ContractingSystemTypeCode [framework-agreement]: none
+ID: 3-2
+Name [ENG]: Vacuum ovens with vacuum pumps
+Description [ENG]: Vacuum ovens with vacuum pumps
+ProcurementTypeCode [contract-nature]: supplies
+SMESuitableIndicator: true
+ItemClassificationCode [cpv]: 38000000
+ItemClassificationCode [cpv]: 42300000
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+PlannedPeriod/StartDate: 2026-12-01+02:00
+DescriptionCode [Duration]: UNLIMITED
+ApplicableLegislationCode [applicable-legislation-national]: procurement-legislation
+PredictedValueConstraintIndicator: true
+IsEUApplicableConstraintIndicator: false
+ParentObject: LOT-0001
+Identifier: QQ/26/038853/001
+ParentObject: LOT-0002
+Identifier: QQ/26/038853/002
+ParentObject: LOT-0003
+Identifier: QQ/26/038853/003

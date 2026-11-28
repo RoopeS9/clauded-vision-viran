@@ -21,20 +21,20 @@ ST01:
     "33": medical equipment
     "44": signage, fittings
     "37": sports equipment
-  match_rule: Same buyer (normalised name) AND a distinctive project-name word repeated in the later title (matcher_v2 below).
+  match_rule: Same buyer (business ID or full normalised name) AND a distinctive project-name word repeated in the later title (matcher_v3 below).
   applies_to: Whole-building tenders (CPV 4521x, 45453, 45454). Low-furniture assets (pools, sports halls, depots, parking, bridges) start at low confidence for CPV 39.
-  likelihood: { followed_up: "45/86", rate: 0.52, source: "furniture-relevant whole-building tenders started by 2024, fit-out within 36 months; a floor, older years are thin" }
-  lag: { median_months: 22, iqr_months: [13, 29], n: 45, cap_months: 36, source: "notices.parquet, first construction notice -> first fit-out notice, matcher_v2" }
+  likelihood: { followed_up: "50/86", rate: 0.58, source: "furniture-relevant whole-building tenders started by 2024, same-project fit-out within 36 months; matcher_v3 (business ID or full name), spot check 18/20 correct. Held-out 2022-23 starts: 11/20 (55%). A floor; older years are thin. analysis/results/st01_recomputed.md" }
+  lag: { median_months: 22, iqr_months: [13, 29], n: 50, cap_months: 36, source: "notices.parquet, first construction notice -> first fit-out notice, matcher_v3; exact IQR 12.7-28.5. Held-out (analysis/results/heldout_st01.md): median 28.5 mo (n=11), and a dated window did not beat a random one (6/20 vs 27% placebo), so state the horizon (within 3 years), not a date." }
   superseded: "v0 strict matcher (3 shared words, 900-day cap): median 17, IQR 8-23, n=50. Missed most fit-outs; do not use."
-  by_work_type:         # matcher v2: normalized buyer name + distinctive project-name token, lag <= 36 months
-    extension:  { followed_up: "17/26", median_lag_months: 21 }
-    renovation: { followed_up: "16/41", median_lag_months: 24 }
-    new_build:  { followed_up: "18/33", median_lag_months: 24 }
+  by_work_type:         # matcher v3: business ID or full normalised buyer name + distinctive project-name token, lag <= 36 months
+    extension:  { followed_up: "19/26", median_lag_months: 21 }
+    renovation: { followed_up: "14/37", median_lag_months: 24 }
+    new_build:  { followed_up: "17/23", median_lag_months: 25 }
     note: >
       Whole-building tenders started by 2024. Rates are floors: pre-2025 notices are thin in the dataset.
-      Spot check of new-build matches: ~16 of 18 look right. Supersedes the strict-matcher figures (15-46%, 7-16 months).
-  matcher_v2:
-    buyer: "normalize name (strip accents/punctuation, first 3 words); buyer_id alone splits one municipality into several"
+      Spot check of 20 random matches (matcher v3): 18 correct; errors were sibling buildings of one buyer. Supersedes matcher v2 (45/86) and the strict-matcher figures (15-46%, 7-16 months).
+  matcher_v3:
+    buyer: "same normalised business ID (country prefix, spaces, dashes stripped) OR same full normalised name; union-find over both. v2 (first 3 name words) merged distinct buyers."
     title: ">=3 shared 6-char stems, or >=2 incl. one distinctive stem (<0.3% of titles), or one distinctive stem >=6 chars"
 
 ST02:
@@ -50,7 +50,17 @@ ST02:
     fr: [livraison prévue, ouverture prévue, mise en service]
     es: [finalización prevista, apertura prevista, puesta en marcha]
   follow_on: same as ST01
-  lag: { months_before_completion: [0, 9], source: "hypothesis set on worked examples only (Neumarkt: call 0.5 months before completion; Ikaalinen: ~5 months). Calibrate on the training split before scoring." }
+  lag:
+    months_before_completion: [0, 9]     # default, used for buyers or CPV divisions outside the override (e.g. Neumarkt, DE; Noodi lab equipment, CPV 38)
+    source: "hypothesis set on worked examples only (Neumarkt: call 0.5 months before completion; Ikaalinen: ~5 months). Not calibrated; kept for non-Finnish buyers."
+    by_country:                          # per-buyer-country, per-CPV-division override; verify.registry_window(entry, sign, country, cpv_division) picks it
+      FI:
+        cpv_divisions: ["39"]               # fitted on furniture calls only; other divisions (e.g. 38 lab equipment) keep the default
+        months_before_completion: [8, 17]    # window = completion - 17 months .. completion - 8 months
+        source: "Finnish round-2 window, frozen in 45c5385 before any round-2 case was collected: p10..p90 of 7 Finnish training points (-16.3..-8.5 months), rounded outward; fitted on round 1 + Noodi + Ikaalinen. Held-out round 2: timing 3/4 = 75% (pass, n tiny; 3/12 overall). Promote to calibrated at >= 20 visible dated calls (third round). cases/heldout/RESULTS.md, cases/heldout/r2/PROTOCOL.md"
+  history:
+    - "Round 1 (rule 0..9 months, later -14..+3 dataset proxy; frozen 8991bca): FAILED on 17 Finnish buildings, 1/17 inside the window (random baseline 5%). The proxy came from a mostly German dataset; Finnish furniture calls came about a year before completion. cases/heldout/RESULTS.md"
+    - "Round 2 (FI override -17..-8 months, frozen 45c5385): timing 3/4 inside the window, pass. Still a hypothesis."
 
 ST03:
   name: Political decision with budget
@@ -136,3 +146,27 @@ ST10:
   sources: [procurement_notice]
   note: Hilma's search index carries procurement plans (isPlan) and links calls to them ("Previous Planning Identifier"). Kauramäki had a planned-procurement notice on 15 Mar 2026, two months before its call.
   lag: { rule: "call 0..12 months after the plan", source: "to be calibrated; dataset prior_info -> call median 56 days (n=146)" }
+
+ST11:
+  name: Temporary premises needed
+  stage: temporary_premises_needed
+  status: hypothesis
+  fires_when: >
+    A council report, project plan, school or daycare news item or construction notice states that a building will be
+    emptied for renovation or replacement and its users must move to temporary premises (väistötilat) before work starts,
+    ideally with a move-out date, a pupil/child/staff count or a stated rental period.
+  sources: [council_minutes, municipal_news, project_plan, procurement_notice, needs_assessment]
+  cues:
+    fi: [väistötila, väistötilat, väistötilaratkaisu, "siirtyvät väistötiloihin", moduulitilat, paviljonki, "tilapäiset tilat"]
+    sv: [evakueringslokaler, "tillfälliga lokaler", paviljong, moduler]
+    de: [Ausweichquartier, Interimsgebäude, Containerlösung, Übergangslösung, Modulbau, Schulcontainer]
+    en: ["temporary premises", "swing space", decant, "modular classrooms", "temporary accommodation"]
+    no: [midlertidige lokaler, paviljong, brakke]
+  follow_on:            # CPV division -> what
+    "44": modular and prefabricated buildings (rental or purchase; 44211)
+    "45": site preparation, foundations, connections for the units
+    "70": rental of the premises when the units are leased as a service
+  note: >
+    Distinct from ST07 (a later phase mentioned in tender documents). ST11 dates the need for temporary premises itself,
+    which must be in place before the vacated building's construction can start, so it usually precedes the ST01 construction call.
+  lag: { rule: "temporary-premises call 3..12 months before the planned move-out date", source: "hypothesis set on reasoning only; backtest on Hilma/Viran väistötila calls matched to the same buyer's later construction call" }

@@ -1,0 +1,86 @@
+{
+  "schema": "live_prediction.v1",
+  "made_as_of": "2026-11-28",
+  "split": "live",
+  "status": "open (not scored)",
+  "project": {
+    "name": "OYS L-rakennus: child psychiatry and hospital school (Oulu University Hospital campus)",
+    "asset_type": "hospital_school_and_child_psychiatry",
+    "work_type": "new_build",
+    "scope": "c. 3,000 gross m2, replaces old children's clinic, joined to protected L4 part",
+    "contractor": "NCC",
+    "value_eur": 10000000,
+    "value_basis": "NCC release 2026-06-16: target cost 'noin 10 miljoonaa euroa'",
+    "construction_start": "summer 2026",
+    "completion_stated": "in use autumn 2027"
+  },
+  "buyer": {
+    "name": "Pohjois-Pohjanmaan hyvinvointialue (Pohde)",
+    "business_id": "3221326-2",
+    "country": "FI"
+  },
+  "evidence_ids": [
+    "ev_live_pohde_l_talo"
+  ],
+  "signals": [
+    {
+      "id": "sig_pohde_completion",
+      "type": "ST02",
+      "knowable_at": "2026-06-16",
+      "evidence": [
+        "ev_live_pohde_l_talo"
+      ],
+      "rule_trace": [
+        "NCC press release dated 16.6.2026 names buyer Pohde and the L building",
+        "States 'Uudisrakennus on tarkoitus ottaa käyttöön syksyllä 2027'",
+        "Autumn mapped to 2027-11-30 (same convention as the Ikaalinen case)"
+      ]
+    }
+  ],
+  "prediction": {
+    "cpv_division": "39",
+    "label": "Loose furniture for the new building",
+    "window": {
+      "earliest": "2026-06-30",
+      "latest": "2027-03-30"
+    },
+    "window_basis": "ST02: expected completion (autumn 2027) minus 8..17 months (Finnish round-2 window, registry ST02 lag.by_country.FI)",
+    "anchor": {
+      "signal": "ST02",
+      "date": "2027-11-30",
+      "basis": "in use autumn 2027"
+    },
+    "stage_level": "L4"
+  },
+  "traffic_light": {
+    "supplier_profile": "sup_demo_furniture_fi",
+    "as_of": "2026-11-28",
+    "light": "yellow",
+    "timing_light": "green",
+    "arithmetic": {
+      "today": "2026-11-28",
+      "days_to_window_start": -151,
+      "months_to_window_start": -4.96,
+      "days_to_window_end": 122,
+      "runway_months": [
+        1,
+        6
+      ],
+      "window": "2027-11-30 minus 17 months = 2026-06-30; 2027-11-30 minus 8 months = 2027-03-30",
+      "rule": "window opened 2026-06-30 (151 days ago) and closes 2027-03-30 (122 days left); verify.py triage_light: stage L4 >= L3 and window start -4.96 months away <= 6 -> green while the window is open"
+    },
+    "reason": "The window opened 2026-06-30 and closes 2027-03-30: no call seen, act now. Held at yellow for a supplier outside the buyer's framework (ST09 cap); for a holder it is green now."
+  },
+  "buying_route": {
+    "file": "cases/evidence/route_live_pohde_l_talo.json",
+    "verdict": "OPEN (tool output) -> FRAMEWORK likely (manual correction)",
+    "note": "buying_route.py returned OPEN: Pohde ran 7 own open furniture calls 2023-2024 (e.g. OYS2030 F-rakennuksen irtokalusteet, 2024-05-25). It missed that Monetra Oulu Oy's framework 'Irtokalusteiden hankinta' (Hilma 2024-012969 / 2024-015758, period assumed 2024-08..2028-08) lists 'Pohjois-Pohjanmaan hyvinvointialue' among participating buyers (the tool's joint search stops at the hyphen in the first name word). So the L building may be a call-off. Unconfirmed: ask Pohde."
+  },
+  "no_tender_yet_check": "Hilma search by business id 3221326-2, CPV 39*, since 2025-06-01: 2 notices (a lab-supplies award with 39 sub-codes 2026-04-15; Pukukaapit 2025-09-30). No furniture call for the L building.",
+  "supplier_action": "Ask Pohde (OYS 2030 programme) whether L-building furniture goes through the Monetra framework or an open call, same day. Not a holder: partner with a Monetra holder now and watch the framework's re-tender (period ends about Aug 2028). Holder: act now, the window has been open since 30 Jun 2026 and closes 30 Mar 2027.",
+  "pitch_sentence": "OYS's EUR 10M child psychiatry and hospital-school building (NCC) opens autumn 2027; its furniture window opened 30 June 2026 and closes 30 March 2027, and the twist is that Pohde may buy it through a framework, which is exactly the check the route step makes.",
+  "caveats": [
+    "ST02 window uses the Finnish round-2 override (8..17 months before completion; registry lag.by_country.FI). It is still a hypothesis: held-out round 2 hit 3/4 on dated calls (3/12 overall) and round 1 with the old rule failed (1/17). Live prediction, not a scored case. made_as_of 2026-11-28; only evidence published on or before that date is used."
+  ],
+  "slug": "pohde_l_talo"
+}

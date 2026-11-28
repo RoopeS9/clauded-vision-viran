@@ -1,0 +1,12 @@
+{
+  "frozen_at": "2026-11-28",
+  "round": 2,
+  "signal_type": "ST02",
+  "anchor": "last day of the stated completion period (see ../PROTOCOL.md); anchor table written before outcomes are read",
+  "window_months": {"from": -17, "to": -8},
+  "window_source": "p10..p90 of Finnish training points [-17.4, -15.6, -15.2, -14.9, -13.6, -8.6, -8.3] = -16.3..-8.5, rounded outward",
+  "training": ["round 1 visible calls: t1_kouvola_inkeroinen, t1_lieto_keskuskoulu, t1_rovaniemi_vaaranlampi, t2_oys_f, t2_oulu_saari", "cases/noodi_research_hub.json", "cases/ikaalinen_school.json"],
+  "outcome_cpv_prefix": "39",
+  "evaluated_as_of": "2026-11-28",
+  "pass": {"primary": "timing hit rate among visible named calls >= 0.60"}
+}

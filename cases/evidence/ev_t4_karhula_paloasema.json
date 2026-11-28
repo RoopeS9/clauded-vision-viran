@@ -1,0 +1,43 @@
+{
+  "evidence": {
+    "id": "ev_t4_karhula_paloasema",
+    "source_type": "local_news",
+    "url": "https://yle.fi/a/74-20132667",
+    "title": "Paloasema, päiväkoteja ja Karhulan uimahallin remontti – listasimme, mitä Kotkassa rakennetaan ensi vuonna",
+    "publisher": "Yle",
+    "language": "fi",
+    "published_at": "2024-12-23",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "parallel",
+    "snapshot": "cases/sources/165407137821.txt",
+    "excerpt": "Karhulassa valmistuu vuonna 2025 uimahallin peruskorjaus ja hyvinvointialueen uusi paloasema.",
+    "excerpt_en": "In Karhula, the swimming hall renovation and the wellbeing services county's new fire station are completed in 2025; the fire station is completed in August.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "In Karhula, the swimming hall renovation and the wellbeing services county's new fire station are completed in 2025; the fire station is completed in August.",
+        "quote": "Karhulan paloasema valmistuu elokuussa"
+      },
+      {
+        "key": "scope_item",
+        "value": "New main fire station on Tapiontie, cost about EUR 16 million",
+        "quote": "Rakentaminen maksaa noin 16 miljoonaa euroa."
+      },
+      {
+        "key": "other",
+        "value": "published 2024-12-23",
+        "quote": "23.12.2024 8:19"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-08-31",
+      "date_is_forecast": true,
+      "quote": "Karhulan paloasema valmistuu elokuussa"
+    }
+  ],
+  "about_project": true
+}

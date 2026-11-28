@@ -1,0 +1,331 @@
+{
+ "id": "retender_contract_end",
+ "hash": "1f406787ad001d206471c14b1c533fb9f591d3cd70b9448904720e588c46968d",
+ "window": [
+  -180.0,
+  90.0
+ ],
+ "n_test_candidates": 64,
+ "n_scored": 38,
+ "status": {
+  "alert published after its window closed": 3,
+  "left-censored (window opens before the dataset covers this source)": 23
+ },
+ "primary_level": "buyer",
+ "primary": {
+  "n_alerts": 38,
+  "n_buyers": 27,
+  "hits": 11,
+  "precision": 0.2894736842105263,
+  "precision_wilson": [
+   0.1700310626365613,
+   0.4475743826618976
+  ],
+  "hits_first_match_only": 11,
+  "median_lead_days": 106,
+  "median_lead_ci": [
+   28,
+   133
+  ],
+  "median_lag_from_anchor_days": 16,
+  "recall_universe": 7717,
+  "recall_foreseen": 11,
+  "recall": 0.0014254243877154335,
+  "recall_wilson": [
+   0.0007961331048117773,
+   0.0025508595339181774
+  ],
+  "recall_buyers_universe": 41,
+  "recall_buyers_foreseen": 11,
+  "recall_buyers": 0.2682926829268293,
+  "recall_buyers_wilson": [
+   0.15694805281336685,
+   0.41933825276002934
+  ],
+  "placebo_random_offset": 0.13359649122807016,
+  "placebo_shuffled_buyer": 0.06210526315789473,
+  "p_vs_placebo": 0.0
+ },
+ "coverage_of_alerts": {
+  "total_alerts": 1515,
+  "before_test_period": 6,
+  "test_period": 64,
+  "scored": 38,
+  "right_censored_window_still_open": 1445,
+  "right_censored_by_year": {
+   "2026": 133,
+   "2027": 575,
+   "2028": 405,
+   "2029": 103,
+   "2030": 135,
+   "2031": 42,
+   "2032": 12,
+   "2033": 7,
+   "2034": 9,
+   "2035": 5,
+   "2036": 10,
+   "2037": 4,
+   "2038": 1,
+   "2040": 2,
+   "2048": 1,
+   "3036": 1
+  }
+ },
+ "levels": {},
+ "table": [
+  {
+   "level": "buyer",
+   "window": "frozen window, middle half",
+   "lo": -112.5,
+   "hi": 22.5,
+   "n_alerts": 38,
+   "n_buyers": 27,
+   "hits": 7,
+   "precision": 0.18421052631578946,
+   "precision_wilson": [
+    0.0922164845325749,
+    0.33419168341511346
+   ],
+   "hits_first_match_only": 7,
+   "median_lead_days": 103,
+   "median_lead_ci": [
+    15,
+    120
+   ],
+   "median_lag_from_anchor_days": -10,
+   "recall_universe": 7717,
+   "recall_foreseen": 6,
+   "recall": 0.0007775042114811456,
+   "recall_wilson": [
+    0.00035637946875230687,
+    0.0016954175788648853
+   ],
+   "recall_buyers_universe": 41,
+   "recall_buyers_foreseen": 6,
+   "recall_buyers": 0.14634146341463414,
+   "recall_buyers_wilson": [
+    0.0688415452945541,
+    0.2844375526858926
+   ],
+   "placebo_random_offset": 0.07324561403508771,
+   "placebo_shuffled_buyer": 0.024473684210526318,
+   "p_vs_placebo": 0.006
+  },
+  {
+   "level": "buyer",
+   "window": "frozen window",
+   "lo": -180.0,
+   "hi": 90.0,
+   "n_alerts": 38,
+   "n_buyers": 27,
+   "hits": 11,
+   "precision": 0.2894736842105263,
+   "precision_wilson": [
+    0.1700310626365613,
+    0.4475743826618976
+   ],
+   "hits_first_match_only": 11,
+   "median_lead_days": 106,
+   "median_lead_ci": [
+    28,
+    133
+   ],
+   "median_lag_from_anchor_days": 16,
+   "recall_universe": 7717,
+   "recall_foreseen": 11,
+   "recall": 0.0014254243877154335,
+   "recall_wilson": [
+    0.0007961331048117773,
+    0.0025508595339181774
+   ],
+   "recall_buyers_universe": 41,
+   "recall_buyers_foreseen": 11,
+   "recall_buyers": 0.2682926829268293,
+   "recall_buyers_wilson": [
+    0.15694805281336685,
+    0.41933825276002934
+   ],
+   "placebo_random_offset": 0.13359649122807016,
+   "placebo_shuffled_buyer": 0.06210526315789473,
+   "p_vs_placebo": 0.0
+  },
+  {
+   "level": "buyer",
+   "window": "full horizon (-365..90)",
+   "lo": -365.0,
+   "hi": 90.0,
+   "n_alerts": 38,
+   "n_buyers": 27,
+   "hits": 11,
+   "precision": 0.2894736842105263,
+   "precision_wilson": [
+    0.1700310626365613,
+    0.4475743826618976
+   ],
+   "hits_first_match_only": 11,
+   "median_lead_days": 106,
+   "median_lead_ci": [
+    28,
+    133
+   ],
+   "median_lag_from_anchor_days": 16,
+   "recall_universe": 7717,
+   "recall_foreseen": 11,
+   "recall": 0.0014254243877154335,
+   "recall_wilson": [
+    0.0007961331048117773,
+    0.0025508595339181774
+   ],
+   "recall_buyers_universe": 41,
+   "recall_buyers_foreseen": 11,
+   "recall_buyers": 0.2682926829268293,
+   "recall_buyers_wilson": [
+    0.15694805281336685,
+    0.41933825276002934
+   ],
+   "placebo_random_offset": 0.2894736842105263,
+   "placebo_shuffled_buyer": 0.06210526315789473,
+   "p_vs_placebo": 1.0
+  },
+  {
+   "level": "project",
+   "window": "frozen window, middle half",
+   "lo": -112.5,
+   "hi": 22.5,
+   "n_alerts": 38,
+   "n_buyers": 27,
+   "hits": 7,
+   "precision": 0.18421052631578946,
+   "precision_wilson": [
+    0.0922164845325749,
+    0.33419168341511346
+   ],
+   "hits_first_match_only": 7,
+   "median_lead_days": 103,
+   "median_lead_ci": [
+    15,
+    120
+   ],
+   "median_lag_from_anchor_days": -10,
+   "recall_universe": 7717,
+   "recall_foreseen": 6,
+   "recall": 0.0007775042114811456,
+   "recall_wilson": [
+    0.00035637946875230687,
+    0.0016954175788648853
+   ],
+   "recall_buyers_universe": 41,
+   "recall_buyers_foreseen": 6,
+   "recall_buyers": 0.14634146341463414,
+   "recall_buyers_wilson": [
+    0.0688415452945541,
+    0.2844375526858926
+   ],
+   "placebo_random_offset": 0.07228070175438596,
+   "placebo_shuffled_buyer": 0.0002631578947368421,
+   "p_vs_placebo": 0.0045
+  },
+  {
+   "level": "project",
+   "window": "frozen window",
+   "lo": -180.0,
+   "hi": 90.0,
+   "n_alerts": 38,
+   "n_buyers": 27,
+   "hits": 10,
+   "precision": 0.2631578947368421,
+   "precision_wilson": [
+    0.14971462389701298,
+    0.42009150206375323
+   ],
+   "hits_first_match_only": 10,
+   "median_lead_days": 104.5,
+   "median_lead_ci": [
+    28.0,
+    133.0
+   ],
+   "median_lag_from_anchor_days": 10.0,
+   "recall_universe": 7717,
+   "recall_foreseen": 10,
+   "recall": 0.001295840352468576,
+   "recall_wilson": [
+    0.0007040377595517405,
+    0.0023839157609556612
+   ],
+   "recall_buyers_universe": 41,
+   "recall_buyers_foreseen": 10,
+   "recall_buyers": 0.24390243902439024,
+   "recall_buyers_wilson": [
+    0.13824855751022433,
+    0.39343630654458195
+   ],
+   "placebo_random_offset": 0.13201754385964912,
+   "placebo_shuffled_buyer": 0.0013157894736842105,
+   "p_vs_placebo": 0.0005
+  },
+  {
+   "level": "project",
+   "window": "full horizon (-365..90)",
+   "lo": -365.0,
+   "hi": 90.0,
+   "n_alerts": 38,
+   "n_buyers": 27,
+   "hits": 10,
+   "precision": 0.2631578947368421,
+   "precision_wilson": [
+    0.14971462389701298,
+    0.42009150206375323
+   ],
+   "hits_first_match_only": 10,
+   "median_lead_days": 104.5,
+   "median_lead_ci": [
+    28.0,
+    133.0
+   ],
+   "median_lag_from_anchor_days": 10.0,
+   "recall_universe": 7717,
+   "recall_foreseen": 10,
+   "recall": 0.001295840352468576,
+   "recall_wilson": [
+    0.0007040377595517405,
+    0.0023839157609556612
+   ],
+   "recall_buyers_universe": 41,
+   "recall_buyers_foreseen": 10,
+   "recall_buyers": 0.24390243902439024,
+   "recall_buyers_wilson": [
+    0.13824855751022433,
+    0.39343630654458195
+   ],
+   "placebo_random_offset": 0.2631578947368421,
+   "placebo_shuffled_buyer": 0.0013157894736842105,
+   "p_vs_placebo": 1.0
+  }
+ ],
+ "guidance": [
+  "For fewer false negatives (missed follow-on tenders), widen the window to full horizon (-365..90) (recall 27% -> 27% - no gain on this data; precision 29% -> 29%, placebo 13% -> 29%). Cost: more alerts that fire without a matching tender, and each extra point of precision gained that the placebo also reaches is not real.",
+  "For fewer false positives (alerts with no follow-on), narrow the window to frozen window, middle half (precision 29% -> 18%, recall 27% -> 15%) or require the same project (title tokens) as well as the same buyer (precision 29% -> 26%, recall 27% -> 24%). Cost: recall falls, so more follow-on tenders are missed."
+ ],
+ "renewals_diagnostic": {
+  "n_with_renewals": 3,
+  "n_scored": 38,
+  "base_end": {
+   "k": 0,
+   "n": 3,
+   "rate": 0.0,
+   "wilson": [
+    0.0,
+    0.5615060804490177
+   ]
+  },
+  "end_with_max_renewals": {
+   "k": 0,
+   "n": 3,
+   "rate": 0.0,
+   "wilson": [
+    0.0,
+    0.5615060804490177
+   ]
+  }
+ }
+}

@@ -32,3 +32,8 @@ supplies_distributor:
   contract: Place on a supplies framework or DPS (CPV 33, 38)
   buyer: Public buyer via framework or DPS
   enters_at: Expiry and intent (framework ending, new framework planned)
+medical_equipment_vendor:
+  name: Medical equipment vendor
+  contract: Equipment package or named devices for a new or renovated hospital, health centre or clinic (CPV 331, not consumables)
+  buyer: Hospital district, health authority or municipality; sometimes a central purchasing body
+  enters_at: Change (construction call, stated completion) -> equipment calls; expiry (frameworks, device service contracts)

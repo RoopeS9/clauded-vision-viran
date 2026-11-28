@@ -1,0 +1,305 @@
+{
+  "slug": "lempaala_saaksjarvi",
+  "project": "Sääksjärven koulukeskus, alakoulun laajennus",
+  "buyer": "Lempäälän kunta",
+  "buyer_business_id": "0150783-1",
+  "building_type": "primary school extension (about 5,000 m2)",
+  "work_type": "extension (new build) plus renovation",
+  "municipality": "Lempäälän kunta",
+  "evidence_ids": [
+    "ev_t1_lempaala_saaksjarvi"
+  ],
+  "stated_completion": {
+    "text": "Rakentaminen aloitetaan loppuvuodesta 2023 ja kohde valmistuu kesällä 2025.",
+    "month": "2025-07",
+    "month_range": [
+      "2025-06",
+      "2025-08"
+    ],
+    "precision": "season (summer)"
+  },
+  "signal_knowable_at": "2023-09-28",
+  "signal_knowable_basis": "in_document publication date of the evidence text",
+  "search": {
+    "filter": "organisationNationalRegistrationNumber eq '0150783-1', cpvCodes 39*, datePublished >= 2023-06-01 (24 months before the earliest month of the stated completion) to 2026-11-28, all notice types",
+    "extra": "plus text search of title/description for kalust*/irtokalust*/huonekalu*/sisustu* and project name, to list non-39 notices",
+    "dataset_check": "Viran notices.parquet checked by buyer_id; see notes"
+  },
+  "candidate_notices": [
+    {
+      "notice_number": "2023-131513",
+      "hilma_id": "OLD-131513",
+      "date_published": "2023-06-20",
+      "main_type": "PriorInformationNotices",
+      "type_code": "9901",
+      "title": "Tietopyyntö tuolien vuokraus palvelusta kouluille ja päiväkodeille",
+      "cpv": "63121000 39160000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/131513",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2023-137408",
+      "hilma_id": null,
+      "date_published": "2023-09-27",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Sääksjärven koulun ja urheilukentän pysäköintialue, autolämmityspaikkojen toteuttaminen",
+      "cpv": "98351100",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2023-140394",
+      "hilma_id": null,
+      "date_published": "2023-12-18",
+      "main_type": "PriorInformationNotices",
+      "type_code": "9901",
+      "title": "Ennakkoilmoitus Lempäälän kunnan Sääksjärven koulukeskuksen energiansäästöinvestoinnin (ESCO) tarjouspyynnöstä",
+      "cpv": "45000000 71314300 48921000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-140677",
+      "hilma_id": null,
+      "date_published": "2024-01-03",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Sääksjärven koulukeskuksen energiansäästötakuuhanke",
+      "cpv": "45000000 48921000 71314300",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-142028",
+      "hilma_id": null,
+      "date_published": "2024-02-08",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Sääskjärven koulun peruskorjaus urakka vuodelle 2024-2025",
+      "cpv": "45000000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-143365",
+      "hilma_id": null,
+      "date_published": "2024-03-07",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Sääskjärven koulun peruskorjaus urakka vuodelle 2024-2025 REV 2.0",
+      "cpv": "45000000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-038814",
+      "hilma_id": null,
+      "date_published": "2026-01-22",
+      "main_type": "ContractNotices",
+      "type_code": "E3",
+      "title": "Sääksjärventien saneeraus",
+      "cpv": "45200000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "street renovation",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-038989",
+      "hilma_id": "EF-38989",
+      "date_published": "2026-01-23",
+      "main_type": "ContractNotices",
+      "type_code": "E3",
+      "title": "Asuntomessujen WC-tilat, toimistotilat, taukotilat ja alueen ulkokalusteet",
+      "cpv": "70000000",
+      "cpv_39": false,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 65000.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/38989",
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    }
+  ],
+  "first_match": null,
+  "buying_route": {
+    "verdict": "OPEN",
+    "action": "The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+    "own_frameworks_or_dps": [],
+    "joint_frameworks_naming_buyer": [],
+    "procurement_plans": [],
+    "past_open_calls_listed": [
+      {
+        "date": "2020-08-03",
+        "kind": "call",
+        "notice": "2020-051514",
+        "buyer": "Lempäälän kunta",
+        "title": "Lempäälän pääkirjaston automaatit",
+        "url": "https://tarjouspalvelu.fi/lempaala?id=307890&tpk=811033be-54d6-44c0-9a8a-f35c1b1ff838",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2020-04-06",
+        "kind": "call",
+        "notice": "2020-043396",
+        "buyer": "Lempäälän kunta",
+        "title": "Lempäälä-Talon kirjaston kirjahyllyt",
+        "url": "https://tarjouspalvelu.fi/lempaala?id=294397&tpk=883984d1-2e2d-4d91-8bdf-e63ae3a26db8",
+        "type": "ContractNotices"
+      }
+    ],
+    "central_routes_available": [
+      {
+        "date": "2026-05-13",
+        "kind": "framework",
+        "notice": "2026-048920",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Toimistokalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=590003&tpk=1eba3a15-69b7-47ea-b8b9-5c9e9a07818d",
+        "type": "ContractNotices",
+        "period": "2026-05-13..2030-05-13",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2025-10-22",
+        "kind": "framework",
+        "notice": "2025-032476",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Hoivakalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=561496&tpk=4b5d5629-d4ed-4298-8754-80980a9c2573",
+        "type": "ContractNotices",
+        "period": "2025-10-22..2029-10-22",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-29",
+        "kind": "framework",
+        "notice": "2024-015981",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Lastenkalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+        "type": "ContractNotices",
+        "period": "2024-10-29..2028-10-28",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-08",
+        "kind": "DPS",
+        "notice": "2024-014972",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-06",
+        "kind": "DPS",
+        "notice": "2024-014945",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-04",
+        "kind": "DPS",
+        "notice": "2024-014909",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2025-12-31",
+        "period_basis": "years in title"
+      }
+    ],
+    "as_of": "2026-11-28"
+  },
+  "notes": "Season given. Municipality has few notices in Hilma (50 since June 2023, none naming the school except renovation and energy contracts).",
+  "candidate_notices_count": 8,
+  "dataset_check": "No notices for buyer id 0150783-1 in the dataset."
+}

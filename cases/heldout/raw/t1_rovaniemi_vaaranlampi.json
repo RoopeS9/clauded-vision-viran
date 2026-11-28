@@ -1,0 +1,706 @@
+{
+  "slug": "rovaniemi_vaaranlampi",
+  "project": "Vaaranlammen monitoimitalo (incl. 8-group daycare)",
+  "buyer": "Rovaniemen kaupunki",
+  "buyer_business_id": "1978283-1",
+  "building_type": "multi-purpose building: school, daycare, library, youth facilities",
+  "work_type": "new build",
+  "municipality": "Rovaniemen kaupunki",
+  "evidence_ids": [
+    "ev_t1_rovaniemi_vaaranlampi"
+  ],
+  "stated_completion": {
+    "text": "Vaaranlammen monitoimitalo valmistuu elokuussa 2025.",
+    "month": "2025-08",
+    "month_range": [
+      "2025-08",
+      "2025-08"
+    ],
+    "precision": "month"
+  },
+  "signal_knowable_at": "2023-09-21",
+  "signal_knowable_basis": "in_document publication date of the evidence text",
+  "search": {
+    "filter": "organisationNationalRegistrationNumber eq '1978283-1', cpvCodes 39*, datePublished >= 2023-08-01 (24 months before the earliest month of the stated completion) to 2026-11-28, all notice types",
+    "extra": "plus text search of title/description for kalust*/irtokalust*/huonekalu*/sisustu* and project name, to list non-39 notices",
+    "dataset_check": "Viran notices.parquet checked by buyer_id; see notes"
+  },
+  "candidate_notices": [
+    {
+      "notice_number": "2024-141535",
+      "hilma_id": "OLD-141535",
+      "date_published": "2024-01-27",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Rovaniemen kaupungin viestintä- , markkinointi- ja mainostuotteet sekä niiden asennus",
+      "cpv": "39294100",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 200000.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/141535",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-009153",
+      "hilma_id": "EF-9153",
+      "date_published": "2024-05-03",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Koulu-, askartelu- ja päiväkotitarvikkeet",
+      "cpv": "39162110",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/9153",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-009397",
+      "hilma_id": "EF-9397",
+      "date_published": "2024-05-14",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Vaaranlammen monitoimitalon ensikertaiskalustus",
+      "cpv": "39160000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": 580000.0
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/9397",
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-010059",
+      "hilma_id": "EF-10059",
+      "date_published": "2024-05-23",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Napsun monitoimitalon ensikertaiskalustus",
+      "cpv": "39000000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": 1565000.0
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/10059",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-012735",
+      "hilma_id": "EF-12735",
+      "date_published": "2024-08-11",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Kodinkoneiden ja viihde-elektroniikan hankinta",
+      "cpv": "39700000 32300000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/12735",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-014907",
+      "hilma_id": "EF-14907",
+      "date_published": "2024-10-04",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Koulu-, askartelu- ja päiväkotitarvikkeet",
+      "cpv": "39162110 37520000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": 1700000.0
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/14907",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-015344",
+      "hilma_id": "EF-15344",
+      "date_published": "2024-10-13",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Kodinkoneiden ja viihde-elektroniikan hankinta",
+      "cpv": "39700000 32300000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/15344",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-016594",
+      "hilma_id": "EF-16594",
+      "date_published": "2024-11-13",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Kodinkoneiden ja viihde-elektroniikkatuotteiden hankinta",
+      "cpv": "39700000 32300000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/16594",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-151230",
+      "hilma_id": "OLD-151230",
+      "date_published": "2024-11-25",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Vaaranlammen monitoimitalon päiväkodin kalusteet",
+      "cpv": "39161000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 140000.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/151230",
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-152006",
+      "hilma_id": "OLD-152006",
+      "date_published": "2024-12-20",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Korkalovaaran kirjaston kirjahyllyt",
+      "cpv": "39122200",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/152006",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-152702",
+      "hilma_id": "OLD-152702",
+      "date_published": "2025-01-22",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Häkinvaaran päiväkodin kalusteet",
+      "cpv": "39161000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 130000.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/152702",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-022048",
+      "hilma_id": "EF-22048",
+      "date_published": "2025-03-20",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Kodinkoneiden ja viihde-elektroniikkatuotteiden hankinta",
+      "cpv": "39700000 32300000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/22048",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-022542",
+      "hilma_id": "EF-22542",
+      "date_published": "2025-03-28",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Korkalovaaran pesäpallokentän tekonurmi",
+      "cpv": "39700000 32300000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/22542",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-025658",
+      "hilma_id": "EF-25658",
+      "date_published": "2025-06-04",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Korkalovaaran pesäpallokentän tekonurmi",
+      "cpv": "39700000 32300000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": 138416.0
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/25658",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-159129",
+      "hilma_id": "OLD-159129",
+      "date_published": "2025-08-04",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Kirjaston itsepalveluautomaatit",
+      "cpv": "39155100",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/159129",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-028401",
+      "hilma_id": "EF-28401",
+      "date_published": "2025-08-17",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Kodinkoneiden ja viihde-elektroniikkatuotteiden hankinta",
+      "cpv": "39700000 32300000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/28401",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-028612",
+      "hilma_id": "EF-28612",
+      "date_published": "2025-08-22",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Kodinkoneiden ja viihde-elektroniikkatuotteiden hankinta",
+      "cpv": "39700000 32300000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/28612",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-030819",
+      "hilma_id": "EF-30819",
+      "date_published": "2025-09-28",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Kodinkoneiden ja viihde-elektroniikkatuotteiden hankinta",
+      "cpv": "39700000 32300000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/30819",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-032155",
+      "hilma_id": "EF-32155",
+      "date_published": "2025-10-15",
+      "main_type": "PriorInformationNotices",
+      "type_code": "E1",
+      "title": "KUTSU MARKKINAKARTOITUKSEEN: Kiinteistöjen palosammuttimien ja palopostien huoltopalvelut",
+      "cpv": "50413200 35111000 39525400 44482000 45343200",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/32155",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-033210",
+      "hilma_id": "EF-33210",
+      "date_published": "2025-11-02",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Keskusurheilukentän tekonurmen peruskorjaus",
+      "cpv": "39293400",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/33210",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-045585",
+      "hilma_id": "EF-45585",
+      "date_published": "2026-04-03",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Keskusurheilukentän tekonurmen peruskorjaus",
+      "cpv": "39293400",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": 222086.0
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/45585",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-048199",
+      "hilma_id": "EF-48199",
+      "date_published": "2026-05-05",
+      "main_type": "ContractNotices",
+      "type_code": "E3",
+      "title": "Kiinteistöjen palosammuttimien ja palopostien huoltopalvelut",
+      "cpv": "50413200 35111000 39525400 44482000 45343200",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/48199",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-051219",
+      "hilma_id": "EF-51219",
+      "date_published": "2026-06-09",
+      "main_type": "ContractNotices",
+      "type_code": "E3",
+      "title": "Kiinteistöjen palosammuttimien ja palopostien huoltopalvelut",
+      "cpv": "50413200 35111000 39525400 44482000 45343200",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/51219",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    }
+  ],
+  "first_match": {
+    "notice_number": "2024-009397",
+    "hilma_id": "EF-9397",
+    "date_published": "2024-05-14",
+    "main_type": "ContractAwardNotices",
+    "type_code": "29",
+    "title": "Vaaranlammen monitoimitalon ensikertaiskalustus",
+    "cpv": "39160000",
+    "cpv_39": true,
+    "furniture_like": true,
+    "value": {
+      "estimated_value": null,
+      "result_total_amount": 580000.0
+    },
+    "framework_or_dps": false,
+    "cancelled": false,
+    "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/9397",
+    "names_project": true,
+    "names_project_basis": "project name in notice title",
+    "mentions_project_in_description": false
+  },
+  "buying_route": {
+    "verdict": "OPEN",
+    "action": "The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+    "own_frameworks_or_dps": [],
+    "joint_frameworks_naming_buyer": [],
+    "procurement_plans": [],
+    "past_open_calls_listed": [
+      {
+        "date": "2025-08-04",
+        "kind": "call",
+        "notice": "2025-159129",
+        "buyer": "Rovaniemen kaupunki",
+        "title": "Kirjaston itsepalveluautomaatit",
+        "url": "https://tarjouspalvelu.fi/rovaniemi?id=561364&tpk=a26b5954-2c9d-460f-91b0-636cf687c913",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2025-01-22",
+        "kind": "call",
+        "notice": "2025-152702",
+        "buyer": "Rovaniemen kaupunki",
+        "title": "Häkinvaaran päiväkodin kalusteet",
+        "url": "https://tarjouspalvelu.fi/rovaniemi?id=539297&tpk=186757e1-c3a8-4628-951e-e1443b7a6dcb",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2024-12-20",
+        "kind": "call",
+        "notice": "2024-152006",
+        "buyer": "Rovaniemen kaupunki",
+        "title": "Korkalovaaran kirjaston kirjahyllyt",
+        "url": "https://tarjouspalvelu.fi/rovaniemi?id=519409&tpk=dd8fc445-7ee8-4198-b7a6-4ee885cd2131",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2024-11-25",
+        "kind": "call",
+        "notice": "2024-151230",
+        "buyer": "Rovaniemen kaupunki",
+        "title": "Vaaranlammen monitoimitalon päiväkodin kalusteet",
+        "url": "https://tarjouspalvelu.fi/rovaniemi?id=522119&tpk=790c8bdd-475e-48f8-be1e-6eebd4de7eae",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2024-05-03",
+        "kind": "call",
+        "notice": "2024-009153",
+        "buyer": "Rovaniemen kaupunki",
+        "title": "Koulu-, askartelu- ja päiväkotitarvikkeet",
+        "url": "https://tarjouspalvelu.fi/rovaniemi?id=499049&tpk=5b9afd83-c541-407d-b8e9-09105b0a8747",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2022-12-21",
+        "kind": "call",
+        "notice": "2022-116039",
+        "buyer": "Rovaniemen kaupunki",
+        "title": "Saarenkylän kirjaston kirjahyllyt",
+        "url": "https://tarjouspalvelu.fi/rovaniemi?id=412860&tpk=05b6b862-effd-42a8-a8cb-cc802f1ff061",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2022-10-26",
+        "kind": "call",
+        "notice": "2022-111568",
+        "buyer": "Rovaniemen kaupunki",
+        "title": "Talvitien päiväkodin kalusteet",
+        "url": "https://tarjouspalvelu.fi/rovaniemi?id=415626&tpk=d50a9285-bc38-4722-8dc1-95855efba6b1",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2022-08-29",
+        "kind": "call",
+        "notice": "2022-107215",
+        "buyer": "Rovaniemen kaupunki",
+        "title": "Muurolan päiväkodin kalusteet",
+        "url": "https://tarjouspalvelu.fi/rovaniemi?id=410051&tpk=15b7c378-0573-4b2a-b9c2-0cd0dbc45ff8",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2021-06-14",
+        "kind": "call",
+        "notice": "2021-075851",
+        "buyer": "Rovaniemen kaupunginkirjasto -Lapin maakuntakirjasto",
+        "title": "Kirjaston palautusautomaatti",
+        "url": "https://tarjouspalvelu.fi/rovaniemi?id=351622&tpk=768e3afa-dc57-483a-8878-bf15eda0b570",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2021-01-22",
+        "kind": "call",
+        "notice": "2021-062938",
+        "buyer": "Rovaniemen kaupunki",
+        "title": "Ylikylän päiväkodin kalusteet",
+        "url": "https://tarjouspalvelu.fi/rovaniemi?id=328949&tpk=dfc02e75-4af9-4995-a880-573dea25c255",
+        "type": "ContractNotices"
+      }
+    ],
+    "central_routes_available": [
+      {
+        "date": "2026-05-13",
+        "kind": "framework",
+        "notice": "2026-048920",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Toimistokalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=590003&tpk=1eba3a15-69b7-47ea-b8b9-5c9e9a07818d",
+        "type": "ContractNotices",
+        "period": "2026-05-13..2030-05-13",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2025-10-22",
+        "kind": "framework",
+        "notice": "2025-032476",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Hoivakalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=561496&tpk=4b5d5629-d4ed-4298-8754-80980a9c2573",
+        "type": "ContractNotices",
+        "period": "2025-10-22..2029-10-22",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-29",
+        "kind": "framework",
+        "notice": "2024-015981",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Lastenkalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+        "type": "ContractNotices",
+        "period": "2024-10-29..2028-10-28",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-08",
+        "kind": "DPS",
+        "notice": "2024-014972",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-06",
+        "kind": "DPS",
+        "notice": "2024-014945",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-04",
+        "kind": "DPS",
+        "notice": "2024-014909",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2025-12-31",
+        "period_basis": "years in title"
+      }
+    ],
+    "as_of": "2026-11-28"
+  },
+  "notes": "The same council minute already plans furniture purchasing for spring 2025 (a fit-out plan in the evidence document itself). The Napsun monitoimitalo (same minute, new build Aug 2025, renovation June 2026) is a sister project and was not logged as a separate case. The Vaaranlampi furniture call notice was not found in the index; the award notice was.",
+  "candidate_notices_count": 23,
+  "dataset_check": "Dataset has 6 Rovaniemi notices, none furniture or naming Vaaranlampi.",
+  "first_match_note": "The earliest notice naming the project is an award notice (type 29, 2024-05-14, winner Martela Oyj, 580,000 EUR, text 'pyysi tarjouksia'); the call notice was not found in the Hilma eForms index (coverage from Aug 2023). The first CALL naming the project that is in the index is 2024-11-25 'Vaaranlammen monitoimitalon päiväkodin kalusteet' (estimated 140,000 EUR, national notice type 9902)."
+}

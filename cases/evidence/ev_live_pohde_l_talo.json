@@ -1,0 +1,69 @@
+{
+  "evidence": {
+    "id": "ev_live_pohde_l_talo",
+    "source_type": "other",
+    "url": "https://www.ncc.fi/tietoa-nccsta/media/lehdistotiedotteet/pressrelease/a0a6d6df084d2311/ncc-rakentaa-l-rakennuksen-lastenpsykiatrialle-ja-sairaalakoululle-ouluun/",
+    "title": "NCC rakentaa L-rakennuksen lastenpsykiatrialle ja sairaalakoululle Ouluun",
+    "publisher": "NCC",
+    "language": "fi",
+    "published_at": "2026-06-16",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/00a990913729.txt",
+    "excerpt": "Uudisrakennus on tarkoitus ottaa käyttöön syksyllä 2027.",
+    "excerpt_en": "The new building is due to be taken into use in autumn 2027.",
+    "facts": [
+      {
+        "key": "supplier",
+        "value": "NCC (main contractor), client Pohjois-Pohjanmaan hyvinvointialue (Pohde)",
+        "quote": "Pitkäaikainen yhteistyö Pohjois-Pohjanmaan hyvinvointialueen kanssa sairaalarakentamisessa saa nyt jatkoksi uuden hienon kohteen myös koulurakentamisen osalta."
+      },
+      {
+        "key": "other",
+        "value": "Order booked by NCC Building Nordics in Q2 2026",
+        "quote": "Hanke kirjataan NCC Building Nordicsin vuoden 2026 toisen kvartaalin tilauskantaan"
+      },
+      {
+        "key": "budget_eur",
+        "value": "10000000",
+        "quote": "sen tavoitekustannus on noin 10 miljoonaa euroa"
+      },
+      {
+        "key": "scope_item",
+        "value": "New c. 3,000 gross m2 building for child psychiatry and hospital school at Oulu hospital",
+        "quote": "Rakennus on kooltaan noin 3 000 brm2."
+      },
+      {
+        "key": "expected_completion",
+        "value": "2027 autumn",
+        "quote": "Uudisrakennus on tarkoitus ottaa käyttöön syksyllä 2027."
+      },
+      {
+        "key": "stage_reached",
+        "value": "Development phase finished; hospital-school and child psychiatry building to replace the old children's clinic",
+        "quote": "Hankkeen kehitysvaihe on päättynyt ja purkutöiden jälkeen sairaalan vanhan lastenklinikan paikalle rakennetaan tilat lastenpsykiatrialle ja sairaalakoululle."
+      },
+      {
+        "key": "other",
+        "value": "published 2026-06-16",
+        "quote": "16.6.2026 9.00"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "construction_award",
+      "date": "2026-06-16",
+      "date_is_forecast": false,
+      "quote": "Hanke kirjataan NCC Building Nordicsin vuoden 2026 toisen kvartaalin tilauskantaan"
+    },
+    {
+      "stage": "opening",
+      "date": "2027-11-30",
+      "date_is_forecast": true,
+      "quote": "Uudisrakennus on tarkoitus ottaa käyttöön syksyllä 2027."
+    }
+  ],
+  "about_project": true
+}

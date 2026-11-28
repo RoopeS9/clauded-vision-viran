@@ -1,0 +1,237 @@
+# url: https://www.hankintailmoitukset.fi/fi/public/procedure/31374/enotice/47032/
+# retrieved_at: 2026-11-28
+# source: Hilma API /avp-eforms/external-read/v1/notice/47032 (base64 eForms XML), decoded and flattened to 'Element [attributes]: text'; contact persons omitted
+
+Hilma notice id: 47032
+Notice number: 2026-047032
+Hilma datePublished: 2026-04-22T03:05:09.02Z
+Published (Helsinki date): 2026-04-22
+
+TransmissionDate: 2026-04-21+00:00
+TransmissionTime: 09:25:24+00:00
+SubTypeCode [notice-subtype]: 16
+AcquiringCPBIndicator: false
+AwardingCPBIndicator: false
+WebsiteURI: http://www.tuni.fi
+ID [organization]: ORG-0001
+Name [FIN]: Tampereen korkeakoulusäätiö sr
+CityName: Tampere
+PostalZone: 33100
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+CompanyID: 2844561-8
+WebsiteURI: https://www.markkinaoikeus.fi
+ID [organization]: ORG-0002
+Name [FIN]: Markkinaoikeus
+StreetName: Radanrakentajantie 5
+CityName: Helsinki
+PostalZone: 00520
+CountrySubentityCode [nuts]: FI1B1
+IdentificationCode [country]: FIN
+CompanyID: 3006157-6
+WebsiteURI: http://hankintailmoitukset.fi
+ID [organization]: ORG-0003
+Name [FIN]: Hansel Oy (Hilma)
+StreetName: Mannerheiminaukio 1a
+CityName: Helsinki
+PostalZone: 00100
+CountrySubentityCode [nuts]: FI1B1
+IdentificationCode [country]: FIN
+CompanyID: FI09880841
+UBLVersionID: 2.3
+CustomizationID: eforms-sdk-1.13
+ID [notice-id]: 0aa6fc70-3d66-4c8b-887c-2df2b156d51a
+ContractFolderID: 1a12bfa0-b72a-40f3-bcf1-a157350a9669
+ContractNotice/IssueDate: 2026-04-21+00:00
+IssueTime: 09:25:22+00:00
+VersionID: 01
+RegulatoryDomain: 32014L0024
+NoticeTypeCode [competition]: cn-standard
+NoticeLanguageCode: FIN
+PartyTypeCode [buyer-legal-type]: body-pl
+ActivityTypeCode [authority-activity]: education
+ID [organization]: ORG-0001
+ServiceTypeCode [organisation-role]: ted-esen
+ID [organization]: ORG-0003
+ID [ELI]: Direktiivi 2014/24/EU
+TendererRequirementTypeCode [exclusion-grounds-source]: epo-sub-espd
+MaximumLotsAwardedNumeric: 2
+MaximumLotsSubmittedNumeric: 2
+Description [FIN]: Hankinnassa noudatetaan julkisista hankinnoista ja käyttöoikeussopimuksista annettua lakia (1397/2016, hankintalaki). 
+
+Hankinta on EU-kynnysarvon ylittävä hankinta. Hankintamenettelynä käytetään avointa menettelyä.
+
+Tilaaja voi keskeyttää hankintamenettelyn osittain tai kokonaan todellisesta ja perustellusta syystä (hankintalain 125 §).
+
+Tarjouksen tekemisestä, esittelystä tai muusta menettelyyn osallistumisesta ei makseta tarjoajille korvausta. Tarjousasiakirjat ovat saatavissa suomen kielellä.
+
+Hankintaan liittyvät hankinta-asiakirjat ovat saatavissa suomen kielellä. Jos tarjoaja haluaa hankinta-asiakirjat muulla kielellä, käännättäminen ja siitä aiheutuvat kustannukset ovat tarjoajan itsensä vastattavina.
+
+Vaihtoehtoiset tarjoukset eivät ole sallittuja. 
+
+Tarjousten käsittely 
+
+Menettelyn vaiheet ovat seuraavat: 
+
+Hankintayksikkö 
+1. Avaa tarjoukset 
+2. Tarkastaa tarjoajien soveltuvuutta koskevat vastaukset ESPD-lomakkeen tiedoista ja tarjouksesta 
+3. Tarkastaa tarjousten tarjouspyynnön mukaisuuden 
+4. Vertailee tarjoukset 
+5. Tekee hankintapäätöksen ja antaa päätöksen tiedoksi kaikille tarjoajille 
+6. Pyytää ja tarkastaa valitulta tarjoajalta soveltuvuutta koskevat todistukset ja selvitykset. 
+7. Solmii osa-aluekohtaisen hankintasopimuksen voittajan kanssa. 
+
+Hankintasopimus syntyy vasta kirjallisen sopimuksen allekirjoittamisella. EU-kynnysarvon ylittävässä hankinnassa hankintasopimus voidaan tehdä aikaisintaan 14 päivän kuluttua siitä, kun tarjoaja on saanut tai hänen katsotaan saaneen päätös perusteluineen tiedoksi.
+ProcedureCode [procurement-procedure-type]: open
+ProcessReasonCode [accelerated-procedure]: false
+ID: 605700
+Name [FIN]: Laboratoriotason kylmälaitteiden hankinta uuteen Noodi-rakennukseen
+Description [FIN]: Tampereen korkeakoulusäätiö sr (jäljempänä myös "hankintayksikkö") hankkii laboratoriotason kylmälaitteita uuteen Noodi-rakennukseen Hervannan kampukselle. Hankintayksikkö hankkii arviolta yhteensä 61 laitetta. Laitteet hankitaan MET (Lääketieteen ja terveysteknologian tiedekunta) ja ENS (Tekniikan ja luonnontieteen tiedekunta) tiedekuntien käyttöön. Tiedekunnat ovat saaneet yliopiston hankintaohjelmasta hankintaan 351 000 euron rahoituksen, jonka puitteissa hankinta tehdään. 
+
+Hankinta on jaettu kahteen osa-alueeseen. 
+
+1. Osa-alue: Jääkaapit, pakastimet ja yhdistelmälaitteet 
+2. Osa-alue: Elektroniset syväjääpakastimet
+
+Osatarjoukset ovat sallittu, mutta osa-alueen sisäisiä osatarjouksia ei sallita. 
+
+Hankintayksikkö valitsee molempiin osa-alueisiin yhden (1) toimittajan, jolta hankinta tehdään. 
+
+Hankintayksiköllä ei ole määräostovelvoitetta eikä sopimus muodosta sopimuskumppanille yksinoikeutta toimittaa tuotetta.
+ProcurementTypeCode [contract-nature]: supplies
+RequestedTenderTotal/EstimatedOverallContractAmount [EUR]: 351000
+ItemClassificationCode [cpv]: 38000000
+ItemClassificationCode [cpv]: 42513000
+StreetName: Korkeakoulunkatu
+CityName: Tampere
+PostalZone: 33720
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+ID [Lot]: LOT-0001
+VariantConstraintCode [permission]: not-allowed
+FundingProgramCode [eu-funded]: no-eu-funds
+MultipleTendersCode [permission]: allowed
+ID: Linkki hankinta-asiakirjoihin
+DocumentType: non-restricted-document
+URI: https://tarjouspalvelu.fi/tuni?id=605700&tpk=df689c84-49ae-4a68-b44b-953e88370c00
+TendererRequirementTypeCode [reserved-procurement]: none
+TendererRequirementTypeCode [selection-criteria-source]: epo-sub-espd
+TendererRequirementTypeCode [selection-criteria-source]: epo-procurement-document
+ExecutionRequirementCode [einvoicing]: required
+ExecutionRequirementCode [reserved-execution]: no
+ExecutionRequirementCode [ecatalog-submission]: not-allowed
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 55
+AwardingCriterionTypeCode [award-criterion-type]: price
+Name [FIN]: Hintavertailu 55 prosenttia
+Description [FIN]: Hintavertailun perusteet on kuvattu tarkemmin tarjouspyynnössä.
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 45
+AwardingCriterionTypeCode [award-criterion-type]: quality
+Name [FIN]: Laatuvertailu 45 prosenttia
+Description [FIN]: Laatuvertailun perusteet on kuvattu tarkemmin tarjouspyynnön liitteessä 1 "Vaatimus- ja laatuvertailulomake osa-alue 1".
+EndpointID: https://tarjouspalvelu.fi/tuni?id=605700&tpk=df689c84-49ae-4a68-b44b-953e88370c00
+DurationMeasure: 3
+Description [FIN]: Muutoksenhakumenettelyjen määräajat hankintalain mukaisesti.
+ID [organization]: ORG-0002
+ID: FIN
+ElectronicOrderUsageIndicator: true
+ElectronicPaymentUsageIndicator: true
+ProcedureRelaunchIndicator: false
+SubmissionMethodCode [esubmission]: required
+GovernmentAgreementConstraintIndicator: true
+TenderSubmissionDeadlinePeriod/EndDate: 2026-05-22+00:00
+TenderSubmissionDeadlinePeriod/EndTime: 09:00:00+00:00
+AdditionalInformationRequestPeriod/EndDate: 2026-04-29+00:00
+AdditionalInformationRequestPeriod/EndTime: 09:00:00+00:00
+OccurrenceDate: 2026-05-22+00:00
+OccurrenceTime: 09:01:00+00:00
+AuctionConstraintIndicator: false
+ContractingSystemTypeCode [dps-usage]: none
+ContractingSystemTypeCode [framework-agreement]: none
+ID: Osa-alue 1 Jääkaapit, pakastimet ja yhdistelmälaitteet-0
+Name [FIN]: Osa-alue 1 Jääkaapit, pakastimet ja yhdistelmälaitteet
+Description [FIN]: Osa-alue 1 on jaettu kolmeen (3) ryhmään seuraavasti:
+
+- Ryhmä 1 Jääkaapit
+- Ryhmä 2 Pakastimet
+- Ryhmä 3 Yhdistelmäkaappi (jääkaappi - pakastin)
+
+Ryhmät 1-3 muodostavat yhtenäisen teknisesti ja toiminnallisesti yhtenäisen kokonaisuuden, joten tarjoajan tulee tarjota laitteet jokaiseen ryhmään. Tarjoajan tarjoamat laitteet tulee olla samalta valmistajalta ja samasta tuotesarjasta. Osa-alueen sisäisiä osatarjouksia ei sallita. 
+
+Ryhmien 1–3 laitteet sijoitetaan samaan laboratoriorakennukseen ja laajasti yhteiskäyttöisiin laboratorioihin.
+
+Laitteiden yhdenmukaisuus käyttöliittymien, ohjauslogiikan ja hälytystoimintojen osalta on välttämätöntä käytön turvallisuuden, sujuvuuden ja tehokkaan käyttäjäperehdytyksen varmistamiseksi. Yhtenäinen laitekanta tukee myös huollon ja ylläpidon keskittämistä, varaosien hallittavuutta sekä toimintavarmuutta koko laitteiden elinkaaren ajan. 
+
+Osa-alueen 1 laitteille asetetut vaatimukset on kuvattu tarkemmin tarjouspyynnön Liitteessä 1 "Vaatimus- ja laatuvertailulomake osa-alue 1".
+ProcurementTypeCode [contract-nature]: supplies
+SMESuitableIndicator: true
+ItemClassificationCode [cpv]: 38000000
+ItemClassificationCode [cpv]: 42513000
+StreetName: Korkeakoulunkatu
+CityName: Tampere
+PostalZone: 33720
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+DescriptionCode [Duration]: UNKNOWN
+ID [Lot]: LOT-0002
+FundingProgramCode [eu-funded]: no-eu-funds
+MultipleTendersCode [permission]: allowed
+ID: Linkki hankinta-asiakirjoihin
+DocumentType: non-restricted-document
+URI: https://tarjouspalvelu.fi/tuni?id=605700&tpk=df689c84-49ae-4a68-b44b-953e88370c00
+TendererRequirementTypeCode [reserved-procurement]: none
+TendererRequirementTypeCode [selection-criteria-source]: epo-procurement-document
+TendererRequirementTypeCode [selection-criteria-source]: epo-sub-espd
+ExecutionRequirementCode [einvoicing]: required
+ExecutionRequirementCode [reserved-execution]: no
+ExecutionRequirementCode [ecatalog-submission]: not-allowed
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 55
+AwardingCriterionTypeCode [award-criterion-type]: price
+Name [FIN]: Hintavertailu 55 prosenttia
+Description [FIN]: Hintavertailun perusteet on kuvattu tarkemmin tarjouspyynnössä.
+ParameterCode [number-weight]: poi-exa
+ParameterNumeric: 45
+AwardingCriterionTypeCode [award-criterion-type]: quality
+Name [FIN]: Laatuvertailu 45 prosenttia
+Description [FIN]: Laatuvertailun perusteet on kuvattu tarkemmin tarjouspyynnön liitteessä 2 "Vaatimus- ja laatuvertailulomake osa-alue 2".
+EndpointID: https://tarjouspalvelu.fi/tuni?id=605700&tpk=df689c84-49ae-4a68-b44b-953e88370c00
+DurationMeasure: 3
+Description [FIN]: Muutoksenhakumenettelyjen määräajat hankintalain mukaisesti.
+ID [organization]: ORG-0002
+ID: FIN
+ElectronicOrderUsageIndicator: true
+ElectronicPaymentUsageIndicator: true
+ProcedureRelaunchIndicator: false
+SubmissionMethodCode [esubmission]: required
+GovernmentAgreementConstraintIndicator: true
+TenderSubmissionDeadlinePeriod/EndDate: 2026-05-22+00:00
+TenderSubmissionDeadlinePeriod/EndTime: 09:00:00+00:00
+AdditionalInformationRequestPeriod/EndDate: 2026-04-29+00:00
+AdditionalInformationRequestPeriod/EndTime: 09:00:00+00:00
+OccurrenceDate: 2026-05-22+00:00
+OccurrenceTime: 09:01:00+00:00
+AuctionConstraintIndicator: false
+ContractingSystemTypeCode [dps-usage]: none
+ContractingSystemTypeCode [framework-agreement]: none
+ID: Osa-alue 2 Elektroniset syväjääpakastimet-1
+Name [FIN]: Osa-alue 2 Elektroniset syväjääpakastimet
+Description [FIN]: Osa-alueen 2 muodostavat elektroniset syväjääkaapit. 
+
+Elektronisille syväjääkaapeille asetetut vaatimukset on kuvattu tarkemmin tarjouspyynnön Liitteessä 2 "Vaatimus- ja laatuvertailulomake osa-alue ".
+ProcurementTypeCode [contract-nature]: supplies
+SMESuitableIndicator: true
+ItemClassificationCode [cpv]: 38000000
+ItemClassificationCode [cpv]: 42513000
+StreetName: Korkeakoulunkatu
+CityName: Tampere
+PostalZone: 33720
+CountrySubentityCode [nuts]: FI19B
+IdentificationCode [country]: FIN
+DescriptionCode [Duration]: UNKNOWN
+ParentObject: LOT-0001
+Identifier: QQ/26/031374/001
+ParentObject: LOT-0002
+Identifier: QQ/26/031374/002

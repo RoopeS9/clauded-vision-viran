@@ -1,0 +1,312 @@
+{
+ "meta": {
+  "id": "noodi",
+  "title": "Noodi Research Hub, Tampere (as of 7 May 2024)",
+  "project": "Noodi Research Hub",
+  "buyer": "Tampereen korkeakoulusäätiö sr",
+  "made_as_of": "2024-05-07",
+  "built_at": "2026-11-28",
+  "evidence_files": [
+   "cases/evidence/ev_noo_done_2026.json",
+   "cases/evidence/ev_noo_srv_2024.json",
+   "cases/evidence/ev_noo_tau_2024.json"
+  ],
+  "route_file": "cases/evidence/route_tampere_uni.json"
+ },
+ "events": [
+  {
+   "step": "find",
+   "status": "running",
+   "title": "Finding public sources",
+   "detail": "Searching for public pages about Noodi Research Hub",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "find",
+   "status": "done",
+   "title": "Found 2 candidate sources",
+   "detail": "Replay: these are the sources saved with the case (cached from the original search). SRV toteuttaa Research Hubin Tampereen Sähkötalon yhteyteen ja peruskorjaa vanhan rakennuksen; Tampereen yliopiston Hervannan kampukselle rakennetaan uusi kokeellisen tutkimuksen keskittymä",
+   "data": {
+    "buyer": "Tampereen korkeakoulusäätiö sr"
+   },
+   "sources": [
+    {
+     "url": "https://www.srv.fi/srv-yrityksena/ajankohtaista/sijoittajauutinen/srv-toteuttaa-research-hubin-tampereen-sahkotalon-yhteyteen-ja-peruskorjaa-vanhan-rakennuksen-4814210",
+     "title": "SRV toteuttaa Research Hubin Tampereen Sähkötalon yhteyteen ja peruskorjaa vanhan rakennuksen",
+     "published_at": "2024-05-07"
+    },
+    {
+     "url": "https://www.tuni.fi/fi/tau/ajankohtaista/tampereen-yliopiston-hervannan-kampukselle-rakennetaan-uusi-kokeellisen",
+     "title": "Tampereen yliopiston Hervannan kampukselle rakennetaan uusi kokeellisen tutkimuksen keskittymä",
+     "published_at": "2024-05-07"
+    }
+   ]
+  },
+  {
+   "step": "read",
+   "status": "running",
+   "title": "Reading and saving snapshots",
+   "detail": "2 pages: fetch, save text, extract quotes and dates",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "read",
+   "status": "running",
+   "title": "Read: SRV toteuttaa Research Hubin Tampereen Sähkötalon yhteyteen ja peruskorjaa vanhan rakennuksen",
+   "detail": "Construction of the new building will begin in autumn 2024 and the Research Hub will be completed in summer 2026.",
+   "data": {
+    "facts": 8,
+    "milestones": 3
+   },
+   "sources": [
+    {
+     "url": "https://www.srv.fi/srv-yrityksena/ajankohtaista/sijoittajauutinen/srv-toteuttaa-research-hubin-tampereen-sahkotalon-yhteyteen-ja-peruskorjaa-vanhan-rakennuksen-4814210",
+     "title": "SRV toteuttaa Research Hubin Tampereen Sähkötalon yhteyteen ja peruskorjaa vanhan rakennuksen",
+     "published_at": "2024-05-07",
+     "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "read",
+   "status": "running",
+   "title": "Read: Tampereen yliopiston Hervannan kampukselle rakennetaan uusi kokeellisen tutkimuksen keskittymä",
+   "detail": "The renovation and new construction project of the Sähkötalo building on the Hervanta campus will start in June 2024 and continue in phases until 2027.",
+   "data": {
+    "facts": 5,
+    "milestones": 2
+   },
+   "sources": [
+    {
+     "url": "https://www.tuni.fi/fi/tau/ajankohtaista/tampereen-yliopiston-hervannan-kampukselle-rakennetaan-uusi-kokeellisen",
+     "title": "Tampereen yliopiston Hervannan kampukselle rakennetaan uusi kokeellisen tutkimuksen keskittymä",
+     "published_at": "2024-05-07",
+     "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "read",
+   "status": "done",
+   "title": "Read 2 sources",
+   "detail": "",
+   "data": {
+    "sources": 2
+   },
+   "sources": [
+    {
+     "url": "https://www.srv.fi/srv-yrityksena/ajankohtaista/sijoittajauutinen/srv-toteuttaa-research-hubin-tampereen-sahkotalon-yhteyteen-ja-peruskorjaa-vanhan-rakennuksen-4814210",
+     "title": "SRV toteuttaa Research Hubin Tampereen Sähkötalon yhteyteen ja peruskorjaa vanhan rakennuksen",
+     "published_at": "2024-05-07",
+     "date_basis": "in_document"
+    },
+    {
+     "url": "https://www.tuni.fi/fi/tau/ajankohtaista/tampereen-yliopiston-hervannan-kampukselle-rakennetaan-uusi-kokeellisen",
+     "title": "Tampereen yliopiston Hervannan kampukselle rakennetaan uusi kokeellisen tutkimuksen keskittymä",
+     "published_at": "2024-05-07",
+     "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "check",
+   "status": "running",
+   "title": "Checking every quote word for word against its saved snapshot",
+   "detail": "",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "check",
+   "status": "done",
+   "title": "20 of 20 quotes found verbatim in their snapshot",
+   "detail": "",
+   "data": {
+    "verified": 20,
+    "total": 20
+   },
+   "sources": []
+  },
+  {
+   "step": "predict",
+   "status": "running",
+   "title": "Predicting the tender window from the signal registry",
+   "detail": "",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "predict",
+   "status": "done",
+   "title": "Tender window 2025-03-31 to 2025-12-31",
+   "detail": "ST02: expected completion 2026-08-31 minus 8..17 months (FI window). Source says: \"Uudisosan rakennustyöt aloitetaan syksyllä 2024 ja Research Hub valmistuu kesällä 2026.\"",
+   "data": {
+    "signal": "ST02",
+    "earliest": "2025-03-31",
+    "latest": "2025-12-31"
+   },
+   "sources": [
+    {
+     "url": "https://www.srv.fi/srv-yrityksena/ajankohtaista/sijoittajauutinen/srv-toteuttaa-research-hubin-tampereen-sahkotalon-yhteyteen-ja-peruskorjaa-vanhan-rakennuksen-4814210",
+     "title": "SRV toteuttaa Research Hubin Tampereen Sähkötalon yhteyteen ja peruskorjaa vanhan rakennuksen",
+     "published_at": "2024-05-07",
+     "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "decide",
+   "status": "running",
+   "title": "Checking the buying route on Hilma and the supplier rules",
+   "detail": "",
+   "data": {},
+   "sources": []
+  },
+  {
+   "step": "decide",
+   "status": "done",
+   "title": "Light: YELLOW; route: FRAMEWORK",
+   "detail": "Window opens in 10.8 months: too early to act. Turns green on 2024-09-30 (when it is 6 months away).",
+   "data": {
+    "light": "yellow",
+    "route": "FRAMEWORK"
+   },
+   "sources": []
+  }
+ ],
+ "result": {
+  "project": "Noodi Research Hub",
+  "buyer": "Tampereen korkeakoulusäätiö sr",
+  "made_as_of": "2024-05-07",
+  "signals": [
+   {
+    "id": "ST02",
+    "name": "Completion date announced",
+    "status": "hypothesis",
+    "knowable_at": "2024-05-07",
+    "evidence_url": "https://www.srv.fi/srv-yrityksena/ajankohtaista/sijoittajauutinen/srv-toteuttaa-research-hubin-tampereen-sahkotalon-yhteyteen-ja-peruskorjaa-vanhan-rakennuksen-4814210",
+    "rule_trace": [
+     "ST02: expected completion 2026-08-31 minus 8..17 months (FI window)",
+     "Anchor: Uudisosan rakennustyöt aloitetaan syksyllä 2024 ja Research Hub valmistuu kesällä 2026."
+    ]
+   },
+   {
+    "id": "ST09",
+    "name": "Framework coverage (modifier)",
+    "status": "calibrated",
+    "knowable_at": "2024-05-07",
+    "evidence_url": null,
+    "rule_trace": [
+     "Buying route FRAMEWORK: A framework covers this: the order goes to framework holders. Partner with one now, and predict the framework's re-tender."
+    ]
+   }
+  ],
+  "window": {
+   "earliest": "2025-03-31",
+   "latest": "2025-12-31",
+   "basis": "ST02: expected completion 2026-08-31 minus 8..17 months (FI window)"
+  },
+  "light": "yellow",
+  "light_reason": "Window opens in 10.8 months: too early to act. Turns green on 2024-09-30 (when it is 6 months away).",
+  "buying_route": {
+   "route": "FRAMEWORK",
+   "evidence": [
+    {
+     "group": "own framework/DPS",
+     "date": "2023-06-11",
+     "kind": "framework",
+     "buyer": "Tampereen korkeakoulusäätiö sr",
+     "title": "Toimistokalusteiden puitejärjestely",
+     "notice": "2023-130637",
+     "url": null,
+     "period": "2023-06-11..2027-06-11"
+    },
+    {
+     "group": "own framework/DPS",
+     "date": "2022-11-27",
+     "kind": "framework",
+     "buyer": "Tampereen korkeakoulusäätiö sr",
+     "title": "Toimistokalusteiden puitejärjestely",
+     "notice": "2022-114152",
+     "url": "https://tarjouspalvelu.fi/tampereenamk?id=413640&tpk=e6a3785b-202d-4c96-9e4b-35e2a9c7353a",
+     "period": "2022-11-27..2026-11-27"
+    },
+    {
+     "group": "past open call",
+     "date": "2025-12-21",
+     "kind": "call",
+     "buyer": "Tampereen korkeakoulusäätiö sr",
+     "title": "Noodin laboratoriokalusteiden hankinta",
+     "notice": "2025-037017",
+     "url": "https://tarjouspalvelu.fi/tuni?id=581862&tpk=b643604a-78c9-4ba4-a846-aa4b58a1a6b9",
+     "period": null
+    },
+    {
+     "group": "past open call",
+     "date": "2025-10-01",
+     "kind": "call",
+     "buyer": "Tampereen korkeakoulusäätiö sr",
+     "title": "Teknisen työn koneet ja kalusteet oppilaitoskäyttöön (Normaalikoulu)",
+     "notice": "2025-030993",
+     "url": "https://tarjouspalvelu.fi/tuni?id=577705&tpk=3f5500e0-bb66-4f03-a0ee-42303bfe1ece",
+     "period": null
+    }
+   ],
+   "action": "A framework covers this: the order goes to framework holders. Partner with one now, and predict the framework's re-tender.",
+   "as_of": "2026-08-31"
+  },
+  "supplier_action": "Not yet: put Tampereen korkeakoulusäätiö sr on the watch list. The tender is expected 2025-03-31 to 2025-12-31. A framework covers this: the order goes to framework holders. Partner with one now, and predict the framework's re-tender.",
+  "quotes": [
+   {
+    "text": "Uudisosan rakennustyöt aloitetaan syksyllä 2024 ja Research Hub valmistuu kesällä 2026.",
+    "text_en": "Construction of the new building will begin in autumn 2024 and the Research Hub will be completed in summer 2026.",
+    "url": "https://www.srv.fi/srv-yrityksena/ajankohtaista/sijoittajauutinen/srv-toteuttaa-research-hubin-tampereen-sahkotalon-yhteyteen-ja-peruskorjaa-vanhan-rakennuksen-4814210",
+    "title": "SRV toteuttaa Research Hubin Tampereen Sähkötalon yhteyteen ja peruskorjaa vanhan rakennuksen",
+    "published_at": "2024-05-07",
+    "label": "excerpt",
+    "verified": true
+   },
+   {
+    "text": "Toukokuulle kirjattavan sopimuksen kokonaisarvo SRV:lle on noin 47 miljoonaa euroa.",
+    "text_en": null,
+    "url": "https://www.srv.fi/srv-yrityksena/ajankohtaista/sijoittajauutinen/srv-toteuttaa-research-hubin-tampereen-sahkotalon-yhteyteen-ja-peruskorjaa-vanhan-rakennuksen-4814210",
+    "title": "SRV toteuttaa Research Hubin Tampereen Sähkötalon yhteyteen ja peruskorjaa vanhan rakennuksen",
+    "published_at": "2024-05-07",
+    "label": "fact:budget_eur",
+    "verified": true
+   },
+   {
+    "text": "Hervannan kampuksen Sähkötalon peruskorjaus- ja uudisrakennushanke käynnistyy kesäkuussa 2024 ja jatkuu vaiheittain vuoteen 2027 saakka.",
+    "text_en": "The renovation and new construction project of the Sähkötalo building on the Hervanta campus will start in June 2024 and continue in phases until 2027.",
+    "url": "https://www.tuni.fi/fi/tau/ajankohtaista/tampereen-yliopiston-hervannan-kampukselle-rakennetaan-uusi-kokeellisen",
+    "title": "Tampereen yliopiston Hervannan kampukselle rakennetaan uusi kokeellisen tutkimuksen keskittymä",
+    "published_at": "2024-05-07",
+    "label": "excerpt",
+    "verified": true
+   }
+  ],
+  "quote_check": {
+   "verified": 20,
+   "total": 20
+  },
+  "caveats": [
+   "ST02 is a hypothesis in the registry (the Finnish window was fitted on 17 + 2 cases and passed a small held-out round, 3/4; not yet calibrated).",
+   "Sources disagree on the date (2026-08-31, 2027-12-31); using 2026-08-31 from the latest-published proof-grade source (earliest if tied).",
+   "Buying-route lookup is as of 2026-08-31, later than the prediction date 2024-05-07."
+  ],
+  "profile": "sup_demo_furniture_fi",
+  "hindsight": {
+   "what": "What actually happened (from the case file, known only after the prediction date)",
+   "status": "hit",
+   "first_published_at": "2025-12-21",
+   "lead_days": 593,
+   "matched_notice_refs": [
+    "hilma:FI:37017_20251221"
+   ],
+   "checked_at": "2026-11-28",
+   "verified_by_human": false
+  }
+ }
+}

@@ -1,0 +1,291 @@
+{
+ "id": "st01_furniture",
+ "hash": "05c7a726dde943b458ff342f04f2c64d3bbbae888112fee8a9ad3f23919d43d2",
+ "window": [
+  255.5,
+  943.0
+ ],
+ "n_test_candidates": 20,
+ "n_scored": 20,
+ "status": {},
+ "primary_level": "project",
+ "primary": {
+  "n_alerts": 20,
+  "n_buyers": 16,
+  "hits": 6,
+  "precision": 0.3,
+  "precision_wilson": [
+   0.14547527396899385,
+   0.5189767762289793
+  ],
+  "hits_first_match_only": 6,
+  "median_lead_days": 858.5,
+  "median_lead_ci": [
+   399.0,
+   870.0
+  ],
+  "median_lag_from_anchor_days": 858.5,
+  "recall_universe": 4120,
+  "recall_foreseen": 8,
+  "recall": 0.001941747572815534,
+  "recall_wilson": [
+   0.0009842371495156037,
+   0.0038271988668435114
+  ],
+  "recall_buyers_universe": 58,
+  "recall_buyers_foreseen": 8,
+  "recall_buyers": 0.13793103448275862,
+  "recall_buyers_wilson": [
+   0.07158401626482183,
+   0.24926149872832187
+  ],
+  "placebo_random_offset": 0.269,
+  "placebo_shuffled_buyer": 0.0015,
+  "p_vs_placebo": 0.4805
+ },
+ "coverage_of_alerts": {
+  "total_alerts": 356,
+  "before_test_period": 41,
+  "test_period": 20,
+  "scored": 20,
+  "right_censored_window_still_open": 295,
+  "right_censored_by_year": {
+   "2023": 2,
+   "2024": 23,
+   "2025": 54,
+   "2026": 216
+  }
+ },
+ "levels": {},
+ "table": [
+  {
+   "level": "buyer",
+   "window": "IQR (p25..p75)",
+   "lo": 348.0,
+   "hi": 851.25,
+   "n_alerts": 20,
+   "n_buyers": 16,
+   "hits": 3,
+   "precision": 0.15,
+   "precision_wilson": [
+    0.05236779195949582,
+    0.36042329588695743
+   ],
+   "hits_first_match_only": 2,
+   "median_lead_days": 568,
+   "median_lead_ci": [
+    492,
+    679
+   ],
+   "median_lag_from_anchor_days": 568,
+   "recall_universe": 4120,
+   "recall_foreseen": 7,
+   "recall": 0.0016990291262135922,
+   "recall_wilson": [
+    0.0008232501275044361,
+    0.003503201208550761
+   ],
+   "recall_buyers_universe": 58,
+   "recall_buyers_foreseen": 7,
+   "recall_buyers": 0.1206896551724138,
+   "recall_buyers_wilson": [
+    0.05970890244859669,
+    0.22879592278231584
+   ],
+   "placebo_random_offset": 0.2805,
+   "placebo_shuffled_buyer": 0.0635,
+   "p_vs_placebo": 0.9935
+  },
+  {
+   "level": "buyer",
+   "window": "p10..p90",
+   "lo": 255.5,
+   "hi": 943.0,
+   "n_alerts": 20,
+   "n_buyers": 16,
+   "hits": 8,
+   "precision": 0.4,
+   "precision_wilson": [
+    0.21880396741419272,
+    0.613422057684794
+   ],
+   "hits_first_match_only": 8,
+   "median_lead_days": 767.0,
+   "median_lead_ci": [
+    333.0,
+    867.0
+   ],
+   "median_lag_from_anchor_days": 767.0,
+   "recall_universe": 4120,
+   "recall_foreseen": 20,
+   "recall": 0.0048543689320388345,
+   "recall_wilson": [
+    0.003144696546489502,
+    0.007486555633516636
+   ],
+   "recall_buyers_universe": 58,
+   "recall_buyers_foreseen": 20,
+   "recall_buyers": 0.3448275862068966,
+   "recall_buyers_wilson": [
+    0.23560916371859547,
+    0.4733246284213232
+   ],
+   "placebo_random_offset": 0.35483333333333333,
+   "placebo_shuffled_buyer": 0.096,
+   "p_vs_placebo": 0.38825
+  },
+  {
+   "level": "buyer",
+   "window": "full horizon (20..1100)",
+   "lo": 20.0,
+   "hi": 1100.0,
+   "n_alerts": 20,
+   "n_buyers": 16,
+   "hits": 12,
+   "precision": 0.6,
+   "precision_wilson": [
+    0.38657794231520604,
+    0.7811960325858073
+   ],
+   "hits_first_match_only": 12,
+   "median_lead_days": 858.5,
+   "median_lead_ci": [
+    412.5,
+    909.0
+   ],
+   "median_lag_from_anchor_days": 858.5,
+   "recall_universe": 4120,
+   "recall_foreseen": 44,
+   "recall": 0.010679611650485437,
+   "recall_wilson": [
+    0.00796523449096311,
+    0.014305650016337074
+   ],
+   "recall_buyers_universe": 58,
+   "recall_buyers_foreseen": 44,
+   "recall_buyers": 0.7586206896551724,
+   "recall_buyers_wilson": [
+    0.6346977437031314,
+    0.8504126027303373
+   ],
+   "placebo_random_offset": 0.6,
+   "placebo_shuffled_buyer": 0.2615,
+   "p_vs_placebo": 1.0
+  },
+  {
+   "level": "project",
+   "window": "IQR (p25..p75)",
+   "lo": 348.0,
+   "hi": 851.25,
+   "n_alerts": 20,
+   "n_buyers": 16,
+   "hits": 1,
+   "precision": 0.05,
+   "precision_wilson": [
+    0.008881219432873143,
+    0.23613589351256678
+   ],
+   "hits_first_match_only": 1,
+   "median_lead_days": 492,
+   "median_lead_ci": null,
+   "median_lag_from_anchor_days": 492,
+   "recall_universe": 4120,
+   "recall_foreseen": 1,
+   "recall": 0.00024271844660194174,
+   "recall_wilson": [
+    4.284594857407644e-05,
+    0.001373697305657609
+   ],
+   "recall_buyers_universe": 58,
+   "recall_buyers_foreseen": 1,
+   "recall_buyers": 0.017241379310344827,
+   "recall_buyers_wilson": [
+    0.0030499598845417693,
+    0.09141072677298324
+   ],
+   "placebo_random_offset": 0.1945,
+   "placebo_shuffled_buyer": 0.0005,
+   "p_vs_placebo": 0.99575
+  },
+  {
+   "level": "project",
+   "window": "p10..p90",
+   "lo": 255.5,
+   "hi": 943.0,
+   "n_alerts": 20,
+   "n_buyers": 16,
+   "hits": 6,
+   "precision": 0.3,
+   "precision_wilson": [
+    0.14547527396899385,
+    0.5189767762289793
+   ],
+   "hits_first_match_only": 6,
+   "median_lead_days": 858.5,
+   "median_lead_ci": [
+    399.0,
+    870.0
+   ],
+   "median_lag_from_anchor_days": 858.5,
+   "recall_universe": 4120,
+   "recall_foreseen": 8,
+   "recall": 0.001941747572815534,
+   "recall_wilson": [
+    0.0009842371495156037,
+    0.0038271988668435114
+   ],
+   "recall_buyers_universe": 58,
+   "recall_buyers_foreseen": 8,
+   "recall_buyers": 0.13793103448275862,
+   "recall_buyers_wilson": [
+    0.07158401626482183,
+    0.24926149872832187
+   ],
+   "placebo_random_offset": 0.269,
+   "placebo_shuffled_buyer": 0.0015,
+   "p_vs_placebo": 0.4805
+  },
+  {
+   "level": "project",
+   "window": "full horizon (20..1100)",
+   "lo": 20.0,
+   "hi": 1100.0,
+   "n_alerts": 20,
+   "n_buyers": 16,
+   "hits": 11,
+   "precision": 0.55,
+   "precision_wilson": [
+    0.34208200830759966,
+    0.741804979142907
+   ],
+   "hits_first_match_only": 11,
+   "median_lead_days": 867,
+   "median_lead_ci": [
+    492,
+    989
+   ],
+   "median_lag_from_anchor_days": 867,
+   "recall_universe": 4120,
+   "recall_foreseen": 12,
+   "recall": 0.002912621359223301,
+   "recall_wilson": [
+    0.0016669437428168104,
+    0.005084430994757979
+   ],
+   "recall_buyers_universe": 58,
+   "recall_buyers_foreseen": 12,
+   "recall_buyers": 0.20689655172413793,
+   "recall_buyers_wilson": [
+    0.12251364354883215,
+    0.3276946304932366
+   ],
+   "placebo_random_offset": 0.55,
+   "placebo_shuffled_buyer": 0.003,
+   "p_vs_placebo": 1.0
+  }
+ ],
+ "guidance": [
+  "For fewer false negatives (missed follow-on tenders), widen the window to full horizon (20..1100) (recall 14% -> 21%; precision 30% -> 55%, placebo 27% -> 55%) or loosen linkage from same-project to buyer-only (recall 14% -> 34%; precision 30% -> 40%, placebo 27% -> 35%). Cost: more alerts that fire without a matching tender, and each extra point of precision gained that the placebo also reaches is not real.",
+  "For fewer false positives (alerts with no follow-on), narrow the window to IQR (p25..p75) (precision 30% -> 5%, recall 14% -> 2%). Cost: recall falls, so more follow-on tenders are missed."
+ ]
+}

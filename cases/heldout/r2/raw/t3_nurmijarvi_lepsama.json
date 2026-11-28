@@ -1,0 +1,290 @@
+{
+  "slug": "nurmijarvi_lepsama",
+  "project": "Lepsämän koulu- ja päiväkotirakennus (modular, Parmaco)",
+  "buyer": "Nurmijärven kunta",
+  "buyer_business_id": "9014643-2",
+  "building_type": "school (pre-primary and early grades) and daycare, about 4,800 m2, modular",
+  "work_type": "new build (modular supplier delivery)",
+  "municipality": "Nurmijärven kunta",
+  "evidence_ids": [
+    "ev_t3_nurmijarvi_lepsama"
+  ],
+  "stated_completion": {
+    "text": "rakennus valmistuu syyskuussa 2025",
+    "month": "2025-09",
+    "month_range": [
+      "2025-09",
+      "2025-09"
+    ],
+    "precision": "month"
+  },
+  "signal_knowable_at": "2025-05-30",
+  "signal_knowable_basis": "in_document publication date of the evidence text",
+  "search": {
+    "filter_a": "organisationNationalRegistrationNumber eq '9014643-2', cpvCodes 39*, datePublished >= 2023-01-01 (30+ months before the stated completion) to 2026-11-28, all notice types, is_product filter (CPV 391* or furniture word in title)",
+    "filter_b": "Hilma full-text search over all buyers for the project and building names (with and without kalust*/irtokalust*/huonekalu*/sisustu*), datePublished >= 2023-01-01; hits kept if name matches title/description and (CPV 39 or furniture word)",
+    "filter_c": "unfiltered name search over all buyers for non-39 notices naming the project; CPV 39 search with municipality name across all buyers (procurement units, property companies)",
+    "xml_check": "full eForms XML read for award notices where a call reference could exist (see first_match_note)",
+    "dataset_check_scope": "Viran notices.parquet by buyer name"
+  },
+  "candidate_notices": [
+    {
+      "notice_number": "2023-119668",
+      "hilma_id": "OLD-119668",
+      "date_published": "2023-02-10",
+      "main_type": "ContractAwardNotices",
+      "type_code": "300",
+      "title": "Nurmijärven kunta - Päiväkoti- ja koulutilakalusteet 2021–2025 (DPS) - Lepsämän koulun kalusteet",
+      "cpv": "39000000 39160000 39134000 39110000 39120000 39150000 39100000 79932000 63521000 90514000 60000000 50850000 51000000 79931000 39130000 31500000 44212322 39156000 39153000 39131000 39161000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": true,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/119668",
+      "names_project": false,
+      "names_project_basis": "award 2023-02-10 under Hansel DPS for Lepsämän koulun tilojen kalusteet (budget cap 113,000 EUR, French contract); predates the Nov 2024 decision to build the new Lepsämä school and daycare building, so it refers to an earlier building",
+      "mentions_lepsama_school": true
+    }
+  ],
+  "first_match": null,
+  "buying_route": {
+    "buyer": "Nurmijärven kunta",
+    "business_id": "9014643-2",
+    "cpv": "39",
+    "as_of": "2026-11-28",
+    "verdict": "OPEN",
+    "action": "The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+    "own_frameworks_or_dps": [],
+    "joint_frameworks_naming_buyer": [],
+    "procurement_plans": [
+      {
+        "date": "2026-09-11",
+        "kind": "plan",
+        "notice": null,
+        "buyer": "Nurmijärven kunta",
+        "title": "Kirjastokalusteet",
+        "url": null,
+        "type": "ProcurementPlan"
+      }
+    ],
+    "past_open_calls": [
+      {
+        "date": "2022-06-13",
+        "kind": "call",
+        "notice": "2022-103410",
+        "buyer": "Nurmijärven kunta",
+        "title": "Nurmijärven pääkirjaston näyttely- ja erikoiskalusteiden hankinta",
+        "url": "https://tarjouspalvelu.fi/nurmijarvi?id=402850&tpk=93f0df7f-2557-4d40-bf60-0381a30b6e3e",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2022-03-12",
+        "kind": "call",
+        "notice": "2022-095546",
+        "buyer": "Nurmijärven kunta",
+        "title": "Nurmijärven pääkirjaston kirjahyllyjen sekä media- ja esittelykalusteiden hankinta",
+        "url": "https://tarjouspalvelu.fi/nurmijarvi?id=386759&tpk=5170cba1-ba53-4802-b833-5b24ed535aba",
+        "type": "ContractNotices"
+      }
+    ],
+    "central_routes_available": [
+      {
+        "date": "2026-05-13",
+        "kind": "framework",
+        "notice": "2026-048920",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Toimistokalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=590003&tpk=1eba3a15-69b7-47ea-b8b9-5c9e9a07818d",
+        "type": "ContractNotices",
+        "period": "2026-05-13..2030-05-13",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2025-10-22",
+        "kind": "framework",
+        "notice": "2025-032476",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Hoivakalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=561496&tpk=4b5d5629-d4ed-4298-8754-80980a9c2573",
+        "type": "ContractNotices",
+        "period": "2025-10-22..2029-10-22",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-29",
+        "kind": "framework",
+        "notice": "2024-015981",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Lastenkalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+        "type": "ContractNotices",
+        "period": "2024-10-29..2028-10-28",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-08",
+        "kind": "DPS",
+        "notice": "2024-014972",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-06",
+        "kind": "DPS",
+        "notice": "2024-014945",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-04",
+        "kind": "DPS",
+        "notice": "2024-014909",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2025-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-02",
+        "kind": "DPS",
+        "notice": "2024-014789",
+        "buyer": "Hansel Oy",
+        "title": "Toimitilakalusteet 2021–2025 (DPS)",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2025-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-09-13",
+        "kind": "framework",
+        "notice": "2024-013996",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Oppimistilojen kalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=521799&tpk=6e28d412-86ef-4492-a5ea-c6c99c3a903a",
+        "type": "ContractNotices",
+        "period": "2024-09-13..2028-09-13",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-05-16",
+        "kind": "framework",
+        "notice": "2024-146193",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Satulatuolit",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=510611&tpk=737602a4-0c0b-47c1-a248-b72923cbffb4",
+        "type": "ContractNotices",
+        "period": "2024-05-16..2028-05-16",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2022-12-10",
+        "kind": "framework",
+        "notice": "2022-114968",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Opetus- ja oppimisvälineet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=418122&tpk=660cdf12-6ddc-4c51-984b-36ba37b83436",
+        "type": "ContractNotices",
+        "period": "2022-12-10..2026-12-10",
+        "period_basis": "assumed 4 years from publication"
+      }
+    ],
+    "searched": {
+      "own_notices": 9,
+      "joint_candidates": 0
+    }
+  },
+  "buying_route_at_signal_date": {
+    "as_of": "2025-05-30",
+    "verdict": "OPEN",
+    "action": "The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+    "own_frameworks_or_dps": [],
+    "joint_frameworks_naming_buyer": [],
+    "central_routes_available": [
+      {
+        "date": "2024-10-29",
+        "kind": "framework",
+        "notice": "2024-015981",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Lastenkalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+        "type": "ContractNotices",
+        "period": "2024-10-29..2028-10-28",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-08",
+        "kind": "DPS",
+        "notice": "2024-014972",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-06",
+        "kind": "DPS",
+        "notice": "2024-014945",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-04",
+        "kind": "DPS",
+        "notice": "2024-014909",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2025-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-02",
+        "kind": "DPS",
+        "notice": "2024-014789",
+        "buyer": "Hansel Oy",
+        "title": "Toimitilakalusteet 2021–2025 (DPS)",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2025-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-09-13",
+        "kind": "framework",
+        "notice": "2024-013996",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Oppimistilojen kalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=521799&tpk=6e28d412-86ef-4492-a5ea-c6c99c3a903a",
+        "type": "ContractNotices",
+        "period": "2024-09-13..2028-09-13",
+        "period_basis": "assumed 4 years from publication"
+      }
+    ]
+  },
+  "notes": "Contractor release (Parmaco) 30.5.2025; the municipal decision to replace the buildings was Nov 2024; delivery about six months after contract signing. Furniture for the new building was probably bought via Hansel DPS without a notice naming it, or not yet.",
+  "candidate_notices_count": 1,
+  "dataset_check": "Viran notices.parquet: no notice naming the project; the 2023-02-10 Lepsämä DPS award is present (same as Hilma).",
+  "first_match_note": "No furniture notice naming the new Lepsämä building (or Lintumetsä) after the 2024-11 decision. The only Lepsämä furniture notice (2023-02-10, DPS call-off award 113,000 EUR cap, Isku Interior) predates the project. Nurmijärvi's later DPS awards name other schools (Seitsemän veljeksen koulu 2025-06-29, Kaikumetsä 2026-03-19)."
+}

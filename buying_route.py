@@ -54,6 +54,19 @@ def odata(s: str) -> str:
     return s.replace("'", "''")
 
 
+def norm_name(s: str) -> str:
+    """Name for comparison: lowercase, hyphens read as spaces, whitespace collapsed ('Pohjois-Pohjanmaan' = 'Pohjois Pohjanmaan')."""
+    return re.sub(r"[\s-]+", " ", s).strip().lower()
+
+
+def word_query(word: str) -> str:
+    """Full-text term for one word of a buyer name. A hyphenated word is searched as a phrase with the hyphen read as a
+    space: an unquoted wildcard such as 'Pohjois-Pohjanmaan*' matches nothing in Hilma's index."""
+    if "-" in word:
+        return '"' + norm_name(word) + '"'
+    return word + "*"
+
+
 def period(n: dict) -> tuple[dt.date, dt.date, str]:
     """Best estimate of a framework/DPS period: years in the title ('2024-2028'), else published + 4 years."""
     pub = dt.date.fromisoformat(n["datePublished"][:10])
@@ -115,7 +128,7 @@ def resolve_buyer(name: str) -> str:
     """Business ID (Y-tunnus) of the buyer: the most common ID among notices whose buyer name matches exactly."""
     hits = search({"search": f'"{name}"', "searchFields": "organisationNameFi", "queryType": "full", "top": 100})
     ids = [n["organisationNationalRegistrationNumber"] for n in hits
-           if (n.get("organisationNameFi") or "").strip().lower() == name.lower() and n.get("organisationNationalRegistrationNumber")]
+           if norm_name(n.get("organisationNameFi") or "") == norm_name(name) and n.get("organisationNationalRegistrationNumber")]
     if not ids:
         raise SystemExit(f"No Hilma notices with buyer name exactly {name!r}")
     return max(set(ids), key=ids.count)
@@ -131,7 +144,7 @@ def check(buyer: str, cpv: str, as_of: dt.date) -> dict:
            if is_product(n, cpv)]
     # joint/central frameworks by other organisations that name the buyer in their description
     town = buyer.split()[0]
-    joint = search({"search": f"{town}* AND cpvCodes:{cpv}*", "searchFields": "descriptionFi,cpvCodes", "queryType": "full",
+    joint = search({"search": f"{word_query(town)} AND cpvCodes:{cpv}*", "searchFields": "descriptionFi,cpvCodes", "queryType": "full",
                     "filter": f"{fw} and organisationNationalRegistrationNumber ne '{odata(bid)}' and {until}", "orderby": "datePublished desc"})
     joint = [n for n in joint if is_product(n, cpv)]
 

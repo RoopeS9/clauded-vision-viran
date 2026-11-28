@@ -1,0 +1,43 @@
+{
+  "evidence": {
+    "id": "ev_t2_oulu_saari",
+    "source_type": "municipal_news",
+    "url": "https://www.munoulu.fi/kulttuuri/keskustakirjasto-saari-avataan-marraskuussa-luvassa-jotain-tuttua-ja-paljon-uutta",
+    "title": "Keskustakirjasto Saari avataan marraskuussa – luvassa jotain tuttua ja paljon uutta",
+    "publisher": "Mun Oulu (Oulun kaupunki)",
+    "language": "fi",
+    "published_at": "2025-03-20",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/36c61615fe0d.txt",
+    "excerpt": "Se avataan yleisölle ensi marraskuussa, mutta avajaiset ovat luvassa vasta ensi vuoden tammikuussa kulttuuripääkaupunkivuoden alussa",
+    "excerpt_en": "It opens to the public next November, but the opening ceremony is only in January next year at the start of the capital of culture year.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "opens to the public November 2025",
+        "quote": "keskustakirjasto Saari avataan yleisölle marraskuussa 2025"
+      },
+      {
+        "key": "scope_item",
+        "value": "Renovated old main library becomes central library Saari, opening together with children's culture centre Kotilo",
+        "quote": "Oulun vanhasta pääkirjastosta kuoriutuu pian uusi ja uljas keskustakirjasto Saari."
+      },
+      {
+        "key": "other",
+        "value": "published 2025-03-20",
+        "quote": "20.3.2025"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "opening",
+      "date": "2025-11-30",
+      "date_is_forecast": true,
+      "quote": "keskustakirjasto Saari avataan yleisölle marraskuussa 2025"
+    }
+  ],
+  "about_project": true
+}

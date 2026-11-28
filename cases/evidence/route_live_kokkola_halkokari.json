@@ -1,0 +1,156 @@
+{
+  "buyer": "Kokkolan kaupunki",
+  "business_id": "0179377-8",
+  "cpv": "39",
+  "as_of": "2026-11-28",
+  "verdict": "OPEN",
+  "action": "The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+  "own_frameworks_or_dps": [],
+  "joint_frameworks_naming_buyer": [],
+  "procurement_plans": [],
+  "past_open_calls": [
+    {
+      "date": "2025-03-18",
+      "kind": "call",
+      "notice": "2025-155161",
+      "buyer": "Kokkolan kaupunki",
+      "title": "Piispanmäen koulun luonnontieteellisten oppiaineiden opetustarvikkeiden hankinta",
+      "url": "https://tarjouspalvelu.fi/kokkola?id=544793&tpk=530033b5-e60f-4767-91ae-ef4b2d3f39db",
+      "type": "ContractNotices"
+    },
+    {
+      "date": "2021-12-01",
+      "kind": "call",
+      "notice": "2021-087551",
+      "buyer": "Kokkolan kaupunki",
+      "title": "Luonnontieteellisen museon Kiepin näyttelyvitriinit",
+      "url": "https://tarjouspalvelu.fi/kokkola?id=371548&tpk=ca7fc176-b6e2-4511-a801-61c5df1ac36e",
+      "type": "ContractNotices"
+    },
+    {
+      "date": "2020-04-01",
+      "kind": "call",
+      "notice": "2020-042979",
+      "buyer": "Kokkolan kaupunki",
+      "title": "Vingen päiväkodin kalusteet",
+      "url": "https://tarjouspalvelu.fi/kokkola?id=292054&tpk=04481eaa-a0ae-46b8-9f57-100b846d5890",
+      "type": "ContractNotices"
+    }
+  ],
+  "central_routes_available": [
+    {
+      "date": "2026-05-13",
+      "kind": "framework",
+      "notice": "2026-048920",
+      "buyer": "Tuomi Logistiikka Oy",
+      "title": "Toimistokalusteet",
+      "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=590003&tpk=1eba3a15-69b7-47ea-b8b9-5c9e9a07818d",
+      "type": "ContractNotices",
+      "period": "2026-05-13..2030-05-13",
+      "period_basis": "assumed 4 years from publication"
+    },
+    {
+      "date": "2025-10-22",
+      "kind": "framework",
+      "notice": "2025-032476",
+      "buyer": "Tuomi Logistiikka Oy",
+      "title": "Hoivakalusteet",
+      "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=561496&tpk=4b5d5629-d4ed-4298-8754-80980a9c2573",
+      "type": "ContractNotices",
+      "period": "2025-10-22..2029-10-22",
+      "period_basis": "assumed 4 years from publication"
+    },
+    {
+      "date": "2024-10-29",
+      "kind": "framework",
+      "notice": "2024-015981",
+      "buyer": "Tuomi Logistiikka Oy",
+      "title": "Lastenkalusteet",
+      "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+      "type": "ContractNotices",
+      "period": "2024-10-29..2028-10-28",
+      "period_basis": "assumed 4 years from publication"
+    },
+    {
+      "date": "2024-10-08",
+      "kind": "DPS",
+      "notice": "2024-014972",
+      "buyer": "Hansel Oy",
+      "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+      "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+      "type": "ContractNotices",
+      "period": "2021-01-01..2027-12-31",
+      "period_basis": "years in title"
+    },
+    {
+      "date": "2024-10-06",
+      "kind": "DPS",
+      "notice": "2024-014945",
+      "buyer": "Hansel Oy",
+      "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+      "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+      "type": "ContractNotices",
+      "period": "2021-01-01..2027-12-31",
+      "period_basis": "years in title"
+    },
+    {
+      "date": "2024-10-04",
+      "kind": "DPS",
+      "notice": "2024-014909",
+      "buyer": "Hansel Oy",
+      "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+      "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+      "type": "ContractNotices",
+      "period": "2021-01-01..2025-12-31",
+      "period_basis": "years in title"
+    },
+    {
+      "date": "2024-10-02",
+      "kind": "DPS",
+      "notice": "2024-014789",
+      "buyer": "Hansel Oy",
+      "title": "Toimitilakalusteet 2021–2025 (DPS)",
+      "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+      "type": "ContractNotices",
+      "period": "2021-01-01..2025-12-31",
+      "period_basis": "years in title"
+    },
+    {
+      "date": "2024-09-13",
+      "kind": "framework",
+      "notice": "2024-013996",
+      "buyer": "Tuomi Logistiikka Oy",
+      "title": "Oppimistilojen kalusteet",
+      "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=521799&tpk=6e28d412-86ef-4492-a5ea-c6c99c3a903a",
+      "type": "ContractNotices",
+      "period": "2024-09-13..2028-09-13",
+      "period_basis": "assumed 4 years from publication"
+    },
+    {
+      "date": "2024-05-16",
+      "kind": "framework",
+      "notice": "2024-146193",
+      "buyer": "Tuomi Logistiikka Oy",
+      "title": "Satulatuolit",
+      "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=510611&tpk=737602a4-0c0b-47c1-a248-b72923cbffb4",
+      "type": "ContractNotices",
+      "period": "2024-05-16..2028-05-16",
+      "period_basis": "assumed 4 years from publication"
+    },
+    {
+      "date": "2022-12-10",
+      "kind": "framework",
+      "notice": "2022-114968",
+      "buyer": "Tuomi Logistiikka Oy",
+      "title": "Opetus- ja oppimisvälineet",
+      "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=418122&tpk=660cdf12-6ddc-4c51-984b-36ba37b83436",
+      "type": "ContractNotices",
+      "period": "2022-12-10..2026-12-10",
+      "period_basis": "assumed 4 years from publication"
+    }
+  ],
+  "searched": {
+    "own_notices": 4,
+    "joint_candidates": 0
+  }
+}

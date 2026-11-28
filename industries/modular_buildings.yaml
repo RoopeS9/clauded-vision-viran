@@ -1,4 +1,5 @@
 # DRAFT written by onboard_industry.py (claude-opus-5-5). Review every clock and question before use.
+# 28 Nov 2026 hand fix: the borrowed ST07 ('later phase mentioned') was replaced by the new ST11 'Temporary premises needed'.
 id: modular_buildings
 name: Modular and temporary buildings
 status: draft
@@ -41,7 +42,7 @@ positions:
       happen before site start. Phased projects create a second move-out.
     signals:
     - ST01
-    - ST07
+    - ST11
     clocks:
     - signal: ST01
       anchor: construction_call
@@ -52,14 +53,17 @@ positions:
       source: The temporary-premises call usually precedes or overlaps the construction call, so ST01 catches only the late
         part of this window. The earlier part relies on the money and intent families. Calibrate on the Viran dataset by matching
         CPV 45 whole-building renovations to same-buyer CPV 44211/väistötilat notices.
-    - signal: ST07
+    - signal: ST11
       anchor: temporary_premises_needed
       window_months:
-      - -9
+      - -12
       - -3
       status: hypothesis
-      source: 'Set on reasoning only: a stated ''vaihe 2'' / ''2. vaihe'' move-out needs units ordered and installed months
-        ahead. Calibrate on phased school renovations where the move-out date is stated in council reports.'
+      source: 'Registry ST11 (own signal type, added 28 Nov 2026; replaces the borrowed ST07). The call for temporary premises
+        comes 3..12 months before the stated move-out date, because units must be ordered, delivered and installed before
+        site start. Set on reasoning only. Calibrate on phased school and daycare renovations where a council report or
+        school news states the move-out date, matched to the same buyer''s väistötila call (strict match: business ID or
+        full normalised name).'
   - family: expiry
     used: true
     why: Modular rentals run for a fixed period with options. When the period ends and options are used up, or a modular framework

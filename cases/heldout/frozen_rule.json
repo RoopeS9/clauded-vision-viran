@@ -1,0 +1,15 @@
+{
+  "frozen_at": "2026-11-28",
+  "signal_type": "ST02",
+  "anchor": "last day of the stated completion period (see PROTOCOL.md)",
+  "season_end": {"spring": "05-31", "summer": "08-31", "autumn": "11-30", "winter": "02-end of next year", "early_year": "04-30", "end_of_year": "12-31", "year_only": "12-31", "h1": "06-30", "school_start": "08-31"},
+  "primary_window_months": {"from": -14, "to": 3},
+  "secondary_window_months": {"from": -9, "to": 0},
+  "primary_source": "p10..p90 of analysis/results/st02_calibration.md (-13.5..+2.2, n=12), rounded outward",
+  "secondary_source": "schema/signal_types.yaml ST02 months_before_completion [0, 9], commit ed699d0",
+  "outcome_cpv_prefix": "39",
+  "outcome_notice_type": "call for competition naming the project",
+  "evaluated_as_of": "2026-11-28",
+  "baseline": {"window_len_months": 17, "offset_range_months": [0, 36], "draws": 10000},
+  "pass": {"min_hit_rate": 0.5, "min_margin_over_baseline": 0.15}
+}

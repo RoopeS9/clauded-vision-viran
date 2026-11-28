@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "id": "ev_noo_t47032",
+    "source_type": "procurement_notice",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/31374/enotice/47032/",
+    "title": "Laboratoriotason kylmälaitteiden hankinta uuteen Noodi-rakennukseen",
+    "publisher": "Hilma",
+    "language": "fi",
+    "published_at": "2026-04-22",
+    "date_basis": "official_register",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/b7e1ec89b75b.txt",
+    "excerpt": "hankkii laboratoriotason kylmälaitteita uuteen Noodi-rakennukseen Hervannan kampukselle",
+    "excerpt_en": "buys laboratory-grade cold-storage equipment for the new Noodi building on the Hervanta campus"
+  },
+  "about_project": true
+}

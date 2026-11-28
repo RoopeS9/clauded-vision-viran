@@ -1,0 +1,189 @@
+{
+ "dataset_end": "2026-11-26",
+ "n_construction_with_completion_proxy": 266,
+ "n_with_cpv39_followup": 12,
+ "all": {
+  "n": 12,
+  "p10": -13.5,
+  "p25": -10.2,
+  "median": -3.4,
+  "p75": -0.1,
+  "p90": 2.2
+ },
+ "whole_building": {
+  "n": 5,
+  "p10": -13.5,
+  "p25": -3.8,
+  "median": -1.4,
+  "p75": -0.1,
+  "p90": 2.7
+ },
+ "train_notice<=2026-03-31": {
+  "n": 4,
+  "p10": -13.5,
+  "p25": -2.9,
+  "median": -2.1,
+  "p75": -1.4,
+  "p90": 2.2
+ },
+ "test_notice>2026-03-31": {
+  "n": 8,
+  "p10": -12.4,
+  "p25": -10.2,
+  "median": -6.4,
+  "p75": -0.1,
+  "p90": 1.0
+ },
+ "finland": {
+  "n": 1,
+  "values_months": [
+   -12.4
+  ]
+ },
+ "share_call_within_0_9mo_before_completion": {
+  "k": 5,
+  "n": 12
+ },
+ "share_call_before_completion": {
+  "k": 9,
+  "n": 12
+ },
+ "pairs": [
+  {
+   "country": "DE",
+   "construction_notice": "2026-09-18",
+   "completion_proxy": "2028-10-27",
+   "src": "lot",
+   "first_cpv39_call": "2026-10-16",
+   "rel_days": -742,
+   "whole_building": false,
+   "title": "sanierung gymnasium heepen - geb. 10 - fassadenarbeiten alum",
+   "ft": "deutschland \u2013 lehrmittel \u2013 lieferung von lehrmitteln (chemie"
+  },
+  {
+   "country": "SE",
+   "construction_notice": "2025-12-22",
+   "completion_proxy": "2027-11-07",
+   "src": "lot",
+   "first_cpv39_call": "2026-09-23",
+   "rel_days": -410,
+   "whole_building": true,
+   "title": "sverige \u2013 bygg- och anl\u00e4ggningsarbeten: skolbyggnader \u2013 tuna",
+   "ft": "[auf 2026/315] m\u00f6bler till tunaskolans nya lokaler"
+  },
+  {
+   "country": "FI",
+   "construction_notice": "2026-05-15",
+   "completion_proxy": "2027-09-29",
+   "src": "lot",
+   "first_cpv39_call": "2026-09-16",
+   "rel_days": -378,
+   "whole_building": false,
+   "title": "suomi \u2013 rakennusty\u00f6t \u2013 alakyl\u00e4n koulun peruskorjaus ja laaje",
+   "ft": "tietopyynt\u00f6: alakyl\u00e4n koulun irtokalusteet 26086"
+  },
+  {
+   "country": "DE",
+   "construction_notice": "2026-06-15",
+   "completion_proxy": "2027-07-09",
+   "src": "lot",
+   "first_cpv39_call": "2026-09-01",
+   "rel_days": -311,
+   "whole_building": false,
+   "title": "deutschland \u2013 installation von elektroanlagen \u2013 erweiterung ",
+   "ft": "amplonius-gymnasium erweiterung um einen naturwissenschaftli"
+  },
+  {
+   "country": "DE",
+   "construction_notice": "2026-04-01",
+   "completion_proxy": "2027-05-30",
+   "src": "lot",
+   "first_cpv39_call": "2026-08-31",
+   "rel_days": -272,
+   "whole_building": false,
+   "title": "deutschland \u2013 landschaftsg\u00e4rtnerische arbeiten \u2013 neue grunds",
+   "ft": "neue grundschule, lorsch - neubau - erg\u00e4nzendes mobiliar (t3"
+  },
+  {
+   "country": "NO",
+   "construction_notice": "2026-04-13",
+   "completion_proxy": "2027-03-01",
+   "src": "lot",
+   "first_cpv39_call": "2026-11-04",
+   "rel_days": -117,
+   "whole_building": true,
+   "title": "karmsund vgs. nye verkstedlokaler - e701 utomhusarbeider nor",
+   "ft": "manuelle maskiner - karmsund videreg\u00e5ende skole norway \u2013 mac"
+  },
+  {
+   "country": "DE",
+   "construction_notice": "2026-03-26",
+   "completion_proxy": "2026-11-27",
+   "src": "lot",
+   "first_cpv39_call": "2026-09-01",
+   "rel_days": -87,
+   "whole_building": false,
+   "title": "deutschland \u2013 w\u00e4rmed\u00e4mmarbeiten \u2013 amplonius-gymnasium rheinb",
+   "ft": "amplonius-gymnasium erweiterung um einen naturwissenschaftli"
+  },
+  {
+   "country": "NO",
+   "construction_notice": "2025-06-28",
+   "completion_proxy": "2026-12-17",
+   "src": "lot",
+   "first_cpv39_call": "2026-11-04",
+   "rel_days": -43,
+   "whole_building": true,
+   "title": "karmsund vgs. nye verkstedlokaler - e202 bygningsmessige arb",
+   "ft": "manuelle maskiner - karmsund videreg\u00e5ende skole norway \u2013 mac"
+  },
+  {
+   "country": "CZ",
+   "construction_notice": "2026-07-09",
+   "completion_proxy": "2026-09-13",
+   "src": "lot",
+   "first_cpv39_call": "2026-09-10",
+   "rel_days": -3,
+   "whole_building": true,
+   "title": "\u010desko \u2013 stavebn\u00ed pr\u00e1ce \u2013 inspirativn\u00ed \u0161kola: u\u010debny, technol",
+   "ft": "\u010desko \u2013 vybaven\u00ed pro v\u00fduku \u2013 inspirativn\u00ed \u0161kola: u\u010debny, tec"
+  },
+  {
+   "country": "DE",
+   "construction_notice": "2026-07-27",
+   "completion_proxy": "2026-08-21",
+   "src": "lot",
+   "first_cpv39_call": "2026-09-21",
+   "rel_days": 31,
+   "whole_building": false,
+   "title": "coburg - amt 65 - r\u00fcckert-mittelschule 2. ba, teilsanierung ",
+   "ft": "deutschland \u2013 b\u00fcrom\u00f6bel \u2013 coburg - amt 65 - r\u00fcckert-mittelsc"
+  },
+  {
+   "country": "DE",
+   "construction_notice": "2026-03-23",
+   "completion_proxy": "2026-07-17",
+   "src": "lot",
+   "first_cpv39_call": "2026-09-21",
+   "rel_days": 66,
+   "whole_building": false,
+   "title": "deutschland \u2013 putzarbeiten \u2013 coburg - amt 65 - r\u00fcckert-mitte",
+   "ft": "deutschland \u2013 b\u00fcrom\u00f6bel \u2013 coburg - amt 65 - r\u00fcckert-mittelsc"
+  },
+  {
+   "country": "DE",
+   "construction_notice": "2026-04-03",
+   "completion_proxy": "2026-05-22",
+   "src": "lot",
+   "first_cpv39_call": "2026-08-13",
+   "rel_days": 83,
+   "whole_building": true,
+   "title": "deutschland \u2013 tiefbauarbeiten, au\u00dfer tunneln, sch\u00e4chten und ",
+   "ft": "neubau florenbergschule pilgerzell, schulm\u00f6bel - m\u00f6belierung"
+  }
+ ],
+ "completed_by_dataset_end": {
+  "n": 26,
+  "with_cpv39_followup": 4
+ }
+}

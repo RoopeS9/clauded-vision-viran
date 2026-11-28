@@ -1,0 +1,89 @@
+{
+ "lab_version": "1.0",
+ "spec": {
+  "id": "retender_contract_end",
+  "name": "Contract end date -> same-buyer, same-division re-tender",
+  "hypothesis": "A buyer who has awarded a contract that ends on date E publishes a new call in the same CPV division, inside a window around E (typically some months before it). The end date is read from award lots (contract_end, or contract_start + duration). The window is a stated PRIOR (-180..+90 days around the end), not fitted: the dataset has no contract end dates before 2026 to train on.\n",
+  "registry_status": "hypothesis",
+  "trigger": {
+   "notice_types": [
+    "award"
+   ],
+   "cpv_prefixes": [],
+   "exclude_cpv_prefixes": [],
+   "title_regex": null,
+   "title_regex_or_cpv_prefixes": [],
+   "title_exclude_regex": null,
+   "work_type": null,
+   "first_per_buyer": false,
+   "anchor": "contract_end",
+   "include_max_renewals": false,
+   "cpv_scope": "notice_and_lots"
+  },
+  "follow_on": {
+   "notice_types": [
+    "competition",
+    "prior_info"
+   ],
+   "cpv_prefixes": [],
+   "match_exclude_code_prefixes": [],
+   "exclude_cpv_prefixes": [],
+   "cpv_scope": "notice_and_lots"
+  },
+  "linkage": {
+   "buyer": "matcher_v3",
+   "same_cpv_division": true,
+   "project": "title_tokens",
+   "primary": "buyer"
+  },
+  "horizon": {
+   "min_lag_days": -365,
+   "max_lag_days": 90
+  },
+  "window": {
+   "mode": "fixed",
+   "quantiles": [
+    0.1,
+    0.9
+   ],
+   "min_train_followed": 10,
+   "lo_days": -180,
+   "hi_days": 90
+  },
+  "observable_from": "2025-12-01",
+  "split": {
+   "train": null,
+   "test": {
+    "first": "2025-12-01",
+    "last": "auto"
+   }
+  },
+  "renewals_diagnostic": true
+ },
+ "spec_hash": "6a4f42c2ef0792e0b41745467674e2612f4d7e8389bac25c74edc82b0fadf63a",
+ "dataset": {
+  "end": "2026-11-26",
+  "n_notices": 25355
+ },
+ "split_resolved": {
+  "train": null,
+  "test_first": "2025-12-01",
+  "test_last": "2026-08-28",
+  "closed_last": "2026-08-28"
+ },
+ "fit": {
+  "mode": "fixed",
+  "n_train_alerts": 0,
+  "lo": -180.0,
+  "hi": 90.0,
+  "source": "fixed in spec (a pre-registered prior, not fitted on data)",
+  "iqr": null,
+  "p1090": null,
+  "stated_likelihood": null,
+  "train_followed": 0
+ },
+ "hash": "1f406787ad001d206471c14b1c533fb9f591d3cd70b9448904720e588c46968d",
+ "frozen_at": "2026-11-28T15:58:17+00:00",
+ "test_split_touched_before_freeze": false,
+ "superseded": []
+}

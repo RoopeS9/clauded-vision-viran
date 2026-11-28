@@ -1,0 +1,43 @@
+{
+  "evidence": {
+    "id": "ev_t4_lappeenranta_paakirjasto",
+    "source_type": "local_news",
+    "url": "https://yle.fi/a/74-20082646",
+    "title": "Lappeenrannan pääkirjaston peruskorjauksen hinnaksi 14,3 miljoonaa – valmista pitäisi olla ensi syksynä",
+    "publisher": "Yle",
+    "language": "fi",
+    "published_at": "2024-04-08",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "parallel",
+    "snapshot": "cases/sources/08af1d77588a.txt",
+    "excerpt": "Tavoitteena on, että peruskorjattu kirjasto valmistuisi syksyllä 2025.",
+    "excerpt_en": "The aim is that the renovated library would be completed in autumn 2025.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "The aim is that the renovated library would be completed in autumn 2025.",
+        "quote": "valmistuisi syksyllä 2025"
+      },
+      {
+        "key": "scope_item",
+        "value": "Main library renovation priced at EUR 14.3 million",
+        "quote": "Lappeenrannan pääkirjaston peruskorjaamisen hinnaksi on tarkentunut 14,3 miljoonaa euroa."
+      },
+      {
+        "key": "other",
+        "value": "published 2024-04-08",
+        "quote": "8.4.2024 16:48"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-11-30",
+      "date_is_forecast": true,
+      "quote": "valmistuisi syksyllä 2025"
+    }
+  ],
+  "about_project": true
+}

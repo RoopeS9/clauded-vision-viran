@@ -1,0 +1,43 @@
+{
+  "evidence": {
+    "id": "ev_t2_astra_abo",
+    "source_type": "other",
+    "url": "https://stiftelsenabo.fi/fi/astra-rakennuksen-peruskivi-muurattiin-tanaan",
+    "title": "Astra-rakennuksen peruskivi muurattiin tänään!",
+    "publisher": "Åbo Akademin säätiö",
+    "language": "fi",
+    "published_at": "2023-10-31",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/140f66b926cc.txt",
+    "excerpt": "Rakennustyöt ovat alkaneet tänä syksynä ja rakennus valmistuu syksyllä 2025.",
+    "excerpt_en": "Construction work started this autumn and the building will be completed in autumn 2025.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "autumn 2025",
+        "quote": "Rakennustyöt ovat alkaneet tänä syksynä ja rakennus valmistuu syksyllä 2025."
+      },
+      {
+        "key": "scope_item",
+        "value": "Campus building for Åbo Akademi: support and library services, restaurant, cafe, teaching and group-work spaces",
+        "quote": "Astra-kampusrakennuksesta tulee Åbo Akademin opiskelijoiden ja henkilökunnan kohtaamispaikka"
+      },
+      {
+        "key": "other",
+        "value": "published 2023-10-31",
+        "quote": "31.10.2023"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-09-30",
+      "date_is_forecast": true,
+      "quote": "Rakennustyöt ovat alkaneet tänä syksynä ja rakennus valmistuu syksyllä 2025."
+    }
+  ],
+  "about_project": true
+}

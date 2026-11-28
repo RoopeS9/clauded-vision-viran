@@ -1,0 +1,15 @@
+{
+ "_note": "Round-2 anchors, written by the lead from anchor_input/*.json (completion phrases only) before any round-2 outcome was read. Rule: last day of the stated period (../PROTOCOL.md mapping; autumn/syksy 30 Nov, end of year/loppuvuosi 31 Dec, a bare year 31 Dec, a month its last day).",
+ "t3_kirkkonummi_gesterby": ["Koulu valmistuu joulukuussa 2025", "2025-12-31"],
+ "t3_kokkola_piispanmaki": ["siirtyvät syksyllä 2025", "2025-11-30"],
+ "t3_nurmijarvi_lepsama": ["rakennus valmistuu syyskuussa 2025", "2025-09-30"],
+ "t3_siilinjarvi_ahmo": ["avata 1. vaiheen osalta 2025", "2025-12-31"],
+ "t3_tuusula_riihikallio": ["uudisrakennuksen valmistuttua syksyllä 2025", "2025-11-30"],
+ "t3_ylojarvi_kuru": ["Rakennustyöt valmistuvat loppuvuodesta 2025", "2025-12-31"],
+ "t4_ahtari_kampus": ["valmistua syksyllä 2025", "2025-11-30"],
+ "t4_karhula_paloasema": ["Karhulan paloasema valmistuu elokuussa (2025)", "2025-08-31"],
+ "t4_lappeenranta_paakirjasto": ["valmistuisi syksyllä 2025", "2025-11-30"],
+ "t4_toholampi_paloasema": ["valmis käyttöönotettavaksi kesäkuussa 2026", "2026-06-30"],
+ "t4_uusikaupunki_kirjasto": ["Urakoitsijan työt valmistuvat huhtikuussa (2025, stated 13.1.2025)", "2025-04-30"],
+ "t4_vanha_vaasan_sairaala": ["kohde luovutetaan marraskuussa 2025", "2025-11-30"]
+}
