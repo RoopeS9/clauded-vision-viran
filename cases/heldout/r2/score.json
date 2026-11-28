@@ -1,0 +1,303 @@
+{
+ "rule": {
+  "frozen_at": "2026-11-28",
+  "round": 2,
+  "signal_type": "ST02",
+  "anchor": "last day of the stated completion period (see ../PROTOCOL.md); anchor table written before outcomes are read",
+  "window_months": {
+   "from": -17,
+   "to": -8
+  },
+  "window_source": "p10..p90 of Finnish training points [-17.4, -15.6, -15.2, -14.9, -13.6, -8.6, -8.3] = -16.3..-8.5, rounded outward",
+  "training": [
+   "round 1 visible calls: t1_kouvola_inkeroinen, t1_lieto_keskuskoulu, t1_rovaniemi_vaaranlampi, t2_oys_f, t2_oulu_saari",
+   "cases/noodi_research_hub.json",
+   "cases/ikaalinen_school.json"
+  ],
+  "outcome_cpv_prefix": "39",
+  "evaluated_as_of": "2026-11-28",
+  "pass": {
+   "primary": "timing hit rate among visible named calls >= 0.60"
+  }
+ },
+ "n": 12,
+ "unanchored_raw_files": [],
+ "timing_hits": 3,
+ "timing_n": 4,
+ "timing_rate": 0.75,
+ "timing_ci95": [
+  0.301,
+  0.954
+ ],
+ "pass": true,
+ "hit_overall": 3,
+ "visible": 5,
+ "visible_by_route": {
+  "OPEN": {
+   "cases": 4,
+   "visible": 1
+  },
+  "UNCLEAR": {
+   "cases": 2,
+   "visible": 0
+  },
+  "?": {
+   "cases": 6,
+   "visible": 4
+  }
+ },
+ "lead_days": [
+  31,
+  207,
+  465,
+  596
+ ],
+ "months_rel_anchor": [
+  -12.9,
+  -12.5,
+  -8.4,
+  -2.5
+ ],
+ "cases": [
+  {
+   "id": "t3_kirkkonummi_gesterby",
+   "project": "Gesterbyn koulukeskus (Winellska skolan + Gesterbyn koulu + esikoulu)",
+   "buyer": "Kirkkonummen kunta",
+   "made_as_of": "2024-05-23",
+   "anchor_phrase": "Koulu valmistuu joulukuussa 2025",
+   "anchor": "2025-12-31",
+   "window": [
+    "2024-07-31",
+    "2025-04-30"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "early_signal_date": null,
+   "match_title": null,
+   "months_rel_anchor": null,
+   "lead_days": null,
+   "category": "none",
+   "route_verdict": "OPEN"
+  },
+  {
+   "id": "t3_kokkola_piispanmaki",
+   "project": "Piispanmäen koulu ja päiväkoti (uudisrakennus)",
+   "buyer": "Kokkolan kaupunki",
+   "made_as_of": "2023-02-21",
+   "anchor_phrase": "siirtyvät syksyllä 2025",
+   "anchor": "2025-11-30",
+   "window": [
+    "2024-06-30",
+    "2025-03-30"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "early_signal_date": null,
+   "match_title": null,
+   "months_rel_anchor": null,
+   "lead_days": null,
+   "category": "none",
+   "route_verdict": "OPEN"
+  },
+  {
+   "id": "t3_nurmijarvi_lepsama",
+   "project": "Lepsämän koulu- ja päiväkotirakennus (modular, Parmaco)",
+   "buyer": "Nurmijärven kunta",
+   "made_as_of": "2025-05-30",
+   "anchor_phrase": "rakennus valmistuu syyskuussa 2025",
+   "anchor": "2025-09-30",
+   "window": [
+    "2024-04-30",
+    "2025-01-30"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "early_signal_date": null,
+   "match_title": null,
+   "months_rel_anchor": null,
+   "lead_days": null,
+   "category": "none",
+   "route_verdict": "OPEN"
+  },
+  {
+   "id": "t3_siilinjarvi_ahmo",
+   "project": "Ahmon koulukeskus, vaihe 1 (yläkoulu ja lukio)",
+   "buyer": "Siilinjärven kunta",
+   "made_as_of": "2024-11-28",
+   "anchor_phrase": "avata 1. vaiheen osalta 2025",
+   "anchor": "2025-12-31",
+   "window": [
+    "2024-07-31",
+    "2025-04-30"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "early_signal_date": null,
+   "match_title": null,
+   "months_rel_anchor": null,
+   "lead_days": null,
+   "category": "none",
+   "route_verdict": "UNCLEAR"
+  },
+  {
+   "id": "t3_tuusula_riihikallio",
+   "project": "Riihikallion koulu (uudisrakennus)",
+   "buyer": "Tuusulan kunta",
+   "made_as_of": "2023-08-08",
+   "anchor_phrase": "uudisrakennuksen valmistuttua syksyllä 2025",
+   "anchor": "2025-11-30",
+   "window": [
+    "2024-06-30",
+    "2025-03-30"
+   ],
+   "call_date": "2024-11-15",
+   "award_only_date": null,
+   "early_signal_date": null,
+   "match_title": "Tuusulan kunta - Päiväkoti- ja koulukalusteet 2021–2025 (DPS) - Riihikallion ja Rykmentinpuiston kampusten kalustehankinnat",
+   "months_rel_anchor": -12.5,
+   "lead_days": 465,
+   "category": "hit",
+   "route_verdict": "OPEN"
+  },
+  {
+   "id": "t3_ylojarvi_kuru",
+   "project": "Kurun yhtenäiskoulu (uusi koulurakennus)",
+   "buyer": "Ylöjärven kaupunki",
+   "made_as_of": "2024-07-31",
+   "anchor_phrase": "Rakennustyöt valmistuvat loppuvuodesta 2025",
+   "anchor": "2025-12-31",
+   "window": [
+    "2024-07-31",
+    "2025-04-30"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "early_signal_date": null,
+   "match_title": null,
+   "months_rel_anchor": null,
+   "lead_days": null,
+   "category": "none",
+   "route_verdict": "UNCLEAR"
+  },
+  {
+   "id": "t4_ahtari_kampus",
+   "project": "Ähtärin kampus (Sedu vocational college + Ähtäri upper secondary school), new campus building",
+   "buyer": "Seinäjoen koulutuskuntayhtymä (Sedu)",
+   "made_as_of": "2023-08-02",
+   "anchor_phrase": "valmistua syksyllä 2025",
+   "anchor": "2025-11-30",
+   "window": [
+    "2024-06-30",
+    "2025-03-30"
+   ],
+   "call_date": "2025-03-20",
+   "award_only_date": null,
+   "early_signal_date": null,
+   "match_title": "Irtokalusteiden hankinta, Ähtärin kampus, Tuomarniemi",
+   "months_rel_anchor": -8.4,
+   "lead_days": 596,
+   "category": "hit",
+   "route_verdict": null
+  },
+  {
+   "id": "t4_karhula_paloasema",
+   "project": "Karhulan paloasema (main fire station of southern Kymenlaakso), new build (about EUR 16 million)",
+   "buyer": "Kymenlaakson hyvinvointialue",
+   "made_as_of": "2024-12-23",
+   "anchor_phrase": "Karhulan paloasema valmistuu elokuussa (2025)",
+   "anchor": "2025-08-31",
+   "window": [
+    "2024-03-31",
+    "2024-12-31"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "early_signal_date": null,
+   "match_title": null,
+   "months_rel_anchor": null,
+   "lead_days": null,
+   "category": "none",
+   "route_verdict": null
+  },
+  {
+   "id": "t4_lappeenranta_paakirjasto",
+   "project": "Lappeenrannan pääkirjasto (later named Parvi), major renovation (about 5,290 m2)",
+   "buyer": "Lappeenrannan kaupunki",
+   "made_as_of": "2024-04-08",
+   "anchor_phrase": "valmistuisi syksyllä 2025",
+   "anchor": "2025-11-30",
+   "window": [
+    "2024-06-30",
+    "2025-03-30"
+   ],
+   "call_date": "2024-11-01",
+   "award_only_date": null,
+   "early_signal_date": null,
+   "match_title": "Lappeenrannan pääkirjaston erikoiskalusteet",
+   "months_rel_anchor": -12.9,
+   "lead_days": 207,
+   "category": "hit",
+   "route_verdict": null
+  },
+  {
+   "id": "t4_toholampi_paloasema",
+   "project": "Toholammin paloasema (fire station with EMS unit, about 800 m2), new build",
+   "buyer": "Keski-Pohjanmaan hyvinvointialue (Soite)",
+   "made_as_of": "2025-05-23",
+   "anchor_phrase": "valmis käyttöönotettavaksi kesäkuussa 2026",
+   "anchor": "2026-06-30",
+   "window": [
+    "2025-01-30",
+    "2025-10-30"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "early_signal_date": null,
+   "match_title": null,
+   "months_rel_anchor": null,
+   "lead_days": null,
+   "category": "none",
+   "route_verdict": null
+  },
+  {
+   "id": "t4_uusikaupunki_kirjasto",
+   "project": "Uudenkaupungin pääkirjasto, renovation (about 1,200 m2)",
+   "buyer": "Uudenkaupungin kaupunki",
+   "made_as_of": "2025-01-13",
+   "anchor_phrase": "Urakoitsijan työt valmistuvat huhtikuussa (2025, stated 13.1.2025)",
+   "anchor": "2025-04-30",
+   "window": [
+    "2023-11-30",
+    "2024-08-30"
+   ],
+   "call_date": "2025-02-13",
+   "award_only_date": null,
+   "early_signal_date": null,
+   "match_title": "Pääkirjaston irtokalusteiden hankinta / Hyllykalusteet",
+   "months_rel_anchor": -2.5,
+   "lead_days": 31,
+   "category": "late",
+   "route_verdict": null
+  },
+  {
+   "id": "t4_vanha_vaasan_sairaala",
+   "project": "Vanhan Vaasan sairaala, new forensic psychiatry building (48 beds, about 5,500 m2)",
+   "buyer": "Senaatti-kiinteistöt",
+   "made_as_of": "2023-08-29",
+   "anchor_phrase": "kohde luovutetaan marraskuussa 2025",
+   "anchor": "2025-11-30",
+   "window": [
+    "2024-06-30",
+    "2025-03-30"
+   ],
+   "call_date": null,
+   "award_only_date": "2025-10-25",
+   "early_signal_date": null,
+   "match_title": "Vanhan Vaasan sairaala - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Uudisrakennuksen ensikalustus",
+   "months_rel_anchor": null,
+   "lead_days": null,
+   "category": "unknown_call_date",
+   "route_verdict": null
+  }
+ ]
+}

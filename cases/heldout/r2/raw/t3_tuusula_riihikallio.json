@@ -1,0 +1,373 @@
+{
+  "slug": "tuusula_riihikallio",
+  "project": "Riihikallion koulu (uudisrakennus)",
+  "buyer": "Tuusulan kunta",
+  "buyer_business_id": "0131661-3",
+  "building_type": "unified school grades 0-9, about 840 pupils (11,588 gross m2)",
+  "work_type": "new build next to retained parts",
+  "municipality": "Tuusulan kunta",
+  "evidence_ids": [
+    "ev_t3_tuusula_riihikallio"
+  ],
+  "stated_completion": {
+    "text": "uudisrakennuksen valmistuttua syksyllä 2025",
+    "month": "2025-10",
+    "month_range": [
+      "2025-09",
+      "2025-11"
+    ],
+    "precision": "season (autumn)"
+  },
+  "signal_knowable_at": "2023-08-08",
+  "signal_knowable_basis": "in_document publication date of the evidence text",
+  "search": {
+    "filter_a": "organisationNationalRegistrationNumber eq '0131661-3', cpvCodes 39*, datePublished >= 2023-01-01 (30+ months before the stated completion) to 2026-11-28, all notice types, is_product filter (CPV 391* or furniture word in title)",
+    "filter_b": "Hilma full-text search over all buyers for the project and building names (with and without kalust*/irtokalust*/huonekalu*/sisustu*), datePublished >= 2023-01-01; hits kept if name matches title/description and (CPV 39 or furniture word)",
+    "filter_c": "unfiltered name search over all buyers for non-39 notices naming the project; CPV 39 search with municipality name across all buyers (procurement units, property companies)",
+    "xml_check": "full eForms XML read for award notices where a call reference could exist (see first_match_note)",
+    "dataset_check_scope": "Viran notices.parquet by buyer name"
+  },
+  "candidate_notices": [
+    {
+      "notice_number": "2024-016738",
+      "hilma_id": "EF-16738",
+      "date_published": "2024-11-15",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Tuusulan kunta - Päiväkoti- ja koulukalusteet 2021–2025 (DPS) - Riihikallion ja Rykmentinpuiston kampusten kalustehankinnat",
+      "cpv": "39000000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null,
+        "lot_estimates_text": "Lots: school furniture Riihikallio 490,000-510,000; Rykmentinpuisto 550,000-570,000; pre-school furniture Riihikallio 10,000-12,000; Rykmentinpuisto 70,000-80,000 EUR"
+      },
+      "framework_or_dps": true,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/16738",
+      "names_project": true,
+      "names_project_basis": "project name in notice title (Riihikallion ja Rykmentinpuiston kampusten kalustehankinnat)"
+    },
+    {
+      "notice_number": "2024-016739",
+      "hilma_id": "EF-16739",
+      "date_published": "2024-11-15",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Tuusulan kunta - Luokka 1: Toimitilakalusteet 2021–2025 (DPS) - Riihikallion ja Rykmentinpuiston kampusten kalustehankinnat",
+      "cpv": "39000000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null,
+        "lot_estimates_text": "Lots: office and canteen furniture Riihikallio 270,000-290,000; Rykmentinpuisto 390,000-400,000 EUR"
+      },
+      "framework_or_dps": true,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/16739",
+      "names_project": true,
+      "names_project_basis": "project name in notice title (Riihikallion ja Rykmentinpuiston kampusten kalustehankinnat)"
+    },
+    {
+      "notice_number": "2025-023564",
+      "hilma_id": "EF-23564",
+      "date_published": "2025-04-18",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Tuusulan kunta - Päiväkoti- ja koulukalusteet 2021–2025 (DPS) - Riihikallion ja Rykmentinpuiston kampusten kalustehankinnat",
+      "cpv": "39000000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": true,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/23564",
+      "names_project": true,
+      "names_project_basis": "project name in notice title (Riihikallion ja Rykmentinpuiston kampusten kalustehankinnat)"
+    },
+    {
+      "notice_number": "2025-023566",
+      "hilma_id": "EF-23566",
+      "date_published": "2025-04-18",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Tuusulan kunta - Luokka 1: Toimitilakalusteet 2021–2025 (DPS) - Riihikallion ja Rykmentinpuiston kampusten kalustehankinnat",
+      "cpv": "39000000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": true,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/23566",
+      "names_project": true,
+      "names_project_basis": "project name in notice title (Riihikallion ja Rykmentinpuiston kampusten kalustehankinnat)"
+    },
+    {
+      "notice_number": "2023-003138",
+      "hilma_id": "EF-3138",
+      "date_published": "2023-12-15",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Tuusulan kunta - Päiväkoti- ja koulutilakalusteet 2021–2025 (DPS) - Lukio ja kulttuuritalo Monio, irtokalustus",
+      "cpv": "39000000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": true,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/3138",
+      "names_project": false,
+      "names_project_basis": "title names Lukio ja kulttuuritalo Monio, a different project"
+    }
+  ],
+  "first_match": {
+    "notice_number": "2024-016738",
+    "hilma_id": "EF-16738",
+    "date_published": "2024-11-15",
+    "main_type": "ContractAwardNotices",
+    "type_code": "29",
+    "title": "Tuusulan kunta - Päiväkoti- ja koulukalusteet 2021–2025 (DPS) - Riihikallion ja Rykmentinpuiston kampusten kalustehankinnat",
+    "cpv": "39000000",
+    "cpv_39": true,
+    "furniture_like": true,
+    "value": {
+      "estimated_value": null,
+      "result_total_amount": null,
+      "lot_estimates_text": "Lots: school furniture Riihikallio 490,000-510,000; Rykmentinpuisto 550,000-570,000; pre-school furniture Riihikallio 10,000-12,000; Rykmentinpuisto 70,000-80,000 EUR"
+    },
+    "framework_or_dps": true,
+    "cancelled": false,
+    "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/16738",
+    "names_project": true,
+    "names_project_basis": "project name in notice title (Riihikallion ja Rykmentinpuiston kampusten kalustehankinnat)",
+    "call_date": "2024-11-15",
+    "call_date_basis": "Kasvatus- ja sivistyslautakunta 25.2.2025 §15 states 'Tarjouspyyntö lähetettiin kaikille dynaamisen hankintajärjestelmän hyväksyttyinä oleville toimittajille 15.11.2024' (Hansel DPS internal competition); the Hilma notice carries the same date, tender deadline 13.12.2024"
+  },
+  "buying_route": {
+    "buyer": "Tuusulan kunta",
+    "business_id": "0131661-3",
+    "cpv": "39",
+    "as_of": "2026-11-28",
+    "verdict": "OPEN",
+    "action": "The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+    "own_frameworks_or_dps": [],
+    "joint_frameworks_naming_buyer": [],
+    "procurement_plans": [],
+    "past_open_calls": [
+      {
+        "date": "2021-02-21",
+        "kind": "call",
+        "notice": "2021-065513",
+        "buyer": "Tuusulan kunta",
+        "title": "Kellokosken kirjaston kirjahyllyt ja esittelykalusteet",
+        "url": "https://tarjouspalvelu.fi/tuusula?id=333836&tpk=ba29594c-a57f-4ee8-9629-f3e446c2f13f",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2019-04-18",
+        "kind": "call",
+        "notice": "2019-008904",
+        "buyer": "Tuusulan kunta",
+        "title": "Jokelan kirjaston irtokalusteet",
+        "url": null,
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2019-04-18",
+        "kind": "call",
+        "notice": "2019-008862",
+        "buyer": "Tuusulan kunta",
+        "title": "Jokelan kirjaston irtokalusteet",
+        "url": null,
+        "type": "ContractNotices"
+      }
+    ],
+    "central_routes_available": [
+      {
+        "date": "2026-05-13",
+        "kind": "framework",
+        "notice": "2026-048920",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Toimistokalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=590003&tpk=1eba3a15-69b7-47ea-b8b9-5c9e9a07818d",
+        "type": "ContractNotices",
+        "period": "2026-05-13..2030-05-13",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2025-10-22",
+        "kind": "framework",
+        "notice": "2025-032476",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Hoivakalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=561496&tpk=4b5d5629-d4ed-4298-8754-80980a9c2573",
+        "type": "ContractNotices",
+        "period": "2025-10-22..2029-10-22",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-29",
+        "kind": "framework",
+        "notice": "2024-015981",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Lastenkalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+        "type": "ContractNotices",
+        "period": "2024-10-29..2028-10-28",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-08",
+        "kind": "DPS",
+        "notice": "2024-014972",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-06",
+        "kind": "DPS",
+        "notice": "2024-014945",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-04",
+        "kind": "DPS",
+        "notice": "2024-014909",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2025-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-02",
+        "kind": "DPS",
+        "notice": "2024-014789",
+        "buyer": "Hansel Oy",
+        "title": "Toimitilakalusteet 2021–2025 (DPS)",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2025-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-09-13",
+        "kind": "framework",
+        "notice": "2024-013996",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Oppimistilojen kalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=521799&tpk=6e28d412-86ef-4492-a5ea-c6c99c3a903a",
+        "type": "ContractNotices",
+        "period": "2024-09-13..2028-09-13",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-05-16",
+        "kind": "framework",
+        "notice": "2024-146193",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Satulatuolit",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=510611&tpk=737602a4-0c0b-47c1-a248-b72923cbffb4",
+        "type": "ContractNotices",
+        "period": "2024-05-16..2028-05-16",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2022-12-10",
+        "kind": "framework",
+        "notice": "2022-114968",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Opetus- ja oppimisvälineet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=418122&tpk=660cdf12-6ddc-4c51-984b-36ba37b83436",
+        "type": "ContractNotices",
+        "period": "2022-12-10..2026-12-10",
+        "period_basis": "assumed 4 years from publication"
+      }
+    ],
+    "searched": {
+      "own_notices": 13,
+      "joint_candidates": 2
+    }
+  },
+  "buying_route_at_signal_date": {
+    "as_of": "2023-08-08",
+    "verdict": "FRAMEWORK",
+    "action": "A framework covers this: the order goes to framework holders. Partner with one now, and predict the framework's re-tender.",
+    "own_frameworks_or_dps": [
+      {
+        "date": "2020-10-14",
+        "kind": "framework",
+        "notice": "2020-055899",
+        "buyer": "Tuusulan kunta",
+        "title": "Ulkotilojen kalusteet, aidat, portit ja roska-astiat",
+        "url": null,
+        "type": "ContractAwardNotices",
+        "period": "2020-10-14..2024-10-14",
+        "period_basis": "assumed 4 years from publication",
+        "winners": "Nordpel Oy (FI06542273)//Lehtovuori Oy (2523672-2)//Lappset Group Oy (9126694-6)//Lappset Group Oy (9126694-6)//Oy J-Trading Ab (0483935-6)//Lappset Group Oy (9126694-6)//Lappset Group Oy (9126694-6)//Lehtovuori Oy (2523672-2)//SL Palvelut OY (FI30091206)//Vepe Oy Peltonen (FI18993936)//Teknoinfra Oy (02110174)//Puomitek Oy (10256763)"
+      },
+      {
+        "date": "2020-04-28",
+        "kind": "framework",
+        "notice": "2020-045054",
+        "buyer": "Tuusulan kunta",
+        "title": "Ulkotilojen kalusteet, aidat, portit ja roska-astiat",
+        "url": "https://tarjouspalvelu.fi/tuusula?id=286174&tpk=dff4b257-43d1-4ec2-9cb7-78c9e1c48bb9",
+        "type": "ContractNotices",
+        "period": "2020-04-28..2024-04-28",
+        "period_basis": "assumed 4 years from publication"
+      }
+    ],
+    "joint_frameworks_naming_buyer": [
+      {
+        "date": "2022-01-22",
+        "kind": "framework",
+        "notice": "2022-090886",
+        "buyer": "Vantaan kaupunki",
+        "title": "Suurtalouskeittiölaitteiden, tarjoilu- ja rst-kalusteiden hankinta sekä niiden ja kylmälaitteiden huolto- ja korjauspalv",
+        "url": null,
+        "type": "ContractAwardNotices",
+        "period": "2022-01-22..2026-01-22",
+        "period_basis": "assumed 4 years from publication",
+        "winners": "KYLMÄKOLMONEN OY (0628949-0)//Electrolux Professional Oy Ammattikeittiölaitteet (0816444-8)//Metos Oy Ab (0108466-4)//Dieta Oy (0927839-1)//Dieta Oy (0927839-1)//Metos Oy Ab (0108466-4)//Kavika Oy (FI21150534)//KYLMÄKOLMONEN OY (0628949-0)//KK-Kylmäpalvelu Oy (FI23581899)//Metos Oy Ab (0108466-4)//Dieta Oy (0927839-1)//Electrolux Professional Oy Ammattikeittiölaitteet (0816444-8)"
+      },
+      {
+        "date": "2021-05-20",
+        "kind": "framework",
+        "notice": "2021-073677",
+        "buyer": "Vantaan kaupunki",
+        "title": "Suurtalouskeittiölaitteiden, tarjoilu- ja rst-kalusteiden hankinta sekä niiden ja kylmälaitteiden huolto- ja korjauspalv",
+        "url": "https://tarjouspalvelu.fi/vantaa?id=295728&tpk=43af3152-1d17-4601-9cf2-ef90aa41fd89",
+        "type": "ContractNotices",
+        "period": "2021-05-20..2025-05-20",
+        "period_basis": "assumed 4 years from publication"
+      }
+    ],
+    "central_routes_available": []
+  },
+  "notes": "Declared: the minutes page of 25.2.2025 (found while reading the Rykmentinpuisto item) showed furniture supplier selections for both campuses before this case was fixed; the earlier 8.8.2023 text was used because it predates the furniture call. Estimated values are lot ranges from the notice description, not totals.",
+  "candidate_notices_count": 5,
+  "dataset_check": "Viran notices.parquet: no notice naming the project; buyer present only with unrelated notices or not at all.",
+  "first_match_note": "DPS internal competition (Hansel Päiväkoti- ja koulukalusteet 2021-2025 DPS). Hilma lists the 4 school-furniture lots (EF-16738) and 2 office/canteen lots (EF-16739) on 2024-11-15 as notice type 29 (award type) with past-tense text; the tender request itself was sent 15.11.2024 per the council minutes, deadline 13.12.2024; award decision 25.2.2025; award notices 2025-04-18 (EF-23564, EF-23566, three winners incl. Isku Spaces, Kuopion Woodi, Lekolar-Printel). One procurement covers Riihikallio and Rykmentinpuisto together; Riihikallio is named in the title."
+}

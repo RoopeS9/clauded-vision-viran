@@ -1,0 +1,227 @@
+{
+  "slug": "kirkkonummi_gesterby",
+  "project": "Gesterbyn koulukeskus (Winellska skolan + Gesterbyn koulu + esikoulu)",
+  "buyer": "Kirkkonummen kunta",
+  "buyer_business_id": "0203107-0",
+  "building_type": "combined Finnish/Swedish school centre, about 1,270 pupils, plus pre-school",
+  "work_type": "new build (life-cycle model, YIT)",
+  "municipality": "Kirkkonummen kunta",
+  "evidence_ids": [
+    "ev_t3_kirkkonummi_gesterby"
+  ],
+  "stated_completion": {
+    "text": "Koulu valmistuu joulukuussa 2025.",
+    "month": "2025-12",
+    "month_range": [
+      "2025-12",
+      "2025-12"
+    ],
+    "precision": "month"
+  },
+  "signal_knowable_at": "2024-05-23",
+  "signal_knowable_basis": "in_document publication date of the evidence text",
+  "search": {
+    "filter_a": "organisationNationalRegistrationNumber eq '0203107-0', cpvCodes 39*, datePublished >= 2023-01-01 (30+ months before the stated completion) to 2026-11-28, all notice types, is_product filter (CPV 391* or furniture word in title)",
+    "filter_b": "Hilma full-text search over all buyers for the project and building names (with and without kalust*/irtokalust*/huonekalu*/sisustu*), datePublished >= 2023-01-01; hits kept if name matches title/description and (CPV 39 or furniture word)",
+    "filter_c": "unfiltered name search over all buyers for non-39 notices naming the project; CPV 39 search with municipality name across all buyers (procurement units, property companies)",
+    "xml_check": "full eForms XML read for award notices where a call reference could exist (see first_match_note)",
+    "dataset_check_scope": "Viran notices.parquet by buyer name"
+  },
+  "candidate_notices": [],
+  "first_match": null,
+  "buying_route": {
+    "buyer": "Kirkkonummen kunta",
+    "business_id": "0203107-0",
+    "cpv": "39",
+    "as_of": "2026-11-28",
+    "verdict": "OPEN",
+    "action": "The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+    "own_frameworks_or_dps": [],
+    "joint_frameworks_naming_buyer": [],
+    "procurement_plans": [],
+    "past_open_calls": [
+      {
+        "date": "2025-11-11",
+        "kind": "call",
+        "notice": "2025-033913",
+        "buyer": "Kirkkonummen kunta",
+        "title": "Kirjastoaineiston palautusautomaatin hankinta Kirkkonummen kunnan pääkirjastoon (DNO 147/ 2025)",
+        "url": "https://tarjouspalvelu.fi/kirkkonummi?id=582064&tpk=bd88d10a-5d4f-44d9-8faf-6503650196e3",
+        "type": "ContractNotices"
+      },
+      {
+        "date": "2022-05-21",
+        "kind": "call",
+        "notice": "2022-101599",
+        "buyer": "Kirkkonummen kunta",
+        "title": "Kirkkonummen kunnan hyvinvointikeskuksen hoito- ja tutkimuskalusteiden hankinnat (PT Kirdno 1373/2021, 387938)",
+        "url": "https://tarjouspalvelu.fi/kirkkonummi?id=387938&tpk=46fd173f-9884-4216-85ed-e38a8fb55107",
+        "type": "ContractNotices"
+      }
+    ],
+    "central_routes_available": [
+      {
+        "date": "2026-05-13",
+        "kind": "framework",
+        "notice": "2026-048920",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Toimistokalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=590003&tpk=1eba3a15-69b7-47ea-b8b9-5c9e9a07818d",
+        "type": "ContractNotices",
+        "period": "2026-05-13..2030-05-13",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2025-10-22",
+        "kind": "framework",
+        "notice": "2025-032476",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Hoivakalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=561496&tpk=4b5d5629-d4ed-4298-8754-80980a9c2573",
+        "type": "ContractNotices",
+        "period": "2025-10-22..2029-10-22",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-29",
+        "kind": "framework",
+        "notice": "2024-015981",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Lastenkalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+        "type": "ContractNotices",
+        "period": "2024-10-29..2028-10-28",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-08",
+        "kind": "DPS",
+        "notice": "2024-014972",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-06",
+        "kind": "DPS",
+        "notice": "2024-014945",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-04",
+        "kind": "DPS",
+        "notice": "2024-014909",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2025-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-02",
+        "kind": "DPS",
+        "notice": "2024-014789",
+        "buyer": "Hansel Oy",
+        "title": "Toimitilakalusteet 2021–2025 (DPS)",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2025-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-09-13",
+        "kind": "framework",
+        "notice": "2024-013996",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Oppimistilojen kalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=521799&tpk=6e28d412-86ef-4492-a5ea-c6c99c3a903a",
+        "type": "ContractNotices",
+        "period": "2024-09-13..2028-09-13",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-05-16",
+        "kind": "framework",
+        "notice": "2024-146193",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Satulatuolit",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=510611&tpk=737602a4-0c0b-47c1-a248-b72923cbffb4",
+        "type": "ContractNotices",
+        "period": "2024-05-16..2028-05-16",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2022-12-10",
+        "kind": "framework",
+        "notice": "2022-114968",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Opetus- ja oppimisvälineet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=418122&tpk=660cdf12-6ddc-4c51-984b-36ba37b83436",
+        "type": "ContractNotices",
+        "period": "2022-12-10..2026-12-10",
+        "period_basis": "assumed 4 years from publication"
+      }
+    ],
+    "searched": {
+      "own_notices": 7,
+      "joint_candidates": 0
+    }
+  },
+  "buying_route_at_signal_date": {
+    "as_of": "2024-05-23",
+    "verdict": "FRAMEWORK",
+    "action": "A framework covers this: the order goes to framework holders. Partner with one now, and predict the framework's re-tender.",
+    "own_frameworks_or_dps": [
+      {
+        "date": "2021-04-21",
+        "kind": "framework",
+        "notice": "2021-070875",
+        "buyer": "Kirkkonummen kunta",
+        "title": "Kirkkonummen kunnan varhaiskasvatuksen, esi- ja perusopetuksen, lukiokoulutuksen sekä vapaan sivistystyön ja taiteen per",
+        "url": null,
+        "type": "ContractAwardNotices",
+        "period": "2020-01-01..2024-12-31",
+        "period_basis": "years in title",
+        "winners": "Oy Piresma Ab (0591474-1)//JI Sport A/S (2342152-9)//JI Sport A/S (2342152-9)"
+      },
+      {
+        "date": "2021-02-25",
+        "kind": "framework",
+        "notice": "2021-065784",
+        "buyer": "Kirkkonummen kunta",
+        "title": "Kirkkonummen kunnan varhaiskasvatuksen, esi- ja perusopetuksen, lukiokoulutuksen sekä vapaan sivistystyön ja taiteen per",
+        "url": null,
+        "type": "ContractAwardNotices",
+        "period": "2020-01-01..2024-12-31",
+        "period_basis": "years in title",
+        "winners": "Lekolar-Printel Oy (1546343-8)//Tevella Oy (2575744-8)//IS-Vet Oy (2615891-4)//Step Systems Oy (0909748-6)"
+      },
+      {
+        "date": "2020-12-16",
+        "kind": "framework",
+        "notice": "2020-060313",
+        "buyer": "Kirkkonummen kunta",
+        "title": "Kirkkonummen kunnan varhaiskasvatuksen, esi- ja perusopetuksen, lukiokoulutuksen sekä vapaan sivistystyön ja taiteen per",
+        "url": "https://tarjouspalvelu.fi/kirkkonummi?id=301710&tpk=b323d923-950c-4f4c-bc5e-454ab43af6a5",
+        "type": "ContractNotices",
+        "period": "2020-01-01..2024-12-31",
+        "period_basis": "years in title"
+      }
+    ],
+    "joint_frameworks_naming_buyer": [],
+    "central_routes_available": []
+  },
+  "notes": "Life-cycle model (YIT, 20-year service): furniture may be inside the service contract and invisible. Buying-route verdict as of signal date was FRAMEWORK.",
+  "candidate_notices_count": 0,
+  "dataset_check": "Viran notices.parquet: no notice naming the project; buyer present only with unrelated notices or not at all.",
+  "first_match_note": "No CPV 39 notice by Kirkkonummen kunta (business ID 0203107-0) or anyone else names Gesterby; the buyer's only CPV 39 notices are library return machines (39155100) and life-cycle project notices (Nissnikutalo 2023-12-10, Kantvikin koulu 2026-03-01, CPV list includes 39000000, not Gesterby). The Gesterby life-cycle service provider award is not in the 2023+ index."
+}
