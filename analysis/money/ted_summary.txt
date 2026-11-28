@@ -1,0 +1,4 @@
+2024_cn-standard notices 14970 with EUR value 3471 EUR sum 7284043964 dropped>50M 165 (9902874525) no value 7944 non-EUR 3390 FIN 255
+2024_can-standard notices 11157 with EUR value 4323 EUR sum 5704828767 dropped>50M 70 (5444940791) no value 1930 non-EUR 4834 FIN 157
+2025_cn-standard notices 17094 with EUR value 4419 EUR sum 9426010989 dropped>50M 196 (12811209666) no value 8927 non-EUR 3552 FIN 238
+2025_can-standard notices 12813 with EUR value 5885 EUR sum 7672652760 dropped>50M 112 (8901361261) no value 1199 non-EUR 5617 FIN 157
