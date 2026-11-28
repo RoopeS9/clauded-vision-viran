@@ -1,194 +1,188 @@
 <title>Tender Dataset Field Guide</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
 <style>
-/* Layout: one reading column, ~720px; each section = a plain-words lede, then its exhibit, then a "so what" line. */
+/* Layout: left-aligned reading column (720px); each section = plain-words lede, then its exhibit (figures break out to the full 1040px), then a "so what" line. */
 :root {
-  --bg: #f6f7fa;
-  --surface: #ffffff;
-  --fg: #16202e;
-  --muted: #5b6676;
-  --line: #dde2ea;
-  --grid: #e9edf2;
-  --accent: #1d4fa8;
-  --s1: #257de0; /* competition */
-  --s2: #f47230; /* prior info: the early signal */
-  --s3: #00b894; /* award */
-  --s4: #f2a600; /* changes */
-  --font-display: "Public Sans", "Helvetica Neue", Arial, sans-serif;
-  --font-body: "Public Sans", "Helvetica Neue", Arial, sans-serif;
-  --font-data: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --paper: #FFFFFF; --ink: #17202C; --line: #C8D0DB; --wash: #F2F5F9; --draft: #1F4FA3;
+  --go: #1F8A4C; --wait: #A86A0A; --stop: #B4372B; --mute: #4A5666;
+  --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #11151c; --surface: #191e27; --fg: #e8ecf2; --muted: #9aa5b4; --line: #2b3240; --grid: #252c38;
-    --accent: #7fa8f0; --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; color-scheme: dark;
-  }
-}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #0E2442; --ink: #E9EFF8; --line: #3D5A82; --wash: #14305A; --draft: #8CB6FF;
+  --go: #5FD39A; --wait: #F0B54D; --stop: #FF8A7A; --mute: #A9BAD3; color-scheme: dark; } }
 :root[data-theme="dark"] {
-  --bg: #11151c; --surface: #191e27; --fg: #e8ecf2; --muted: #9aa5b4; --line: #2b3240; --grid: #252c38;
-  --accent: #7fa8f0; --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; color-scheme: dark;
-}
+  --paper: #0E2442; --ink: #E9EFF8; --line: #3D5A82; --wash: #14305A; --draft: #8CB6FF;
+  --go: #5FD39A; --wait: #F0B54D; --stop: #FF8A7A; --mute: #A9BAD3; color-scheme: dark; }
 * { box-sizing: border-box; }
-body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.55; }
-.wrap { max-width: 760px; margin: 0 auto; padding-block: 40px 72px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 44px; }
-h1, h2 { font-family: var(--font-display); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
-h1 { font-size: clamp(30px, 5vw, 42px); font-weight: 800; line-height: 1.1; }
-h2 { font-size: 22px; font-weight: 700; line-height: 1.25; }
-p { margin: 0; max-width: 65ch; }
-.eyebrow { font-family: var(--font-data); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
-.lede { font-size: 18px; color: var(--fg); }
-.muted { color: var(--muted); }
-section { display: grid; gap: 14px; }
-header { display: grid; gap: 14px; }
-.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; display: grid; gap: 12px; min-width: 0; }
-.sowhat { font-size: 15px; border-left: 3px solid var(--accent); padding-left: 12px; }
-.sowhat b { color: var(--accent); }
-.num { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
-code { font-family: var(--font-data); font-size: 0.88em; background: var(--grid); padding: 1px 5px; border-radius: 4px; }
+body { background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.55; font-variation-settings: "wdth" 100; font-weight: 400; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 48px 72px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 48px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; font-weight: 700; font-variation-settings: "wdth" 112; line-height: 1.15; }
+h1 { font-size: clamp(36px, 6vw, 56px); letter-spacing: -0.015em; max-width: 18ch; }
+h2 { font-size: 28px; }
+h3 { font-size: 21px; }
+p { margin: 0; max-width: 68ch; }
+a { color: var(--draft); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--draft); outline-offset: 3px; }
+.mute { color: var(--mute); }
+.fig, .num { font-variation-settings: "wdth" 75; font-weight: 600; font-variant-numeric: tabular-nums; }
+code { font-family: var(--font); font-variation-settings: "wdth" 75; font-weight: 600; font-size: 0.95em; background: var(--wash); padding: 1px 5px; }
+.frame { border: 1px solid var(--line); padding: 32px; min-width: 0; }
+@media (max-width: 640px) { .frame { padding: 20px 16px; } }
+.hatch { background: repeating-linear-gradient(-45deg, transparent 0 4px, color-mix(in srgb, var(--draft) 55%, transparent) 4px 5px); }
+.bub { width: 30px; height: 30px; border: 1.5px solid var(--ink); border-radius: 50%; display: inline-grid; place-items: center; flex: none; font-variation-settings: "wdth" 75; font-weight: 700; font-size: 16px; line-height: 1; }
+/* title block */
+.titleblock { border: 1px solid var(--ink); display: grid; grid-template-columns: 2fr 2fr 1fr 1fr; font-size: 14px; line-height: 1.35; }
+.titleblock > div { padding: 10px 14px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); min-width: 0; }
+.titleblock > div:nth-child(4n) { border-right: 0; }
+.titleblock small { display: block; color: var(--mute); font-size: 12px; margin-bottom: 2px; }
+.titleblock b { font-variation-settings: "wdth" 75; font-weight: 600; font-size: 16px; font-variant-numeric: tabular-nums; }
+.titleblock .src { grid-column: 1 / -1; border-right: 0; border-bottom: 0; }
+@media (max-width: 640px) { .titleblock { grid-template-columns: 1fr 1fr; } .titleblock > div:nth-child(4n) { border-right: 1px solid var(--line); } .titleblock > div:nth-child(2n) { border-right: 0; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 
-/* Box contents */
-.files { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
-.file h3 { margin: 0; font-family: var(--font-data); font-size: 14px; font-weight: 500; }
-.file .big { font-size: 30px; font-weight: 800; font-family: var(--font-display); line-height: 1.1; }
-.file ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
-
-/* Lifecycle */
-.flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
-.step { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; gap: 6px; align-content: start; position: relative; }
-.step .tag { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-data); font-size: 12px; color: var(--muted); }
-.step .dot { width: 10px; height: 10px; border-radius: 3px; flex: none; }
-.step h3 { margin: 0; font-size: 16px; font-weight: 700; }
-.step p { font-size: 14px; color: var(--muted); }
-.step .count { font-family: var(--font-data); font-size: 13px; color: var(--fg); }
-.step.key { border-color: var(--s2); box-shadow: 0 0 0 1px var(--s2) inset; }
-.loop { font-size: 14px; color: var(--muted); display: flex; gap: 8px; align-items: baseline; }
-.loop span { font-family: var(--font-data); color: var(--fg); }
-@media (max-width: 640px) { .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-
-/* Example timeline */
-.tl { display: grid; gap: 0; }
-.tl-row { display: grid; grid-template-columns: 92px 18px 1fr; gap: 10px; align-items: start; }
-.tl-date { font-family: var(--font-data); font-size: 13px; color: var(--muted); padding-top: 2px; text-align: right; }
+section, header { display: grid; gap: 18px; }
+section > :not(.panel):not(.hooks):not(.files):not(.flow):not(details):not(.tbl), header > * { max-width: 720px; }
+.lede { font-size: 19px; }
+.muted { color: var(--mute); }
+.panel { border: 1px solid var(--line); padding: 32px; display: grid; gap: 16px; align-content: start; min-width: 0; }
+@media (max-width: 640px) { .panel { padding: 20px 16px; } }
+.cap { font-size: 17px; font-variation-settings: "wdth" 112; }
+#ch-fit { margin-top: 24px; }
+.sowhat { font-size: 17px; border-top: 1px solid var(--ink); padding-top: 12px; }
+.sowhat b { font-weight: 700; }
+.files { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.file h3 { font-variation-settings: "wdth" 75; font-weight: 600; font-size: 18px; }
+.file .big { font-variation-settings: "wdth" 75; font-weight: 800; font-variant-numeric: tabular-nums; font-size: 64px; line-height: 1; }
+.file ul { margin: 0; padding-left: 18px; color: var(--mute); font-size: 16px; display: grid; gap: 4px; }
+/* lifecycle */
+.flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border: 1px solid var(--line); }
+.step { padding: 20px; display: grid; gap: 8px; align-content: start; border-right: 1px solid var(--line); }
+.step:last-child { border-right: 0; }
+.step .tag { display: inline-flex; align-items: center; gap: 8px; font-variation-settings: "wdth" 75; font-weight: 600; font-size: 14px; color: var(--mute); }
+.step h3 { font-size: 21px; }
+.step p { font-size: 15px; color: var(--mute); }
+.step .count { font-variation-settings: "wdth" 75; font-weight: 700; font-variant-numeric: tabular-nums; font-size: 22px; }
+.step.key { background: var(--wash); box-shadow: 0 2px 0 var(--draft) inset; }
+.sw { display: inline-block; width: 14px; height: 14px; border: 1px solid var(--ink); flex: none; vertical-align: -2px; }
+.sw-ink { background: var(--ink); } .sw-draft { background: var(--draft); border-color: var(--draft); } .sw-line { background: var(--line); }
+.sw-hatch { background: repeating-linear-gradient(-45deg, transparent 0 2px, var(--ink) 2px 3px); }
+.loop { font-size: 16px; color: var(--mute); }
+.loop span { font-variation-settings: "wdth" 75; font-weight: 600; color: var(--ink); }
+@media (max-width: 760px) { .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); } .step:nth-child(2) { border-right: 0; } .step:nth-child(-n+2) { border-bottom: 1px solid var(--line); } }
+@media (max-width: 420px) { .flow { grid-template-columns: minmax(0, 1fr); } .step { border-right: 0; border-bottom: 1px solid var(--line); } .step:last-child { border-bottom: 0; } }
+/* worked example */
+.tl { display: grid; }
+.tl-row { display: grid; grid-template-columns: 96px 16px 1fr; gap: 12px; align-items: start; }
+.tl-date { font-variation-settings: "wdth" 75; font-weight: 600; font-variant-numeric: tabular-nums; font-size: 16px; color: var(--mute); padding-top: 1px; text-align: right; }
 .tl-mark { display: flex; flex-direction: column; align-items: center; height: 100%; }
-.tl-mark i { width: 12px; height: 12px; border-radius: 50%; margin-top: 5px; flex: none; }
-.tl-mark b { flex: 1; width: 2px; background: var(--line); min-height: 22px; }
-.tl-body { padding-bottom: 16px; font-size: 15px; }
-.tl-body small { display: block; color: var(--muted); font-size: 13px; }
-.gap-chip { font-family: var(--font-data); font-size: 12px; color: var(--muted); }
-
-/* Charts */
+.tl-mark i { width: 11px; height: 11px; margin-top: 7px; flex: none; border: 1.5px solid var(--ink); background: var(--ink); }
+.tl-mark i.hit { background: var(--draft); border-color: var(--draft); }
+.tl-mark i.o { background: var(--paper); }
+.tl-mark b { flex: 1; width: 1px; background: var(--ink); min-height: 22px; }
+.tl-body { padding-bottom: 14px; font-size: 16px; }
+.tl-body small { display: block; color: var(--mute); font-size: 14px; }
+.gap-chip { font-variation-settings: "wdth" 75; font-weight: 600; font-size: 15px; color: var(--mute); }
+/* charts */
 .chart { position: relative; width: 100%; }
 .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
-.chart text { fill: var(--muted); font-family: var(--font-data); font-size: 11px; }
-.chart .lbl { fill: var(--fg); font-weight: 500; }
-.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); }
-.legend span { display: inline-flex; align-items: center; gap: 6px; }
-.legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
-.tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 12px; box-shadow: 0 6px 20px rgba(0,0,0,.12); min-width: 150px; z-index: 2; }
-.tip b { display: block; font-size: 13px; margin-bottom: 4px; }
-.tip div { display: flex; justify-content: space-between; gap: 12px; font-family: var(--font-data); }
-.tip i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 6px; }
-details { font-size: 13px; color: var(--muted); }
+.chart text { fill: var(--mute); font-family: var(--font); font-variation-settings: "wdth" 75; font-weight: 600; font-size: 13px; font-variant-numeric: tabular-nums; }
+.chart text.lbl { fill: var(--ink); font-weight: 700; font-size: 14px; }
+.chart text.big { fill: var(--ink); font-weight: 800; font-size: 24px; }
+.chart text.name { font-variation-settings: "wdth" 100; font-weight: 400; font-size: 14px; fill: var(--ink); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 15px; color: var(--mute); }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.tip { position: absolute; pointer-events: none; background: var(--paper); border: 1px solid var(--ink); padding: 8px 10px; font-size: 13px; min-width: 160px; z-index: 2; }
+.tip b { display: block; font-size: 14px; margin-bottom: 4px; }
+.tip div { display: flex; justify-content: space-between; gap: 12px; font-variation-settings: "wdth" 75; font-weight: 600; font-variant-numeric: tabular-nums; }
+.tip i { width: 9px; height: 9px; display: inline-block; margin-right: 6px; border: 1px solid var(--ink); }
+details { font-size: 15px; color: var(--mute); }
 summary { cursor: pointer; }
-summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
 .tbl { overflow-x: auto; margin-top: 8px; }
-table { border-collapse: collapse; font-family: var(--font-data); font-size: 12px; font-variant-numeric: tabular-nums; }
-th, td { padding: 4px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+table { border-collapse: collapse; font-variation-settings: "wdth" 75; font-weight: 500; font-size: 15px; font-variant-numeric: tabular-nums; }
+th, td { padding: 4px 12px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+th { font-weight: 700; color: var(--ink); border-bottom-color: var(--ink); }
+tbody tr:nth-child(even) { background: var(--wash); }
 th:first-child, td:first-child { text-align: left; }
-
-/* Horizontal bars (HTML) */
-.hbars { display: grid; gap: 6px; }
-.hrow { display: grid; grid-template-columns: minmax(0, 210px) 1fr 52px; gap: 10px; align-items: center; font-size: 14px; }
+/* horizontal bars */
+.hbars { display: grid; gap: 8px; }
+.hrow { display: grid; grid-template-columns: minmax(0, 240px) 1fr 56px; gap: 12px; align-items: center; font-size: 16px; }
 .hrow .t { overflow-wrap: anywhere; }
-.hrow .t small { color: var(--muted); font-family: var(--font-data); font-size: 11px; margin-right: 6px; }
-.hrow .track { height: 14px; }
-.hrow .bar { height: 100%; background: var(--s1); border-radius: 0 4px 4px 0; }
-.hrow .v { font-family: var(--font-data); font-size: 12px; text-align: right; font-variant-numeric: tabular-nums; }
-@media (max-width: 520px) { .hrow { grid-template-columns: 1fr 48px; } .hrow .t { grid-column: 1 / -1; } }
-
-/* Gotchas */
-.gotchas { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
-.gotchas li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; font-size: 15px; }
-.gotchas .w { width: 22px; height: 22px; border-radius: 6px; background: var(--grid); color: var(--fg); display: grid; place-items: center; font-weight: 800; font-size: 13px; }
-.gotchas small { display: block; color: var(--muted); font-size: 13px; }
-.hooks { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
-.hooks .panel h3 { margin: 0; font-size: 16px; }
-.hooks .panel p { font-size: 14px; color: var(--muted); }
-footer { font-size: 13px; color: var(--muted); }
-.phase { display: flex; gap: 2px; height: 46px; }
-.ph { border-radius: 4px; color: #fff; padding: 6px 10px; display: flex; flex-direction: column; justify-content: center; min-width: 0; overflow: hidden; }
-.ph b { font-family: var(--font-data); font-size: 14px; line-height: 1.1; }
-.ph span { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.phase-axis { display: flex; justify-content: space-between; font-family: var(--font-data); font-size: 11px; color: var(--muted); gap: 8px; }
-.race { display: grid; gap: 8px; }
-.race-row { display: grid; grid-template-columns: 120px 1fr 56px; gap: 10px; align-items: center; font-size: 14px; }
-.race-t { height: 14px; background: var(--grid); border-radius: 0 4px 4px 0; }
-.race-b { height: 100%; border-radius: 0 4px 4px 0; }
-.race-v { font-family: var(--font-data); font-size: 12px; text-align: right; }
-table.chains { font-family: var(--font-body); font-size: 13px; }
-table.chains td, table.chains th { white-space: normal; text-align: left; vertical-align: top; min-width: 110px; }
-table.chains td:last-child { white-space: nowrap; font-family: var(--font-data); min-width: 0; }
+.hrow .t small { color: var(--mute); font-variation-settings: "wdth" 75; font-weight: 600; font-size: 14px; margin-right: 8px; }
+.hrow .track { height: 16px; background: var(--wash); }
+.hrow .bar { height: 100%; background: var(--ink); }
+.hrow .v { font-variation-settings: "wdth" 75; font-weight: 700; font-size: 16px; text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 520px) { .hrow { grid-template-columns: 1fr 52px; } .hrow .t { grid-column: 1 / -1; } }
 @media (prefers-reduced-motion: no-preference) { .hrow .bar { transition: width .4s ease; } }
+/* traps and hooks */
+.gotchas { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.gotchas li { display: grid; grid-template-columns: 28px 1fr; gap: 12px; font-size: 17px; }
+.gotchas .w { font-size: 28px; line-height: 1; color: var(--draft); font-weight: 800; }
+.gotchas small { display: block; color: var(--mute); font-size: 15px; }
+.hooks { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.hooks .panel h3 { font-size: 21px; }
+.hooks .panel p { font-size: 16px; color: var(--mute); }
+table.chains { font-variation-settings: "wdth" 100; font-weight: 400; font-size: 15px; }
+table.chains td, table.chains th { white-space: normal; text-align: left; vertical-align: top; min-width: 120px; }
+table.chains td:last-child { white-space: nowrap; min-width: 0; font-variation-settings: "wdth" 75; font-weight: 700; }
 </style>
 
 <div class="wrap">
   <header>
-    <div class="eyebrow">Viran challenge · starter dataset · ELI5</div>
+    <p class="mute">Viran challenge starter dataset, explained in plain words</p>
     <h1>When the government goes shopping, it leaves a paper trail</h1>
     <p class="lede">A public buyer (a city, a hospital, a university) can't just buy a €15M school building. It has to announce it, let companies compete, and publish who won. Each announcement is a <b>notice</b>. All the notices about one purchase together make a <b>tender</b>. This dataset is about 12,850 tenders from 32 European countries, and our job is to spot each one <i>before</i> its call is published.</p>
   </header>
 
   <section>
-    <div class="eyebrow">1 · The life of one tender</div>
     <h2>Four kinds of notice, in roughly this order</h2>
     <div class="flow">
       <div class="step key">
-        <span class="tag"><i class="dot" style="background:var(--s2)"></i>prior_info</span>
+        <span class="tag"><i class="sw sw-draft"></i>prior_info</span>
         <h3>Heads-up</h3>
         <p>"We plan to buy this." Optional, so most buyers skip it.</p>
         <span class="count">1,790 notices</span>
       </div>
       <div class="step">
-        <span class="tag"><i class="dot" style="background:var(--s1)"></i>competition</span>
+        <span class="tag"><i class="sw sw-ink"></i>competition</span>
         <h3>The call</h3>
         <p>The public tender itself. By now the spec is fixed. This is what everyone sees.</p>
         <span class="count">13,269 notices</span>
       </div>
       <div class="step">
-        <span class="tag"><i class="dot" style="background:var(--s3)"></i>award</span>
+        <span class="tag"><i class="sw sw-line"></i>award</span>
         <h3>Winner</h3>
         <p>Who won, for how much, and how many companies bid.</p>
         <span class="count">7,241 notices</span>
       </div>
       <div class="step">
-        <span class="tag"><i class="dot" style="background:var(--s4)"></i>modification · cancellation</span>
+        <span class="tag"><i class="sw sw-hatch"></i>modification, cancellation</span>
         <h3>Changes</h3>
         <p>Corrections, extensions, or the whole thing called off.</p>
         <span class="count">3,055 notices</span>
       </div>
     </div>
-    <p class="loop">↻ The contract then runs, typically for <span>about 2 years</span> (median 720 days). When it ends, the buyer usually has to tender again, and the cycle restarts.</p>
+    <p class="loop">The contract then runs, typically for <span>about 2 years</span> (median 720 days). When it ends, the buyer usually has to tender again, and the cycle restarts.</p>
     <p class="sowhat"><b>So what:</b> the "heads-up" and the "contract ends" moments are the two built-in early warnings. Everything else we find has to come from outside this data.</p>
   </section>
 
   <section>
-    <div class="eyebrow">2 · A real example from the data</div>
     <h2>Kauramäki daycare-school, City of Jyväskylä</h2>
     <div class="panel">
+      <div class="chart" id="ch-kaur" role="img" aria-label="Heads-up on 15 March 2026, call on 10 May 2026 (56 days later), award on 19 November 2026"></div>
       <div class="tl">
-        <div class="tl-row"><div class="tl-date">15 Mar 2026</div><div class="tl-mark"><i style="background:var(--s2)"></i><b></b></div><div class="tl-body">Heads-up: new daycare-school and sports hall planned<small>prior_info, on Hilma and TED</small></div></div>
+        <div class="tl-row"><div class="tl-date">15 Mar 2026</div><div class="tl-mark"><i class="hit"></i><b></b></div><div class="tl-body">Heads-up: new daycare-school and sports hall planned<small>prior_info, on Hilma and TED</small></div></div>
         <div class="tl-row"><div class="tl-date"></div><div class="tl-mark"><b></b></div><div class="tl-body gap-chip">56 days of warning</div></div>
-        <div class="tl-row"><div class="tl-date">10 May 2026</div><div class="tl-mark"><i style="background:var(--s1)"></i><b></b></div><div class="tl-body">The call: design-and-build construction contract<small>competition</small></div></div>
-        <div class="tl-row"><div class="tl-date">19 Nov 2026</div><div class="tl-mark"><i style="background:var(--s3)"></i></div><div class="tl-body">Won by Rakennusliike SoiMu Oy for <span class="num">€14.8M</span><small>award</small></div></div>
+        <div class="tl-row"><div class="tl-date">10 May 2026</div><div class="tl-mark"><i></i><b></b></div><div class="tl-body">The call: design-and-build construction contract<small>competition</small></div></div>
+        <div class="tl-row"><div class="tl-date">19 Nov 2026</div><div class="tl-mark"><i class="o"></i></div><div class="tl-body">Won by Rakennusliike SoiMu Oy for <span class="num">€14.8M</span><small>award</small></div></div>
       </div>
     </div>
     <p class="sowhat"><b>So what:</b> this is exactly Viran's "new building" example. Once the construction is awarded, a school that opens in a year or two will need furniture, AV and kitchen gear. Those tenders haven't been published yet.</p>
   </section>
 
   <section>
-    <div class="eyebrow">3 · What's in the box</div>
     <h2>Two files, joined on <code>tender_id</code></h2>
     <div class="files">
       <div class="panel file">
@@ -213,7 +207,6 @@ table.chains td:last-child { white-space: nowrap; font-family: var(--font-data);
   </section>
 
   <section>
-    <div class="eyebrow">4 · Volume over time</div>
     <h2>Most of the data is from the last 12 months</h2>
     <p class="muted">Notices per month by type, Dec 2025 to Nov 2026. Earlier rows exist (3,118 notices, from national portals) but are sparse. November only runs to the 26th.</p>
     <div class="panel">
@@ -221,11 +214,10 @@ table.chains td:last-child { white-space: nowrap; font-family: var(--font-data);
       <div class="chart" id="ch-month"></div>
       <details><summary>Show as table</summary><div class="tbl" id="tb-month"></div></details>
     </div>
-    <p class="sowhat"><b>So what:</b> heads-ups are a small slice of the total (orange). Most calls appear with no warning at all, so we need signals from outside the data.</p>
+    <p class="sowhat"><b>So what:</b> heads-ups are a small slice of the total (blue). Most calls appear with no warning at all, so we need signals from outside the data.</p>
   </section>
 
   <section>
-    <div class="eyebrow">5 · How early is a heads-up?</div>
     <h2>When there is one, it comes about 8 weeks before the call</h2>
     <p class="muted">Days from the first prior_info notice to the call, for the 146 tenders that have both in the same <code>tender_id</code>. Median 56 days, middle half 34 to 88 days.</p>
     <div class="panel">
@@ -236,7 +228,6 @@ table.chains td:last-child { white-space: nowrap; font-family: var(--font-data);
   </section>
 
   <section>
-    <div class="eyebrow">6 · How many companies bid?</div>
     <h2>More than a third of contracts get a single bid</h2>
     <p class="muted">Bids received per awarded contract, for the 14,418 awards that report a bid count.</p>
     <div class="panel">
@@ -247,7 +238,6 @@ table.chains td:last-child { white-space: nowrap; font-family: var(--font-data);
   </section>
 
   <section>
-    <div class="eyebrow">7 · The re-tender pipeline</div>
     <h2>Thousands of contracts in the data already say when they end</h2>
     <p class="muted">Contract lots by end date, per half-year. Counts 5,545 lots with an explicit end date (of about 60,700 lots in total). Many others only give a duration, which can be added to the start date.</p>
     <div class="panel">
@@ -258,19 +248,14 @@ table.chains td:last-child { white-space: nowrap; font-family: var(--font-data);
   </section>
 
   <section>
-    <div class="eyebrow">8 · From call to winner</div>
     <h2>Once a call is out, suppliers get about 30 days to bid</h2>
     <p class="muted">Medians for the 2,637 tenders with both a call and an award notice. Each phase is measured on the tenders that report it, so the parts don't add up exactly to the total.</p>
     <div class="panel">
-      <div class="phase" role="img" aria-label="Call to deadline 30 days, then deadline to award 62 days; total median 95 days">
-        <div class="ph" style="flex:30;background:var(--s1)"><b>30 d</b><span>bid window</span></div>
-        <div class="ph" style="flex:62;background:var(--s3)"><b>62 d</b><span>buyer evaluates</span></div>
-      </div>
-      <div class="phase-axis"><span>Call published</span><span>Bids due</span><span>Award ≈ day 95</span></div>
+      <div class="chart" id="ch-phase" role="img" aria-label="Call to deadline 30 days, then deadline to award 62 days; total median 95 days"></div>
       <p class="muted" style="font-size:14px">Middle half: bid window 19–35 days, evaluation 36–104 days, call to award 63–140 days.</p>
     </div>
     <div class="panel">
-      <div class="eyebrow">Median days from call to award, by procedure</div>
+      <h3 class="cap">Median days from call to award, by procedure</h3>
       <div class="hbars" id="hb-proc"></div>
     </div>
     <details><summary>More breakdowns</summary>
@@ -299,21 +284,16 @@ table.chains td:last-child { white-space: nowrap; font-family: var(--font-data);
   </section>
 
   <section>
-    <div class="eyebrow">9 · Building leads to fit-out</div>
     <h2>A new building usually announces its fit-out about two years early</h2>
     <p class="muted">We took whole-building construction tenders (new builds, extensions, renovations) started by 2024 and looked for a later fit-out tender from the same buyer whose title repeats a distinctive word from the project's name. <b>50 of 86</b> furniture-relevant buildings (58%) had one within 3 years. Median lead time <b>22 months</b>, middle half 13 to 29. On later, unseen buildings (started 2022–23) 11 of 20 followed, median 28 months. Pools, sports halls and depots are left out: they need little furniture (6 of 14 followed). <i>Corrected 28 Nov: buyers are now matched by business ID or full name (the old rule merged different buyers); an earlier version said 45 of 86 and, before that, 17 months from a stricter matcher.</i></p>
     <div class="panel">
-      <div class="eyebrow">How much warning each case gave</div>
-      <div class="race" role="img" aria-label="Our signal gives about 22 months of warning, compared with a 30-day bid window">
-        <div class="race-row"><span class="race-l">Our signal</span><div class="race-t"><div class="race-b" style="width:100%;background:var(--s2)"></div></div><span class="race-v">~22 mo</span></div>
-        <div class="race-row"><span class="race-l">Heads-up notice</span><div class="race-t"><div class="race-b" style="width:9.1%;background:var(--s2);opacity:.55"></div></div><span class="race-v">~2 mo</span></div>
-        <div class="race-row"><span class="race-l">Bid window</span><div class="race-t"><div class="race-b" style="width:4.5%;background:var(--s1)"></div></div><span class="race-v">30 d</span></div>
-      </div>
+      <h3 class="cap">How much warning each case gave</h3>
+      <div class="chart" id="ch-race" role="img" aria-label="Our signal gives about 22 months of warning, compared with a 30-day bid window"></div>
       <div class="chart" id="ch-fit"></div>
       <details><summary>Show as table</summary><div class="tbl" id="tb-fit"></div></details>
     </div>
     <div class="panel">
-      <div class="eyebrow">Clearest chains</div>
+      <h3 class="cap">Clearest chains</h3>
       <div class="tbl"><table class="chains">
         <thead><tr><th>Buyer</th><th>Building signal</th><th>What followed</th><th>Lead</th></tr></thead>
         <tbody>
@@ -334,26 +314,23 @@ table.chains td:last-child { white-space: nowrap; font-family: var(--font-data);
   </section>
 
   <section>
-    <div class="eyebrow">10 · What do they buy?</div>
     <h2>Medical gear, construction and IT lead the list</h2>
     <p class="muted">Tenders per CPV division (the first two digits of the product code). A tender with several codes counts in each division.</p>
     <div class="panel"><div class="hbars" id="hb-cpv"></div></div>
   </section>
 
   <section>
-    <div class="eyebrow">11 · Traps to avoid</div>
     <h2>Five things that will bite us if we're sloppy</h2>
     <ul class="gotchas">
-      <li><span class="w">1</span><div>3,169 rows are blank stubs with no type, date or title.<small>Filter on <code>notice_type IS NOT NULL</code> before counting anything.</small></div></li>
-      <li><span class="w">2</span><div>Some "heads-ups" are really direct-award announcements, published on the same day as the call or the award.<small>Look for "suorahankinta" (Finnish for direct award) and similar words in titles. Don't count these as early signals.</small></div></li>
-      <li><span class="w">3</span><div>TED history only starts in Dec 2025.<small>For older awards and contract end dates, call the TED API (<code>api.ted.europa.eu</code>, no key needed).</small></div></li>
-      <li><span class="w">4</span><div><code>tender_id</code> misses some links.<small>A heads-up or national award can sit under a different id than its call. Match on buyer, title and CPV code as a fallback.</small></div></li>
-      <li><span class="w">5</span><div>Values can be framework ceilings, placeholders or typos.<small>Don't rank by € without checking the value looks sane.</small></div></li>
+      <li><span class="w fig">1</span><div>3,169 rows are blank stubs with no type, date or title.<small>Filter on <code>notice_type IS NOT NULL</code> before counting anything.</small></div></li>
+      <li><span class="w fig">2</span><div>Some "heads-ups" are really direct-award announcements, published on the same day as the call or the award.<small>Look for "suorahankinta" (Finnish for direct award) and similar words in titles. Don't count these as early signals.</small></div></li>
+      <li><span class="w fig">3</span><div>TED history only starts in Dec 2025.<small>For older awards and contract end dates, call the TED API (<code>api.ted.europa.eu</code>, no key needed).</small></div></li>
+      <li><span class="w fig">4</span><div><code>tender_id</code> misses some links.<small>A heads-up or national award can sit under a different id than its call. Match on buyer, title and CPV code as a fallback.</small></div></li>
+      <li><span class="w fig">5</span><div>Values can be framework ceilings, placeholders or typos.<small>Don't rank by € without checking the value looks sane.</small></div></li>
     </ul>
   </section>
 
   <section>
-    <div class="eyebrow">12 · Where to start digging</div>
     <h2>Three signals we can prove with dated cases</h2>
     <div class="hooks">
       <div class="panel"><h3>Contract runs out</h3><p>Find awards whose contract ends in the next 6 to 18 months, then show past cases where the re-tender came on schedule. Single-bid incumbents first.</p></div>
@@ -362,20 +339,38 @@ table.chains td:last-child { white-space: nowrap; font-family: var(--font-data);
     </div>
   </section>
 
-  <footer>Source: Viran's <a href="https://huggingface.co/datasets/viran-ai/win-before-the-tender-drops">"Win before the tender drops"</a> starter set, counted with DuckDB on 28 Nov 2026. Lots and awards are counted once per tender, so repeats across notices are removed.</footer>
+  <footer class="titleblock" aria-label="Title block">
+    <div><small>Project</small><b>Viran challenge, win before the tender drops</b></div>
+    <div><small>Sheet</small><b>Tender dataset field guide</b></div>
+    <div><small>Revision</small><b>504459e</b></div>
+    <div><small>Date</small><b>28 Nov 2026</b></div>
+    <div class="src"><small>Sources</small>Viran's <a href="https://huggingface.co/datasets/viran-ai/win-before-the-tender-drops">"Win before the tender drops"</a> starter set, counted with DuckDB on 28 Nov 2026. Lots and awards are counted once per tender, so repeats across notices are removed.</div>
+  </footer>
 </div>
 
 <script>
+
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const fmt = n => n.toLocaleString('en-US');
 const SVGNS = 'http://www.w3.org/2000/svg';
 function el(tag, attrs, parent) { const e = document.createElementNS(SVGNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
 function niceMax(v) { const p = Math.pow(10, Math.floor(Math.log10(v))); const m = v / p; const s = m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10; return s * p; }
-function roundTop(x, y, w, h, r) { r = Math.min(r, w / 2, h); return `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`; }
+function redrawOnTheme(fn) {
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', fn);
+  new MutationObserver(fn).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+}
 
 function table(id, head, rows) {
   const t = document.getElementById(id);
   t.innerHTML = '<table><thead><tr>' + head.map(h => `<th>${h}</th>`).join('') + '</tr></thead><tbody>' + rows.map(r => '<tr>' + r.map(c => `<td>${typeof c === 'number' ? fmt(c) : c}</td>`).join('') + '</tr>').join('') + '</tbody></table>';
+}
+
+/* Fill styles: ink, draft, line (paper grey with ink outline) and hatch (45-degree ink hatching). */
+function paint(style, pid) {
+  if (style === 'draft') return { fill: css('--draft') };
+  if (style === 'line') return { fill: css('--line'), stroke: css('--ink'), 'stroke-width': 1 };
+  if (style === 'hatch') return { fill: `url(#${pid})`, stroke: css('--ink'), 'stroke-width': 1 };
+  return { fill: css('--ink') };
 }
 
 function vbar(id, cfg) {
@@ -384,52 +379,93 @@ function vbar(id, cfg) {
   function draw() {
     root.querySelectorAll('svg').forEach(s => s.remove());
     const W = Math.max(300, root.clientWidth), H = cfg.height || 240;
-    const m = { t: 22, r: 8, b: 28, l: 44 };
+    const m = { t: 24, r: 8, b: 28, l: 46 };
     const iw = W - m.l - m.r, ih = H - m.t - m.b;
     const totals = cfg.cats.map((_, i) => cfg.series.reduce((s, se) => s + se.values[i], 0));
     const ymax = niceMax(Math.max(...totals));
     const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img', 'aria-label': cfg.aria });
+    const pid = id + '-hatch';
+    const defs = el('defs', {}, svg), pat = el('pattern', { id: pid, width: 5, height: 5, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' }, defs);
+    el('line', { x1: 0, y1: 0, x2: 0, y2: 5, stroke: css('--ink'), 'stroke-width': 1.4 }, pat);
     const y = v => m.t + ih - (v / ymax) * ih;
     for (let k = 0; k <= 4; k++) {
       const v = ymax * k / 4, yy = y(v);
-      el('line', { x1: m.l, x2: W - m.r, y1: yy, y2: yy, stroke: css('--grid'), 'stroke-width': 1 }, svg);
+      el('line', { x1: m.l, x2: W - m.r, y1: yy, y2: yy, stroke: css('--line'), 'stroke-opacity': .6, 'stroke-width': 1 }, svg);
       const t = el('text', { x: m.l - 8, y: yy + 4, 'text-anchor': 'end' }, svg); t.textContent = fmt(v);
     }
     const band = iw / cfg.cats.length, bw = Math.min(46, band * 0.62);
-    const skip = cfg.cats.length > 8 && W < 520 ? 2 : 1;
+    const skip = band < Math.max(...cfg.cats.map(c => c.length)) * 6.8 + 8 ? 2 : 1;
     cfg.cats.forEach((c, i) => {
       const x = m.l + band * i + (band - bw) / 2;
       let acc = 0;
-      const visible = cfg.series.filter(se => se.values[i] > 0);
       cfg.series.forEach(se => {
         const v = se.values[i]; if (!v) return;
         const y0 = y(acc), y1 = y(acc + v); acc += v;
-        const isTop = se === visible[visible.length - 1];
-        const h = Math.max(0, y0 - y1 - (isTop ? 0 : 2));
-        const fill = (cfg.highlight && cfg.highlight(i)) ? css('--s2') : css(se.color);
-        if (isTop) el('path', { d: roundTop(x, y1, bw, h, 4), fill }, svg);
-        else el('rect', { x, y: y1 + 2, width: bw, height: h, fill }, svg);
+        const h = Math.max(0, y0 - y1 - (cfg.series.length > 1 ? 1.5 : 0));
+        const st = (cfg.highlight && cfg.highlight(i)) ? 'draft' : se.style;
+        el('rect', Object.assign({ x, y: y1 + (cfg.series.length > 1 ? 1.5 : 0), width: bw, height: h }, paint(st, pid)), svg);
       });
       if (i % skip === 0) { const t = el('text', { x: x + bw / 2, y: H - 8, 'text-anchor': 'middle' }, svg); t.textContent = c; }
       if (cfg.label && cfg.label(i)) { const t = el('text', { x: x + bw / 2, y: y(totals[i]) - 7, 'text-anchor': 'middle', class: 'lbl' }, svg); t.textContent = cfg.label(i); }
       const hit = el('rect', { x: m.l + band * i, y: m.t, width: band, height: ih, fill: 'transparent' }, svg);
       hit.addEventListener('pointerenter', () => {
-        tip.innerHTML = `<b>${cfg.tipTitle ? cfg.tipTitle(i) : c}</b>` + cfg.series.map(se => `<div><span><i style="background:${css(se.color)}"></i>${se.name}</span><span>${fmt(se.values[i])}</span></div>`).join('') + (cfg.series.length > 1 ? `<div><span>Total</span><span>${fmt(totals[i])}</span></div>` : '');
+        tip.innerHTML = `<b>${cfg.tipTitle ? cfg.tipTitle(i) : c}</b>` + cfg.series.map(se => `<div><span><i class="sw-${se.style}" style="background:${se.style === 'hatch' ? 'repeating-linear-gradient(-45deg,transparent 0 2px,var(--ink) 2px 3px)' : se.style === 'line' ? 'var(--line)' : 'var(--' + (se.style === 'draft' ? 'draft' : 'ink') + ')'}"></i>${se.name}</span><span>${fmt(se.values[i])}</span></div>`).join('') + (cfg.series.length > 1 ? `<div><span>Total</span><span>${fmt(totals[i])}</span></div>` : '');
         tip.hidden = false;
         const tx = Math.min(Math.max(0, m.l + band * i + band / 2 - 80), W - 170);
         tip.style.left = tx + 'px'; tip.style.top = Math.max(0, y(totals[i]) - 10 - tip.offsetHeight) + 'px';
       });
       hit.addEventListener('pointerleave', () => { tip.hidden = true; });
     });
-    el('line', { x1: m.l, x2: W - m.r, y1: m.t + ih, y2: m.t + ih, stroke: css('--line'), 'stroke-width': 1 }, svg);
+    el('line', { x1: m.l, x2: W - m.r, y1: m.t + ih, y2: m.t + ih, stroke: css('--ink'), 'stroke-width': 1.2 }, svg);
     root.prepend(svg);
   }
   root.appendChild(tip);
   draw();
   new ResizeObserver(() => draw()).observe(root);
-  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
-  new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  redrawOnTheme(draw);
 }
+
+/* Dimension-line drawings: tick marks, extension lines, a labelled span. */
+function drawing(id, build) {
+  const root = document.getElementById(id);
+  function draw() {
+    const W = Math.max(280, root.clientWidth);
+    const r = build(W, { ink: css('--ink'), draft: css('--draft'), line: css('--line'), paper: css('--paper'), wash: css('--wash') });
+    root.innerHTML = `<svg viewBox="0 0 ${W} ${r.h}" width="${W}" height="${r.h}" aria-hidden="true">${r.svg}</svg>`;
+  }
+  draw();
+  new ResizeObserver(draw).observe(root);
+  redrawOnTheme(draw);
+}
+function dim(x1, x2, y, label, c, o = {}) {
+  const col = o.color || c.ink, len = x2 - x1, size = o.size || 24;
+  const tw = label.length * size * 0.42 + 16;
+  const lx = o.anchor === 'end' ? x2 - 14 : (x1 + x2) / 2, anchor = o.anchor === 'end' ? 'end' : 'middle';
+  const fits = len > tw || o.anchor === 'end';
+  return `<line x1="${x1}" x2="${x2}" y1="${y}" y2="${y}" stroke="${col}" stroke-width="${o.w || 1.2}"/>`
+    + `<line x1="${x1 - 5}" x2="${x1 + 5}" y1="${y + 5}" y2="${y - 5}" stroke="${col}" stroke-width="2"/><line x1="${x2 - 5}" x2="${x2 + 5}" y1="${y + 5}" y2="${y - 5}" stroke="${col}" stroke-width="2"/>`
+    + `<text class="big" style="font-size:${size}px;fill:${col}" x="${lx}" y="${y - 7}" text-anchor="${anchor}">${label}</text>`;
+}
+const ext = (x, y1, y2, c, col) => `<line x1="${x}" x2="${x}" y1="${y1}" y2="${y2}" stroke="${col || c.ink}" stroke-width=".8"/>`;
+
+// 2 · worked example: heads-up -> call -> award
+(() => {
+  const d0 = Date.UTC(2026, 2, 1), d1 = Date.UTC(2026, 11, 1), t = (m, d) => Date.UTC(2026, m - 1, d);
+  drawing('ch-kaur', (W, c) => {
+    const L = 8, R = 8, x = d => L + (d - d0) / (d1 - d0) * (W - L - R), ay = 86;
+    const a = x(t(3, 15)), b = x(t(5, 10)), z = x(t(11, 19));
+    let s = `<line x1="${L}" x2="${W - R}" y1="${ay}" y2="${ay}" stroke="${c.ink}" stroke-width="1.2"/>`;
+    for (let m = 3; m <= 12; m++) s += `<line x1="${x(t(m, 1))}" x2="${x(t(m, 1))}" y1="${ay}" y2="${ay + 5}" stroke="${c.ink}"/>`;
+    s += ext(a, 40, ay, c) + ext(b, 40, ay, c);
+    s += dim(a, b, 44, '56 days', c, { color: c.draft });
+    [[a, 'Heads-up', '15 Mar', c.draft, 'start'], [b, 'Call', '10 May', c.ink, 'start'], [z, 'Award', '19 Nov', c.paper, 'end']].forEach(([px, n, dt, f, an]) => {
+      s += `<circle cx="${px}" cy="${ay}" r="5.5" fill="${f}" stroke="${n === 'Heads-up' ? c.draft : c.ink}" stroke-width="1.5"/>`;
+      const tx = an === 'end' ? px + 5 : px - 5;
+      s += `<text class="name" x="${an === 'end' ? Math.min(tx, W - 2) : Math.max(tx, 2)}" y="${ay + 24}" text-anchor="${an}">${n}</text><text x="${an === 'end' ? Math.min(tx, W - 2) : Math.max(tx, 2)}" y="${ay + 40}" text-anchor="${an}">${dt}</text>`;
+    });
+    return { h: 140, svg: s };
+  });
+})();
 
 // 4 · monthly volume
 const months = ['2025-12','2026-01','2026-02','2026-03','2026-04','2026-05','2026-06','2026-07','2026-08','2026-09','2026-10','2026-11'];
@@ -439,41 +475,64 @@ const pin  = [33,42,53,54,90,60,118,105,65,221,300,467];
 const aw   = [205,180,281,283,471,452,496,556,611,932,999,903];
 const chg  = [50,51,107,129,191,224,275,393,258,385,391,468];
 const seriesM = [
-  { name: 'Call (competition)', color: '--s1', values: comp },
-  { name: 'Heads-up (prior_info)', color: '--s2', values: pin },
-  { name: 'Award', color: '--s3', values: aw },
-  { name: 'Changes & cancellations', color: '--s4', values: chg },
+  { name: 'Call (competition)', style: 'ink', values: comp },
+  { name: 'Heads-up (prior_info)', style: 'draft', values: pin },
+  { name: 'Award', style: 'line', values: aw },
+  { name: 'Changes & cancellations', style: 'hatch', values: chg },
 ];
-document.getElementById('lg-month').innerHTML = seriesM.map(s => `<span><i style="background:var(${s.color})"></i>${s.name}</span>`).join('');
+document.getElementById('lg-month').innerHTML = seriesM.map(s => `<span><i class="sw sw-${s.style}"></i>${s.name}</span>`).join('');
 vbar('ch-month', { cats: months.map(mLabel), series: seriesM, height: 260, aria: 'Stacked bars of notices per month by type, December 2025 to November 2026', tipTitle: i => months[i] + (i === 11 ? ' (to 26 Nov)' : '') });
 table('tb-month', ['Month', 'Call', 'Heads-up', 'Award', 'Changes'], months.map((m, i) => [m, comp[i], pin[i], aw[i], chg[i]]));
 
 // 5 · lead time
 const leadC = ['0–30', '31–60', '61–90', '91–180', '181–365', '365+'];
 const leadV = [35, 44, 33, 28, 5, 1];
-vbar('ch-lead', { cats: leadC.map(c => c + ' d'), series: [{ name: 'Tenders', color: '--s2', values: leadV }], height: 220, aria: 'Histogram of days between heads-up and call', label: i => fmt(leadV[i]), tipTitle: i => leadC[i] + ' days' });
+vbar('ch-lead', { cats: leadC.map(c => c + ' d'), series: [{ name: 'Tenders', style: 'draft', values: leadV }], height: 220, aria: 'Histogram of days between heads-up and call', label: i => fmt(leadV[i]), tipTitle: i => leadC[i] + ' days' });
 table('tb-lead', ['Days from heads-up to call', 'Tenders'], leadC.map((c, i) => [c, leadV[i]]));
 
 // 6 · bids
 const bidC = ['1', '2', '3', '4', '5', '6+'];
 const bidV = [5210, 1793, 1210, 890, 648, 4667];
-vbar('ch-bids', { cats: bidC.map(c => c + (c === '1' ? ' bid' : '')), series: [{ name: 'Awarded contracts', color: '--s1', values: bidV }], height: 220, aria: 'Bar chart of bids received per awarded contract', highlight: i => i === 0, label: i => i === 0 ? '36% single bid' : '', tipTitle: i => bidC[i] + (bidC[i] === '1' ? ' bid' : ' bids') });
+vbar('ch-bids', { cats: bidC.map(c => c + (c === '1' ? ' bid' : '')), series: [{ name: 'Awarded contracts', style: 'ink', values: bidV }], height: 220, aria: 'Bar chart of bids received per awarded contract', highlight: i => i === 0, label: i => i === 0 ? '36% single bid' : '', tipTitle: i => bidC[i] + (bidC[i] === '1' ? ' bid' : ' bids') });
 table('tb-bids', ['Bids received', 'Awarded contracts'], bidC.map((c, i) => [c, bidV[i]]));
 
 // 7 · contract ends
 const endC = ['2026 H1','2026 H2','2027 H1','2027 H2','2028 H1','2028 H2','2029 H1','2029 H2','2030 H1','2030 H2'];
 const endV = [99, 364, 462, 1044, 697, 574, 107, 206, 160, 321];
-vbar('ch-end', { cats: endC.map(c => c.replace(' ', ' ').replace('20', "'")), series: [{ name: 'Contract lots ending', color: '--s3', values: endV }], height: 230, aria: 'Bar chart of contract lots by end date per half-year, 2026 to 2030', label: i => i === 3 ? fmt(endV[i]) : '', tipTitle: i => endC[i] });
+vbar('ch-end', { cats: endC.map(c => c.replace(' ', ' ').replace('20', "'")), series: [{ name: 'Contract lots ending', style: 'ink', values: endV }], height: 230, aria: 'Bar chart of contract lots by end date per half-year, 2026 to 2030', label: i => i === 3 ? fmt(endV[i]) : '', tipTitle: i => endC[i] });
 table('tb-end', ['Half-year', 'Lots ending'], endC.map((c, i) => [c, endV[i]]));
 
-// 8 · procedure
+// 8 · call -> deadline -> award, drawn to scale (days)
+drawing('ch-phase', (W, c) => {
+  const L = 8, R = 8, x = d => L + d / 95 * (W - L - R), by = 62, bh = 20;
+  let s = ext(x(0), 40, by + bh + 34, c) + ext(x(95), 40, by + bh, c) + ext(x(30), by - 4, by + bh + 34, c) + ext(x(92), by + bh, by + bh + 34, c);
+  s += dim(x(0), x(95), 44, 'about 95 days', c, { size: 26 });
+  s += `<rect x="${x(0)}" y="${by}" width="${x(30) - x(0)}" height="${bh}" fill="${c.wash}" stroke="${c.ink}"/><rect x="${x(30)}" y="${by}" width="${x(92) - x(30)}" height="${bh}" fill="${c.wash}" stroke="${c.ink}"/>`;
+  s += dim(x(0), x(30), by + bh + 34, '30 days', c, { size: 20 }) + dim(x(30), x(92), by + bh + 34, '62 days', c, { size: 20 });
+  const ty = by + bh + 66;
+  s += `<text class="name" x="${x(0)}" y="${ty}">Call published</text><text class="name" x="${x(30) + 4}" y="${ty}">Bids due</text><text class="name" x="${W - R}" y="${ty}" text-anchor="end">Award, day 95</text>`;
+  s += `<text x="${(x(0) + x(30)) / 2}" y="${by + 14}" text-anchor="middle">bid window</text><text x="${(x(30) + x(92)) / 2}" y="${by + 14}" text-anchor="middle">buyer evaluates</text>`;
+  return { h: ty + 14, svg: s };
+});
+
 const proc = [['Direct award', 14, 99], ['Open', 94, 2307], ['Restricted', 126, 45], ['Negotiated', 171, 141]];
 document.getElementById('hb-proc').innerHTML = proc.map(([n, v, k]) => `<div class="hrow"><div class="t">${n} <small>n=${fmt(k)}</small></div><div class="track"><div class="bar" style="width:${(v / 171 * 100).toFixed(1)}%"></div></div><div class="v">${v} d</div></div>`).join('');
 
-// 9 · fit-out lead
+// 9 · warning compared: three dimension lines that all end at the call
+drawing('ch-race', (W, c) => {
+  const lw = W < 520 ? 104 : 140, R = 12, x0 = lw, xr = W - R, full = xr - x0 - 4;
+  const rows = [['Our signal', 100, '~22 mo', c.draft, 26], ['Heads-up notice', 9.1, '~2 mo', c.ink, 22], ['Bid window', 4.5, '30 d', c.ink, 22]];
+  let s = ext(xr, 22, 168, c) + `<text x="${xr}" y="14" text-anchor="end">Call published</text>`;
+  rows.forEach(([n, pct, v, col, size], i) => {
+    const y = 58 + i * 52, a = xr - full * pct / 100;
+    s += `<text class="name" x="0" y="${y + 5}">${n}</text>`;
+    s += dim(a, xr, y, v, c, { color: col, size, anchor: pct > 50 ? 'middle' : 'end', w: pct > 50 ? 2 : 1.2 });
+  });
+  return { h: 176, svg: s };
+});
 const fitC = ['<6 mo', '6–12 mo', '12–18 mo', '18–24 mo', '24–30 mo', '30–36 mo'];
 const fitV = [2, 8, 9, 9, 13, 9];
-vbar('ch-fit', { cats: fitC, series: [{ name: 'Fit-out tenders', color: '--s2', values: fitV }], height: 200, aria: 'Bar chart of lead time from construction tender to fit-out tender', label: i => fmt(fitV[i]), tipTitle: i => fitC[i] + ' after the building tender' });
+vbar('ch-fit', { cats: fitC, series: [{ name: 'Fit-out tenders', style: 'draft', values: fitV }], height: 200, aria: 'Bar chart of lead time from construction tender to fit-out tender', label: i => fmt(fitV[i]), tipTitle: i => fitC[i] + ' after the building tender' });
 table('tb-fit', ['Lead time', 'Fit-out tenders'], fitC.map((c, i) => [c, fitV[i]]));
 
 // 10 · CPV
