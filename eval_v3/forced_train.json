@@ -1,0 +1,607 @@
+{
+ "n": 76,
+ "ids": [
+  {
+   "id": "0101263-6",
+   "name": "Espoon kaupunki",
+   "why": [
+    "buyer of route-test purchase (test): EF-29782",
+    "buyer of route-test purchase (test): EF-46434"
+   ]
+  },
+  {
+   "id": "0124610-9",
+   "name": "Vantaan kaupunki",
+   "why": [
+    "buyer of route-test purchase (dev): EF-2176"
+   ]
+  },
+  {
+   "id": "0126541-4",
+   "name": "Järvenpään kaupunki",
+   "why": [
+    "route replay route_v2_jarvenpaa_mankala.json",
+    "Mankala school renovation project (Järvenpää), cases/live/routes/route_v2_jarvenpaa_mankala.json"
+   ]
+  },
+  {
+   "id": "0129261-5",
+   "name": "Mäntsälän kunta",
+   "why": [
+    "buyer of route-test purchase (test): EF-51480"
+   ]
+  },
+  {
+   "id": "0131661-3",
+   "name": "Tuusulan kunta",
+   "why": [
+    "owner/buyer of held-out building t3_tuusula_riihikallio",
+    "buyer of route-test purchase (dev): EF-3138",
+    "buyer of route-test purchase (dev): EF-3206",
+    "buyer of route-test purchase (dev): EF-7926",
+    "buyer of route-test purchase (dev): EF-16738",
+    "buyer of route-test purchase (dev): EF-16739",
+    "buyer of route-test purchase (test): EF-23564",
+    "buyer of route-test purchase (test): EF-23566"
+   ]
+  },
+  {
+   "id": "0131905-6",
+   "name": "Vihdin kunta",
+   "why": [
+    "buyer of route-test purchase (test): EF-30129"
+   ]
+  },
+  {
+   "id": "0134698-6",
+   "name": "Liedon kaupunki",
+   "why": [
+    "owner/buyer of held-out building t1_lieto_keskuskoulu",
+    "buyer of route-test purchase (test): EF-28052"
+   ]
+  },
+  {
+   "id": "0137323-9",
+   "name": "Porin kaupunki",
+   "why": [
+    "owner/buyer of held-out building t1_pori_itaporin_paivakoti"
+   ]
+  },
+  {
+   "id": "0139533-1",
+   "name": "Salon kaupunki",
+   "why": [
+    "buyer of route-test purchase (dev): EF-4097",
+    "buyer of route-test purchase (dev): EF-4164",
+    "buyer of route-test purchase (dev): EF-4608",
+    "buyer of route-test purchase (dev): EF-16950",
+    "buyer of route-test purchase (dev): EF-18333",
+    "buyer of route-test purchase (test): EF-27767"
+   ]
+  },
+  {
+   "id": "0144036-6",
+   "name": "Uudenkaupungin kaupunki",
+   "why": [
+    "owner/buyer of held-out building t4_uusikaupunki_kirjasto",
+    "buyer of route-test purchase (test): EF-30970",
+    "buyer of route-test purchase (test): EF-30972"
+   ]
+  },
+  {
+   "id": "0147510-4",
+   "name": "Janakkalan kunta",
+   "why": [
+    "owner/buyer of held-out building t1_janakkala_tervakoski"
+   ]
+  },
+  {
+   "id": "0149669-3",
+   "name": "Lahden kaupunki",
+   "why": [
+    "buyer of route-test purchase (dev): EF-12303"
+   ]
+  },
+  {
+   "id": "0150783-1",
+   "name": "Lempäälän kunta",
+   "why": [
+    "owner/buyer of held-out building t1_lempaala_saaksjarvi"
+   ]
+  },
+  {
+   "id": "0153179-4",
+   "name": "Tammelan kunta",
+   "why": [
+    "buyer of route-test purchase (dev): EF-16036"
+   ]
+  },
+  {
+   "id": "0157867-2",
+   "name": "Mänttä-Vilppulan kaupunki",
+   "why": [
+    "buyer of route-test purchase (test): EF-62586"
+   ]
+  },
+  {
+   "id": "0158221-7",
+   "name": "Ylöjärven kaupunki",
+   "why": [
+    "owner/buyer of held-out building t3_ylojarvi_kuru",
+    "owner/buyer of held-out building t1_ylojarvi_valo"
+   ]
+  },
+  {
+   "id": "0161075-9",
+   "name": "Kouvolan kaupunki",
+   "why": [
+    "owner/buyer of held-out building t1_kouvola_inkeroinen",
+    "buyer of route-test purchase (dev): EF-16400"
+   ]
+  },
+  {
+   "id": "0162193-3",
+   "name": "Lappeenrannan kaupunki",
+   "why": [
+    "owner/buyer of held-out building t4_lappeenranta_paakirjasto",
+    "buyer of route-test purchase (test): EF-21452",
+    "buyer of route-test purchase (test): EF-26595",
+    "buyer of route-test purchase (test): EF-27106",
+    "buyer of route-test purchase (test): EF-28904"
+   ]
+  },
+  {
+   "id": "0165761-0",
+   "name": "Mäntyharjun kunta",
+   "why": [
+    "buyer of route-test purchase (test): EF-49374"
+   ]
+  },
+  {
+   "id": "0166906-4",
+   "name": "Savonlinnan kaupunki",
+   "why": [
+    "buyer of route-test purchase (test): EF-48325"
+   ]
+  },
+  {
+   "id": "0172718-0",
+   "name": "Siilinjärven kunta",
+   "why": [
+    "owner/buyer of held-out building t3_siilinjarvi_ahmo"
+   ]
+  },
+  {
+   "id": "0174666-4",
+   "name": "Jyväskylän kaupunki",
+   "why": [
+    "buyer of route-test purchase (test): EF-39997",
+    "buyer of route-test purchase (test): EF-56741",
+    "route replay route_v2_jyvaskyla_kauramaki.json"
+   ]
+  },
+  {
+   "id": "0179377-8",
+   "name": "Kokkolan kaupunki",
+   "why": [
+    "owner/buyer of held-out building t3_kokkola_piispanmaki",
+    "live/replay project kokkola_halkokari.json ({'name': 'Halkokarin koulu ja päiväkoti (new build)",
+    "route replay route_v2_kokkola_halkokari.json"
+   ]
+  },
+  {
+   "id": "0180451-0",
+   "name": "Laihian kunta",
+   "why": [
+    "buyer of route-test purchase (test): EF-53611"
+   ]
+  },
+  {
+   "id": "0186418-5",
+   "name": "Kuusamon kaupunki",
+   "why": [
+    "buyer of route-test purchase (test): EF-50910"
+   ]
+  },
+  {
+   "id": "0186550-8",
+   "name": "Valtion koulukodit Limingan koulukoti",
+   "why": [
+    "owner/buyer of held-out building t2_liminga_koulukoti",
+    "buyer of route-test purchase (test): EF-49575",
+    "buyer of route-test purchase (test): EF-52982"
+   ]
+  },
+  {
+   "id": "0186588-2",
+   "name": "Merijärven kunta",
+   "why": [
+    "buyer of route-test purchase (test): EF-54328"
+   ]
+  },
+  {
+   "id": "0186650-0",
+   "name": "Muhoksen seurakunta",
+   "why": [
+    "buyer of route-test purchase (test): EF-55389"
+   ]
+  },
+  {
+   "id": "0187690-1",
+   "name": "Oulun kaupunki",
+   "why": [
+    "owner/buyer of held-out building t1_oulu_tuira",
+    "owner/buyer of held-out building t2_oulu_saari",
+    "buyer of route-test purchase (dev): EF-15646"
+   ]
+  },
+  {
+   "id": "0193524-6",
+   "name": "Tornion kaupunki",
+   "why": [
+    "buyer of route-test purchase (test): EF-52112"
+   ]
+  },
+  {
+   "id": "0201256-6",
+   "name": "Helsingin kaupunki",
+   "why": [
+    "framework_check.md building Helsinki Kampin terveys- ja hyvinvointikeskus; live case kampin_thk",
+    "buyer of route-test purchase (test): EF-22176",
+    "buyer of route-test purchase (test): EF-23429",
+    "buyer of route-test purchase (test): EF-26706",
+    "buyer of route-test purchase (test): EF-36630",
+    "buyer of route-test purchase (test): EF-38819",
+    "buyer of route-test purchase (test): EF-62978",
+    "live/replay project kampin_thk.json ({'name': 'Kampin terveys- ja hyvinvointikeskus, He)",
+    "route replay route_v2_helsinki_kamppi.json"
+   ]
+  },
+  {
+   "id": "0203107-0",
+   "name": "Kirkkonummen kunta",
+   "why": [
+    "owner/buyer of held-out building t3_kirkkonummi_gesterby"
+   ]
+  },
+  {
+   "id": "0203797-4",
+   "name": "Ikaalisten kaupunki",
+   "why": [
+    "route replay route_v2_ikaalinen_valkea_ruusu.json",
+    "cases/ikaalinen_school.json (Valkean ruusun koulu), ID from route_v2_ikaalinen_valkea_ruusu.json"
+   ]
+  },
+  {
+   "id": "0204819-8",
+   "name": "Turun kaupunki",
+   "why": [
+    "buyer of route-test purchase (test): EF-27108"
+   ]
+  },
+  {
+   "id": "0211675-2",
+   "name": "Tampereen kaupunki",
+   "why": [
+    "owner/buyer of held-out building t1_tampere_lamminpaa",
+    "owner/buyer of held-out building t2_tampere_virastotalo"
+   ]
+  },
+  {
+   "id": "0215438-8",
+   "name": "Yleisradio Oy",
+   "why": [
+    "buyer of route-test purchase (dev): EF-13095",
+    "buyer of route-test purchase (test): EF-33271"
+   ]
+  },
+  {
+   "id": "0242496-6",
+   "name": "Haminan kaupunki",
+   "why": [
+    "owner/buyer of held-out building t1_hamina_neuvotonkoulu"
+   ]
+  },
+  {
+   "id": "0242746-2",
+   "name": "Pohjois-Karjalan hankintatoimi",
+   "why": [
+    "buyer of route-test purchase (dev): EF-17153",
+    "buyer of route-test purchase (test): EF-37196",
+    "buyer of route-test purchase (test): EF-45121",
+    "buyer of route-test purchase (test): EF-62399"
+   ]
+  },
+  {
+   "id": "0244688-2",
+   "name": "Vanhan Vaasan sairaala (user, Senaatti building)",
+   "why": [
+    "user of held-out building t4_vanha_vaasan_sairaala (route_test/building_check.py USERS)",
+    "buyer of route-test purchase (test): EF-32659"
+   ]
+  },
+  {
+   "id": "0245872-8",
+   "name": "Varastokirjasto",
+   "why": [
+    "buyer of route-test purchase (test): EF-21612"
+   ]
+  },
+  {
+   "id": "0245895-5",
+   "name": "Oulun yliopisto",
+   "why": [
+    "buyer of route-test purchase (test): EF-32568"
+   ]
+  },
+  {
+   "id": "0245912-2",
+   "name": "Helsingin ranskalais-suomalainen koulu",
+   "why": [
+    "buyer of route-test purchase (test): EF-31468"
+   ]
+  },
+  {
+   "id": "0245975-5",
+   "name": "Valtioneuvoston kanslia",
+   "why": [
+    "buyer of route-test purchase (test): EF-42104"
+   ]
+  },
+  {
+   "id": "0246312-1",
+   "name": "Åbo Akademi",
+   "why": [
+    "owner/buyer of held-out building t2_astra_abo",
+    "buyer of route-test purchase (dev): OLD-134448"
+   ]
+  },
+  {
+   "id": "0288750-6",
+   "name": "Institutum Romanum Finlandiae sr",
+   "why": [
+    "buyer of route-test purchase (dev): EF-17887"
+   ]
+  },
+  {
+   "id": "0313471-7",
+   "name": "Helsingin yliopisto",
+   "why": [
+    "buyer of route-test purchase (test): EF-59775"
+   ]
+  },
+  {
+   "id": "0998454-4",
+   "name": "Kirkon Ulkomaanapu sr",
+   "why": [
+    "buyer of route-test purchase (test): EF-43038"
+   ]
+  },
+  {
+   "id": "1007629-5",
+   "name": "Seinäjoen koulutuskuntayhtymä (Sedu)",
+   "why": [
+    "owner/buyer of held-out building t4_ahtari_kampus",
+    "buyer of route-test purchase (dev): EF-8864",
+    "buyer of route-test purchase (test): EF-28882"
+   ]
+  },
+  {
+   "id": "1068322-0",
+   "name": "Lohjan kaupunki",
+   "why": [
+    "buyer of route-test purchase (test): EF-19703"
+   ]
+  },
+  {
+   "id": "1068892-9",
+   "name": "Heinolan kaupunki",
+   "why": [
+    "buyer of route-test purchase (test): EF-32567"
+   ]
+  },
+  {
+   "id": "1503388-4",
+   "name": "Senaatti-kiinteistöt",
+   "why": [
+    "owner/buyer of held-out building t4_vanha_vaasan_sairaala"
+   ]
+  },
+  {
+   "id": "1567535-0",
+   "name": "HUS-yhtymä",
+   "why": [
+    "buyer of route-test purchase (test): EF-62273"
+   ]
+  },
+  {
+   "id": "1729947-5",
+   "name": "Helsingin Seniorisäätiö sr",
+   "why": [
+    "buyer of route-test purchase (test): EF-57843"
+   ]
+  },
+  {
+   "id": "1928736-3",
+   "name": "Seinäjoen kaupunki",
+   "why": [
+    "buyer of route-test purchase (dev): EF-12062",
+    "buyer of route-test purchase (dev): EF-12156",
+    "buyer of route-test purchase (test): EF-52794"
+   ]
+  },
+  {
+   "id": "1978283-1",
+   "name": "Rovaniemen kaupunki",
+   "why": [
+    "owner/buyer of held-out building t1_rovaniemi_vaaranlampi",
+    "buyer of route-test purchase (dev): EF-9397",
+    "buyer of route-test purchase (dev): EF-10059",
+    "buyer of route-test purchase (dev): EF-14907"
+   ]
+  },
+  {
+   "id": "2029188-8",
+   "name": "Haaga-Helia ammattikorkeakoulu Oy",
+   "why": [
+    "buyer of route-test purchase (dev): EF-6202",
+    "buyer of route-test purchase (test): EF-44584"
+   ]
+  },
+  {
+   "id": "2054621-1",
+   "name": "Iin kunta",
+   "why": [
+    "live/replay project ii_valtari.json ({'name': 'Valtarin yläkoulu (new lower-secondary s)",
+    "route replay route_v2_ii_valtari.json"
+   ]
+  },
+  {
+   "id": "2249317-6",
+   "name": "Etelä-Savon Koulutus Oy",
+   "why": [
+    "buyer of route-test purchase (test): EF-55082"
+   ]
+  },
+  {
+   "id": "2360731-5",
+   "name": "Numera Palvelut Oy",
+   "why": [
+    "buyer of route-test purchase (test): EF-58775"
+   ]
+  },
+  {
+   "id": "2617489-3",
+   "name": "Hämeen ammattikorkeakoulu Oy",
+   "why": [
+    "buyer of route-test purchase (dev): EF-5192"
+   ]
+  },
+  {
+   "id": "2718015-2",
+   "name": "Valteri-koulu, Tervaväylä",
+   "why": [
+    "buyer of route-test purchase (dev): EF-1472",
+    "buyer of route-test purchase (dev): EF-1476"
+   ]
+  },
+  {
+   "id": "2765220-1",
+   "name": "Veikkaus Oy",
+   "why": [
+    "buyer of route-test purchase (test): EF-52941"
+   ]
+  },
+  {
+   "id": "2844561-8",
+   "name": "Tampereen korkeakoulusäätiö sr",
+   "why": [
+    "buyer of route-test purchase (test): EF-35685",
+    "route replay route_v2_tampere_uni_noodi.json",
+    "cases/noodi_research_hub.json (Noodi, Tampere university campus)"
+   ]
+  },
+  {
+   "id": "3006157-6",
+   "name": "Tuomioistuinlaitos",
+   "why": [
+    "buyer of route-test purchase (dev): EF-6150",
+    "buyer of route-test purchase (test): EF-28108"
+   ]
+  },
+  {
+   "id": "3152976-7",
+   "name": "KOY Runosmäen monitoimitalo",
+   "why": [
+    "buyer of route-test purchase (dev): EF-7176"
+   ]
+  },
+  {
+   "id": "3206896-6",
+   "name": "KKOy Tampereen Virastotalo",
+   "why": [
+    "buyer of route-test purchase (test): EF-27033",
+    "buyer of route-test purchase (test): EF-37279"
+   ]
+  },
+  {
+   "id": "3221065-1",
+   "name": "Varsinais-Suomen hyvinvointialue (Varha)",
+   "why": [
+    "owner/buyer of held-out building t2_turku_paihde",
+    "buyer of route-test purchase (test): EF-62895"
+   ]
+  },
+  {
+   "id": "3221307-8",
+   "name": "Kanta-Hämeen hyvinvointialue",
+   "why": [
+    "buyer of route-test purchase (test): EF-23570"
+   ]
+  },
+  {
+   "id": "3221308-6",
+   "name": "Pirkanmaan hyvinvointialue",
+   "why": [
+    "live/replay project pirha_psykiatria.json ({'name': 'Tays child and adolescent psychiatry bui)",
+    "route replay route_v2_pirha_psykiatria.json"
+   ]
+  },
+  {
+   "id": "3221311-5",
+   "name": "Kymenlaakson hyvinvointialue",
+   "why": [
+    "owner/buyer of held-out building t4_karhula_paloasema"
+   ]
+  },
+  {
+   "id": "3221325-4",
+   "name": "Keski-Pohjanmaan hyvinvointialue (Soite)",
+   "why": [
+    "owner/buyer of held-out building t4_toholampi_paloasema"
+   ]
+  },
+  {
+   "id": "3221326-2",
+   "name": "Pohjois-Pohjanmaan hyvinvointialue (Pohde)",
+   "why": [
+    "owner/buyer of held-out building t2_oys_f",
+    "buyer of route-test purchase (dev): EF-1831",
+    "buyer of route-test purchase (dev): EF-16896",
+    "live/replay project pohde_l_talo.json ({'name': 'OYS L-rakennus: child psychiatry and hos)",
+    "route replay route_v2_pohde_oys_l.json"
+   ]
+  },
+  {
+   "id": "3221339-3",
+   "name": "Itä-Uudenmaan hyvinvointialue",
+   "why": [
+    "owner/buyer of held-out building t2_loviisa_pelastusasema"
+   ]
+  },
+  {
+   "id": "3221347-3",
+   "name": "Länsi-Uudenmaan hyvinvointialue",
+   "why": [
+    "buyer of route-test purchase (test): EF-53824"
+   ]
+  },
+  {
+   "id": "3240571-5",
+   "name": "Ammattiopisto Luovi Oy",
+   "why": [
+    "buyer of route-test purchase (test): EF-27556"
+   ]
+  },
+  {
+   "id": "9014643-2",
+   "name": "Nurmijärven kunta",
+   "why": [
+    "owner/buyer of held-out building t3_nurmijarvi_lepsama",
+    "buyer of route-test purchase (test): EF-26932",
+    "buyer of route-test purchase (test): EF-26934",
+    "buyer of route-test purchase (test): EF-44077"
+   ]
+  }
+ ]
+}
