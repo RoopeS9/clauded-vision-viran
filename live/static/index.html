@@ -424,7 +424,7 @@ function planSVG(r, W) {
   const gm = /Turns green on (\d{4}-\d{2}-\d{2})/.exec(r.light_reason || "");
   const marks = [{ d: r.made_as_of, name: "Today", sub: fmt(r.made_as_of), kind: "today" }];
   if (gm) marks.push({ d: gm[1], name: "Turns green on", sub: fmt(gm[1]), kind: "green" });
-  if (hs) marks.push({ d: hs.first_published_at, name: hs.status === "hit" ? "The call, a hit" : "The call", sub: fmt(hs.first_published_at) + (hs.matched_notice_refs && hs.matched_notice_refs[0] ? "  " + hs.matched_notice_refs[0].replace(/^hilma:/, "") : ""), kind: "call" });
+  if (hs) marks.push({ d: hs.first_published_at, name: hs.status === "hit" ? "The call, a hit" : "The call", sub: fmt(hs.first_published_at) + (hs.matched_notice_refs && hs.matched_notice_refs[0] ? "  " + hs.matched_notice_refs[0].replace(/^hilma:(FI:)?/, "notice ") : ""), kind: "call" });
   const all = [r.window.earliest, r.window.latest, ...marks.map((m) => m.d)].map((s) => D(s).getTime());
   let lo = Math.min(...all), hi = Math.max(...all);
   const pad = Math.max(25 * DAY, (hi - lo) * 0.06); lo -= pad; hi += pad;
@@ -441,7 +441,7 @@ function planSVG(r, W) {
   marks.sort((p, q) => p.x - q.x);
   for (const m of marks) {
     let t = 0;
-    for (;; t++) {
+    for (; t < 6; t++) {
       const same = marks.filter((o) => o.tier === t && o !== m);
       const low = marks.filter((o) => o.tier != null && o.tier < t && o !== m);
       const hiT = marks.filter((o) => o.tier != null && o.tier > t && o !== m);
@@ -452,7 +452,7 @@ function planSVG(r, W) {
   }
   const T = Math.max(...marks.map((m) => m.tier)) + 1, ROW = 38;
   const axisY = 12 + T * ROW + 18;
-  const winY = axisY + 78, leadY = winY + 74;
+  const winY = axisY + 78, leadY = winY + 98;
   const H = hs ? leadY + 44 : winY + 56;
   const svg = el("svg", { id: "plan", viewBox: `0 0 ${W} ${H}`, role: "img", width: W, height: H,
     "aria-label": `Time axis. Predicted tender window ${fmt(r.window.earliest)} to ${fmt(r.window.latest)}, ${monthsBetween(r.window.earliest, r.window.latest)} long. Today is ${fmt(r.made_as_of)}.` +

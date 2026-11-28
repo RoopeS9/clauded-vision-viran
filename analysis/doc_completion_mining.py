@@ -41,6 +41,9 @@ FURNITURE_RELEVANT = re.compile(
     r"escuela|colegio|centro de salud|biblioteca|escola|"
     r"szkoł|przedszkol|nemocnic|škol|ziekenhuis|scuola|ospedale|"
     r"museum|teatro|theater|teater|kulttuuri|kultur|asema|station|brandstation|palokunta|paloasema|pelastus", re.I)
+NOT_BUILDING = re.compile(r"serviceavtal|service\s|maintenance|vedlikehold|ylläpito|huolto|dostaw|agregat|asfaltti|päällys|tie\b|maantie|road|"
+                          r"vassverk|vannverk|vesilaitos|silta|bridge|bro\b|ventilation|vattenverk|avlopp|ARV|klärschlamm|aufzug|lift|"
+                          r"sem/edx|robot|building\s+management|isbana|medical|medicinsk|urządzeni|subestação|ramavtal", re.I)
 FURNITURE_CPV = ("45214", "45215", "45216", "45212", "45213")
 
 # ---------------------------------------------------------------- date grammar
@@ -155,7 +158,7 @@ STRONG = re.compile(
     r"completion\s+date|date\s+for\s+completion|time\s+for\s+completion|programme|program\s+for|"
     r"zakończen\w*|oddani\w*|termin\s+realizacji|termin\s+wykonania|"
     r"oplever\w*|gereed|ultimazione|fine\s+lavori|dokončen\w*|ukončen\w*|odovzdan\w*|predanie|"
-    r"opening|inauguraç\w*|inaugurac\w*|ouverture|apertura|avaus|avautuu", re.I)
+    r"inauguraç\w*|inaugurac\w*|avautuu|opens\s+to|grand\s+opening", re.I)
 START = re.compile(r"aloit\w*|alkaa|alkamis\w*|työt\s+alka\w*|start\w*|baubeginn|beginn\w*|begin\w*|påbörj\w*|oppstart|igangs\w*|"
                    r"commenc\w*|inicio|início|inicio de|début|debut|démarrage|comienzo|rozpoczęci\w*|zahájen\w*|"
                    r"julkaistu|published|publicado|sopimuskauden\s+alku", re.I)
@@ -167,8 +170,9 @@ NEGATIVE = re.compile(
     r"maksu\w*|payment\w*|zahlung\w*|betal\w*|invoice\w*|lasku\w*|factura\w*|pago|paiement|"
     r"voimassa|valid\s+(?:until|for)|gültig|bindande|julkaisu\w*|publication|osallistumis\w*|hakemu\w*|ilmoittaudu\w*|"
     r"vakuutus\w*|insurance|hinnat?\s|indeksi|index\w*|kustannus\w*|vuosikertomus|tilinpäätös|"
-    r"licen[sc]e|certificat\w*|todistus\w*|expir\w*|päättyy\s+(?:\w+\s+){0,3}(?:vuosi|vuotta)|dpo|gdpr|"
+    r"vuokran\s+tarkist\w*|rent\s+review|tarkistetaan|licen[sc]e|certificat\w*|todistus\w*|expir\w*|päättyy\s+(?:\w+\s+){0,3}(?:vuosi|vuotta)|dpo|gdpr|"
     r"tarjouspyyntö|tilaisuus|tutustumis\w*|katselmus|besiktning\s+av\s+tomten|site\s+visit|infomøte|informasjons\w*|"
+    r"opening\s+date|avaamis\w*|tilbudsåpn\w*|åpning\s+av|apertura\s+de\s+(?:ofertas|plicos)|ouverture\s+des\s+(?:plis|offres)|"
     r"tarjouskilpailu|tarjousaika|ilmoitus\w*|ilmoitettu|päivämäärä:?\s*\d", re.I)
 PHASE = re.compile(r"vaihe\w*|phase\w*|bauabschnitt\w*|etapp\w*|delmilepæl\w*|milestone\w*|välitavoit\w*|osa-?alue\w*|osa\s+\d|stage\s+\d|"
                    r"delleverans\w*|delomleveranse\w*|section\s+\d|lot\s+\d|osaurakka|option\w*|optio\w*|vaihtoehto\w*|"
@@ -201,17 +205,46 @@ def build_context(text: str, a: int, b: int):
     return start, b + end_rel
 
 
-def page_of(text: str, pos: int) -> int | None:
-    last = None
-    for m in re.finditer(r"--- page (\d+) ---", text[:pos + 1]):
-        last = int(m.group(1))
-    return last
+PAGE_RE = re.compile(r"--- page (\d+) ---")
+
+
+def page_of(pages, pos: int) -> int | None:
+    """pages = [(offset, n)] from PAGE_RE; the last marker at or before pos."""
+    import bisect
+    i = bisect.bisect_right([p[0] for p in pages], pos) - 1 if pages else -1
+    return pages[i][1] if i >= 0 else None
+
+
+YEAR_ANCHOR = re.compile(r"(?<!\d)20[2-3]\d(?!\d)|\d{1,2}[./-]\d{1,2}[./-]2[2-3](?!\d)")
+
+
+class _M:
+    """Match proxy with absolute offsets (PAT is run on a window of the text)."""
+    def __init__(self, m, off):
+        self._m, self._o = m, off
+    def groupdict(self): return self._m.groupdict()
+    def group(self, *a): return self._m.group(*a)
+    def span(self): return (self._m.start() + self._o, self._m.end() + self._o)
+
+
+def _date_matches(text: str):
+    """PAT is slow on 150 MB, so run it only in windows around year-like tokens (every date form contains one)."""
+    wins = []
+    for y in YEAR_ANCHOR.finditer(text):
+        lo, hi = max(0, y.start() - 60), min(len(text), y.end() + 14)
+        if wins and lo <= wins[-1][1]:
+            wins[-1][1] = hi
+        else:
+            wins.append([lo, hi])
+    for lo, hi in wins:
+        for m in PAT.finditer(text[lo:hi]):
+            yield _M(m, lo)
 
 
 def scan_text(text: str, filename: str):
     out = []
-    consumed = []
-    for m in PAT.finditer(text):
+    pages = [(m.start(), int(m.group(1))) for m in PAGE_RE.finditer(text)]
+    for m in _date_matches(text):
         r = resolve(m)
         if not r:
             continue
@@ -243,6 +276,11 @@ def scan_text(text: str, filename: str):
             continue
         if cue is None and START.search(before[-50:]):
             continue
+        if cue is not None:
+            between = before[cue.end():]
+            other = PAT.search(between)
+            if other and not re.fullmatch(r"\s*(?:[–—-]|bis|to|until|till|päättyy|mennessä|til|innen|au|hasta|até|do|asti|saakka|\s)*", between[other.end():], re.I):
+                continue   # a nearer date follows the cue: this one belongs to something else
         near = ctx[max(0, rel - 90):rel + (b - a) + 50]
         if NEGATIVE.search(near):
             continue
@@ -267,7 +305,7 @@ def scan_text(text: str, filename: str):
         out.append({
             "date": anchor.isoformat(), "precision": prec, "kind": kind, "matched": m.group(0), "cue": cuetxt,
             "ctx": re.sub(r"\s+", " ", ctx).strip(), "pos": a, "score": round(sc, 2),
-            "page": page_of(text, a), "n_dates_in_sentence": n_other + 1,
+            "page": page_of(pages, a), "n_dates_in_sentence": n_other + 1,
         })
     return out
 
@@ -297,7 +335,9 @@ def classify(t: dict):
     word = bool(BUILDING_WORDS.search(title))
     t["whole_building"] = whole_cpv or word
     t["whole_building_basis"] = "cpv" if whole_cpv else ("title" if word else None)
-    t["furniture_relevant"] = bool(FURNITURE_RELEVANT.search(title)) or any(c.startswith(FURNITURE_CPV) for c in c45)
+    not_bldg = bool(NOT_BUILDING.search(title))
+    t["whole_building"] = t["whole_building"] and not not_bldg
+    t["furniture_relevant"] = (not not_bldg) and (bool(FURNITURE_RELEVANT.search(title)) or any(c.startswith(FURNITURE_CPV) for c in c45))
     return t
 
 
