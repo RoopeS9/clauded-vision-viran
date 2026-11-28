@@ -6,6 +6,11 @@ description: Loose furniture, storage, kitchen equipment and curtains bought whe
 cpv_divisions: ["39"]
 # Product filter (eval_v3/pipeline.product_match). Title words and exclusions = route_test/route_predict.loose_furniture
 # (indoor loose furniture; outdoor, fixed, recycled, toys, supplies and lab furniture excluded); CPV 39 is only the search prefix.
+# Two product filters on purpose (decided 29 Nov, before the eval_v3 freeze):
+#   match:          eval_v3 labeller/predictor filter (stricter: a furniture word is required; outdoor, fixed, lab furniture
+#                   and play material excluded). Used by eval_v3/pipeline.product_match.
+#   product_match:  live page filter, identical to the frozen route rule buying_route.is_product for CPV 39. Kept as is so
+#                   the verified replay numbers (lights, windows, quotes) don't move. Merging them is a post-pitch task.
 match:
   cpv_prefixes: ["39"]
   cpv_is_enough: false
