@@ -106,8 +106,12 @@ th { font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-tr
 tr:last-child td { border-bottom: 0; }
 td.mono, td .mono { font-family: var(--mono); font-size: 12px; white-space: nowrap; }
 td .pill { white-space: normal; } td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
-.t-reg { min-width: 640px; } .t-chk { min-width: 560px; } .t-steps { min-width: 600px; } .t-ho { min-width: 760px; }
+.t-tune { min-width: 640px; } .t-reg { min-width: 640px; } .t-chk { min-width: 560px; } .t-steps { min-width: 600px; } .t-ho { min-width: 760px; }
 
+ol.loop { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; counter-reset: l; }
+ol.loop li { counter-increment: l; border: 1px solid var(--line); border-radius: 9px; padding: 10px; display: grid; gap: 3px; align-content: start; font-size: 13px; }
+ol.loop li::before { content: counter(l); font: 600 11px var(--mono); width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: var(--surface); display: grid; place-items: center; }
+ol.loop li span { color: var(--muted); font-size: 12.5px; }
 /* trace */
 .trace { display: grid; gap: 0; }
 .tstep { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 10px; }
@@ -134,29 +138,40 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
 <div class="wrap">
   <header>
     <div><span class="wip">WORK IN PROGRESS</span></div>
-    <h1>Does it work, can you check it, can it scale?</h1>
-    <p class="lede">Three questions a judge should ask. Each answer shows the dated evidence, the rule that produced it, and where to look it up. Every number has a source beside it. Where a test failed, it says so.</p>
+    <h1>A way to test signals you can trust</h1>
+    <p class="lede">A signal is a public trace that predicts a tender. We show how we test one: rule frozen first, unseen cases second, scored by the frozen rule. Every number has a source beside it. Where a test failed, it says so.</p>
     <nav class="toc" aria-label="Sections">
-      <a href="#proof"><b>1. Proof on real dated cases</b><span>Did the prediction come before the tender?</span></a>
-      <a href="#rules"><b>2. No black box</b><span>Rules, verifier, one claim traced</span></a>
-      <a href="#scale"><b>3. A new industry onboarded</b><span>Medical equipment, in one session</span></a>
+      <a href="#test"><b>1. How we test a signal</b><span>The loop, and our own run of it</span></a>
+      <a href="#cases-sec"><b>2. Worked cases</b><span>Saw, predicted, happened</span></a>
+      <a href="#tuning"><b>3. Tuning</b><span>Fewer false alarms or fewer misses</span></a>
+      <a href="#rules"><b>4. No black box</b><span>Rules, verifier, one claim traced</span></a>
+      <a href="#scale"><b>5. A new industry</b><span>Medical equipment, in one session</span></a>
     </nav>
   </header>
 
-  <!-- ===================== 1. PROOF ===================== -->
-  <section class="sec" id="proof">
+  <!-- ===================== 1. HOW WE TEST ===================== -->
+  <section class="sec" id="test">
     <div class="sec-head">
-      <div class="q">JUDGE'S QUESTION · "Show me it called a tender before it was published."</div>
-      <h2>1. Proof on real dated cases</h2>
-      <p class="muted">Each line below runs from the first public statement to the actual call. The prediction is made on the statement date, using only what was public that day.</p>
+      <div class="q">JUDGE'S QUESTION · "How do you find signals, and why should I trust the way you test them?"</div>
+      <h2>1. How we test a signal</h2>
+      <p class="muted">One proven signal matters less than a way of testing signals that you can trust. So the loop below is the product. Below it is our own run of it, including the tests that failed.</p>
     </div>
-    <div id="cases" style="display:grid;gap:14px"></div>
-
-    <div class="callout"><b>Read this before the numbers.</b> These four are <i>worked examples</i>: we studied them by hand while building the rules, so they show the method works but never count in a score. A person has not yet confirmed the hits. The scored tests are the held-out ones below.</div>
-
+    <article class="node">
+      <h3>The loop, in order</h3>
+      <ol class="loop">
+        <li><b>Idea</b><span>A public trace that might predict a tender, for example "completion date announced".</span></li>
+        <li><b>Registry entry</b><span>Written down as a hypothesis, with its cues and the supplier type it feeds. A hypothesis cannot be scored as proof.</span></li>
+        <li><b>Backtest on the train split</b><span>Measure the lag on older cases. This sets the window.</span></li>
+        <li><b>Freeze in a git commit</b><span>Window and pass rule are committed. The commit is the time stamp.</span></li>
+        <li><b>Select held-out cases</b><span>By announcement date only, never by outcome. Every candidate is logged.</span></li>
+        <li><b>Score with the frozen rule</b><span>A script reads only the frozen file and the raw cases. Misses count.</span></li>
+        <li><b>Promote or not</b><span>Pass: status calibrated. Fail: say so, learn, freeze a new rule, test on new cases.</span></li>
+      </ol>
+      <p class="src">Source: VERIFY.md, schema/signal_types.yaml (status rules R01 to R03), cases/heldout/PROTOCOL.md and r2/PROTOCOL.md.</p>
+    </article>
     <div class="sec-head" style="border-top-width:1px;margin-top:6px">
-      <div class="q">HELD-OUT TESTS · rules frozen before the outcomes were looked at</div>
-      <h2>Tests on cases nobody tuned the rules on</h2>
+      <div class="q">OUR OWN RUN OF THE LOOP · three tests, one failed outright, one pending</div>
+      <h2>What the loop has told us so far</h2>
     </div>
     <div class="two">
       <article class="node">
@@ -170,7 +185,7 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
           <div class="r"><span>Our window</span><div class="bar"><i style="width:30%"></i></div><span class="v">30%</span></div>
           <div class="r"><span>Random window</span><div class="bar"><i class="g" style="width:27%"></i></div><span class="v">27%</span></div>
         </div>
-        <p><b>Said plainly:</b> the dated window (8.4 to 31 months) caught 6 of 20. A random window of the same width catches about 27%. Chance is not ruled out (p = 0.48). So <b>ST01 gives a horizon, "within about three years", not a date.</b> Dates were to come from ST02 (a stated completion date); that test is below, in two rounds.</p>
+        <p><b>Said plainly:</b> the dated window (8.4 to 31 months) caught 6 of 20. A random window of the same width catches about 27%. Chance is not ruled out (p = 0.48). So <b>ST01 gives a horizon, "within about three years", not a date.</b> Dates were to come from ST02 (a stated completion date), tested next in two rounds.</p>
         <p class="src">Source: analysis/results/heldout_st01.md; frozen parameters in heldout_st01_frozen.json. Buyer-only baseline, no project match: 8/20 = 40%. Negative control (title vs a random other buyer): 0.03%.</p>
       </article>
       <article class="node">
@@ -226,13 +241,38 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
         <p class="src">Source: cases/heldout/r2/PROTOCOL.md. This block fills in from the scorer's output when it finishes.</p>
       </div>
     </article>
+
   </section>
+
+  <!-- ===================== 2. CASES ===================== -->
+  <section class="sec" id="cases-sec">
+    <div class="sec-head">
+      <div class="q">JUDGE'S QUESTION · "What data did you see, what did you predict, what happened?"</div>
+      <h2>2. Worked cases: saw, predicted, happened</h2>
+      <p class="muted">Each card runs left to right in time. The prediction is made on the date of the first public statement, using only what was public that day.</p>
+    </div>
+    <div id="cases" style="display:grid;gap:14px"></div>
+
+    <div class="callout"><b>Read this before the numbers.</b> These four are <i>worked examples</i>: we studied them by hand while building the rules, so they show the method works but never count in a score. A person has not yet confirmed the hits. The scored tests are the held-out ones below.</div>
+
+  </section>
+
+  <!-- ===================== 3. TUNING ===================== -->
+  <section class="sec" id="tuning">
+    <div class="sec-head">
+      <div class="q">JUDGE'S QUESTION · "Too many false alarms, or too many misses? What would you turn?"</div>
+      <h2>3. What to tune for fewer false positives or false negatives</h2>
+      <p class="muted">Earlier is better. A missed tender (false negative) costs more than a false alarm, but too many false alarms make the light worthless. Each row is one setting of the same signal. Precision is the share of predictions that came true. Recall is the share of real follow-ups the setting caught.</p>
+    </div>
+    <div id="tuning-out" style="display:grid;gap:14px"></div>
+  </section>
+
 
   <!-- ===================== 2. RULES ===================== -->
   <section class="sec" id="rules">
     <div class="sec-head">
       <div class="q">JUDGE'S QUESTION · "Why should I believe the number? Is this a black box?"</div>
-      <h2>2. No black box: rules and a verifier</h2>
+      <h2>4. No black box: rules and a verifier</h2>
       <p class="muted">The model reads pages. It does not set the dates or the lights. A fixed registry holds the timing rules, and a separate program, <code>verify.py</code>, refuses a case file that breaks them.</p>
     </div>
 
@@ -270,7 +310,7 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
   <section class="sec" id="scale">
     <div class="sec-head">
       <div class="q">JUDGE'S QUESTION · "Does this only work for furniture?"</div>
-      <h2>3. Scaling: a new industry, onboarded</h2>
+      <h2>5. Scaling: a new industry, onboarded</h2>
       <p class="muted">We added <b>medical equipment for new and renovated hospitals</b> on 28 Nov 2026. It was picked because the dataset holds 2,469 competition notices for it and 101 of their buyers also published a whole-building construction notice (kitchen equipment: 187 and 29).</p>
     </div>
 
@@ -348,6 +388,7 @@ const CASES = [
     say: '2024-05-07', win: ['2025-11-30', '2026-08-31'], handover: ['2026-08-31', 'handover Aug 2026'],
     calls: [['2025-12-21', 'in', 'lg'],
       ['2026-03-17', 'in'], ['2026-04-22', 'in'], ['2026-05-17', 'in'], ['2026-06-01', 'in'], ['2026-06-29', 'in'], ['2026-07-08', 'in'], ['2026-08-08', 'in'], ['2026-09-28', 'out'], ['2026-10-19', 'out']],
+    supplier: 'Tender for lab furniture (CPV 39) and lab equipment (CPV 38).',
     quote: 'Uudisosan rakennustyöt aloitetaan syksyllä 2024 ja Research Hub valmistuu kesällä 2026.',
     en: 'Construction of the new building will begin in autumn 2024 and the Research Hub will be completed in summer 2026.',
     quoteSrc: ['SRV investor release, 7 May 2024', 'https://www.srv.fi/srv-yrityksena/ajankohtaista/sijoittajauutinen/srv-toteuttaa-research-hubin-tampereen-sahkotalon-yhteyteen-ja-peruskorjaa-vanhan-rakennuksen-4814210'],
@@ -359,6 +400,7 @@ const CASES = [
   { id: 'ikaalinen', name: 'Valkean ruusun koulu extension, Ikaalinen', buyer: 'Ikaalisten kaupunki', tag: ['p-go', 'hit · 270 days'],
     range: ['2025-04-01', '2026-12-31'],
     say: '2025-06-16', win: ['2026-02-28', '2026-11-30'], calls: [['2026-03-13', 'in', 'lg']],
+    supplier: 'Tender for loose school furniture (CPV 39).',
     quote: 'Projekti käynnistyy syksyllä 2025 ja valmistuu syksyllä 2026.',
     en: 'The project starts in autumn 2025 and will be completed in autumn 2026.',
     quoteSrc: ['Peab press release, 16 Jun 2025', 'https://peab.fi/peab/ajankohtaista/peab-rakentaa-valkean-ruusun-koulun-laajennusosan-ikaalisten-kaupungille/'],
@@ -369,6 +411,7 @@ const CASES = [
   { id: 'neumarkt', name: 'Main fire station, Neumarkt i.d.OPf. (Germany)', buyer: 'Stadt Neumarkt', tag: ['p-go', 'hit · 1,148 days'],
     range: ['2023-07-01', '2026-12-31'],
     say: '2023-09-22', win: ['2026-02-28', '2026-11-30'], calls: [['2026-11-13', 'in', 'lg']],
+    supplier: 'Tender for loose office, training and workshop furniture (CPV 39).',
     quote: 'Die Feuerwache soll im Herbst 2026 fertiggestellt sein.',
     en: 'The fire station is due to be finished in autumn 2026.',
     quoteSrc: ['City of Neumarkt news, 22 Sep 2023', 'https://www.neumarkt.de/rathaus-buergerservice/aktuelles/aktuelles-aus-neumarkt/spatenstich-fuer-den-neubau-der-hauptfeuerwache-vorgenommen-0923'],
@@ -379,6 +422,7 @@ const CASES = [
   { id: 'alter', name: 'Escola Padre José Agostinho Rodrigues, Alter do Chão (Portugal)', buyer: 'Município de Alter do Chão', tag: ['p-wait', 'hit · weaker rule'],
     range: ['2024-06-01', '2027-03-31'],
     say: '2024-08-09', win: ['2025-09-09', '2027-01-09'], calls: [['2026-06-01', 'in', 'lg'], ['2026-09-28', 'in'], ['2026-11-02', 'in']],
+    supplier: 'Tenders for school furniture (39), AV (32) and IT (30), from the construction call alone (ST01).',
     quote: null, en: 'First public trace: the school construction call (CPV 45214200, base price EUR 4,986,961). The earlier EU funding record, dated 9 Apr 2023 by page metadata only, lists labs, ICT rooms and an auditorium. A page date is not proof-grade (C07), so it is not used as the starting point.',
     quoteSrc: ['Diário da República notice 16711/2024, 9 Aug 2024', 'https://my.alertaconcursospublicos.pt/concursos/73211'],
     winText: '9 Sep 2025 to 9 Jan 2027', winWhy: 'construction call plus 13 to 29 months (ST01). A 16-month window, so a weak test.',
@@ -408,9 +452,9 @@ function caseCard(c) {
     <div class="node-h"><div><h3>${esc(c.name)}</h3><div class="note">${esc(c.buyer)}</div></div><span class="pill ${c.tag[0]}">${c.tag[1]}</span></div>
     ${timeline(c)}
     <div class="facts">
-      <div class="fact"><div class="k">First public statement · ${fmt(c.say)}</div>${q}<div class="src"><a href="${c.quoteSrc[1]}" target="_blank" rel="noopener">${esc(c.quoteSrc[0])}</a></div></div>
-      <div class="fact"><div class="k">Predicted window</div><div class="big">${c.winText}</div><div class="en">${esc(c.winWhy)}</div></div>
-      <div class="fact"><div class="k">Actual call</div><div>${c.call}</div><div class="src">${c.callSrc.map(s => s[1] ? `<a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])}</a>` : esc(s[0])).join(' · ')}</div></div>
+      <div class="fact"><div class="k">What we saw · ${fmt(c.say)}</div>${q}<div class="src"><a href="${c.quoteSrc[1]}" target="_blank" rel="noopener">${esc(c.quoteSrc[0])}</a></div></div>
+      <div class="fact"><div class="k">What we predicted · as of ${fmt(c.say)}</div><div class="big">${c.winText}</div><div>${esc(c.supplier)}</div><div class="en">${esc(c.winWhy)}</div></div>
+      <div class="fact"><div class="k">What happened</div><div>${c.call}</div><div class="src">${c.callSrc.map(s => s[1] ? `<a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])}</a>` : esc(s[0])).join(' · ')}</div></div>
       <div class="fact"><div class="k">Lead vs the bid window</div><div class="big">${c.lead_days.toLocaleString('en')} days</div><div class="en">${esc(c.bidText)} The warning is about ${ratio} times the bid window. Lead is days from the statement to the first call.</div></div>
     </div>
     <p class="note">${esc(c.foot)}</p></article>`;
@@ -448,6 +492,34 @@ renderRound(HELDOUT_ST02_R2, 'r2out', 'r2pill', 'Collecting cases, scoring tonig
   h += '</div><div class="legend"><span><i class="l-win"></i>round 1 window (-14 to +3)</span><span><i class="l-win" style="background:var(--accent);opacity:.55"></i>round 2 window (-17 to -8)</span><span><i class="l-out"></i>round-1 calls</span><span><i class="l-in"></i>worked examples (Ikaalinen, Noodi)</span></div>';
   document.getElementById('offsets').innerHTML = h;
 })();
+
+/* ---- tuning ---- */
+/* Another agent writes analysis/results/signal_lab_*.md; when its table is ready, replace this with the same shape.
+   Shape: [{signal, rows:[{setting, precision, recall, note}], fewer_fn, fewer_fp, source}]. null shows "computing". */
+const TUNING = [
+  { signal: 'ST01 construction leads to fit-out (20 held-out buildings, 11 of them followed)', source: 'analysis/results/heldout_st01.md',
+    rows: [
+      { setting: 'Narrow window, IQR 11.4 to 28 months', precision: '1/20 = 5%', recall: '1/11 = 9%', note: 'Random window of the same kind: 20%. Not usable.' },
+      { setting: 'Frozen window, 8.4 to 31 months (p10 to p90)', precision: '6/20 = 30%', recall: '6/11 = 55%', note: 'Random window of the same width: 27%. Not shown to beat chance.' },
+      { setting: 'No date: any fit-out within 36 months', precision: '11/20 = 55%', recall: '11/11 = 100%', note: 'Gives a horizon, not a date. Median 28.5 months.' }],
+    fewer_fn: 'Widen the window or drop the date and state the horizon (36 months). Buyer-only matching catches more (8/20) but without a project match it cannot say which building.',
+    fewer_fp: 'Filter out building types that never need furniture (library ventilation, a museum model lot): 9 of the 20 were never followed. Not applied after seeing results, so it stays a hypothesis for the next test. Renovations were 0/7, new builds 4/9.' },
+  { signal: 'ST02 completion date announced (round 1, 17 Finnish buildings)', source: 'cases/heldout/score.md; round 2 protocol cases/heldout/r2/PROTOCOL.md',
+    rows: [
+      { setting: 'Frozen round-1 window, 14 months before to 3 after completion', precision: '1/17 = 6%', recall: '1/5 visible calls', note: 'Pre-registered, not shown. Of 5 visible dated calls, 4 came before the window.' },
+      { setting: 'Round-2 window, 17 to 8 months before completion', precision: '4/17 (in-sample)', recall: '4/5 visible calls (in-sample; one is an award date)', note: 'Fitted on these same cases, so this row proves nothing. The new cases in round 2 are the test.' }],
+    fewer_fn: '11 of 17 buildings showed no named furniture call in Hilma. Add the buying route (framework, DPS, lessor) so those become "buys through a framework" instead of silent misses.',
+    fewer_fp: 'Shift the window earlier (Finnish calls come about 15 months before completion) so a light is not green for the wrong months.' }
+];
+function renderTuning(t) {
+  const out = document.getElementById('tuning-out');
+  if (!t) { out.innerHTML = '<div class="callout" style="background:var(--off-bg);border-color:var(--line)"><b style="color:var(--muted)">Computing.</b> The tuning table for each signal appears here: one row per setting, with precision, recall, and what to turn.</div>'; return; }
+  out.innerHTML = t.map(x => `<article class="node"><h3>${esc(x.signal)}</h3>
+    <div class="tbl-wrap"><table class="t-tune"><thead><tr><th>Setting</th><th>Precision</th><th>Recall</th><th>Note</th></tr></thead><tbody>${x.rows.map(r => `<tr><td>${esc(r.setting)}</td><td class="num">${esc(r.precision)}</td><td class="num">${esc(r.recall)}</td><td>${esc(r.note)}</td></tr>`).join('')}</tbody></table></div>
+    <div class="two"><div class="fact"><div class="k">For fewer false negatives (fewer misses)</div><div>${esc(x.fewer_fn)}</div></div><div class="fact"><div class="k">For fewer false positives (fewer false alarms)</div><div>${esc(x.fewer_fp)}</div></div></div>
+    <p class="src">Source: ${esc(x.source)}</p></article>`).join('');
+}
+renderTuning(TUNING);
 
 /* ---- registry ---- */
 const REG = [

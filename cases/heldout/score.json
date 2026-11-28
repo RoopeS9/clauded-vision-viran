@@ -63,6 +63,7 @@
   349,
   379
  ],
+ "negative_leads": 1,
  "bid_window_median_days": 30,
  "baseline_rate": 0.048,
  "pass": false,
@@ -71,7 +72,7 @@
   "hit_primary": 1
  },
  "given_visible_call": {
-  "n": 8,
+  "n": 6,
   "hit_primary": 1,
   "categories": {
    "hit": 1,

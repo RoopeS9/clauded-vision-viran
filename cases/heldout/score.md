@@ -8,7 +8,7 @@ Scored by `score.py` with the frozen rule in `frozen_rule.json` (protocol: `PROT
 | Hit, primary window (−14..+3 months) | 1/17 = 6% (95% CI 1%–27%) |
 | Hit, secondary window (−9..0 months) | 0/17 |
 | A named furniture call or award visible by 2026-11-28 | 6/17 |
-| Median lead, statement → call | 259.5 days (n=4) vs a 30-day median bid window |
+| Lead, statement → call | [-274, 170, 349, 379] days (1 negative: the call came before the statement) vs a 30-day median bid window |
 | Random-offset baseline | 5% |
 | Pre-registered pass (≥50% and ≥15 pts over baseline) | NOT SHOWN |
 | Among cases with a visible call | {'hit': 1, 'early': 4, 'late': 0, 'unknown_call_date': 1} |

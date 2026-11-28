@@ -148,13 +148,13 @@ def main() -> int:
     rate = hp / n if n else 0
     passed = rate >= RULE["pass"]["min_hit_rate"] and rate - base >= RULE["pass"]["min_margin_over_baseline"]
     # conditional view: among cases where a named call is visible, where did it land?
-    with_call = [r for r in rows if r["category_primary"] != "none"]
+    with_call = [r for r in rows if r["category_primary"] not in ("none", "none_window_open")]
     out = {
         "rule": RULE, "n": n, "all_windows_closed": all(r["window_closed"] for r in rows),
         "hit_primary": hp, "hit_primary_rate": round(rate, 3), "hit_primary_ci95": wilson(hp, n),
         "hit_secondary": hs, "hit_secondary_rate": round(hs / n, 3) if n else None, "hit_secondary_ci95": wilson(hs, n),
         "followed": len(followed), "followed_rate": round(len(followed) / n, 3) if n else None,
-        "median_lead_days": med, "lead_days": leads, "bid_window_median_days": 30,
+        "median_lead_days": med, "lead_days": leads, "negative_leads": sum(x < 0 for x in leads), "bid_window_median_days": 30,
         "baseline_rate": round(base, 3), "pass": passed,
         "sensitivity_excl_framework": {"n": len(nf), "hit_primary": hp_nf},
         "given_visible_call": {"n": len(with_call), "hit_primary": hp, "categories": {c: sum(r["category_primary"] == c for r in with_call) for c in ("hit", "early", "late", "unknown_call_date")}},
@@ -169,7 +169,7 @@ def main() -> int:
          f"| Hit, primary window (−14..+3 months) | {hp}/{n} = {rate:.0%} (95% CI {out['hit_primary_ci95'][0]:.0%}–{out['hit_primary_ci95'][1]:.0%}) |",
          f"| Hit, secondary window (−9..0 months) | {hs}/{n} |",
          f"| A named furniture call or award visible by {AS_OF} | {len(followed)}/{n} |",
-         f"| Median lead, statement → call | {med} days (n={len(leads)}) vs a 30-day median bid window |",
+         f"| Lead, statement → call | {leads} days ({sum(x < 0 for x in leads)} negative: the call came before the statement) vs a 30-day median bid window |",
          f"| Random-offset baseline | {base:.0%} |",
          f"| Pre-registered pass (≥50% and ≥15 pts over baseline) | {'PASS' if passed else 'NOT SHOWN'} |",
          f"| Among cases with a visible call | {out['given_visible_call']['categories']} |",
