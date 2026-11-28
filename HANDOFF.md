@@ -36,7 +36,7 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | **Proof page** (how we test a signal, held-out rounds, cases, tuning, verifier, onboarding) | https://claude.ai/artifact/AH35U6aAgGPZhLiEAqo7VP (source: `demos/proof.html`) |
 | Pipeline demo (framework tree, 3 cases, traffic light) | https://claude.ai/artifact/9q1cr7sbqPVPL6SLbZNERx (source: `demos/pipeline-demo.html`) |
 | Dataset field guide (ELI5 + charts) | https://claude.ai/artifact/DEmtSq1gh8kG1xcEwwYmzv (source: `demos/field-guide.html`) |
-| Teaser video (70.5 s, 1080p, colour + physics: council decision → construction with crane physics → cutaway → green light → proof → Halkokari) | `demos/teaser/teaser.mp4` (re-render: `demos/teaser/render.js`) |
+| Teaser video (58 s, 1080p, colour + physics: council decision → construction with crane physics → cutaway → green light → proof → Halkokari via DPS; team names on the end card) | `demos/teaser/teaser.mp4` (re-render: `demos/teaser/render.js`) |
 | Live page | `live/` (FastAPI; live mode passed a real-key smoke test 28 Nov; public deploy pending a host, see `live/DEPLOY.md`) |
 | Diagnosis: early calls (4 round-1 cases replayed with timeline + light) | https://claude.ai/artifact/RLcJa2kWu4NYJgJxYrmVbb (source: `demos/diagnosis/early-calls.html`) |
 | Diagnosis: two misses (Inkeroinen timing, Vanha Vaasa route) | https://claude.ai/artifact/NCTzj5pRDmZYXzqZ4REVRH (source: `demos/diagnosis/misses.html`) |
@@ -174,15 +174,13 @@ An earlier exploratory re-score with the interim `buying_route.py` fix (`cases/h
 1. ~~Live-mode smoke test with real keys~~ **passed (28 Nov, 22:33):** `bash live/run_live_smoke.sh` in a fresh cloud session of this environment (the key is stored as `ANTH_API_KEY`, because cloud sessions hide `ANTHROPIC_API_KEY`; the script maps it). All checks passed: healthz open, auth refuses missing/wrong credentials, replay five steps in order (Noodi, quotes 20/20), **live run on Valkean ruusun koulun laajennus / Ikaalisten kaupunki in 40 s of the 90 s budget, quotes 30/30 verified, window 30.6.2025–30.3.2026, light red** (correct as of today: the window has closed; the furniture call came 13.3.2026, inside it). **Still open: the public deploy** needs a host (VPS + Caddy or Fly.io, `live/DEPLOY.md`); then run `python live/smoke.py --url https://HOST --user judge --password ... --live` against it.
 2. ~~Route-test results and the light-based score on the proof page; `demos/diagnosis/` linked~~ done (proof page v11): route-test frame with the 14/15 DPS line and the failed accuracy criterion beside it, building-level table, diagnosis links, Vaaranlampi labelled a DPS call-off.
 3. ~~Kokkola Halkokari's route → DPS everywhere~~ done: case file (`cases/live/kokkola_halkokari.json`), `cases/live/README.md`, proof page (v12), the live-page replay (already route v2) and the teaser's closing shot. The light stays green: a DPS learned from purchase history can be joined any time, so no ST09 cap (same as the live page); the action changed from "expect an open call" to "join the DPS", with the office-furniture caveat.
-4. Teaser under 60 s; end card "Clauded Vision" with Roope S. and Matias A.
+4. ~~Teaser under 60 s with team names~~ done: 58.0 s, 18.4 MB; end card "Clauded Vision · Foresee → Collect → Match → Qualify · Roope S. and Matias A."; Halkokari shot says "Green today: Kokkola has bought through Hansel's DPS. Join it now."
 
 ## Before the pitch (open)
 
 - **Deploy the live page** behind a password (host still to choose). Live mode itself passed a real-key smoke test on 28 Nov (40 s, quotes 30/30).
 - **Share the artifacts** (proof page, pipeline demo, field guide) from their Share menus; they are private.
-- Teaser end card still says "[team names]".
 - Pitch-map open questions: pitch language, who builds what.
-- **Teaser length:** now 70.5 s; the platform teaser was planned at under 60 s. Cut or confirm.
 - ~~Light-based score on the proof page~~ done: strict 6/8 dated calls (see Diagnosis), labelled post hoc, diagnosis pages linked.
 - **Suggested split:** technical (live page deploy + live test, proof-page score, route-check fixes, numbers check) vs business (pitch script and slides, rehearsal of the live switch with a fallback, Viran booth questions: is lab equipment a core customer group, what happens on a green light; hub write-up; Q&A prep; teaser end card; sharing the artifacts). Words owned by the business side, numbers by the technical side; freeze numbers at an agreed time Sunday morning.
 
