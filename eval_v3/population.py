@@ -25,17 +25,17 @@ TYPES = [  # (type, regex on lowercase title)
 ]
 BUILD = re.compile("|".join(p for _, p in TYPES))
 MAJOR = re.compile(r"uudisrakenn|uudisrakent|\buusi|\buuden|laajennus|laajent|peruskorj|perusparan|saneera|kokonaisurakka|rakennusurakka|pääurakka|projektijohto|allianssi|kvr|rakentamisurakka|rakentaminen|rakennushanke|rakennustyöt|korjaus- ja muutos|remontti|kokonaisvaltai|rakennuttaminen|toteutusvaihe")
-TRADE = re.compile(r"\blvi|lviaa?\b|lvia|ivk|iv-|\biv\b|sähkö|putki|ilmanvaihto|automaatio|elementti|teräs|betoni|maanrakenn|maa-|paalutus|louhin|ikkuna|julkisivu|maalaus|lattia|pintaurakka|rakennetekn\w+ osat|runko|talotekniik|kylmä|jäähdytys|laitetoimit|toimitus|kalustus|kone|hissi|rakennusosa|piha|aitaus|salaoja|sprinkler|sammutus|palo(ilmoitin|turva)|saattoliikenn|vesikate|katteen|tiilikate|lähiliikunta|väestönsuoj|\\bkadun|kuja\\b|vesijohto|vesivahinko|lvis-|viilennys|tilaelementti|väistörakennu|vesikatt|ikkuna-|korjaukset|ovikorj|palo-ov|leikkipiha|kunnantalo|kaupungintalo|virastotalo|moduulikoulu\\b.*väist|infra|ovien|ovi\\b|ovet|markkinavuoro|kutsu|ennakkoilmoitus|osallistumishakemus|väliaikai|ruoka|keittiö|liikuntasali|ympäristö|kiinteistö|lämpö|aurinko|hälytys|pelastusteie|piha")
-EXCL = re.compile(r"\bpurku|purkami|pihan|piha-?alue|pihojen|pihatyö|väistö|siirrettävä|siirtokelp|kuntotutk|siivous|kunnossapito|huoltoso|vesikatto|katon |katto|julkisivu|ikkunoi|paloilmoitin|opaste|kenttä|liikuntahall|urheilu|uimahall|jäähall|asfaltoi|päällystys|tilaelementti|aurinkopaneel|aurinkosähkö|maalämpö|lämmitysjärjestelm|lämmönjako|viemäri|vesijohto|kattilalaitos|jätekesk|pysäköin|leikkipaikka|leikkivälin|ravintola|keittiölaite|kylmäkalusteet|asiakaspalvelu|kiinteistönhoito|vartioin|valvonta|konsultti|suunnittelu|tutkimus|tarkastus|määräaikais|ulkoalue|ulko-?alue|kaukolämp|paikkaus|kuivaus|\bhuolto|palvelusopimus|asennus.{0,12}(laitteet|paneeli)")
+TRADE = re.compile(r"\b(lvi\w*|ivk|iv|iv-\w*|sähkö\w*|putki\w*|ilmanvaihto\w*|rakennusautomaatio\w*|automaatio\w*|laitetoimitus\w*|toimitus\w*|kalustus|maanrakennus\w*|paalutus\w*|teräsrunko\w*|teräsrakenne\w*|teräsliitto\w*|elementti\w*|betoni\w*|runko\w*|julkisivu\w*|ikkuna\w*|lämpöpumppu\w*|kylmä\w*|jäähdytys\w*|sprinkler\w*|hissi\w*|piha\w*|pintaurakka\w*|lattia\w*|maalaus\w*|talotekniik\w*|rakennusosa\w*|paloturva\w*|paloilmoitin\w*)\b")
+EXCL = re.compile(r"\bpurku|purkami|pihan|piha-?alue|pihojen|pihatyö|väistö|siirrettävä|siirtokelp|kuntotutk|siivous|kunnossapito|huoltoso|vesikatto|katon |katto|julkisivu|ikkunoi|paloilmoitin|opaste|kenttä|liikuntahall|urheilu|uimahall|jäähall|asfaltoi|päällystys|tilaelementti|aurinkopaneel|aurinkosähkö|maalämpö|lämmitysjärjestelm|lämmönjako|viemäri|vesijohto|kattilalaitos|jätekesk|pysäköin|leikkipaikka|leikkivälin|ravintola|keittiölaite|kylmäkalusteet|asiakaspalvelu|kiinteistönhoito|vartioin|valvonta|konsultti|suunnittelu|tutkimus|tarkastus|määräaikais|ulkoalue|ulko-?alue|kaukolämp|paikkaus|kuivaus|\bhuolto|palvelusopimus|asennus.{0,12}(laitteet|paneeli)|vesikate|katteen|tiilikate|lähiliikunta|väestönsuoj|kadun|vesijohto|vesivahinko|lvis-|viilennys|väistörakennu|väistötila|ovikorj|palo-ov|leikkipiha|ikkunoiden|keittiön|ruokasali|infra|ympäristön|saattoliikenn|käyttövesi|kunnantalo|kaupungintalo|virastotalo|tilamuutosurakka|korjaustyöt|korjausurakka|lattian|lattiapäällys|tiivistys|alapohja|\bhuolto|kosteus|homekorj|sisäilma")
 CENTRAL = re.compile(r"hansel|kuntahankinnat|sarastia|tuomi logistiikka|monetra|sansia|hankintakeskus|hankintapalvelu|kuntien hankinta|ps-hankinta|hankintatoimi", re.I)
 PUBLIC = re.compile(r"kaupunki|kunta\b|kuntayhtymä|kommun|stad\b|hyvinvointialue|sairaanhoito|senaatti|tilapalvelu|tilakeskus|\bstara\b|liikelaitos|koulutuskuntayhtymä|yliopisto|ammattikorkeakoulu|valtion |hallintovirasto|pelastuslaitos|\bsedu\b|\bsote\b|kiinteistöt|rakennuttaja|keskus-?kiinteistö|municipal", re.I)
 PROPERTY = re.compile(r"tilapalvelu|tilakeskus|\bstara\b|senaatti|kiinteistöt|rakennuttaja|kuntayhtymä", re.I)  # builder differs from the user of the building
 STOP = {"koulu", "koulun", "uusi", "uuden", "talo", "talon", "kaupunki", "kunta", "ja", "the", "new", "building", "school", "library", "incl"}
 TRADE_WORDS = r"(lvi\w*|lvia\w*|ivk|iv|sähkö\w*|putki\w*|ilmanvaihto\w*|rakennusautomaatio\w*|automaatio\w*|kokonais\w*|rakennus\w*|pääurakka\w*|uudisrakennus\w*|laajennus\w*|peruskorjaus\w*|saneeraus\w*|urakka\w*|elementti\w*|teräs\w*|betoni\w*|maanrakennus\w*|paalutus\w*|runko\w*|talotekniik\w*|projektijohto\w*|allianssi\w*|toteutus\w*|sivu\w*|kvr|yhteistoiminnallinen|markkinavuoropuhelu\w*|kutsu\w*|osallistumishakemus\w*|tarjouspyyntö\w*|ennakkoilmoitus\w*|hankinta\w*|toteutus\w*|hanke\w*|kokonaisvaltai\w*|remontti\w*|rakentamis\w*|rakentaminen)"
-CPV_WHOLE = re.compile(r"\b(4521\d{4}|45453\d{3}|45454\d{3}|45000000|45200000|45210000|45211\d{3})\b")
+CPV_WHOLE = re.compile(r"\b(4521\d{4}|45453\d{3}|45454\d{3})\b")
 
 MONTHS = {"tammi": 1, "helmi": 2, "maalis": 3, "huhti": 4, "touko": 5, "kesä": 6, "heinä": 7, "elo": 8, "syys": 9, "loka": 10, "marras": 11, "joulu": 12}
-KEYW = r"(valmistu\w*|valmiiksi|valmiina|käyttöön\w*|luovut\w*|urakka-aika\w*|urakka-ajan|työn kesto|töiden? (?:tulee|on)|loppuun|päättyy|päättyminen|toteutusaika\w*|valmistuminen)"
+KEYW = r"(valmistu\w*|valmiiksi|valmiina|käyttöön\w*|luovut\w*|urakka-aika\w*|urakka-ajan|työn kesto|töiden? (?:tulee|on)|loppuun|toteutusaika\w*|valmistuminen)"
 DATE = r"(\d{1,2}\.\s?\d{1,2}\.\s?20\d\d|\d{1,2}/20\d\d|(?:tammi|helmi|maalis|huhti|touko|kesä|heinä|elo|syys|loka|marras|joulu)kuu\w*\s+20\d\d|\b20\d\d\b)"
 
 
@@ -133,6 +133,100 @@ def place(buyer: str) -> str:
     return b
 
 
+def stem(u: dict) -> str:
+    w = [x for x in re.findall(r"[a-zåäö]{5,}", u["name"].lower()) if x not in STOP and not BUILD.search(x)]
+    return (w[0][:6] if w else u["name"].lower()[:6]) + "|" + u["building_type"]
+
+
+def merge_same_site(units):
+    by, out, merged = {}, [], 0
+    for u in sorted(units, key=lambda u: u["completion"]["date"]):
+        k = (u["primary_buyer_id"], stem(u))
+        if k in by:
+            t = by[k]; merged += 1
+            t["construction_notices"] = sorted(t["construction_notices"] + u["construction_notices"], key=lambda n: n["date"])
+            t["aliases"] = sorted(set(t["aliases"]) | set(u["aliases"])); t["buyer_names"] = sorted(set(t["buyer_names"]) | set(u["buyer_names"]))
+            t["owner_ids"] = sorted(set(t["owner_ids"]) | set(u["owner_ids"]))
+            t["merged_projects"] = t.get("merged_projects", 1) + 1
+            if u["completion"]["date"] > t["completion"]["date"]:  # later project at the same site: use its completion
+                t["completion"] = u["completion"]; t["prediction_date"] = u["prediction_date"]
+        else: by[k] = u; out.append(u)
+    return out, merged
+
+
+PARENT_WORD = {"tilapalvelut": "kaupunki", "tilapalvelu": "kunta", "talotoimi": "kaupunki", "tilakeskus": "kaupunki", "tuki- ja kiinteistöpalvelut": "hyvinvointialue"}
+
+
+def attach_users(units):
+    """For buildings built by a property company/unit of a body (Tilapalvelut Oy, HVA property services), the owning body is the user."""
+    for u in units:
+        nm = u["buyer_names"][0]
+        if not re.search(r"tilapalvelut? oy|tuki- ja kiinteistöpalvelut", nm, re.I): continue
+        w = nm.split()[0]
+        cands = [w.replace("hyvinvointialueen", "hyvinvointialue")] if "hyvinvointialue" in w.lower() else [w[:-1] + "n kaupunki" if False else w + " kaupunki", w + " kunta"]
+        if "tuki- ja" in nm.lower(): cands = [" ".join(nm.split()[:2]).replace("hyvinvointialueen", "hyvinvointialue")]
+        for c in cands:
+            try: uid = norm_id(br.resolve_buyer(c)); u["user_ids"] = [uid]; u["user_names"] = [c]; break
+            except SystemExit: continue
+            except Exception: continue
+    return units
+
+
+def add_heldout(units):
+    sc = {}
+    for f in ("cases/heldout/score.json", "cases/heldout/r2/score.json"):
+        for c in json.load(open(f"{ROOT}/{f}"))["cases"]: sc[c["id"]] = c
+    ho = []
+    for fn in sorted(glob.glob(f"{ROOT}/cases/heldout/raw/*.json") + glob.glob(f"{ROOT}/cases/heldout/r2/raw/*.json")):
+        cid = os.path.basename(fn)[:-5]; d = json.load(open(fn)); bid = norm_id(d["buyer_business_id"]); sc_c = sc.get(cid, {})
+        words = sorted({w for w in re.findall(r"[a-zåäö]{5,}", d["project"].lower()) if w not in STOP})
+        users = ["0244688-2"] if cid == "t4_vanha_vaasan_sairaala" else []
+        month = d["stated_completion"]["month"]; y, m = int(month[:4]), int(month[5:7]); cdate = dt.date(y, m, calendar.monthrange(y, m)[1])
+        u = {"unit_id": "heldout_" + cid, "name": d["project"], "aliases": words, "building_type": btype(d["building_type"] + " " + d["project"]) or "other", "building_type_text": d["building_type"], "municipality": d.get("municipality") or "",
+             "owner_ids": [bid], "user_ids": users, "buyer_names": [d["buyer"]], "primary_buyer_id": bid, "construction_notices": [],
+             "completion": {"date": cdate.isoformat(), "basis": "stated completion in held-out case evidence (" + d["stated_completion"].get("precision", "") + ")",
+                            "evidence": [{"evidence_ids": d.get("evidence_ids"), "field_or_quote": d["stated_completion"]["text"]}]},
+             "prediction_date": dt.date(y - 1, m, min(cdate.day, calendar.monthrange(y - 1, m)[1])).isoformat(), "source": "heldout_case", "heldout_case": cid}
+        pre = [w[:6] for w in words]
+        for s_ in list(units):
+            if s_["primary_buyer_id"] != bid and bid not in s_.get("user_ids", []): continue
+            sw = [w[:6] for w in s_["aliases"] if len(w) >= 5]
+            if set(sw) & set(pre) and s_.get("source") == "hilma_construction_notices":
+                u["construction_notices"] += s_["construction_notices"]; u["merged_search_unit"] = s_["unit_id"]; units.remove(s_)
+        ho.append(u)
+    return units + ho, ho
+
+
+MANUAL = [  # completion found outside Hilma (search-engine extracts, opened=false); only construction/opening news, never furniture
+    {"ids": ["OLD-131103"], "name": "Pirtin koulu", "type": "school", "date": "2026-08-12", "basis": "web: opening/handover stated by the city",
+     "url": "https://www.kuopio.fi/2026/08/11/uusi-pirtin-koulu-avaa-ovensa-oppilaille", "quote": "Kuopion uusi Pirtin koulu aloittaa toimintansa lukuvuoden käynnistyessä 12.8.2026."},
+    {"ids": ["OLD-91536"], "name": "Riistaveden yhtenäiskoulu", "type": "school", "date": "2023-08-31", "basis": "web: opening stated by the city",
+     "url": "https://www.kuopio.fi/uploads/2023/12/ks2024-kasvun-ja-oppimisen-palvelualueen-kayttosuunnitelma.pdf", "quote": "Riistaveden monitoimijatalo, jossa toimivat yhtenäiskoulu, kirjasto sekä nuorisopalvelut, aloitti toimintansa elokuussa 2023."},
+    {"ids": ["OLD-138784"], "name": "Kuunsilta palvelutalo Juva", "type": "care_home", "date": "2024-12-31", "basis": "web: expected completion in local news headline (month)",
+     "url": "https://www.juvanlehti.fi/aihe/Laitoshuolto", "quote": "Eloisan rakennuttama palvelutalo valmistuu Juvalle joulukuussa (Juvan Lehti 27.8.2024)"},
+    {"ids": ["OLD-120902"], "name": "Varkauden pelastusasema", "type": "rescue_station", "date": "2024-09-30", "basis": "web: planned completion in press release (month)",
+     "url": "https://www.sttinfo.fi/tiedote/69965692/varkaus-saa-uuden-nykyaikaisen-ja-toimivan-pelastusaseman?publisherId=55623418", "quote": "Pelastusaseman rakentaminen alkaa huhtikuussa 2023, ja se valmistuu syyskuussa 2024."},
+    {"ids": ["EF-9833", "EF-26580"], "name": "Saarikellon päiväkoti", "type": "daycare", "date": "2026-10-19", "basis": "web: opening stated by the city",
+     "url": "https://www.kuopio.fi/kuopionkaupunki/tilapalvelut/hankkeet-2/saarikellon-paivakodin-hanke", "quote": "Päiväkoti aloitti toimintansa 19.10.2026."},
+]
+
+
+def add_manual(units, notes):
+    have = {n["id"] for u in units for n in u["construction_notices"]}
+    for m in MANUAL:
+        ns = [notes[i] for i in m["ids"] if i in notes]
+        if not ns or any(i in have for i in m["ids"]): continue
+        n = ns[0]; pb = norm_id(n["organisationNationalRegistrationNumber"]); cd = dt.date.fromisoformat(m["date"])
+        key = name_key(n["titleFi"])
+        units.append({"unit_id": slug(f"{n['organisationNameFi'].split()[0]}_{m['name']}")[:60] + "_" + hashlib.sha1((pb + m["name"]).encode()).hexdigest()[:4], "name": m["name"],
+            "aliases": sorted({w for w in re.findall(r"[a-zåäö]{5,}", m["name"].lower()) if w not in STOP and not BUILD.search(w)} | {key}), "building_type": m["type"],
+            "municipality": place(n["organisationNameFi"]), "owner_ids": [pb], "user_ids": [], "buyer_names": [n["organisationNameFi"]], "primary_buyer_id": pb,
+            "construction_notices": [{"id": x["id"], "date": x["datePublished"][:10], "title": x["titleFi"], "url": link(x), "type": x["mainType"], "buyer_id": pb, "role": "main"} for x in ns],
+            "completion": {"date": m["date"], "basis": m["basis"], "evidence": [{"url": m["url"], "field_or_quote": m["quote"], "opened": False, "source_type": "news"}]},
+            "prediction_date": dt.date(cd.year - 1, cd.month, min(cd.day, calendar.monthrange(cd.year - 1, cd.month)[1])).isoformat(), "source": "hilma_construction_notices+web_completion"})
+    return units
+
+
 def main() -> int:
     t0 = time.time()
     notes = {}
@@ -151,7 +245,7 @@ def main() -> int:
         if CENTRAL.search(nm): st["drop_central_body"] += 1; continue
         if not PUBLIC.search(nm): st["drop_not_public_body"] += 1; continue
         if not n.get("organisationNationalRegistrationNumber"): st["drop_no_buyer_id"] += 1; continue
-        n["_main"] = bool(MAJOR.search(title.lower())) and not TRADE.search(title.lower()) and not EXCL.search(title.lower())
+        n["_main"] = bool(MAJOR.search(title.lower()) or CPV_WHOLE.search(cpvs)) and not TRADE.search(title.lower()) and not EXCL.search(title.lower())
         n["_excl"] = bool(EXCL.search(title.lower()))
         cand.append(n)
     print("candidate notices:", len(cand), dict(st))
@@ -213,6 +307,13 @@ def main() -> int:
         if len({n["organisationNationalRegistrationNumber"] for n in g}) > 1: u["owner_ids"] = sorted({norm_id(n["organisationNationalRegistrationNumber"]) for n in g})
         units.append(u)
     print("units from search:", len(units), dict(dropped), "t=%ds" % (time.time() - t0))
+    units, merged = merge_same_site(units)
+    units = add_manual(units, notes)
+    units = attach_users(units)
+    units, ho = add_heldout(units)
+    for u in units: u["unit_id"] = u["unit_id"][:80]
+    print("after same-site merge:", len(units) - len(ho), "merged:", merged, "heldout added:", len(ho))
+    json.dump(units, open(f"{HERE}/units.json", "w"), ensure_ascii=False, indent=1)
     json.dump({"units": units, "dropped": dict(dropped), "dropped_list": dropped_list[:400], "filter_counts": dict(st), "n_candidates": len(cand)}, open(f"{HERE}/.cache/units_stage1.json", "w"), ensure_ascii=False, indent=1)
     return 0
 

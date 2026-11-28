@@ -1,0 +1,544 @@
+{
+ "rule": "test iff int(sha1(norm_id).hexdigest(),16)%3==0 and not forced-train; unit test iff primary buyer test and no other ID forced-train",
+ "n_train": 109,
+ "n_test": 25,
+ "straddling_units": [],
+ "units": {
+  "pirkkalan_kirkonkylan_koulun_8c9a": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "mynamaen_laurin_koulu_40bf": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "siilinjarven_siilinkosken_paivakoti_d9ab": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "turun_sirkkalan_koulu_7f3a": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "sipoon_sipoon_pelastusasema_fd4c": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "kajaanin_kajaanin_paloaseman_0655": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "valkeakosken_valkeakosken_ammattiopiston_7618": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "paijat_hameen_paijat_hameen_keskussairaala_2716": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "jyvaskylan_cygnaeuksen_koulun_d7a1": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "siikajoen_makelanrinteen_tehostetun_palveluasumisy_f7d8": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "mikkelin_etelainen_aluekoulu_20d0": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "isonkyron_isonkyron_hoivaosaston_a744": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "kempeleen_linnakankaan_moduulikoulu_0cf7": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "kempeleen_kirkonkylan_monitoimitalo_9a4d": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "helsingin_ala_asteen_perusparannus_paivakoti_6635": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "vantaan_kelokuusen_paivakoti_88bb": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "mikkelin_ristiinan_paivakoti_6e70": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "vantaan_jokiniemen_yhtenaiskoulu_0ae5": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "simon_maksniemen_vanhimman_koulun_1fa8": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "perustettavan_liikelaitos_matinkylan_lukio_d45f": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "kalajoen_kalajoen_terveyskeskus_33bc": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "askolan_askolan_lukion_8464": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "helsingin_oulunkylan_ala_asteen_koulu_4f9c": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "espoon_viherkallion_paivakoti_f793": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "espoon_eestinkallion_koulun_96a5": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "kempeleen_kempeleen_ketolanperan_moduulikoulu_f8bd": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "mantta_vilppulan_mantan_savosenmaenkoulun_809c": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "helsingin_kapylan_peruskoulu_6072": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "siikajoen_paavolan_monitoimitalon_9982": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "inarin_inarin_koulu_119f": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "riihimaen_jukolan_koulun_152d": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "espoon_tahystajan_paivakoti_5aa1": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "helsingin_taivallahden_peruskoulun_a599": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "ranuan_ranuan_ylakoulu_lukion_7d6c": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "stara_roihuvuoren_monipuolinen_palvelukeskus_3d9d": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "helsingin_paivakoti_tunturi_b34c": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "helsingin_hoplaxskolan_e961": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "aanekosken_koulunmaen_yhtenaiskoulu_71f5": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "helsingin_aurinkolahden_peruskoulu_f29d": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "saarijarven_saarijarven_koulu_ded0": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "helsingin_kontulan_pelastusasema_5a06": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "jyvaskylan_jy_09407_normaalikoulun_42ff": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "kempeleen_ketolanperan_koulun_067f": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "vantaan_kytopuiston_koulu_ca07": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "etela_karjalan_hyvinvointialueen_joutsenon_paloase_0af3": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "jyvaskylan_lohikosken_paivakoti_6aae": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "helsingin_konepajan_lukion_6239": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "kalajoen_kalajoen_varhaiskasvatuskeskus_ba87": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "sastamalan_pehulan_monipalvelukeskus_19c5": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "kotkan_hovinsaaren_paivakoti_0c96": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "helsingin_malmin_peruskoulu_2e71": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "tampereen_kissanmaan_koulun_c5aa": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "sotkamon_sotkamon_sotekeskus_225e": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "kolarin_kolarin_monitoimitalo_964c": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "kempeleen_ylikylan_koulu_b712": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "loviisan_loviisan_paivakoti_cf00": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "sotkamon_sotkamon_lukion_c276": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "jokilaaksojen_jokilaaksojen_koulutuskuntayhtyman_2e13": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "helsingin_stadin_ammattiopisto_5cf1": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "vantaan_lentolan_paivakoti_bc17": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "tampereen_nekalan_koulun_5491": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "vantaan_simonkallion_koulu_9537": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "kankaanpaan_hongon_paivakoti_9f05": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "uudenkaupungin_kalannin_koulun_fead": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "raision_kuloistenniityn_paivakoti_a8f1": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "hameenlinnan_verkatehtaan_opistotalon_218f": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "varsinais_suomen_paraisten_pelastusasema_553f": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "haminan_pyhallon_koulun_999a": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "vaasan_kasarmialueen_paivakoti_e12f": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "helsingin_grundskolan_norsen_75df": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "vantaan_karhunkierroksen_paivakoti_b734": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "narpes_pjelax_skola_f4dc": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "merijarven_koivupuhdon_koulu_a7ee": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "vantaan_kivimaen_koulu_2a35": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "helsingin_drumso_lagstadieskola_7b5c": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "tampereen_ahvenisjarven_koulun_ab72": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "etela_karjalan_imatran_kampus_fb6e": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "nousiaisten_henrikin_yhtenaiskoulu_c1a1": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "jyvaskylan_keskustan_paivakotikoulu_8484": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "jyvaskylan_kiviston_paivakoti_23a3": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "naantalin_kalevanniemen_kampus_ecbb": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "pyhajoen_pyhajoen_sote_aseman_deb6": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "oriveden_rovastinkankaan_koulun_e8ed": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "kurikan_kaupungin_jyran_paivakoti_426a": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "vaasan_palosaaren_paivakoti_a150": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "vaasan_isolahden_koulun_7384": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "tervon_tervon_yhtenaiskoulu_cf56": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "helsingin_paivakoti_rusettipuisto_2b8b": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "suupohjan_kauhajoen_lukion_e2ba": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "teuvan_teuvan_kirjastorakennuksen_a2ef": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "hollolan_kankaan_koulun_ecb1": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "ulvilan_friitalan_paivakoti_6285": {
+   "split": "train",
+   "reason": "primary buyer hash%3 != 0"
+  },
+  "sastamalan_sylvaan_koulun_89ca": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "kaarinan_kaarinan_lukion_f4f4": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "helsingin_paivakoti_kannelmaki_5a86": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "helsingin_paivakoti_tuuli_5812": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "ruokolahden_hyvinvointiasema_41be": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "ikaalisten_valkean_ruusun_koulun_e220": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "kotkan_karhulan_paivakoti_e59b": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "rovaniemen_napsun_pienten_koulun_29ea": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "kuopion_pirtin_koulu_ca18": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "kuopion_riistaveden_yhtenaiskoulu_ad5d": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "etela_savon_kuunsilta_palvelutalo_juva_b555": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "varkauden_varkauden_pelastusasema_cd99": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "kuopion_saarikellon_paivakoti_d36e": {
+   "split": "test",
+   "reason": "primary buyer hash%3 == 0"
+  },
+  "heldout_t3_kirkkonummi_gesterby": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t3_kokkola_piispanmaki": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t3_nurmijarvi_lepsama": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t3_siilinjarvi_ahmo": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t3_tuusula_riihikallio": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t3_ylojarvi_kuru": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t4_ahtari_kampus": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t4_karhula_paloasema": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t4_lappeenranta_paakirjasto": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t4_toholampi_paloasema": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t4_uusikaupunki_kirjasto": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t4_vanha_vaasan_sairaala": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t1_hamina_neuvotonkoulu": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t1_janakkala_tervakoski": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t1_kouvola_inkeroinen": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t1_lempaala_saaksjarvi": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t1_lieto_keskuskoulu": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t1_oulu_tuira": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t1_pori_itaporin_paivakoti": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t1_rovaniemi_vaaranlampi": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t1_tampere_lamminpaa": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t1_ylojarvi_valo": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t2_astra_abo": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t2_liminga_koulukoti": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t2_loviisa_pelastusasema": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t2_oulu_saari": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t2_oys_f": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t2_tampere_virastotalo": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  },
+  "heldout_t2_turku_paihde": {
+   "split": "train",
+   "reason": "primary buyer forced-train"
+  }
+ }
+}

@@ -74,3 +74,16 @@ contain at least half of the observed re-tender calls. Results are reported what
 ## One test run
 After the tag, `eval_v3/run_test.py` runs once on test units. Test truths are then investigated with the same sources and labels.
 If anything is changed after the test run, both results are reported.
+
+## Population as frozen (Priority 2, committed before any test investigation)
+- **Building units:** 134 (`units.json`): **109 train, 25 test**. Train: school 68, daycare 22, other 6, health 4, rescue 4, library 3,
+  care home 2; test: school 11, daycare 5, rescue 4, care home 3, health 2. Built from 23,602 Hilma CPV 45* notices (2020-06..2025-10)
+  plus the 29 held-out buildings (forced train). Completion basis: date in notice text, eForms contract-period end, start + duration,
+  duration from publication (weak, ±3 months), web news (5 test units), held-out stated completion. 484 candidate projects had no
+  completion date and were dropped (the population leans towards projects that publish dates). One candidate (Sorrila, Valkeakoski)
+  was dropped because a search result showed a furniture reference page; nothing else about outcomes was seen.
+- **Forced-train buyers:** 76 business IDs (`forced_train.json`). No unit straddles the split.
+- **Re-tender units:** 126 (`retender_units.json`): **114 train, 12 test** (73 DPS, 53 frameworks); 48 end dates assumed as
+  publication + 4 years (5 of the 12 test ones).
+- **Thin test set:** 25 building units and 12 re-tender units; every test number is reported with n and an interval.
+- Details: `population.md`.
