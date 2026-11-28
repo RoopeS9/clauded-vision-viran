@@ -67,7 +67,19 @@ Viran judges on: **creativity, proof on real dated cases, interpretability (no b
 
 ## Live predictions (as of 28 Nov 2026)
 
-LIVE_PREDICTIONS_PLACEHOLDER
+Finnish ST02 window (completion − 17 .. − 8 months, furniture), light per `schema/supplier_profile.fi_furniture.yaml`; details and arithmetic in `cases/live/README.md`. None of these is scored (`live`).
+
+| Project | Buyer | Completion stated | Furniture window | Route | Light |
+|---|---|---|---|---|---|
+| **Halkokari school + daycare** (€28M, Lujatalo) | Kokkolan kaupunki | April 2028 | 30.11.2026 – 30.8.2027 (opens in 2 days) | OPEN | **green** |
+| **Tays child psychiatry building** (SRV) | Pirkanmaan hyvinvointialue | early 2028 | 31.10.2026 – 31.7.2027 (open) | OPEN (thin history) | **green** |
+| Mankala school, Järvenpää (renovation) | Järvenpään kaupunki | in use 1/2028 | 31.8.2026 – 31.5.2027 (open) | UNCLEAR (Hansel/Tuomi DPSs exist) | green |
+| OYS L-building (child psychiatry + hospital school, NCC) | Pohjois-Pohjanmaan hyvinvointialue | autumn 2027 | 30.6.2026 – 30.3.2027 | FRAMEWORK (Monetra Oulu) | yellow for outsiders (ST09) |
+| Valtari school, Ii (Skanska) | Iin kunta | autumn term 2027 | 31.3.2026 – 31.12.2026 | FRAMEWORK (Monetra) | yellow for outsiders (ST09) |
+| Kamppi health centre, Helsinki (YIT) | Helsingin kaupunki | spring 2027 | 31.12.2025 – 30.9.2026 (closed) | FRAMEWORK | red: no named call, likely a framework call-off |
+
+Kauramäki, Jyväskylä (opens Aug 2028) has a route file (Jyväskylä buys daycare furniture through its own DPS) but no saved evidence yet, so it isn't on the live page.
+Live-page replays: Noodi (as of 7.5.2024), Ikaalinen, Mankala, Kokkola, Tays psychiatry.
 
 ## Repo map
 
