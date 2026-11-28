@@ -21,20 +21,20 @@ ST01:
     "33": medical equipment
     "44": signage, fittings
     "37": sports equipment
-  match_rule: Same buyer (normalised name) AND a distinctive project-name word repeated in the later title (matcher_v2 below).
+  match_rule: Same buyer (business ID or full normalised name) AND a distinctive project-name word repeated in the later title (matcher_v3 below).
   applies_to: Whole-building tenders (CPV 4521x, 45453, 45454). Low-furniture assets (pools, sports halls, depots, parking, bridges) start at low confidence for CPV 39.
-  likelihood: { followed_up: "45/86", rate: 0.52, source: "furniture-relevant whole-building tenders started by 2024, fit-out within 36 months; a floor, older years are thin" }
-  lag: { median_months: 22, iqr_months: [13, 29], n: 45, cap_months: 36, source: "notices.parquet, first construction notice -> first fit-out notice, matcher_v2" }
+  likelihood: { followed_up: "50/86", rate: 0.58, source: "furniture-relevant whole-building tenders started by 2024, same-project fit-out within 36 months; matcher_v3 (business ID or full name), spot check 18/20 correct. Held-out 2022-23 starts: 11/20 (55%). A floor; older years are thin. analysis/results/st01_recomputed.md" }
+  lag: { median_months: 22, iqr_months: [13, 29], n: 50, cap_months: 36, source: "notices.parquet, first construction notice -> first fit-out notice, matcher_v3; exact IQR 12.7-28.5. Held-out (analysis/results/heldout_st01.md): median 28.5 mo (n=11), and a dated window did not beat a random one (6/20 vs 27% placebo), so state the horizon (within 3 years), not a date." }
   superseded: "v0 strict matcher (3 shared words, 900-day cap): median 17, IQR 8-23, n=50. Missed most fit-outs; do not use."
-  by_work_type:         # matcher v2: normalized buyer name + distinctive project-name token, lag <= 36 months
-    extension:  { followed_up: "17/26", median_lag_months: 21 }
-    renovation: { followed_up: "16/41", median_lag_months: 24 }
-    new_build:  { followed_up: "18/33", median_lag_months: 24 }
+  by_work_type:         # matcher v3: business ID or full normalised buyer name + distinctive project-name token, lag <= 36 months
+    extension:  { followed_up: "19/26", median_lag_months: 21 }
+    renovation: { followed_up: "14/37", median_lag_months: 24 }
+    new_build:  { followed_up: "17/23", median_lag_months: 25 }
     note: >
       Whole-building tenders started by 2024. Rates are floors: pre-2025 notices are thin in the dataset.
-      Spot check of new-build matches: ~16 of 18 look right. Supersedes the strict-matcher figures (15-46%, 7-16 months).
-  matcher_v2:
-    buyer: "normalize name (strip accents/punctuation, first 3 words); buyer_id alone splits one municipality into several"
+      Spot check of 20 random matches (matcher v3): 18 correct; errors were sibling buildings of one buyer. Supersedes matcher v2 (45/86) and the strict-matcher figures (15-46%, 7-16 months).
+  matcher_v3:
+    buyer: "same normalised business ID (country prefix, spaces, dashes stripped) OR same full normalised name; union-find over both. v2 (first 3 name words) merged distinct buyers."
     title: ">=3 shared 6-char stems, or >=2 incl. one distinctive stem (<0.3% of titles), or one distinctive stem >=6 chars"
 
 ST02:
