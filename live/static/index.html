@@ -596,6 +596,17 @@ function quoteFig(x) {
 }
 /* optional route fields (coverage, retender): a string, a list, or an object; nothing at all when absent or empty */
 function extraBlock(v, head) {
+  /* coverage / re-tender from the frozen rules: one plain sentence, then the systems as a short list */
+  if (v && typeof v === "object" && !Array.isArray(v) && v.summary) {
+    const box = h("div", { class: "extra" }, h("h4", { text: head }), h("p", { text: v.summary }));
+    const sys = (v.systems || []).filter((x) => x && x.owner);
+    if (sys.length) box.append(h("ul", { class: "small" }, sys.map((x) => h("li", {},
+      h("b", { text: x.owner + ": " }), (x.title || "") + " (" + (x.kind === "DPS" ? "DPS" : "framework") + ", " + x.scope + ")",
+      x.expires ? h("span", { class: "muted", text: "  expires " + fmt(x.expires) }) : null,
+      (x.holders || []).length ? h("span", { class: "muted", text: ". Holders: " + x.holders.join(", ") }) : null,
+      (x.used || []).length ? h("span", { class: "muted", text: ". Used by this buyer: " + x.used.join(", ").replace(/_/g, " ") }) : null))));
+    return box;
+  }
   const bits = (x) => {
     if (x == null || x === "" || x === false) return null;
     if (Array.isArray(x)) { const l = x.map(bits).filter(Boolean); return l.length ? h("ul", {}, l.map((i) => h("li", {}, i))) : null; }
