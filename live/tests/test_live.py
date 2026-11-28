@@ -191,7 +191,7 @@ def test_cached_runs_are_reproducible_from_inputs(tmp_path):
     m = run["meta"]
     again = build_cache.build("mankala", m["title"], m["project"], m["buyer"], dt.date.fromisoformat(m["made_as_of"]),
                               [os.path.join(ROOT, p) for p in m["evidence_files"]], os.path.join(ROOT, m["route_file"]))
-    assert again["result"] == run["result"]
+    assert {k: v for k, v in again["result"].items() if k != "industry"} == {k: v for k, v in run["result"].items() if k != "industry"}   # `industry` was added after this cache was recorded
 
 
 def test_st02_window_is_the_registry_override_by_country():
