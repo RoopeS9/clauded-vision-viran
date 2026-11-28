@@ -301,7 +301,7 @@ table.chains td:last-child { white-space: nowrap; font-family: var(--font-data);
   <section>
     <div class="eyebrow">9 · Building leads to fit-out</div>
     <h2>A new building usually announces its fit-out about two years early</h2>
-    <p class="muted">We took whole-building construction tenders (new builds, extensions, renovations) started by 2024 and looked for a later fit-out tender from the same buyer whose title repeats a distinctive word from the project's name. <b>45 of 86</b> furniture-relevant buildings (52%) had one within 3 years. Median lead time <b>22 months</b>, middle half 13 to 29. Pools, sports halls and depots are left out: they need little furniture (6 of 14 followed). <i>Corrected 28 Nov: an earlier version said 17 months, from a stricter matcher that missed most cases.</i></p>
+    <p class="muted">We took whole-building construction tenders (new builds, extensions, renovations) started by 2024 and looked for a later fit-out tender from the same buyer whose title repeats a distinctive word from the project's name. <b>50 of 86</b> furniture-relevant buildings (58%) had one within 3 years. Median lead time <b>22 months</b>, middle half 13 to 29. On later, unseen buildings (started 2022–23) 11 of 20 followed, median 28 months. Pools, sports halls and depots are left out: they need little furniture (6 of 14 followed). <i>Corrected 28 Nov: buyers are now matched by business ID or full name (the old rule merged different buyers); an earlier version said 45 of 86 and, before that, 17 months from a stricter matcher.</i></p>
     <div class="panel">
       <div class="eyebrow">How much warning each case gave</div>
       <div class="race" role="img" aria-label="Our signal gives about 22 months of warning, compared with a 30-day bid window">
@@ -330,7 +330,7 @@ table.chains td:last-child { white-space: nowrap; font-family: var(--font-data);
         </tbody>
       </table></div>
     </div>
-    <p class="sowhat"><b>So what:</b> furniture is the first follow-on in 37 of 45 cases. Extensions (17 of 26) and new builds (15 of 23) follow up at about the same rate; renovations less often (13 of 37), probably because existing furniture is reused. The 16-month spread means construction tells us a fit-out is coming but not when: the stated completion date has to set the timing. All rates are floors, because older years are thin in this dataset.</p>
+    <p class="sowhat"><b>So what:</b> furniture is the first follow-on in 42 of 50 cases. Extensions (19 of 26) and new builds (17 of 23) follow up at about the same rate; renovations less often (14 of 37), probably because existing furniture is reused. The 16-month spread means construction tells us a fit-out is coming but not when: the stated completion date has to set the timing. All rates are floors, because older years are thin in this dataset.</p>
   </section>
 
   <section>
@@ -472,7 +472,7 @@ document.getElementById('hb-proc').innerHTML = proc.map(([n, v, k]) => `<div cla
 
 // 9 · fit-out lead
 const fitC = ['<6 mo', '6–12 mo', '12–18 mo', '18–24 mo', '24–30 mo', '30–36 mo'];
-const fitV = [2, 6, 8, 9, 12, 8];
+const fitV = [2, 8, 9, 9, 13, 9];
 vbar('ch-fit', { cats: fitC, series: [{ name: 'Fit-out tenders', color: '--s2', values: fitV }], height: 200, aria: 'Bar chart of lead time from construction tender to fit-out tender', label: i => fmt(fitV[i]), tipTitle: i => fitC[i] + ' after the building tender' });
 table('tb-fit', ['Lead time', 'Fit-out tenders'], fitC.map((c, i) => [c, fitV[i]]));
 
