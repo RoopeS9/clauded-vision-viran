@@ -15,7 +15,11 @@ before the test run (`eval_v3/score_test.py`, `4d6f9f6`). Nothing was changed af
 3. **Coverage check:** test: not testable (the one known route, an own open call, had coverage "possible"; no "yes"/"no" unit has a
    known route). Train (development): "yes" → a call-off in 21/25; "possible" → a call-off in 7/22; "no" is never produced, because
    Hansel's DPSs are open to every Finnish public buyer.
-4. **Re-tender timing:** (pending: re-tender truths)
+4. **Re-tender timing:** of 12 test re-tender units, the frozen filter judged **4 eligible** (the buyer's own furniture framework; all with
+   an assumed end date). **1 of 4** new calls landed inside the predicted window (25%, CI 5–70%): Fintraffic's new call of
+   26 Apr 2026, inside 14 Jan 2025 – 6 Jun 2026. The other 3 had **no re-tender at all** by 28 Nov 2026, after their windows closed
+   (Sastamala, whose real period ended 30 Apr 2023; two Tiera "Kalusteiden kilpailutus" calls from 2022). The 8 units the filter
+   excluded were, by the blind truth agent's own reading, 6 call-offs under Hansel's DPS and 2 non-furniture channels: **8/8 right**.
 5. **Silent buildings:** test: **not testable** (0 test buildings with a known non-OPEN route; the scoring script prints `False`
    for "more than always-OPEN" because 0 > 0 is false). Train (development): v3 explained 23/29, v2 18/29, always-OPEN 0/29.
 
@@ -24,7 +28,7 @@ before the test run (`eval_v3/score_test.py`, `4d6f9f6`). Nothing was changed af
 |---|---|---|
 | (1) v3 precision ≥ 0.6 on DPS and on framework call-offs, if ≥ 5 predictions of that class | 0 scorable DPS / framework predictions (1 DPS and 4 framework predictions, all on UNKNOWN truths) | **not testable** |
 | (2) v3 explains more silent test buildings than always-OPEN | 0 silent test buildings with a known route | **not testable** (script: `False`) |
-| (3) re-tender windows contain ≥ half of observed re-tender calls | (pending) | (pending) |
+| (3) re-tender windows contain ≥ half of observed re-tender calls | 1 of 4 eligible (25%, CI 5–70%); 3 never re-tendered | **fail** |
 
 ## What the test shows
 - **The route of small buyers is invisible in public data.** The buyer-hash split put every buyer we had studied (Helsinki, Tampere,
@@ -74,7 +78,24 @@ before the test run (`eval_v3/score_test.py`, `4d6f9f6`). Nothing was changed af
 | Saarikellon päiväkoti (Kuopion) | daycare | FRAMEWORK_CALL_OFF (joint_central_named) | UNKNOWN | yes | UNKNOWN |
 
 ## Re-tender units (test)
-(pending)
+| Unit | Title | Predicted | Window | Truth | New call |
+|---|---|---|---|---|---|
+| Sastamalan kaupunki (0144411-3_OLD-36102) | Toimisto- ja muut kalusteet | retender in window assumed end | 2022-10-10 – 2024-03-01 | not retendered yet | – |
+| Puolustusvoimien logistiikkalaitos (0952029-9_OLD-78846) | Vaahtomuovipatjat 2021-2025 | not eligible | – | retendered | 2025-05-22 |
+| Kuntien Tiera Oy (2362180-3_OLD-98015) | Tiera verkkokauppa plus - ICT-laitteiden, -palveluiden ja -o | not eligible | – | retendered | 2024-06-18 |
+| Liikenteenohjausyhtiö Fintraffic Oy (2942108-7_OLD-97063) | Toimisto- ja valvomokalusteet | retender in window assumed end | 2025-01-14 – 2026-06-06 | retendered | 2026-04-26 |
+| Kuntien Tiera Oy (2362180-3_OLD-101342) | Kalusteiden kilpailutus | retender in window assumed end | 2025-02-11 – 2026-07-04 | not retendered yet | – |
+| Kuntien Tiera Oy (2362180-3_OLD-106627) | Kalusteiden kilpailutus | retender in window assumed end | 2025-05-14 – 2026-10-04 | not retendered yet | – |
+| Tulli (0245442-8_EF-1506) | Tulli - Luokka 1: Toimitilakalusteet 2021–2025 (DPS) | not eligible | – | not retendered yet | – |
+| Luonnonvarakeskus (0244629-2_EF-3204) | Laboratoriolaitteiden hankinta 2023-2025 Luonnonvarakeskukse | not eligible | – | retendered | 2024-02-11 |
+| Liikenteenohjausyhtiö Fintraffic Oy (2942108-7_EF-7438) | Fintraffic - Toimitilakalusteet 2021–2025 (DPS)  | not eligible | – | retendered | 2026-04-26 |
+| Rikosseuraamuslaitos (0312081-7_EF-14297) | Toimitilakalusteet 2021–2025 (DPS) - Vantaan ja Vaalan uudis | not eligible | – | not retendered yet | – |
+| Jyväskylän yliopisto (0245894-7_EF-15452) | Luokka 1- Toimitilakalusteet 2021–2025 (DPS) - Jyväskylän yl | not eligible | – | not retendered yet | – |
+| Vaasan yliopisto (0209599-8_EF-46945) | Vaasan yliopisto - Luokka 1 Toimitilakalusteet 2021–2025 (DP | not eligible | – | not retendered yet | – |
+
+Lesson: the window assumes a buyer's own framework will be re-tendered near its end. On test, 3 of 4 weren't re-tendered at all
+(one-off calls read as frameworks, or a buyer that moved to a central system), and all 4 ends were assumed (publication + 4 years).
+A re-tender prediction needs a stated end date and evidence that the framework was actually used.
 
 ## Reproduce
 `python -m eval_v3.score_test` (JSON with every number above, intervals included). The test run itself refuses to run again
