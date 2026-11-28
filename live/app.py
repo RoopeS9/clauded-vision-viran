@@ -2,6 +2,7 @@
 
     LIVE_USER=... LIVE_PASSWORD=... uvicorn app:app --app-dir live --port 8080
 
+GET /healthz               "ok", the only route without auth (platform health checks)
 GET /                      the page
 GET /api/status            {live_available, reason, cases:[...]}
 GET /api/run?project=&buyer=&url=&mode=live|replay
@@ -115,6 +116,37 @@ def live_stream(project: str, buyer: str, url: str):
         yield sse("error", {"message": f"{type(exc).__name__}: {exc}"[:300]})
 
 
+HEARTBEAT_SECONDS = float(os.environ.get("SSE_HEARTBEAT", "15"))
+
+
+def with_heartbeat(gen, every: float | None = None):
+    """Pass events through; while the pipeline is silent send an SSE comment every `every` s so proxies
+    (Cloudflare and most load balancers cut idle responses at 60-100 s) keep the stream open. Clients ignore comments."""
+    import queue
+    import threading
+    every = every or HEARTBEAT_SECONDS
+    q: queue.Queue = queue.Queue()
+    done = object()
+
+    def pump():
+        try:
+            for item in gen:
+                q.put(item)
+        finally:
+            q.put(done)
+
+    threading.Thread(target=pump, daemon=True).start()
+    while True:
+        try:
+            item = q.get(timeout=every)
+        except queue.Empty:
+            yield ": keep-alive\n\n"
+            continue
+        if item is done:
+            return
+        yield item
+
+
 def create_app() -> FastAPI:
     user, password = os.environ.get("LIVE_USER"), os.environ.get("LIVE_PASSWORD")
     if not user or not password:
@@ -124,6 +156,8 @@ def create_app() -> FastAPI:
 
     @app.middleware("http")
     async def basic_auth(request: Request, call_next):
+        if request.url.path == "/healthz" and request.method in ("GET", "HEAD"):
+            return Response("ok", media_type="text/plain")   # deliberately reveals nothing else
         header = request.headers.get("authorization", "")
         scheme, _, token = header.partition(" ")
         if scheme.lower() == "basic" and secrets.compare_digest(token.strip().encode(), expected.encode()):
@@ -151,7 +185,7 @@ def create_app() -> FastAPI:
         elif mode == "live":
             if not project.strip() and not url.strip():
                 return JSONResponse({"error": "project or url required"}, status_code=400)
-            stream = live_stream(project.strip() or url.strip(), buyer.strip(), url.strip())
+            stream = with_heartbeat(live_stream(project.strip() or url.strip(), buyer.strip(), url.strip()))
         else:
             return JSONResponse({"error": "mode must be live or replay"}, status_code=400)
         return StreamingResponse(stream, media_type="text/event-stream",
