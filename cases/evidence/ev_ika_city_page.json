@@ -1,0 +1,59 @@
+{
+  "evidence": {
+    "id": "ev_ika_city_page",
+    "source_type": "municipal_news",
+    "url": "https://ikaalinen.fi/asuminen-ja-ymparisto/kiinteistot/suunnittelu-ja-rakentaminen/valkean-ruusun-koulun-laajennus/",
+    "title": "Valkean ruusun koulun laajennus",
+    "publisher": "Ikaalisten kaupunki",
+    "language": "fi",
+    "published_at": "2026-11-28",
+    "date_basis": "inferred",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/56ec3c15db16.txt",
+    "excerpt": "Rakentaminen käynnistyi syksyllä 2025 ja valmistuu syksyllä 2026.",
+    "excerpt_en": "Construction started in autumn 2025 and will be completed in autumn 2026.",
+    "facts": [
+      {
+        "key": "scope_item",
+        "value": "New building, mainly two storeys, total 1,600 m²",
+        "quote": "Uudisrakennus on pääosin kaksikerroksinen ja sen laajuus on yhteensä 1 600 m²."
+      },
+      {
+        "key": "scope_item",
+        "value": "Sized for about 150 lower secondary (yläkoulu) pupils",
+        "quote": "Koulu mitoitetaan noin 150 yläkoulun oppilaalle."
+      },
+      {
+        "key": "supplier",
+        "value": "Peab Oy (KVR contractor)",
+        "quote": "KVR-urakoitsijana toimii Peab Oy"
+      },
+      {
+        "key": "expected_completion",
+        "value": "autumn 2026",
+        "quote": "Rakentaminen käynnistyi syksyllä 2025 ja valmistuu syksyllä 2026."
+      },
+      {
+        "key": "stage_reached",
+        "value": "Under construction",
+        "quote": "Rakentaminen käynnistyi syksyllä 2025 ja valmistuu syksyllä 2026."
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "groundbreaking",
+      "date": "2025-11-30",
+      "date_is_forecast": false,
+      "quote": "Rakentaminen käynnistyi syksyllä 2025 ja valmistuu syksyllä 2026."
+    },
+    {
+      "stage": "expected_completion",
+      "date": "2026-11-30",
+      "date_is_forecast": true,
+      "quote": "Rakentaminen käynnistyi syksyllä 2025 ja valmistuu syksyllä 2026."
+    }
+  ],
+  "about_project": true
+}

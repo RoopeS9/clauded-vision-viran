@@ -1,0 +1,82 @@
+{
+  "evidence": {
+    "id": "ev_jar_project_page",
+    "source_type": "municipal_news",
+    "url": "https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke",
+    "title": "Mankalan kouluhanke",
+    "publisher": "Järvenpään kaupunki",
+    "language": "fi",
+    "published_at": "2026-11-28",
+    "date_basis": "inferred",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/010c6ffc5687.txt",
+    "excerpt": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028.",
+    "excerpt_en": "The entire renovation contract is scheduled for the period 6/2026–12/2027, and the building will be taken into use in 1/2028.",
+    "facts": [
+      {
+        "key": "budget_eur",
+        "value": "9950000",
+        "quote": "Kaupunginhallitus on kuitenkin päättänyt esittää kaupunginvaltuustolle (Kaupunginhallitus, § 149, 19.05.2025), että se päättää aikaistaa Mankalan toisen vaiheen toteutuksen tehtäväksi samanaikaisesti 1. vaiheen kanssa ja hyväksyy uuden hankebudjetin 9,95 miljoonaa euroa."
+      },
+      {
+        "key": "decision_date",
+        "value": "2025-05-19",
+        "quote": "Kaupunginhallitus on kuitenkin päättänyt esittää kaupunginvaltuustolle (Kaupunginhallitus, § 149, 19.05.2025), että se päättää aikaistaa Mankalan toisen vaiheen toteutuksen tehtäväksi samanaikaisesti 1. vaiheen kanssa ja hyväksyy uuden hankebudjetin 9,95 miljoonaa euroa."
+      },
+      {
+        "key": "scope_item",
+        "value": "Phases 1 and 2 of the renovation carried out simultaneously; whole school moves to temporary premises; renovation duration 18 months",
+        "quote": "Kaupunginhallituksen esityksen mukaisesti Mankalan koulun peruskorjaushankkeen vaiheet 1 ja 2 toteutetaan yhtäaikaisesti ja -jaksoisesti, jolloin koko Mankalan koulu siirtyy samanaikaisesti väistötiloihin ja remontin kesto on 18 kuukautta."
+      },
+      {
+        "key": "scope_item",
+        "value": "Vihtakadun koulu as main temporary premises",
+        "quote": "Vihtakadun koulu toimii pääasiallisena väistötilana."
+      },
+      {
+        "key": "stage_reached",
+        "value": "Design phase started at beginning of June 2025",
+        "quote": "Korjaushankkeen suunnitteluvaihe on aloitettu kesäkuun 2025 alussa."
+      },
+      {
+        "key": "expected_completion",
+        "value": "2027-12-31",
+        "quote": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028."
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "political_decision",
+      "date": "2025-05-19",
+      "date_is_forecast": false,
+      "quote": "Kaupunginhallitus on kuitenkin päättänyt esittää kaupunginvaltuustolle (Kaupunginhallitus, § 149, 19.05.2025), että se päättää aikaistaa Mankalan toisen vaiheen toteutuksen tehtäväksi samanaikaisesti 1. vaiheen kanssa ja hyväksyy uuden hankebudjetin 9,95 miljoonaa euroa."
+    },
+    {
+      "stage": "construction_award",
+      "date": "2026-07-27",
+      "date_is_forecast": false,
+      "quote": "Järvenpään kaupunginhallitus käsitteli kokouksessaan 27.7.2026 Mankalan koulun peruskorjaushankkeen urakkakilpailutusta."
+    },
+    {
+      "stage": "groundbreaking",
+      "date": "2026-06-30",
+      "date_is_forecast": true,
+      "quote": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028."
+    },
+    {
+      "stage": "expected_completion",
+      "date": "2027-12-31",
+      "date_is_forecast": true,
+      "quote": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028."
+    },
+    {
+      "stage": "opening",
+      "date": "2028-01-31",
+      "date_is_forecast": true,
+      "quote": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028."
+    }
+  ],
+  "about_project": true
+}

@@ -1,0 +1,60 @@
+{
+  "buyer": "Tampereen korkeakoulusäätiö sr",
+  "business_id": "2844561-8",
+  "cpv": "39",
+  "as_of": "2026-08-31",
+  "verdict": "FRAMEWORK",
+  "action": "A framework covers this: the order goes to framework holders. Partner with one now, and predict the framework's re-tender.",
+  "own_frameworks_or_dps": [
+    {
+      "date": "2023-06-11",
+      "kind": "framework",
+      "notice": "2023-130637",
+      "buyer": "Tampereen korkeakoulusäätiö sr",
+      "title": "Toimistokalusteiden puitejärjestely",
+      "url": null,
+      "type": "ContractAwardNotices",
+      "period": "2023-06-11..2027-06-11",
+      "period_basis": "assumed 4 years from publication",
+      "winners": "Martela Oyj (0114891-2)//Modeo Oy (2028267-4)//Vepsäläinen Oy (2111755-8)//Input interior Oy (2447489-2)//Isku Interior Oy (1831497-2)//Martela Oyj (0114891-2)//Vepsäläinen Oy (2111755-8)//Modeo Oy (2028267-4)//Isku Interior Oy (1831497-2)//Smartblock Oy (2725173-1)"
+    },
+    {
+      "date": "2022-11-27",
+      "kind": "framework",
+      "notice": "2022-114152",
+      "buyer": "Tampereen korkeakoulusäätiö sr",
+      "title": "Toimistokalusteiden puitejärjestely",
+      "url": "https://tarjouspalvelu.fi/tampereenamk?id=413640&tpk=e6a3785b-202d-4c96-9e4b-35e2a9c7353a",
+      "type": "ContractNotices",
+      "period": "2022-11-27..2026-11-27",
+      "period_basis": "assumed 4 years from publication"
+    }
+  ],
+  "joint_frameworks_naming_buyer": [],
+  "procurement_plans": [],
+  "past_open_calls": [
+    {
+      "date": "2025-12-21",
+      "kind": "call",
+      "notice": "2025-037017",
+      "buyer": "Tampereen korkeakoulusäätiö sr",
+      "title": "Noodin laboratoriokalusteiden hankinta",
+      "url": "https://tarjouspalvelu.fi/tuni?id=581862&tpk=b643604a-78c9-4ba4-a846-aa4b58a1a6b9",
+      "type": "ContractNotices"
+    },
+    {
+      "date": "2025-10-01",
+      "kind": "call",
+      "notice": "2025-030993",
+      "buyer": "Tampereen korkeakoulusäätiö sr",
+      "title": "Teknisen työn koneet ja kalusteet oppilaitoskäyttöön (Normaalikoulu)",
+      "url": "https://tarjouspalvelu.fi/tuni?id=577705&tpk=3f5500e0-bb66-4f03-a0ee-42303bfe1ece",
+      "type": "ContractNotices"
+    }
+  ],
+  "central_routes_available": [],
+  "searched": {
+    "own_notices": 5,
+    "joint_candidates": 0
+  }
+}

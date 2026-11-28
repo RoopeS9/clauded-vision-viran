@@ -1,0 +1,79 @@
+{
+  "evidence": {
+    "id": "ev_jar_award_news",
+    "source_type": "municipal_news",
+    "url": "https://www.jarvenpaa.fi/a/kaupunginhallitus-paatti-erityisopetustilan-toteuttamisesta-mankalan-koulun-peruskorjauksessa",
+    "title": "Kaupunginhallitus päätti erityisopetustilan toteuttamisesta Mankalan koulun peruskorjauksessa",
+    "publisher": "Järvenpään kaupunki",
+    "language": "fi",
+    "published_at": "2026-07-28",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "parallel",
+    "snapshot": "cases/sources/889be3816085.txt",
+    "excerpt": "Rakennustöiden tavoitteena on edetä siten, että koulutoiminta peruskorjatuissa tiloissa voi alkaa vuoden 2028 alussa.",
+    "excerpt_en": "The aim is for construction work to proceed so that school activities in the renovated premises can begin at the start of 2028.",
+    "facts": [
+      {
+        "key": "decision_date",
+        "value": "2026-07-27",
+        "quote": "Järvenpään kaupunginhallitus käsitteli kokouksessaan 27.7.2026 Mankalan koulun peruskorjaushankkeen urakkakilpailutusta."
+      },
+      {
+        "key": "supplier",
+        "value": "Raspal Oy",
+        "quote": "Mestaritoiminta Oy:n tekemän hankintapäätöksen mukaan urakoitsijaksi valittiin kokonaistaloudellisesti edullisimman tarjouksen jättänyt Raspal Oy."
+      },
+      {
+        "key": "other",
+        "value": "12 tenders received in the construction contract competition",
+        "quote": "Urakkakilpailutukseen saatiin määräaikaan mennessä 12 tarjousta."
+      },
+      {
+        "key": "scope_item",
+        "value": "Special education space included in the project",
+        "quote": "Kaupunginhallitus päätti äänestyksen jälkeen sisällyttää hankkeeseen erityisopetustilan rakentamisen."
+      },
+      {
+        "key": "scope_item",
+        "value": "Multipurpose space option not used for now",
+        "quote": "Sen sijaan monitoimitilaa koskevaa optiota ei toistaiseksi käytetä."
+      },
+      {
+        "key": "scope_item",
+        "value": "Renewal of structures, building services systems, interiors and yard areas",
+        "quote": "Hankkeessa uudistetaan rakennuksen rakenteita, taloteknisiä järjestelmiä, sisätiloja ja piha-alueita hyväksyttyjen suunnitelmien mukaisesti."
+      },
+      {
+        "key": "stage_reached",
+        "value": "Contractor selected; award decision not yet legally binding, contract to be signed after standstill period",
+        "quote": "Päätös ei ole vielä lainvoimainen, ja urakkasopimus allekirjoitetaan hankintapäätöksen odotusajan päätyttyä."
+      },
+      {
+        "key": "stage_reached",
+        "value": "Building permit applied for, not yet legally valid",
+        "quote": "Hankkeelle on haettu rakennuslupaa, joka ei vielä kokoushetkellä ollut saanut lainvoimaa."
+      },
+      {
+        "key": "other",
+        "value": "published 2026-07-28",
+        "quote": "28.07.2026—Kaupunki ja päätöksenteko"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "political_decision",
+      "date": "2026-07-27",
+      "date_is_forecast": false,
+      "quote": "Järvenpään kaupunginhallitus käsitteli kokouksessaan 27.7.2026 Mankalan koulun peruskorjaushankkeen urakkakilpailutusta."
+    },
+    {
+      "stage": "expected_completion",
+      "date": "2028-01-31",
+      "date_is_forecast": true,
+      "quote": "Rakennustöiden tavoitteena on edetä siten, että koulutoiminta peruskorjatuissa tiloissa voi alkaa vuoden 2028 alussa."
+    }
+  ],
+  "about_project": true
+}

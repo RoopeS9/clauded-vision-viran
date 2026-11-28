@@ -1,0 +1,205 @@
+{
+  "schema_version": "0.1",
+  "split": "worked_example",
+  "project": {
+    "id": "prj_de_neumarkt_hauptfeuerwache",
+    "name": "Neubau Hauptfeuerwache, Kurt-Romstöck-Ring",
+    "aliases": [
+      "Hauptfeuerwache",
+      "Kurt-Romstöck-Ring"
+    ],
+    "buyer": {
+      "name": "Stadt Neumarkt i.d.OPf.",
+      "country": "DE",
+      "nuts": "DE236"
+    },
+    "asset_type": "fire_station",
+    "budget_eur": 27200000,
+    "funding": [
+      "Freistaat Bayern grant, EUR 4.2M"
+    ],
+    "milestones": [
+      {
+        "stage": "project_release",
+        "date": "2022-07-01",
+        "evidence_ids": [
+          "ev_neu_groundbreaking"
+        ]
+      },
+      {
+        "stage": "groundbreaking",
+        "date": "2023-09-22",
+        "evidence_ids": [
+          "ev_neu_groundbreaking"
+        ]
+      },
+      {
+        "stage": "expected_completion",
+        "date": "2026-11-30",
+        "date_is_forecast": true,
+        "evidence_ids": [
+          "ev_neu_groundbreaking"
+        ]
+      },
+      {
+        "stage": "expected_completion",
+        "date": "2026-12-31",
+        "date_is_forecast": true,
+        "evidence_ids": [
+          "ev_neu_topping_out"
+        ]
+      },
+      {
+        "stage": "construction_award",
+        "date": "2026-02-06",
+        "evidence_ids": [
+          "ev_neu_ted_award"
+        ]
+      }
+    ],
+    "work_type": "new_build"
+  },
+  "evidence": [
+    {
+      "id": "ev_neu_groundbreaking",
+      "source_type": "municipal_news",
+      "url": "https://www.neumarkt.de/rathaus-buergerservice/aktuelles/aktuelles-aus-neumarkt/spatenstich-fuer-den-neubau-der-hauptfeuerwache-vorgenommen-0923",
+      "title": "Spatenstich für den Neubau der Hauptfeuerwache vorgenommen",
+      "publisher": "Stadt Neumarkt",
+      "language": "de",
+      "published_at": "2023-09-22",
+      "date_basis": "in_document",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "parallel",
+      "excerpt": "Im Juli 2022 erfolgte in diesem Gremium dann die Projektfreigabe für die rund 26,4 Mio. Euro teure Maßnahme. Die Feuerwache soll im Herbst 2026 fertiggestellt sein.",
+      "excerpt_en": "The council released the project, about EUR 26.4M, in July 2022. The fire station is due to be finished in autumn 2026.",
+      "facts": [
+        {
+          "key": "decision_date",
+          "value": "2022-07"
+        },
+        {
+          "key": "budget_eur",
+          "value": 26400000
+        },
+        {
+          "key": "expected_completion",
+          "value": "2026 autumn"
+        },
+        {
+          "key": "scope_item",
+          "value": "training, rest and admin rooms; two workshops; 20 vehicle bays"
+        }
+      ]
+    },
+    {
+      "id": "ev_neu_topping_out",
+      "source_type": "municipal_news",
+      "url": "https://www.neumarkt.de/rathaus-buergerservice/aktuelles/aktuelles-aus-neumarkt/hauptfeuerwache-richtfest",
+      "title": "Investition in Sicherheit: Richtfest für die neue Hauptfeuerwache gefeiert",
+      "publisher": "Stadt Neumarkt",
+      "language": "de",
+      "published_at": "2025-05-23",
+      "date_basis": "in_document",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "parallel",
+      "excerpt": "Dennoch wird es noch bis Ende des kommenden Jahres dauern, bis die Feuerwehr dort mit all ihren Gerätschaften eingezogen ist.",
+      "excerpt_en": "It will still take until the end of next year before the fire service has moved in with all its equipment.",
+      "facts": [
+        {
+          "key": "expected_completion",
+          "value": "2026 end"
+        }
+      ]
+    },
+    {
+      "id": "ev_neu_ted_award",
+      "source_type": "procurement_notice",
+      "url": "https://ted.europa.eu/en/notice/-/detail/86892-2026",
+      "title": "Deutschland – Boden- und Fliesenarbeiten – Neubau Hauptfeuerwache, Kurt-Romstöck-Ring",
+      "publisher": "TED",
+      "language": "de",
+      "published_at": "2026-02-06",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "viran_dataset",
+      "excerpt": "notice_ref ted:DE:86892-2026, notice_type award, CPV 45431000",
+      "facts": [
+        {
+          "key": "stage_reached",
+          "value": "interior finishing trades awarded"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "id": "sig_neu_completion",
+      "signal_type": "ST02",
+      "knowable_at": "2023-09-22",
+      "evidence_ids": [
+        "ev_neu_groundbreaking"
+      ],
+      "rule_trace": [
+        "Municipal news names a new building with a budget (EUR 26.4M)",
+        "Text states a planned completion: 'soll im Herbst 2026 fertiggestellt sein'",
+        "Scope lists training, office and workshop rooms, which need loose furniture"
+      ]
+    },
+    {
+      "id": "sig_neu_interior_trades",
+      "signal_type": "ST01",
+      "knowable_at": "2026-02-06",
+      "evidence_ids": [
+        "ev_neu_ted_award"
+      ],
+      "rule_trace": [
+        "Construction award, CPV 45431000 (tiling), same buyer",
+        "Title repeats alias 'Hauptfeuerwache'",
+        "Interior finishing trades are the last construction step before fit-out"
+      ]
+    }
+  ],
+  "predictions": [
+    {
+      "id": "pre_neu_furniture",
+      "signal_ids": [
+        "sig_neu_completion"
+      ],
+      "made_as_of": "2023-09-22",
+      "expected": {
+        "cpv_division": "39",
+        "label": "Loose furniture for offices, training rooms and workshops"
+      },
+      "window": {
+        "earliest": "2026-02-28",
+        "latest": "2026-11-30"
+      },
+      "window_basis": "ST02: expected completion (end of autumn 2026) minus 0..9 months",
+      "confidence": "medium",
+      "confidence_reasons": [
+        "Completion date stated by the buyer",
+        "Scope lists furnished room types",
+        "Window rule is a hypothesis set on training cases"
+      ],
+      "supplier_action": "Contact the city's building office (Hochbauamt) in 2025 about furniture specs for training and workshop rooms."
+    }
+  ],
+  "outcomes": [
+    {
+      "prediction_id": "pre_neu_furniture",
+      "status": "hit",
+      "matched_notice_refs": [
+        "bkms:DE:80b069c3-5a8a-4b85-810b-5e43d658c0eb",
+        "bkms:DE:07291187-2431-42ee-8f9c-efb515e82fef",
+        "ted:DE:793472-2026",
+        "ted:DE:794876-2026"
+      ],
+      "first_published_at": "2026-11-13",
+      "lead_days": 1148,
+      "match_method": "alias_in_title",
+      "verified_by_human": false,
+      "checked_at": "2026-11-28"
+    }
+  ]
+}

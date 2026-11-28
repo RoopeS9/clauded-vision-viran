@@ -1,0 +1,6 @@
+jsonschema>=4.20
+pyyaml>=6.0
+duckdb>=1.0   # only for verify.py --dataset
+pytest>=8.0   # tests
+pypdf>=4.0     # PDF council decisions
+anthropic>=1.0 # extract_evidence.py

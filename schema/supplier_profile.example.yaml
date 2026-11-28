@@ -1,0 +1,15 @@
+# Supplier profile v0.1: the tunable side of triage.
+# One file per supplier (or supplier segment). Fictional example.
+
+id: sup_demo_furniture_bavaria
+name: Demo contract-furniture maker, Bavaria
+cpv_divisions: ["39"]                 # what they sell
+cpv_exclude: ["39220000"]             # e.g. no commercial kitchens
+regions:                              # NUTS codes they deliver to (prefix match)
+  - DE2                               # Bayern
+  - DE1                               # Baden-Württemberg
+min_value_eur: 50000                  # below this a bid isn't worth it
+runway_months:                        # when to hand over to Viran (green)
+  min: 1                              # less than this: too late to influence anything
+  max: 6                              # more than this: too early, keep watching
+min_stage_for_green: L3               # construction must be under way

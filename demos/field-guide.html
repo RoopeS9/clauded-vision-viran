@@ -1,0 +1,483 @@
+<title>Tender Dataset Field Guide</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column, ~720px; each section = a plain-words lede, then its exhibit, then a "so what" line. */
+:root {
+  --bg: #f6f7fa;
+  --surface: #ffffff;
+  --fg: #16202e;
+  --muted: #5b6676;
+  --line: #dde2ea;
+  --grid: #e9edf2;
+  --accent: #1d4fa8;
+  --s1: #257de0; /* competition */
+  --s2: #f47230; /* prior info: the early signal */
+  --s3: #00b894; /* award */
+  --s4: #f2a600; /* changes */
+  --font-display: "Public Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Public Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-data: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11151c; --surface: #191e27; --fg: #e8ecf2; --muted: #9aa5b4; --line: #2b3240; --grid: #252c38;
+    --accent: #7fa8f0; --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #11151c; --surface: #191e27; --fg: #e8ecf2; --muted: #9aa5b4; --line: #2b3240; --grid: #252c38;
+  --accent: #7fa8f0; --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.55; }
+.wrap { max-width: 760px; margin: 0 auto; padding-block: 40px 72px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 44px; }
+h1, h2 { font-family: var(--font-display); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: clamp(30px, 5vw, 42px); font-weight: 800; line-height: 1.1; }
+h2 { font-size: 22px; font-weight: 700; line-height: 1.25; }
+p { margin: 0; max-width: 65ch; }
+.eyebrow { font-family: var(--font-data); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.lede { font-size: 18px; color: var(--fg); }
+.muted { color: var(--muted); }
+section { display: grid; gap: 14px; }
+header { display: grid; gap: 14px; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; display: grid; gap: 12px; min-width: 0; }
+.sowhat { font-size: 15px; border-left: 3px solid var(--accent); padding-left: 12px; }
+.sowhat b { color: var(--accent); }
+.num { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
+code { font-family: var(--font-data); font-size: 0.88em; background: var(--grid); padding: 1px 5px; border-radius: 4px; }
+
+/* Box contents */
+.files { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.file h3 { margin: 0; font-family: var(--font-data); font-size: 14px; font-weight: 500; }
+.file .big { font-size: 30px; font-weight: 800; font-family: var(--font-display); line-height: 1.1; }
+.file ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
+
+/* Lifecycle */
+.flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.step { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; gap: 6px; align-content: start; position: relative; }
+.step .tag { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-data); font-size: 12px; color: var(--muted); }
+.step .dot { width: 10px; height: 10px; border-radius: 3px; flex: none; }
+.step h3 { margin: 0; font-size: 16px; font-weight: 700; }
+.step p { font-size: 14px; color: var(--muted); }
+.step .count { font-family: var(--font-data); font-size: 13px; color: var(--fg); }
+.step.key { border-color: var(--s2); box-shadow: 0 0 0 1px var(--s2) inset; }
+.loop { font-size: 14px; color: var(--muted); display: flex; gap: 8px; align-items: baseline; }
+.loop span { font-family: var(--font-data); color: var(--fg); }
+@media (max-width: 640px) { .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Example timeline */
+.tl { display: grid; gap: 0; }
+.tl-row { display: grid; grid-template-columns: 92px 18px 1fr; gap: 10px; align-items: start; }
+.tl-date { font-family: var(--font-data); font-size: 13px; color: var(--muted); padding-top: 2px; text-align: right; }
+.tl-mark { display: flex; flex-direction: column; align-items: center; height: 100%; }
+.tl-mark i { width: 12px; height: 12px; border-radius: 50%; margin-top: 5px; flex: none; }
+.tl-mark b { flex: 1; width: 2px; background: var(--line); min-height: 22px; }
+.tl-body { padding-bottom: 16px; font-size: 15px; }
+.tl-body small { display: block; color: var(--muted); font-size: 13px; }
+.gap-chip { font-family: var(--font-data); font-size: 12px; color: var(--muted); }
+
+/* Charts */
+.chart { position: relative; width: 100%; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart text { fill: var(--muted); font-family: var(--font-data); font-size: 11px; }
+.chart .lbl { fill: var(--fg); font-weight: 500; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 12px; box-shadow: 0 6px 20px rgba(0,0,0,.12); min-width: 150px; z-index: 2; }
+.tip b { display: block; font-size: 13px; margin-bottom: 4px; }
+.tip div { display: flex; justify-content: space-between; gap: 12px; font-family: var(--font-data); }
+.tip i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 6px; }
+details { font-size: 13px; color: var(--muted); }
+summary { cursor: pointer; }
+summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+.tbl { overflow-x: auto; margin-top: 8px; }
+table { border-collapse: collapse; font-family: var(--font-data); font-size: 12px; font-variant-numeric: tabular-nums; }
+th, td { padding: 4px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+
+/* Horizontal bars (HTML) */
+.hbars { display: grid; gap: 6px; }
+.hrow { display: grid; grid-template-columns: minmax(0, 210px) 1fr 52px; gap: 10px; align-items: center; font-size: 14px; }
+.hrow .t { overflow-wrap: anywhere; }
+.hrow .t small { color: var(--muted); font-family: var(--font-data); font-size: 11px; margin-right: 6px; }
+.hrow .track { height: 14px; }
+.hrow .bar { height: 100%; background: var(--s1); border-radius: 0 4px 4px 0; }
+.hrow .v { font-family: var(--font-data); font-size: 12px; text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 520px) { .hrow { grid-template-columns: 1fr 48px; } .hrow .t { grid-column: 1 / -1; } }
+
+/* Gotchas */
+.gotchas { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.gotchas li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; font-size: 15px; }
+.gotchas .w { width: 22px; height: 22px; border-radius: 6px; background: var(--grid); color: var(--fg); display: grid; place-items: center; font-weight: 800; font-size: 13px; }
+.gotchas small { display: block; color: var(--muted); font-size: 13px; }
+.hooks { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+.hooks .panel h3 { margin: 0; font-size: 16px; }
+.hooks .panel p { font-size: 14px; color: var(--muted); }
+footer { font-size: 13px; color: var(--muted); }
+.phase { display: flex; gap: 2px; height: 46px; }
+.ph { border-radius: 4px; color: #fff; padding: 6px 10px; display: flex; flex-direction: column; justify-content: center; min-width: 0; overflow: hidden; }
+.ph b { font-family: var(--font-data); font-size: 14px; line-height: 1.1; }
+.ph span { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.phase-axis { display: flex; justify-content: space-between; font-family: var(--font-data); font-size: 11px; color: var(--muted); gap: 8px; }
+.race { display: grid; gap: 8px; }
+.race-row { display: grid; grid-template-columns: 120px 1fr 56px; gap: 10px; align-items: center; font-size: 14px; }
+.race-t { height: 14px; background: var(--grid); border-radius: 0 4px 4px 0; }
+.race-b { height: 100%; border-radius: 0 4px 4px 0; }
+.race-v { font-family: var(--font-data); font-size: 12px; text-align: right; }
+table.chains { font-family: var(--font-body); font-size: 13px; }
+table.chains td, table.chains th { white-space: normal; text-align: left; vertical-align: top; min-width: 110px; }
+table.chains td:last-child { white-space: nowrap; font-family: var(--font-data); min-width: 0; }
+@media (prefers-reduced-motion: no-preference) { .hrow .bar { transition: width .4s ease; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Viran challenge · starter dataset · ELI5</div>
+    <h1>When the government goes shopping, it leaves a paper trail</h1>
+    <p class="lede">A public buyer (a city, a hospital, a university) can't just buy a €15M school building. It has to announce it, let companies compete, and publish who won. Each announcement is a <b>notice</b>. All the notices about one purchase together make a <b>tender</b>. This dataset is about 12,850 tenders from 32 European countries, and our job is to spot each one <i>before</i> its call is published.</p>
+  </header>
+
+  <section>
+    <div class="eyebrow">1 · The life of one tender</div>
+    <h2>Four kinds of notice, in roughly this order</h2>
+    <div class="flow">
+      <div class="step key">
+        <span class="tag"><i class="dot" style="background:var(--s2)"></i>prior_info</span>
+        <h3>Heads-up</h3>
+        <p>"We plan to buy this." Optional, so most buyers skip it.</p>
+        <span class="count">1,790 notices</span>
+      </div>
+      <div class="step">
+        <span class="tag"><i class="dot" style="background:var(--s1)"></i>competition</span>
+        <h3>The call</h3>
+        <p>The public tender itself. By now the spec is fixed. This is what everyone sees.</p>
+        <span class="count">13,269 notices</span>
+      </div>
+      <div class="step">
+        <span class="tag"><i class="dot" style="background:var(--s3)"></i>award</span>
+        <h3>Winner</h3>
+        <p>Who won, for how much, and how many companies bid.</p>
+        <span class="count">7,241 notices</span>
+      </div>
+      <div class="step">
+        <span class="tag"><i class="dot" style="background:var(--s4)"></i>modification · cancellation</span>
+        <h3>Changes</h3>
+        <p>Corrections, extensions, or the whole thing called off.</p>
+        <span class="count">3,055 notices</span>
+      </div>
+    </div>
+    <p class="loop">↻ The contract then runs, typically for <span>about 2 years</span> (median 720 days). When it ends, the buyer usually has to tender again, and the cycle restarts.</p>
+    <p class="sowhat"><b>So what:</b> the "heads-up" and the "contract ends" moments are the two built-in early warnings. Everything else we find has to come from outside this data.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">2 · A real example from the data</div>
+    <h2>Kauramäki daycare-school, City of Jyväskylä</h2>
+    <div class="panel">
+      <div class="tl">
+        <div class="tl-row"><div class="tl-date">15 Mar 2026</div><div class="tl-mark"><i style="background:var(--s2)"></i><b></b></div><div class="tl-body">Heads-up: new daycare-school and sports hall planned<small>prior_info, on Hilma and TED</small></div></div>
+        <div class="tl-row"><div class="tl-date"></div><div class="tl-mark"><b></b></div><div class="tl-body gap-chip">56 days of warning</div></div>
+        <div class="tl-row"><div class="tl-date">10 May 2026</div><div class="tl-mark"><i style="background:var(--s1)"></i><b></b></div><div class="tl-body">The call: design-and-build construction contract<small>competition</small></div></div>
+        <div class="tl-row"><div class="tl-date">19 Nov 2026</div><div class="tl-mark"><i style="background:var(--s3)"></i></div><div class="tl-body">Won by Rakennusliike SoiMu Oy for <span class="num">€14.8M</span><small>award</small></div></div>
+      </div>
+    </div>
+    <p class="sowhat"><b>So what:</b> this is exactly Viran's "new building" example. Once the construction is awarded, a school that opens in a year or two will need furniture, AV and kitchen gear. Those tenders haven't been published yet.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">3 · What's in the box</div>
+    <h2>Two files, joined on <code>tender_id</code></h2>
+    <div class="files">
+      <div class="panel file">
+        <h3>notices.parquet</h3>
+        <div class="big num">28,524</div>
+        <ul>
+          <li>One row per notice. Group by <code>tender_id</code> to get a tender's whole story.</li>
+          <li>Who's buying, what (CPV product codes), where, value, deadline.</li>
+          <li>Nested <code>lots</code> (with contract start and end dates) and <code>awards</code> (winner, bid count).</li>
+        </ul>
+      </div>
+      <div class="panel file">
+        <h3>documents.parquet</h3>
+        <div class="big num">55,393</div>
+        <ul>
+          <li>The extracted text of tender files (specs, contract drafts, price forms, Q&amp;A) for 5,877 tenders.</li>
+          <li>About 1.5 billion characters of text, mostly in local languages.</li>
+          <li>Only for tenders from about June 2026 onward.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">4 · Volume over time</div>
+    <h2>Most of the data is from the last 12 months</h2>
+    <p class="muted">Notices per month by type, Dec 2025 to Nov 2026. Earlier rows exist (3,118 notices, from national portals) but are sparse. November only runs to the 26th.</p>
+    <div class="panel">
+      <div class="legend" id="lg-month"></div>
+      <div class="chart" id="ch-month"></div>
+      <details><summary>Show as table</summary><div class="tbl" id="tb-month"></div></details>
+    </div>
+    <p class="sowhat"><b>So what:</b> heads-ups are a small slice of the total (orange). Most calls appear with no warning at all, so we need signals from outside the data.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">5 · How early is a heads-up?</div>
+    <h2>When there is one, it comes about 8 weeks before the call</h2>
+    <p class="muted">Days from the first prior_info notice to the call, for the 146 tenders that have both in the same <code>tender_id</code>. Median 56 days, middle half 34 to 88 days.</p>
+    <div class="panel">
+      <div class="chart" id="ch-lead"></div>
+      <details><summary>Show as table</summary><div class="tbl" id="tb-lead"></div></details>
+    </div>
+    <p class="sowhat"><b>So what:</b> two months is too late to shape a spec. Viran wants signals that appear <i>months to years</i> earlier, like a building permit, a budget decision, or an old contract running out.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">6 · How many companies bid?</div>
+    <h2>More than a third of contracts get a single bid</h2>
+    <p class="muted">Bids received per awarded contract, for the 14,418 awards that report a bid count.</p>
+    <div class="panel">
+      <div class="chart" id="ch-bids"></div>
+      <details><summary>Show as table</summary><div class="tbl" id="tb-bids"></div></details>
+    </div>
+    <p class="sowhat"><b>So what:</b> a single bid often means the incumbent shaped the spec, or nobody else saw it coming. These contracts are the best targets for the "weak incumbent, contract ending soon" angle.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">7 · The re-tender pipeline</div>
+    <h2>Thousands of contracts in the data already say when they end</h2>
+    <p class="muted">Contract lots by end date, per half-year. Counts 5,545 lots with an explicit end date (of about 60,700 lots in total). Many others only give a duration, which can be added to the start date.</p>
+    <div class="panel">
+      <div class="chart" id="ch-end"></div>
+      <details><summary>Show as table</summary><div class="tbl" id="tb-end"></div></details>
+    </div>
+    <p class="sowhat"><b>So what:</b> this is a built-in crystal ball. A contract ending in late 2027 will usually be tendered again in early to mid 2027. Check the award's <code>ted_fields</code> for "maximum renewals" first, because an extension can push the date back.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">8 · From call to winner</div>
+    <h2>Once a call is out, suppliers get about 30 days to bid</h2>
+    <p class="muted">Medians for the 2,637 tenders with both a call and an award notice. Each phase is measured on the tenders that report it, so the parts don't add up exactly to the total.</p>
+    <div class="panel">
+      <div class="phase" role="img" aria-label="Call to deadline 30 days, then deadline to award 62 days; total median 95 days">
+        <div class="ph" style="flex:30;background:var(--s1)"><b>30 d</b><span>bid window</span></div>
+        <div class="ph" style="flex:62;background:var(--s3)"><b>62 d</b><span>buyer evaluates</span></div>
+      </div>
+      <div class="phase-axis"><span>Call published</span><span>Bids due</span><span>Award ≈ day 95</span></div>
+      <p class="muted" style="font-size:14px">Middle half: bid window 19–35 days, evaluation 36–104 days, call to award 63–140 days.</p>
+    </div>
+    <div class="panel">
+      <div class="eyebrow">Median days from call to award, by procedure</div>
+      <div class="hbars" id="hb-proc"></div>
+    </div>
+    <details><summary>More breakdowns</summary>
+      <div class="tbl"><table>
+        <thead><tr><th>Group</th><th>Median days</th><th>Tenders</th></tr></thead>
+        <tbody>
+          <tr><td>Under €221k</td><td>69</td><td>272</td></tr>
+          <tr><td>€221k–1M</td><td>103</td><td>313</td></tr>
+          <tr><td>€1–5M</td><td>100</td><td>348</td></tr>
+          <tr><td>€5M+</td><td>111</td><td>541</td></tr>
+          <tr><td>Machinery (CPV 42)</td><td>77</td><td>154</td></tr>
+          <tr><td>Software (48)</td><td>88</td><td>227</td></tr>
+          <tr><td>Lab instruments (38)</td><td>90</td><td>208</td></tr>
+          <tr><td>Medical (33)</td><td>93</td><td>447</td></tr>
+          <tr><td>Construction (45)</td><td>114</td><td>183</td></tr>
+          <tr><td>IT services (72)</td><td>114</td><td>216</td></tr>
+          <tr><td>Poland</td><td>63</td><td>395</td></tr>
+          <tr><td>Sweden</td><td>80</td><td>154</td></tr>
+          <tr><td>Denmark</td><td>80.5</td><td>132</td></tr>
+          <tr><td>Norway</td><td>113.5</td><td>284</td></tr>
+          <tr><td>Finland</td><td>122</td><td>640</td></tr>
+        </tbody>
+      </table></div>
+    </details>
+    <p class="sowhat"><b>Careful:</b> 95 days is biased low. Only 31% of calls have an award notice so far, and the slow ones are still running. Open calls from Dec 2025 to Mar 2026, which have had 8+ months, give a median of <b>107 days</b>. The award date is when the result is published, not when the contract starts.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">9 · Building leads to fit-out</div>
+    <h2>A new building usually announces its fit-out about two years early</h2>
+    <p class="muted">We took whole-building construction tenders (new builds, extensions, renovations) started by 2024 and looked for a later fit-out tender from the same buyer whose title repeats a distinctive word from the project's name. <b>45 of 86</b> furniture-relevant buildings (52%) had one within 3 years. Median lead time <b>22 months</b>, middle half 13 to 29. Pools, sports halls and depots are left out: they need little furniture (6 of 14 followed). <i>Corrected 28 Nov: an earlier version said 17 months, from a stricter matcher that missed most cases.</i></p>
+    <div class="panel">
+      <div class="eyebrow">How much warning each case gave</div>
+      <div class="race" role="img" aria-label="Our signal gives about 22 months of warning, compared with a 30-day bid window">
+        <div class="race-row"><span class="race-l">Our signal</span><div class="race-t"><div class="race-b" style="width:100%;background:var(--s2)"></div></div><span class="race-v">~22 mo</span></div>
+        <div class="race-row"><span class="race-l">Heads-up notice</span><div class="race-t"><div class="race-b" style="width:9.1%;background:var(--s2);opacity:.55"></div></div><span class="race-v">~2 mo</span></div>
+        <div class="race-row"><span class="race-l">Bid window</span><div class="race-t"><div class="race-b" style="width:4.5%;background:var(--s1)"></div></div><span class="race-v">30 d</span></div>
+      </div>
+      <div class="chart" id="ch-fit"></div>
+      <details><summary>Show as table</summary><div class="tbl" id="tb-fit"></div></details>
+    </div>
+    <div class="panel">
+      <div class="eyebrow">Clearest chains</div>
+      <div class="tbl"><table class="chains">
+        <thead><tr><th>Buyer</th><th>Building signal</th><th>What followed</th><th>Lead</th></tr></thead>
+        <tbody>
+          <tr><td>Alter do Chão (PT)</td><td>School expansion call, Aug 2024, €5.0M</td><td>Furniture Jun 2026 (€568k), then studio AV Sep 2026, then IT Nov 2026</td><td>22–27 mo</td></tr>
+          <tr><td>Ílhavo (PT)</td><td>Two school renovations, Jul–Aug 2024, €15.9M</td><td>Kitchen equipment Aug 2025, then furniture Apr 2026</td><td>13–21 mo</td></tr>
+          <tr><td>Univ. of Sevilla (ES)</td><td>New teaching building, award May 2023, €9.9M</td><td>Lab furniture Sep 2025</td><td>28 mo</td></tr>
+          <tr><td>Comune di Saronno (IT)</td><td>New Rodari primary school, award Feb 2024, €7.7M</td><td>School furniture Apr 2026</td><td>26 mo</td></tr>
+          <tr><td>Clichy-sous-Bois (FR)</td><td>School extension works, Jan 2023</td><td>Furniture lots Jun 2025, €912k</td><td>29 mo</td></tr>
+          <tr><td>Klinikum Klagenfurt (AT)</td><td>New psychiatry building lots, Oct 2019</td><td>Loose furniture Jun 2021</td><td>20 mo</td></tr>
+          <tr><td>Pensionsversicherung, Vienna (AT)</td><td>Data-centre rebuild, Mar 2020</td><td>Video surveillance and access control Nov 2021</td><td>20 mo</td></tr>
+          <tr><td>Ikaalinen (FI)</td><td>School extension call Feb 2025; contractor says "finished autumn 2026" in Jun 2025</td><td>Furniture call Mar 2026, €70k, on Hilma only (below the EU threshold)</td><td>13 mo</td></tr>
+          <tr><td>Sipoo (FI)</td><td>Nikkilän Sydän school extension, Apr 2019</td><td>Loose furniture Jun 2020</td><td>14 mo</td></tr>
+          <tr><td>Stadt Neumarkt (DE)</td><td>City news, Sep 2023: new fire station "finished in autumn 2026"</td><td>Furniture calls 13 Nov 2026, <b>open now</b></td><td>38 mo</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <p class="sowhat"><b>So what:</b> furniture is the first follow-on in 37 of 45 cases. Extensions (17 of 26) and new builds (15 of 23) follow up at about the same rate; renovations less often (13 of 37), probably because existing furniture is reused. The 16-month spread means construction tells us a fit-out is coming but not when: the stated completion date has to set the timing. All rates are floors, because older years are thin in this dataset.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">10 · What do they buy?</div>
+    <h2>Medical gear, construction and IT lead the list</h2>
+    <p class="muted">Tenders per CPV division (the first two digits of the product code). A tender with several codes counts in each division.</p>
+    <div class="panel"><div class="hbars" id="hb-cpv"></div></div>
+  </section>
+
+  <section>
+    <div class="eyebrow">11 · Traps to avoid</div>
+    <h2>Five things that will bite us if we're sloppy</h2>
+    <ul class="gotchas">
+      <li><span class="w">1</span><div>3,169 rows are blank stubs with no type, date or title.<small>Filter on <code>notice_type IS NOT NULL</code> before counting anything.</small></div></li>
+      <li><span class="w">2</span><div>Some "heads-ups" are really direct-award announcements, published on the same day as the call or the award.<small>Look for "suorahankinta" (Finnish for direct award) and similar words in titles. Don't count these as early signals.</small></div></li>
+      <li><span class="w">3</span><div>TED history only starts in Dec 2025.<small>For older awards and contract end dates, call the TED API (<code>api.ted.europa.eu</code>, no key needed).</small></div></li>
+      <li><span class="w">4</span><div><code>tender_id</code> misses some links.<small>A heads-up or national award can sit under a different id than its call. Match on buyer, title and CPV code as a fallback.</small></div></li>
+      <li><span class="w">5</span><div>Values can be framework ceilings, placeholders or typos.<small>Don't rank by € without checking the value looks sane.</small></div></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="eyebrow">12 · Where to start digging</div>
+    <h2>Three signals we can prove with dated cases</h2>
+    <div class="hooks">
+      <div class="panel"><h3>Contract runs out</h3><p>Find awards whose contract ends in the next 6 to 18 months, then show past cases where the re-tender came on schedule. Single-bid incumbents first.</p></div>
+      <div class="panel"><h3>Building leads to fit-out</h3><p>A construction award (CPV 45) is followed months later by furniture (39), lab (38) and medical (33) tenders from the same buyer.</p></div>
+      <div class="panel"><h3>Clues in the documents</h3><p>Specs and Q&amp;A mention future phases, options and planned projects. Search the text for words like "phase 2" or "hankesuunnitelma" (project plan).</p></div>
+    </div>
+  </section>
+
+  <footer>Source: Viran's <a href="https://huggingface.co/datasets/viran-ai/win-before-the-tender-drops">"Win before the tender drops"</a> starter set, counted with DuckDB on 28 Nov 2026. Lots and awards are counted once per tender, so repeats across notices are removed.</footer>
+</div>
+
+<script>
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const fmt = n => n.toLocaleString('en-US');
+const SVGNS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs, parent) { const e = document.createElementNS(SVGNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+function niceMax(v) { const p = Math.pow(10, Math.floor(Math.log10(v))); const m = v / p; const s = m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10; return s * p; }
+function roundTop(x, y, w, h, r) { r = Math.min(r, w / 2, h); return `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`; }
+
+function table(id, head, rows) {
+  const t = document.getElementById(id);
+  t.innerHTML = '<table><thead><tr>' + head.map(h => `<th>${h}</th>`).join('') + '</tr></thead><tbody>' + rows.map(r => '<tr>' + r.map(c => `<td>${typeof c === 'number' ? fmt(c) : c}</td>`).join('') + '</tr>').join('') + '</tbody></table>';
+}
+
+function vbar(id, cfg) {
+  const root = document.getElementById(id);
+  const tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true;
+  function draw() {
+    root.querySelectorAll('svg').forEach(s => s.remove());
+    const W = Math.max(300, root.clientWidth), H = cfg.height || 240;
+    const m = { t: 22, r: 8, b: 28, l: 44 };
+    const iw = W - m.l - m.r, ih = H - m.t - m.b;
+    const totals = cfg.cats.map((_, i) => cfg.series.reduce((s, se) => s + se.values[i], 0));
+    const ymax = niceMax(Math.max(...totals));
+    const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img', 'aria-label': cfg.aria });
+    const y = v => m.t + ih - (v / ymax) * ih;
+    for (let k = 0; k <= 4; k++) {
+      const v = ymax * k / 4, yy = y(v);
+      el('line', { x1: m.l, x2: W - m.r, y1: yy, y2: yy, stroke: css('--grid'), 'stroke-width': 1 }, svg);
+      const t = el('text', { x: m.l - 8, y: yy + 4, 'text-anchor': 'end' }, svg); t.textContent = fmt(v);
+    }
+    const band = iw / cfg.cats.length, bw = Math.min(46, band * 0.62);
+    const skip = cfg.cats.length > 8 && W < 520 ? 2 : 1;
+    cfg.cats.forEach((c, i) => {
+      const x = m.l + band * i + (band - bw) / 2;
+      let acc = 0;
+      const visible = cfg.series.filter(se => se.values[i] > 0);
+      cfg.series.forEach(se => {
+        const v = se.values[i]; if (!v) return;
+        const y0 = y(acc), y1 = y(acc + v); acc += v;
+        const isTop = se === visible[visible.length - 1];
+        const h = Math.max(0, y0 - y1 - (isTop ? 0 : 2));
+        const fill = (cfg.highlight && cfg.highlight(i)) ? css('--s2') : css(se.color);
+        if (isTop) el('path', { d: roundTop(x, y1, bw, h, 4), fill }, svg);
+        else el('rect', { x, y: y1 + 2, width: bw, height: h, fill }, svg);
+      });
+      if (i % skip === 0) { const t = el('text', { x: x + bw / 2, y: H - 8, 'text-anchor': 'middle' }, svg); t.textContent = c; }
+      if (cfg.label && cfg.label(i)) { const t = el('text', { x: x + bw / 2, y: y(totals[i]) - 7, 'text-anchor': 'middle', class: 'lbl' }, svg); t.textContent = cfg.label(i); }
+      const hit = el('rect', { x: m.l + band * i, y: m.t, width: band, height: ih, fill: 'transparent' }, svg);
+      hit.addEventListener('pointerenter', () => {
+        tip.innerHTML = `<b>${cfg.tipTitle ? cfg.tipTitle(i) : c}</b>` + cfg.series.map(se => `<div><span><i style="background:${css(se.color)}"></i>${se.name}</span><span>${fmt(se.values[i])}</span></div>`).join('') + (cfg.series.length > 1 ? `<div><span>Total</span><span>${fmt(totals[i])}</span></div>` : '');
+        tip.hidden = false;
+        const tx = Math.min(Math.max(0, m.l + band * i + band / 2 - 80), W - 170);
+        tip.style.left = tx + 'px'; tip.style.top = Math.max(0, y(totals[i]) - 10 - tip.offsetHeight) + 'px';
+      });
+      hit.addEventListener('pointerleave', () => { tip.hidden = true; });
+    });
+    el('line', { x1: m.l, x2: W - m.r, y1: m.t + ih, y2: m.t + ih, stroke: css('--line'), 'stroke-width': 1 }, svg);
+    root.prepend(svg);
+  }
+  root.appendChild(tip);
+  draw();
+  new ResizeObserver(() => draw()).observe(root);
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
+  new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+}
+
+// 4 · monthly volume
+const months = ['2025-12','2026-01','2026-02','2026-03','2026-04','2026-05','2026-06','2026-07','2026-08','2026-09','2026-10','2026-11'];
+const mLabel = m => ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m.slice(5) - 1] + (m.endsWith('-01') || m === '2025-12' ? " '" + m.slice(2, 4) : '');
+const comp = [197,186,392,479,590,754,1357,1808,1551,1923,1578,523];
+const pin  = [33,42,53,54,90,60,118,105,65,221,300,467];
+const aw   = [205,180,281,283,471,452,496,556,611,932,999,903];
+const chg  = [50,51,107,129,191,224,275,393,258,385,391,468];
+const seriesM = [
+  { name: 'Call (competition)', color: '--s1', values: comp },
+  { name: 'Heads-up (prior_info)', color: '--s2', values: pin },
+  { name: 'Award', color: '--s3', values: aw },
+  { name: 'Changes & cancellations', color: '--s4', values: chg },
+];
+document.getElementById('lg-month').innerHTML = seriesM.map(s => `<span><i style="background:var(${s.color})"></i>${s.name}</span>`).join('');
+vbar('ch-month', { cats: months.map(mLabel), series: seriesM, height: 260, aria: 'Stacked bars of notices per month by type, December 2025 to November 2026', tipTitle: i => months[i] + (i === 11 ? ' (to 26 Nov)' : '') });
+table('tb-month', ['Month', 'Call', 'Heads-up', 'Award', 'Changes'], months.map((m, i) => [m, comp[i], pin[i], aw[i], chg[i]]));
+
+// 5 · lead time
+const leadC = ['0–30', '31–60', '61–90', '91–180', '181–365', '365+'];
+const leadV = [35, 44, 33, 28, 5, 1];
+vbar('ch-lead', { cats: leadC.map(c => c + ' d'), series: [{ name: 'Tenders', color: '--s2', values: leadV }], height: 220, aria: 'Histogram of days between heads-up and call', label: i => fmt(leadV[i]), tipTitle: i => leadC[i] + ' days' });
+table('tb-lead', ['Days from heads-up to call', 'Tenders'], leadC.map((c, i) => [c, leadV[i]]));
+
+// 6 · bids
+const bidC = ['1', '2', '3', '4', '5', '6+'];
+const bidV = [5210, 1793, 1210, 890, 648, 4667];
+vbar('ch-bids', { cats: bidC.map(c => c + (c === '1' ? ' bid' : '')), series: [{ name: 'Awarded contracts', color: '--s1', values: bidV }], height: 220, aria: 'Bar chart of bids received per awarded contract', highlight: i => i === 0, label: i => i === 0 ? '36% single bid' : '', tipTitle: i => bidC[i] + (bidC[i] === '1' ? ' bid' : ' bids') });
+table('tb-bids', ['Bids received', 'Awarded contracts'], bidC.map((c, i) => [c, bidV[i]]));
+
+// 7 · contract ends
+const endC = ['2026 H1','2026 H2','2027 H1','2027 H2','2028 H1','2028 H2','2029 H1','2029 H2','2030 H1','2030 H2'];
+const endV = [99, 364, 462, 1044, 697, 574, 107, 206, 160, 321];
+vbar('ch-end', { cats: endC.map(c => c.replace(' ', ' ').replace('20', "'")), series: [{ name: 'Contract lots ending', color: '--s3', values: endV }], height: 230, aria: 'Bar chart of contract lots by end date per half-year, 2026 to 2030', label: i => i === 3 ? fmt(endV[i]) : '', tipTitle: i => endC[i] });
+table('tb-end', ['Half-year', 'Lots ending'], endC.map((c, i) => [c, endV[i]]));
+
+// 8 · procedure
+const proc = [['Direct award', 14, 99], ['Open', 94, 2307], ['Restricted', 126, 45], ['Negotiated', 171, 141]];
+document.getElementById('hb-proc').innerHTML = proc.map(([n, v, k]) => `<div class="hrow"><div class="t">${n} <small>n=${fmt(k)}</small></div><div class="track"><div class="bar" style="width:${(v / 171 * 100).toFixed(1)}%"></div></div><div class="v">${v} d</div></div>`).join('');
+
+// 9 · fit-out lead
+const fitC = ['<6 mo', '6–12 mo', '12–18 mo', '18–24 mo', '24–30 mo', '30–36 mo'];
+const fitV = [2, 6, 8, 9, 12, 8];
+vbar('ch-fit', { cats: fitC, series: [{ name: 'Fit-out tenders', color: '--s2', values: fitV }], height: 200, aria: 'Bar chart of lead time from construction tender to fit-out tender', label: i => fmt(fitV[i]), tipTitle: i => fitC[i] + ' after the building tender' });
+table('tb-fit', ['Lead time', 'Fit-out tenders'], fitC.map((c, i) => [c, fitV[i]]));
+
+// 10 · CPV
+const cpv = [['33','Medical equipment & pharma',2135],['45','Construction work',1872],['72','IT services',1493],['38','Lab & precision instruments',1491],['48','Software packages',1387],['42','Industrial machinery',1152],['50','Repair & maintenance',809],['71','Architecture & engineering',712],['39','Furniture & furnishings',704],['34','Transport equipment',630]];
+const cmax = cpv[0][2];
+document.getElementById('hb-cpv').innerHTML = cpv.map(([c, n, v]) => `<div class="hrow"><div class="t"><small>${c}</small>${n}</div><div class="track"><div class="bar" style="width:${(v / cmax * 100).toFixed(1)}%"></div></div><div class="v">${fmt(v)}</div></div>`).join('');
+</script>

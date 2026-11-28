@@ -1,0 +1,359 @@
+{
+  "schema_version": "0.1",
+  "split": "worked_example",
+  "project": {
+    "id": "prj_fi_ikaalinen_vrk",
+    "name": "Valkean ruusun koulun laajennus (uusi yläkoulu)",
+    "aliases": [
+      "Valkean ruusun"
+    ],
+    "buyer": {
+      "name": "Ikaalisten kaupunki",
+      "country": "FI",
+      "nuts": "FI197"
+    },
+    "work_type": "extension",
+    "asset_type": "school",
+    "budget_eur": 4800000,
+    "milestones": [
+      {
+        "stage": "construction_call",
+        "date": "2025-04-16",
+        "evidence_ids": [
+          "ev_ika_call"
+        ]
+      },
+      {
+        "stage": "construction_award",
+        "date": "2025-06-16",
+        "evidence_ids": [
+          "ev_ika_peab"
+        ]
+      },
+      {
+        "stage": "expected_completion",
+        "date": "2026-11-30",
+        "date_is_forecast": true,
+        "evidence_ids": [
+          "ev_ika_peab"
+        ]
+      },
+      {
+        "stage": "political_decision",
+        "date": "2025-04-30",
+        "evidence_ids": [
+          "ev_ika_yle"
+        ]
+      },
+      {
+        "stage": "expected_completion",
+        "date": "2026-11-30",
+        "date_is_forecast": true,
+        "evidence_ids": [
+          "ev_ika_yle"
+        ]
+      },
+      {
+        "stage": "construction_award",
+        "date": "2025-09-06",
+        "evidence_ids": [
+          "ev_ika_award"
+        ]
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "ev_ika_call",
+      "source_type": "procurement_notice",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15867/enotice/23379/",
+      "title": "Valkean ruusun koulun laajennus kvr-urakkana",
+      "publisher": "Hilma",
+      "language": "fi",
+      "published_at": "2025-04-16",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "viran_dataset",
+      "excerpt": "notice_ref hilma:FI:23379_20250416, competition, CPV 45000000/45210000, estimated EUR 5,589,000"
+    },
+    {
+      "id": "ev_ika_peab",
+      "source_type": "other",
+      "url": "https://peab.fi/peab/ajankohtaista/peab-rakentaa-valkean-ruusun-koulun-laajennusosan-ikaalisten-kaupungille/",
+      "title": "Peab rakentaa Valkean Ruusun koulun laajennusosan Ikaalisten kaupungille",
+      "publisher": "Peab",
+      "language": "fi",
+      "published_at": "2025-06-16",
+      "date_basis": "in_document",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "parallel",
+      "snapshot": "cases/sources/a48284471bfa.txt",
+      "excerpt": "Projekti käynnistyy syksyllä 2025 ja valmistuu syksyllä 2026.",
+      "excerpt_en": "The project starts in autumn 2025 and will be completed in autumn 2026.",
+      "facts": [
+        {
+          "key": "supplier",
+          "value": "Peab Oy",
+          "quote": "Peab rakentaa Valkean Ruusun koulun laajennusosan Ikaalisten kaupungille"
+        },
+        {
+          "key": "budget_eur",
+          "value": "4800000",
+          "quote": "Urakkasumma on 4,8 miljoonaa euroa."
+        },
+        {
+          "key": "scope_item",
+          "value": "Mainly two-storey extension, 1,600 m²",
+          "quote": "Uudisrakennus on pääosin kaksikerroksinen ja sen laajuus on yhteensä 1 600 m²."
+        },
+        {
+          "key": "scope_item",
+          "value": "Sized for about 150 lower-secondary pupils",
+          "quote": "Koulu mitoitetaan noin 150 yläkoulun oppilaalle."
+        },
+        {
+          "key": "stage_reached",
+          "value": "construction_award",
+          "quote": "Toteutamme Ikaalisten kaupungille aiemmin rakentamaamme Valkean Ruusun kouluun uuden laajennusosan."
+        },
+        {
+          "key": "expected_completion",
+          "value": "autumn 2026",
+          "quote": "Projekti käynnistyy syksyllä 2025 ja valmistuu syksyllä 2026."
+        },
+        {
+          "key": "other",
+          "value": "published 2025-06-16",
+          "quote": "16.6.2025"
+        }
+      ]
+    },
+    {
+      "id": "ev_ika_yle",
+      "source_type": "local_news",
+      "url": "https://yle.fi/a/74-20174077",
+      "title": "Ikaalisiin rakennetaan uusi yläkoulu – miljoonaurakka alkaa elokuussa",
+      "publisher": "Yle",
+      "language": "fi",
+      "published_at": "2025-07-24",
+      "date_basis": "in_document",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "parallel",
+      "snapshot": "cases/sources/74a21d450316.txt",
+      "excerpt": "Kaksikerroksinen koulu valmistuu Valkean ruusun koulun viereen vuoden kuluttua syksyllä.",
+      "excerpt_en": "The two-storey school will be completed next to Valkea ruusu school a year from now, in the autumn.",
+      "facts": [
+        {
+          "key": "budget_eur",
+          "value": "almost 5000000 (contract sum)",
+          "quote": "Urakkasumma on lähes viisi miljoonaa euroa."
+        },
+        {
+          "key": "decision_date",
+          "value": "2025-04",
+          "quote": "Ikaalisten kaupunginvaltuusto teki yksimielisesti päätöksen uuden yläkoulun rakentamisesta huhtikuussa."
+        },
+        {
+          "key": "scope_item",
+          "value": "12 classrooms, small-group spaces, office space for staff and pupil welfare",
+          "quote": "Laajennusosaan tulee kaksitoista luokkatilaa, pienryhmätiloja sekä toimistotilaa henkilökunnalle ja oppilashuoltoon."
+        },
+        {
+          "key": "scope_item",
+          "value": "Sized for about 150 lower secondary pupils",
+          "quote": "Uusi yläkoulu mitoitetaan yhteensä noin 150 yläkoulun oppilaalle."
+        },
+        {
+          "key": "scope_item",
+          "value": "Concrete frame, wooden facade",
+          "quote": "Rakennuksen runko on betonia ja julkisivu puuta."
+        },
+        {
+          "key": "expected_completion",
+          "value": "autumn 2026",
+          "quote": "Kaksikerroksinen koulu valmistuu Valkean ruusun koulun viereen vuoden kuluttua syksyllä."
+        },
+        {
+          "key": "other",
+          "value": "City also planning a sand-filled artificial turf field for the campus",
+          "quote": "Kaupunki suunnittelee koulukampukselle myös hiekkatekonurmikenttää."
+        },
+        {
+          "key": "other",
+          "value": "published 2025-07-24",
+          "quote": "[meta article:published_time: 2025-07-24T07:27:22+03:00]"
+        }
+      ]
+    },
+    {
+      "id": "ev_ika_city_page",
+      "source_type": "municipal_news",
+      "url": "https://ikaalinen.fi/asuminen-ja-ymparisto/kiinteistot/suunnittelu-ja-rakentaminen/valkean-ruusun-koulun-laajennus/",
+      "title": "Valkean ruusun koulun laajennus",
+      "publisher": "Ikaalisten kaupunki",
+      "language": "fi",
+      "published_at": "2026-11-28",
+      "date_basis": "inferred",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "manual",
+      "snapshot": "cases/sources/56ec3c15db16.txt",
+      "excerpt": "Rakentaminen käynnistyi syksyllä 2025 ja valmistuu syksyllä 2026.",
+      "excerpt_en": "Construction started in autumn 2025 and will be completed in autumn 2026.",
+      "facts": [
+        {
+          "key": "scope_item",
+          "value": "New building, mainly two storeys, total 1,600 m²",
+          "quote": "Uudisrakennus on pääosin kaksikerroksinen ja sen laajuus on yhteensä 1 600 m²."
+        },
+        {
+          "key": "scope_item",
+          "value": "Sized for about 150 lower secondary (yläkoulu) pupils",
+          "quote": "Koulu mitoitetaan noin 150 yläkoulun oppilaalle."
+        },
+        {
+          "key": "supplier",
+          "value": "Peab Oy (KVR contractor)",
+          "quote": "KVR-urakoitsijana toimii Peab Oy"
+        },
+        {
+          "key": "expected_completion",
+          "value": "autumn 2026",
+          "quote": "Rakentaminen käynnistyi syksyllä 2025 ja valmistuu syksyllä 2026."
+        },
+        {
+          "key": "stage_reached",
+          "value": "Under construction",
+          "quote": "Rakentaminen käynnistyi syksyllä 2025 ja valmistuu syksyllä 2026."
+        }
+      ]
+    },
+    {
+      "id": "ev_ika_award",
+      "source_type": "procurement_notice",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15867/enotice/29350/",
+      "title": "Valkean ruusun koulun laajennus kvr-urakkana (award)",
+      "publisher": "Hilma",
+      "language": "fi",
+      "published_at": "2025-09-06",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "viran_dataset",
+      "excerpt": "notice_ref hilma:FI:29350_20250906, award to Peab Oy, 4 bids"
+    }
+  ],
+  "signals": [
+    {
+      "id": "sig_ika_construction",
+      "signal_type": "ST01",
+      "knowable_at": "2025-04-16",
+      "evidence_ids": [
+        "ev_ika_call"
+      ],
+      "rule_trace": [
+        "Construction call on Hilma, CPV 45210000 (buildings), buyer Ikaalisten kaupunki",
+        "Project alias 'Valkean ruusun' taken from the title",
+        "Work type: extension (laajennus)"
+      ]
+    },
+    {
+      "id": "sig_ika_completion",
+      "signal_type": "ST02",
+      "knowable_at": "2025-06-16",
+      "evidence_ids": [
+        "ev_ika_peab"
+      ],
+      "rule_trace": [
+        "The contractor's press release names the project and buyer",
+        "It states a planned completion: 'valmistuu syksyllä 2026' (autumn 2026 -> 2026-11-30)",
+        "Scope: 1,600 m2 new building for about 150 pupils, which needs loose furniture"
+      ]
+    }
+  ],
+  "predictions": [
+    {
+      "id": "pre_ika_furniture",
+      "signal_ids": [
+        "sig_ika_completion"
+      ],
+      "made_as_of": "2025-06-16",
+      "expected": {
+        "cpv_division": "39",
+        "label": "Loose furniture for the new lower-secondary building"
+      },
+      "window": {
+        "earliest": "2026-02-28",
+        "latest": "2026-11-30"
+      },
+      "window_basis": "ST02: expected completion (autumn 2026) minus 0..9 months",
+      "confidence": "medium",
+      "confidence_reasons": [
+        "Completion date stated by the contractor",
+        "Extension creates new rooms that need furniture (17 of 26 extensions in the data were followed by a fit-out tender)"
+      ],
+      "supplier_action": "From September 2025: hand to Viran, contact the city's education office about furniture for the new building.",
+      "triage": [
+        {
+          "as_of": "2025-06-16",
+          "supplier_profile": "sup_demo_furniture_fi",
+          "stage_level": "L4",
+          "timing_anchor": "completion_date",
+          "expected_call": "2026-02-28",
+          "light": "yellow",
+          "reason": "Tender window opens in about 8 months: too early to act."
+        },
+        {
+          "as_of": "2025-09-01",
+          "supplier_profile": "sup_demo_furniture_fi",
+          "stage_level": "L4",
+          "timing_anchor": "completion_date",
+          "expected_call": "2026-02-28",
+          "light": "green",
+          "reason": "Tender window opens within 6 months: hand to Viran."
+        }
+      ]
+    },
+    {
+      "id": "pre_ika_furniture_st01",
+      "signal_ids": [
+        "sig_ika_construction"
+      ],
+      "made_as_of": "2025-04-16",
+      "expected": {
+        "cpv_division": "39",
+        "label": "Loose furniture (from the construction call alone)"
+      },
+      "window": {
+        "earliest": "2026-05-16",
+        "latest": "2027-09-16"
+      },
+      "window_basis": "ST01: construction call + 13..29 months (dataset IQR, matcher_v2)",
+      "confidence": "low"
+    }
+  ],
+  "outcomes": [
+    {
+      "prediction_id": "pre_ika_furniture",
+      "status": "hit",
+      "checked_at": "2026-11-28",
+      "matched_notice_refs": [
+        "hilma:FI:43609_20260313"
+      ],
+      "first_published_at": "2026-03-13",
+      "lead_days": 270,
+      "match_method": "alias_in_title",
+      "verified_by_human": false
+    },
+    {
+      "prediction_id": "pre_ika_furniture_st01",
+      "status": "hit_outside_window",
+      "checked_at": "2026-11-28",
+      "matched_notice_refs": [
+        "hilma:FI:43609_20260313"
+      ],
+      "first_published_at": "2026-03-13",
+      "lead_days": 331,
+      "match_method": "alias_in_title",
+      "verified_by_human": false
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "evidence": {
+    "id": "ev_ika_yle",
+    "source_type": "local_news",
+    "url": "https://yle.fi/a/74-20174077",
+    "title": "Ikaalisiin rakennetaan uusi yläkoulu – miljoonaurakka alkaa elokuussa",
+    "publisher": "Yle",
+    "language": "fi",
+    "published_at": "2025-07-24",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "parallel",
+    "snapshot": "cases/sources/74a21d450316.txt",
+    "excerpt": "Kaksikerroksinen koulu valmistuu Valkean ruusun koulun viereen vuoden kuluttua syksyllä.",
+    "excerpt_en": "The two-storey school will be completed next to Valkea ruusu school a year from now, in the autumn.",
+    "facts": [
+      {
+        "key": "budget_eur",
+        "value": "almost 5000000 (contract sum)",
+        "quote": "Urakkasumma on lähes viisi miljoonaa euroa."
+      },
+      {
+        "key": "decision_date",
+        "value": "2025-04",
+        "quote": "Ikaalisten kaupunginvaltuusto teki yksimielisesti päätöksen uuden yläkoulun rakentamisesta huhtikuussa."
+      },
+      {
+        "key": "scope_item",
+        "value": "12 classrooms, small-group spaces, office space for staff and pupil welfare",
+        "quote": "Laajennusosaan tulee kaksitoista luokkatilaa, pienryhmätiloja sekä toimistotilaa henkilökunnalle ja oppilashuoltoon."
+      },
+      {
+        "key": "scope_item",
+        "value": "Sized for about 150 lower secondary pupils",
+        "quote": "Uusi yläkoulu mitoitetaan yhteensä noin 150 yläkoulun oppilaalle."
+      },
+      {
+        "key": "scope_item",
+        "value": "Concrete frame, wooden facade",
+        "quote": "Rakennuksen runko on betonia ja julkisivu puuta."
+      },
+      {
+        "key": "expected_completion",
+        "value": "autumn 2026",
+        "quote": "Kaksikerroksinen koulu valmistuu Valkean ruusun koulun viereen vuoden kuluttua syksyllä."
+      },
+      {
+        "key": "other",
+        "value": "City also planning a sand-filled artificial turf field for the campus",
+        "quote": "Kaupunki suunnittelee koulukampukselle myös hiekkatekonurmikenttää."
+      },
+      {
+        "key": "other",
+        "value": "published 2025-07-24",
+        "quote": "[meta article:published_time: 2025-07-24T07:27:22+03:00]"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "political_decision",
+      "date": "2025-04-30",
+      "date_is_forecast": false,
+      "quote": "Ikaalisten kaupunginvaltuusto teki yksimielisesti päätöksen uuden yläkoulun rakentamisesta huhtikuussa."
+    },
+    {
+      "stage": "groundbreaking",
+      "date": "2025-08-31",
+      "date_is_forecast": true,
+      "quote": "Ikaalisissa alkaa uuden yläkoulun rakentaminen elokuussa."
+    },
+    {
+      "stage": "expected_completion",
+      "date": "2026-11-30",
+      "date_is_forecast": true,
+      "quote": "Kaksikerroksinen koulu valmistuu Valkean ruusun koulun viereen vuoden kuluttua syksyllä."
+    }
+  ],
+  "about_project": true
+}

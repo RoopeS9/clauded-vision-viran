@@ -1,0 +1,59 @@
+{
+  "evidence": {
+    "id": "ev_noo_tau_2024",
+    "source_type": "municipal_news",
+    "url": "https://www.tuni.fi/fi/tau/ajankohtaista/tampereen-yliopiston-hervannan-kampukselle-rakennetaan-uusi-kokeellisen",
+    "title": "Tampereen yliopiston Hervannan kampukselle rakennetaan uusi kokeellisen tutkimuksen keskittymä",
+    "publisher": "Tampereen yliopisto",
+    "language": "fi",
+    "published_at": "2024-05-07",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "parallel",
+    "snapshot": "cases/sources/9bccffee2b52.txt",
+    "excerpt": "Hervannan kampuksen Sähkötalon peruskorjaus- ja uudisrakennushanke käynnistyy kesäkuussa 2024 ja jatkuu vaiheittain vuoteen 2027 saakka.",
+    "excerpt_en": "The renovation and new construction project of the Sähkötalo building on the Hervanta campus will start in June 2024 and continue in phases until 2027.",
+    "facts": [
+      {
+        "key": "supplier",
+        "value": "SRV",
+        "quote": "Hankkeen urakoitsijana toimii SRV."
+      },
+      {
+        "key": "other",
+        "value": "Contract form: project management contract (projektinjohtourakka)",
+        "quote": "Projektinjohtourakassa pääsemme hyödyntämään myös kokemustamme yhteistoiminnallisista hankkeista, sillä projektille on asetettu useita laadullisia ja toiminnallisia tavoitteita."
+      },
+      {
+        "key": "scope_item",
+        "value": "Renovation and new construction of Sähkötalo; new wing focused on laboratory environments",
+        "quote": "Tekniikan ja luonnontieteiden tiedekunta on pääkäyttäjänä tulevan laboratorioympäristöihin keskittyvän uudisosan tiloissa."
+      },
+      {
+        "key": "expected_completion",
+        "value": "2027 (phased)",
+        "quote": "Hervannan kampuksen Sähkötalon peruskorjaus- ja uudisrakennushanke käynnistyy kesäkuussa 2024 ja jatkuu vaiheittain vuoteen 2027 saakka."
+      },
+      {
+        "key": "other",
+        "value": "published 2024-05-07",
+        "quote": "Julkaistu 7.5.2024"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "groundbreaking",
+      "date": "2024-06-30",
+      "date_is_forecast": true,
+      "quote": "Hervannan kampuksen Sähkötalon peruskorjaus- ja uudisrakennushanke käynnistyy kesäkuussa 2024 ja jatkuu vaiheittain vuoteen 2027 saakka."
+    },
+    {
+      "stage": "expected_completion",
+      "date": "2027-12-31",
+      "date_is_forecast": true,
+      "quote": "Hervannan kampuksen Sähkötalon peruskorjaus- ja uudisrakennushanke käynnistyy kesäkuussa 2024 ja jatkuu vaiheittain vuoteen 2027 saakka."
+    }
+  ],
+  "about_project": true
+}

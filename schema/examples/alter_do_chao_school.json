@@ -1,0 +1,230 @@
+{
+  "schema_version": "0.1",
+  "split": "worked_example",
+  "project": {
+    "id": "prj_pt_alter_escola_pjar",
+    "name": "Requalificação/Ampliação da Escola Básica e Secundária Padre José Agostinho Rodrigues",
+    "aliases": [
+      "Padre José Agostinho Rodrigues"
+    ],
+    "buyer": {
+      "name": "Município de Alter do Chão",
+      "buyer_id": "501132872",
+      "country": "PT",
+      "nuts": "PT186"
+    },
+    "asset_type": "school",
+    "budget_eur": 5520000,
+    "funding": [
+      "PRR (RRF) RE-C06-i09.04, operation 01/C06-i09.04/2023.P8862"
+    ],
+    "milestones": [
+      {
+        "stage": "funding_secured",
+        "date": "2023-04-09",
+        "evidence_ids": [
+          "ev_alt_prr"
+        ]
+      },
+      {
+        "stage": "construction_call",
+        "date": "2024-08-09",
+        "evidence_ids": [
+          "ev_alt_call"
+        ]
+      }
+    ],
+    "work_type": "extension"
+  },
+  "evidence": [
+    {
+      "id": "ev_alt_prr",
+      "source_type": "eu_funding_record",
+      "url": "https://transparencia.gov.pt/pt/fundos-europeus/prr/beneficiarios-projetos/projeto/01/C06-i09.04/2023.P8862",
+      "title": "Projeto PRR: Requalificação/Ampliação da Escola Básica e Secundária Padre José Agostinho Rodrigues",
+      "publisher": "Portal Mais Transparência",
+      "language": "pt",
+      "published_at": "2023-04-09",
+      "date_basis": "page_metadata",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "parallel",
+      "excerpt": "...pretende-se criar um núcleo de aprendizagem, designadamente laboratórios e espaços de experimentação ... com condições tecnológicas e informáticas ... salas dedicadas a componentes laboratoriais, como Físico-Química, Ciências Naturais, TIC, EV e outras valências como Mediateca e Auditório.",
+      "excerpt_en": "A new block will hold labs and experiment spaces with IT facilities: rooms for physics-chemistry, natural sciences, ICT and visual arts, plus a media library and an auditorium.",
+      "facts": [
+        {
+          "key": "funding_eur",
+          "value": 5520000
+        },
+        {
+          "key": "funding_program",
+          "value": "PRR RE-C06-i09 Escolas novas ou renovadas"
+        },
+        {
+          "key": "scope_item",
+          "value": "laboratories"
+        },
+        {
+          "key": "scope_item",
+          "value": "ICT rooms and technological equipment"
+        },
+        {
+          "key": "scope_item",
+          "value": "auditorium and media library"
+        }
+      ]
+    },
+    {
+      "id": "ev_alt_call",
+      "source_type": "procurement_notice",
+      "url": "https://my.alertaconcursospublicos.pt/concursos/73211",
+      "title": "Anúncio de procedimento 16711/2024 – Requalificação Ampliação da Escola Básica e Secundária Padre José Agostinho Rodrigues",
+      "publisher": "Diário da República",
+      "language": "pt",
+      "published_at": "2024-08-09",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "viran_dataset",
+      "excerpt": "notice_ref base_pt:PT:418009398, competition, CPV 45214200-2, preço base 4.986.961,00 EUR",
+      "facts": [
+        {
+          "key": "stage_reached",
+          "value": "construction call"
+        },
+        {
+          "key": "budget_eur",
+          "value": 4986961
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "id": "sig_alt_construction",
+      "signal_type": "ST01",
+      "knowable_at": "2024-08-09",
+      "evidence_ids": [
+        "ev_alt_call"
+      ],
+      "rule_trace": [
+        "Construction call, CPV 45214200 (school buildings), buyer Município de Alter do Chão",
+        "Project alias 'Padre José Agostinho Rodrigues' extracted from the title"
+      ],
+      "modifiers": [
+        "ST04"
+      ]
+    },
+    {
+      "id": "sig_alt_funding_scope",
+      "signal_type": "ST04",
+      "knowable_at": "2023-04-09",
+      "evidence_ids": [
+        "ev_alt_prr"
+      ],
+      "rule_trace": [
+        "PRR register lists the project with EUR 5.52M funding",
+        "Scope text names labs, ICT, auditorium and media library",
+        "Scope maps to CPV 38 (lab), 30 (IT), 32 (AV), 39 (furniture)",
+        "Date comes from page metadata, so this signal is NOT backtest-eligible until an archive snapshot confirms it"
+      ]
+    }
+  ],
+  "predictions": [
+    {
+      "id": "pre_alt_furniture",
+      "signal_ids": [
+        "sig_alt_construction",
+        "sig_alt_funding_scope"
+      ],
+      "made_as_of": "2024-08-09",
+      "expected": {
+        "cpv_division": "39",
+        "label": "School furniture for the renovated and new blocks"
+      },
+      "window": {
+        "earliest": "2025-09-09",
+        "latest": "2027-01-09"
+      },
+      "window_basis": "ST01: construction call + 13..29 months (dataset IQR, matcher_v2)",
+      "confidence": "high",
+      "confidence_reasons": [
+        "Calibrated ST01 lag",
+        "Funding scope names furnished room types",
+        "RRF deadline pulls purchases forward"
+      ]
+    },
+    {
+      "id": "pre_alt_it",
+      "signal_ids": [
+        "sig_alt_construction",
+        "sig_alt_funding_scope"
+      ],
+      "made_as_of": "2024-08-09",
+      "expected": {
+        "cpv_division": "30",
+        "label": "IT equipment for ICT rooms"
+      },
+      "window": {
+        "earliest": "2025-09-09",
+        "latest": "2027-01-09"
+      },
+      "window_basis": "ST01: construction call + 13..29 months (dataset IQR, matcher_v2)",
+      "confidence": "medium"
+    },
+    {
+      "id": "pre_alt_av",
+      "signal_ids": [
+        "sig_alt_construction",
+        "sig_alt_funding_scope"
+      ],
+      "made_as_of": "2024-08-09",
+      "expected": {
+        "cpv_division": "32",
+        "label": "AV equipment for the auditorium and studio"
+      },
+      "window": {
+        "earliest": "2025-09-09",
+        "latest": "2027-01-09"
+      },
+      "window_basis": "ST01: construction call + 13..29 months (dataset IQR, matcher_v2)",
+      "confidence": "medium"
+    }
+  ],
+  "outcomes": [
+    {
+      "prediction_id": "pre_alt_furniture",
+      "status": "hit",
+      "matched_notice_refs": [
+        "base_pt:PT:419962527"
+      ],
+      "first_published_at": "2026-06-01",
+      "lead_days": 661,
+      "match_method": "alias_in_title",
+      "verified_by_human": false,
+      "checked_at": "2026-11-28"
+    },
+    {
+      "prediction_id": "pre_alt_av",
+      "status": "hit",
+      "matched_notice_refs": [
+        "ted:PT:665032-2026"
+      ],
+      "first_published_at": "2026-09-28",
+      "lead_days": 780,
+      "match_method": "alias_in_title",
+      "verified_by_human": false,
+      "checked_at": "2026-11-28"
+    },
+    {
+      "prediction_id": "pre_alt_it",
+      "status": "hit",
+      "matched_notice_refs": [
+        "ted:PT:758706-2026"
+      ],
+      "first_published_at": "2026-11-02",
+      "lead_days": 815,
+      "match_method": "alias_in_title",
+      "verified_by_human": false,
+      "checked_at": "2026-11-28"
+    }
+  ]
+}

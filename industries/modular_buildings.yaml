@@ -1,0 +1,136 @@
+# DRAFT written by onboard_industry.py (claude-opus-5-5). Review every clock and question before use.
+id: modular_buildings
+name: Modular and temporary buildings
+status: draft
+description: Modular classrooms, daycare and office units, rented or sold to Finnish municipalities. Most demand is temporary
+  premises (väistötilat) while a school or daycare is renovated or rebuilt, plus re-tenders when existing rental periods run
+  out.
+cpv_divisions:
+- '44'
+- '45'
+positions:
+- position: module_seller
+  sells_to: public_buyer
+  target:
+    what: The temporary-premises (väistötilat) call for pupils, children or staff moved out of a building being renovated
+      or replaced. It is a rental or purchase of modular units, usually delivered and installed before construction starts.
+      Also the re-tender or extension when an existing modular rental ends.
+    cpv_divisions:
+    - '44'
+    - '45'
+  families:
+  - family: money
+    used: true
+    why: A council decision that releases a renovation or replacement budget commits the municipality to emptying the building.
+      The temporary premises must be in place before construction can start.
+    signals:
+    - ST03
+    clocks:
+    - signal: ST03
+      anchor: political_decision
+      window_months:
+      - 3
+      - 24
+      status: hypothesis
+      source: Derived from the ST03 rule (construction 12..36 months after the decision), with temporary premises tendered
+        roughly 6-12 months before construction starts. Calibrate by matching hankesuunnitelma/valtuusto decisions to later
+        väistötilat calls by the same buyer (normalised name + project word, matcher_v2).
+  - family: change
+    used: true
+    why: The renovation that empties the building creates the need. The construction call dates it, because move-out has to
+      happen before site start. Phased projects create a second move-out.
+    signals:
+    - ST01
+    - ST07
+    clocks:
+    - signal: ST01
+      anchor: construction_call
+      window_months:
+      - -6
+      - 3
+      status: hypothesis
+      source: The temporary-premises call usually precedes or overlaps the construction call, so ST01 catches only the late
+        part of this window. The earlier part relies on the money and intent families. Calibrate on the Viran dataset by matching
+        CPV 45 whole-building renovations to same-buyer CPV 44211/väistötilat notices.
+    - signal: ST07
+      anchor: temporary_premises_needed
+      window_months:
+      - -9
+      - -3
+      status: hypothesis
+      source: 'Set on reasoning only: a stated ''vaihe 2'' / ''2. vaihe'' move-out needs units ordered and installed months
+        ahead. Calibrate on phased school renovations where the move-out date is stated in council reports.'
+  - family: expiry
+    used: true
+    why: Modular rentals run for a fixed period with options. When the period ends and options are used up, or a modular framework
+      ends, the buyer re-tenders, extends or buys the units.
+    signals:
+    - ST05
+    - ST06
+    - ST09
+    clocks:
+    - signal: ST05
+      anchor: contract_end
+      window_months:
+      - -12
+      - -3
+      status: hypothesis
+      source: Registry rule for ST05; timing for modular rentals is not yet backtested. Calibrate on awards with explicit
+        rental end dates in CPV 44211/45.
+    - signal: ST05
+      anchor: framework_end
+      window_months:
+      - -12
+      - -3
+      status: hypothesis
+      source: To be backtested on modular/tilaelementti frameworks using duration_end + renewal_max (KL-Kuntahankinnat, Hansel,
+        regional central purchasing bodies).
+  - family: intent
+    used: true
+    why: Municipalities often publish a Hilma procurement plan or market consultation for väistötilat. This confirms the call
+      and often states unit count and rental period.
+    signals:
+    - ST10
+    clocks:
+    - signal: ST10
+      anchor: plan_published
+      window_months:
+      - 0
+      - 12
+      status: hypothesis
+      source: Registry rule; the dataset prior_info -> call median is 56 days (n=146) across all CPVs. Calibrate on Hilma
+        isPlan notices linked to modular calls via Previous Planning Identifier.
+  buying_route:
+    check_with:
+    - Hilma includesFrameworkAgreement / includesDynamicPurcharingSystem
+    - TED ted_fields framework, duration_end, renewal_max
+    - Active modular / tilaelementti frameworks of KL-Kuntahankinnat, Hansel and regional central purchasing bodies (Tuomi
+      Logistiikka, Numera) covering the buyer (ST09)
+    - 'Construction call documents: whether temporary premises are included in the main contract'
+    none:
+      action: Expect an open call for rental or purchase. Check unit availability for the move-out date and prepare to bid.
+        If temporary premises are inside the main construction contract, approach the bidding contractors instead.
+      loop_to: none
+    framework:
+      action: The units will be a call-off or mini-competition. Partner with a framework holder for this project now, and
+        predict the framework's own re-tender to get on it.
+      loop_to: expiry
+    dps:
+      action: Join the DPS now; it is open to join at any time.
+      loop_to: none
+  actions:
+    yellow: Watch the project. Read council reports and the hankesuunnitelma for the planned move-out date, pupil or child
+      count and renovation length. Check monthly for a construction call or Hilma plan. Pencil in fleet availability.
+    green: Hand to Viran to qualify. Contact the municipality's tilakeskus or project lead before the specification is written,
+      and offer a site survey, a layout for the unit count, and delivery and installation timing that meets the move-out date.
+customer_questions:
+- Which regions or municipalities can you deliver and install in?
+- Do you rent, sell, or both, and what rental periods do you offer?
+- Which unit types do you supply (classrooms, daycare, offices, staff and dining space) and in what capacities?
+- How many units are free in your fleet over the next 24 months, and what is your lead time from order to handover?
+- Which modular or tilaelementti frameworks or DPSs are you on (KL-Kuntahankinnat, Hansel, Tuomi Logistiikka, Numera, others),
+  and when do they end?
+- Which of your current rentals to public buyers end in the next 24 months?
+- Do you also bid as a subcontractor to main contractors when temporary premises sit inside the construction contract?
+- What is the smallest deal worth bidding for (unit count, rental value or duration)?
+- How many months before the call do you need to influence the specification and reserve units?

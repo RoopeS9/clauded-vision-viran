@@ -1,0 +1,75 @@
+{
+  "evidence": {
+    "id": "ev_ika_peab",
+    "source_type": "other",
+    "url": "https://peab.fi/peab/ajankohtaista/peab-rakentaa-valkean-ruusun-koulun-laajennusosan-ikaalisten-kaupungille/",
+    "title": "Peab rakentaa Valkean Ruusun koulun laajennusosan Ikaalisten kaupungille",
+    "publisher": "Peab",
+    "language": "fi",
+    "published_at": "2025-06-16",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "parallel",
+    "snapshot": "cases/sources/a48284471bfa.txt",
+    "excerpt": "Projekti käynnistyy syksyllä 2025 ja valmistuu syksyllä 2026.",
+    "excerpt_en": "The project starts in autumn 2025 and will be completed in autumn 2026.",
+    "facts": [
+      {
+        "key": "supplier",
+        "value": "Peab Oy",
+        "quote": "Peab rakentaa Valkean Ruusun koulun laajennusosan Ikaalisten kaupungille"
+      },
+      {
+        "key": "budget_eur",
+        "value": "4800000",
+        "quote": "Urakkasumma on 4,8 miljoonaa euroa."
+      },
+      {
+        "key": "scope_item",
+        "value": "Mainly two-storey extension, 1,600 m²",
+        "quote": "Uudisrakennus on pääosin kaksikerroksinen ja sen laajuus on yhteensä 1 600 m²."
+      },
+      {
+        "key": "scope_item",
+        "value": "Sized for about 150 lower-secondary pupils",
+        "quote": "Koulu mitoitetaan noin 150 yläkoulun oppilaalle."
+      },
+      {
+        "key": "stage_reached",
+        "value": "construction_award",
+        "quote": "Toteutamme Ikaalisten kaupungille aiemmin rakentamaamme Valkean Ruusun kouluun uuden laajennusosan."
+      },
+      {
+        "key": "expected_completion",
+        "value": "autumn 2026",
+        "quote": "Projekti käynnistyy syksyllä 2025 ja valmistuu syksyllä 2026."
+      },
+      {
+        "key": "other",
+        "value": "published 2025-06-16",
+        "quote": "16.6.2025"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "construction_award",
+      "date": "2025-06-16",
+      "date_is_forecast": false,
+      "quote": "Peab rakentaa Valkean Ruusun koulun laajennusosan Ikaalisten kaupungille"
+    },
+    {
+      "stage": "groundbreaking",
+      "date": "2025-11-30",
+      "date_is_forecast": true,
+      "quote": "Projekti käynnistyy syksyllä 2025 ja valmistuu syksyllä 2026."
+    },
+    {
+      "stage": "expected_completion",
+      "date": "2026-11-30",
+      "date_is_forecast": true,
+      "quote": "Projekti käynnistyy syksyllä 2025 ja valmistuu syksyllä 2026."
+    }
+  ],
+  "about_project": true
+}

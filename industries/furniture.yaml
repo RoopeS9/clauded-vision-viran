@@ -1,0 +1,56 @@
+# Few-shot example 1 of 2 for onboard_industry.py. Reviewed by the team.
+id: furniture
+name: Furniture and interiors for public buildings
+status: reviewed
+description: Loose furniture, storage, kitchen equipment and curtains bought when a public building is built, extended or renovated, or through furniture frameworks.
+cpv_divisions: ["39"]
+
+positions:
+  - position: furnisher
+    sells_to: public_buyer
+    target:
+      what: The loose-furniture call for a new, extended or renovated public building
+      cpv_divisions: ["39"]
+    families:
+      - family: money
+        used: false
+        why: The furniture budget sits inside the building budget, so money reaches us through the change family.
+        signals: []
+        clocks: []
+      - family: change
+        used: true
+        why: A building project creates the furniture need; its stated completion date sets the timing.
+        signals: [ST01, ST02]
+        clocks:
+          - { signal: ST02, anchor: expected_completion, window_months: [-9, 0], status: hypothesis,
+              source: "set on worked examples (Neumarkt 0.5, Ikaalinen ~5 months before completion)" }
+          - { signal: ST01, anchor: construction_call, window_months: [13, 29], status: calibrated,
+              source: "n=45 Viran dataset, matcher_v2, middle half" }
+      - family: expiry
+        used: true
+        why: A buyer's furniture framework ending means a new framework tender.
+        signals: [ST05, ST09]
+        clocks:
+          - { signal: ST05, anchor: framework_end, window_months: [-12, -3], status: hypothesis, source: "to be backtested" }
+      - family: intent
+        used: true
+        why: A procurement plan or planned-procurement notice for the fit-out confirms it is coming.
+        signals: [ST10]
+        clocks:
+          - { signal: ST10, anchor: plan_published, window_months: [0, 12], status: hypothesis, source: "to be calibrated" }
+    buying_route:
+      check_with: ["Hilma includesFrameworkAgreement / includesDynamicPurcharingSystem", "TED ted_fields framework", "buyer's or central purchasing body's active furniture frameworks (ST09)"]
+      none: { action: "Expect an open call; prepare to bid.", loop_to: none }
+      framework: { action: "The fit-out will be a call-off. Partner with a framework holder now, and predict the framework's re-tender.", loop_to: expiry }
+      dps: { action: "Join the DPS now; it is open to join at any time.", loop_to: none }
+    actions:
+      yellow: Watch the project; re-check its pages monthly for a completion date.
+      green: Hand to Viran to qualify; contact the buyer's facilities or project lead before the spec is written.
+
+customer_questions:
+  - Which regions (municipalities or NUTS areas) do you deliver to?
+  - Which building types do you furnish (schools, daycare, offices, healthcare, care homes)?
+  - Which furniture frameworks or DPSs are you already on, and with which purchasing bodies?
+  - Do you sell directly to public buyers, or through main contractors or framework holders?
+  - What is the smallest deal worth bidding for?
+  - How many months before a tender do you need to influence the specification?

@@ -1,0 +1,34 @@
+# Supply-chain positions. A position decides WHICH contract a supplier wins from a public project,
+# WHO buys from them, and therefore which signals and clocks apply. The same school renovation
+# creates a different opportunity, at a different time, for each position.
+
+constructor:
+  name: Main contractor / builder
+  contract: The construction contract itself (CPV 45)
+  buyer: Public buyer
+  enters_at: Money and intent (decision, budget, procurement plan) -> construction call
+furnisher:
+  name: Furniture supplier
+  contract: Loose furniture call for the finished building (CPV 39)
+  buyer: Public buyer, or a framework holder when a framework covers the buyer
+  enters_at: Change (construction under way, completion date stated) -> fit-out call
+module_seller:
+  name: Modular / temporary building supplier
+  contract: Temporary premises while a building is renovated or before a new one opens (CPV 44211, 45)
+  buyer: Public buyer
+  enters_at: Change (renovation that empties the building) -> temporary-premises need, before construction starts
+system_integrator:
+  name: AV, IT, security or building-automation integrator
+  contract: A subcontract under the main contractor, or a separate AV/IT call (CPV 32, 30, 35, 48)
+  buyer: Main contractor (design-and-build) or public buyer
+  enters_at: Change (construction award) -> the contractor's subcontract round, or a separate call near completion
+instrument_vendor:
+  name: Scientific instrument vendor
+  contract: A tender for a named instrument (CPV 38)
+  buyer: University, research institute, hospital lab
+  enters_at: Money (grant, infrastructure funding) and change (new lab building)
+supplies_distributor:
+  name: Lab supplies distributor
+  contract: Place on a supplies framework or DPS (CPV 33, 38)
+  buyer: Public buyer via framework or DPS
+  enters_at: Expiry and intent (framework ending, new framework planned)

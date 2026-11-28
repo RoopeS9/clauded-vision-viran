@@ -1,0 +1,75 @@
+{
+  "evidence": {
+    "id": "ev_noo_srv_2024",
+    "source_type": "other",
+    "url": "https://www.srv.fi/srv-yrityksena/ajankohtaista/sijoittajauutinen/srv-toteuttaa-research-hubin-tampereen-sahkotalon-yhteyteen-ja-peruskorjaa-vanhan-rakennuksen-4814210",
+    "title": "SRV toteuttaa Research Hubin Tampereen Sähkötalon yhteyteen ja peruskorjaa vanhan rakennuksen",
+    "publisher": "SRV Yhtiöt Oyj",
+    "language": "fi",
+    "published_at": "2024-05-07",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "parallel",
+    "snapshot": "cases/sources/a7d846abe285.txt",
+    "excerpt": "Uudisosan rakennustyöt aloitetaan syksyllä 2024 ja Research Hub valmistuu kesällä 2026.",
+    "excerpt_en": "Construction of the new building will begin in autumn 2024 and the Research Hub will be completed in summer 2026.",
+    "facts": [
+      {
+        "key": "supplier",
+        "value": "SRV (projektinjohtourakka)",
+        "quote": "SRV ja Suomen Yliopistokiinteistöt Oy ovat allekirjoittaneet projektinjohtourakkasopimuksen Tampereen yliopiston Hervannan kampusalueelle nykyisen Sähkötalon yhteyteen rakennettavasta Research Hub -uudisrakennuksesta ja siihen linkittyvien osien peruskorjaushankkeista."
+      },
+      {
+        "key": "budget_eur",
+        "value": "47000000",
+        "quote": "Toukokuulle kirjattavan sopimuksen kokonaisarvo SRV:lle on noin 47 miljoonaa euroa."
+      },
+      {
+        "key": "scope_item",
+        "value": "New building approx. 8800 gross m², renovation approx. 6900 gross m²",
+        "quote": "Uudisrakennuksen laajuus on noin 8800 bruttoneliömetriä ja peruskorjattava osuus noin 6900 bruttoneliömetriä."
+      },
+      {
+        "key": "scope_item",
+        "value": "Demolition of approx. 12000 gross m² of old property",
+        "quote": "Lisäksi vanhaa kiinteistöä puretaan noin 12000 bruttoneliömetriä."
+      },
+      {
+        "key": "expected_completion",
+        "value": "Research Hub summer 2026; final demolition and yard works spring 2027",
+        "quote": "Viimeiset rakennuspurut ja pihatyöt valmistuvat keväällä 2027."
+      },
+      {
+        "key": "scope_item",
+        "value": "20 kWp rooftop solar system; BREEAM Excellent target for new building",
+        "quote": "Uudisrakennukselle haetaan BREEAM ympäristösertifikaattia tavoitearvosanalla Excellent, ja peruskorjausosalle tasoa Very Good."
+      },
+      {
+        "key": "other",
+        "value": "published 2024-05-07",
+        "quote": "SRV YHTIÖT OYJ SIJOITTAJAUUTINEN 7.5.2024 KLO 13.00"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "construction_award",
+      "date": "2024-05-07",
+      "date_is_forecast": false,
+      "quote": "SRV ja Suomen Yliopistokiinteistöt Oy ovat allekirjoittaneet projektinjohtourakkasopimuksen Tampereen yliopiston Hervannan kampusalueelle nykyisen Sähkötalon yhteyteen rakennettavasta Research Hub -uudisrakennuksesta ja siihen linkittyvien osien peruskorjaushankkeista."
+    },
+    {
+      "stage": "groundbreaking",
+      "date": "2024-08-31",
+      "date_is_forecast": true,
+      "quote": "Hanke käynnistyy peruskorjaustöillä kesällä 2024, jotka kestävät noin vuoden verran."
+    },
+    {
+      "stage": "expected_completion",
+      "date": "2026-08-31",
+      "date_is_forecast": true,
+      "quote": "Uudisosan rakennustyöt aloitetaan syksyllä 2024 ja Research Hub valmistuu kesällä 2026."
+    }
+  ],
+  "about_project": true
+}

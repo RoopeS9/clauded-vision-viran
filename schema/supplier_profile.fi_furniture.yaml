@@ -1,0 +1,9 @@
+# Fictional demo profile: a Finnish school and daycare furniture maker.
+id: sup_demo_furniture_fi
+name: Demo school-furniture maker, Finland
+cpv_divisions: ["39"]
+cpv_exclude: ["39220000"]
+regions: [FI]
+min_value_eur: 30000
+runway_months: { min: 1, max: 6 }
+min_stage_for_green: L3

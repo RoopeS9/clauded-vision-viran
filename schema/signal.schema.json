@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://clauded-vision.local/schema/signal.schema.json",
+  "title": "Pre-tender signal case file",
+  "description": "One case file = one project, the evidence about it, the signals that fired, the predictions they made and (in backtests) what actually happened. Every date that drives a prediction must trace back to a dated Evidence record.",
+  "type": "object",
+  "required": ["schema_version", "project", "evidence", "signals", "predictions"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "0.1" },
+    "split": {
+      "description": "Role of this case. 'test' cases are held out: the verifier applies strict date rules to them. 'worked_example' cases were studied by hand and may never be counted in a score.",
+      "enum": ["train", "test", "worked_example", "live"]
+    },
+    "project": { "$ref": "#/$defs/Project" },
+    "evidence": { "type": "array", "items": { "$ref": "#/$defs/Evidence" }, "minItems": 1 },
+    "signals": { "type": "array", "items": { "$ref": "#/$defs/Signal" } },
+    "predictions": { "type": "array", "items": { "$ref": "#/$defs/Prediction" } },
+    "outcomes": { "type": "array", "items": { "$ref": "#/$defs/Outcome" } }
+  },
+  "$defs": {
+    "Date": { "type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "Id": { "type": "string", "pattern": "^[a-z]{2,4}_[a-z0-9_-]+$" },
+
+    "Evidence": {
+      "description": "One public source document. The atomic unit of proof.",
+      "type": "object",
+      "required": ["id", "source_type", "url", "title", "published_at", "date_basis", "retrieved_at", "retrieved_via", "excerpt"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/Id" },
+        "source_type": {
+          "enum": [
+            "needs_assessment",
+            "council_decision",
+            "council_minutes",
+            "budget_document",
+            "eu_funding_record",
+            "zoning_or_permit",
+            "municipal_news",
+            "local_news",
+            "procurement_notice",
+            "procurement_document",
+            "award_decision_list",
+            "other"
+          ]
+        },
+        "url": { "type": "string", "format": "uri" },
+        "archive_url": { "type": "string", "format": "uri", "description": "Wayback/archive snapshot proving the page existed on published_at. Strongly preferred for backtest evidence." },
+        "title": { "type": "string" },
+        "publisher": { "type": "string" },
+        "language": { "type": "string", "pattern": "^[a-z]{2}$" },
+        "published_at": { "$ref": "#/$defs/Date" },
+        "date_basis": {
+          "description": "How we know published_at. Only 'in_document' and 'archive_snapshot' are allowed as proof in a backtest; page metadata is often the last-modified date.",
+          "enum": ["in_document", "archive_snapshot", "official_register", "page_metadata", "inferred"]
+        },
+        "retrieved_at": { "$ref": "#/$defs/Date" },
+        "retrieved_via": { "enum": ["parallel", "context_dev", "oxylabs", "ted_api", "viran_dataset", "manual"] },
+        "snapshot": { "type": "string", "description": "Path (relative to the project root) of the saved page text. verify.py C16 checks every quote against it." },
+        "excerpt": { "type": "string", "description": "Verbatim quote, original language, that supports the facts extracted from this source." },
+        "excerpt_en": { "type": "string" },
+        "facts": {
+          "description": "Structured facts pulled from this source. Each one is cited by milestones and signals.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["key", "value"],
+            "additionalProperties": false,
+            "properties": {
+              "key": { "enum": ["decision_date", "budget_eur", "funding_eur", "funding_program", "scope_item", "expected_completion", "contract_end", "stage_reached", "supplier", "other"] },
+              "value": { "type": ["string", "number"] },
+              "quote": { "type": "string", "description": "Verbatim words from the source that state this fact." },
+              "note": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+
+    "Project": {
+      "description": "The real-world thing that will create demand: a building, a programme, an expiring contract.",
+      "type": "object",
+      "required": ["id", "name", "aliases", "buyer", "asset_type", "milestones"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/Id" },
+        "name": { "type": "string" },
+        "aliases": { "type": "array", "items": { "type": "string" }, "minItems": 1, "description": "Strings that later tender titles are expected to repeat. Used by the title-match rule." },
+        "buyer": {
+          "type": "object",
+          "required": ["name", "country"],
+          "additionalProperties": false,
+          "properties": {
+            "name": { "type": "string" },
+            "buyer_id": { "type": "string" },
+            "country": { "type": "string", "pattern": "^[A-Z]{2}$" },
+            "nuts": { "type": "string" }
+          }
+        },
+        "work_type": { "enum": ["new_build", "extension", "renovation", "unclear"], "description": "Changes the follow-on lag and likelihood (see ST01 in signal_types.yaml). Classified from title/description keywords and CPV 45453/45454." },
+        "asset_type": { "enum": ["school", "university_building", "hospital", "care_home", "fire_station", "office", "data_centre", "sports_facility", "library", "laboratory", "infrastructure", "service_contract", "other"] },
+        "budget_eur": { "type": "number" },
+        "funding": { "type": "array", "items": { "type": "string" } },
+        "milestones": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["stage", "date", "evidence_ids"],
+            "additionalProperties": false,
+            "properties": {
+              "stage": { "enum": ["needs_identified", "political_decision", "project_release", "funding_secured", "design_contract", "permit", "construction_call", "construction_award", "groundbreaking", "topping_out", "expected_completion", "opening", "contract_start", "contract_end"] },
+              "date": { "$ref": "#/$defs/Date" },
+              "date_is_forecast": { "type": "boolean", "default": false, "description": "True when the source states a planned date (e.g. 'completion autumn 2026'), not a past event." },
+              "evidence_ids": { "type": "array", "items": { "$ref": "#/$defs/Id" }, "minItems": 1 }
+            }
+          }
+        }
+      }
+    },
+
+    "Signal": {
+      "description": "A rule from signal_types.yaml that fired on this project. Must be reproducible from the cited evidence alone.",
+      "type": "object",
+      "required": ["id", "signal_type", "knowable_at", "evidence_ids", "rule_trace"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/Id" },
+        "signal_type": { "type": "string", "pattern": "^ST\\d{2}$" },
+        "knowable_at": { "$ref": "#/$defs/Date", "description": "Latest published_at among the cited evidence. In a backtest it must be before the cutoff." },
+        "evidence_ids": { "type": "array", "items": { "$ref": "#/$defs/Id" }, "minItems": 1 },
+        "rule_trace": { "type": "array", "items": { "type": "string" }, "minItems": 1, "description": "Plain-language steps a judge can follow, e.g. 'construction award CPV 45 found', 'project alias repeated in 2 notices'." },
+        "modifiers": { "type": "array", "items": { "type": "string", "pattern": "^ST\\d{2}$" }, "description": "Signals that raise or lower confidence, e.g. ST06 single-bid incumbent." }
+      }
+    },
+
+    "Prediction": {
+      "type": "object",
+      "required": ["id", "signal_ids", "made_as_of", "expected", "window", "window_basis", "confidence"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/Id" },
+        "signal_ids": { "type": "array", "items": { "$ref": "#/$defs/Id" }, "minItems": 1 },
+        "made_as_of": { "$ref": "#/$defs/Date", "description": "The date the prediction is made from. Nothing published after this date may be used." },
+        "expected": {
+          "type": "object",
+          "required": ["cpv_division", "label"],
+          "additionalProperties": false,
+          "properties": {
+            "cpv_division": { "type": "string", "pattern": "^\\d{2}$" },
+            "cpv_codes": { "type": "array", "items": { "type": "string" } },
+            "label": { "type": "string" },
+            "value_range_eur": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 }
+          }
+        },
+        "window": {
+          "type": "object",
+          "required": ["earliest", "latest"],
+          "additionalProperties": false,
+          "properties": { "earliest": { "$ref": "#/$defs/Date" }, "latest": { "$ref": "#/$defs/Date" } }
+        },
+        "window_basis": { "type": "string", "description": "How the window was computed, e.g. 'ST01: construction call + 13..29 months (dataset IQR)'. Must name the signal type whose registry lag was used." },
+        "confidence": { "enum": ["low", "medium", "high"] },
+        "confidence_reasons": { "type": "array", "items": { "type": "string" } },
+        "supplier_action": { "type": "string", "description": "Bonus question: what a supplier should do now, e.g. 'meet facility manager before spec is written'." },
+        "triage": {
+          "description": "History of traffic-light decisions for one supplier profile. Re-evaluated every time new evidence arrives. Computed by the frozen rule in README > Triage, never set by hand.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["as_of", "supplier_profile", "stage_level", "light", "reason"],
+            "additionalProperties": false,
+            "properties": {
+              "as_of": { "$ref": "#/$defs/Date" },
+              "supplier_profile": { "type": "string" },
+              "stage_level": { "enum": ["L0", "L1", "L2", "L3", "L4", "L5"], "description": "Highest evidence stage reached by as_of (see README > Triage)." },
+              "timing_anchor": { "enum": ["decision", "construction", "completion_date", "fitout_heads_up"] },
+              "expected_call": { "$ref": "#/$defs/Date" },
+              "light": { "enum": ["red", "yellow", "green"] },
+              "reason": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+
+    "Outcome": {
+      "description": "Backtest result: did a real tender match the prediction?",
+      "type": "object",
+      "required": ["prediction_id", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "prediction_id": { "$ref": "#/$defs/Id" },
+        "status": { "enum": ["hit", "miss", "open", "hit_outside_window", "covered_by_framework"] },
+        "checked_at": { "$ref": "#/$defs/Date", "description": "Date the outcome was checked. A 'miss' is only allowed once checked_at is past window.latest; before that the status is 'open'." },
+        "matched_notice_refs": { "type": "array", "items": { "type": "string" } },
+        "matched_tender_ids": { "type": "array", "items": { "type": "string" } },
+        "first_published_at": { "$ref": "#/$defs/Date" },
+        "lead_days": { "type": "integer", "description": "first_published_at minus the prediction's made_as_of." },
+        "match_method": { "enum": ["alias_in_title", "buyer_and_cpv", "manual"] },
+        "verified_by_human": { "type": "boolean" }
+      }
+    }
+  }
+}

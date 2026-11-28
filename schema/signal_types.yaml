@@ -1,0 +1,138 @@
+# Signal type registry v0.1
+# Process-based signals: each describes a step in how public demand forms.
+# They are industry-neutral; `follow_on` maps a signal to what gets bought next.
+# Per-industry tuning (AI-assisted, human-checked) only edits `follow_on` and `lag`.
+#
+# status:
+#   calibrated  - lag measured on the Viran dataset (see `lag.source`)
+#   hypothesis  - plausible, not yet measured; must be backtested before we claim it
+
+ST01:
+  name: Construction leads to fit-out
+  stage: construction_award
+  status: calibrated
+  fires_when: A buyer publishes a construction call or award (CPV 45*) for a named building.
+  sources: [procurement_notice, award_decision_list]
+  follow_on:            # CPV division -> what
+    "39": furniture, kitchen, curtains
+    "30": IT hardware
+    "32": AV, telecom
+    "38": lab equipment
+    "33": medical equipment
+    "44": signage, fittings
+    "37": sports equipment
+  match_rule: Same buyer (normalised name) AND a distinctive project-name word repeated in the later title (matcher_v2 below).
+  applies_to: Whole-building tenders (CPV 4521x, 45453, 45454). Low-furniture assets (pools, sports halls, depots, parking, bridges) start at low confidence for CPV 39.
+  likelihood: { followed_up: "45/86", rate: 0.52, source: "furniture-relevant whole-building tenders started by 2024, fit-out within 36 months; a floor, older years are thin" }
+  lag: { median_months: 22, iqr_months: [13, 29], n: 45, cap_months: 36, source: "notices.parquet, first construction notice -> first fit-out notice, matcher_v2" }
+  superseded: "v0 strict matcher (3 shared words, 900-day cap): median 17, IQR 8-23, n=50. Missed most fit-outs; do not use."
+  by_work_type:         # matcher v2: normalized buyer name + distinctive project-name token, lag <= 36 months
+    extension:  { followed_up: "17/26", median_lag_months: 21 }
+    renovation: { followed_up: "16/41", median_lag_months: 24 }
+    new_build:  { followed_up: "18/33", median_lag_months: 24 }
+    note: >
+      Whole-building tenders started by 2024. Rates are floors: pre-2025 notices are thin in the dataset.
+      Spot check of new-build matches: ~16 of 18 look right. Supersedes the strict-matcher figures (15-46%, 7-16 months).
+  matcher_v2:
+    buyer: "normalize name (strip accents/punctuation, first 3 words); buyer_id alone splits one municipality into several"
+    title: ">=3 shared 6-char stems, or >=2 incl. one distinctive stem (<0.3% of titles), or one distinctive stem >=6 chars"
+
+ST02:
+  name: Completion date announced
+  stage: expected_completion
+  status: hypothesis
+  fires_when: A press release, news item or council report states a planned completion or opening date.
+  sources: [municipal_news, local_news, council_minutes]
+  cues:
+    de: [Fertigstellung, "soll ... fertiggestellt sein", Bezug, Einzug, Inbetriebnahme]
+    fi: [valmistuu, käyttöönotto, "valmis vuonna"]
+    pt: [conclusão prevista, inauguração, "abertura prevista"]
+    fr: [livraison prévue, ouverture prévue, mise en service]
+    es: [finalización prevista, apertura prevista, puesta en marcha]
+  follow_on: same as ST01
+  lag: { months_before_completion: [0, 9], source: "hypothesis set on worked examples only (Neumarkt: call 0.5 months before completion; Ikaalinen: ~5 months). Calibrate on the training split before scoring." }
+
+ST03:
+  name: Political decision with budget
+  stage: political_decision
+  status: hypothesis
+  fires_when: Council minutes or a decision list approve a project, a project release or a cost release.
+  sources: [council_decision, council_minutes, budget_document]
+  cues:
+    de: [Projektfreigabe, Kostenfreigabe, Stadtratsbeschluss, Haushalt]
+    fi: [hankesuunnitelma, valtuusto hyväksyi, talousarvio, investointiohjelma]
+    pt: [deliberação, aprovado em reunião de câmara, orçamento municipal]
+    fr: [délibération du conseil municipal, budget primitif, autorisation de programme]
+  follow_on: { "71": design and engineering, "45": construction }
+  lag: { rule: "design 0..12 months, construction 12..36 months", source: "to be calibrated" }
+
+ST04:
+  name: EU funding granted with scope
+  stage: funding_secured
+  status: hypothesis
+  fires_when: An EU funding register (RRF/PRR, ERDF, Interreg) lists a project and its scope.
+  sources: [eu_funding_record]
+  note: RRF money must be spent by Aug 2026, which pulls tenders forward. Scope text often names the equipment directly.
+  follow_on: from the scope text (e.g. "laboratórios", "TIC", "auditório" -> 38, 30, 32)
+  lag: { rule: "bounded by programme deadline", source: "to be calibrated" }
+
+ST05:
+  name: Contract runs out
+  stage: contract_end
+  status: calibrated
+  fires_when: An award gives contract_end, or contract_start + duration, and renewals are used up.
+  sources: [procurement_notice, viran_dataset]
+  follow_on: same CPV as the expiring contract
+  lag: { rule: "re-tender 3..12 months before contract_end", source: "5,545 lots with explicit end dates; timing to be backtested" }
+
+ST06:
+  name: Single-bid incumbent (modifier)
+  stage: contract_end
+  status: calibrated
+  fires_when: The expiring award received exactly one bid.
+  effect: Raises the commercial value of ST05. 36% of awards with a bid count were single-bid.
+
+ST07:
+  name: Future phase mentioned in documents
+  stage: any
+  status: hypothesis
+  fires_when: Tender documents mention a later phase, option or planned extension.
+  sources: [procurement_document]
+  cues:
+    any: ["phase 2", "2. Bauabschnitt", "2. BA", "vaihe 2", "2.ª fase", "seconde tranche", option, Option]
+  follow_on: same buyer, related CPV
+
+ST09:
+  name: Framework coverage (modifier)
+  stage: any
+  status: calibrated
+  fires_when: The buyer, or a central purchasing body it uses, has an active framework for the predicted CPV.
+  sources: [procurement_notice, viran_dataset]
+  fields: "ted_fields.framework (none | fa-wo-rc | fa-w-rc | fa-mix), duration_end, renewal_max"
+  effect: >
+    Lowers the chance that a project fit-out becomes a public call. Fit-out may be a call-off:
+    fa-wo-rc goes straight to the framework holder; fa-w-rc is a mini-competition open only to holders.
+    For suppliers outside the framework, the light becomes yellow at most, and an ST05 prediction is
+    created for the framework's own re-tender (duration_end and renewal_max give the timing).
+  data: "42% of furniture calls on TED (91 of 215) are frameworks; NO 18/23, SE 10/13, NL 9/10, FR 14/24, DE 1/16, FI 3/11"
+  finland: "Central purchasing bodies: Hansel (state), KL-Kuntahankinnat, regional ones such as Tuomi Logistiikka and Numera"
+
+ST08:
+  name: Needs assessment published
+  stage: needs_identified
+  status: hypothesis
+  fires_when: A buyer publishes a needs plan (fire service plan, school network plan, hospital strategy).
+  sources: [needs_assessment, council_minutes]
+  cues:
+    de: [Bedarfsplan, Feuerwehrbedarfsplan, Schulentwicklungsplan, Machbarkeitsstudie]
+    fi: [palveluverkkoselvitys, tarveselvitys]
+  lag: { rule: "years; useful for account planning, not for a dated prediction" }
+
+ST10:
+  name: Procurement planned
+  stage: plan_published
+  status: hypothesis
+  fires_when: A buyer publishes a procurement plan, planned-procurement (prior information) notice or market consultation.
+  sources: [procurement_notice]
+  note: Hilma's search index carries procurement plans (isPlan) and links calls to them ("Previous Planning Identifier"). Kauramäki had a planned-procurement notice on 15 Mar 2026, two months before its call.
+  lag: { rule: "call 0..12 months after the plan", source: "to be calibrated; dataset prior_info -> call median 56 days (n=146)" }

@@ -1,0 +1,309 @@
+"""Each test breaks one rule on a known-good case and checks that the verifier catches it."""
+import copy
+import json
+import os
+import sys
+
+import pytest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+import verify  # noqa: E402
+
+DATASET = os.path.join(ROOT, "..", "Data", "win-before-the-tender-drops", "data", "notices.parquet")
+
+
+@pytest.fixture(scope="module")
+def ctx():
+    return verify.build_context(None)
+
+
+def load(name):
+    with open(os.path.join(ROOT, "schema", "examples", name)) as f:
+        return json.load(f)
+
+
+@pytest.fixture
+def alter():
+    return load("alter_do_chao_school.json")
+
+
+@pytest.fixture
+def neu():
+    return load("neumarkt_fire_station.json")
+
+
+def codes(findings, level="FAIL"):
+    return {f.code for f in findings if f.level == level}
+
+
+# --- the good cases pass ---
+
+def test_examples_have_no_failures(ctx, alter, neu):
+    assert codes(verify.verify_case(alter, ctx)) == set()
+    assert codes(verify.verify_case(neu, ctx)) == set()
+
+
+def test_registry_passes(ctx):
+    assert verify.check_registry(ctx.registry) == []
+
+
+# --- each broken rule is caught ---
+
+def test_schema_violation(ctx, alter):
+    alter["evidence"][0]["date_basis"] = "a hunch"
+    assert "C01" in codes(verify.verify_case(alter, ctx))
+
+
+def test_dangling_reference(ctx, alter):
+    alter["signals"][0]["evidence_ids"] = ["ev_does_not_exist"]
+    assert "C02" in codes(verify.verify_case(alter, ctx))
+
+
+def test_unknown_signal_type(ctx, alter):
+    alter["signals"][0]["signal_type"] = "ST99"
+    assert "C03" in codes(verify.verify_case(alter, ctx))
+
+
+def test_knowable_at_must_match_evidence(ctx, alter):
+    alter["signals"][0]["knowable_at"] = "2024-01-01"
+    assert "C04" in codes(verify.verify_case(alter, ctx))
+
+
+def test_retrieved_before_published(ctx, alter):
+    alter["evidence"][0]["retrieved_at"] = "2020-01-01"
+    assert "C05" in codes(verify.verify_case(alter, ctx))
+
+
+def test_future_evidence_is_rejected(ctx, neu):
+    # predicting as of 2023 with a signal that only became knowable in 2026
+    neu["predictions"][0]["signal_ids"] = ["sig_neu_completion", "sig_neu_interior_trades"]
+    assert "C06" in codes(verify.verify_case(neu, ctx))
+
+
+def test_page_metadata_date_fails_in_test_split(ctx, alter):
+    assert "C07" not in codes(verify.verify_case(alter, ctx))  # only a warning for worked examples
+    alter["split"] = "test"
+    assert "C07" in codes(verify.verify_case(alter, ctx))
+
+
+def test_hypothesis_rule_cannot_be_scored(ctx, neu):
+    neu["split"] = "test"
+    assert "C08" in codes(verify.verify_case(neu, ctx))
+
+
+def test_window_rule_must_name_a_used_signal(ctx, alter):
+    alter["predictions"][0]["window_basis"] = "ST05: contract end + 13..29 months"
+    assert "C08" in codes(verify.verify_case(alter, ctx))
+
+
+def test_window_must_use_frozen_registry_lag(ctx, alter):
+    p = alter["predictions"][0]
+    p["window_basis"] = "ST01: construction call + 8..23 months"
+    p["window"] = {"earliest": "2025-04-09", "latest": "2026-07-09"}
+    assert "C10" in codes(verify.verify_case(alter, ctx))
+
+
+def test_window_dates_must_follow_the_rule(ctx, alter):
+    alter["predictions"][0]["window"]["latest"] = "2027-06-30"  # widened by hand
+    assert "C10" in codes(verify.verify_case(alter, ctx))
+
+
+def test_hit_must_be_inside_window(ctx, alter):
+    o = alter["outcomes"][0]
+    o["first_published_at"] = "2027-03-01"
+    o["lead_days"] = 934
+    assert "C11" in codes(verify.verify_case(alter, ctx))
+
+
+def test_lead_days_are_recomputed(ctx, alter):
+    alter["outcomes"][0]["lead_days"] = 999
+    assert "C11" in codes(verify.verify_case(alter, ctx))
+
+
+def test_no_miss_before_window_closes(ctx, alter):
+    alter["outcomes"][0] = {"prediction_id": "pre_alt_furniture", "status": "miss", "checked_at": "2026-11-28"}
+    assert "C11" in codes(verify.verify_case(alter, ctx))
+
+
+def test_framework_excuse_needs_st09(ctx, alter):
+    alter["outcomes"][0] = {"prediction_id": "pre_alt_furniture", "status": "covered_by_framework"}
+    assert "C11" in codes(verify.verify_case(alter, ctx))
+
+
+def test_triage_light_must_follow_rule(ctx, neu):
+    neu["predictions"][0]["triage"] = [{
+        "as_of": "2023-09-22", "supplier_profile": "sup_demo_furniture_bavaria", "stage_level": "L4",
+        "timing_anchor": "completion_date", "expected_call": "2026-08-31",
+        "light": "green",  # 35 months out: the rule says yellow
+        "reason": "hand-placed",
+    }]
+    assert "C14" in codes(verify.verify_case(neu, ctx))
+    neu["predictions"][0]["triage"][0]["light"] = "yellow"
+    assert "C14" not in codes(verify.verify_case(neu, ctx))
+
+
+def test_triage_green_inside_runway(ctx, neu):
+    neu["predictions"][0]["triage"] = [{
+        "as_of": "2026-04-01", "supplier_profile": "sup_demo_furniture_bavaria", "stage_level": "L4",
+        "expected_call": "2026-08-31", "light": "green", "reason": "5 months out",
+    }]
+    assert "C14" not in codes(verify.verify_case(neu, ctx))
+
+
+def test_registry_calibrated_needs_source(ctx):
+    reg = copy.deepcopy(ctx.registry)
+    reg["ST02"]["status"] = "calibrated"
+    reg["ST02"]["lag"] = {"months_before_completion": [0, 9]}
+    assert "R03" in codes(verify.check_registry(reg))
+
+
+def test_scorecard_ignores_worked_examples(alter, neu):
+    assert "no 'test' cases" in verify.scorecard([alter, neu])
+    alter["split"] = "test"
+    assert "hit 3" in verify.scorecard([alter, neu])
+
+
+# --- dataset cross-check (skipped when the parquet isn't present) ---
+
+needs_data = pytest.mark.skipif(not os.path.exists(DATASET), reason="dataset not downloaded")
+
+
+@needs_data
+def test_dataset_examples_match():
+    ctx = verify.build_context(DATASET)
+    for name in ("alter_do_chao_school.json", "neumarkt_fire_station.json"):
+        assert "C12" not in codes(verify.verify_case(load(name), ctx)), name
+
+
+@needs_data
+def test_dataset_catches_wrong_notice(alter):
+    ctx = verify.build_context(DATASET)
+    alter["outcomes"][0]["matched_notice_refs"] = ["ted:PT:000000-2026"]
+    assert "C12" in codes(verify.verify_case(alter, ctx))
+
+
+@needs_data
+def test_dataset_catches_wrong_category(alter):
+    ctx = verify.build_context(DATASET)
+    alter["predictions"][0]["expected"]["cpv_division"] = "33"  # claims medical, notice is furniture
+    assert "C12" in codes(verify.verify_case(alter, ctx))
+
+
+# --- C16: quotes must appear in the saved source ---
+
+def _quote_case(alter, excerpt, fact_quote=None):
+    ev = alter["evidence"][0]
+    ev["retrieved_via"] = "parallel"
+    ev["snapshot"] = "tests/fixtures/peab_ikaalinen.txt"
+    ev["excerpt"] = excerpt
+    ev["facts"] = [{"key": "expected_completion", "value": "2026-11-30", "quote": fact_quote}] if fact_quote else []
+    return alter
+
+
+def test_quote_found_passes(ctx, alter):
+    case = _quote_case(alter, "Projekti käynnistyy syksyllä 2025 ja valmistuu syksyllä 2026.",
+                       "Urakkasumma on 4,8 miljoonaa euroa.")
+    assert "C16" not in codes(verify.verify_case(case, ctx))
+
+
+def test_quote_with_ellipsis_passes(ctx, alter):
+    case = _quote_case(alter, "Toteutamme Ikaalisten kaupungille ... Urakkasumma on 4,8 miljoonaa euroa.")
+    assert "C16" not in codes(verify.verify_case(case, ctx))
+
+
+def test_invented_quote_fails(ctx, alter):
+    case = _quote_case(alter, "Projekti valmistuu keväällä 2026.")  # the source says autumn
+    assert "C16" in codes(verify.verify_case(case, ctx))
+
+
+def test_altered_number_fails(ctx, alter):
+    case = _quote_case(alter, "Projekti käynnistyy syksyllä 2025 ja valmistuu syksyllä 2026.",
+                       "Urakkasumma on 5,8 miljoonaa euroa.")
+    assert "C16" in codes(verify.verify_case(case, ctx))
+
+
+def test_missing_snapshot_fails_in_test_split(ctx, alter):
+    ev = alter["evidence"][0]
+    ev["retrieved_via"] = "parallel"
+    ev.pop("snapshot", None)
+    assert "C16" not in codes(verify.verify_case(alter, ctx))  # warning for worked examples
+    alter["split"] = "test"
+    assert "C16" in codes(verify.verify_case(alter, ctx))
+
+
+# --- C17: a money value must be stated in its quote ---
+
+@pytest.mark.parametrize("quote,value,ok", [
+    ("Urakkasumma on 4,8 miljoonaa euroa.", "4800000", True),
+    ("Korotettu hankebudjetti on 9,95 Me", "9950000", True),
+    ("kokonaishintaan 14 815 000 € alv 0 %.", "14815000", True),
+    ("Urakkasumma on lähes viisi miljoonaa euroa.", "5000000", True),
+    ("Kaupunginhallitus on kuitenkin päättänyt esittää kaupunginvaltuustolle (Kaupunginhallitus, § 149, 19.05.2025),", "9950000", False),
+])
+def test_money_value_must_be_in_quote(ctx, alter, quote, value, ok):
+    ev = alter["evidence"][0]
+    ev.update({"retrieved_via": "parallel", "snapshot": "tests/fixtures/money.txt", "excerpt": quote,
+               "facts": [{"key": "budget_eur", "value": value, "quote": quote}]})
+    path = os.path.join(ROOT, "tests", "fixtures", "money.txt")
+    with open(path, "w") as f:
+        f.write(quote + "\n")
+    warned = "C17" in codes(verify.verify_case(alter, ctx), level="WARN")
+    assert warned is (not ok)
+
+
+# --- industry playbooks ---
+
+import yaml  # noqa: E402
+
+
+@pytest.fixture
+def playbook_ctx(ctx):
+    with open(verify.INDUSTRY_SCHEMA_PATH) as f:
+        schema = json.load(f)
+    with open(verify.POSITIONS_PATH) as f:
+        positions = yaml.safe_load(f)
+    return ctx.registry, positions, schema
+
+
+def load_playbook(name):
+    with open(os.path.join(ROOT, "industries", name)) as f:
+        return yaml.safe_load(f)
+
+
+@pytest.mark.parametrize("name", ["furniture.yaml", "lab_equipment.yaml"])
+def test_playbooks_pass(playbook_ctx, name):
+    assert codes(verify.check_industry(load_playbook(name), *playbook_ctx)) == set()
+
+
+def test_used_family_needs_a_clock(playbook_ctx):
+    ind = load_playbook("furniture.yaml")
+    ind["positions"][0]["families"][1]["clocks"] = []
+    assert "I04" in codes(verify.check_industry(ind, *playbook_ctx))
+
+
+def test_calibrated_clock_must_match_registry(playbook_ctx):
+    ind = load_playbook("furniture.yaml")
+    st01 = [c for c in ind["positions"][0]["families"][1]["clocks"] if c["signal"] == "ST01"][0]
+    st01["window_months"] = [6, 18]
+    assert "I07" in codes(verify.check_industry(ind, *playbook_ctx))
+
+
+def test_hypothesis_signal_cannot_be_called_calibrated(playbook_ctx):
+    ind = load_playbook("furniture.yaml")
+    st02 = [c for c in ind["positions"][0]["families"][1]["clocks"] if c["signal"] == "ST02"][0]
+    st02["status"] = "calibrated"
+    assert "I07" in codes(verify.check_industry(ind, *playbook_ctx))
+
+
+def test_framework_loop_needs_expiry(playbook_ctx):
+    ind = load_playbook("furniture.yaml")
+    exp = ind["positions"][0]["families"][2]
+    exp.update({"used": False, "signals": [], "clocks": []})
+    assert "I08" in codes(verify.check_industry(ind, *playbook_ctx))
+
+
+def test_unknown_position(playbook_ctx):
+    ind = load_playbook("furniture.yaml")
+    ind["positions"][0]["position"] = "wizard"
+    assert "I02" in codes(verify.check_industry(ind, *playbook_ctx))

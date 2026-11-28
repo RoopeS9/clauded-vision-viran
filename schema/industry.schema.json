@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://clauded-vision.local/schema/industry.schema.json",
+  "title": "Industry playbook",
+  "description": "How public demand for one product reaches a supplier, per supply-chain position. Four signal families (money, change, expiry, intent) each carry a clock; the buying-route check can loop back to expiry. Drafts from onboard_industry.py start with every clock as a hypothesis.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "status", "description", "cpv_divisions", "positions", "customer_questions"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+    "name": { "type": "string" },
+    "status": { "enum": ["draft", "reviewed"], "description": "draft = machine-written, not yet approved by a person" },
+    "description": { "type": "string" },
+    "cpv_divisions": { "type": "array", "items": { "type": "string", "pattern": "^\\d{2}$" }, "minItems": 1 },
+    "positions": { "type": "array", "items": { "$ref": "#/$defs/Position" }, "minItems": 1 },
+    "customer_questions": {
+      "type": "array", "items": { "type": "string" },
+      "description": "What to ask a new customer before the playbook can run for them (regions, frameworks they're on, minimum deal size...)"
+    }
+  },
+  "$defs": {
+    "Position": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["position", "sells_to", "target", "families", "buying_route", "actions"],
+      "properties": {
+        "position": { "type": "string", "description": "id from industries/positions.yaml" },
+        "sells_to": { "enum": ["public_buyer", "main_contractor", "framework_holder", "integrator"] },
+        "target": {
+          "type": "object", "additionalProperties": false, "required": ["what", "cpv_divisions"],
+          "properties": {
+            "what": { "type": "string", "description": "The contract this position wins, e.g. 'loose furniture call for the new building'" },
+            "cpv_divisions": { "type": "array", "items": { "type": "string", "pattern": "^\\d{2}$" } }
+          }
+        },
+        "families": { "type": "array", "items": { "$ref": "#/$defs/Family" }, "minItems": 4, "maxItems": 4 },
+        "buying_route": { "$ref": "#/$defs/BuyingRoute" },
+        "actions": {
+          "type": "object", "additionalProperties": false, "required": ["yellow", "green"],
+          "properties": {
+            "yellow": { "type": "string", "description": "What the supplier does while a project is watched" },
+            "green": { "type": "string", "description": "What happens when it's handed to Viran and the supplier" }
+          }
+        }
+      }
+    },
+    "Family": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["family", "used", "why", "signals", "clocks"],
+      "properties": {
+        "family": { "enum": ["money", "change", "expiry", "intent"] },
+        "used": { "type": "boolean" },
+        "why": { "type": "string", "description": "One line: why this family does or doesn't create demand for this position" },
+        "signals": { "type": "array", "items": { "type": "string", "pattern": "^ST\\d{2}$" } },
+        "clocks": { "type": "array", "items": { "$ref": "#/$defs/Clock" } }
+      }
+    },
+    "Clock": {
+      "description": "When the target tender is expected, in months relative to an anchor date. [-9, 0] on expected_completion = from 9 months before completion up to completion.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["signal", "anchor", "window_months", "status", "source"],
+      "properties": {
+        "signal": { "type": "string", "pattern": "^ST\\d{2}$" },
+        "anchor": { "enum": ["political_decision", "funding_secured", "plan_published", "construction_call", "construction_award", "expected_completion", "temporary_premises_needed", "contract_end", "framework_end"] },
+        "window_months": { "type": "array", "items": { "type": "integer" }, "minItems": 2, "maxItems": 2 },
+        "status": { "enum": ["calibrated", "hypothesis"] },
+        "source": { "type": "string" }
+      }
+    },
+    "BuyingRoute": {
+      "description": "Check how the buyer will purchase. A framework sends the position back to the expiry family (the loop): predict when the framework re-tenders and get on it then.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["check_with", "none", "framework", "dps"],
+      "properties": {
+        "check_with": { "type": "array", "items": { "type": "string" }, "description": "Where the route is read, e.g. 'Hilma includesFrameworkAgreement', 'TED ted_fields framework'" },
+        "none": { "$ref": "#/$defs/RouteOutcome" },
+        "framework": { "$ref": "#/$defs/RouteOutcome" },
+        "dps": { "$ref": "#/$defs/RouteOutcome" }
+      }
+    },
+    "RouteOutcome": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["action", "loop_to"],
+      "properties": {
+        "action": { "type": "string" },
+        "loop_to": { "enum": ["none", "expiry"], "description": "'expiry' = create a new prediction for the framework/DPS's own re-tender" }
+      }
+    }
+  }
+}

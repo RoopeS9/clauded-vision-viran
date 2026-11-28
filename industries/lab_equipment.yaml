@@ -1,0 +1,90 @@
+# Few-shot example 2 of 2 for onboard_industry.py. Reviewed by the team.
+id: lab_equipment
+name: Laboratory instruments and supplies
+status: reviewed
+description: Scientific instruments, lab furniture and consumables bought by universities, research institutes and hospital labs.
+cpv_divisions: ["38", "33"]
+
+positions:
+  - position: instrument_vendor
+    sells_to: public_buyer
+    target:
+      what: A tender for a named instrument or an equipment package for a new lab
+      cpv_divisions: ["38"]
+    families:
+      - family: money
+        used: true
+        why: Research-infrastructure grants and EU funding name the equipment before any tender exists.
+        signals: [ST04, ST03]
+        clocks:
+          - { signal: ST04, anchor: funding_secured, window_months: [3, 18], status: hypothesis, source: "to be calibrated; funding programme deadlines cap it" }
+      - family: change
+        used: true
+        why: A new or renovated lab building needs instruments and lab furniture.
+        signals: [ST01, ST02]
+        clocks:
+          - { signal: ST02, anchor: expected_completion, window_months: [-9, 3], status: hypothesis, source: "instruments often arrive after handover" }
+          - { signal: ST01, anchor: construction_call, window_months: [13, 29], status: calibrated, source: "n=45 Viran dataset, matcher_v2 (all fit-out)" }
+      - family: expiry
+        used: false
+        why: Instruments are one-off purchases; they are not renewed on a contract cycle.
+        signals: []
+        clocks: []
+      - family: intent
+        used: false
+        why: Instrument tenders rarely have a separate plan notice; the grant is the plan.
+        signals: []
+        clocks: []
+    buying_route:
+      check_with: ["Hilma/TED notice type and lot structure", "grant text: named instrument or package"]
+      none: { action: "Expect an open call per instrument; meet the research group before the spec is written.", loop_to: none }
+      framework: { action: "Rare for instruments; if a framework covers it, partner with a holder (the supplies_distributor position tracks re-tenders).", loop_to: none }
+      dps: { action: "Join the DPS.", loop_to: none }
+    actions:
+      yellow: Track the grant and the building; note the named research groups.
+      green: Hand to Viran; the instrument spec is being written now.
+
+  - position: supplies_distributor
+    sells_to: framework_holder
+    target:
+      what: A place on a lab-supplies framework or DPS
+      cpv_divisions: ["33", "38"]
+    families:
+      - family: money
+        used: false
+        why: Consumables run on operating budgets, not dated grants.
+        signals: []
+        clocks: []
+      - family: change
+        used: false
+        why: A new building adds volume to existing frameworks rather than a new tender.
+        signals: []
+        clocks: []
+      - family: expiry
+        used: true
+        why: The current supplies framework ending is the opening.
+        signals: [ST05, ST09]
+        clocks:
+          - { signal: ST05, anchor: framework_end, window_months: [-12, -3], status: hypothesis, source: "to be backtested" }
+      - family: intent
+        used: true
+        why: A plan or market consultation for the next framework.
+        signals: [ST10]
+        clocks:
+          - { signal: ST10, anchor: plan_published, window_months: [0, 12], status: hypothesis, source: "to be calibrated" }
+    buying_route:
+      check_with: ["Hilma includesFrameworkAgreement / includesDynamicPurcharingSystem", "TED ted_fields framework, duration_end, renewal_max"]
+      none: { action: "Unusual for supplies; bid the open call.", loop_to: none }
+      framework: { action: "Get on it at the re-tender: predict the date from duration_end + renewals.", loop_to: expiry }
+      dps: { action: "Join the DPS now.", loop_to: none }
+    actions:
+      yellow: Track framework end dates and renewal options.
+      green: Hand to Viran; prepare the framework bid.
+
+customer_questions:
+  - Which instrument types or product lines do you sell?
+  - Which universities, institutes or hospital districts are you already selling to?
+  - Which supplies frameworks or DPSs are you on, and when do they end?
+  - Which funding programmes do your customers use (research-infrastructure grants, EU funds)?
+  - What is the smallest deal worth bidding for?
+  - How many months before a tender do you need to reach the research group?
