@@ -34,11 +34,11 @@ Steps, first that applies wins (ORDER):
                                                                               -> DPS / FRAMEWORK_CALL_OFF
   4 joint_central_used   an active central/joint system of the line that the buyer used (a past call-off links to it or
                          repeats its name)                                          -> DPS if a DPS, else FRAMEWORK_CALL_OFF
-  5 own_calls            own furniture contract notices (no system flag, not plans) at any date, or own OPEN awards of
-                         the last 4 years                                           -> OPEN
-  6 joint_central_named  an active central/joint system of the line whose eForms XML lists the buyer as a contracting party
+  5 joint_central_named  an active central/joint system of the line whose eForms XML lists the buyer as a contracting party
                          (or whose text names the buyer: ID, or the name minus its last 3 letters)
                                                                               -> DPS if a DPS, else FRAMEWORK_CALL_OFF
+  6 own_calls            own furniture contract notices (no system flag, not plans) at any date, or own OPEN awards of
+                         the last 4 years                                           -> OPEN
   7 lease                a construction notice matches LEASE_WORDS (elinkaarihanke/-malli/-urakka/-palvelu/-tuottaja/
                          -vastuu/-sopimus/-toteutus, (kiinteistö)leasing, vuokrahankinta, vuokramalli, PPP; not
                          'elinkaaritaloudellinen')                                  -> LEASE_OR_LIFECYCLE
@@ -76,7 +76,8 @@ LEASE_WORDS = re.compile(
 SENT = re.compile(r"(?<=[.!?;])\s+|\s+\|\|\s+")
 
 # rule order: the first step that applies wins (decided on train, eval_v3/TRAIN.md)
-ORDER = ("inside", "own_system", "past_calloff", "joint_central_used", "own_calls", "joint_central_named", "lease")
+ORDER = ("inside", "own_system", "past_calloff", "joint_central_used", "joint_central_named", "own_calls", "lease")
+CALLS_YEARS = None  # own_calls: own contract notices of any age (None, frozen) or only the last N years (train variant)
 PAST_MODE = "any"   # "last": only the most recent award decides; "any": the most recent call-off among the awards of the last 4 years
 
 
@@ -85,8 +86,8 @@ BUILDING_CLASS = [  # (class, regex on building_type + name)
     ("library", r"kirjasto|bibliotek|library"),
     ("rescue_station", r"paloasem|pelastusasem|rescue|fire station|räddning"),
     ("hospital_health", r"sairaala|terveys|hyvinvointikesk|sote|hospital|health|sjukhus|psykiatr"),
-    ("care_home", r"hoiva|palvelutalo|palvelukoti|vanhain|care|asumis|koulukoti|lastenkoti"),
     ("daycare", r"päiväko|daycare|varhaiskas|daghem|esikoulu"),
+    ("care_home", r"hoiva|palvelutalo|palvelukoti|vanhain|care_home|care home|asumis|koulukoti|lastenkoti"),
     ("school", r"koulu|school|lukio|kampus|campus|opisto|oppilaitos|skola|gymnas|monitoimitalo"),
 ]
 LINE_WORDS = {  # framework title words that cover each building class (besides generic titles and "julkitila")
@@ -261,7 +262,9 @@ def predict_v3(unit: dict, as_of=None, exclude_procedure=None, exclude_notices=(
             steps[key] = {"route": r, "why": f"{s['scope']} {s['kind'].lower()} '{s['title'][:70]}' by {s['owner']} (until {s['end']}), evidence: {e0['type']} ({e0.get('why') or e0['quote'][:80]})",
                           "evidence": [{"notice": s["notice_ids"][0], "url": s["url"], "quote": s["title"][:160], "end": s["end"], "holders": s["holders"][:10]}] + s["evidence_of_use"][:5]}
     # (e) past own calls / own open purchases -> OPEN
-    calls = [n for n in notes if n.get("mainType") == "ContractNotices" and not n.get("isPlan") and not C._system_flag(n)]
+    calls_since = (ad - dt.timedelta(days=365 * CALLS_YEARS)).isoformat() if CALLS_YEARS else ""
+    calls = [n for n in notes if n.get("mainType") == "ContractNotices" and not n.get("isPlan") and not C._system_flag(n)
+             and n["datePublished"][:10] >= calls_since]
     opens = [n for n, lab in labelled if lab["label"] == "OPEN"]
     if calls or opens:
         n = sorted(calls + opens, key=lambda n: n["datePublished"], reverse=True)[0]

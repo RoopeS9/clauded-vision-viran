@@ -36,7 +36,8 @@ from eval_v3 import rules as R  # noqa: E402
 ROUTES = ["OPEN", "DPS", "FRAMEWORK_CALL_OFF", "INSIDE_CONSTRUCTION_CONTRACT", "LEASE_OR_LIFECYCLE"]
 NOT_SCORED = {"UNKNOWN", "NOT_YET"}
 
-# forced-train buildings with a truth file but no unit in units.json (case files): same unit format
+# forced-train buildings with a truth file but no unit in units.json (case files): same unit format. Ikaalinen (known_) is not
+# here: units.json has it as ikaalisten_valkean_ruusun_koulun_e220 with its own rt_ truth (one building, counted once).
 FALLBACK = {
     "helsinki_kamppi_thk": {"name": "Kampin terveys- ja hyvinvointikeskus", "building_type": "hospital_health", "owner_ids": ["0201256-6"],
                             "user_ids": [], "buyer_names": ["Helsingin kaupunki"], "aliases": ["kampin terveys", "kampin hyvinvointi"],
@@ -44,9 +45,6 @@ FALLBACK = {
     "noodi_research_hub": {"name": "Noodi (Research Hub), Hervanta", "building_type": "school", "owner_ids": ["2844561-8"], "user_ids": [],
                            "buyer_names": ["Tampereen korkeakoulusäätiö sr"], "aliases": ["noodi", "research hub"],
                            "completion": "2026-08-31", "basis": "cases/noodi_research_hub.json expected_completion"},
-    "ikaalinen_valkean_ruusun": {"name": "Valkean ruusun koulun laajennus", "building_type": "school", "owner_ids": ["0203797-4"], "user_ids": [],
-                                 "buyer_names": ["Ikaalisten kaupunki"], "aliases": ["valkean ruusun"],
-                                 "completion": "2026-11-30", "basis": "cases/ikaalinen_school.json expected_completion"},
 }
 # construction notices of the fallback units (CPV 45 notices by the owner naming the building; found 2026-11-29 on train)
 FALLBACK_CONSTRUCTION = {
@@ -226,9 +224,12 @@ def main(argv=None) -> int:
     ap.add_argument("--ids-plus", action="store_true")
     ap.add_argument("--order", default=None)
     ap.add_argument("--past-mode", default=None)
+    ap.add_argument("--calls-years", type=int, default=None)
     ap.add_argument("--shard", default=None, help="k/n: run every n-th unit from the end (parallel cache warm-up)")
     ap.add_argument("--out", default=os.path.join(HERE, ".cache", "train_eval_rows.json"))
     a = ap.parse_args(argv)
+    if a.calls_years:
+        R.CALLS_YEARS = a.calls_years
     rows = run(a.ids_plus, a.order.split(",") if a.order else None, a.past_mode, shard=a.shard)
     s = scores(rows)
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
