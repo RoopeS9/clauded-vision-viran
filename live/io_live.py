@@ -15,7 +15,7 @@ import extract_evidence as ee
 DATA_DIR = os.environ.get("LIVE_DATA_DIR", os.path.join(ROOT, "live", "data"))
 
 FIND_PROMPT = """Find public web pages that can tell when a public building project will be finished, so we can predict \
-when its furniture will be tendered.
+when its {product} will be tendered.
 
 Project: {project}
 Buyer (may be empty): {buyer}
@@ -41,10 +41,10 @@ def _blocks(resp):
     return list(getattr(resp, "content", []) or [])
 
 
-def claude_find(client, project: str, buyer: str, today: dt.date, model: str = FIND_MODEL) -> tuple[str, list[dict]]:
+def claude_find(client, project: str, buyer: str, today: dt.date, model: str = FIND_MODEL, product: str = "furniture") -> tuple[str, list[dict]]:
     """Ask Claude (server-side web search) for sources. Only URLs that really appeared in search results are kept."""
     tools = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 6}]
-    messages = [{"role": "user", "content": FIND_PROMPT.format(project=project, buyer=buyer or "(unknown)", today=today, n=MAX_SOURCES)}]
+    messages = [{"role": "user", "content": FIND_PROMPT.format(project=project, buyer=buyer or "(unknown)", today=today, n=MAX_SOURCES, product=product)}]
     seen: dict[str, dict] = {}
     text = ""
     for _ in range(4):  # pause_turn: the server paused a long search turn, send it back to continue
@@ -74,11 +74,11 @@ def claude_find(client, project: str, buyer: str, today: dt.date, model: str = F
     return found_buyer, picked[:MAX_SOURCES]
 
 
-def make_finder(client, today: dt.date):
+def make_finder(client, today: dt.date, product: str = "furniture"):
     def finder(project, buyer, url):
         if url:
             return buyer, [{"url": url, "title": url, "published_at": None}]
-        return claude_find(client, project, buyer, today)
+        return claude_find(client, project, buyer, today, product=product)
     return finder
 
 
@@ -101,3 +101,8 @@ def make_reader(today: dt.date, extract=None):
 
 def hilma_router(buyer: str, as_of: dt.date) -> dict:
     return br.check(buyer, "39", as_of)
+
+
+def make_router(route_cpv: str = "39"):
+    """Hilma route check for an industry's CPV prefix (industries/<id>.yaml live.route_cpv). Furniture is the original hilma_router."""
+    return lambda buyer, as_of: br.check(buyer, route_cpv, as_of)

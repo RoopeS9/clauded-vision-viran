@@ -12,13 +12,66 @@
     "status": { "enum": ["draft", "reviewed"], "description": "draft = machine-written, not yet approved by a person" },
     "description": { "type": "string" },
     "cpv_divisions": { "type": "array", "items": { "type": "string", "pattern": "^\\d{2}$" }, "minItems": 1 },
+    "match": {
+      "description": "Optional product filter for notices (eval_v3/pipeline.product_match): a title word, or a CPV code when cpv_is_enough, and no excluded title word.",
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "cpv_prefixes": { "type": "array", "items": { "type": "string", "pattern": "^\\d{2,8}$" }, "description": "CPV prefixes used to search Hilma (and to match when cpv_is_enough)" },
+        "cpv_is_enough": { "type": "boolean", "description": "true: a CPV code under cpv_prefixes alone is a match; false: a title word is required" },
+        "exclude_cpv_prefixes": { "type": "array", "items": { "type": "string", "pattern": "^\\d{2,8}$" } },
+        "title_words": { "type": "array", "items": { "type": "string" }, "description": "regex fragments, case-insensitive" },
+        "exclude_title_words": { "type": "array", "items": { "type": "string" }, "description": "regex fragments, case-insensitive; any hit rejects the notice" }
+      }
+    },
     "positions": { "type": "array", "items": { "$ref": "#/$defs/Position" }, "minItems": 1 },
     "customer_questions": {
       "type": "array", "items": { "type": "string" },
       "description": "What to ask a new customer before the playbook can run for them (regions, frameworks they're on, minimum deal size...)"
+    },
+    "live": {
+      "description": "What the live page and pipeline (live/pipeline.py, live/industry.py) read to run this industry. Optional here, required by onboard_industry.py. The window is never set here: its lag comes from the frozen registry.",
+      "type": "object", "additionalProperties": false,
+      "required": ["title", "label", "predicted_cpv_division", "route_cpv", "buyer_country", "completion_signal", "construction_signal"],
+      "properties": {
+        "title": { "type": "string", "description": "Name in the page's industry selector" },
+        "label": { "type": "string", "description": "Noun used in the page text, e.g. 'furniture'" },
+        "status": { "enum": ["draft", "reviewed"], "description": "Overrides the playbook status on the live page" },
+        "predicted_cpv_division": { "type": "string", "pattern": "^\\d{2}$", "description": "Division passed to verify.registry_window and the light rule" },
+        "route_cpv": { "type": "string", "pattern": "^\\d{2,8}$", "description": "CPV prefix handed to buying_route.check" },
+        "buyer_country": { "type": "string", "pattern": "^[A-Z]{2}$" },
+        "completion_signal": { "type": "string", "pattern": "^ST\\d{2}$" },
+        "construction_signal": { "type": "string", "pattern": "^ST\\d{2}$" },
+        "profile_path": { "type": "string", "description": "Repo path of a supplier profile yaml" },
+        "profile": { "$ref": "#/$defs/SupplierProfile", "description": "Inline supplier profile, instead of profile_path" },
+        "draft_notice": { "type": "string" }
+      }
+    },
+    "product_match": {
+      "description": "Which Hilma notices count as this industry's product (same keys as eval_v3.pipeline.industry_match).",
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "cpv_prefixes": { "type": "array", "items": { "type": "string" } },
+        "cpv_is_enough": { "type": "boolean" },
+        "exclude_cpv_prefixes": { "type": "array", "items": { "type": "string" } },
+        "title_words": { "type": "array", "items": { "type": "string" } },
+        "exclude_title_words": { "type": "array", "items": { "type": "string" } }
+      }
     }
   },
   "$defs": {
+    "SupplierProfile": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "name", "cpv_divisions", "regions", "runway_months", "min_stage_for_green"],
+      "properties": {
+        "id": { "type": "string" }, "name": { "type": "string" },
+        "cpv_divisions": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "cpv_exclude": { "type": "array", "items": { "type": "string" } },
+        "regions": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "min_value_eur": { "type": "number" },
+        "runway_months": { "type": "object", "additionalProperties": false, "required": ["min", "max"], "properties": { "min": { "type": "number" }, "max": { "type": "number" } } },
+        "min_stage_for_green": { "enum": ["L0", "L1", "L2", "L3", "L4", "L5"] }
+      }
+    },
     "Position": {
       "type": "object",
       "additionalProperties": false,

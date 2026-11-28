@@ -4,6 +4,13 @@ name: Furniture and interiors for public buildings
 status: reviewed
 description: Loose furniture, storage, kitchen equipment and curtains bought when a public building is built, extended or renovated, or through furniture frameworks.
 cpv_divisions: ["39"]
+# Product filter (eval_v3/pipeline.product_match). Title words and exclusions = route_test/route_predict.loose_furniture
+# (indoor loose furniture; outdoor, fixed, recycled, toys, supplies and lab furniture excluded); CPV 39 is only the search prefix.
+match:
+  cpv_prefixes: ["39"]
+  cpv_is_enough: false
+  title_words: [kaluste, kalustu, huonekalu, möbler, furniture]
+  exclude_title_words: [ulkokalust, ulkotilo, ulkotila, kiintokalust, kierrät, virike, tarvik, aidat, leikkivälin, laboratoriokalust]
 
 positions:
   - position: furnisher
@@ -54,3 +61,23 @@ customer_questions:
   - Do you sell directly to public buyers, or through main contractors or framework holders?
   - What is the smallest deal worth bidding for?
   - How many months before a tender do you need to influence the specification?
+
+# Read by the live page (live/industry.py). The window itself is not here: its lag comes from the frozen registry
+# (ST02 with the Finnish furniture override, ST01), so no playbook can move a window that verify.py checks.
+live:
+  title: Furniture
+  label: furniture
+  predicted_cpv_division: "39"
+  route_cpv: "39"
+  buyer_country: FI
+  completion_signal: ST02
+  construction_signal: ST01
+  profile_path: schema/supplier_profile.fi_furniture.yaml
+
+# Product filter, same rule as buying_route.is_product for CPV 39: a furniture CPV (391*) or a furniture word in the title.
+product_match:
+  cpv_prefixes: ["391"]
+  cpv_is_enough: true
+  title_words: [kaluste, kalustu, huonekalu, irtokalust, möbler, möbel, furniture, sisustu]
+  exclude_cpv_prefixes: []
+  exclude_title_words: []

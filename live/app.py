@@ -24,6 +24,7 @@ sys.path.insert(0, HERE)
 from fastapi import FastAPI, Query, Request  # noqa: E402
 from fastapi.responses import FileResponse, JSONResponse, Response, StreamingResponse  # noqa: E402
 
+import industry as industry_mod  # noqa: E402
 import io_live  # noqa: E402
 import pipeline  # noqa: E402
 
@@ -49,8 +50,11 @@ def sse(event: str, data: dict) -> str:
     return f"event: {event}\ndata: {json.dumps(data, ensure_ascii=False)}\n\n"
 
 
-def match_cached(cache: dict, project: str) -> dict | None:
+def match_cached(cache: dict, project: str, industry: str | None = None) -> dict | None:
+    """A cached run by id, or by project/title text. With `industry`, only that industry's runs are candidates."""
     q = (project or "").strip().lower()
+    if industry:
+        cache = {k: r for k, r in cache.items() if run_industry(r) == industry}
     if q in cache:
         return cache[q]
     for run in cache.values():
@@ -60,12 +64,20 @@ def match_cached(cache: dict, project: str) -> dict | None:
     return None
 
 
+def run_industry(run: dict) -> str:
+    """Caches recorded before the industry parameter are furniture runs."""
+    return run["meta"].get("industry") or industry_mod.DEFAULT_INDUSTRY
+
+
 def replay_stream(run: dict):
     speed = float(os.environ.get("REPLAY_SPEED", "1"))
     for e in run["events"]:
         time.sleep(REPLAY_DELAY.get((e["step"], e["status"]), 0.5) * speed)
         yield sse("step", {**e, "mode": "replay"})
-    yield sse("result", {**run["result"], "mode": "replay"})
+    result = run["result"]
+    if "industry" not in result:   # an old furniture cache: say so, the cached bytes stay as recorded
+        result = {**result, "industry": industry_mod.public_info(run_industry(run))}
+    yield sse("result", {**result, "mode": "replay"})
 
 
 def safe_url(url: str) -> str | None:
@@ -86,7 +98,7 @@ def safe_url(url: str) -> str | None:
     return None
 
 
-def live_stream(project: str, buyer: str, url: str):
+def live_stream(project: str, buyer: str, url: str, industry: str = industry_mod.DEFAULT_INDUSTRY):
     if url and (bad := safe_url(url)):
         yield sse("error", {"message": bad})
         return
@@ -98,8 +110,9 @@ def live_stream(project: str, buyer: str, url: str):
         import anthropic
         today = dt.date.today()
         client = anthropic.Anthropic()
-        gen = pipeline.run_pipeline(project, buyer, url or None, today, finder=io_live.make_finder(client, today),
-                                    reader=io_live.make_reader(today), router=io_live.hilma_router)
+        cfg = industry_mod.live_config(industry)
+        gen = pipeline.run_pipeline(project, buyer, url or None, today, finder=io_live.make_finder(client, today, cfg["label"]),
+                                    reader=io_live.make_reader(today), router=io_live.make_router(cfg["route_cpv"]), industry=industry)
         got_result = False
         last_error = None
         for e in gen:
@@ -172,20 +185,25 @@ def create_app() -> FastAPI:
     def status():
         ok, reason = io_live.keys_status()
         cache = load_cache()
-        return {"live_available": ok, "reason": reason,
-                "cases": [r["meta"] | {"light": r["result"]["light"]} for r in cache.values()]}
+        return {"live_available": ok, "reason": reason, "default_industry": industry_mod.DEFAULT_INDUSTRY,
+                "industries": industry_mod.list_industries(),
+                "cases": [r["meta"] | {"light": r["result"]["light"], "industry": run_industry(r)} for r in cache.values()]}
 
     @app.get("/api/run")
-    def run(project: str = Query(""), buyer: str = Query(""), url: str = Query(""), mode: str = Query("replay")):
+    def run(project: str = Query(""), buyer: str = Query(""), url: str = Query(""), mode: str = Query("replay"),
+            industry: str = Query(industry_mod.DEFAULT_INDUSTRY)):
+        industry = (industry or industry_mod.DEFAULT_INDUSTRY).strip()
+        if industry not in {i["id"] for i in industry_mod.list_industries()}:
+            return JSONResponse({"error": f"unknown industry {industry!r}"}, status_code=400)
         if mode == "replay":
-            found = match_cached(load_cache(), project)
+            found = match_cached(load_cache(), project, industry)
             if not found:
-                return StreamingResponse(iter([sse("error", {"message": f"No cached run matches {project!r}."})]), media_type="text/event-stream")
+                return StreamingResponse(iter([sse("error", {"message": f"No cached {industry.replace('_', ' ')} run matches {project!r}."})]), media_type="text/event-stream")
             stream = replay_stream(found)
         elif mode == "live":
             if not project.strip() and not url.strip():
                 return JSONResponse({"error": "project or url required"}, status_code=400)
-            stream = with_heartbeat(live_stream(project.strip() or url.strip(), buyer.strip(), url.strip()))
+            stream = with_heartbeat(live_stream(project.strip() or url.strip(), buyer.strip(), url.strip(), industry))
         else:
             return JSONResponse({"error": "mode must be live or replay"}, status_code=400)
         return StreamingResponse(stream, media_type="text/event-stream",

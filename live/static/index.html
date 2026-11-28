@@ -69,7 +69,15 @@ input::placeholder { color: color-mix(in srgb, var(--ink) 55%, var(--paper)); }
 .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 @media (max-width: 600px) { .row { grid-template-columns: 1fr; } }
 .actions { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
-.modes { display: inline-flex; border: 1px solid var(--ink); }
+.modes { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--ink); }
+fieldset.field { border: 0; margin: 0; padding: 0; min-width: 0; }
+fieldset.field legend { padding: 0; margin-bottom: 6px; font-weight: 600; }
+.modes .tag { font-weight: 400; margin-left: 6px; }
+.draftnote { border: 1px solid var(--wait); border-left-width: 6px; padding: 12px 16px; background: var(--wash); max-width: 68ch; margin: 0 0 24px; }
+.draftnote b { color: var(--wait); }
+.extra { margin-top: 12px; max-width: 68ch; }
+.extra h4 { margin: 0 0 2px; font-size: 17px; font-weight: 700; }
+.extra ul { margin: 4px 0 0; padding-left: 20px; }
 .modes label { position: relative; display: block; }
 .modes input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
 .modes span { display: block; padding: 10px 18px; min-height: 44px; font-weight: 600; }
@@ -195,10 +203,15 @@ footer.foot { margin-top: 32px; max-width: 68ch; }
 
   <header class="hero">
     <h1>Predict the next tender</h1>
-    <p class="lede">Name a public building project. We read the public traces it leaves, place the window when its furniture tender will be published, check every quote word for word against its source, and say whether to act now.</p>
+    <p class="lede">Name a public building project. We read the public traces it leaves, place the window when its <span id="lede-product">furniture</span> tender will be published, check every quote word for word against its source, and say whether to act now.</p>
   </header>
 
   <form id="f" autocomplete="off">
+    <fieldset class="field">
+      <legend>Industry</legend>
+      <div class="modes" id="industry" role="radiogroup" aria-label="Industry"></div>
+      <p class="notice" id="indnote" role="status" hidden></p>
+    </fieldset>
     <label class="field">Project
       <input type="text" id="project" required placeholder="For example: Mankalan koulun peruskorjaus">
     </label>
@@ -234,7 +247,7 @@ footer.foot { margin-top: 32px; max-width: 68ch; }
 
   <section id="out" aria-labelledby="out-h" hidden></section>
 
-  <footer class="foot muted small">Windows come from schema/signal_types.yaml, the light from rule C14 in verify.py with a demo furniture-maker profile, the buying route from Hilma. Replays are recorded by the same code over saved page snapshots.</footer>
+  <footer class="foot muted small">Windows come from schema/signal_types.yaml, the light from rule C14 in verify.py with a demo supplier profile for the chosen industry, the buying route from Hilma. Replays are recorded by the same code over saved page snapshots.</footer>
 </div>
 
 <script>
@@ -247,13 +260,13 @@ const STEPS = [
   ["decide", "E", "Decide", "Set the traffic light and find the buying route"],
 ];
 const STATE = { pending: "Waiting", running: "Running", done: "Done", error: "Failed" };
-const CASE_ORDER = ["noodi", "ikaalinen", "mankala", "kokkola", "pirha"];
+const CASE_ORDER = ["noodi", "noodi_lab", "ikaalinen", "mankala", "kokkola", "pirha"];
 const ROUTES = {
   FRAMEWORK: "Through a framework", OPEN_CALL: "Open call", OPEN: "Open call", DPS: "Dynamic purchasing system",
   DIRECT: "Direct purchase", UNCLEAR: "No clear route yet", UNKNOWN: "Not known yet", NONE: "Not known yet",
 };
 const $ = (id) => document.getElementById(id);
-let controller = null, timer = null, started = 0, status = { live_available: false, cases: [] }, lastResult = null, animate = true;
+let controller = null, timer = null, started = 0, status = { live_available: false, cases: [], industries: [] }, lastResult = null, animate = true, industry = "furniture";
 
 function h(tag, attrs, ...kids) {
   const e = document.createElement(tag);
@@ -295,10 +308,35 @@ async function loadStatus() {
   const live = $("m-live");
   live.disabled = !status.live_available;
   if (status.live_available) { live.checked = true; $("m-replay").checked = false; }
+  paintIndustries();
   setNote();
+  paintCases();
+}
+function industryInfo(id) { return (status.industries || []).find((i) => i.id === id) || { id, title: id, label: id, status: "reviewed" }; }
+function isDraft(i) { return i && i.status && i.status !== "reviewed"; }
+function paintIndustries() {
+  const box = $("industry"); box.replaceChildren();
+  const list = (status.industries || []).length ? status.industries : [industryInfo("furniture")];
+  if (!list.some((i) => i.id === industry)) industry = status.default_industry || "furniture";
+  for (const i of list) {
+    const r = h("input", { type: "radio", name: "industry", value: i.id, id: "i-" + i.id });
+    r.checked = i.id === industry;
+    r.addEventListener("change", () => { industry = i.id; paintIndustryNote(); paintCases(); setNote(); });
+    box.append(h("label", {}, r, h("span", {}, i.title, isDraft(i) ? h("span", { class: "tag muted", text: "draft" }) : null)));
+  }
+  paintIndustryNote();
+}
+function paintIndustryNote() {
+  const i = industryInfo(industry), n = $("indnote");
+  $("lede-product").textContent = i.label || "furniture";
+  n.hidden = !isDraft(i); n.replaceChildren();
+  if (isDraft(i)) n.append(h("b", { text: "Draft playbook: hypothesis clocks. " }), (i.notice || "").replace(/^Draft playbook: hypothesis clocks\.\s*/, "") + " Furniture results are not affected.");
+}
+function paintCases() {
   const box = $("cases");
   box.replaceChildren();
-  const cases = [...(status.cases || [])].sort((a, b) => (CASE_ORDER.indexOf(a.id) + 99) % 99 - (CASE_ORDER.indexOf(b.id) + 99) % 99);
+  const cases = [...(status.cases || [])].filter((c) => (c.industry || "furniture") === industry).sort((a, b) => (CASE_ORDER.indexOf(a.id) + 99) % 99 - (CASE_ORDER.indexOf(b.id) + 99) % 99);
+  if (!cases.length) box.append(h("li", { class: "muted small", style: "padding:12px 8px" }, "No recorded " + industryInfo(industry).label + " run yet. A live run works when the server has its API keys."));
   for (const c of cases) {
     const b = h("button", { type: "button", class: "case", "data-id": c.id }, h("b", { text: c.title.split(" (")[0] }), fig("as of " + fmt(c.made_as_of)));
     b.addEventListener("click", () => {
@@ -328,7 +366,7 @@ $("f").addEventListener("submit", (ev) => {
 $("backup").addEventListener("click", () => replayBackup());
 function replayBackup() {
   const p = $("project").value.toLowerCase();
-  const cs = status.cases || [];
+  const cs = (status.cases || []).filter((c) => (c.industry || "furniture") === industry);
   const match = cs.find((c) => p && (c.project.toLowerCase().includes(p) || p.includes(c.project.toLowerCase()))) || cs[0];
   if (match) start({ project: match.id, mode: "replay" });
 }
@@ -372,7 +410,7 @@ async function start(q) {
   }, 500);
   $("go").disabled = true;
   $("run").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
-  const params = new URLSearchParams({ project: q.project || "", buyer: q.buyer || "", url: q.url || "", mode: q.mode });
+  const params = new URLSearchParams({ project: q.project || "", buyer: q.buyer || "", url: q.url || "", mode: q.mode, industry });
   try {
     const resp = await fetch("/api/run?" + params, { signal: controller.signal });
     if (!resp.ok) throw new Error("The server answered " + resp.status + ".");
@@ -400,7 +438,7 @@ function handle(block) {
 }
 function showError(msg) {
   const e = $("err"); e.hidden = false; e.replaceChildren(h("p", {}, h("b", { text: "The run stopped. " }), msg));
-  if ((status.cases || []).length) {
+  if ((status.cases || []).some((c) => (c.industry || "furniture") === industry)) {
     const b = h("button", { type: "button", class: "btn", text: "Replay a recorded run" });
     b.addEventListener("click", () => replayBackup()); e.append(b);
   }
@@ -556,13 +594,31 @@ function quoteFig(x) {
       : h("span", { class: "mark bad", text: "Unverified: not found word for word in the saved page, so we do not rely on it" })));
   return f;
 }
+/* optional route fields (coverage, retender): a string, a list, or an object; nothing at all when absent or empty */
+function extraBlock(v, head) {
+  const bits = (x) => {
+    if (x == null || x === "" || x === false) return null;
+    if (Array.isArray(x)) { const l = x.map(bits).filter(Boolean); return l.length ? h("ul", {}, l.map((i) => h("li", {}, i))) : null; }
+    if (typeof x === "object") {
+      const rows = Object.entries(x).filter(([, y]) => y != null && y !== "" && !(Array.isArray(y) && !y.length)).map(([k, y]) =>
+        h("div", {}, h("b", { text: k.replace(/_/g, " ") + ": " }), typeof y === "object" ? bits(y) : String(y)));
+      return rows.length ? h("div", {}, rows) : null;
+    }
+    return document.createTextNode(String(x));
+  };
+  const body = bits(v);
+  return body ? h("div", { class: "extra" }, h("h4", { text: head }), body.nodeType === 3 ? h("p", {}, body) : body) : null;
+}
 function renderResult(r) {
   lastResult = r;
   const out = $("out"); out.hidden = false; out.replaceChildren();
   const q = r.quote_check || { verified: 0, total: 0 };
   const [lname, lk] = LIGHT[r.light] || [r.light, ""];
   out.append(h("div", { class: "res-head" }, h("h2", { id: "out-h", tabindex: "-1", text: r.project }),
-    h("p", { class: "meta muted" }, (r.buyer ? r.buyer + ". " : ""), "Prediction as of ", fig(fmt(r.made_as_of)), r.mode === "replay" ? ", replayed from a recorded run." : ", run live.")));
+    h("p", { class: "meta muted" }, (r.buyer ? r.buyer + ". " : ""), (r.industry && r.industry.title ? r.industry.title + (isDraft(r.industry) ? " (draft). " : ". ") : ""),
+      "Prediction as of ", fig(fmt(r.made_as_of)), r.mode === "replay" ? ", replayed from a recorded run." : ", run live.")));
+  if (r.industry && isDraft(r.industry)) out.append(h("p", { class: "draftnote", role: "note" }, h("b", { text: "Draft playbook: hypothesis clocks. " }),
+    (r.industry.notice || "").replace(/^Draft playbook: hypothesis clocks\.\s*/, "")));
 
   out.append(h("div", { class: "verdict" },
     h("div", { class: "lamps", role: "img", "aria-label": "Traffic light: " + r.light }, ["r", "y", "g"].map((c) => h("div", { class: "lamp " + c + (c === lk ? " on" : "") }))),
@@ -573,15 +629,22 @@ function renderResult(r) {
     h("figcaption", { class: "figcap muted small" }, h("span", { class: "sw", "aria-hidden": "true" }), r.window.basis + ". The hatched band is the predicted window."));
   out.append(fg);
   const hs = r.hindsight;
+  const lab = (r.industry && r.industry.label) || "furniture", refs = hs ? (hs.matched_notice_refs || []) : [];
+  // each matched notice's date is the yyyymmdd after the underscore in its ref (hilma:FI:43988_20260317)
+  const refDates = refs.map((x) => { const m = /_(\d{4})(\d{2})(\d{2})$/.exec(x); return m ? `${m[1]}-${m[2]}-${m[3]}` : null; }).filter(Boolean);
+  const inside = refDates.filter((x) => x >= r.window.earliest && x <= r.window.latest).length, after = refDates.filter((x) => x > r.window.latest).length;
   if (hs) out.append(h("p", { class: "col", style: "margin-top:16px" }, h("b", { text: "What happened afterwards. " }),
-    `The furniture call was published on ${fmt(hs.first_published_at)}` + ((hs.matched_notice_refs || [])[0] ? " (notice " + hs.matched_notice_refs[0].replace(/^hilma:(FI:)?/, "") + ")" : "") + `, ${hs.lead_days} days after the prediction. `,
-    h("span", { class: "mark " + (hs.status === "hit" ? "ok" : "bad"), text: hs.status === "hit" ? "A hit: it landed inside the window." : "A " + String(hs.status).replace(/_/g, " ") + "." }),
+    refs.length > 1 && refDates.length === refs.length
+      ? `${refs.length} ${lab} tenders named this project. The first was published on ${fmt(hs.first_published_at)}, ${hs.lead_days} days after the prediction. ${inside} came inside the window, ${after} after it` + (refs.length - inside - after ? `, ${refs.length - inside - after} before it` : "") + ". "
+      : `The ${lab} call was published on ${fmt(hs.first_published_at)}` + (refs[0] ? " (notice " + refs[0].replace(/^hilma:(FI:)?/, "") + ")" : "") + `, ${hs.lead_days} days after the prediction. `,
+    h("span", { class: "mark " + (hs.status === "hit" ? "ok" : "bad"), text: hs.status === "hit" ? (refs.length > 1 ? "A hit: the first one landed inside the window." : "A hit: it landed inside the window.") : "A " + String(hs.status).replace(/_/g, " ") + "." }),
     h("span", { class: "muted", text: " This comes from the case file and was not known on the prediction date." })));
   drawPlan(r);
 
   const br = r.buying_route || {}, route = h("div", { class: "sect" }, h("h3", { text: "How they buy" }),
     h("p", {}, h("span", { class: "routeword", text: (ROUTES[br.route] || (br.route ? br.route.charAt(0) + br.route.slice(1).toLowerCase().replace(/_/g, " ") : "Unknown")) + ". " }), br.action));
   if (br.as_of) route.append(h("p", { class: "muted small", style: "margin-top:4px" }, "Hilma checked as of ", fig(fmt(br.as_of)), "."));
+  for (const [key, head] of [["coverage", "Coverage"], ["retender", "Re-tender"]]) { const x = extraBlock(br[key], head); if (x) route.append(x); }
   if ((br.evidence || []).length) {
     const ul = h("ul", { class: "ev" });
     for (const n of br.evidence) ul.append(h("li", {}, fig(n.date ? fmt(n.date) : ""), h("span", {}, h("b", { text: n.group + ". " }), n.url ? link(n.url, n.title) : (n.title || ""), n.period ? h("span", { class: "muted", text: "  runs " + n.period.replace("..", " to ") }) : null)));

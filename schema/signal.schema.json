@@ -94,10 +94,14 @@
           "properties": {
             "name": { "type": "string" },
             "buyer_id": { "type": "string" },
+            "user_ids": { "type": "array", "items": { "type": "string", "minLength": 1 }, "uniqueItems": true,
+                          "description": "Business IDs of the organisations that will use the building and may buy for it (e.g. the hospital in a Senaatti building). Optional." },
             "country": { "type": "string", "pattern": "^[A-Z]{2}$" },
             "nuts": { "type": "string" }
           }
         },
+        "owner_ids": { "type": "array", "items": { "type": "string", "minLength": 1 }, "uniqueItems": true,
+                       "description": "Business IDs of the building's owners, when they differ from or add to buyer.buyer_id. Optional." },
         "work_type": { "enum": ["new_build", "extension", "renovation", "unclear"], "description": "Changes the follow-on lag and likelihood (see ST01 in signal_types.yaml). Classified from title/description keywords and CPV 45453/45454." },
         "asset_type": { "enum": ["school", "university_building", "hospital", "care_home", "fire_station", "office", "data_centre", "sports_facility", "library", "laboratory", "infrastructure", "service_contract", "other"] },
         "budget_eur": { "type": "number" },

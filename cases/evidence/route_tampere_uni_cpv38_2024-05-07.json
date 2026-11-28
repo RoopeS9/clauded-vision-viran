@@ -1,0 +1,124 @@
+{
+  "buyer": "Tampereen korkeakoulusäätiö sr",
+  "business_id": "2844561-8",
+  "user_ids": [],
+  "cpv": "38",
+  "as_of": "2024-05-07",
+  "verdict": "OPEN",
+  "action": "The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+  "verdict_v1": "OPEN",
+  "rule": "v1",
+  "last_purchase": [],
+  "own_frameworks_or_dps": [],
+  "joint_frameworks_naming_buyer": [],
+  "procurement_plans": [],
+  "past_open_calls": [
+    {
+      "date": "2024-04-28",
+      "kind": "call",
+      "notice": "2024-008945",
+      "buyer": "",
+      "title": "",
+      "url": "https://tarjouspalvelu.fi/tuni?id=507294&tpk=ab82f592-aa60-4bf2-8830-7bc9e54f6e6e",
+      "type": "ContractNotices"
+    },
+    {
+      "date": "2024-04-19",
+      "kind": "call",
+      "notice": "2024-145213",
+      "buyer": "Tampereen korkeakoulusäätiö sr",
+      "title": "Olosuhdekaappi",
+      "url": "https://tarjouspalvelu.fi/tuni?id=507214&tpk=280012b5-98a9-4b18-a5fc-5feb240326c7",
+      "type": "ContractNotices"
+    },
+    {
+      "date": "2024-03-21",
+      "kind": "call",
+      "notice": "2024-144015",
+      "buyer": "Tampere University Foundation sr",
+      "title": "Parylene coater",
+      "url": "https://tarjouspalvelu.fi/tuni?id=498941&tpk=37e316e3-e1ec-411b-975e-d1414351a955",
+      "type": "ContractNotices"
+    },
+    {
+      "date": "2024-02-23",
+      "kind": "call",
+      "notice": "2024-005950",
+      "buyer": "",
+      "title": "",
+      "url": "https://tarjouspalvelu.fi/tuni?id=494955&tpk=ff645a3b-7297-4181-b713-8c6672eec376",
+      "type": "ContractNotices"
+    },
+    {
+      "date": "2024-02-16",
+      "kind": "call",
+      "notice": "2024-142475",
+      "buyer": "Tampere University Foundation sr",
+      "title": "Time-correlated single-photon counting system (TCSPC)",
+      "url": "https://tarjouspalvelu.fi/tuni?id=495804&tpk=01f8e27b-6530-4c6c-8b48-7f4ac7183b53",
+      "type": "ContractNotices"
+    },
+    {
+      "date": "2024-02-14",
+      "kind": "call",
+      "notice": "2024-005497",
+      "buyer": "",
+      "title": "",
+      "url": "https://tarjouspalvelu.fi/tuni?id=493830&tpk=4911b8f7-b74b-4968-aeda-38c164a2ff9c",
+      "type": "ContractNotices"
+    },
+    {
+      "date": "2024-02-08",
+      "kind": "call",
+      "notice": "2024-142032",
+      "buyer": "Tampere University Foundation sr",
+      "title": "Nanoparticle tracking device (NTA)",
+      "url": "https://tarjouspalvelu.fi/tuni?id=491355&tpk=d7cdd327-bb7a-4726-bbc6-ccb65ba37331",
+      "type": "ContractNotices"
+    },
+    {
+      "date": "2023-12-12",
+      "kind": "call",
+      "notice": "2023-140219",
+      "buyer": "Tampereen korkeakoulusäätiö sr",
+      "title": "Olosuhdekaapit (Vakio-olosuhdekaappi ja lämpökaappi)",
+      "url": "https://tarjouspalvelu.fi/tuni?id=487239&tpk=d91246d8-e929-4eea-896c-859e364da02d",
+      "type": "ContractNotices"
+    },
+    {
+      "date": "2023-11-29",
+      "kind": "call",
+      "notice": "2023-002451",
+      "buyer": "",
+      "title": "",
+      "url": "https://tarjouspalvelu.fi/tuni?id=483725&tpk=9e5b0b44-7d0a-460c-81ed-d23414ee9c13",
+      "type": "ContractNotices"
+    },
+    {
+      "date": "2023-10-11",
+      "kind": "call",
+      "notice": "2023-138219",
+      "buyer": "Tampere University Foundation sr",
+      "title": "Flow cytometer",
+      "url": "https://tarjouspalvelu.fi/tuni?id=477029&tpk=ce905637-477d-4776-90c1-9b3d8dacd6b9",
+      "type": "ContractNotices"
+    }
+  ],
+  "central_routes_available": [
+    {
+      "date": "2023-03-26",
+      "kind": "DPS",
+      "notice": "2023-124103",
+      "buyer": "Hansel Oy",
+      "title": "Kulutus- ja ammattielektroniikan laitteet 2020-2024 (DPS)",
+      "url": "https://tarjouspalvelu.fi/hansel?id=305777&tpk=2edc57a2-adcf-4eee-9e7e-e3bc4d90f62c",
+      "type": "ContractNotices",
+      "period": "2020-01-01..2024-12-31",
+      "period_basis": "years in title"
+    }
+  ],
+  "searched": {
+    "own_notices": 100,
+    "joint_candidates": 0
+  }
+}

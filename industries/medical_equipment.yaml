@@ -9,6 +9,14 @@ description: Imaging, diagnostic, surgical, anaesthesia, beds and other durable 
   It is the largest equipment group in the Viran dataset (2,108 competition notices with a 331 code, 93 of them from before 2025).
 cpv_divisions:
 - '33'
+# Product filter (eval_v3/pipeline.product_match), draft: durable medical equipment (CPV 331, not consumables 3314). Not yet checked on notices.
+match:
+  cpv_prefixes: ['331']
+  cpv_is_enough: true
+  exclude_cpv_prefixes: ['3314']
+  title_words: [lääkintälait, lääkinnällis, kuvantamislait, röntgen, ultraää, magneettikuva, tietokonetomograf, sairaalasäng,
+    potilassäng, leikkaussalilait, anestesialait, sterilointilait, defibrillaattor, potilasmonitor, medical equipment]
+  exclude_title_words: [hoitotarvik, kertakäyttö, haavanhoito, vaippa, laboratoriotarvik, lääkkeet, lääkehankin]
 positions:
 - position: medical_equipment_vendor
   sells_to: public_buyer
@@ -130,3 +138,31 @@ customer_questions:
 - What lead time do you need between a device list and delivery, installation and training?
 - Which certifications and local regulatory registrations do you hold in each country?
 - How many months before a call do you need to influence the specification?
+live:
+  title: Medical equipment
+  label: medical equipment
+  predicted_cpv_division: '33'
+  route_cpv: '331'
+  buyer_country: FI
+  completion_signal: ST02
+  construction_signal: ST01
+  profile:
+    id: sup_demo_medical_equipment_fi
+    name: Demo medical-equipment vendor, Finland (fictional)
+    cpv_divisions:
+    - '33'
+    regions:
+    - FI
+    min_value_eur: 30000
+    runway_months:
+      min: 1
+      max: 6
+    min_stage_for_green: L3
+product_match:
+  cpv_prefixes:
+  - '331'
+  cpv_is_enough: true
+  title_words: []
+  exclude_cpv_prefixes:
+  - '3314'
+  exclude_title_words: []

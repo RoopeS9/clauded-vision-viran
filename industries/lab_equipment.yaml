@@ -4,6 +4,12 @@ name: Laboratory instruments and supplies
 status: reviewed
 description: Scientific instruments, lab furniture and consumables bought by universities, research institutes and hospital labs.
 cpv_divisions: ["38", "33"]
+# Product filter (eval_v3/pipeline.product_match), draft: lab instruments, lab furniture and lab supplies. Not yet checked on notices.
+match:
+  cpv_prefixes: ["384", "385", "389", "3918", "33696", "33793", "42931"]
+  cpv_is_enough: true
+  title_words: [laboratori, mittalaite, analysaattor, mikroskoop, spektromet, kromatograf, sentrifu, sekvensoi, laboratory, instrument]
+  exclude_title_words: [vesimittar, energiamittar, sähkömittar, kaukolämpö, nopeusvalvo, liikenteen]
 
 positions:
   - position: instrument_vendor
@@ -88,3 +94,32 @@ customer_questions:
   - Which funding programmes do your customers use (research-infrastructure grants, EU funds)?
   - What is the smallest deal worth bidding for?
   - How many months before a tender do you need to reach the research group?
+
+# Read by the live page (live/industry.py). 'status: draft' here is the live page's own label: the playbook above was reviewed,
+# but its use on the live page was not: the window is the registry's default ST02 lag (0..9 months before completion), a hypothesis;
+# the Finnish 8..17 month override was fitted on furniture calls and does not apply to CPV 38.
+live:
+  status: draft
+  title: Lab equipment
+  label: lab equipment
+  predicted_cpv_division: "38"
+  route_cpv: "38"
+  buyer_country: FI
+  completion_signal: ST02
+  construction_signal: ST01
+  profile:
+    id: sup_demo_lab_equipment_fi
+    name: Demo lab-instrument vendor, Finland (fictional)
+    cpv_divisions: ["38"]
+    regions: [FI]
+    min_value_eur: 30000
+    runway_months: { min: 1, max: 6 }
+    min_stage_for_green: L3
+
+# Product filter for the instrument vendor position: scientific and measuring instruments (CPV 38*).
+product_match:
+  cpv_prefixes: ["38"]
+  cpv_is_enough: true
+  title_words: []
+  exclude_cpv_prefixes: []
+  exclude_title_words: []
