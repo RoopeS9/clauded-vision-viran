@@ -338,3 +338,78 @@ def test_unknown_position(playbook_ctx):
     ind = load_playbook("furniture.yaml")
     ind["positions"][0]["position"] = "wizard"
     assert "I02" in codes(verify.check_industry(ind, *playbook_ctx))
+
+
+# --- Noodi lead case: a Hilma notice that is not in the dataset sample is proven from a saved API snapshot ---
+
+def load_case(name):
+    with open(os.path.join(ROOT, "cases", name)) as f:
+        return json.load(f)
+
+
+@pytest.fixture
+def noodi():
+    return load_case("noodi_research_hub.json")
+
+
+def test_noodi_case_has_no_failures(ctx, noodi):
+    assert codes(verify.verify_case(noodi, ctx)) == set()
+
+
+def test_noodi_numbers_are_the_ones_we_state(noodi):
+    p = {x["id"]: x for x in noodi["predictions"]}
+    assert p["pre_noo_furniture_st02"]["window"] == {"earliest": "2025-11-30", "latest": "2026-08-31"}
+    out = {o["prediction_id"]: o for o in noodi["outcomes"]}
+    assert out["pre_noo_furniture_st02"]["lead_days"] == 593
+    assert out["pre_noo_labequip_st02"]["lead_days"] == 679
+    assert len(out["pre_noo_labequip_st02"]["matched_notice_refs"]) == 9
+
+
+def test_offline_notice_is_read_from_the_snapshot(noodi):
+    got = verify.offline_notice(noodi, "hilma:FI:37017_20251221")
+    assert isinstance(got, dict) and str(got["date"]) == "2025-12-21" and "39180000" in got["cpvs"]
+
+
+def test_offline_notice_wrong_date_in_ref_is_refused(noodi):
+    assert isinstance(verify.offline_notice(noodi, "hilma:FI:37017_20251222"), str)
+
+
+def test_offline_notice_unknown_id_is_refused(noodi):
+    assert isinstance(verify.offline_notice(noodi, "hilma:FI:99999_20251221"), str)
+
+
+def test_offline_notice_needs_the_evidence_record(noodi):
+    noodi["evidence"] = [e for e in noodi["evidence"] if e["id"] != "ev_noo_call_37017"]
+    assert isinstance(verify.offline_notice(noodi, "hilma:FI:37017_20251221"), str)
+
+
+def test_offline_notice_only_for_hilma_refs(noodi):
+    assert isinstance(verify.offline_notice(noodi, "ted:FI:000000-2026"), str)
+
+
+@needs_data
+def test_noodi_dataset_check_warns_but_does_not_fail(noodi):
+    ctx = verify.build_context(DATASET)
+    found = verify.verify_case(noodi, ctx)
+    assert "C12" not in codes(found)
+    assert any(f.code == "C12" and f.level == "WARN" and "37017" in f.msg for f in found)
+
+
+@needs_data
+def test_noodi_off_dataset_notice_without_proof_still_fails(noodi):
+    ctx = verify.build_context(DATASET)
+    noodi["evidence"] = [e for e in noodi["evidence"] if e["id"] != "ev_noo_call_37017"]
+    assert "C12" in codes(verify.verify_case(noodi, ctx))
+
+
+@needs_data
+def test_noodi_wrong_cpv_on_off_dataset_notice_fails(noodi):
+    ctx = verify.build_context(DATASET)
+    noodi["predictions"][0]["expected"]["cpv_division"] = "33"
+    assert "C12" in codes(verify.verify_case(noodi, ctx))
+
+
+def test_money_in_quote_noodi_award_total(ctx, noodi):
+    ev = next(e for e in noodi["evidence"] if e["id"] == "ev_noo_award_61695")
+    ev["facts"][0]["value"] = "296600"  # a number the quote does not state
+    assert any(f.code == "C17" for f in verify.verify_case(noodi, ctx))

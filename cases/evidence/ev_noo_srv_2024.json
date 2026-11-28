@@ -36,7 +36,12 @@
       },
       {
         "key": "expected_completion",
-        "value": "Research Hub summer 2026; final demolition and yard works spring 2027",
+        "value": "Research Hub summer 2026",
+        "quote": "Uudisosan rakennustyöt aloitetaan syksyllä 2024 ja Research Hub valmistuu kesällä 2026."
+      },
+      {
+        "key": "other",
+        "value": "Final demolition and yard works complete spring 2027",
         "quote": "Viimeiset rakennuspurut ja pihatyöt valmistuvat keväällä 2027."
       },
       {

@@ -1,0 +1,17 @@
+{
+  "evidence": {
+    "id": "ev_noo_t58041",
+    "source_type": "procurement_notice",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37784/enotice/58041/",
+    "title": "Vibration isolation tables (for new laboratory facility)",
+    "publisher": "Hilma",
+    "language": "en",
+    "published_at": "2026-09-28",
+    "date_basis": "official_register",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/f05f81ce8576.txt",
+    "excerpt": "Equipment is going to be located in brand new laboratory facility called 'Noodi' (new building at Hervanta campus, Tampere)."
+  },
+  "about_project": true
+}

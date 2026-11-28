@@ -1,0 +1,17 @@
+{
+  "evidence": {
+    "id": "ev_noo_t50452",
+    "source_type": "procurement_notice",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/33554/enotice/50452/",
+    "title": "Grinding and polishing machines (for new laboratory facility)",
+    "publisher": "Hilma",
+    "language": "en",
+    "published_at": "2026-06-01",
+    "date_basis": "official_register",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/f47d597aae21.txt",
+    "excerpt": "Devices will be in use in new laboratory facility (Noodi) at Hervanta campus, Tampere."
+  },
+  "about_project": true
+}

@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "id": "ev_noo_t43988",
+    "source_type": "procurement_notice",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29325/enotice/43988/",
+    "title": "Laboratoriopesukoneet välinehuollolle (uuteen laboratoriotilaan)",
+    "publisher": "Hilma",
+    "language": "fi",
+    "published_at": "2026-03-17",
+    "date_basis": "official_register",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/7e50771d6606.txt",
+    "excerpt": "Laitteet tulevat kahteen eri sijaintiin ja käyttötarkoitukseen uudessa Noodi-laboratoriotilassa (uudessa rakennuksessa, Hervannan kampus).",
+    "excerpt_en": "The devices go to two locations in the new Noodi laboratory space (new building, Hervanta campus)."
+  },
+  "about_project": true
+}

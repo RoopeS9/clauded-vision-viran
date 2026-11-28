@@ -9,10 +9,12 @@ def ted(body):
         except Exception as e:
             err = e; time.sleep(3*(i+1))
     raise err
-def pull(cpv, year, ntype):
+def pull(cpv, year, ntype, month):
+    import calendar
+    last = calendar.monthrange(year, month)[1]
     out, page = [], 1
     while True:
-        r = ted({"query": f"classification-cpv={cpv}* AND publication-date>={year}0101 AND publication-date<={year}1231 AND notice-type={ntype}",
+        r = ted({"query": f"classification-cpv={cpv}* AND publication-date>={year}{month:02d}01 AND publication-date<={year}{month:02d}{last} AND notice-type={ntype}",
                  "fields": ["notice-identifier", "publication-date", "total-value", "total-value-cur", "buyer-country", "notice-title"], "limit": 250, "page": page})
         out += r["notices"]
         if len(r["notices"]) < 250 or page >= 40: break
@@ -23,7 +25,9 @@ if __name__ == "__main__":
     res = {}
     for y in (2024, 2025):
         for nt in ("cn-standard", "can-standard"):
-            rows, tot = pull(cpv, y, nt)
+            rows = []
+            for m in range(1, 13):
+                r_, tot = pull(cpv, y, nt, m); rows += r_
+                print(y, nt, m, len(r_), tot, flush=True)
             res[f"{y}_{nt}"] = rows
-            print(y, nt, len(rows), tot, flush=True)
     json.dump(res, open(f"/tmp/claude-0/-home-user-clauded-vision-viran/7f05366f-806e-5c24-9b2c-6673cd1ca9fd/scratchpad/ted_{cpv}.json", "w"))

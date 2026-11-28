@@ -1,0 +1,47 @@
+{
+  "evidence": {
+    "id": "ev_noo_award_61695",
+    "source_type": "procurement_notice",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/24827/enotice/61695/",
+    "title": "Noodin laboratoriokalusteiden hankinta (award)",
+    "publisher": "Hilma",
+    "language": "fi",
+    "published_at": "2026-11-12",
+    "date_basis": "official_register",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/809756d2939b.txt",
+    "excerpt": "LOT-0001: tenders received 5\nLOT-0002: tenders received 3\nLOT-0003: tenders received 2\nLOT-0004: tenders received 3",
+    "excerpt_en": "Lot 1: 5 tenders received (lots 2 to 4: 3, 2 and 3).",
+    "facts": [
+      {
+        "key": "budget_eur",
+        "value": "286600",
+        "quote": "NoticeResult/TotalAmount [EUR]: 286600",
+        "note": "Total stated in the notice header. The four winning tenders listed in the same notice add up to 286,800.59 EUR, 200.59 EUR more."
+      },
+      {
+        "key": "other",
+        "value": "Lot 2 tenders received 3",
+        "quote": "LOT-0002: tenders received 3"
+      },
+      {
+        "key": "other",
+        "value": "Lot 3 tenders received 2",
+        "quote": "LOT-0003: tenders received 2"
+      },
+      {
+        "key": "other",
+        "value": "Lot 4 tenders received 3",
+        "quote": "LOT-0004: tenders received 3"
+      },
+      {
+        "key": "other",
+        "value": "Sum of the four winning tenders 286,800.59 EUR",
+        "quote": "Sum of winning tender values: 286800.59 EUR",
+        "note": "Derived line written by our snapshot renderer from the LotTender elements, not Hilma text."
+      }
+    ]
+  },
+  "about_project": true
+}

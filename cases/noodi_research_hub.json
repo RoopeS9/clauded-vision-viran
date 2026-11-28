@@ -1,0 +1,618 @@
+{
+  "schema_version": "0.1",
+  "split": "worked_example",
+  "project": {
+    "id": "prj_fi_noodi_research_hub",
+    "name": "Noodi (Research Hub), Tampere University Hervanta campus",
+    "aliases": [
+      "Noodi",
+      "Research Hub"
+    ],
+    "buyer": {
+      "name": "Tampereen korkeakoulusäätiö sr",
+      "buyer_id": "2844561-8",
+      "country": "FI",
+      "nuts": "FI197"
+    },
+    "work_type": "new_build",
+    "asset_type": "laboratory",
+    "budget_eur": 47000000,
+    "milestones": [
+      {
+        "stage": "construction_award",
+        "date": "2024-05-07",
+        "evidence_ids": [
+          "ev_noo_srv_2024",
+          "ev_noo_tau_2024"
+        ]
+      },
+      {
+        "stage": "expected_completion",
+        "date": "2026-08-31",
+        "date_is_forecast": true,
+        "evidence_ids": [
+          "ev_noo_srv_2024"
+        ]
+      },
+      {
+        "stage": "opening",
+        "date": "2026-08-31",
+        "evidence_ids": [
+          "ev_noo_done_2026"
+        ]
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "ev_noo_srv_2024",
+      "source_type": "other",
+      "url": "https://www.srv.fi/srv-yrityksena/ajankohtaista/sijoittajauutinen/srv-toteuttaa-research-hubin-tampereen-sahkotalon-yhteyteen-ja-peruskorjaa-vanhan-rakennuksen-4814210",
+      "title": "SRV toteuttaa Research Hubin Tampereen Sähkötalon yhteyteen ja peruskorjaa vanhan rakennuksen",
+      "publisher": "SRV Yhtiöt Oyj",
+      "language": "fi",
+      "published_at": "2024-05-07",
+      "date_basis": "in_document",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "parallel",
+      "snapshot": "cases/sources/a7d846abe285.txt",
+      "excerpt": "Uudisosan rakennustyöt aloitetaan syksyllä 2024 ja Research Hub valmistuu kesällä 2026.",
+      "excerpt_en": "Construction of the new building will begin in autumn 2024 and the Research Hub will be completed in summer 2026.",
+      "facts": [
+        {
+          "key": "supplier",
+          "value": "SRV (projektinjohtourakka)",
+          "quote": "SRV ja Suomen Yliopistokiinteistöt Oy ovat allekirjoittaneet projektinjohtourakkasopimuksen Tampereen yliopiston Hervannan kampusalueelle nykyisen Sähkötalon yhteyteen rakennettavasta Research Hub -uudisrakennuksesta ja siihen linkittyvien osien peruskorjaushankkeista."
+        },
+        {
+          "key": "budget_eur",
+          "value": "47000000",
+          "quote": "Toukokuulle kirjattavan sopimuksen kokonaisarvo SRV:lle on noin 47 miljoonaa euroa."
+        },
+        {
+          "key": "scope_item",
+          "value": "New building approx. 8800 gross m², renovation approx. 6900 gross m²",
+          "quote": "Uudisrakennuksen laajuus on noin 8800 bruttoneliömetriä ja peruskorjattava osuus noin 6900 bruttoneliömetriä."
+        },
+        {
+          "key": "scope_item",
+          "value": "Demolition of approx. 12000 gross m² of old property",
+          "quote": "Lisäksi vanhaa kiinteistöä puretaan noin 12000 bruttoneliömetriä."
+        },
+        {
+          "key": "expected_completion",
+          "value": "Research Hub summer 2026",
+          "quote": "Uudisosan rakennustyöt aloitetaan syksyllä 2024 ja Research Hub valmistuu kesällä 2026."
+        },
+        {
+          "key": "other",
+          "value": "Final demolition and yard works complete spring 2027",
+          "quote": "Viimeiset rakennuspurut ja pihatyöt valmistuvat keväällä 2027."
+        },
+        {
+          "key": "scope_item",
+          "value": "20 kWp rooftop solar system; BREEAM Excellent target for new building",
+          "quote": "Uudisrakennukselle haetaan BREEAM ympäristösertifikaattia tavoitearvosanalla Excellent, ja peruskorjausosalle tasoa Very Good."
+        },
+        {
+          "key": "other",
+          "value": "published 2024-05-07",
+          "quote": "SRV YHTIÖT OYJ SIJOITTAJAUUTINEN 7.5.2024 KLO 13.00"
+        }
+      ]
+    },
+    {
+      "id": "ev_noo_tau_2024",
+      "source_type": "municipal_news",
+      "url": "https://www.tuni.fi/fi/tau/ajankohtaista/tampereen-yliopiston-hervannan-kampukselle-rakennetaan-uusi-kokeellisen",
+      "title": "Tampereen yliopiston Hervannan kampukselle rakennetaan uusi kokeellisen tutkimuksen keskittymä",
+      "publisher": "Tampereen yliopisto",
+      "language": "fi",
+      "published_at": "2024-05-07",
+      "date_basis": "in_document",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "parallel",
+      "snapshot": "cases/sources/9bccffee2b52.txt",
+      "excerpt": "Hervannan kampuksen Sähkötalon peruskorjaus- ja uudisrakennushanke käynnistyy kesäkuussa 2024 ja jatkuu vaiheittain vuoteen 2027 saakka.",
+      "excerpt_en": "The renovation and new construction project of the Sähkötalo building on the Hervanta campus will start in June 2024 and continue in phases until 2027.",
+      "facts": [
+        {
+          "key": "supplier",
+          "value": "SRV",
+          "quote": "Hankkeen urakoitsijana toimii SRV."
+        },
+        {
+          "key": "other",
+          "value": "Contract form: project management contract (projektinjohtourakka)",
+          "quote": "Projektinjohtourakassa pääsemme hyödyntämään myös kokemustamme yhteistoiminnallisista hankkeista, sillä projektille on asetettu useita laadullisia ja toiminnallisia tavoitteita."
+        },
+        {
+          "key": "scope_item",
+          "value": "Renovation and new construction of Sähkötalo; new wing focused on laboratory environments",
+          "quote": "Tekniikan ja luonnontieteiden tiedekunta on pääkäyttäjänä tulevan laboratorioympäristöihin keskittyvän uudisosan tiloissa."
+        },
+        {
+          "key": "expected_completion",
+          "value": "2027 (phased)",
+          "quote": "Hervannan kampuksen Sähkötalon peruskorjaus- ja uudisrakennushanke käynnistyy kesäkuussa 2024 ja jatkuu vaiheittain vuoteen 2027 saakka.",
+          "note": "Programme end (Sähkötalo renovation and new building, phased). Not the completion date of the Research Hub new building, which the SRV release gives as summer 2026."
+        },
+        {
+          "key": "other",
+          "value": "published 2024-05-07",
+          "quote": "Julkaistu 7.5.2024"
+        }
+      ]
+    },
+    {
+      "id": "ev_noo_done_2026",
+      "source_type": "municipal_news",
+      "url": "https://www.tuni.fi/fi/tau/ajankohtaista/tampereen-yliopiston-uusi-tutkimusrakennus-noodi-valmistui-hervannan-kampukselle",
+      "title": "Tampereen yliopiston uusi tutkimusrakennus Noodi valmistui Hervannan kampukselle",
+      "publisher": "Tampereen yliopisto",
+      "language": "fi",
+      "published_at": "2026-09-10",
+      "date_basis": "in_document",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "parallel",
+      "snapshot": "cases/sources/64569d59eb82.txt",
+      "excerpt": "Uudisrakennuksen rakennustyöt käynnistyivät vuoden 2025 alussa, ja tilat luovutettiin Tampereen yliopiston käyttöön elokuussa 2026.",
+      "excerpt_en": "Construction of the new building began at the start of 2025, and the premises were handed over to Tampere University in August 2026.",
+      "facts": [
+        {
+          "key": "supplier",
+          "value": "SRV (project management contractor)",
+          "quote": "Projektinjohtourakoitsija: SRV "
+        },
+        {
+          "key": "scope_item",
+          "value": "New research building approx. 8,800 gross m²",
+          "quote": "Uudisrakennus Noodi on laajuudeltaan noin 8 800 bruttoneliömetriä."
+        },
+        {
+          "key": "scope_item",
+          "value": "Project includes new building Noodi and renovation of parts of Sähkötalo",
+          "quote": "Hankkeessa toteutetaan sekä uudisrakennus Noodi että Sähkötalon eri osien peruskorjausta."
+        },
+        {
+          "key": "other",
+          "value": "Part of the renovation is being designed and implemented as a separate contract",
+          "quote": "Osa peruskorjattavista osista on jo otettu käyttöön, ja osaa peruskorjauksesta suunnitellaan ja toteutetaan parhaillaan erillisenä urakkana."
+        },
+        {
+          "key": "other",
+          "value": "Architect: Arkkitehtitoimisto Helamaa & Heiskanen",
+          "quote": "Arkkitehtisuunnittelu: Arkkitehtitoimisto Helamaa & Heiskanen "
+        },
+        {
+          "key": "other",
+          "value": "Construction management consultant: Rakennuttajatoimisto HTJ Oy",
+          "quote": "Rakennuttaminen ja valvonta: Rakennuttajatoimisto HTJ Oy, SYKin rakennuttajakonsultti "
+        },
+        {
+          "key": "stage_reached",
+          "value": "Completed and handed over",
+          "quote": "Tampereen yliopiston Hervannan kampukselle rakennettu uusi tutkimusrakennus Noodi on valmistunut."
+        },
+        {
+          "key": "other",
+          "value": "published 2026-09-10",
+          "quote": "Julkaistu 10.9.2026"
+        }
+      ]
+    },
+    {
+      "id": "ev_noo_call_37017",
+      "source_type": "procurement_notice",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/24827/enotice/37017/",
+      "title": "Noodin laboratoriokalusteiden hankinta",
+      "publisher": "Hilma",
+      "language": "fi",
+      "published_at": "2025-12-21",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "manual",
+      "snapshot": "cases/sources/204b6b6db48c.txt",
+      "excerpt": "Hankinnassa on neljä (4) osa-aluetta:",
+      "excerpt_en": "The procurement has four (4) lots.",
+      "facts": [
+        {
+          "key": "scope_item",
+          "value": "Four lots: lab chairs, lab tables, lab trolleys, lab cabinets",
+          "quote": "Osa-alue: Laboratoriotuolit"
+        },
+        {
+          "key": "other",
+          "value": "Bid deadline 2026-02-02 10:00 UTC (notice published 2025-12-21)",
+          "quote": "TenderSubmissionDeadlinePeriod/EndDate: 2026-02-02+00:00"
+        },
+        {
+          "key": "other",
+          "value": "Building named in the call as the delivery site, due for completion in 2026",
+          "quote": "Kokeellisen tutkimuksen keskittymä Noodin uudisrakennus valmistuu Hervannan kampukselle"
+        },
+        {
+          "key": "other",
+          "value": "Delivery planned for the end of May 2026, with the building's completion",
+          "quote": "Kalusteiden toimituksen aikataulu on vuoden 2026 toukokuun lopulla kohteen valmistumisen yhteydessä."
+        }
+      ]
+    },
+    {
+      "id": "ev_noo_award_61695",
+      "source_type": "procurement_notice",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/24827/enotice/61695/",
+      "title": "Noodin laboratoriokalusteiden hankinta (award)",
+      "publisher": "Hilma",
+      "language": "fi",
+      "published_at": "2026-11-12",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "manual",
+      "snapshot": "cases/sources/809756d2939b.txt",
+      "excerpt": "LOT-0001: tenders received 5\nLOT-0002: tenders received 3\nLOT-0003: tenders received 2\nLOT-0004: tenders received 3",
+      "excerpt_en": "Lot 1: 5 tenders received (lots 2 to 4: 3, 2 and 3).",
+      "facts": [
+        {
+          "key": "budget_eur",
+          "value": "286600",
+          "quote": "NoticeResult/TotalAmount [EUR]: 286600",
+          "note": "Total stated in the notice header. The four winning tenders listed in the same notice add up to 286,800.59 EUR, 200.59 EUR more."
+        },
+        {
+          "key": "other",
+          "value": "Lot 2 tenders received 3",
+          "quote": "LOT-0002: tenders received 3"
+        },
+        {
+          "key": "other",
+          "value": "Lot 3 tenders received 2",
+          "quote": "LOT-0003: tenders received 2"
+        },
+        {
+          "key": "other",
+          "value": "Lot 4 tenders received 3",
+          "quote": "LOT-0004: tenders received 3"
+        },
+        {
+          "key": "other",
+          "value": "Sum of the four winning tenders 286,800.59 EUR",
+          "quote": "Sum of winning tender values: 286800.59 EUR",
+          "note": "Derived line written by our snapshot renderer from the LotTender elements, not Hilma text."
+        }
+      ]
+    },
+    {
+      "id": "ev_noo_t43988",
+      "source_type": "procurement_notice",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29325/enotice/43988/",
+      "title": "Laboratoriopesukoneet välinehuollolle (uuteen laboratoriotilaan)",
+      "publisher": "Hilma",
+      "language": "fi",
+      "published_at": "2026-03-17",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "manual",
+      "snapshot": "cases/sources/7e50771d6606.txt",
+      "excerpt": "Laitteet tulevat kahteen eri sijaintiin ja käyttötarkoitukseen uudessa Noodi-laboratoriotilassa (uudessa rakennuksessa, Hervannan kampus).",
+      "excerpt_en": "The devices go to two locations in the new Noodi laboratory space (new building, Hervanta campus)."
+    },
+    {
+      "id": "ev_noo_t47032",
+      "source_type": "procurement_notice",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/31374/enotice/47032/",
+      "title": "Laboratoriotason kylmälaitteiden hankinta uuteen Noodi-rakennukseen",
+      "publisher": "Hilma",
+      "language": "fi",
+      "published_at": "2026-04-22",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "manual",
+      "snapshot": "cases/sources/b7e1ec89b75b.txt",
+      "excerpt": "hankkii laboratoriotason kylmälaitteita uuteen Noodi-rakennukseen Hervannan kampukselle",
+      "excerpt_en": "buys laboratory-grade cold-storage equipment for the new Noodi building on the Hervanta campus"
+    },
+    {
+      "id": "ev_noo_t49199",
+      "source_type": "procurement_notice",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/32751/enotice/49199/",
+      "title": "Biosafety cabinets and glove boxes (for new laboratory facility)",
+      "publisher": "Hilma",
+      "language": "en",
+      "published_at": "2026-05-17",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "manual",
+      "snapshot": "cases/sources/a2c92a9123b0.txt",
+      "excerpt": "Devices are going to be located in brand new laboratory facility called 'Noodi' (new building at Hervanta campus, Tampere)."
+    },
+    {
+      "id": "ev_noo_t50452",
+      "source_type": "procurement_notice",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/33554/enotice/50452/",
+      "title": "Grinding and polishing machines (for new laboratory facility)",
+      "publisher": "Hilma",
+      "language": "en",
+      "published_at": "2026-06-01",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "manual",
+      "snapshot": "cases/sources/f47d597aae21.txt",
+      "excerpt": "Devices will be in use in new laboratory facility (Noodi) at Hervanta campus, Tampere."
+    },
+    {
+      "id": "ev_noo_t52641",
+      "source_type": "procurement_notice",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/34817/enotice/52641/",
+      "title": "Shaking incubators and CO2 incubators (for new laboratory facility)",
+      "publisher": "Hilma",
+      "language": "en",
+      "published_at": "2026-06-29",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "manual",
+      "snapshot": "cases/sources/04b5ba0da9a9.txt",
+      "excerpt": "must be acquired as quickly as possible for Noodi, the new centre for experimental research to be completed on the Hervanta campus in late summer 2026"
+    },
+    {
+      "id": "ev_noo_t53315",
+      "source_type": "procurement_notice",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/35190/enotice/53315/",
+      "title": "Heating cabinets and chamber furnaces (for new laboratory facility)",
+      "publisher": "Hilma",
+      "language": "en",
+      "published_at": "2026-07-08",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "manual",
+      "snapshot": "cases/sources/634983188030.txt",
+      "excerpt": "Equipment is going to be located in brand new laboratory facility called 'Noodi' (new building at Hervanta campus, Tampere)."
+    },
+    {
+      "id": "ev_noo_t54453",
+      "source_type": "procurement_notice",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/35760/enotice/54453/",
+      "title": "Sterilizing and drying devices (for new laboratory facility)",
+      "publisher": "Hilma",
+      "language": "en",
+      "published_at": "2026-08-08",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "manual",
+      "snapshot": "cases/sources/c15cb58066c1.txt",
+      "excerpt": "Equipment is going to be located in brand new laboratory facility called 'Noodi' (new building at Hervanta campus, Tampere)."
+    },
+    {
+      "id": "ev_noo_t58041",
+      "source_type": "procurement_notice",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37784/enotice/58041/",
+      "title": "Vibration isolation tables (for new laboratory facility)",
+      "publisher": "Hilma",
+      "language": "en",
+      "published_at": "2026-09-28",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "manual",
+      "snapshot": "cases/sources/f05f81ce8576.txt",
+      "excerpt": "Equipment is going to be located in brand new laboratory facility called 'Noodi' (new building at Hervanta campus, Tampere)."
+    },
+    {
+      "id": "ev_noo_t59741",
+      "source_type": "procurement_notice",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/38853/enotice/59741/",
+      "title": "Freeze dryers and vacuum ovens (for new laboratory facility)",
+      "publisher": "Hilma",
+      "language": "en",
+      "published_at": "2026-10-19",
+      "date_basis": "official_register",
+      "retrieved_at": "2026-11-28",
+      "retrieved_via": "manual",
+      "snapshot": "cases/sources/94d20754d2dc.txt",
+      "excerpt": "Equipment is going to be located in brand new laboratory facility called 'Noodi' (new building at Hervanta campus, Tampere)."
+    }
+  ],
+  "signals": [
+    {
+      "id": "sig_noo_award",
+      "signal_type": "ST01",
+      "knowable_at": "2024-05-07",
+      "evidence_ids": [
+        "ev_noo_srv_2024",
+        "ev_noo_tau_2024"
+      ],
+      "rule_trace": [
+        "SRV and Suomen Yliopistokiinteistöt signed a project-management contract (CPV 45) for the Research Hub new building next to Sähkötalo, worth about 47 M EUR to SRV",
+        "The university's own release says the new wing is for 'laboratorioympäristöihin keskittyvän uudisosan', so laboratory fit-out will follow the shell",
+        "New build of about 8,800 gross m2 beside a renovation; project alias 'Research Hub' taken from the SRV title",
+        "Work type: new_build"
+      ]
+    },
+    {
+      "id": "sig_noo_completion",
+      "signal_type": "ST02",
+      "knowable_at": "2024-05-07",
+      "evidence_ids": [
+        "ev_noo_srv_2024"
+      ],
+      "rule_trace": [
+        "The contractor's investor release names the building and the buyer",
+        "It states a planned completion: 'Research Hub valmistuu kesällä 2026' (summer 2026 -> 2026-08-31)",
+        "Scope: 8,800 m2 new laboratory building, which needs lab furniture and lab equipment before it can be used"
+      ]
+    }
+  ],
+  "predictions": [
+    {
+      "id": "pre_noo_furniture_st02",
+      "signal_ids": [
+        "sig_noo_completion"
+      ],
+      "made_as_of": "2024-05-07",
+      "expected": {
+        "cpv_division": "39",
+        "label": "Laboratory furniture (chairs, tables, trolleys, cabinets) for the new Research Hub building"
+      },
+      "window": {
+        "earliest": "2025-11-30",
+        "latest": "2026-08-31"
+      },
+      "window_basis": "ST02: expected completion (summer 2026) minus 0..9 months",
+      "confidence": "medium",
+      "confidence_reasons": [
+        "Completion date stated by the contractor",
+        "New build of 8,800 m2 explicitly focused on laboratory environments",
+        "ST02 is still a hypothesis (set on worked examples)"
+      ],
+      "supplier_action": "From June 2025: hand to Viran and meet the university's facilities and procurement team before the lab-furniture spec is written.",
+      "triage": [
+        {
+          "as_of": "2024-05-07",
+          "supplier_profile": "sup_demo_furniture_fi",
+          "stage_level": "L4",
+          "timing_anchor": "completion_date",
+          "expected_call": "2025-11-30",
+          "light": "yellow",
+          "reason": "Tender window opens in about 19 months: too early to act."
+        },
+        {
+          "as_of": "2025-06-01",
+          "supplier_profile": "sup_demo_furniture_fi",
+          "stage_level": "L4",
+          "timing_anchor": "completion_date",
+          "expected_call": "2025-11-30",
+          "light": "green",
+          "reason": "Tender window opens within 6 months: hand to Viran."
+        }
+      ]
+    },
+    {
+      "id": "pre_noo_furniture_st01",
+      "signal_ids": [
+        "sig_noo_award"
+      ],
+      "made_as_of": "2024-05-07",
+      "expected": {
+        "cpv_division": "39",
+        "label": "Laboratory furniture (from the construction award alone)"
+      },
+      "window": {
+        "earliest": "2025-06-07",
+        "latest": "2026-10-07"
+      },
+      "window_basis": "ST01: construction award + 13..29 months (dataset IQR, matcher_v2)",
+      "confidence": "low",
+      "confidence_reasons": [
+        "Construction award only; the window is 16 months wide"
+      ]
+    },
+    {
+      "id": "pre_noo_labequip_st02",
+      "signal_ids": [
+        "sig_noo_completion"
+      ],
+      "made_as_of": "2024-05-07",
+      "expected": {
+        "cpv_division": "38",
+        "label": "Laboratory equipment and instruments for the new Research Hub building"
+      },
+      "window": {
+        "earliest": "2025-11-30",
+        "latest": "2026-08-31"
+      },
+      "window_basis": "ST02: expected completion (summer 2026) minus 0..9 months",
+      "confidence": "medium",
+      "confidence_reasons": [
+        "Completion date stated by the contractor",
+        "A building for experimental research needs instruments before it can be used",
+        "ST02 is still a hypothesis; instruments may arrive after handover (the lab-equipment playbook allows 3 months after)"
+      ],
+      "supplier_action": "From June 2025: meet the research groups that will use the new building; instrument specs are written per group."
+    },
+    {
+      "id": "pre_noo_labequip_st01",
+      "signal_ids": [
+        "sig_noo_award"
+      ],
+      "made_as_of": "2024-05-07",
+      "expected": {
+        "cpv_division": "38",
+        "label": "Laboratory equipment (from the construction award alone)"
+      },
+      "window": {
+        "earliest": "2025-06-07",
+        "latest": "2026-10-07"
+      },
+      "window_basis": "ST01: construction award + 13..29 months (dataset IQR, matcher_v2)",
+      "confidence": "low",
+      "confidence_reasons": [
+        "Construction award only; the window is 16 months wide"
+      ]
+    }
+  ],
+  "outcomes": [
+    {
+      "prediction_id": "pre_noo_furniture_st02",
+      "status": "hit",
+      "checked_at": "2026-11-28",
+      "matched_notice_refs": [
+        "hilma:FI:37017_20251221"
+      ],
+      "first_published_at": "2025-12-21",
+      "lead_days": 593,
+      "match_method": "alias_in_title",
+      "verified_by_human": false
+    },
+    {
+      "prediction_id": "pre_noo_furniture_st01",
+      "status": "hit",
+      "checked_at": "2026-11-28",
+      "matched_notice_refs": [
+        "hilma:FI:37017_20251221"
+      ],
+      "first_published_at": "2025-12-21",
+      "lead_days": 593,
+      "match_method": "alias_in_title",
+      "verified_by_human": false
+    },
+    {
+      "prediction_id": "pre_noo_labequip_st02",
+      "status": "hit",
+      "checked_at": "2026-11-28",
+      "matched_notice_refs": [
+        "hilma:FI:43988_20260317",
+        "hilma:FI:47032_20260422",
+        "hilma:FI:49199_20260517",
+        "hilma:FI:50452_20260601",
+        "hilma:FI:52641_20260629",
+        "hilma:FI:53315_20260708",
+        "hilma:FI:54453_20260808",
+        "hilma:FI:58041_20260928",
+        "hilma:FI:59741_20261019"
+      ],
+      "first_published_at": "2026-03-17",
+      "lead_days": 679,
+      "match_method": "manual",
+      "verified_by_human": false
+    },
+    {
+      "prediction_id": "pre_noo_labequip_st01",
+      "status": "hit",
+      "checked_at": "2026-11-28",
+      "matched_notice_refs": [
+        "hilma:FI:43988_20260317",
+        "hilma:FI:47032_20260422",
+        "hilma:FI:49199_20260517",
+        "hilma:FI:50452_20260601",
+        "hilma:FI:52641_20260629",
+        "hilma:FI:53315_20260708",
+        "hilma:FI:54453_20260808",
+        "hilma:FI:58041_20260928",
+        "hilma:FI:59741_20261019"
+      ],
+      "first_published_at": "2026-03-17",
+      "lead_days": 679,
+      "match_method": "manual",
+      "verified_by_human": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "evidence": {
+    "id": "ev_noo_t53315",
+    "source_type": "procurement_notice",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/35190/enotice/53315/",
+    "title": "Heating cabinets and chamber furnaces (for new laboratory facility)",
+    "publisher": "Hilma",
+    "language": "en",
+    "published_at": "2026-07-08",
+    "date_basis": "official_register",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/634983188030.txt",
+    "excerpt": "Equipment is going to be located in brand new laboratory facility called 'Noodi' (new building at Hervanta campus, Tampere)."
+  },
+  "about_project": true
+}
