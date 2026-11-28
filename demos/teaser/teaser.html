@@ -77,16 +77,16 @@ html,body{margin:0;height:100%;background:var(--paper);overflow:hidden;color:var
   <div id="pr0" class="o prow"><b>Ikaalinen school</b><small>completion stated 16.6.2025,<br>furniture call 13.3.2026</small></div>
   <div id="pr1" class="o prow"><b>Noodi, Tampere University</b><small>completion stated 7.5.2024,<br>lab furniture call 21.12.2025</small></div>
   <div id="pr2" class="o prow"><b>Neumarkt fire station (DE)</b><small>city news 22.9.2023,<br>furniture calls 13.11.2026</small></div>
-  <div id="c5" class="o cap" style="max-width:none;width:860px">
-    <div class="stg">Next<span class="gap"></span><span class="tl" id="tl5"><i></i><i></i><i></i></span></div>
-    <h1>Halkokari school, Kokkola (&euro;28M)</h1>
-    <p style="color:var(--ink)">Furniture tender window <span class="num" style="font-weight:700;color:var(--draft)">30 Nov 2026 &ndash; 30 Aug 2027</span>. <span style="color:var(--go);font-weight:600">Green today.</span></p>
-    <svg id="mini" width="780" height="96" viewBox="0 0 920 96" style="display:block;margin-top:18px;overflow:visible"></svg>
+  <div id="c5" class="o cap" style="max-width:none;width:900px">
+    <h1>Next: Halkokari school, Kokkola (&euro;28M)</h1>
+    <p style="color:var(--ink)">Furniture window <span class="num" style="font-weight:700;color:var(--draft)">30 Nov 2026 &ndash; 30 Aug 2027</span></p>
+    <p style="color:var(--ink);display:flex;align-items:center;gap:14px;margin-top:10px"><span class="tl" id="tl5"><i></i><i></i><i></i></span><span><span style="color:var(--go);font-weight:600">Green today:</span> Kokkola has bought through Hansel's DPS. Join it now.</span></p>
+    <svg id="mini" width="820" height="96" viewBox="0 0 920 96" style="display:block;margin-top:18px;overflow:visible"></svg>
   </div>
   <div id="end" class="o">
     <h1>Clauded Vision</h1>
     <div class="ch"><span class="s"><span class="bub">A</span>Foresee</span><span class="ar">&rarr;</span><span class="s"><span class="bub">B</span>Collect</span><span class="ar">&rarr;</span><span class="s"><span class="bub">C</span>Match</span><span class="ar">&rarr;</span><span class="s" style="color:var(--draft)"><span class="bub" style="border-color:var(--draft)">D</span>Qualify</span></div>
-    <div class="tn">[team names]</div>
+    <div class="tn">Roope S. and Matias A.</div>
   </div>
 </div>
 <script type="module">
@@ -103,7 +103,12 @@ import {LineMaterial} from 'three/addons/lines/LineMaterial.js';
    render(t) poses the world, samples the physics baked at load
    (fixed dt, fixed seed) and draws one frame.
    ============================================================ */
-const W=1920,H=1080,FPS=30,DUR=70.5;
+const W=1920,H=1080,FPS=30,DUR=58.0;
+/* Film time -> scene time. The scenes are scheduled on a 70.5 s clock; this piecewise map tightens dwell per scene
+   (cuts may skip scene time). The excavation and crane-lift segments map 1:1, so the baked physics plays at its own rate. */
+const WARP=[[0,6.3,0,8.4],[6.3,9.1,8.4,11.75],[9.1,12.1,12.0,15.0],[12.1,16.6,15.6,21.6],[16.6,21.6,21.6,26.6],[21.6,25.0,27.4,31.9],
+  [25.0,33.6,31.9,43.6],[33.6,41.0,43.6,52.4],[41.0,48.0,52.4,61.4],[48.0,53.3,61.4,66.7],[53.3,58.0,66.7,70.5]];
+function sceneTime(f){for(const [a,b,c,d] of WARP)if(f<b)return c+(Math.max(f,a)-a)*(d-c)/(b-a);return 70.5}
 const $=id=>document.getElementById(id);
 const stage=$('stage');
 function fitStage(){const s=Math.min(innerWidth/W,innerHeight/H);stage.style.transform='translate(-50%,-50%) scale('+s+')'}
@@ -651,14 +656,14 @@ IAS.forEach(a=>a.build());
    ============================================================ */
 const PH={dt:1/240,rate:60};
 // (1) the crane lift: trolley is kinematic; cable = distance constraint; unit hangs from its top edge
-const LIFT={f0:21.6,speed:2.0,dur:11.6};
+const LIFT={f0:21.6,speed:2.0,dur:10.0};
 const liftTarget={p:V(GAP.x,GAP.k*FH+UH/2,-(BZ-.25)),q:new THREE.Quaternion()};
 const A0=V(STACK.x,STACK_TOP+.13,STACK.z+UH/2);            // top-edge centre of the unit lying on the stack
-const approach=V(GAP.x,0,-(BZ-.25)-1.5),finalXZ=V(GAP.x,0,-(BZ-.25));
+const approach=V(GAP.x,0,-(BZ-.25)-2.5),finalXZ=V(GAP.x,0,-(BZ-.25));
 const polar=p=>{const dx=p.x-CR.c.x,dz=p.z-CR.c.z;return {r:Math.hypot(dx,dz),th:Math.atan2(-dz,dx)}};
 const P0=polar(A0),P1=polar(approach),P2=polar(finalXZ);if(P1.th<P0.th-Math.PI)P1.th+=Math.PI*2;if(P2.th<P1.th-Math.PI)P2.th+=Math.PI*2;
 const L0=CR.trolY-A0.y,Ltr=CR.trolY-(liftTarget.p.y+UH/2+.9),Lfin=CR.trolY-(liftTarget.p.y+UH/2);
-const LK={tilt:[.3,2.8],hoist:[2.6,4.6],travel:[4.0,9.0],guide:[8.4,9.6],lower:[9.0,10.2],into:[10.0,11.0]};
+const LK={tilt:[.2,1.8],hoist:[1.6,3.2],travel:[2.8,6.4],guide:[5.6,6.6],lower:[6.4,7.4],into:[7.0,8.4]};
 function craneK(s){ // crane controls in sim seconds: tilt-up, hoist, slew+trolley, lower, trolley in
   const a=smr(prog(s,...LK.travel)),b=smr(prog(s,...LK.into));
   const th=lerp(lerp(P0.th,P1.th,a),P2.th,b),r=lerp(lerp(P0.r,P1.r,a),P2.r,b);
@@ -684,15 +689,15 @@ function bakeLift(){
       const simT=((i-1)*steps+st+1)*PH.dt;const k=craneK(simT);const Tp=trolleyPos(k.th,k.r);
       trol.velocity.set((Tp.x-prevT.x)/PH.dt,0,(Tp.z-prevT.z)/PH.dt);trol.position.set(Tp.x,Tp.y,Tp.z);prevT=Tp;dc.distance=k.L;
       // tag lines: once airborne the crew keeps the unit from spinning; at the opening they steady it and guide it in
-      if(simT>2.5){unit.torque.y+=-6000*unit.angularVelocity.y;unit.torque.x+=-3000*unit.angularVelocity.x;unit.torque.z+=-3000*unit.angularVelocity.z}
+      if(simT>LK.tilt[1]-.3){unit.torque.y+=-6000*unit.angularVelocity.y;unit.torque.x+=-3000*unit.angularVelocity.x;unit.torque.z+=-3000*unit.angularVelocity.z}
       const g=sm(prog(simT,...LK.guide));if(g>0){const into=sm(prog(simT,...LK.into));const tx=approach.x,tz=lerp(approach.z,finalXZ.z,into);
-        unit.force.x+=(-1500*(unit.position.x-tx)-2600*unit.velocity.x)*g;unit.force.z+=(-1500*(unit.position.z-tz)-2600*unit.velocity.z)*g;
+        unit.force.x+=(-2500*(unit.position.x-tx)-3500*unit.velocity.x)*g;unit.force.z+=(-2500*(unit.position.z-tz)-3500*unit.velocity.z)*g;
         unit.quaternion.vmult(nz,tmp);const yaw=Math.atan2(tmp.x,tmp.z);const e=Math.atan2(Math.sin(2*yaw),Math.cos(2*yaw))/2;unit.torque.y+=-9000*e*g}
       w.step(PH.dt)}
     out.pos.set([unit.position.x,unit.position.y,unit.position.z],i*3);out.quat.set([unit.quaternion.x,unit.quaternion.y,unit.quaternion.z,unit.quaternion.w],i*4);
     out.hook.set([hk.position.x,hk.position.y,hk.position.z],i*3);out.trol.set([trol.position.x,trol.position.y,trol.position.z],i*3)}
   // the last stretch: shims and bolts seat it exactly in the opening
-  const qT=new THREE.Quaternion(),qa=new THREE.Quaternion();const i0=Math.floor((LIFT.dur-1.0)*PH.rate);
+  const qT=new THREE.Quaternion(),qa=new THREE.Quaternion();const i0=Math.floor((LIFT.dur-.6)*PH.rate);
   const qEnd=new THREE.Quaternion(out.quat[(n-1)*4],out.quat[(n-1)*4+1],out.quat[(n-1)*4+2],out.quat[(n-1)*4+3]);
   const fz=V(0,0,1).applyQuaternion(qEnd);qT.setFromAxisAngle(V(0,1,0),fz.z<0?Math.PI:0);
   for(let i=i0;i<n;i++){const k=sm((i-i0)/(n-1-i0));qa.set(out.quat[i*4],out.quat[i*4+1],out.quat[i*4+2],out.quat[i*4+3]).slerp(qT,k);out.quat.set([qa.x,qa.y,qa.z,qa.w],i*4);
@@ -853,8 +858,8 @@ function sampleLift(s,out){const f=clamp(s*PH.rate,0,liftBake.n-1);const i=Math.
 const LS={p:V(),q:new THREE.Quaternion(),h:V(),t:V()};
 function orientCyl(m,a,b){const d=V().subVectors(b,a);const L=d.length();m.position.copy(a);m.quaternion.setFromUnitVectors(V(0,1,0),d.normalize());m.scale.set(1,L,1)}
 
-function render(t){
-  t=clamp(t,0,DUR);
+function render(tf){
+  const t=sceneTime(clamp(tf,0,DUR));
   const inRoom=t<8.75,inProof=t>=52.9&&t<61.7,inHK=t>=61.7,inEnd=t>=66.9;
   /* --- which world --- */
   noodi.visible=!inProof&&!inHK;world.visible=!inProof;proof.visible=inProof;hk.visible=inHK;sky.visible=!inProof;
@@ -869,7 +874,7 @@ function render(t){
   // site surface: grass, then dirt, then landscaping
   M.site.color.setRGB(1,1,1).lerp(new THREE.Color(0xc9e0a8),1-prog(t,10.4,11.6));
   const lk=prog(t,T.land0,T.land0+1.2);land.visible=lk>0;land.userData.pav.scale.set(1,1,Math.max(eo(lk),.001));land.userData.lawn.scale.set(Math.max(eo(prog(t,T.land0+.3,T.land0+1.4)),.001),1,1);
-  noodi.userData.fence.visible=t<T.land0+.3;sign.visible=t<T.land0+.3;
+  noodi.userData.fence.visible=t<27.35;sign.visible=t<27.35;   // gone once the finished building is shown
   // excavator and truck
   const exOn=t<15.65;exc.g.visible=truck.g.visible=exOn;if(exOn)excPose(t);
   if(spoilMesh){spoilMesh.visible=exOn&&t>=DUMPS[0];if(spoilMesh.visible){const B=spoilBake;const f=clamp((t-B.t0)*PH.rate,0,B.n-1);const i=Math.floor(f),j=Math.min(i+1,B.n-1),k=f-i;
@@ -938,7 +943,7 @@ function overlay(t){
   placeLeader(LBL.decision,proj(docW),560,150,fade(t,4.5,7.4,.4),t,4.35);
   const sgP=sign.localToWorld(V(3.4,5.3,.2));placeLeader(LBL.sign,proj(sgP),1060,130,fade(t,10.4,13.4,.4),t,10.4);
   placeLeader(LBL.done,proj(V(-24,NF*FH+1.1,BZ)),300,140,fade(t,28.7,31.6,.4),t,28.6);
-  placeLeader(LBL.area,proj(V(18,NF*FH*.6,BZ+.5)),1380,230,fade(t,29.4,31.6,.4),t,1e9);
+  placeLeader(LBL.area,proj(V(18,NF*FH*.6,BZ+.5)),1380,230,fade(t,28.9,31.7,.4),t,1e9);
   // suppliers and their clocks
   const green=t>=43.6;
   SUPS.forEach(s=>{const a=proj(ANCH[s.k]);const o=fade(t,s.t0,52.3,.5);placeLeader(s.L,a,1490,s.y,o,t,s.t0);
@@ -959,7 +964,7 @@ function overlay(t){
     const sp=proj(proofModels[i].getWorldPosition(V()));el.style.left='300px';el.style.top=(R.y-48)+'px';
     const k=eo(prog(t,R.t+.2,R.t+1.5));R.ln.setAttribute('x2',R.a+(R.b-R.a)*k);R.s2.setAttribute('opacity',k>=1?1:0);R.num.textContent=Math.round(R.v*k).toLocaleString('en-US');R.hit.setAttribute('opacity',prog(t,R.t+1.5,R.t+1.8))});
   // Halkokari
-  setO($('c5'),fade(t,62.4,66.5,.5));lightTL('tl5',t>=63.2?2:-1);const m=$('mini');m.band.setAttribute('width',m.bw*eo(prog(t,62.9,63.8)));
+  setO($('c5'),fade(t,61.9,66.5,.5));lightTL('tl5',t>=62.6?2:-1);const m=$('mini');m.band.setAttribute('width',m.bw*eo(prog(t,62.9,63.8)));
   // end card
   setO($('end'),prog(t,66.7,67.5));
 }

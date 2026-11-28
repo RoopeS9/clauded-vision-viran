@@ -9,7 +9,9 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-: "${ANTHROPIC_API_KEY:?set ANTHROPIC_API_KEY first}"
+# Cloud sessions hide ANTHROPIC_API_KEY from commands, so the key may be stored as ANTH_API_KEY instead.
+export ANTHROPIC_API_KEY="${ANTHROPIC_API_KEY:-${ANTH_API_KEY:-}}"
+: "${ANTHROPIC_API_KEY:?set ANTHROPIC_API_KEY (or ANTH_API_KEY) first}"
 : "${HILMA_API_KEY:?set HILMA_API_KEY first}"
 unset ANTHROPIC_BASE_URL ANTHROPIC_AUTH_TOKEN   # another tool's proxy URL or token would override the key
 
