@@ -167,6 +167,10 @@ Source: `route_test/` (PROTOCOL.md, RESULTS.md, buildings.md). Ground truth is r
 - **Caveat on Kokkola DPS:** the evidence is an office-furniture DPS call-off; Halkokari is a school. Hansel's school furniture sits in a separate DPS, and a new joint procurement for it is being prepared ("Päiväkoti- ja koulukalusteet 2027"). Say "Kokkola has bought furniture through Hansel's DPS; join the school-furniture DPS" rather than claim certainty.
 - **Pitch line:** "We tell a supplier which door the purchase will come through. When we say 'join the DPS', we were right 14 of 15 times, a year ahead."
 
+## Framework orders: officeholder decisions (28 Nov night)
+
+`route_test/framework_check.md` (research agent; Pori § 14, § 36 and Helsinki § 16 quotes spot-checked against the PDFs and the page). In 9 "silent" held-out buildings, 3 have a decision that names the route, all framework mini-competitions: Pori Itä-Pori (Sarastia), Kamppi (Helsinki HEL 2024-002789, armchair lots only, €77k), Lamminpää building 1 (Tuomi; not the held-out building 2). 2 more are inferred from invoices; 4 not found. Archived and searchable: CloudNC (Tampere, Pori) and paatokset.hel.fi (API). Tweb and Dynasty keep only about a month of decisions, so they can only be watched going forward. Scorecard of all tests: `demos/diagnosis/test-scorecard.html` (artifact https://claude.ai/artifact/X7sWsEWCkK19wf9h9YQ9YS).
+
 An earlier exploratory re-score with the interim `buying_route.py` fix (`cases/heldout/route_rescore.*`, 7 of 23 verdicts right) is **superseded** by the frozen route test above; keep it only as history.
 
 ## In progress (lead session, 29 Nov night; ticked when committed)
