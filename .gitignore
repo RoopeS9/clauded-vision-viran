@@ -6,3 +6,4 @@ __pycache__/
 data/
 analysis/money/.cache/
 .venv-live/
+eval_v3/.cache/
