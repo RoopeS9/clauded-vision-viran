@@ -1,0 +1,36 @@
+{
+ "unit_id": "helsingin_hoplaxskolan_e961",
+ "label": "FRAMEWORK_CALL_OFF",
+ "decided_on": "2024-09-13",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2024-008729/077c3eaf-0785-4751-bf2a-47f956c888b8",
+   "date": "2024-09-13",
+   "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Hoplaxskolanin Lokkalantien toimipisteen irtokalusteet seuraavien, Helsingin kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena",
+   "opened": true,
+   "source_type": "decision"
+  },
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2024-008729/077c3eaf-0785-4751-bf2a-47f956c888b8",
+   "date": "2024-09-13",
+   "quote": "Toimitukset ovat marraskuussa 2024.",
+   "opened": true,
+   "source_type": "decision"
+  },
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2025-007742/7d82da0d-38ae-46b6-9665-26a2e6db27db",
+   "date": "2025-06-09",
+   "quote": "H018-24/HEL 2024-002789 / Toimisto- ja julkitilakalusteet",
+   "opened": true,
+   "source_type": "decision"
+  }
+ ],
+ "notes": "Main Lokkalantie site: HEL 2024-008729, winners Kuopion Woodi, Martela (school furniture), Woodi (daycare furniture); deliveries Nov 2024 (matches completion 2024-11). Value not stated in extract. Second decision HEL 2025-007742 (2025-06-09) for Haga unit/Gymnasiet Lärkan office and public-space furniture ~62 k EUR, also framework mini-competition. Hilma shows no notice for call-offs (city decision only).",
+ "sources_tried": [
+  "Hilma by owner 0201256-6 (CPV 39)",
+  "web search paatokset.hel.fi",
+  "paatokset.hel.fi decisions opened"
+ ],
+ "value_eur": null,
+ "user_ids_found": []
+}

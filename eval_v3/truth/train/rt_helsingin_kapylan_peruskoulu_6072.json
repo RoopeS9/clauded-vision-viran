@@ -1,0 +1,31 @@
+{
+ "unit_id": "helsingin_kapylan_peruskoulu_6072",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": 292000,
+ "decided_on": "2024-01-24",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2023-015069/07bff34e-0d1d-4001-a2db-6cb41cb5642f",
+   "date": "2024-01-24",
+   "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Käpylän peruskoulun Väinölän irtokalusteet seuraavien, Helsingin kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena: H029-21/HEL 2021-005362 / Oppilas- ja päiväkotikalusteet ja H066-20/HEL 2020-012513 / Toimisto- ja julkitilakalusteet",
+   "opened": true,
+   "source_type": "decision"
+  },
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2023-015069/07bff34e-0d1d-4001-a2db-6cb41cb5642f",
+   "date": "2024-01-24",
+   "quote": "Hankinnan kokonaisarvo on noin 292 000 euroa, alv. 0 %.",
+   "opened": true,
+   "source_type": "decision"
+  }
+ ],
+ "notes": "Decision HEL 2023-015069 §6 (toimialajohtaja 24.1.2024), mini-competition among Helsinki city's own frameworks; deliveries March 2024 (Väinölä perusparannus ended 3/2024). Applies to the Väinölä building only; the unit's completion date 2025-07-28 comes from a merged project (Untamo building, contract Varte Oy 2024-02) - Untamo furniture not searched. Page fetched and read (web_fetch) 2nd pass; supplier split Martela 121 657, Kuopion Woodi 50 278, Modeo 78 017 etc.; attachment Liite 1 not opened.",
+ "user_ids_found": [
+  "0201256-6"
+ ],
+ "sources_tried": [
+  "web search paatokset.hel.fi (extract)",
+  "Hilma by 0201256-6 (no matching notice; own frameworks not published per call-off)",
+  "web_fetch of decision page (opened)"
+ ]
+}

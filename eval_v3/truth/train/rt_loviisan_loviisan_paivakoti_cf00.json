@@ -1,0 +1,37 @@
+{
+  "unit_id": "loviisan_loviisan_paivakoti_cf00",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?id=20261349-5&page=meetingitem",
+      "date": "2026-04-22",
+      "quote": "Hankinta toteutettiin kevennettynä kilpailutuksena puitesopimuksen kaikkien kalustetoimittajien kesken. Puitejärjestelyn kilpailutuksen on suorittanut yhteishankintayksikkö Numera Palvelut Oy. (this is the Generalshagens skolan decision, not Helmi)",
+      "opened": true,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?id=20261437-7&page=meetingitem",
+      "date": "2026-08-10",
+      "quote": "Kaupunki on ollut liittyneenä Sarastia Oy:n (nyk. Numera Oy) aikaisemmassa vastaavassa yhteishankinnassa: Irtokalusteet 2023–2024 (2026), jonka sopimuskausi päättyy 26.12.2026.",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://www.loviisa.fi/ajankohtaista/uusi-paivakoti-helmi-aloittaa-toimintansa-helmikuun-lopulla",
+      "date": "2026-01-09",
+      "quote": "Loviisan keskustaan rakennettu uusi päiväkoti Helmi aloittaa toimintansa maanantaina 23.2.2026.",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "inferred_label: FRAMEWORK_CALL_OFF (not verified for this building). The unit 'Loviisan uusi päiväkoti' (Hilma EF-9966, Rauhalantie 93 / Kikatuskuja 1, built by Varte, 9.9 M EUR) is the new central daycare Päiväkoti Helmi, opened 23.2.2026. Loviisa buys school/daycare loose furniture as light competitions under the Sarastia/Numera joint framework 'Irtokalusteet 2023' (documented for Generalshagens skola, decision 22.4.2026 §48, 247 k EUR cap, winner Isku). Loviisa's 2026 budget lists 'Päiväkoti Helmen kalustehankinnat 250' (k EUR, extract, opened:false). But no decision/notice naming the Helmi furniture purchase was found, so no label. CAUTION: Hilma notices '26023 Päiväkoti Helmen irtokalusteiden hankinta' belong to Seinäjoki (a different Päiväkoti Helmi), not Loviisa. Second pass: Generalshagens decision fetched (opened:true) but it names Generalshagens skola, not the daycare; no building-named Helmi decision found, so label stays UNKNOWN.",
+  "user_ids_found": [
+    "0203263-9 Loviisan kaupunki (owner = buyer)"
+  ],
+  "sources_tried": [
+    "Hilma 0203263-9 (100 newest notices 2022-: no furniture notice)",
+    "web: loviisa.oncloudos.com minutes (Generalshagens, KH 214), budget 2026 PDF, loviisa.fi (opened:false)"
+  ]
+}

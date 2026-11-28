@@ -1,0 +1,28 @@
+{
+ "unit_id": "jyvaskylan_keskustan_paivakotikoulu_8484",
+ "label": "DPS",
+ "value_eur": 310000,
+ "decided_on": "2026-06-12",
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/36996/enotice/56741/",
+   "date": "2026-09-11",
+   "quote": "Kilpailutus koskee Jyväskylän kaupungin Keskustan päiväkodin ensikertaisen kalustamisen irtokalusteita. Hankinnan ennakoitu sitoumukseton arvo on enintään 310 000 euroa alv 0%",
+   "opened": true,
+   "source_type": "hilma"
+  },
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/36996/enotice/56741/",
+   "date": "2026-09-11",
+   "quote": "Tämä tarjouspyyntö perustuu Hansel Oy:n Päiväkoti- ja koulukalusteet 2021–2025 (DPS) dynaamiseen hankintajärjestelmään",
+   "opened": true,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "Award notice EF-56741 (title 'SIVI - Päiväkotikalusteet Keskustan päiväkoti (DPS)'), winner Kuopion Woodi Oy; contract concluded 2026-06-12. 310000 is the budget cap (TotalAmount in XML), not necessarily the award. Building identity: 'Keskustan päiväkoti' = unit 'Keskustan päiväkotikoulu' (TIPA, completion 2026-06) - medium-high; no other Keskustan daycare found in Jyväskylä notices.",
+ "user_ids_found": [],
+ "sources_tried": [
+  "Hilma by owner 0174666-4 (CPV 39, route_predict.buyer_notices)",
+  "Hilma XML EF-56741"
+ ]
+}

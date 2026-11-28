@@ -1,0 +1,23 @@
+{
+ "unit_id": "uudenkaupungin_kalannin_koulun_fead",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://uusikaupunki.fi/en/kalanti-school",
+   "date": "2022-09-08",
+   "quote": "Currently, primary education is organised in huts that were set up next to the secondary school in February 2022.",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "No furniture notice or decision for Kalannin koulu found. Uusikaupunki's CPV 39 notices 2024-2025 are for Wintteri multi-activity house, the main library and Lokki Joonatan kitchen, not Kalanti. Construction notices for the unit are a temporary-building purchase and yard works; the 'completion 15.12.2025' (OLD-159372) is a gym roof notice. The unit is a renovation/hut-replacement project, so re-use of furniture is plausible but undocumented.",
+ "user_ids_found": [
+  "0144036-6"
+ ],
+ "sources_tried": [
+  "Hilma by 0144036-6 (CPV 39*, koulu*)",
+  "web search uusikaupunki.fi, kuntamonitori"
+ ]
+}

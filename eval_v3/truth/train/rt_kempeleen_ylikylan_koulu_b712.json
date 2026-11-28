@@ -1,0 +1,21 @@
+{
+  "label": "UNKNOWN",
+  "evidence": [
+    {
+      "url": "https://kempele.fi/wp-content/uploads/2026/08/Tilinpaatos-2025.pdf",
+      "date": "2026-03-25",
+      "quote": "Ylikylän liikuntasali ja luokkatilat valmistuivat aikataulussa ja on otettu käyttöön.",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "Extension (kädentaitojen siipi ~490 m2, contractor Sorvoja 1 569 000 EUR) finished Oct 2025. Kempele has zero CPV 39 notices in Hilma since 2023; budget lines for furnishing not itemised for this wing. No furniture decision found. Likely small/direct but not evidenced.",
+  "sources_tried": [
+    "Hilma by 0186002-9 (zero CPV39 notices)",
+    "web search kempele.cloudnc.fi extracts"
+  ],
+  "value_eur": null,
+  "decided_on": null,
+  "user_ids_found": [],
+  "unit_id": "kempeleen_ylikylan_koulu_b712"
+}

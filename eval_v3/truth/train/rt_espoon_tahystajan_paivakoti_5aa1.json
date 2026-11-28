@@ -1,0 +1,22 @@
+{
+ "unit_id": "espoon_tahystajan_paivakoti_5aa1",
+ "label": "UNKNOWN",
+ "evidence": [
+  {
+   "url": "https://www.espoo.fi/fi/kasvatus-ja-opetus/varhaiskasvatus/varhaiskasvatusyksikot/tahystajan-paivakoti",
+   "date": "2026-09-14",
+   "quote": "Päiväkoti on avannut ovensa syksyllä 2024.",
+   "opened": false,
+   "source_type": "reference"
+  }
+ ],
+ "notes": "inferred_label: none. Opened autumn 2024. Hilma by Espoo 0101263-6 shows no furniture notice 2023-01..2025-09 naming it (first 'Irtokalusteiden hankinta 2026' contract notice is 2025-10-16, a framework for Espoo+Kauniainen, est. 17.48 M EUR, too late for this building). Espoo's earlier route for first furnishing is unknown.",
+ "sources_tried": [
+  "Hilma by 0101263-6 (CPV 39)",
+  "web: Tähystäjän päiväkoti kalusteet",
+  "Kuntamonitori Espoo irtokalusteet 2026"
+ ],
+ "value_eur": null,
+ "decided_on": null,
+ "user_ids_found": []
+}

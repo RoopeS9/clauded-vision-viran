@@ -1,0 +1,37 @@
+{
+  "unit_id": "tampereen_kissanmaan_koulun_c5aa",
+  "label": "FRAMEWORK_CALL_OFF",
+  "value_eur": 370400,
+  "decided_on": "2025-10-03",
+  "evidence": [
+    {
+      "url": "https://tampere.cloudnc.fi/download/noname/%7B5fa9b0ee-df71-42d8-865e-52f9e6b40e10%7D/9904268",
+      "date": "2025-10-03",
+      "quote": "Tuomi Logistiikka Oy pyysi Tampereen kaupungin perusopetuksen palveluryhmän toimeksiannosta tarjouksia Kissanmaan koulun oppimistilojen kalusteista minikilpailutuksena. Tuomi Logistiikka Oy kilpailutti 12.09.2024 päivätyllä tarjouspyynnöllä oppimistilojen kalusteiden hankintaa koskevan puitejärjestelyn ajalle 01.12.2024–30.11.2026.",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://tampere.cloudnc.fi/download/noname/%7B5fa9b0ee-df71-42d8-865e-52f9e6b40e10%7D/9904268",
+      "date": "2025-10-03",
+      "quote": "Hankinnan kokonaisarvo sitoumuksetta on noin 370 400 € (alv 0%).",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://kuntamonitori.fi/fi/hankintatulos/tampere-oppimistilojen-kalusteet-ef-18163",
+      "date": "2024-12-17",
+      "quote": "Tuomi Logistiikka Oy on valinnut puitejärjestelyyn kuusi toimittajaa toimittamaan kalusteita koulujen ja oppilaitosten oppimistiloihin. Hankinnan arvo on 8 000 000 euroa",
+      "opened": false,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Perusopetusjohtaja §103 (Tampere, TRE:5016/02.07.01/2025) 3.10.2025: mini-competition under Tuomi Logistiikka's open-procedure framework 'Oppimistilojen kalusteet' (Hilma EF-18163, 17.12.2024, 6 suppliers, 8 MEUR, 1.12.2024-30.11.2026). Quote is from a search extract of the decision. Building is a school renovation (Lujatalo, valmistui marraskuu 2025, school reopened January 2026); the Hilma owner ID 2863261-6 has no furniture notices, buyer of furniture is Tampereen kaupunki 0211675-2 via Tuomi. Budget 2026 also added first-time furnishing for Kissanmaa school and preschool (kasvatus- ja opetuslautakunta 16.6.2026).",
+  "user_ids_found": [
+    "0211675-2"
+  ],
+  "sources_tried": [
+    "Hilma by owner and user ids (none)",
+    "web search tampere.cloudnc.fi (decision extract)"
+  ]
+}

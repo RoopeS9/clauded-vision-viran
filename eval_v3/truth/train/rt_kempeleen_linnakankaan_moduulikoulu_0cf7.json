@@ -1,0 +1,30 @@
+{
+ "unit_id": "kempeleen_linnakankaan_moduulikoulu_0cf7",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://elementit.fi/project/linnakankaan-moduulikoulu-ii",
+   "date": "2023-05-31",
+   "quote": "Hankintapäätös 17.4.2023 – Valmiin kohteen luovutus 5.1.2024 ... KVR-urakka sisältäen suunnittelun ja rakentamisen",
+   "opened": false,
+   "source_type": "reference"
+  },
+  {
+   "url": "https://kempele.fi/wp-content/uploads/2026/01/tilinpaatos_2024.pdf",
+   "date": "2025-04-22",
+   "quote": "Linnakankaan koulun moduulirakennus II on otettu käyttöön lokakuussa 2023.",
+   "opened": false,
+   "source_type": "reference"
+  }
+ ],
+ "notes": "Route not found. KVR contract (Elementit-E Oy, Hilma OLD-117637) - whether furniture was inside the KVR price is not stated in anything seen. No furniture/kaluste notice by Kempeleen kunta 0186002-9 in Hilma 2022-2026. Kempele budgets separate 'ensikertainen kalustaminen' lines for other buildings (Ketolanperän moduulikoulu 130 000, Kirkonkylätalo 150 000 in 2024 budget), which hints at separate small purchases, but nothing found for Linnakangas II. Do not infer a label.",
+ "user_ids_found": [
+  "0186002-9"
+ ],
+ "sources_tried": [
+  "Hilma by 0186002-9 (kaluste*, CPV 39*)",
+  "web search kempele.cloudnc.fi, elementit.fi, tilinpäätös 2024"
+ ]
+}

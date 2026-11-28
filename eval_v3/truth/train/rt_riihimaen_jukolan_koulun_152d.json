@@ -1,0 +1,23 @@
+{
+  "unit_id": "riihimaen_jukolan_koulun_152d",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.riihimaki.fi/tiedotteet/jukolan-monitoimitalolla-siirrytty-uusiutuvaan-energiaan-vaestonsuoja-valmistumassa-kesan-alussa",
+      "date": "2025-03-13",
+      "quote": "Syksyllä 2024 aloitettiin myös Jukolan monitoimitalon väestönsuojan rakentaminen. Väestönsuoja valmistuu kesän 2025 alussa.",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "The construction notice behind this unit is a civil-defence shelter plus heating-system renovation at the existing Jukola monitoimitalo (built 1989, renovated 2005), not a new school; no first-time furnishing evidence and no furniture notice by Riihimäen kaupunki 0152563-4. Likely no loose-furniture purchase at all (building-type mismatch). Not NOT_YET and no label supportable.",
+  "user_ids_found": [
+    "0152563-4"
+  ],
+  "sources_tried": [
+    "Hilma by owner id (title scan: none)",
+    "web search riihimaki.fi"
+  ]
+}

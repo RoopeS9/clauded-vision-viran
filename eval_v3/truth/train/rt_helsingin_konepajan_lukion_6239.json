@@ -1,0 +1,28 @@
+{
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2024-003083/4a17053c-8e3c-46bb-b6e7-1d7312c790c0",
+      "date": "2024-04-25",
+      "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Konepajan lukion Elimäenkadun toimipisteen irtokalusteet seuraavien, Helsingin kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2026-010339/01e0dd85-c70d-ce49-8783-9ed8fc300000",
+      "date": "2026-06-18",
+      "quote": "Konepajan lukio ja aikuislukio, ylioppilaskirjoitustilat, Töysänkatu 2, irtokaluste- ja verhosuunnittelupalvelut hankitaan Profit Interior Oy:ltä.",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "Inferred_label FRAMEWORK_CALL_OFF but NOT confirmed for this renovation: the only furniture mini-competition found is for the Elimäenkatu site (HEL 2024-003083, 25.4.2024, ~350 000 EUR, deliveries July 2024), which may be a different site from the Töysänkatu 2 renovation (Hilma EF-835 'Konepajan lukion ja aikuislukion perusparannus ja muutos', completion 7/2025). For Töysänkatu 2 only a 4 200 EUR furniture design service (June 2026, Profit Interior) was found; no loose-furniture decision located. Helsinki practice (all comparable 2024-25 decisions) is internal mini-competition under framework H029-21 / H018-24. Hilma has no Konepaja furniture notice by 0201256-6.",
+  "user_ids_found": [],
+  "sources_tried": [
+    "Hilma by 0201256-6",
+    "web search paatokset.hel.fi (extracts only)"
+  ],
+  "unit_id": "helsingin_konepajan_lukion_6239"
+}

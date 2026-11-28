@@ -1,0 +1,28 @@
+{
+  "label": "FRAMEWORK_CALL_OFF",
+  "value_eur": 561000,
+  "decided_on": "2024-08-13",
+  "evidence": [
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2024-004696?paatos=732c5095-5bdb-463c-a5dc-501a34cc6f8c",
+      "date": "2024-08-13",
+      "quote": "Kasvatus- ja koulutuslautakunta päätti, että Kallion ala-asteen irtokalusteita hankintaan tarjousvertailun mukaisesti seuraavilta puitesopimustoimittajilta: ... Hankinnan kokonaisarvo on noin 561 000 euroa, alv 0%.",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2025-010808/a059fd8c-6043-4113-8d31-b2d96c06d396",
+      "date": "2025-09-04",
+      "quote": "kilpailutti Pihlajiston ala-asteen ja päiväkoti Aulangon irtokalusteet seuraavien, Helsingin kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena: H018-24/HEL 2024-002789 Toimisto- ja julkitilakalusteet ja/tai H029-21/HEL 2021-005362 Oppilas- ja päiväkotikalusteet",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "Unit = Kallion ala-asteen perusparannus + päiväkoti Kalevan korvaavat tilat (Hilma 2021-085345). Decision HEL 2024-004696 covers Kallion ala-aste only (deliveries Dec 2024; the project finished later than the notice's 30.11.2023). The Helsinki mini-competition framework is shown by the sibling 2025 decisions (same framework H029-21 Oppilas- ja päiväkotikalusteet); the Kallio decision itself is titled 'minikilpailutus' and names 'puitesopimustoimittajilta' (search extract only). Päiväkoti Kaleva's furnishing not found separately. Hilma by 0201256-6 shows no Kallio furniture notice (call-offs not published).",
+  "user_ids_found": [],
+  "sources_tried": [
+    "Hilma by 0201256-6",
+    "web search paatokset.hel.fi (extract)"
+  ],
+  "unit_id": "helsingin_ala_asteen_perusparannus_paivakoti_6635"
+}

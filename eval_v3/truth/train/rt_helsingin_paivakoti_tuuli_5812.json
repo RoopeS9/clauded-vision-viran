@@ -1,0 +1,30 @@
+{
+  "unit_id": "helsingin_paivakoti_tuuli_5812",
+  "label": "FRAMEWORK_CALL_OFF",
+  "value_eur": 175000,
+  "decided_on": "2026-05-22",
+  "evidence": [
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2026-005345/26a80e5d-e693-c7fc-8762-9e4f9cc00000",
+      "date": "2026-05-22",
+      "quote": "Kasvatuksen- ja koulutuksen yhteisten palvelujen johtaja päätti, että päiväkoti Tuulin irtokalusteita hankitaan tarjousvertailun mukaisesti seuraavilta puitesopimustoimittajilta: Varhaiskasvatuskalusteet Kuopion Woodi Oy Lekolar-Printel Oy Niemen Tehtaat Finland Oy Tevella Oy ... Hankinnan kokonaisarvo ilman arvonlisäveroa on noin 175 000 euroa.",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2026-014533",
+      "date": "2026-10-14",
+      "quote": "Osa-alue 1, Päiväkoti Tuuli Decco Interiors Oy ... H023-26, HANKI Puitesopimus kankaiset verhot 2026-2030",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "Mini-competition inside the education division's irtokalusteet framework HEL 2025-010537 (and city chancellery H018-24 office furniture), decision HEL 2026-005345 §16. Curtains separately via HANKI framework H023-26. Building completion Aug 2026, deliveries Nov-Dec 2026. Search-extract only (opened false); decision page not fetched. Hilma has no notice for the call-off.",
+  "user_ids_found": [
+    "0201256-6"
+  ],
+  "sources_tried": [
+    "Hilma via pipeline.buyer_notices by owner ID 0201256-6 (no building-named furniture notice; Helsinki call-offs are not in Hilma)",
+    "web search paatokset.hel.fi"
+  ]
+}

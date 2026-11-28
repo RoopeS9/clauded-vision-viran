@@ -1,0 +1,31 @@
+{
+  "unit_id": "helsingin_malmin_peruskoulu_2e71",
+  "label": "FRAMEWORK_CALL_OFF",
+  "value_eur": 116000,
+  "decided_on": "2025-06-11",
+  "evidence": [
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2025-005760",
+      "date": "2025-06-12",
+      "quote": "Kasvatuksen ja koulutuksen yhteisten palvelujen johtaja päätti, että Malmin peruskoulun ja päiväkoti Kotinummen irtokalusteita hankitaan tarjousvertailun mukaisesti seuraavilta puitesopimustoimittajilta ... Hankinnan kokonaisarvo on noin 116 000 euroa, alv 0 %.",
+      "opened": true,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2025-005760",
+      "date": "2025-06-12",
+      "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Malmin peruskoulun ja päiväkoti Kotinummen irtokalusteet seuraavien, Helsingin kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena: H018-24/HEL 2024-002789 Toimisto- ja julkitilakalusteet ja/tai H029-21/HEL 2021-005362 Oppilas- ja päiväkotikalusteet",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "Unit is the Kotinummi-site perusparannus (EF-1428/5615, completion 2025-09-30), NOT the new Kirkonkylänkuja/Kirkonkyläntie 17 Malmi campus (contract 2026, completes 2028). Decision text names the building and the framework call-off (mini-competition among framework suppliers). No Hilma furniture notice (call-offs are not published). Value is decision total (alv 0), dated 11.6.2025 (päätöshistoria). Confidence high.",
+  "user_ids_found": [
+    "0201256-6"
+  ],
+  "sources_tried": [
+    "Hilma search+eForms XML via pipeline (buyer_notices by owner ID, CPV 39)",
+    "paatokset.hel.fi (web_fetch opened)",
+    "web search"
+  ]
+}

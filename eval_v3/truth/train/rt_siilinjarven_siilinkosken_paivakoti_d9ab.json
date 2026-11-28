@@ -1,0 +1,22 @@
+{
+ "unit_id": "siilinjarven_siilinkosken_paivakoti_d9ab",
+ "label": "UNKNOWN",
+ "evidence": [
+  {
+   "url": "https://siilinjarvi.fi/siilinjarven-kunta/paatoksenteko/hankinnat",
+   "date": "2024-07-17",
+   "quote": "Siilinjärven kunta on Sansia Oy :n osakas ja käyttää sen palveluita ja yhteishankintasopimuksia.",
+   "opened": false,
+   "source_type": "decision"
+  }
+ ],
+ "notes": "inferred_label: FRAMEWORK_CALL_OFF (weak; general buying practice only). No decision or notice naming Siilinkosken päiväkoti furniture found (completed 2024 per Yle 31.3.2025 'Suurimpia valmistuneita hankkeita olivat Siilinkosken päiväkoti'; unit completion 2023-03 is a notice-text estimate). The same municipality used Sansia framework 7794/Irtokalusteet for Ahmo/Siilinlahti in 2025 (sivistyslautakunta 20.5.2025 §38/§39) but that is a different building. Hilma: 0 CPV 39 notices by 0172718-0.",
+ "sources_tried": [
+  "Hilma by 0172718-0 (0)",
+  "web x2: Dynasty siilinjarvi10.oncloudos.com minutes",
+  "Yle 2025-03-31"
+ ],
+ "value_eur": null,
+ "decided_on": null,
+ "user_ids_found": []
+}

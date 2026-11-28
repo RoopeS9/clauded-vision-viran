@@ -1,0 +1,17 @@
+{
+  "unit_id": "valkeakosken_valkeakosken_ammattiopiston_7618",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [],
+  "notes": "Väinölä/Jaakkola/Toivola tilamuutokset (completion 2023-07); no CPV 39 notice by koulutuskuntayhtymä (0206289-7) 2022-2026; VAAO board minutes/Viranhaltijapäätökset page not searched in depth. Route unknown. 2nd pass 2026-11-28: web searches for minutes/officeholder decisions, kuntamonitori ostolasku pages (Vaasa, Pirkkala, Valkeakoski), supplier references (Martela/Lekolar) found nothing naming this building; Hilma title search by building alias empty. Remains UNKNOWN.",
+  "user_ids_found": [],
+  "sources_tried": [
+    "Hilma search+eForms XML via pipeline (buyer_notices by owner ID, CPV 39)",
+    "Hilma title search Väinölä*",
+    "web search (vaao.fi pdfs)",
+    "kuntamonitori invoice pages",
+    "supplier reference pages (Martela, Lekolar)",
+    "paatokset/minutes web search 2nd pass"
+  ]
+}

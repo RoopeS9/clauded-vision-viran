@@ -1,0 +1,29 @@
+{
+  "label": "UNKNOWN",
+  "evidence": [
+    {
+      "url": "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569",
+      "date": "2026-05-20",
+      "quote": "Jyväskylän kaupungin sivistystoimi on kilpailuttanut Keskustan päiväkodin (Cygnaeuksen päiväkoti) ensikertaisen irtokalustamisen. Kilpailutus toteutettiin Hansel Oy:n Päiväkoti-​ ja koulukalusteiden 2021–2025 dynaamisessa hankintajärjestelmässä (DPS) julkaistuna sisäisenä kilpailutuksena.",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/52534/notice/137477/overview",
+      "date": "2023-09-30",
+      "quote": "Uusien yksiköiden ensikalustaminen kilpailutetaan erikseen tarpeen mukaan.",
+      "opened": false,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Lohikoski's own furnishing (opened 4.8.2025) not found: no Jyväskylä furniture notice names Lohikoski (Hilma by 0174666-4, titles with SIVI/päiväkotikalusteet). Sibling new daycares Kivistö (award 2026-02-04, 240000 EUR, Lekolar) and Keskusta (award 2026-09-11, 310000 EUR, Woodi) each have a 'SIVI - Päiväkotikalusteet <name> (DPS)' notice; Lohikoski's is missing, possibly never published or published under another title. inferred_label DPS (Jyväskylä's DPS 2021-2025 practice) but no document names Lohikoski, so UNKNOWN.",
+  "sources_tried": [
+    "Hilma by 0174666-4 (opened title lists)",
+    "web search Lohikoski kalusteet (no hit)",
+    "Jyväskylä Dynasty cloudnc decision for Keskusta (extract)"
+  ],
+  "value_eur": null,
+  "decided_on": null,
+  "user_ids_found": [],
+  "unit_id": "jyvaskylan_lohikosken_paivakoti_6aae"
+}

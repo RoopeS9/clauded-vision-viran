@@ -1,0 +1,30 @@
+{
+  "unit_id": "kempeleen_kempeleen_ketolanperan_moduulikoulu_f8bd",
+  "label": "UNKNOWN",
+  "value_eur": 100000,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://kempele.fi/wp-content/uploads/2026/01/tilinpaatos_2024.pdf",
+      "date": "2025-04-22",
+      "quote": "Määrärahalla hankittiin Ketolanperän moduulikoulun ensikertainen kalustaminen. Käyttämättä jäänyt 30 000 euroa siirretään käytettäväksi vuonna 2025 vanhan koulurakennuksen remontin jälkeiseen kalustamiseen.",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://kempele.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_2712025/Ketolanperan_koulun_rakennusurakka(20627)",
+      "date": "2025-01-27",
+      "quote": "Kyseessä on EU-kynnysarvon ylittävä KVR-urakkahankinta, joka toteutetaan neuvottelumenettelyllä.",
+      "opened": false,
+      "source_type": "construction_doc"
+    }
+  ],
+  "notes": "Route NOT found. Established: KVR construction contract (Elementit-E Oy) is separate from furniture; municipal investment line 'Ketolanperän moduulikoulun ensikertainen kalustaminen' (budget 130 000 EUR, actual 100 000 EUR in 2024), so likely NOT INSIDE_CONSTRUCTION_CONTRACT. No CPV 39 notice by Kempele (0186002-9) in Hilma, so below threshold or bought off a framework/direct; inferred_label SMALL_DIRECT or FRAMEWORK_CALL_OFF unknown. value_eur is the whole furnishing line. Kempele decision platform is CloudNC (kempele.cloudnc.fi); officeholder decisions not searched further.",
+  "user_ids_found": [
+    "0186002-9"
+  ],
+  "sources_tried": [
+    "Hilma by owner id (title scan: none)",
+    "web search kempele.cloudnc.fi (tilinpäätös 2024/2025, kunnanhallitus)"
+  ]
+}

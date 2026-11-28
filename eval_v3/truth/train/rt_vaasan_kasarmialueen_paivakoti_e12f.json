@@ -1,0 +1,21 @@
+{
+  "label": "UNKNOWN",
+  "evidence": [
+    {
+      "url": "https://www.vaasa.fi/ajankohtaista/uusi-paivakoti-avautui-vaasan-historiallisella-kasarmialueella",
+      "date": "2026-06-17",
+      "quote": "Vaasan kasarmialueelle on avattu uusi ruotsinkielinen päiväkoti, Gustavsborgs daghem. Toiminta uusissa tiloissa alkoi maanantaina 15.6.",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Building in use 15.6.2026 (Gustavsborgs daghem). No furniture notice by Vaasa 0209602-6 in Hilma (only CPV39 notices since 2023 are reception modules and bus displays); no decision found by web search. Vaasa is not in a known call-off framework family from the Hilma data. Sisustussuunnittelu by Sistem Oy (puuinfo).",
+  "sources_tried": [
+    "Hilma by 0209602-6",
+    "web search (news only)"
+  ],
+  "value_eur": null,
+  "decided_on": null,
+  "user_ids_found": [],
+  "unit_id": "vaasan_kasarmialueen_paivakoti_e12f"
+}

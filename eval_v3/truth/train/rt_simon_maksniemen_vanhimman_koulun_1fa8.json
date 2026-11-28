@@ -1,0 +1,23 @@
+{
+ "unit_id": "simon_maksniemen_vanhimman_koulun_1fa8",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.simo.fi/ajankohtaista/simon-kunta-sulkee-maksniemen-vanhan-koulun-1-12-2022-alkaen-kohteessa-alkaa-korjaussuunnitelman-teko-ja-korjausrakentaminen-joihin-on-saatava-terveysviranomaisen-hyvaksynta-jotta-rakennus-voidaan",
+   "date": "2022-11-24",
+   "quote": "Simon kunta sulkee Maksniemen vanhan koulun 1.12.2022 alkaen. Kohteessa alkaa korjaussuunnitelman teko ja korjausrakentaminen",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "Maksniemi old school is a renovation (saneeraus); no furniture notice by Simon kunta 0193015-4 in Hilma 2022-2026 for it. The only Simo furniture notice (2025-021145 'Simon yhtenäiskoulu / irtokalusteet', open procedure) is for a different building (new Simo school at Sahatie 4, handover 31.10.2025) - not attributed. Renovated pieces normally reuse furniture; no evidence either way.",
+ "user_ids_found": [
+  "0193015-4"
+ ],
+ "sources_tried": [
+  "Hilma by 0193015-4 (kaluste*, CPV 39*)",
+  "web search simo.fi"
+ ]
+}

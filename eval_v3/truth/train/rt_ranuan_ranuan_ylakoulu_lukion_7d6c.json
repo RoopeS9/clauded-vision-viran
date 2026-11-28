@@ -1,0 +1,22 @@
+{
+  "unit_id": "ranuan_ranuan_ylakoulu_lukion_7d6c",
+  "label": "OPEN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "hilma:2024-146471",
+      "date": "2024-05-22",
+      "quote": "Ranuan uusi yläkoulu-lukio valmistuu monitoimitalo Kerkän yhteyteen syksyllä 2024 osoitteeseen Aapiskuja 8 c, 97700 Ranua. Tämä tarjouspyyntö koskee kohteeseen hankittavia irtokalusteita. ... Jokaiseen hankintaryhmään valitaan yksi toimittaja. Valintaperusteena hyväksytyistä tarjouksista on halvin hinta.",
+      "opened": true,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "High confidence for route: Hilma contract notice 'Ranuan yläkoulu-lukion irtokalustehankinta' (OLD-146471, procedure type open, no framework/DPS flags), 2024-05-22, own competitive tender in 5 lots (toimistokalusteet, pehmeät, oppilaskalusteet, säilytys, puhelinkoppi), one supplier per lot, installation by 15.11.2024. Award notice/value not found in Hilma (national-threshold tender; no award notice by 0191974-8 2024-25). Notice read in full via Hilma API (descriptionFi).",
+  "user_ids_found": [
+    "0191974-8 Ranuan kunta (owner = buyer)"
+  ],
+  "sources_tried": [
+    "Hilma by 0191974-8 (all notices 2024+, opened)"
+  ]
+}

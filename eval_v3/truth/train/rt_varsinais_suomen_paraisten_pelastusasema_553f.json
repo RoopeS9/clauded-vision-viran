@@ -1,0 +1,30 @@
+{
+  "unit_id": "varsinais_suomen_paraisten_pelastusasema_553f",
+  "label": "NOT_YET",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.sttinfo.fi/tiedote/72101045/paraisten-keskusta-laitetaan-uuteen-uskoon-merelta-merelle?lang=fi",
+      "date": "2026-06-03",
+      "quote": "Varha aloittaa pelastusaseman paalutustyöt jo kesäkuun aikana.",
+      "opened": false,
+      "source_type": "news"
+    },
+    {
+      "url": "https://doria.fi/bitstream/handle/10024/195652/Julkaisu-47%20Asiantuntija-arvio%20Varsinais-Suomi%202025.pdf",
+      "date": "2026-10-14",
+      "quote": "aloitettiin Paraisten, Länsi-Turun, keskustan, Skanssin ja Halisten pelastus- ja ensihoitoasemien sekä Jäkärlän ja Västanfjärdin sopimuspalokuntien pelastusasemien suunnittelutyöt",
+      "opened": false,
+      "source_type": "reference"
+    }
+  ],
+  "notes": "As of 28.11.2026 the Parainen rescue and ambulance station is not built: piling began June 2026 (Varha), so the unit's completion date 2025-12-31 (from 'syksyllä 2025' text) is wrong. Furniture not yet bought. Hilma 'Kalusteet' notices by Varha (EF-24012, EF-29061 TP23/25EU 4.5 M EUR) are generic Varha-wide, not building-specific; not opened.",
+  "user_ids_found": [
+    "3221065-1"
+  ],
+  "sources_tried": [
+    "Hilma by owner id (title scan)",
+    "web search"
+  ]
+}

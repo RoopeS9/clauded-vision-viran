@@ -1,0 +1,29 @@
+{
+ "unit_id": "turun_sirkkalan_koulu_7f3a",
+ "label": "UNKNOWN",
+ "evidence": [
+  {
+   "url": "https://www.mercell.com/fi-fi/hankinta/149211960/kalusteet-1420213132023-hankinta.aspx",
+   "date": "2021-03-16",
+   "quote": "Hankinnasta tehdään puitesopimus kaikissa ryhmissä yhden (1) toimittajan kanssa.",
+   "opened": false,
+   "source_type": "hilma"
+  },
+  {
+   "url": "https://aamuset.fi/artikkeli/6103188",
+   "date": "2023-09-14",
+   "quote": "Peab toteutti Turun kaupungille viiden koulurakennuksen urakan, joka valmistui heinäkuussa.",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "inferred_label: FRAMEWORK_CALL_OFF (weak, circumstantial). Turun kaupunki had its own furniture framework 'Kalusteet 1.4.2021–31.3.2023' (groups incl. learning-space furniture; options to 31.3.2025) in force at completion (Jul 2023), but no document names Sirkkala. Hilma by 0204819-8 shows no Sirkkala furniture notice.",
+ "sources_tried": [
+  "Hilma by 0204819-8 (CPV 39 list 2022-2026)",
+  "web x2 Sirkkalan koulu kalusteet",
+  "Mercell notice (search extract)"
+ ],
+ "value_eur": null,
+ "decided_on": null,
+ "user_ids_found": []
+}

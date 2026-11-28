@@ -1,0 +1,29 @@
+{
+  "unit_id": "merijarven_koivupuhdon_koulu_a7ee",
+  "label": "OPEN",
+  "value_eur": 125000,
+  "decided_on": "2026-08-07",
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/45389/",
+      "date": "2026-04-02",
+      "quote": "Irtokalustehankinta toteutetaan varhaisen vaiheen osallistavana käänteisenä kilpailutuksena",
+      "opened": true,
+      "source_type": "hilma"
+    },
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/54328/",
+      "date": "2026-08-07",
+      "quote": "Koivupuhdon koulun irtokalustehankinta, Merijärvi ... Koulu valmistuu 1.4.2027 ja otetaan käyttöön 1.8.2027.",
+      "opened": true,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Open procedure (procedureType open, no DPS/framework), contract notice 2026-04-02, award 2026-08-07 total 125000 EUR, winner Lekolar (name from Hilma winnerOrganisations). NB building actually completes 1.4.2027 (unit completion 2026-03-31 is wrong); furniture route is fixed regardless.",
+  "user_ids_found": [
+    "0186588-2"
+  ],
+  "sources_tried": [
+    "Hilma by owner id (opened via API)"
+  ]
+}

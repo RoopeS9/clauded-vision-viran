@@ -1,0 +1,25 @@
+{
+  "unit_id": "vaasan_palosaaren_paivakoti_a150",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.sttinfo.fi/tiedote/72401178/uusi-paivakoti-avautuu-palosaarelle-entisen-koulun-tiloihin?lang=fi&publisherId=67975446",
+      "date": "2026-10-12",
+      "quote": "Toiminta uusissa, täysin remontoiduissa tiloissa alkaa 19.10.",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Old Palosaari school converted to daycare, opened 19.10.2026. No furniture notice in Hilma by Vaasa city (0209602-6) 2024-2026 (only unrelated notices); Vaasa Talotoimi/Vaasa decisions not indexed by search; no invoice data. Route unknown. 2nd pass 2026-11-28: web searches for minutes/officeholder decisions, kuntamonitori ostolasku pages (Vaasa, Pirkkala, Valkeakoski), supplier references (Martela/Lekolar) found nothing naming this building; Hilma title search by building alias empty. Remains UNKNOWN.",
+  "user_ids_found": [],
+  "sources_tried": [
+    "Hilma search+eForms XML via pipeline (buyer_notices by owner ID, CPV 39)",
+    "web search",
+    "Hilma title search Palosaaren*",
+    "kuntamonitori invoice pages",
+    "supplier reference pages (Martela, Lekolar)",
+    "paatokset/minutes web search 2nd pass"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+ "unit_id": "etela_karjalan_imatran_kampus_fb6e",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/3980/enotice/5040/",
+   "date": "2024-02-04",
+   "quote": "KVR-urakka, Imatran kampus (contract period end 2026-05-29)",
+   "opened": false,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "No furniture notice by Etelä-Karjalan koulutuskuntayhtymä 1027740-9 in Hilma (kaluste*, CPV 39*, 2024-01..2026-11) and no web hit for Imatran kampus furniture. Edusampo states 'Hankinnoissa käytetään ensisijaisesti puitesopimustoimittajia' and cooperates with Lappeenranta procurement and Hansel (edusampo.fi), which hints at a call-off, but that is generic and not building-specific, so no label. Completion 2026-05-29 planned; actual furnishing not verified.",
+ "user_ids_found": [
+  "1027740-9"
+ ],
+ "sources_tried": [
+  "Hilma by 1027740-9",
+  "web search edusampo.fi"
+ ]
+}

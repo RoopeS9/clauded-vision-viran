@@ -1,0 +1,45 @@
+{
+  "unit_id": "tampereen_ahvenisjarven_koulun_ab72",
+  "label": "FRAMEWORK_CALL_OFF",
+  "value_eur": 284000,
+  "decided_on": "2026-02-02",
+  "evidence": [
+    {
+      "url": "https://tampere.cloudnc.fi/download/noname/%7B629170a4-0d24-4ce1-9343-18806d9f0bd0%7D/10267235",
+      "date": "2026-02-02",
+      "quote": "Päätetään, että Ahvenisjärven koulun toimistokalusteet hankitaan kokonaistaloudellisesti edullisimman tarjouksen tehneiltä yrityksiltä (merkattu vihreällä) liitteenä olevan tarjousvertailun mukaisesti. Hankinnan kokonaisarvo sitoumuksetta on noin 284 000 € (alv 0%).",
+      "opened": true,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://tampere.cloudnc.fi/download/noname/%7B629170a4-0d24-4ce1-9343-18806d9f0bd0%7D/10267235",
+      "date": "2026-02-02",
+      "quote": "Tuomi Logistiikka Oy pyysi Tampereen kaupungin perusopetuksen palveluryhmän toimeksiannosta tarjouksia Ahvenisjärven koulun toimistokalusteista minikilpailutuksena. ... Puitejärjestelyä koskevan sopimuksen mukaan kansallisen kynnysarvon ylittävistä hankinnoista järjestetään kevennetty kilpailutus. (route sentence from search extract of the same document; the fetch returned only the decision and appeal sections)",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://tampere.cloudnc.fi/download/noname/%7B64a61954-3543-46d2-b5dd-6b79781bd7ad%7D/10380031",
+      "date": "2026-03-25",
+      "quote": "Tuomi Logistiikka Oy pyysi Tampereen kaupungin perusopetuksen palveluryhmän toimeksiannosta tarjouksia Ahvenisjärven koulun teknisen työn varusteista (osa-alue 4) minikilpailutuksena. ... Hankinnan kokonaisarvo sitoumuksetta on noin 143 000 euroa (alv 0%).",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://tampereentilapalvelut.fi/hankkeet/ahvenisjarven-koulu-uudisrakennus",
+      "date": "2026-06-24",
+      "quote": "Ahvenisjärven uusi koulu Hervannassa luovutettiin käyttäjille 25. toukokuuta.",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "High confidence for route. Tampere's primary education (user, Tampere 0211675-2) buys loose furniture for the new Ahvenisjärvi school through mini-competitions under Tuomi Logistiikka framework agreements: office furniture (2.2.2026 §14, ~284 k, Futra/Input/Isku/Modeo framework 2022-2026) and technical-work equipment (25.3.2026 §29, ~143 k, Bäck & co / Step Systems). A third decision for pupil/learning-space furniture (oppilaskalusteet; school's lukuvuosisuunnitelma names 'Uudisrakennuksen kalusteet' coordinator) was not found; the Lamminpää school decisions show the same pattern for learning spaces (framework 2024-2026). value_eur = office-furniture decision only. Owner Tampereen Tilapalvelut 2863261-6 builds; user/buyer is the city's perusopetus. Extracts only (opened:false).",
+  "user_ids_found": [
+    "0211675-2 Tampereen kaupunki (perusopetus, buyer of furniture)",
+    "Tuomi Logistiikka Oy runs the mini-competitions on the city's behalf"
+  ],
+  "sources_tried": [
+    "web search tampere.cloudnc.fi decisions (opened:false)",
+    "Hilma 2863261-6 and 0211675-2 CPV39 (no furniture notice: call-offs not published)"
+  ]
+}

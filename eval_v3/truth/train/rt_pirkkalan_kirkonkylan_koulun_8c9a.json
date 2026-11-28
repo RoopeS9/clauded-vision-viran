@@ -1,0 +1,25 @@
+{
+  "unit_id": "pirkkalan_kirkonkylan_koulun_8c9a",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://ted.europa.eu/en/notice/-/detail/145875-2022",
+      "date": "2022-03-18",
+      "quote": "Hankinnan kohteena ovat koneet, kalusteet ja käsityökalut teknisen työn opetustiloihin Pirkkalassa sijaitsevaan Kirkonkylän kouluun.",
+      "opened": false,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "School opened 6.3.2023. Only furniture-like Hilma notice is OLD-95991 (2022-03-18, open procedure) for technical-work machines/furniture for the Kirkonkylä school, not the general loose furniture. Pirkkala municipal minutes/Hansel call-offs not found. Route for general loose furniture unknown. 2nd pass 2026-11-28: web searches for minutes/officeholder decisions, kuntamonitori ostolasku pages (Vaasa, Pirkkala, Valkeakoski), supplier references (Martela/Lekolar) found nothing naming this building; Hilma title search by building alias empty. Remains UNKNOWN.",
+  "user_ids_found": [],
+  "sources_tried": [
+    "Hilma search+eForms XML via pipeline (buyer_notices by owner ID, CPV 39)",
+    "Hilma title search Kirkonkylän koulu*",
+    "web search",
+    "kuntamonitori invoice pages",
+    "supplier reference pages (Martela, Lekolar)",
+    "paatokset/minutes web search 2nd pass"
+  ]
+}

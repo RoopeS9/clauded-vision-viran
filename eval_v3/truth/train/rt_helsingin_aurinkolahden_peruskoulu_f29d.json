@@ -1,0 +1,23 @@
+{
+  "unit_id": "helsingin_aurinkolahden_peruskoulu_f29d",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2025-008230/55a91982-1114-49fd-a303-69d58eecaaf6",
+      "date": "2025-06-25",
+      "quote": "Osa-alue 3, Aurinkolahden peruskoulu ja päiväkoti Auringonpilkku: Oy Vallila Contract Ab",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "Renovation (rakennustekninen korjaus, 2024) of an existing school and daycare, not a new building; building users moved back 7.1.2025. Only curtains were found (mini-competition under city chancellery framework HEL 2020-010364, ~90 k, 25.6.2025) - that is curtains, not loose furniture. No irtokaluste decision found; probably existing furniture reused. Not guessing a label. Second pass: searched paatokset.hel.fi again (irtokalustehankinta/minikilpailutus + Auringonpilkku); only the contract (HEL 2023-011234), lighting renewal (HEL 2025-000708) and curtains (HEL 2025-008230, opened via fetch of page excerpt) found. Finna describes the project as facade and roof renovation, so furniture was probably reused. Invoices not checked (they would not show route). Stays UNKNOWN.",
+  "user_ids_found": [
+    "0201256-6 Helsingin kaupunki"
+  ],
+  "sources_tried": [
+    "web search paatokset.hel.fi (3 queries, opened:false)",
+    "Hilma 0201256-6 CPV39 (no building-named notice)"
+  ]
+}

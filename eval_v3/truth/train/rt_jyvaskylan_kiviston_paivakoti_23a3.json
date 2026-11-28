@@ -1,0 +1,37 @@
+{
+ "unit_id": "jyvaskylan_kiviston_paivakoti_23a3",
+ "label": "DPS",
+ "value_eur": 240000,
+ "decided_on": "2026-02-04",
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/26655/enotice/39997/",
+   "date": "2026-02-04",
+   "quote": "Tämä tarjouspyyntö perustuu Hansel Oy:n Päiväkoti- ja koulukalusteet 2021–2025 (DPS) dynaamiseen hankintajärjestelmään",
+   "opened": true,
+   "source_type": "hilma"
+  },
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/26655/enotice/39997/",
+   "date": "2026-02-04",
+   "quote": "Kilpailutus koskee Jyväskylän kaupungin Kivistön päiväkodin ensikertaisen kalustamisen irtokalusteita. Hankinnan ennakoitu sitoumukseton arvo on enintään 240 000 euroa alv 0%",
+   "opened": true,
+   "source_type": "hilma"
+  },
+  {
+   "url": "https://www.jyvaskyla.fi/uutinen/2026-07-28_uusi-kiviston-paivakoti-avautuu-382026",
+   "date": "2026-07-28",
+   "quote": "Jyväskylän varhaiskasvatuksen Kivistön päiväkoti vastaanottaa ensimmäiset lapset maanantaina 3.8.2026.",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "Award notice 2026-039997 (EF-39997, parent 581697-2021 Hansel DPS), winner Lekolar-Printel Oy (1546343-8). Title 'SIVI - Päiväkotikalusteet Kivistön päiväkoti (DPS)'. decided_on = award notice publication date (decision date not read from XML). Furniture bought ~5 months before opening 3.8.2026.",
+ "user_ids_found": [
+  "0174666-4"
+ ],
+ "sources_tried": [
+  "Hilma by 0174666-4 (opened)",
+  "web search (Parallel)"
+ ]
+}

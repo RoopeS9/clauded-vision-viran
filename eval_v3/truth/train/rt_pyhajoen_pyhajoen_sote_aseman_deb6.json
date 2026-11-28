@@ -1,0 +1,23 @@
+{
+ "unit_id": "pyhajoen_pyhajoen_sote_aseman_deb6",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://tarjouspalvelu.fi/Paatokset/Paatokset?g=3194a11a-c24a-40c0-8579-fb6235cb60d2&p=30&tid=552305&vid=5269297",
+   "date": "2025-05-23",
+   "quote": "PÄÄTÖS KILPAILUTUKSEEN: 552305 / Pyhäjoen Sote-aseman KVR-urakka 2025-2026 ... Liitteenä Pyhäjoen kunnanhallituksen päätös hankinnan keskeyttämisestä.",
+   "opened": false,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "No furniture notice or decision found. The first KVR tender (Hilma 2025-155177) was cancelled by kunnanhallitus 19.5.2025 §135 (so the 2026-06-30 completion date is stale; retender not checked). Kuntamonitori lists 31 Pyhäjoki Hilma notices since 2024, none furniture. Building not confirmed finished/furnished. Could be NOT_YET but status unverified, so UNKNOWN.",
+ "user_ids_found": [
+  "0189127-1"
+ ],
+ "sources_tried": [
+  "Hilma by 0189127-1 (kaluste*, CPV 39*)",
+  "web search kuntamonitori.fi, tarjouspalvelu.fi"
+ ]
+}

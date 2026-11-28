@@ -1,0 +1,17 @@
+{
+  "unit_id": "haminan_pyhallon_koulun_999a",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [],
+  "notes": "Only a gym-hall renovation (Pyhällön koulun liikuntasalin peruskorjaus); no furniture notice by Hamina (0242496-6) 2023-2026; likely no first furnishing at all. Route unknown. 2nd pass 2026-11-28: web searches for minutes/officeholder decisions, kuntamonitori ostolasku pages (Vaasa, Pirkkala, Valkeakoski), supplier references (Martela/Lekolar) found nothing naming this building; Hilma title search by building alias empty. Remains UNKNOWN.",
+  "user_ids_found": [],
+  "sources_tried": [
+    "Hilma search+eForms XML via pipeline (buyer_notices by owner ID, CPV 39)",
+    "Hilma title search Pyhällön*",
+    "web search",
+    "kuntamonitori invoice pages",
+    "supplier reference pages (Martela, Lekolar)",
+    "paatokset/minutes web search 2nd pass"
+  ]
+}

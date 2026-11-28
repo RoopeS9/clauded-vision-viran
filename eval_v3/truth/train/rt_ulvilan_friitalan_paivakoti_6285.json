@@ -1,0 +1,38 @@
+{
+ "unit_id": "ulvilan_friitalan_paivakoti_6285",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": 150000,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://paatos.ulvila.fi/kokous/2026397-7-20004.PDF",
+   "date": "2026-01-27",
+   "quote": "Tarjouskilpailu käydään minikilpailutuksena Sarastia Oy:n kilpailuttaman irtokalusteiden puitejärjestelyn sisällä varhaiskasvatuksen kalusteet -sopimustoimittajien kesken: Isku Spaces Oy, Kuopion Woodi Oy, Lekolar-Printel Oy, Martela Oyj, Tevella Oy.",
+   "opened": true,
+   "source_type": "decision"
+  },
+  {
+   "url": "https://paatos.ulvila.fi/kokous/2026397-7-20004.PDF",
+   "date": "2026-01-27",
+   "quote": "Ulvila / Friitalan päiväkodin ensikertaiskalustus Kevennetty kilpailutus (pisteytys) ... Kattohinta: 150000e.",
+   "opened": true,
+   "source_type": "decision"
+  },
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/19925/enotice/31236/",
+   "date": "2025-10-03",
+   "quote": "Ulvilan kaupunki pyytää tarjousta Friitalan uuden päiväkodin leasing-hankinnasta ... kymmenen vuoden vuokrahankintana.",
+   "opened": false,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "Tender request (Porin kaupungin hankintapalvelut for Ulvilan kaupunki 0204910-7) dated 27.1.2026: first-furnishing mini-competition inside Sarastia's irtokalusteet framework, ceiling 150 000 EUR. The building itself is a 10-year lease KVR (Hilma 2025-031236), but the furniture was bought separately, so the furniture label is FRAMEWORK_CALL_OFF, not LEASE_OR_LIFECYCLE. Award/decision not seen; day-care opened autumn 2026 (Taikatuuli). PDF fetched and read (web_fetch) in 2nd pass.",
+ "user_ids_found": [
+  "0204910-7"
+ ],
+ "sources_tried": [
+  "Hilma by 0204910-7 (none)",
+  "web search paatos.ulvila.fi (extract)",
+  "web_fetch of tender PDF (opened)"
+ ]
+}

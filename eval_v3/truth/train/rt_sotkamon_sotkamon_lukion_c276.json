@@ -1,0 +1,21 @@
+{
+  "label": "OPEN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6541/enotice/8487/",
+      "date": "2024-04-18",
+      "quote": "Kyseessä on Sotkamon lukion uudisosan ja kirjaston irtokalusteiden hankinta.\nKalusteiden toimitus marraskuun 2024 aikana.",
+      "opened": true,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Four open-procedure contract notices 2024-04-18 (noticeIds 8487-8490, procedures 6541-6544): packages 1 yleiset tilat (est 200000), 2 toimistotilat (200000), 3 luokkatilat (250000), 4 kirjaston hyllykalusteet (150000); total estimate 800000 EUR. Award notices/winners not found in Hilma search.",
+  "user_ids_found": [],
+  "sources_tried": [
+    "Hilma by owner 0189766-5 (opened XML 8487-8490)"
+  ],
+  "estimated_value_eur": 800000,
+  "unit_id": "sotkamon_sotkamon_lukion_c276"
+}

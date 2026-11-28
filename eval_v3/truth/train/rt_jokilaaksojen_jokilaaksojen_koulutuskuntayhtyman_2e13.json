@@ -1,0 +1,30 @@
+{
+  "unit_id": "jokilaaksojen_jokilaaksojen_koulutuskuntayhtyman_2e13",
+  "label": "NOT_YET",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://jedu.fi/jedun-kalajoen-yksikon-uusi-paarakennus-valmistuu-kovaa-vauhtia",
+      "date": "2025-04-17",
+      "quote": "Aikataulutavoite projektissa on saada uusi päärakennus valmiiksi vuoden 2026 loppuun mennessä.",
+      "opened": true,
+      "source_type": "news"
+    },
+    {
+      "url": "https://www.hankintailmoitukset.fi/en/public/procedure/37356/enotice/57299",
+      "date": "2026-09-17",
+      "quote": "Alustava kalusteiden asennusajankohta on viikko 50/2026.",
+      "opened": false,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Unit = Kalajoki (Opintie 2) new main building, built largely by students; not complete at 2026-11-28 (target end 2026; fit-out tenders ongoing: kiintokalusteet 2026-09-17, kitchen equipment 2026-11-18, sisustustarvikkeet 2026-10-09, all open procedures). No general loose furniture notice found yet. Ylivieska Vierimaantie 7 furniture notices (2026-01/02, open) belong to a different building. unit.completion 2025-10-31 (nostotyö) is wrong.",
+  "user_ids_found": [
+    "0210010-1"
+  ],
+  "sources_tried": [
+    "Hilma search+eForms XML via pipeline (buyer_notices by owner ID, CPV 39)",
+    "web search (jedu.fi, hilma pages)"
+  ]
+}

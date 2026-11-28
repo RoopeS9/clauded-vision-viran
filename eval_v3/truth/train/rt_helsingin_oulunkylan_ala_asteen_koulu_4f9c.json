@@ -1,0 +1,30 @@
+{
+  "unit_id": "helsingin_oulunkylan_ala_asteen_koulu_4f9c",
+  "label": "FRAMEWORK_CALL_OFF",
+  "value_eur": 345000,
+  "decided_on": "2025-03-27",
+  "evidence": [
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2025-000696/2f1a308d-1e5f-4a9f-b369-d1d2ba75a837",
+      "date": "2025-03-27",
+      "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Oulunkylän ala-asteen irtokalusteet seuraavan, Helsingin kaupunginkanslian tekemän puitejärjestelyn sisäisenä kevennettynä kilpailutuksena: H029-21/HEL 2021-005362 Oppilas- ja päiväkotikalusteet ... Hankinnan kokonaisarvo on noin 345 000 euroa, alv. 0 %.",
+      "opened": true,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://paatokset.hel.fi/fi/paattajat/hankintapaallikko-hankintapalvelut-1/paatokset",
+      "date": "2025-03-19",
+      "quote": "§ 6 Verhojen hankinta Oulunkylän ala-aste",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "High confidence for route. Decision title: 'Hankinta, minikilpailutus, irtokalusteet, c-vaihe, Oulunkylän ala-asteen koulu' (phase C, deliveries June 2025); earlier phases (A/B, daycare) may have separate decisions not found, and olla.fi says existing furniture was partly reused. Value 345 k is this decision only. Second pass: decision page fetched (opened:true), names Oulunkylän ala-aste (c-vaihe). Completion in unit file 2024-05-31 (new part) with old-part works to 11/2024; furniture decision after that, so purchase came ~10 months after the prediction-time-based completion.",
+  "user_ids_found": [
+    "0201256-6 Helsingin kaupunki (education division buys with same ID)"
+  ],
+  "sources_tried": [
+    "web search paatokset.hel.fi (opened:false)",
+    "Hilma 0201256-6 CPV39 (no building-named notice; framework call-offs not in Hilma)"
+  ]
+}

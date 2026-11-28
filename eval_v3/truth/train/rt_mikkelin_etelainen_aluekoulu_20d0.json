@@ -1,0 +1,37 @@
+{
+  "unit_id": "mikkelin_etelainen_aluekoulu_20d0",
+  "label": "OPEN",
+  "value_eur": 850000,
+  "decided_on": "2023-10-05",
+  "evidence": [
+    {
+      "url": "https://ted.europa.eu/en/notice/-/detail/601800-2023",
+      "date": "2023-10-05",
+      "quote": "Tarjouspyynnön kohteena on Saimaanportin yhtenäiskoulun irtokalusteiden hankinta Tilaajalle tässä tarjouspyynnössä ja sen liitteissä määritellyillä ehdoilla.",
+      "opened": true,
+      "source_type": "hilma"
+    },
+    {
+      "url": "https://ted.europa.eu/en/notice/-/detail/293181-2023",
+      "date": "2023-05-14",
+      "quote": "Hankinta koskee myös sekä kalustus- ja sisustussuunnittelua että varsinaista kalustamista.",
+      "opened": true,
+      "source_type": "hilma"
+    },
+    {
+      "url": "https://yle.fi/a/74-20013175",
+      "date": "2023-01-17",
+      "quote": "Kaupunginhallituksen esittämä määräraha rakenteilla olevan koulun kalusteisiin on 1,7 miljoonaa euroa.",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Eteläinen aluekoulu = Saimaanportin yhtenäiskoulu (working title; mikkeli.fi 'Uuden koulun työnimenä käytettiin nimitystä Eteläinen aluekoulu'; handed over 5.1.2024). Mikkeli ran its own open procedure for the loose furniture: contract notices OLD-128504 (2023-05-14), OLD-131648 (2023-06-23), award notices OLD-129825 (2023-06-02) and OLD-137729 (2023-10-05; procedureType open, no framework/DPS flag, winner Isku Interior Oy, total 850 000 EUR). Notices carry the name Saimaanportti, not Eteläinen aluekoulu, so alias matching on the unit name misses them. Note: two award notices (June and Oct 2023) suggest a first competition and a re-run; total 850 k from the Oct award only. Unit completion (2023-08-31) is the planned date; actual handover Jan 2024.",
+  "user_ids_found": [
+    "0165116-3"
+  ],
+  "sources_tried": [
+    "Hilma by owner 0165116-3 (opened via API record)",
+    "web search mikkeli.fi, yle.fi, ncc.fi"
+  ]
+}

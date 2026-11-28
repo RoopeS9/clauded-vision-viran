@@ -1,0 +1,30 @@
+{
+ "unit_id": "espoon_viherkallion_paivakoti_f793",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20241110-18&page=meetingitem",
+   "date": "2024-03-06",
+   "quote": "Varhaiskasvatuksen johtaja Hankinta-asiat ... 6.3.2024 § 2 Viherkallion päiväkodin irtokalusteiden hankinta",
+   "opened": false,
+   "source_type": "decision"
+  },
+  {
+   "url": "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=VARHJOHT&page=official_decisions",
+   "date": "2026-11-04",
+   "quote": "Viranhaltijapäätös 6/2026 Hankintaoikaisupäätös, Vallipuiston päiväkodin irtokalustehankinta, Varhaiskasvatuksen kalusteet, kalustealaryhmät 3",
+   "opened": false,
+   "source_type": "decision"
+  }
+ ],
+ "notes": "A decision for this building exists (varhaiskasvatuksen johtaja 6.3.2024 §2, 'Viherkallion päiväkodin irtokalusteiden hankinta', listed in Kasvun ja oppimisen lautakunta minutes 6.3.2024 §58), i.e. furniture was bought ~8 months before opening (Oct/Nov 2024) by the user unit (varhaiskasvatus) but the decision text could not be retrieved (Dynasty officeholder decisions are not archived; only the title was seen). Route therefore unknown. inferred_label (not verified): FRAMEWORK_CALL_OFF, because Espoo buys day-care furniture per building through its own irtokalusteet framework (sibling Vallipuisto 2026 decision refers to 'Varhaiskasvatuksen kalusteet, kalustealaryhmät'; Hilma shows only the 2025-26 framework 2025-032100 and none earlier). Also user_ids: Espoon kaupunki varhaiskasvatus buys, owner Tilapalvelut 0101263-6 does not.",
+ "user_ids_found": [
+  "0101263-6"
+ ],
+ "sources_tried": [
+  "Hilma by 0101263-6 (kaluste*, CPV 39*; only 2025-26 framework)",
+  "Dynasty espoo.oncloudos.com minutes via web search (title only)"
+ ]
+}

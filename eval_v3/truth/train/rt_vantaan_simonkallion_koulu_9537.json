@@ -1,0 +1,21 @@
+{
+ "unit_id": "vantaan_simonkallion_koulu_9537",
+ "label": "UNKNOWN",
+ "evidence": [
+  {
+   "url": "https://paatokset.vantaa.fi/ktwebscr/fileshow?docid=3223238&doctype=3",
+   "date": "2025-09-05",
+   "quote": "Perusopetuksen vuonna 2026 valmistuvat korjaushankkeet ovat Kivimäen ja Simonkallion koulut.",
+   "opened": false,
+   "source_type": "construction_doc"
+  }
+ ],
+ "notes": "Partial refurbishment expected ready 2026, so furnishing small and recent or not yet done (possibly NOT_YET, status not verified). Vantaa-Kauniainen framework 'Irtokalusteiden hankinta' (Hilma 2024-08-20) is the likely route; no call-off naming Simonkallio found.",
+ "sources_tried": [
+  "Hilma by 0124610-9 (CPV 39 list)",
+  "web: Simonkallion koulu kalusteet / Vantaa investment programme"
+ ],
+ "value_eur": null,
+ "decided_on": null,
+ "user_ids_found": []
+}

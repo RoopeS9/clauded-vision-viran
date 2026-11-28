@@ -1,0 +1,30 @@
+{
+  "unit_id": "kolarin_kolarin_monitoimitalo_964c",
+  "label": "OPEN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/11576/enotice/16871/",
+      "date": "2024-11-19",
+      "quote": "Kolarin kunta rakennuttaa uutta n. 6 600 brm2 monitoimitaloa Kolarin keskustaan osoitteessa Jokijalantie 18, 95900 Kolari. Tämän hankinnan kohteena on monitoimitalon irtokalusteet",
+      "opened": true,
+      "source_type": "hilma"
+    },
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/11576/enotice/16871/",
+      "date": "2024-11-19",
+      "quote": "Hankinta on jaettu hankintaryhmiin tarjouspyynnön ja sen liitteiden mukaisesti. ... Jokaiseen hankintaryhmään valitaan yksi toimittaja",
+      "opened": true,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Own open-procedure call for the building's loose furniture (procedureType open, contract notice 2024-11-19, delivery spring 2025, building completed 8/2025 per Kuntarahoitus). Award notice/value not found in Hilma. Confidence high.",
+  "user_ids_found": [
+    "0191528-8"
+  ],
+  "sources_tried": [
+    "Hilma search+eForms XML via pipeline (buyer_notices by owner ID, CPV 39)",
+    "web search (kuntarahoitus.fi)"
+  ]
+}

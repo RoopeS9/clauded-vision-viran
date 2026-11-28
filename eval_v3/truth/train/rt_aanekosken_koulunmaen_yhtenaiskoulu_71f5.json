@@ -1,0 +1,23 @@
+{
+  "unit_id": "aanekosken_koulunmaen_yhtenaiskoulu_71f5",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/7907",
+      "date": "2024-04-07",
+      "quote": "Koulunmäen yhtenäiskoulu, C-osan uudisrakennus / Kiintokalusteurakka HP 34",
+      "opened": true,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Hilma shows many separate notices for the C-osa: fixed furniture (Kiintokalusteurakka HP 34, EF-7907, 672 000 EUR prior info EF-9508 - construction package, not loose), tech-work machines (EF-17693, 152 010 EUR), hand tools (EF-30297, 100 540 EUR, Bäck & Co), PE equipment, kitchen/science supplies. No loose-furniture (irtokalusteet) notice found by owner ID or text, and no minutes/decision found by web search. C-osa opened Aug/Oct 2025. Possible below-threshold or call-off without Hilma notice; not labelled.",
+  "user_ids_found": [
+    "2045520-5"
+  ],
+  "sources_tried": [
+    "Hilma by owner 2045520-5 + free text Koulunmäen",
+    "web search aanekoski.fi, kuntamonitori, cobrief"
+  ]
+}

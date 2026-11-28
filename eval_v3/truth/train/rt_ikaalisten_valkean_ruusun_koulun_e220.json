@@ -1,0 +1,22 @@
+{
+ "unit_id": "ikaalisten_valkean_ruusun_koulun_e220",
+ "label": "OPEN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29062/enotice/43609/",
+   "date": "2026-03-13",
+   "quote": "Valkean ruusun koulun yhteyteen rakennetaan lisärakennus, jossa aloittaa opiskelunsa syksyllä 2026, Ikaalisten kaupungin perusopetuksen luokat 7-9. Hankinnassa on uudisrakennuksen koulukalusteet.",
+   "opened": true,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "Own open-procedure contract notice (Hilma procedureType 'open', not DPS/framework) by Ikaalisten kaupunki 0203797-4. No award notice found by 2026-11 (Hilma by owner ID 2025-06..2026-10), so value/decision date unknown. Matches existing known_ikaalinen_valkean_ruusun.json.",
+ "user_ids_found": [
+  "0203797-4"
+ ],
+ "sources_tried": [
+  "Hilma by 0203797-4 (opened)"
+ ]
+}

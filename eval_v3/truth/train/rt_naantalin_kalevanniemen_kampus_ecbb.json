@@ -1,0 +1,22 @@
+{
+ "unit_id": "naantalin_kalevanniemen_kampus_ecbb",
+ "label": "UNKNOWN",
+ "evidence": [
+  {
+   "url": "https://www.sttinfo.fi/tiedote/72381460/kuparivuoren-koulun-oppilaat-siirtyvat-juhlakulkueessa-kalevanniemen-kampukselle?publisherId=20959202",
+   "date": "2026-10-05",
+   "quote": "Kuparivuoren koulun oppilaat muuttavat Kalevanniemen kampuksen uusiin oppimistiloihin lokakuussa.",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "Campus phases opened Aug-Oct 2026, so furnishing is done or under way, but no furniture notice (Hilma by 0135457-2: 0 CPV 39) or decision found. Not NOT_YET since in use.",
+ "sources_tried": [
+  "Hilma by 0135457-2 (CPV 39: 0)",
+  "web: Kalevanniemen kampus kalusteet",
+  "STT/Yle/Aamuset news"
+ ],
+ "value_eur": null,
+ "decided_on": null,
+ "user_ids_found": []
+}

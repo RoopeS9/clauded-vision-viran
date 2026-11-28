@@ -1,0 +1,37 @@
+{
+  "unit_id": "helsingin_paivakoti_rusettipuisto_2b8b",
+  "label": "FRAMEWORK_CALL_OFF",
+  "value_eur": 150000,
+  "decided_on": "2026-02-11",
+  "evidence": [
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2025-019848/b2cbe846-09ee-cb63-871a-9c4c46f00000",
+      "date": "2026-02-11",
+      "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti eräiden uudisrakennus päiväkotien ja leikkipuistojen toimisto- ja julkitilojen irtokalusteet seuraavan, Helsingin kaupunginkanslian tekemän puitejärjestelyn sisäisenä kevennettynä kilpailutuksena: H018-24/HEL 2024-002789 Toimisto- ja julkitilakalusteet ... Osa-alue 3: päiväkoti Rusettipuisto päivähoito ... Hankinnan kokonaisarvo ilman arvonlisäveroa on noin 150 000 euroa.",
+      "opened": true,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2026-000405",
+      "date": "2026-03-02",
+      "quote": "päiväkoti Myllytontun ja Puotinharjun sekä leikkipuisto Rusettipuiston irtokalusteita hankitaan tarjousvertailun mukaisesti seuraavilta puitesopimustoimittajilta (leikkipuisto part only; Rusettipuisto playpark Oppilaskalusteet Lekolar-Printel, Varhaiskasvatuskalusteet Woodi/Lekolar)",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2025-010537",
+      "date": "2025-12-11",
+      "quote": "Kasvatus- ja koulutuslautakunta päätti ... toimialan kohteille hankittavien irtokalusteiden puitejärjestely vuosille 2026-2027 ... hankitaan seuraavilta toimittajilta",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "High confidence for the route (Helsinki education division internal light competitions within its framework HEL 2025-010537 / Toimisto- ja julkitilakalusteet H018-24). Decision 11.2.2026 covers office and public-area furniture of daycare Rusettipuisto (osa-alue 3, 150 k total incl. other sites); decision 2.3.2026 (HEL 2026-000405) covers the playpark Rusettipuisto in the same building, ~215 k with two other daycares. Daycare group furniture (varhaiskasvatuskalusteet) for Rusettipuisto daycare not located in extracts. Building completion 7/2026, so purchase timing fits. Second pass: decision HEL 2025-019848 fetched in full (opened:true) and names 'päiväkoti Rusettipuisto päivähoito' and 'päiväkoti Rusettipuiston päivähoidon ja vuorohoidon yhteiset' as osa-alue 3; framework is the city chancellery's H018-24/HEL 2024-002789 (Toimisto- ja julkitilakalusteet), internal light competition (decider's own date 5.2.2026, published 11.2.2026). The 2026-000405 and 2025-010537 items remain search extracts (opened:false). value is the whole-decision total, not Rusettipuisto-only.",
+  "user_ids_found": [
+    "0201256-6 Helsingin kaupunki (kasvatus ja koulutus uses; same business ID)"
+  ],
+  "sources_tried": [
+    "web search paatokset.hel.fi (opened:false)",
+    "Hilma by 0201256-6 CPV 39 (framework notice EF-33394/38819 found)"
+  ]
+}

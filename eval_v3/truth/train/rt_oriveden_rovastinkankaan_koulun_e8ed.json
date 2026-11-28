@@ -1,0 +1,32 @@
+{
+ "unit_id": "oriveden_rovastinkankaan_koulun_e8ed",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": 125000,
+ "decided_on": "2026-06-22",
+ "evidence": [
+  {
+   "url": "https://kuntamonitori.fi/fi/hankinta/17357",
+   "date": "2026-06-04",
+   "quote": "Hankinnat koskevat oppimistilojen kalusteita (minikilpailutus, budjetti 125 000 euroa)",
+   "opened": true,
+   "source_type": "news"
+  },
+  {
+   "url": "https://kuntamonitori.fi/fi/hankinta/18992",
+   "date": "2026-06-17",
+   "quote": "Esittelijä ehdottaa, että kaupunginhallitus hankkii kalusteet Kuopio Woodi Oy:ltä",
+   "opened": true,
+   "source_type": "news"
+  }
+ ],
+ "notes": "Kuntamonitori summaries of Orivesi lasten ja nuorten lautakunta 9.6.2026 and kaupunginhallitus 22.6.2026 (decision due week 26): learning-space furniture by mini-competition run by KuHa (Kuntien Hankintapalvelut), supplier Kuopion Woodi; investment total 300 000 EUR incl. AV and gym equipment. Source is an aggregator summary (not the minutes themselves), and the exact framework name is not stated; 'minikilpailutus' implies a framework call-off. Medium confidence. No Hilma furniture notice by Orivesi 0151789-6.",
+ "user_ids_found": [
+  "0151789-6"
+ ],
+ "sources_tried": [
+  "Hilma by 0151789-6 (none)",
+  "web search kuntamonitori.fi (extract)",
+  "orivesi.fi project page",
+  "web_fetch of both Kuntamonitori pages (opened); underlying minutes not found"
+ ]
+}

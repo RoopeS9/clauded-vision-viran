@@ -1,0 +1,39 @@
+{
+ "unit_id": "hollolan_kankaan_koulun_ecb1",
+ "label": "DPS",
+ "value_eur": 200000,
+ "decided_on": "2026-03-30",
+ "evidence": [
+  {
+   "url": "https://hollola.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_3032026/Kankaan_koulun_kalustekilpailutus_ja_han(35917)",
+   "date": "2026-03-30",
+   "quote": "Kilpailutus perustuu Päiväkoti- ja koulukalusteet 2021–2027 (DPS) -dynaamisen hankintajärjestelmän sisäiseen tarjouskilpailuun.",
+   "opened": false,
+   "source_type": "decision"
+  },
+  {
+   "url": "https://hollola.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_3032026/Kankaan_koulun_kalustekilpailutus_ja_han(35917)",
+   "date": "2026-03-30",
+   "quote": "Kokonaishinta, johon sisältyy kalustamisen suunnittelu, kalusteet, kalusteiden toimitus, kokoamis- ja asennuspalvelut sekä pakkausjätteiden poiskuljetus on enintään 200 000 euroa (alv 0 %).",
+   "opened": false,
+   "source_type": "decision"
+  },
+  {
+   "url": "https://hollola.cloudnc.fi/download/noname/%7B178e4558-bb55-4428-ac17-dd95a19d82c2%7D/129733",
+   "date": "2025-10-24",
+   "quote": "Tilaaja hankkii irtokalusteet ja AV-laitteet.",
+   "opened": false,
+   "source_type": "construction_doc"
+  }
+ ],
+ "notes": "Kankaan koulu burned 10.8.2025; rebuilt as modular school, insurer paid lost furniture. Furniture competition opened 13.3.2026 inside Hansel DPS, cap 200 000 EUR (alv 0); kunnanhallitus §95 30.3.2026 authorised signing. 200000 is the cap, not the award. Search-engine extracts only (opened:false). Opening slipped to Sept 2026 (Yle 31.3.2026). Hilma award notice not looked for.",
+ "user_ids_found": [
+  "0146248-5 (Hollolan kunta, buyer of furniture)"
+ ],
+ "sources_tried": [
+  "Hilma by 0869681-5 and 0146248-5 (CPV 39: 0)",
+  "web: hollola.cloudnc.fi kunnanhallitus 30.3.2026 §95",
+  "Yle 31.3.2026",
+  "SR-urakka tarjouspyyntö"
+ ]
+}

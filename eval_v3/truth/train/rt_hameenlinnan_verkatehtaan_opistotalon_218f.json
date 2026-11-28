@@ -1,0 +1,21 @@
+{
+  "label": "UNKNOWN",
+  "evidence": [
+    {
+      "url": "https://www.hameenlinna.fi/wp-content/uploads/2026/11/Talousarvio-2027-Hameenlinnan-kaupunki.pdf",
+      "date": "2026-10-28",
+      "quote": "Keväällä 2026 koulu muutti uusiin toimitiloihin Verkatehtaan opistotaloon.",
+      "opened": false,
+      "source_type": "reference"
+    }
+  ],
+  "notes": "Aimokoulu moved in spring 2026. No furniture notice by Hämeenlinna 0146921-4 (only school supplies 'Opetustarvikkeet', dust control). City is a buyer in the Numera 2026 irtokalusteet framework (notice 689344-2026, published 2026-10-07), too late for this building. No decision found.",
+  "sources_tried": [
+    "Hilma by 0146921-4",
+    "web search"
+  ],
+  "value_eur": null,
+  "decided_on": null,
+  "user_ids_found": [],
+  "unit_id": "hameenlinnan_verkatehtaan_opistotalon_218f"
+}

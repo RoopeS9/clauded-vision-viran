@@ -1,0 +1,22 @@
+{
+  "unit_id": "mikkelin_ristiinan_paivakoti_6e70",
+  "label": "OPEN",
+  "value_eur": null,
+  "decided_on": "2023-08-18",
+  "evidence": [
+    {
+      "url": "hilma:2023-134719",
+      "date": "2023-08-18",
+      "quote": "Tällä tarjouspyynnöllä Mikkelin kaupunki pyytää tarjouksia Ristiinan uuden päiväkodin irtokalusteista. Päiväkoti on parhaillaan rakenteilla.",
+      "opened": true,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Hilma OLD-134719 'Ristiinan päiväkodin irtokalustehankinta' (procedureType open, no framework/DPS flags), published 2023-08-18, by Mikkelin kaupunki 0165116-3; preceded by RFI OLD-133757 (2023-08-03). Award notice not found (none searched by id); winner/value unknown. Building-specific open call = OPEN.",
+  "user_ids_found": [
+    "0165116-3"
+  ],
+  "sources_tried": [
+    "Hilma by owner id (opened via API)"
+  ]
+}

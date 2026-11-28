@@ -1,0 +1,29 @@
+{
+  "unit_id": "helsingin_stadin_ammattiopisto_5cf1",
+  "label": "FRAMEWORK_CALL_OFF",
+  "value_eur": 2279000,
+  "decided_on": "2025-05-27",
+  "evidence": [
+    {
+      "url": "https://paatokset.hel.fi/en/case/hel-2025-002171/2e0a1c06-ca1b-4753-8ece-95ab582a7252",
+      "date": "2025-05-27",
+      "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Stadin ammattiopiston, Roihupellon kampuksen irtokalusteet seuraavien, Helsingin kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena: H018-24/HEL 2024-002789 Toimisto- ja julkitilakalusteet ja/tai H029-21/HEL 2021-005362 Oppilas- ja päiväkotikalusteet",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2025-002171/070610c0-349f-4821-8623-e04b48190d9b",
+      "date": "2025-08-15",
+      "quote": "Hankinnan kokonaisarvo on noin 2 279 000 euroa, alv 0 %. ... Toimitukset alkavat lokakuussa 2025.",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "Helsinki education committee §207 27.5.2025 (HEL 2025-002171): mini-competition under Helsinki's frameworks; appeal rejected §281 19.8.2025. Building = Stadin AO Roihupelto campus (Lujatalo life-cycle project; furniture separate from the life-cycle contract). Extracts only.",
+  "user_ids_found": [
+    "0201256-6"
+  ],
+  "sources_tried": [
+    "web search paatokset.hel.fi (extract)"
+  ]
+}

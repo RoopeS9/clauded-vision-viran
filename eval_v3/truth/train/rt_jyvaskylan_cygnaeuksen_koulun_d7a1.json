@@ -1,0 +1,38 @@
+{
+  "unit_id": "jyvaskylan_cygnaeuksen_koulun_d7a1",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://isku.com/fi/oppimisymparistot/koulureferenssit/jyvaskylan-kristillinen-koulu/",
+      "date": "2025-01-01",
+      "quote": "Kalusteet hankittiin uusina, ja sekä opettajat että oppilaat pääsivät vaikuttamaan lopputulokseen.",
+      "opened": false,
+      "source_type": "reference"
+    },
+    {
+      "url": "https://peda.net/id/0eb2398cd",
+      "date": "2026-11-28",
+      "quote": "Jyväskylän kristillinen koulu toimii Jyväskylän kaupungilta vuokratuissa tiloissa Cygnaeuksen koulukeskuksessa. Koulun on yksityinen ja valtionavun piirissä.",
+      "opened": false,
+      "source_type": "reference"
+    },
+    {
+      "url": "https://fi.wikipedia.org/wiki/Jyv%C3%A4skyl%C3%A4n_kristillinen_koulu",
+      "date": "2022-04-25",
+      "quote": "Vuoden 2025 maaliskuussa koulu muutti vanhaan Cygnaeuksen koulun rakennukseen.",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Renovated 1925 school (peruskorjaus 2022-2024, 3730 brm2, UKI Arkkitehdit) leased for 40 years to the private Jyväskylän kristillinen koulu (association), which moved in March 2025. Isku reference says new furniture was bought and interior designer Jenni Knuutinen chose it, but not who the buyer/route was (city under its Hansel DPS/framework, or the school association as user = possible USER_BOUGHT or LEASE_OR_LIFECYCLE). No Hilma furniture notice naming Cygnaeus by Jyväskylä (0174666-4); Jyväskylä's DPS call-offs found are for daycares (Kivistö, Keskustan päiväkoti - the new Cygnaeus daycare building, a different unit). The private school's business ID not looked up. Not guessing. Second pass: no city decision or notice naming the Cygnaeus school furniture found; invoices not checked. Stays UNKNOWN.",
+  "user_ids_found": [
+    "0174666-4 Jyväskylän kaupunki (owner)",
+    "Jyväskylän kristillisen koulun yhdistys ry (user/tenant; business ID not verified)"
+  ],
+  "sources_tried": [
+    "Hilma 0174666-4 CPV39 (DPS call-offs for other buildings only)",
+    "web: isku.com reference, ukiark.fi, peda.net, wikipedia, jyvaskyla.cloudnc (opened:false)"
+  ]
+}

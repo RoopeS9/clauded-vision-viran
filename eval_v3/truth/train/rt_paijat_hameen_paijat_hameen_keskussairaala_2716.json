@@ -1,0 +1,13 @@
+{
+ "unit_id": "paijat_hameen_paijat_hameen_keskussairaala_2716",
+ "label": "UNKNOWN",
+ "notes": "Hilma by 3221309-4 shows only three procurement-plan notices published 2026-11-18 (PLAN-1386 'Uuden palvelukodin irtaimisto ja kalustaminen', PLAN-1398 'ensikertainen kalustus', PLAN-1399 'ensikertainen kalustus 2'); target building not stated, so not attributed to the hospital (phase 8). No furniture award found.",
+ "sources_tried": [
+  "Hilma by 3221309-4 (CPV 39)",
+  "PLAN notices (no body text)"
+ ],
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "user_ids_found": []
+}

@@ -1,0 +1,23 @@
+{
+  "unit_id": "kempeleen_ketolanperan_koulun_067f",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://kempele.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_16122024/Ketolanperan_koulun_peruskorjauksen_kilp(20059)",
+      "date": "2024-12-16",
+      "quote": "Palveluvaliokunta ohjaa tekemään Ketolanperän koulun suunnitellun vanhan puolen remontin ja kalustamisen kokonaisuudessaan tehtyjen suunnitelmien mukaisesti vuonna 2025.",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "Kempele split the project into three contracts (rakennus, LVIA, sähkö) and bought the module school separately (Elementit-E KVR). Refurbishment and furnishing done in 2025 (finished end-2025; Tilinpäätös 2025 lists 'Ketolanperän moduulikoulun ensikertainen kalustaminen' 82 k, tech-work machines tendered Apr-Aug 2025). No Hilma furniture notice by owner 0186002-9 (even none on CPV 39 in window) and no decision naming the loose-furniture route. Kempele's other first-time furnishings (Kempeletalo 776 k, Ylikylän hall 672 k) also not found in Hilma; route unknown.",
+  "user_ids_found": [
+    "0186002-9"
+  ],
+  "sources_tried": [
+    "Hilma by owner 0186002-9 (buyer_notices empty), free text",
+    "web search kempele.cloudnc.fi, kempele.fi Tilinpäätös 2025"
+  ]
+}

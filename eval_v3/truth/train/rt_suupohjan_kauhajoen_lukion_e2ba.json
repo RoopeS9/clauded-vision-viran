@@ -1,0 +1,23 @@
+{
+  "unit_id": "suupohjan_kauhajoen_lukion_e2ba",
+  "label": "NOT_YET",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://linkedin.com/company/suupohjan-koulutuskuntaythym%C3%A4-vuoksi",
+      "date": "2026-06-11",
+      "quote": "Kauhajoen uuden lukion rakennustyöt etenevät vauhdilla! Syksyllä 2027 päästään nauttimaan uusista tiloista, kun moderni lukio valmistuu Suupohjan koulutus- ja työllisyyskuntayhtymä Vuoksin yhteyteen.",
+      "opened": true,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Building not finished (autumn 2027), so lukio furniture not bought yet. WARNING: the Hilma DPS notice 2025-158384 'Kalustetarjouspyyntö ... maatalousoppilaitos, päärakennus' (procedureType open + DPS flag) is a DIFFERENT building (Vuoksi maatalousoppilaitos main building, completed 9/2025) by the same buyer 0973712-1; do not attribute it to the lukio. unit.completion 2026-07-31 (KVR contract end) is therefore wrong/early.",
+  "user_ids_found": [
+    "0973712-1"
+  ],
+  "sources_tried": [
+    "Hilma search+eForms XML via pipeline (buyer_notices by owner ID, CPV 39)",
+    "web search (yle, kuntarahoitus, linkedin)"
+  ]
+}

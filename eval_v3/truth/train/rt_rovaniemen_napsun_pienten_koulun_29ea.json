@@ -1,0 +1,37 @@
+{
+  "unit_id": "rovaniemen_napsun_pienten_koulun_29ea",
+  "label": "DPS",
+  "value_eur": 1565000,
+  "decided_on": "2024-05-23",
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/7606/enotice/10059/",
+      "date": "2024-05-23",
+      "quote": "Tarjouspyyntö perustui Hansel Oy:n Päiväkoti- ja koulukalusteet 2021–2025 (DPS) dynaamiseen hankintajärjestelmään (jäljempänä ”DPS”).",
+      "opened": true,
+      "source_type": "hilma"
+    },
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/7606/enotice/10059/",
+      "date": "2024-05-23",
+      "quote": "Monitoimitalo käsittää uudisrakennuksen (10577brm²) sekä vanhan peruskorjattavan pienten koulun (4439 brm²).",
+      "opened": true,
+      "source_type": "hilma"
+    },
+    {
+      "url": "https://isku.com/fi/oppimisymparistot/koulureferenssit/napsu-monitoimitalo",
+      "date": "",
+      "quote": "Isku Spaces valikoitui projektin irtokalustetoimittajaksi ja vastasi kokonaispalvelusta aina suunnittelusta toimitukseen asti.",
+      "opened": false,
+      "source_type": "reference"
+    }
+  ],
+  "notes": "Napsun monitoimitalo = new building (Aug 2025) + the old pienten koulu refurbished (this unit, phase 2, 2026). Rovaniemi's award notice EF-10059 (Napsun monitoimitalon ensikertaiskalustus, 2024-05-23, winner Isku Interior Oy, ceiling 1 565 000 EUR) is a two-phase call-off in Hansel's DPS Päiväkoti- ja koulukalusteet 2021-2025 and covers the whole monitoimitalo including the pienten koulu (phase 2 delivered with the same supplier, schedule by agreement). Uncertainty: city budget has a separate 'Koneet ja kalusto, Napsun pienten koulu' line (450 k in 2026), so some pienten koulu furniture may be bought outside the 1.565 M cap; the notice does not itemise phase 2 by building. Hilma flags procedureType 'restricted'; the text states DPS. Building not complete until Oct 2026 per unit, so purchase happened earlier than completion minus 12 months.",
+  "user_ids_found": [
+    "1978283-1"
+  ],
+  "sources_tried": [
+    "Hilma by owner 1978283-1 (opened API record)",
+    "web search rovaniemi.cloudnc.fi, isku.com, rovaniemi.fi"
+  ]
+}

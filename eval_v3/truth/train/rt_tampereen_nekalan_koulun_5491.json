@@ -1,0 +1,24 @@
+{
+  "unit_id": "tampereen_nekalan_koulun_5491",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://tampere.cloudnc.fi/fi-FI/Toimielimet/Asunto_ja_kiinteistoumllautakunta/Kokous_2352024/Nekalan_koulun_sisailmakorjaus_ja_muutos(388678)",
+      "date": "2024-05-23",
+      "quote": "Hanke käsittää rakennuksen sisäilmakorjauksen kalusteineen ja varusteineen täysin käyttökuntoon saatettuna.",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "Unit is Nekalan koulun sisäilmakorjaus ja muutos kulttuurin tiloiksi: the old school became a culture centre (library, työväenopisto, artists), opened March 2026, so not a school furnishing and not a typical first-time school fit-out. Project scope text says furniture and equipment are part of the project delivered by Tampereen Tilapalvelut ('kalusteineen ja varusteineen'), which hints the furniture sits inside the Tilapalvelut-managed project, but the contract was a total construction contract (AW-Rakennus, Hilma EF-13634, 6.97 MEUR) and no document confirms loose furniture was inside it, so INSIDE_CONSTRUCTION_CONTRACT is not asserted. Hilma: no furniture notice by Tilapalvelut 2863261-6 or Tampere 0211675-2 (only Kaupungintalo furniture 2.19 MEUR, unrelated). Tampere minutes searched.",
+  "user_ids_found": [
+    "2863261-6",
+    "0211675-2"
+  ],
+  "sources_tried": [
+    "Hilma by owner and user IDs + free text",
+    "web search tampere.cloudnc.fi, tampereentilapalvelut.fi"
+  ]
+}

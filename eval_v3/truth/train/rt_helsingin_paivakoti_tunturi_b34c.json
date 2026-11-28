@@ -1,0 +1,29 @@
+{
+  "unit_id": "helsingin_paivakoti_tunturi_b34c",
+  "label": "FRAMEWORK_CALL_OFF",
+  "value_eur": 135000,
+  "decided_on": "2024-09-19",
+  "evidence": [
+    {
+      "url": "https://paatokset.hel.fi/en/case/hel-2024-007764?decision=8e72ab7e-8aaf-4c4f-b506-4d2f99641808",
+      "date": "2024-09-19",
+      "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti päiväkoti Tunturin irtokalusteet seuraavien, Helsingin kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena: H066-20/HEL 2020-012513 /Toimisto- ja julkitilakalusteet ja/tai H029-21/ HEL 2021-005362 /Oppilas- ja päiväkotikalusteet",
+      "opened": false,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://paatokset.hel.fi/en/case/hel-2024-007764?decision=8e72ab7e-8aaf-4c4f-b506-4d2f99641808",
+      "date": "2024-09-19",
+      "quote": "Hankinnan kokonaisarvo on noin 135 000 euroa, alv. 0 %. ... Toimitukset ovat marras-joulukuussa 2024.",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "Helsinki yhteisten palvelujen johtaja §12 (HEL 2024-007764), 19.9.2024; suppliers Kuopion Woodi, Lekolar-Printel, Input, Kinnarps, Martela, Modeo, Tavara Trading. Curtains separately via framework (HEL 2024-011896, 11 980 EUR, Eurokangas). Search extracts only.",
+  "user_ids_found": [
+    "0201256-6"
+  ],
+  "sources_tried": [
+    "web search paatokset.hel.fi (extract)"
+  ]
+}

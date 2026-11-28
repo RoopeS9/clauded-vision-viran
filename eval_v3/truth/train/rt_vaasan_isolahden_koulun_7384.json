@@ -1,0 +1,21 @@
+{
+  "label": "UNKNOWN",
+  "evidence": [
+    {
+      "url": "https://www.sttinfo.fi/tiedote/72231611/isolahden-koulu-sai-kauan-kaivatun-uudisrakennuksen?publisherId=67975446&lang=fi",
+      "date": "2026-08-13",
+      "quote": "Isolahden koululle on valmistunut uudisrakennus vaativan erityisen tuen oppilaille. Pikkulahdeksi nimetyssä rakennuksessa toimivat vaativan erityisen tuen opetus, aamu- ja iltapäivätoiminta sekä nuorisotila.",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Pikkulahti new building ready Aug 2026 (Peab total contract 6 079 486 EUR). No furniture notice or decision found. Hilma by 0209602-6 shows no loose-furniture notice.",
+  "sources_tried": [
+    "Hilma by 0209602-6",
+    "web search (news only)"
+  ],
+  "value_eur": null,
+  "decided_on": null,
+  "user_ids_found": [],
+  "unit_id": "vaasan_isolahden_koulun_7384"
+}

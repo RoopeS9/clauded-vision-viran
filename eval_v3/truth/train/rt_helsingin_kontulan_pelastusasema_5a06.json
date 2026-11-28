@@ -1,0 +1,31 @@
+{
+  "unit_id": "helsingin_kontulan_pelastusasema_5a06",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.hel.fi/fi/uutiset/tervetullut-asia-alueelle-mika-merkitys-on-oman-alueen-pelastusasemalla",
+      "date": "2025-02-14",
+      "quote": "Kontulan asema aloitti toimintansa 13. tammikuuta 2025, avajaiset ja avoimet ovet järjestettiin 11. helmikuuta.",
+      "opened": false,
+      "source_type": "news"
+    },
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2025-011545/9267ba74-a741-445a-b146-185859ff51e0",
+      "date": "2025-11-20",
+      "quote": "Helsingin kaupungin sosiaali-, terveys- ja pelastustoimialalla on voimassa oleva puitejärjestely (HEL 2024-002789) kymmenen toimisto- ja julkitilakalustetoimittajan kanssa. Hankinta toteutettiin rajoitetulla menettelyllä, ns. minikilpailutuksena puitesopimustoimittajien kesken.",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "inferred_label: FRAMEWORK_CALL_OFF (not verified for this building). Station in use since 13.1.2025 (Peab, handed over Dec 2024). No decision naming Kontula station furniture found. The Helsinki social, health and rescue division (includes Pelastuslaitos since 1.1.2023) buys office and public-area furniture by mini-competitions under framework HEL 2024-002789 (ten suppliers), e.g. 'Silkkikutomon lastensuojelun nuorten palveluiden toimistokalusteiden hankinta' 19.11.2025. Staff moved from a temporary station (Sirrikuja), so some furniture may have been moved. Not guessing. Second pass: searched again for a Kontula furniture decision (pelastuslaitos / STP division); none found. Stays UNKNOWN.",
+  "user_ids_found": [
+    "0201256-6 Helsingin kaupunki"
+  ],
+  "sources_tried": [
+    "web search (hel.fi, peab.fi, paatokset.hel.fi; opened:false)",
+    "Hilma 0201256-6 CPV39",
+    "web search paatokset.hel.fi STP division furniture decisions (opened:false)"
+  ]
+}

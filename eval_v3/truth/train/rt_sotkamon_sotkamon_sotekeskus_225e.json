@@ -1,0 +1,21 @@
+{
+  "label": "UNKNOWN",
+  "evidence": [
+    {
+      "url": "https://yle.fi/a/74-20186461",
+      "date": "2025-10-06",
+      "quote": "Kainuun hyvinvointialueen Sotkamon kuntoutuskoti on päässyt muuttamaan uusiin tiloihin vastavalmistuneeseen sotekeskukseen.",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Owner Sotkamon kunta (0189766-5), users Kainuun hyvinvointialue; the municipality's Hilma furniture notices (2024-04-18) are for the lukio, not the sotekeskus. No sotekeskus furniture notice by the municipality; user (wellbeing county) ID not checked in Hilma (Kainuun hyvinvointialue ID unverified). Route not found.",
+  "sources_tried": [
+    "Hilma by 0189766-5",
+    "web search"
+  ],
+  "value_eur": null,
+  "decided_on": null,
+  "user_ids_found": [],
+  "unit_id": "sotkamon_sotkamon_sotekeskus_225e"
+}

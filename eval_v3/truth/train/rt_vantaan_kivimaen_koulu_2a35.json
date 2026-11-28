@@ -1,0 +1,30 @@
+{
+  "unit_id": "vantaan_kivimaen_koulu_2a35",
+  "label": "NOT_YET",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.vantaa.fi/fi/palveluhakemisto/toimipiste/kivimaen-koulu",
+      "date": "2026-11-28",
+      "quote": "Kivimäen koulu toimii tänä lukuvuonna väistötiloissa Sanomalan opetuspisteessä, Sanomatie 1.",
+      "opened": false,
+      "source_type": "reference"
+    },
+    {
+      "url": "https://www.vantaa.fi/fi/ajankohtaista/artikkeli/vantaa-satsaa-paljon-lasten-hyvinvointiin-kouluja-ja-paivakoteja-rakentamalla",
+      "date": "2025-10-06",
+      "quote": "Kivimäen koulun peruskorjaus on juuri alkanut.",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Kivimäki is a renovation (peruskorjaus) that began autumn 2025; pupils are in temporary premises in 2026-27, so furnishing not yet done. Unit completion 2026-04-15 (weak, DurationMeasure) is wrong. Vantaa's irtokalusteet framework (Hilma EF-13036, 2024-08-20, 3 lots, 3 suppliers each, shared Vantaa+Kauniainen) would be the likely future route; not a label.",
+  "user_ids_found": [
+    "0124610-9"
+  ],
+  "sources_tried": [
+    "Hilma by owner id (title scan)",
+    "web search"
+  ]
+}

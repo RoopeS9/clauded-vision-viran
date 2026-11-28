@@ -1,0 +1,21 @@
+{
+  "label": "OPEN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/4492/enotice/7024/",
+      "date": "2024-03-15",
+      "quote": "Hankinnan kohteena on Inarin koulukeskuksen irtokalusteet. Inarin kirkonkylälle valmistuu 20.7.2024 uusi 4 000 m2 yhtenäiskoulu. Inarin kunta kilpailuttaa ranskalaisella eli käännetyllä menettelyllä ensikertaishankinnan.",
+      "opened": true,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Hilma contract notice 2024-03-15 (procedureType open, estimated value 300000 EUR, tender deadline 2024-04-03), title 'Inarin uuden koulun irtokalustehankinta'. Award notice/winner not found in Hilma search. Separate later notice 153736 (2025-02-13) is for daycare groups/language nests, not the school.",
+  "user_ids_found": [],
+  "sources_tried": [
+    "Hilma by owner 0190758-7 (opened XML 7024)"
+  ],
+  "estimated_value_eur": 300000,
+  "unit_id": "inarin_inarin_koulu_119f"
+}

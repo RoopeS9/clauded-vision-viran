@@ -1,0 +1,31 @@
+{
+  "unit_id": "kurikan_kaupungin_jyran_paivakoti_426a",
+  "label": "OPEN",
+  "value_eur": 200000,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/22289/enotice/33460/",
+      "date": "2025-11-05",
+      "quote": "Kettukallion päiväkodin kalusteet Kettukallion päiväkoti valmistuu keväällä 2026. ... Kalustehankinnat ja kalustesuunnittelu toteutetaan käänteisenä kilpailutuksena.",
+      "opened": true,
+      "source_type": "hilma"
+    },
+    {
+      "url": "https://kurikka.fi/kurikan-uudessa-kettukallion-paivakodissa-toteutuivat-lasten-perheiden-ja-henkiloston-toiveet",
+      "date": "2026-10-02",
+      "quote": "Uusi päiväkoti korvasi aiemmin alueella sijainneen Jyrän päiväkodin",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Identity: unit's construction notice 'Jyrän uusi päiväkoti KVR-urakka' (EF-11901) = new Kettukallio daycare that replaced Jyrä (Kurikka press release); identity inferred from that sentence and timing (KVR 9/2024-7/2026, daycare opened 11.5.2026), medium-high. eForms XML: ProcedureCode open, EstimatedOverallContractAmount 200000 EUR (estimate, not award). Contract notice 2025-11-05; fixed furniture (kiintokalusteet) is inside the construction contract but loose furniture is the separate open call.",
+  "user_ids_found": [
+    "0209046-8"
+  ],
+  "sources_tried": [
+    "Hilma search+eForms XML via pipeline (buyer_notices by owner ID, CPV 39)",
+    "eForms XML EF-33460 (opened)",
+    "web search kurikka.fi"
+  ]
+}

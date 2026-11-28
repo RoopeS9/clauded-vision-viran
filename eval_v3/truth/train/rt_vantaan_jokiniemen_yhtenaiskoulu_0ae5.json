@@ -1,0 +1,23 @@
+{
+  "unit_id": "vantaan_jokiniemen_yhtenaiskoulu_0ae5",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://ted.europa.eu/en/notice/-/detail/198233-2023",
+      "date": "2023-03-31",
+      "quote": "(Vantaa/Kauniainen framework award notices exist: Irtokalusteiden hankinta Vantaan ja Kauniaisten kaupungeille, OLD-53861 award 2020-09-16, amount 12000000)",
+      "opened": false,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "inferred_label: FRAMEWORK_CALL_OFF (not verified for this building). Renovation and extension (perusparannus ja laajennus) completed 13.12.2023; at that time Vantaa's 2020 joint irtokalusteet framework (Hilma OLD-46975 / award OLD-53861, 12 M EUR, three lots) was in force. No decision/invoice/notice names Jokiniemi furniture; renovation partly reuses existing furniture. Not guessing. Second pass: no Jokiniemi furniture decision found in web search; stays UNKNOWN. Note the school (tiilitalo 1952, valkoinen talo 1998, paviljonki 2001) shares a block with Tiedonjyvän päiväkoti (2022).",
+  "user_ids_found": [
+    "0124610-9 Vantaan kaupunki"
+  ],
+  "sources_tried": [
+    "Hilma 0124610-9 CPV39 (frameworks OLD-53861, EF-13036 only)",
+    "web search (no building-level furniture hit)"
+  ]
+}

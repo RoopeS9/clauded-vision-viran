@@ -1,0 +1,23 @@
+{
+  "unit_id": "vantaan_karhunkierroksen_paivakoti_b734",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8175/enotice/13036/",
+      "date": "2024-08-20",
+      "quote": "Hankinnan kohteena on irtokalusteet Vantaan ja Kauniaisten kaupungin eri toimialoille sekä Vantaan kaupungin tytäryhtiöille Vantaan Tilapalvelut Vantti Oy:lle ja VAV Asunnot Oy:lle.",
+      "opened": true,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "inferred_label: FRAMEWORK_CALL_OFF (not verified for this building). Vantaa and Kauniainen have a joint irtokalusteet framework (Hilma EF-13036, 20.8.2024, 3 lots: varhaiskasvatuksen kalusteet, oppilaskalusteet, toimisto- ja julkitilakalusteet; contract from ~1.9.2024). Karhunkierros daycare completes summer 2026 (newsbox.fi 28.4.2026) so it would fall under that framework, but no decision, invoice or notice names the building. Vantaa publishes no building-level furniture notices in Hilma (no Karhunkierros hit among CPV 39 notices by 0124610-9). Not guessing. Second pass: searched Vantaa decisions/Dynasty/kuntamonitori for Karhunkierros furniture; only service-page (use planned Aug 2026) and the 2022 design-services notice (completion planned 12/2025) found; no building-named furniture decision. Stays UNKNOWN.",
+  "user_ids_found": [
+    "0124610-9 Vantaan kaupunki"
+  ],
+  "sources_tried": [
+    "Hilma 0124610-9 CPV39 2022-06..2026-11 (framework EF-13036 only)",
+    "web search (newsbox, kuntamonitori; building-level hits none)"
+  ]
+}

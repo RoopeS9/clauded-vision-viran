@@ -1,0 +1,30 @@
+{
+  "unit_id": "vantaan_lentolan_paivakoti_bc17",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8175/enotice/13036/",
+      "date": "2024-08-20",
+      "quote": "Irtokalusteiden hankinta Vantaan ja Kauniaisten kaupungeille (open procedure, framework agreement flag true)",
+      "opened": false,
+      "source_type": "hilma"
+    },
+    {
+      "url": "https://besluten.vantaa.fi/ktwebscr/fileshow?docid=3305627&doctype=3&version=1",
+      "date": "2026-01-30",
+      "quote": "Satulakujan, Lentolan ja Kielon päiväkotien rakentaminen viivästyi, ja niiden valmistuminen siirtyi vuodelle 2026.",
+      "opened": false,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "inferred_label: FRAMEWORK_CALL_OFF (same Vantaa framework as Kytöpuisto); but KASO annual review says Lentola's completion slipped to 2026, so the building may be NOT_YET/furnished in 2026 (unit completion 2025-11-27 is from contract end date; Saipu reference says valmistuminen 11/2025). No document names Lentola furniture route. Hilma: no Lentola furniture notice.",
+  "user_ids_found": [
+    "0124610-9"
+  ],
+  "sources_tried": [
+    "Hilma by 0124610-9 and free-text Lentola",
+    "web search besluten.vantaa.fi, saipu.fi"
+  ]
+}
