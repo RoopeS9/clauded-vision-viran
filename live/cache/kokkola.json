@@ -60,18 +60,18 @@
   {
    "step": "read",
    "status": "running",
-   "title": "Read: Halkokarin koulu ja päiväkoti – rakennusprojekti",
-   "detail": "Construction works complete 04/2028; users move into the new premises in summer 2028.",
+   "title": "Read: Halkokarin koulun ja päiväkodin rakennusurakka",
+   "detail": "Construction call for the Halkokari school and daycare, published 2026-06-11.",
    "data": {
-    "facts": 4,
-    "milestones": 2
+    "facts": 0,
+    "milestones": 1
    },
    "sources": [
     {
-     "url": "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/kaupunkirakentaminen/halkokarin-koulu-ja-paivakoti-rakennusprojekti/",
-     "title": "Halkokarin koulu ja päiväkoti – rakennusprojekti",
-     "published_at": "2026-11-13",
-     "date_basis": "in_document"
+     "url": "https://ted.europa.eu/en/notice/401493-2026/html",
+     "title": "Halkokarin koulun ja päiväkodin rakennusurakka",
+     "published_at": "2026-06-11",
+     "date_basis": "official_register"
     }
    ]
   },
@@ -96,18 +96,18 @@
   {
    "step": "read",
    "status": "running",
-   "title": "Read: Halkokarin koulun ja päiväkodin rakennusurakka",
-   "detail": "Construction call for the Halkokari school and daycare, published 2026-06-11.",
+   "title": "Read: Halkokarin koulu ja päiväkoti – rakennusprojekti",
+   "detail": "Construction works complete 04/2028; users move into the new premises in summer 2028.",
    "data": {
-    "facts": 0,
-    "milestones": 1
+    "facts": 4,
+    "milestones": 2
    },
    "sources": [
     {
-     "url": "https://ted.europa.eu/en/notice/401493-2026/html",
-     "title": "Halkokarin koulun ja päiväkodin rakennusurakka",
-     "published_at": "2026-06-11",
-     "date_basis": "official_register"
+     "url": "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/kaupunkirakentaminen/halkokarin-koulu-ja-paivakoti-rakennusprojekti/",
+     "title": "Halkokarin koulu ja päiväkoti – rakennusprojekti",
+     "published_at": "2026-11-13",
+     "date_basis": "in_document"
     }
    ]
   },

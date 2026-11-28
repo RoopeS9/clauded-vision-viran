@@ -30,7 +30,7 @@ def clean_holders(hs: list) -> list[str]:
     out, seen = [], set()
     for h in hs or []:
         for part in re.split(r"//|;", str(h)):
-            n = re.sub(r"\s*\(\d{7}-\d\)\s*", " ", part).strip()
+            n = re.sub(r"\s*\((?:FI)?\d{7,8}(?:-\d)?\)\s*", " ", part).strip()
             if n and n.lower() not in seen:
                 seen.add(n.lower()); out.append(n)
     return out

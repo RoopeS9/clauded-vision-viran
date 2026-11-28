@@ -270,11 +270,11 @@
       "title": "Irtokalusteet",
       "expires": "2025-10-03",
       "holders": [
-       "Isku Interior Oy (FI18314972)",
-       "Modeo Oy (20282674)",
+       "Isku Interior Oy",
+       "Modeo Oy",
        "Vepsäläinen Oy",
        "Kinnarps Oy",
-       "Martela Oyj (FI01148912)",
+       "Martela Oyj",
        "Tevella Oy",
        "Lekolar-Printel Oy",
        "Kuopion Woodi Oy"
@@ -291,8 +291,8 @@
        "Kinnarps Oy",
        "Lekolar-Printel Oy",
        "Tevella Oy",
-       "Isku Interior Oy (FI18314972)",
-       "Martela Oyj (FI01148912)",
+       "Isku Interior Oy",
+       "Martela Oyj",
        "Input interior Oy"
       ],
       "used": []
@@ -313,10 +313,10 @@
       "title": "Toimistokalusteiden hankinta",
       "expires": "2026-06-11",
       "holders": [
-       "Modeo Oy (20282674)",
+       "Modeo Oy",
        "Futra Oy",
        "Input interior Oy",
-       "Isku Interior Oy (FI18314972)"
+       "Isku Interior Oy"
       ],
       "used": []
      }

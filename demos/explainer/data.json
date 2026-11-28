@@ -48,7 +48,7 @@
    "child": "Every buyer has a habit. Some ask everyone (an open call). Some only ask a club of shops they joined earlier. We look at how they bought before.",
    "rule": "Take the first that applies: furniture inside the building contract (\"kalusteineen\") → the buyer's own club (DPS or framework) for this kind of building → a past club order → a joint or national club it has used → a club that names it → its own open calls → leased building → \"don't know\".",
    "found": "Its own club is for office furniture (\"Toimistokalusteiden puitejärjestely\", 2022–2026), and an office club doesn't count for a teaching and lab building. Next rule: it ran its own furniture competition before (11 Jun 2023). So: an open call.",
-   "why": "Buying is the buyer's habit, so the practice/exam split is by buyer. A national club (e.g. Hansel's) counts only with proof this buyer used it; otherwise we'd say \"club\" for everyone.",
+   "why": "Buying is the buyer's habit, so the practice/exam split is by buyer. A club counts only if it furnishes this kind of building (the older rule, still on the live page, read Noodi's office club as the door) and a national club only with proof this buyer used it.",
    "verdict": {
     "ok": true,
     "text": "Hit: it was an open call (21 Dec 2025)"
