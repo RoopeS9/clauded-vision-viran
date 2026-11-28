@@ -17,7 +17,7 @@ def search(body):
 
 import base64, re
 import xml.etree.ElementTree as ET
-SCR = "/tmp/claude-0/-home-user-clauded-vision-viran/7f05366f-806e-5c24-9b2c-6673cd1ca9fd/scratchpad/"
+SCR = os.environ.get("MONEY_CACHE", os.path.join(os.path.dirname(os.path.abspath(__file__)), ".cache")) + "/"; os.makedirs(SCR, exist_ok=True)
 def fetch_xml(nid):
     nid = str(nid).replace("EF-","")
     p = SCR + f"xml/{nid}.xml"

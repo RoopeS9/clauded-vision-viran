@@ -1,4 +1,5 @@
 """Item 2 (optional): EU cut from TED. Count and stated value of contract-award notices (can-standard) and contract notices
+import os
 (cn-standard) in CPV 39* by year; value = notice 'total-value' (award notice: total of contract values)."""
 import json, sys, time, urllib.request, collections
 def ted(body):
@@ -30,4 +31,4 @@ if __name__ == "__main__":
                 r_, tot = pull(cpv, y, nt, m); rows += r_
                 print(y, nt, m, len(r_), tot, flush=True)
             res[f"{y}_{nt}"] = rows
-    json.dump(res, open(f"/tmp/claude-0/-home-user-clauded-vision-viran/7f05366f-806e-5c24-9b2c-6673cd1ca9fd/scratchpad/ted_{cpv}.json", "w"))
+    json.dump(res, open(os.path.join(os.environ.get("MONEY_CACHE", os.path.join(os.path.dirname(os.path.abspath(__file__)), ".cache")), f"ted_{cpv}.json"), "w"))

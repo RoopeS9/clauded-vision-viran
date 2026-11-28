@@ -1,7 +1,8 @@
 """Item 1a: list all notices of Tampere University Foundation (Y 2844561-8) since 2025-06 from Hilma, flag Noodi follow-ons."""
+import os
 import json, re, sys
 from hilma import search
-SCR = "/tmp/claude-0/-home-user-clauded-vision-viran/7f05366f-806e-5c24-9b2c-6673cd1ca9fd/scratchpad/"
+SCR = os.environ.get("MONEY_CACHE", os.path.join(os.path.dirname(os.path.abspath(__file__)), ".cache")) + "/"; os.makedirs(SCR, exist_ok=True)
 rows, skip = [], 0
 while True:
     r = search({"filter": "organisationNationalRegistrationNumber eq '2844561-8' and datePublished ge 2025-06-01T00:00:00Z",
