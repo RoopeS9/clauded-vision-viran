@@ -36,7 +36,7 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | **Proof page** (how we test a signal, held-out rounds, cases, tuning, verifier, onboarding) | https://claude.ai/artifact/AH35U6aAgGPZhLiEAqo7VP (source: `demos/proof.html`) |
 | Pipeline demo (framework tree, 3 cases, traffic light) | https://claude.ai/artifact/9q1cr7sbqPVPL6SLbZNERx (source: `demos/pipeline-demo.html`) |
 | Dataset field guide (ELI5 + charts) | https://claude.ai/artifact/DEmtSq1gh8kG1xcEwwYmzv (source: `demos/field-guide.html`) |
-| Teaser video (59.5 s, 1080p; closes on Kokkola Halkokari) | `demos/teaser/teaser.mp4` (re-render: `demos/teaser/render.js`) |
+| Teaser video (70.5 s, 1080p, colour + physics: council decision → construction with crane physics → cutaway → green light → proof → Halkokari) | `demos/teaser/teaser.mp4` (re-render: `demos/teaser/render.js`) |
 | Live page | `live/` (FastAPI; not deployed yet, see Running it) |
 
 ## Pitch (5–10 min)

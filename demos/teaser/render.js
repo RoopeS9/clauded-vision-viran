@@ -3,7 +3,7 @@
 // Each frame is drawn at 2x (3840x2160, no MSAA) by window.render(t), screenshotted, and scaled to 1920x1080 with
 // lanczos (supersampling). Frames go to a near-lossless intermediate first, then to the final H.264 (yuv420p), so the
 // final encode can be redone without re-rendering:  node render.js --encode-only
-// Options (env): SS=2 (supersample factor), CRF=21, FROM=0 TO=<frames> (partial render), POSTER_T=50.0
+// Options (env): SS=2 (supersample factor), TARGET_MB=19 (final file size), FROM=0 TO=<frames> (partial render), POSTER_T=50.0
 // WebGL runs on lavapipe with all CPU threads when the sandbox provides it (much faster than SwiftShader).
 process.env.CHROMIUM_WEBGL_RENDERER = process.env.CHROMIUM_WEBGL_RENDERER || 'lavapipe';
 process.env.CHROMIUM_LAVAPIPE_THREADS = process.env.CHROMIUM_LAVAPIPE_THREADS || 'auto';
@@ -16,13 +16,19 @@ const encodeOnly = args.includes('--encode-only');
 const out = args.find(a => a.endsWith('.mp4')) || path.join(__dirname, 'teaser.mp4');
 const mid = process.env.MID || path.join(require('os').tmpdir(), 'teaser_intermediate.mkv');
 const poster = path.join(__dirname, 'poster.png');
-const SS = +(process.env.SS || 2), CRF = process.env.CRF || '21', POSTER_T = +(process.env.POSTER_T || 50.0), fps = 30;
+const SS = +(process.env.SS || 2), TARGET_MB = +(process.env.TARGET_MB || 19), POSTER_T = +(process.env.POSTER_T || 50.0), fps = 30;
 
 function encodeFinal() {
-  const r = spawnSync('ffmpeg', ['-y', '-v', 'error', '-i', mid, '-c:v', 'libx264', '-preset', 'slow', '-crf', CRF, '-tune', 'film',
-    '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an', out], {stdio: 'inherit'});
-  if (r.status) throw new Error('final encode failed');
-  console.log('wrote', out, (fs.statSync(out).size / 1e6).toFixed(1), 'MB');
+  // two-pass H.264 aimed at a file size (default 19 MB), from the intermediate
+  const dur = +spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mid]).stdout.toString();
+  const kbps = Math.floor(TARGET_MB * 8e3 / dur * 0.97), log = path.join(require('os').tmpdir(), 'teaser2pass');
+  const common = ['-y', '-v', 'error', '-i', mid, '-c:v', 'libx264', '-preset', 'slow', '-b:v', kbps + 'k', '-maxrate', Math.round(kbps * 1.6) + 'k',
+    '-bufsize', Math.round(kbps * 3) + 'k', '-pix_fmt', 'yuv420p', '-passlogfile', log, '-an'];
+  for (const [pass, dst] of [['1', '/dev/null'], ['2', out]]) {
+    const r = spawnSync('ffmpeg', [...common, '-pass', pass, ...(pass === '1' ? ['-f', 'mp4'] : ['-movflags', '+faststart']), dst], {stdio: 'inherit'});
+    if (r.status) throw new Error('final encode failed (pass ' + pass + ')');
+  }
+  console.log('wrote', out, (fs.statSync(out).size / 1e6).toFixed(1), 'MB at', kbps, 'kb/s');
 }
 
 (async () => {
