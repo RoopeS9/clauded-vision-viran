@@ -281,7 +281,8 @@ def evidence_of_use(s: dict, ids, names, awards: list[dict], as_of: str) -> list
         ev.append({"type": "named", "quote": f"buyer {', '.join(hit)} is a contracting party in the eForms XML of {s['notice_ids'][0]}", "url": s["url"]})
     else:
         txt = s.get("description") or ""
-        nm = [x for x in list(ids) + list(names or []) if x and len(x) >= 8 and x.lower() in txt.lower()]
+        stems = list(ids) + [x[:max(8, len(x) - 3)] for x in names or [] if x]   # 'Tampereen kaupunki' ~ 'Tampereen kaupungin'
+        nm = [x for x in stems if x and len(x) >= 8 and x.lower() in txt.lower()]
         if nm:
             ev.append({"type": "named", "quote": f"the notice text names {nm[0]}", "url": s["url"]})
     dist = _distinctive(s["title"])
@@ -304,6 +305,29 @@ def evidence_of_use(s: dict, ids, names, awards: list[dict], as_of: str) -> list
     return ev
 
 
+def own_setup(n: dict, as_of: str, industry: str = "furniture") -> bool:
+    """A flagged notice of the buyer's that sets up its OWN framework/DPS, not a call-off under someone else's system (a Hansel
+    DPS call-off award carries the DPS flag too): pipeline.classify_notice says framework_setup."""
+    return P.classify_notice(n, industry=industry, as_of=as_of)["kind"] == "framework_setup"
+
+
+def merge_same(systems: list[dict]) -> list[dict]:
+    """One row per system: an extension notice ('... "Päiväkoti- ja koulukalusteet 2021–2025" ... voimassaolon jatkaminen') is
+    a separate procedure of the same DPS. Same owner + same distinctive name -> merged (latest end, union of evidence)."""
+    out: list[dict] = []
+    for s in systems:
+        key = (s["owner_id"], _distinctive(s["title"]) or s["title"].lower())
+        hit = next((o for o in out if (o["owner_id"], _distinctive(o["title"]) or o["title"].lower()) == key), None)
+        if hit is None:
+            out.append(s); continue
+        hit["end"] = max(hit["end"], s["end"]); hit["start"] = min(hit["start"], s["start"])
+        hit["notice_ids"] += [i for i in s["notice_ids"] if i not in hit["notice_ids"]]
+        hit["holders"] += [h for h in s["holders"] if h not in hit["holders"]]
+        seen = {(e["type"], e.get("notice")) for e in hit["evidence_of_use"]}
+        hit["evidence_of_use"] += [e for e in s["evidence_of_use"] if (e["type"], e.get("notice")) not in seen]
+    return out
+
+
 def coverage_check(unit: dict, as_of=None, industry: str = "furniture", exclude_procedure=None, exclude_notices=()) -> dict:
     a = P._as_of_str(as_of or unit.get("prediction_date"))
     ids = P.buyer_ids(unit)
@@ -311,7 +335,7 @@ def coverage_check(unit: dict, as_of=None, industry: str = "furniture", exclude_
     own = [n for n in own_notices(ids, a, industry) if _system_flag(n)]
     procs = {p for p in (P._proc(x) for x in (exclude_procedure if isinstance(exclude_procedure, (list, tuple, set)) else [exclude_procedure])) if p}
     skip = {str(x) for x in exclude_notices or ()}
-    own = [n for n in own if P._proc(n.get("procedureId")) not in procs and n["id"] not in skip]
+    own = [n for n in own if P._proc(n.get("procedureId")) not in procs and n["id"] not in skip and own_setup(n, a, industry)]
     systems = [describe_system(g, "own", a) for g in group_systems(own)]
     systems += [describe_system(g, "central", a) for g in group_systems(central_notices(a, industry))]
     systems += [describe_system(g, "joint", a) for g in group_systems(joint_notices(set(ids), names, a, industry))]
@@ -325,6 +349,7 @@ def coverage_check(unit: dict, as_of=None, industry: str = "furniture", exclude_
             continue  # a joint system that neither names nor was used by the buyer is not about this buyer
         s.pop("description", None)
         out.append(s)
+    out = merge_same(out)
     out.sort(key=lambda s: ({"own": 0, "joint": 1, "central": 2}[s["scope"]], not s["evidence_of_use"], s["end"]))
     used = [s for s in out if s["evidence_of_use"]]
     covered = "yes" if used else "possible" if out else "no"
