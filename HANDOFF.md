@@ -180,6 +180,13 @@ An earlier exploratory re-score with the interim `buying_route.py` fix (`cases/h
 3. ~~Kokkola Halkokari's route → DPS everywhere~~ done: case file (`cases/live/kokkola_halkokari.json`), `cases/live/README.md`, proof page (v12), the live-page replay (already route v2) and the teaser's closing shot. The light stays green: a DPS learned from purchase history can be joined any time, so no ST09 cap (same as the live page); the action changed from "expect an open call" to "join the DPS", with the office-furniture caveat.
 4. ~~Teaser under 60 s with team names~~ done: 58.0 s, 18.4 MB; end card "Clauded Vision · Foresee → Collect → Match → Qualify · Roope S. and Matias A."; Halkokari shot says "Green today: Kokkola has bought through Hansel's DPS. Join it now."
 
+## Night of 29 Nov: eval_v3 (in progress; full report in `eval_v3/NIGHT_REPORT.md` by 07:00)
+
+- **Priority 1 done (00:2x):** `eval_v3/pipeline.py` fixes the six data defects, each with unit tests (77): notice classes (`building_purchase` / `framework_setup` / `call_off` / `other`), a labeller that resolves the linked parent (Vaaranlampi → DPS via 581697-2021) and keeps the award's decision date (Vaaranlampi decided 21.3.2024, published 14.5.2024), owner + user IDs in the case schema, a per-industry product filter, leakage guards (the outcome's own procedure excluded; every Hilma result filtered by date in code, because the index sometimes ignores the date filter), and links without `procedure/0`. The new labeller agrees with the old one on all 98 route-test purchases.
+- **Docker:** the live image builds and runs as documented (non-root, health check healthy, basic auth enforced, replay smoke test passes); the build here needs the sandbox's proxy CA, added only in a check-only copy of the Dockerfile.
+- **Live page:** industry selector (furniture default; lab and medical equipment "draft"), Noodi lab-equipment replay; furniture caches rebuild identical.
+- **Protocol:** `eval_v3/PROTOCOL.md`, committed before any test investigation.
+
 ## Before the pitch (open)
 
 - **Deploy the live page** behind a password (host still to choose). Live mode itself passed a real-key smoke test on 28 Nov (40 s, quotes 30/30).
