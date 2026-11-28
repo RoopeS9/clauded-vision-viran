@@ -1,0 +1,23 @@
+{
+ "retender_id": "0144411-3_OLD-36102",
+ "label": "NOT_RETENDERED_YET",
+ "new_call_date": null,
+ "new_call_url": null,
+ "evidence": [
+  {
+   "url": "hilma:2020-036102",
+   "date": "2020-01-15",
+   "quote": "Sastamalan kaupungin tarjouspyyntö toimistokalusteista ja muista kalusteista aikavälille 1.5.2019-30.4.2023",
+   "opened": false,
+   "source_type": "hilma"
+  },
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/4921/enotice/7067/",
+   "date": "2024-03-17",
+   "quote": "Mouhijärven koulun irtokalustehankinta (single project purchase, not a framework/DPS replacement)",
+   "opened": false,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "Real period 1.5.2019-30.4.2023 per notice text (unit end 2024-01-15 was assumed). Only furniture ContractNotice since 2022-01 is a one-off school purchase. Hilma query: buyer's ContractNotices from 24 months before unit end to 2026-11-28 (CPV 39* and title keyword search); no matching own new call found (absence evidence, opened:false). Caveat: could have joined a central system without a Hilma call."
+}

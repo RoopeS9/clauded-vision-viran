@@ -1,0 +1,30 @@
+{
+ "retender_id": "0244629-2_EF-3204",
+ "label": "RETENDERED",
+ "new_call_date": "2024-02-11",
+ "new_call_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/4289/enotice/5335/",
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/2734/enotice/3204/",
+   "date": "2023-12-17",
+   "quote": "Laboratoriolaitteiden hankinta 2023-2025 Luonnonvarakeskukselle",
+   "opened": true,
+   "source_type": "hilma"
+  },
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/4289/enotice/5335/",
+   "date": "2024-02-11",
+   "quote": "Laboratoriolaitteiden hankinta 2024-2026 Luonnonvarakeskukselle (procedure 4289)",
+   "opened": true,
+   "source_type": "hilma"
+  },
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/4289/enotice/10375/",
+   "date": "2024-05-30",
+   "quote": "same procedure 4289, republished",
+   "opened": true,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "NOT FURNITURE (lab equipment). New procedure 4289 '2024-2026' replaced the '2023-2025' call ~2 months later (earlier OLD-137014 2023-09-22): arguably a restart of same cycle, not a post-expiry re-tender. Nothing newer for 2027+ found. Treat with caution."
+}

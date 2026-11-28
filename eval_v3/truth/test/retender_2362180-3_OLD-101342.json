@@ -1,0 +1,23 @@
+{
+ "retender_id": "2362180-3_OLD-101342",
+ "label": "NOT_RETENDERED_YET",
+ "new_call_date": null,
+ "new_call_url": null,
+ "evidence": [
+  {
+   "url": "hilma:2022-101342",
+   "date": "2022-05-19",
+   "quote": "Kalusteiden kilpailutus (Kuntien Tiera Oy, framework)",
+   "opened": false,
+   "source_type": "hilma"
+  },
+  {
+   "url": "hilma:2022-101010",
+   "date": "2022-05-15",
+   "quote": "Kalusteiden kilpailutus (Tiera, FW); sibling OLD-98738 2022-04-16",
+   "opened": false,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "Tiera furniture calls 2022 (siblings OLD-98738, OLD-101010, OLD-101342, OLD-106627). End assumed 4y from publication. Listed all Tiera ContractNotices 2022-2026: none furniture after 2022. Hilma query: buyer's ContractNotices from 24 months before unit end to 2026-11-28 (CPV 39* and title keyword search); no matching own new call found (absence evidence, opened:false)."
+}

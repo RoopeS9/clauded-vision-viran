@@ -1,0 +1,30 @@
+{
+ "retender_id": "2942108-7_EF-7438",
+ "label": "RETENDERED",
+ "new_call_date": "2026-04-26",
+ "new_call_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/31646/enotice/47449/",
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/5877/enotice/7438/",
+   "date": "2024-03-26",
+   "quote": "Fintraffic - Toimitilakalusteet 2021–2025 (DPS)",
+   "opened": false,
+   "source_type": "hilma"
+  },
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/31646/enotice/47449/",
+   "date": "2026-04-26",
+   "quote": "Toimisto- ja valvomokalusteet (Fintraffic own framework)",
+   "opened": true,
+   "source_type": "hilma"
+  },
+  {
+   "url": "https://www.hansel.fi/yhteishankinnat/toimitilakalusteet-2021-2025",
+   "date": "2026-11-28",
+   "quote": "Tämän dynaamisen hankintajärjestelmän (DPS) kestoa on jatkettu kahdella vuodella ... voimassaoloaika 12.11.2021 - 11.11.2027",
+   "opened": false,
+   "source_type": "reference"
+  }
+ ],
+ "notes": "Unit is a CALL-OFF under Hansel's DPS (valid to 2027-11-11). Fintraffic's own new call for same product family is EF-47449 2026-04-26 (same as sibling OLD-97063). Judgement: same family; no explicit 'replaces' link."
+}

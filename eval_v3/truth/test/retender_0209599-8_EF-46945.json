@@ -1,0 +1,37 @@
+{
+ "retender_id": "0209599-8_EF-46945",
+ "label": "NOT_RETENDERED_YET",
+ "new_call_date": null,
+ "new_call_url": null,
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/31321/enotice/46945/",
+   "date": "2026-04-21",
+   "quote": "Vaasan yliopisto - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Fokus-tilat Helsingin toimipisteeseen",
+   "opened": false,
+   "source_type": "hilma"
+  },
+  {
+   "url": "https://www.hansel.fi/yhteishankinnat/toimitilakalusteet-2021-2025",
+   "date": "2026-11-28",
+   "quote": "Tämän dynaamisen hankintajärjestelmän (DPS) kestoa on jatkettu kahdella vuodella ... voimassaoloaika 12.11.2021 - 11.11.2027",
+   "opened": false,
+   "source_type": "reference"
+  },
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10576/enotice/14945/",
+   "date": "2024-10-06",
+   "quote": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+   "opened": false,
+   "source_type": "hilma"
+  },
+  {
+   "url": "https://www.hansel.fi/yhteishankinnat/toimitilakalusteet-00761",
+   "date": "2026-10-07",
+   "quote": "Yhteishankinta on jatkoa Toimitilakalusteet 2021–2027 -DPS:lle, joka päättyy 11.11.2027 (Toimitilakalusteet 2027 DPS, minikilpailutukset 3.5.2027 alkaen; valmistelussa)",
+   "opened": false,
+   "source_type": "reference"
+  }
+ ],
+ "notes": "CALL-OFF under Hansel DPS Toimitilakalusteet (extended to 2027-11-11; successor 00761 being prepared by Hansel). Buyer itself published no own new furniture call. Hilma query: buyer's ContractNotices from 24 months before unit end to 2026-11-28 (CPV 39* and title keyword search); no matching own new call found (absence evidence, opened:false)."
+}
