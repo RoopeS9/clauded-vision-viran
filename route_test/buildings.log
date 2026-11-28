@@ -1,0 +1,35 @@
+t3_kirkkonummi_gesterby OPEN OPEN none visible
+t3_kokkola_piispanmaki OPEN OPEN none visible
+t3_nurmijarvi_lepsama OPEN DPS none visible
+t3_siilinjarvi_ahmo UNCLEAR UNCLEAR none visible
+t3_tuusula_riihikallio OPEN OPEN DPS
+t3_ylojarvi_kuru UNCLEAR UNCLEAR none visible
+t4_ahtari_kampus UNCLEAR UNCLEAR OPEN
+t4_karhula_paloasema UNCLEAR UNCLEAR none visible
+t4_lappeenranta_paakirjasto OPEN OPEN OPEN
+t4_toholampi_paloasema UNCLEAR UNCLEAR none visible
+t4_uusikaupunki_kirjasto OPEN OPEN OPEN
+t4_vanha_vaasan_sairaala OPEN DPS DPS
+t1_hamina_neuvotonkoulu OPEN OPEN none visible
+t1_janakkala_tervakoski UNCLEAR UNCLEAR none visible
+t1_kouvola_inkeroinen OPEN OPEN OPEN
+t1_lempaala_saaksjarvi UNCLEAR UNCLEAR none visible
+t1_lieto_keskuskoulu OPEN OPEN OPEN
+t1_oulu_tuira OPEN OPEN none visible
+t1_pori_itaporin_paivakoti OPEN OPEN none visible
+t1_rovaniemi_vaaranlampi OPEN OPEN DPS
+t1_tampere_lamminpaa OPEN OPEN none visible
+t1_ylojarvi_valo UNCLEAR UNCLEAR none visible
+t2_astra_abo UNCLEAR DPS DPS
+t2_liminga_koulukoti OPEN OPEN DPS
+t2_loviisa_pelastusasema UNCLEAR UNCLEAR none visible
+t2_oulu_saari OPEN OPEN OPEN
+t2_oys_f OPEN OPEN OPEN
+t2_tampere_virastotalo OPEN OPEN none visible
+t2_turku_paihde OPEN OPEN none visible
+# Building level: construction project to furniture route
+
+Worked check on the held-out buildings, not a score (they were studied by hand). Prediction as of each case's `made_as_of`, with the owner's and, where verified, the user's business ID.
+
+Visible purchases: 12 of 29. v1 right on 6, v2 right on 8.
+
