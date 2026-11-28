@@ -1,0 +1,268 @@
+<title>Two Misses</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+/* Layout: two drawing sheets, one per missed case. Each: what we saw, what we predicted, what happened, a dimension-line timeline with a replay slider and traffic light, and the lesson. */
+:root {
+  --paper: #FFFFFF; --ink: #17202C; --line: #C8D0DB; --wash: #F2F5F9; --draft: #1F4FA3;
+  --go: #1F8A4C; --wait: #A86A0A; --stop: #B4372B; --mute: #4A5666;
+  --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #0E2442; --ink: #E9EFF8; --line: #3D5A82; --wash: #14305A; --draft: #8CB6FF;
+  --go: #5FD39A; --wait: #F0B54D; --stop: #FF8A7A; --mute: #A9BAD3; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --paper: #0E2442; --ink: #E9EFF8; --line: #3D5A82; --wash: #14305A; --draft: #8CB6FF;
+  --go: #5FD39A; --wait: #F0B54D; --stop: #FF8A7A; --mute: #A9BAD3; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.55; font-variation-settings: "wdth" 100; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 48px 72px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 48px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; font-weight: 700; font-variation-settings: "wdth" 112; line-height: 1.15; }
+h1 { font-size: clamp(36px, 6vw, 56px); letter-spacing: -0.015em; max-width: 18ch; }
+h2 { font-size: 28px; }
+h3 { font-size: 19px; }
+p { margin: 0; max-width: 68ch; }
+a { color: var(--draft); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--draft); outline-offset: 3px; }
+.mute { color: var(--mute); }
+.fig { font-variation-settings: "wdth" 75; font-weight: 600; font-variant-numeric: tabular-nums; }
+header { display: grid; gap: 16px; }
+.lede { font-size: 19px; max-width: 62ch; }
+.stamp { display: inline-block; border: 1px solid var(--stop); color: var(--stop); font-size: 14px; font-weight: 600; padding: 1px 10px; }
+.sheet { border: 1px solid var(--ink); padding: 32px; display: grid; gap: 24px; min-width: 0; }
+@media (max-width: 640px) { .sheet { padding: 20px 16px; } }
+.sheet-h { display: grid; gap: 6px; }
+.kv { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; color: var(--mute); }
+.kv b { color: var(--ink); font-weight: 600; }
+.three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border: 1px solid var(--line); }
+.three > div { padding: 16px 18px; display: grid; gap: 6px; align-content: start; min-width: 0; border-right: 1px solid var(--line); font-size: 15px; }
+.three > div:last-child { border-right: 0; }
+.three h3 { font-size: 17px; }
+.three .q { font-style: italic; }
+.mark { font-size: 14px; font-weight: 600; padding: 1px 8px; border: 1px solid var(--stop); color: var(--stop); justify-self: start; }
+@media (max-width: 760px) { .three { grid-template-columns: minmax(0, 1fr); } .three > div { border-right: 0; border-bottom: 1px solid var(--line); } .three > div:last-child { border-bottom: 0; } }
+.tl-wrap { overflow-x: auto; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.tl { min-width: 640px; }
+.tl svg { display: block; width: 100%; height: auto; overflow: visible; }
+.tl text { fill: var(--mute); font-family: var(--font); font-variation-settings: "wdth" 75; font-weight: 600; font-size: 13px; font-variant-numeric: tabular-nums; }
+.tl text.ink { fill: var(--ink); }
+.tl text.big { fill: var(--ink); font-weight: 800; font-size: 22px; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 14px; color: var(--mute); }
+.legend i { display: inline-block; width: 22px; height: 11px; margin-right: 8px; vertical-align: middle; border: 1px solid var(--draft); }
+.legend i.hatch { background: repeating-linear-gradient(-45deg, transparent 0 2px, var(--draft) 2px 3px); }
+.legend i.refit { border-style: dashed; }
+.legend i.call { background: var(--ink); width: 5px; height: 14px; border-color: var(--ink); }
+.player { display: grid; grid-template-columns: auto 1fr; gap: 20px; align-items: center; }
+@media (max-width: 520px) { .player { grid-template-columns: 1fr; } }
+.light { width: 64px; background: #0B1626; border: 1px solid var(--ink); padding: 8px; display: grid; gap: 6px; justify-items: center; }
+.light i { width: 44px; height: 44px; border-radius: 50%; background: #2A3547; transition: background .25s, box-shadow .25s; }
+.light .r.on { background: #E8503F; box-shadow: 0 0 14px #E8503F; }
+.light .y.on { background: #F1B62B; box-shadow: 0 0 14px #F1B62B; }
+.light .g.on { background: #35C06F; box-shadow: 0 0 14px #35C06F; }
+.state { display: grid; gap: 6px; min-width: 0; }
+.state .verdict { font-size: 21px; font-weight: 700; font-variation-settings: "wdth" 112; }
+.state .why { font-size: 15px; color: var(--mute); }
+input[type=range] { width: 100%; accent-color: var(--draft); }
+.slider-meta { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-variation-settings: "wdth" 75; font-weight: 600; font-variant-numeric: tabular-nums; font-size: 14px; color: var(--mute); }
+.btns { display: flex; gap: 8px; flex-wrap: wrap; }
+button.b { font: inherit; font-size: 15px; font-weight: 600; padding: 6px 16px; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); cursor: pointer; }
+button.b.primary { background: var(--ink); color: var(--paper); }
+.lesson { background: var(--wash); padding: 18px 20px; display: grid; gap: 6px; }
+.lesson h3 { font-size: 17px; }
+.links { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 15px; }
+.notes { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+.titleblock { border: 1px solid var(--ink); display: grid; grid-template-columns: 2fr 2fr 1fr 1fr; font-size: 14px; line-height: 1.35; }
+.titleblock > div { padding: 10px 14px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); min-width: 0; }
+.titleblock > div:nth-child(4n) { border-right: 0; }
+.titleblock small { display: block; color: var(--mute); font-size: 12px; margin-bottom: 2px; }
+.titleblock b { font-variation-settings: "wdth" 75; font-weight: 600; font-size: 16px; font-variant-numeric: tabular-nums; }
+.titleblock .src { grid-column: 1 / -1; border-right: 0; border-bottom: 0; overflow-wrap: anywhere; }
+@media (max-width: 640px) { .titleblock { grid-template-columns: 1fr 1fr; } .titleblock > div:nth-child(4n) { border-right: 1px solid var(--line); } .titleblock > div:nth-child(2n) { border-right: 0; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div><span class="stamp">Held-out misses</span></div>
+    <h1>Two misses, replayed</h1>
+    <p class="lede">A method is only worth trusting if it shows where it fails. These are two Finnish buildings from our pre-registered held-out tests. Same view as the Noodi replay: <b>what we saw, what we predicted, what happened</b>. Drag the slider to see what the light said on each day.</p>
+  </header>
+
+  <section class="sheet" id="caseA"></section>
+  <section class="sheet" id="caseB"></section>
+
+  <section class="sheet">
+    <h2>What the two misses changed</h2>
+    <ol class="notes">
+      <li><b>The window moved.</b> Inkeroinen's call came before the round-1 window. Round 1 scored 1 of 17. We refitted on those cases, froze a new window (17 to 8 months before completion) in git, and tested it on new buildings: 3 of 4 dated calls landed inside.</li>
+      <li><b>The buying route is half the prediction.</b> In 18 of 29 held-out buildings no named furniture call ever appeared. They bought through framework or DPS call-offs, like Vanha Vaasa did.</li>
+      <li><b>Check the building's user, not just its owner.</b> The route check looked at the builder and said "open call". The hospital that uses the building bought the furniture itself, under its own business ID. The fix is to check both.</li>
+    </ol>
+  </section>
+
+  <div class="titleblock">
+    <div><small>Project</small><b>Win before the tender drops</b></div>
+    <div><small>Sheet</small><b>Two misses, replayed</b></div>
+    <div><small>Rule frozen</small><b>8991bca · 45c5385</b></div>
+    <div><small>Data checked</small><b>28.11.2026</b></div>
+    <div class="src"><small>Sources</small>cases/heldout/raw/t1_kouvola_inkeroinen.json · cases/heldout/r2/raw/t4_vanha_vaasan_sairaala.json · cases/heldout/score.md · cases/heldout/r2/score.md · Hilma eForms notices 10530, 16400, 32659</div>
+  </div>
+</div>
+
+<script>
+const H = 'https://www.hankintailmoitukset.fi/fi/public/procedure/';
+const CASES = {
+  caseA: {
+    title: 'Inkeroinen multipurpose building, Kouvola',
+    round: 'Round 1 · scored as a miss (early)',
+    facts: [['Buyer', 'Kouvolan kaupunki'], ['Building', 'New wooden school and daycare, about 700 children'], ['Route', 'Open call (the check said open: correct)']],
+    saw: { date: '21.6.2023', quote: 'Rakennustyöt aloitetaan kesäkuussa 2023 ja rakennus luovutetaan tilaajalle eli Kouvolan kaupungille kesällä 2025.', en: 'Building starts June 2023; handed over to the city in summer 2025, in use August 2025.', url: 'https://www.kouvola.fi/ajankohtaiset/srv-kaynnistaa-inkeroisten-monitoimitalon-toteutuksen-kouvolassa-moderni-puukoulu-valmistuu-kevaalla-2025', src: 'City of Kouvola news' },
+    predicted: 'Furniture tender between 30.6.2024 and 30.11.2025 (round-1 rule: 14 months before to 3 months after completion).',
+    happened: 'The furniture call came on 4.6.2024, 26 days before the window opened. 349 days after the city\'s statement. Awarded 7.11.2024: €800,000 in 4 lots.',
+    links: [['Furniture call, 4.6.2024', H + '7924/enotice/10530/'], ['Award, 7.11.2024', H + '7924/enotice/16400/']],
+    lesson: 'The window was wrong, and the test caught it. The round-1 window came from mostly German data. The refitted Finnish window (dashed) would have caught this call. Note: a supplier acting on the green light would still have been in time.',
+    tl: { start: '2023-04-01', end: '2025-12-31', now: '2025-12-31',
+      statement: '2023-06-21', completion: '2025-08-31',
+      window: ['2024-06-30', '2025-11-30'], refit: ['2024-03-31', '2024-12-31'],
+      call: { d: '2024-06-04', label: 'Call 4.6.2024', url: H + '7924/enotice/10530/' },
+      outcome: { d: '2024-06-04', light: 'red', verdict: 'Miss: the call came early', why: 'Published 26 days before the round-1 window opened. By the rule, a miss. Inside the refitted window.' } } },
+  caseB: {
+    title: 'Vanha Vaasa hospital, new forensic psychiatry building',
+    round: 'Round 2 · scored as no hit (no public call)',
+    facts: [['Builder and owner', 'Senaatti-kiinteistöt'], ['Building', '48 beds, about 5,500 m²'], ['Route', 'The check said open call: wrong']],
+    saw: { date: '29.8.2023', quote: 'Rakentaminen alkaa toukokuussa 2024 ja kohde luovutetaan marraskuussa 2025.', en: 'Building starts May 2024; handed over in November 2025.', url: 'https://www.senaatti.fi/ajankohtaista/uutiset/senaatti-ja-peab-solmivat-sopimuksen-vanhan-vaasan-sairaalan-uudisrakennushankkeesta/', src: 'Senaatti news' },
+    predicted: 'Furniture tender between 30.6.2024 and 30.3.2025 (round-2 rule: 17 to 8 months before completion), through an open call.',
+    happened: 'No public call ever appeared. The hospital itself bought the first furnishing as a call-off under Hansel\'s office-furniture DPS, decided 4.9.2025, 3 months before handover. Only the award was published (25.10.2025): €175,000, Isku Spaces Oy.',
+    links: [['Award, published 25.10.2025', H + '21836/enotice/32659/'], ['Hansel office-furniture DPS', 'https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a']],
+    lesson: 'The date was not the problem. The route was. Only suppliers already on Hansel\'s DPS could take part, so the right advice on the green light was "join the DPS now". Our route check looked at the builder\'s business ID, not the hospital\'s.',
+    tl: { start: '2023-06-01', end: '2026-01-31', now: '2026-01-31',
+      statement: '2023-08-29', completion: '2025-11-30',
+      window: ['2024-06-30', '2025-03-30'], refit: null,
+      call: { d: '2025-10-25', label: 'DPS award 25.10.2025', url: H + '21836/enotice/32659/', dashed: true },
+      outcome: { d: '2025-10-25', light: 'red', verdict: 'No public call: bought through a DPS', why: 'Only the award was published. Call-off decided 4.9.2025 under Hansel\'s DPS, 5 months after the window closed and open only to DPS members.' } } },
+};
+
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const D = s => new Date(s + 'T00:00:00');
+const fmt = d => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+const fmtM = d => d.toLocaleDateString('en-GB', { month: 'short', year: 'numeric' });
+const addM = (d, m) => { const x = new Date(d); const day = x.getDate(); x.setDate(1); x.setMonth(x.getMonth() + m); const last = new Date(x.getFullYear(), x.getMonth() + 1, 0).getDate(); x.setDate(Math.min(day, last)); return x; };
+const months = (a, b) => (b - a) / (864e5 * 30.44);
+const days = (a, b) => Math.round((b - a) / 864e5);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const RUNWAY = 6;
+
+function stateAt(t, asof) {
+  const st = D(t.statement), w0 = D(t.window[0]), w1 = D(t.window[1]);
+  if (asof < st) return { light: 'off', verdict: 'Nothing public yet', why: 'No statement about the building so far.' };
+  if (t.outcome && asof >= D(t.outcome.d)) return t.outcome;
+  if (asof > w1) return { light: 'red', verdict: 'Window passed with no call', why: `Nothing published between ${fmt(w0)} and ${fmt(w1)}.` };
+  const m = months(asof, w0);
+  if (m <= RUNWAY) return { light: 'green', verdict: 'Green: hand to Viran', why: m > 0 ? `Window opens ${fmt(w0)}, about ${Math.max(1, Math.round(m))} months away.` : `Window open until ${fmt(w1)}: the call can come any day.` };
+  return { light: 'yellow', verdict: 'Yellow: keep watching', why: `Window ${fmtM(w0)} – ${fmtM(w1)}, ${Math.round(m)} months away: too early to act.` };
+}
+
+function drawTimeline(el, t, asof) {
+  const S = D(t.start), E = D(t.end), W = Math.max(640, el.clientWidth), Hh = 230, L = 12, R = 12;
+  const x = d => L + (Math.min(Math.max(d, S), E) - S) / (E - S) * (W - L - R);
+  const ink = css('--ink'), line = css('--line'), draft = css('--draft'), go = css('--go'), mute = css('--mute');
+  const axisY = 196;
+  let g = `<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Timeline: statement, predicted window, and what happened">`;
+  g += `<defs><pattern id="h_${el.id}" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="${draft}" stroke-width="1.2"/></pattern></defs>`;
+  for (let d = new Date(S.getFullYear(), S.getMonth() < 6 ? 6 : 12, 1); d <= E; d = addM(d, 6)) {
+    g += `<line x1="${x(d)}" x2="${x(d)}" y1="${axisY}" y2="${axisY + 6}" stroke="${ink}"/><text x="${x(d)}" y="${axisY + 22}" text-anchor="middle">${fmtM(d)}</text>`;
+  }
+  g += `<line x1="${L}" x2="${W - R}" y1="${axisY}" y2="${axisY}" stroke="${ink}"/>`;
+  // predicted window (hatched) + refit (dashed outline)
+  const w0 = D(t.window[0]), w1 = D(t.window[1]);
+  g += `<rect x="${x(w0)}" y="120" width="${x(w1) - x(w0)}" height="34" fill="url(#h_${el.id})" stroke="${draft}"/>`;
+  g += `<text x="${x(w0) + 6}" y="114" style="fill:${draft}">predicted window ${fmt(w0)} – ${fmt(w1)}</text>`;
+  if (t.refit) {
+    const r0 = D(t.refit[0]), r1 = D(t.refit[1]);
+    g += `<rect x="${x(r0)}" y="160" width="${x(r1) - x(r0)}" height="22" fill="none" stroke="${draft}" stroke-dasharray="5 4"/>`;
+    g += `<text x="${x(r1) + 6}" y="176" style="fill:${draft}">refitted window (round 2)</text>`;
+  }
+  // completion
+  const c = D(t.completion);
+  g += `<line x1="${x(c)}" x2="${x(c)}" y1="60" y2="${axisY}" stroke="${ink}" stroke-dasharray="2 3"/><text x="${x(c) - 4}" y="56" text-anchor="end" class="ink">completion ${fmtM(c)}</text>`;
+  // green-from
+  const gf = addM(w0, -RUNWAY);
+  g += `<line x1="${x(gf)}" x2="${x(gf)}" y1="120" y2="${axisY}" stroke="${go}" stroke-dasharray="3 3"/><text x="${x(gf) - 4}" y="${axisY - 6}" text-anchor="end" style="fill:${go}">green from ${fmt(gf)}</text>`;
+  // statement + dimension line to call
+  const st = D(t.statement), call = D(t.call.d);
+  g += `<circle cx="${x(st)}" cy="${axisY}" r="6" fill="${asof >= st ? draft : css('--paper')}" stroke="${draft}" stroke-width="2"/>`;
+  g += `<text x="${x(st) + 8}" y="${axisY - 10}" class="ink">statement ${fmt(st)}</text>`;
+  if (!t.call.dashed) {
+    const yD = 30;
+    g += `<line x1="${x(st)}" x2="${x(st)}" y1="${yD - 8}" y2="${axisY - 8}" stroke="${line}"/><line x1="${x(call)}" x2="${x(call)}" y1="${yD - 8}" y2="100" stroke="${line}"/>`;
+    g += `<line x1="${x(st)}" x2="${x(call)}" y1="${yD}" y2="${yD}" stroke="${ink}"/><line x1="${x(st) - 5}" x2="${x(st) + 5}" y1="${yD + 5}" y2="${yD - 5}" stroke="${ink}"/><line x1="${x(call) - 5}" x2="${x(call) + 5}" y1="${yD + 5}" y2="${yD - 5}" stroke="${ink}"/>`;
+    g += `<text x="${(x(st) + x(call)) / 2}" y="${yD - 6}" text-anchor="middle" class="big">${days(st, call)} days</text>`;
+  }
+  // call marker
+  const xc = x(call), on = asof >= call;
+  g += `<a href="${t.call.url}" target="_blank"><rect x="${xc - 3}" y="100" width="6" height="${axisY - 100}" fill="${t.call.dashed ? 'none' : (on ? ink : css('--paper'))}" stroke="${ink}" ${t.call.dashed ? 'stroke-dasharray="3 3"' : ''}><title>${esc(t.call.label)}</title></rect>`;
+  g += `<text x="${xc + 8}" y="96" class="ink">${esc(t.call.label)}</text></a>`;
+  // as-of
+  const xa = x(asof);
+  g += `<line x1="${xa}" x2="${xa}" y1="8" y2="${axisY}" stroke="${draft}" stroke-width="2.5"/><text x="${xa + 4}" y="10" style="fill:${draft}">${fmt(asof)}</text>`;
+  g += `</svg>`;
+  el.innerHTML = g;
+}
+
+function renderCase(id) {
+  const c = CASES[id], root = document.getElementById(id), t = c.tl;
+  root.innerHTML = `
+    <div class="sheet-h"><span class="mark">${esc(c.round)}</span><h2>${esc(c.title)}</h2>
+      <div class="kv">${c.facts.map(([k, v]) => `<span>${k} <b>${esc(v)}</b></span>`).join('')}</div></div>
+    <div class="three">
+      <div><h3>What we saw · ${c.saw.date}</h3><p class="q">"${esc(c.saw.quote)}"</p><p class="mute">${esc(c.saw.en)}</p><a href="${c.saw.url}" target="_blank" rel="noopener">${esc(c.saw.src)}</a></div>
+      <div><h3>What we predicted</h3><p>${esc(c.predicted)}</p></div>
+      <div><h3>What happened</h3><p>${esc(c.happened)}</p><div class="links">${c.links.map(([l, u]) => `<a href="${u}" target="_blank" rel="noopener">${esc(l)}</a>`).join('')}</div></div>
+    </div>
+    <div class="legend"><span><i class="hatch"></i>predicted window (frozen rule)</span>${t.refit ? '<span><i class="refit"></i>refitted window</span>' : ''}<span><i class="call"></i>${t.call.dashed ? 'award only (no public call)' : 'the real call'}</span></div>
+    <div class="tl-wrap"><div class="tl" id="tl_${id}"></div></div>
+    <div class="player"><div class="light" aria-hidden="true"><i class="r"></i><i class="y"></i><i class="g"></i></div>
+      <div class="state"><div class="verdict"></div><div class="why"></div></div></div>
+    <input type="range" aria-label="Date to replay">
+    <div class="slider-meta"><span>${fmtM(D(t.start))}</span><span class="asofLabel"></span><span>${fmtM(D(t.end))}</span></div>
+    <div class="btns"><button class="b primary play" type="button">Replay</button><button class="b end" type="button">Jump to the end</button></div>
+    <div class="lesson"><h3>What this miss taught us</h3><p>${esc(c.lesson)}</p></div>`;
+  const S = D(t.start), E = D(t.end), total = Math.round((E - S) / 864e5);
+  const slider = root.querySelector('input[type=range]'), tl = root.querySelector('.tl');
+  slider.min = 0; slider.max = total; slider.value = total;
+  const toDate = n => new Date(S.getTime() + n * 864e5);
+  const render = () => {
+    const asof = toDate(+slider.value), s = stateAt(t, asof);
+    root.querySelector('.asofLabel').textContent = fmt(asof);
+    const v = root.querySelector('.verdict');
+    v.textContent = s.verdict; v.style.color = { green: css('--go'), yellow: css('--wait'), red: css('--stop'), off: css('--mute') }[s.light];
+    root.querySelector('.why').textContent = s.why;
+    root.querySelector('.light .r').classList.toggle('on', s.light === 'red');
+    root.querySelector('.light .y').classList.toggle('on', s.light === 'yellow');
+    root.querySelector('.light .g').classList.toggle('on', s.light === 'green');
+    drawTimeline(tl, t, asof);
+  };
+  let timer = null;
+  slider.addEventListener('input', render);
+  root.querySelector('.end').addEventListener('click', () => { slider.value = total; render(); });
+  root.querySelector('.play').addEventListener('click', e => {
+    if (timer) { clearInterval(timer); timer = null; e.target.textContent = 'Replay'; return; }
+    slider.value = 0; e.target.textContent = 'Pause';
+    const step = matchMedia('(prefers-reduced-motion: reduce)').matches ? 40 : 5;
+    timer = setInterval(() => {
+      const n = +slider.value + step;
+      if (n >= total) { slider.value = total; render(); clearInterval(timer); timer = null; e.target.textContent = 'Replay'; return; }
+      slider.value = n; render();
+    }, 40);
+  });
+  new ResizeObserver(() => drawTimeline(tl, t, toDate(+slider.value))).observe(tl);
+  root._render = render;
+  render();
+}
+
+['caseA', 'caseB'].forEach(renderCase);
+const rerender = () => ['caseA', 'caseB'].forEach(id => document.getElementById(id)._render());
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', rerender);
+new MutationObserver(rerender).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+</script>
