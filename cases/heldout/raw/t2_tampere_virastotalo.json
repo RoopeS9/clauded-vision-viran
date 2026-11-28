@@ -1,0 +1,210 @@
+{
+  "project": "Tampere city hall (former Virastotalo), renovation and extension",
+  "buyer": "Tampereen kaupunki",
+  "buyer_business_id": "0211675-2",
+  "other_parties": [
+    {
+      "name": "Tampereen Tilapalvelut Oy",
+      "business_id": "2863261-6",
+      "note": "developer; no CPV 39 notices in window"
+    }
+  ],
+  "building_type": "city hall / municipal office building (about 900 office workers, council hall, service point, restaurant)",
+  "work_type": "major renovation of protected building plus 5-storey new wing",
+  "evidence_ids": [
+    "ev_t2_tampere_virastotalo"
+  ],
+  "stated_completion": {
+    "text": "rakennustyöt valmistuvat kesällä 2026",
+    "month": "2026-06",
+    "month_note": "season 'summer' (kesä) = Jun-Aug 2026; month set to season start, ambiguous",
+    "quote": "Virastotalon peruskorjaus ja laajennus on aloitettu toukokuussa 2023 ja rakennustyöt valmistuvat kesällä 2026."
+  },
+  "signal_knowable_at": "2024-04-10",
+  "signal_date_basis": "in_document (dateline in saved snapshot)",
+  "search_window": {
+    "cpv_prefix": "39",
+    "buyer_ids_searched": [
+      "0211675-2",
+      "2863261-6"
+    ],
+    "from": "24 months before stated completion month (first of month)",
+    "to": "2026-11-28"
+  },
+  "candidate_notices": [
+    {
+      "id": "EF-20277",
+      "notice_number": "2025-020277",
+      "date": "2025-02-09",
+      "type": "PriorInformationNotices",
+      "title": "Tampereen Kaupungintalon kalustehankinnan markkinavuoropuhelu",
+      "cpv": "39000000",
+      "value_eur": null,
+      "buyer": "Tampereen kaupunki",
+      "buyer_business_id": "0211675-2",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/20277",
+      "documents_url": null,
+      "names_project": true,
+      "relevance": "names_project"
+    },
+    {
+      "id": "EF-29069",
+      "notice_number": "2025-029069",
+      "date": "2025-09-02",
+      "type": "PriorInformationNotices",
+      "title": "Liikelahjojen ja jakotuotteiden hankinnan markkinavuoropuhelu",
+      "cpv": "18530000 15000000 18000000 22000000 32000000 33000000 37000000 39000000",
+      "value_eur": null,
+      "buyer": "Tampereen kaupunki",
+      "buyer_business_id": "0211675-2",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/29069",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product"
+    },
+    {
+      "id": "EF-35395",
+      "notice_number": "2025-035395",
+      "date": "2025-12-03",
+      "type": "ContractNotices",
+      "title": "Liikelahjojen ja jakotuotteiden hankinta",
+      "cpv": "18530000 15000000 18000000 22000000 37000000 39000000 39294100 92311000",
+      "value_eur": null,
+      "buyer": "Tampereen kaupunki",
+      "buyer_business_id": "0211675-2",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/35395",
+      "documents_url": "https://toimittaja-asiointi.tampere.fi",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product"
+    },
+    {
+      "id": "EF-42431",
+      "notice_number": "2026-042431",
+      "date": "2026-03-03",
+      "type": "ContractNotices",
+      "title": "Moottoroidut suojaverkot Tampereen Messu- ja Urheilukeskuksen A-halliin",
+      "cpv": "39541200",
+      "value_eur": null,
+      "buyer": "Tampereen kaupunki",
+      "buyer_business_id": "0211675-2",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/42431",
+      "documents_url": "https://toimittaja-asiointi.tampere.fi",
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product"
+    },
+    {
+      "id": "EF-43884",
+      "notice_number": "2026-043884",
+      "date": "2026-03-18",
+      "type": "ContractAwardNotices",
+      "title": "Liikelahjojen ja jakotuotteiden hankinta",
+      "cpv": "18530000 15000000 18000000 22000000 37000000 39000000 39294100 92311000",
+      "value_eur": 600000.0,
+      "buyer": "Tampereen kaupunki",
+      "buyer_business_id": "0211675-2",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/43884",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product"
+    },
+    {
+      "id": "EF-47111",
+      "notice_number": "2026-047111",
+      "date": "2026-05-05",
+      "type": "ContractAwardNotices",
+      "title": "Moottoroidut suojaverkot Tampereen Messu- ja Urheilukeskuksen A-halliin",
+      "cpv": "39541200",
+      "value_eur": null,
+      "buyer": "Tampereen kaupunki",
+      "buyer_business_id": "0211675-2",
+      "cancelled": false,
+      "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/47111",
+      "documents_url": null,
+      "names_project": false,
+      "relevance": "unrelated_cpv39_or_other_product"
+    }
+  ],
+  "first_match": {
+    "id": "EF-20277",
+    "notice_number": "2025-020277",
+    "date": "2025-02-09",
+    "type": "PriorInformationNotices",
+    "title": "Tampereen Kaupungintalon kalustehankinnan markkinavuoropuhelu",
+    "cpv": "39000000",
+    "value_eur": null,
+    "buyer": "Tampereen kaupunki",
+    "buyer_business_id": "0211675-2",
+    "cancelled": false,
+    "link_api": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/20277",
+    "documents_url": null,
+    "names_project": true,
+    "relevance": "names_project",
+    "note": "Prior information notice (market dialogue), not a competition. No contract or award notice with CPV 39 or a furniture title was found for Tampereen kaupunki or Tampereen Tilapalvelut Oy in the window. The city's own news 16.6.2025 says 'Kaupungin hankintapalvelut on juuri aloittanut talon kalusteiden kilpailutuksen', so the competition probably ran outside the notice index (below threshold or a framework/DPS call-off); unverified."
+  },
+  "first_match_note": "Prior information notice (market dialogue), not a competition. No contract or award notice with CPV 39 or a furniture title was found for Tampereen kaupunki or Tampereen Tilapalvelut Oy in the window. The city's own news 16.6.2025 says 'Kaupungin hankintapalvelut on juuri aloittanut talon kalusteiden kilpailutuksen', so the competition probably ran outside the notice index (below threshold or a framework/DPS call-off); unverified.",
+  "dataset_check": {
+    "viran_dataset_notices_cpv39_or_furniture_title_for_buyer_since_window_start": [],
+    "note": "Viran dataset FI coverage is thin before Dec 2025 (21 FI notices in June 2024); none of the Hilma notices above for Oulu/OYS/Tampere/Liminga/Varha/ÅA are in it. Hilma API is the primary source."
+  },
+  "buying_route": {
+    "tool": "buying_route.py --buyer (as-of today)",
+    "tool_verdict": "FRAMEWORK",
+    "assessed_route": "UNSURE",
+    "assessment_note": "Tool verdict FRAMEWORK is spurious: its three 'own frameworks' are bus spare-parts frameworks of Tampereen Kaupunkiliikenne Oy. No furniture framework/DPS found for the buyer. The only furniture notice is the market dialogue.",
+    "own_frameworks_or_dps": [
+      {
+        "date": "2023-09-28",
+        "kind": "framework",
+        "notice": "2023-137341",
+        "buyer": "Tampereen Kaupunkiliikenne Liikelaitos",
+        "title": "Linja-autojen huolto- ja varaosat",
+        "url": null,
+        "type": "ContractAwardNotices",
+        "period": "2023-09-28..2027-09-28",
+        "period_basis": "assumed 4 years from publication",
+        "winners": "BPW Kraatz Oy (0104505-9)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//Raskone Oy (1513664-8)//Vdl Bus & Coach Finland Oy (2138771-8)//Bussipro Oy (2296513-7)//Bussipro Oy (2296513-7)//Busland Oy (3281065-7)//Volvo Finland Ab (0988022-7)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//Bussipro Oy (2296513-7)//Volvo Finland Ab (0988022-7)//Bussipro Oy (2296513-7)//Volvo Finland Ab (0988022-7)//BPW Kraatz Oy (0104505-9)//Raskone Oy (1513664-8)//Bussipro Oy (2296513-7)//Bussipro Oy (2296513-7)//Volvo Finland Ab (0988022-7)//MuiCon Oy (2648886-8)//Bussipro Oy (2296513-7)//Volvo Finland Ab (0988022-7)//Bussipro Oy (2296513-7)//Vdl Bus & Coach Finland Oy (2138771-8)//Kaha Oy Ab (0860717-3)//Bussipro Oy (2296513-7)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//MuiCon Oy (2648886-8)//MuiCon Oy (2648886-8)//Bussipro Oy (2296513-7)//Kaha Oy Ab (0860717-3)//Volvo Finland Ab (0988022-7)//Bussipro Oy (2296513-7)//Vdl Bus & Coach Finland Oy (2138771-8)//BPW Kraatz Oy (0104505-9)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//Raskone Oy (1513664-8)//Bussipro Oy (2296513-7)//Vdl Bus & Coach Finland Oy (2138771-8)//Koivunen Oy (0110111-0)//LukkiKlinikka Oy (3173368-8)//Bussipro Oy (2296513-7)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//BPW Kraatz Oy (0104505-9)//BPW Kraatz Oy (0104505-9)//Bussipro Oy (2296513-7)//LukkiKlinikka Oy (3173368-8)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//BPW Kraatz Oy (0104505-9)//LukkiKlinikka Oy (3173368-8)//Bussipro Oy (2296513-7)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//BPW Kraatz Oy (0104505-9)//Raskone Oy (1513664-8)//Bussipro Oy (2296513-7)//LukkiKlinikka Oy (3173368-8)//Volvo Finland Ab (0988022-7)//Bussipro Oy (2296513-7)//MuiCon Oy (2648886-8)//Bussipro Oy (2296513-7)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//Raskone Oy (1513664-8)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//Bussipro Oy (2296513-7)//Bussipro Oy (2296513-7)//Vdl Bus & Coach Finland Oy (2138771-8)//BPW Kraatz Oy (0104505-9)//Vdl Bus & Coach Finland Oy (2138771-8)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)"
+      },
+      {
+        "date": "2023-01-07",
+        "kind": "framework",
+        "notice": "2023-116938",
+        "buyer": "Tampereen Kaupunkiliikenne Liikelaitos",
+        "title": "Linja-autojen huolto- ja varaosat",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=429043&tpk=af9b671e-aef3-4aa7-a044-61be07337737",
+        "type": "ContractNotices",
+        "period": "2023-01-07..2027-01-07",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2022-12-25",
+        "kind": "framework",
+        "notice": "2022-116278",
+        "buyer": "Tampereen Kaupunkiliikenne Liikelaitos",
+        "title": "Linja-autojen huolto- ja varaosat",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=414040&tpk=bbf2bb3d-e51c-49b7-9bd2-e4e188905f3e",
+        "type": "ContractNotices",
+        "period": "2022-12-25..2026-12-25",
+        "period_basis": "assumed 4 years from publication"
+      }
+    ],
+    "joint_frameworks_naming_buyer": [],
+    "past_open_calls": [
+      {
+        "date": "2020-06-12",
+        "kind": "call",
+        "notice": "2020-048898",
+        "buyer": "Tampereen kaupunki",
+        "title": "Koukkuniemen Männistön irtokalustehankinta",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=304324&tpk=b0c16b33-3502-45fe-b4fa-4e2ab5860dd1",
+        "type": "ContractNotices"
+      }
+    ],
+    "central_routes_available": []
+  },
+  "notes": "Signal (10.4.2024) says summer 2026; the city's own later pages (8.12.2025) say the works finished about half a year early (Nov 2025) and users moved in spring 2026. Stated completion is a forecast made 2024-04-10; actual completion is not used. Tilapalvelut Oy is a city company and the developer."
+}

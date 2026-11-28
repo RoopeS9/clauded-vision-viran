@@ -1,0 +1,48 @@
+{
+  "evidence": {
+    "id": "ev_t2_loviisa_pelastusasema",
+    "source_type": "other",
+    "url": "https://itauusimaa.fi/2023/12/18/loviisan-pelastusaseman-tarjoukset-aluehallituksessa-21-12",
+    "title": "Loviisan pelastusaseman tarjoukset aluehallituksessa 21.12.",
+    "publisher": "Itä-Uudenmaan hyvinvointialue",
+    "language": "fi",
+    "published_at": "2023-12-18",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "parallel",
+    "snapshot": "cases/sources/34b922124d11.txt",
+    "excerpt": "Rakennuksen suunnitellaan valmistuvan alkusyksystä 2025.",
+    "excerpt_en": "The building is planned to be completed in early autumn 2025.",
+    "facts": [
+      {
+        "key": "budget_eur",
+        "value": "9000000",
+        "quote": "Rakentamiseen varattu budjetti on 9 miljoonaa euroa."
+      },
+      {
+        "key": "expected_completion",
+        "value": "early autumn 2025",
+        "quote": "Rakennuksen suunnitellaan valmistuvan alkusyksystä 2025."
+      },
+      {
+        "key": "scope_item",
+        "value": "First own new-build project of the wellbeing services county; replaces old rescue station in Loviisa centre",
+        "quote": "Kyseessä on Itä-Uudenmaan hyvinvointialueen ensimmäinen oma uudisrakennushanke."
+      },
+      {
+        "key": "other",
+        "value": "published 2023-12-18",
+        "quote": "Päätöksenteko 18.12.2023"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-09-30",
+      "date_is_forecast": true,
+      "quote": "Rakennuksen suunnitellaan valmistuvan alkusyksystä 2025."
+    }
+  ],
+  "about_project": true
+}

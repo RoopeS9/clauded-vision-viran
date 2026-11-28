@@ -1,0 +1,231 @@
+{
+  "slug": "hamina_neuvotonkoulu",
+  "project": "Neuvottoman koulu ja päiväkoti",
+  "buyer": "Haminan kaupunki",
+  "buyer_business_id": "0242496-6",
+  "building_type": "school and daycare, modular building",
+  "work_type": "new build, leased (7-year lease with purchase option)",
+  "municipality": "Haminan kaupunki",
+  "evidence_ids": [
+    "ev_t1_hamina_neuvotonkoulu"
+  ],
+  "stated_completion": {
+    "text": "Valiokunta esittää myös, että rakennus olisi aikataulun mukaisesti otettavissa käyttöön elokuussa 2025.",
+    "month": "2025-08",
+    "month_range": [
+      "2025-08",
+      "2025-08"
+    ],
+    "precision": "month"
+  },
+  "signal_knowable_at": "2024-08-15",
+  "signal_knowable_basis": "in_document publication date of the evidence text",
+  "search": {
+    "filter": "organisationNationalRegistrationNumber eq '0242496-6', cpvCodes 39*, datePublished >= 2023-08-01 (24 months before the earliest month of the stated completion) to 2026-11-28, all notice types",
+    "extra": "plus text search of title/description for kalust*/irtokalust*/huonekalu*/sisustu* and project name, to list non-39 notices",
+    "dataset_check": "Viran notices.parquet checked by buyer_id; see notes"
+  },
+  "candidate_notices": [
+    {
+      "notice_number": "2024-144948",
+      "hilma_id": null,
+      "date_published": "2024-04-15",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Neuvottoman koulun B-osan purkutyöt, Hamina",
+      "cpv": "45110000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-145790",
+      "hilma_id": "OLD-145790",
+      "date_published": "2024-05-06",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Vuoden 2024 Hamina Tattoon esiintyjäryhmien ja heidän kalusteiden ja soittimien kuljetuspalvelut",
+      "cpv": "60000000",
+      "cpv_39": false,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/145790",
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-150008",
+      "hilma_id": null,
+      "date_published": "2024-10-11",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Neuvottoman koulu-/päiväkotihanke, KVR-urakka",
+      "cpv": "45214200",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-046263",
+      "hilma_id": "EF-46263",
+      "date_published": "2026-04-13",
+      "main_type": "ContractNotices",
+      "type_code": "E3",
+      "title": "Hamina Tattoon esiintyjäryhmien ja heidän kalusteiden ja soittimien kuljetuspalvelut 2026",
+      "cpv": "60000000",
+      "cpv_39": false,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/46263",
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-047285",
+      "hilma_id": "EF-47285",
+      "date_published": "2026-04-23",
+      "main_type": "ContractNotices",
+      "type_code": "E3",
+      "title": "Hamina Tattoon esiintyjäryhmien ja heidän kalusteiden ja soittimien kuljetuspalvelut 2026",
+      "cpv": "60000000",
+      "cpv_39": false,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/47285",
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    }
+  ],
+  "first_match": null,
+  "buying_route": {
+    "verdict": "OPEN",
+    "action": "The buyer ran its own open calls before, but central frameworks/DPSs it could use also exist. Expect an open call; joining the central DPS is cheap insurance.",
+    "own_frameworks_or_dps": [],
+    "joint_frameworks_naming_buyer": [],
+    "procurement_plans": [],
+    "past_open_calls_listed": [
+      {
+        "date": "2019-10-08",
+        "kind": "call",
+        "notice": "2019-020573",
+        "buyer": "Haminan kaupunki",
+        "title": "Haminan kaupungin, Husulan moduulikoulun oppilaskalusteet",
+        "url": null,
+        "type": "ContractNotices"
+      }
+    ],
+    "central_routes_available": [
+      {
+        "date": "2026-05-13",
+        "kind": "framework",
+        "notice": "2026-048920",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Toimistokalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=590003&tpk=1eba3a15-69b7-47ea-b8b9-5c9e9a07818d",
+        "type": "ContractNotices",
+        "period": "2026-05-13..2030-05-13",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2025-10-22",
+        "kind": "framework",
+        "notice": "2025-032476",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Hoivakalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=561496&tpk=4b5d5629-d4ed-4298-8754-80980a9c2573",
+        "type": "ContractNotices",
+        "period": "2025-10-22..2029-10-22",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-29",
+        "kind": "framework",
+        "notice": "2024-015981",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Lastenkalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+        "type": "ContractNotices",
+        "period": "2024-10-29..2028-10-28",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-08",
+        "kind": "DPS",
+        "notice": "2024-014972",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-06",
+        "kind": "DPS",
+        "notice": "2024-014945",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-04",
+        "kind": "DPS",
+        "notice": "2024-014909",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2025-12-31",
+        "period_basis": "years in title"
+      }
+    ],
+    "as_of": "2026-11-28"
+  },
+  "notes": "The statement is a committee proposal reported by Yle (planned date). The building is leased; furniture may be part of the lease or bought outside Hilma.",
+  "candidate_notices_count": 5,
+  "dataset_check": "Dataset has 8 Hamina notices from 2026-05 onward; none furniture or naming Neuvotto."
+}

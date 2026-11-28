@@ -1,0 +1,324 @@
+{
+  "slug": "tampere_lamminpaa",
+  "project": "Lamminpään koulu, new building (rakennus 2)",
+  "buyer": "Tampereen kaupunki",
+  "buyer_business_id": "0211675-2",
+  "building_type": "primary school (pre-primary and early primary, 225 pupils)",
+  "work_type": "new build replacing demolished building",
+  "municipality": "Tampereen kaupunki",
+  "evidence_ids": [
+    "ev_t1_tampere_lamminpaa"
+  ],
+  "stated_completion": {
+    "text": "Lamminpään koulun uudisrakennuksen rakentaminen alkaa maaliskuussa ja valmistuu kesäkuun lopussa 2025. Tilat sisustetaan ja saadaan käyttöön elokuussa 2025.",
+    "month": "2025-06",
+    "month_range": [
+      "2025-06",
+      "2025-06"
+    ],
+    "precision": "month"
+  },
+  "signal_knowable_at": "2024-02-15",
+  "signal_knowable_basis": "in_document publication date of the evidence text",
+  "search": {
+    "filter": "organisationNationalRegistrationNumber eq '0211675-2', cpvCodes 39*, datePublished >= 2023-06-01 (24 months before the earliest month of the stated completion) to 2026-11-28, all notice types",
+    "extra": "plus text search of title/description for kalust*/irtokalust*/huonekalu*/sisustu* and project name, to list non-39 notices",
+    "dataset_check": "Viran notices.parquet checked by buyer_id; see notes"
+  },
+  "candidate_notices": [
+    {
+      "notice_number": "2023-137341",
+      "hilma_id": "OLD-137341",
+      "date_published": "2023-09-28",
+      "main_type": "ContractAwardNotices",
+      "type_code": "600",
+      "title": "Linja-autojen huolto- ja varaosat",
+      "cpv": "34300000 34310000 34211000 34320000 34211100 42512400 39715200 34328300 39113300 34330000 34322000 34321100 34327000 31610000 34312000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": 8000000.0
+      },
+      "framework_or_dps": true,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/137341",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2023-140526",
+      "hilma_id": "OLD-140526",
+      "date_published": "2023-12-21",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Tekonurmipinnoitteiden ja putoamisalustojen hankinta",
+      "cpv": "45200000 39293400",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": true,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/140526",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-020277",
+      "hilma_id": "EF-20277",
+      "date_published": "2025-02-09",
+      "main_type": "PriorInformationNotices",
+      "type_code": "4",
+      "title": "Tampereen Kaupungintalon kalustehankinnan markkinavuoropuhelu",
+      "cpv": "39000000",
+      "cpv_39": true,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/20277",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-029069",
+      "hilma_id": "EF-29069",
+      "date_published": "2025-09-02",
+      "main_type": "PriorInformationNotices",
+      "type_code": "4",
+      "title": "Liikelahjojen ja jakotuotteiden hankinnan markkinavuoropuhelu",
+      "cpv": "18530000 15000000 18000000 22000000 32000000 33000000 37000000 39000000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/29069",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-035395",
+      "hilma_id": "EF-35395",
+      "date_published": "2025-12-03",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Liikelahjojen ja jakotuotteiden hankinta",
+      "cpv": "18530000 15000000 18000000 22000000 37000000 39000000 39294100 92311000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/35395",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-042431",
+      "hilma_id": "EF-42431",
+      "date_published": "2026-03-03",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Moottoroidut suojaverkot Tampereen Messu- ja Urheilukeskuksen A-halliin",
+      "cpv": "39541200",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/42431",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-043884",
+      "hilma_id": "EF-43884",
+      "date_published": "2026-03-18",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Liikelahjojen ja jakotuotteiden hankinta",
+      "cpv": "18530000 15000000 18000000 22000000 37000000 39000000 39294100 92311000",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": 600000.0
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/43884",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-047111",
+      "hilma_id": "EF-47111",
+      "date_published": "2026-05-05",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Moottoroidut suojaverkot Tampereen Messu- ja Urheilukeskuksen A-halliin",
+      "cpv": "39541200",
+      "cpv_39": true,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/47111",
+      "names_project": false,
+      "names_project_basis": null,
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2023-131374",
+      "hilma_id": null,
+      "date_published": "2023-06-19",
+      "main_type": "ContractNotices",
+      "type_code": "9902",
+      "title": "Lamminpään valaistussaneeraus",
+      "cpv": "45200000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 0.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "other Lamminpää works (lighting, school transport)",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-025094",
+      "hilma_id": "EF-25094",
+      "date_published": "2025-05-22",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Teknisen työn tilojen varusteet, kalusteet ja työkalut",
+      "cpv": "42600000 44510000 42611000",
+      "cpv_39": false,
+      "furniture_like": true,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": null
+      },
+      "framework_or_dps": true,
+      "cancelled": false,
+      "link": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/25094",
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2026-051171",
+      "hilma_id": null,
+      "date_published": "2026-06-10",
+      "main_type": "PriorInformationNotices",
+      "type_code": "25",
+      "title": "Koulukuljetukset Lamminpään koululta väistötiloihin Lamminpään koulun perusparannuksen valmistumisen ajaksi suorahankintana",
+      "cpv": "60000000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": null,
+        "result_total_amount": 90000.0
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "other Lamminpää works (lighting, school transport)",
+      "mentions_project_in_description": false
+    }
+  ],
+  "first_match": null,
+  "buying_route": {
+    "verdict": "FRAMEWORK",
+    "action": "A framework covers this: the order goes to framework holders. Partner with one now, and predict the framework's re-tender.",
+    "own_frameworks_or_dps": [
+      {
+        "date": "2023-09-28",
+        "kind": "framework",
+        "notice": "2023-137341",
+        "buyer": "Tampereen Kaupunkiliikenne Liikelaitos",
+        "title": "Linja-autojen huolto- ja varaosat",
+        "url": null,
+        "type": "ContractAwardNotices",
+        "period": "2023-09-28..2027-09-28",
+        "period_basis": "assumed 4 years from publication",
+        "winners": "BPW Kraatz Oy (0104505-9)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//Raskone Oy (1513664-8)//Vdl Bus & Coach Finland Oy (2138771-8)//Bussipro Oy (2296513-7)//Bussipro Oy (2296513-7)//Busland Oy (3281065-7)//Volvo Finland Ab (0988022-7)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//Bussipro Oy (2296513-7)//Volvo Finland Ab (0988022-7)//Bussipro Oy (2296513-7)//Volvo Finland Ab (0988022-7)//BPW Kraatz Oy (0104505-9)//Raskone Oy (1513664-8)//Bussipro Oy (2296513-7)//Bussipro Oy (2296513-7)//Volvo Finland Ab (0988022-7)//MuiCon Oy (2648886-8)//Bussipro Oy (2296513-7)//Volvo Finland Ab (0988022-7)//Bussipro Oy (2296513-7)//Vdl Bus & Coach Finland Oy (2138771-8)//Kaha Oy Ab (0860717-3)//Bussipro Oy (2296513-7)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//MuiCon Oy (2648886-8)//MuiCon Oy (2648886-8)//Bussipro Oy (2296513-7)//Kaha Oy Ab (0860717-3)//Volvo Finland Ab (0988022-7)//Bussipro Oy (2296513-7)//Vdl Bus & Coach Finland Oy (2138771-8)//BPW Kraatz Oy (0104505-9)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//Raskone Oy (1513664-8)//Bussipro Oy (2296513-7)//Vdl Bus & Coach Finland Oy (2138771-8)//Koivunen Oy (0110111-0)//LukkiKlinikka Oy (3173368-8)//Bussipro Oy (2296513-7)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//BPW Kraatz Oy (0104505-9)//BPW Kraatz Oy (0104505-9)//Bussipro Oy (2296513-7)//LukkiKlinikka Oy (3173368-8)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//BPW Kraatz Oy (0104505-9)//LukkiKlinikka Oy (3173368-8)//Bussipro Oy (2296513-7)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//BPW Kraatz Oy (0104505-9)//Raskone Oy (1513664-8)//Bussipro Oy (2296513-7)//LukkiKlinikka Oy (3173368-8)//Volvo Finland Ab (0988022-7)//Bussipro Oy (2296513-7)//MuiCon Oy (2648886-8)//Bussipro Oy (2296513-7)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//Raskone Oy (1513664-8)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)//Bussipro Oy (2296513-7)//Bussipro Oy (2296513-7)//Vdl Bus & Coach Finland Oy (2138771-8)//BPW Kraatz Oy (0104505-9)//Vdl Bus & Coach Finland Oy (2138771-8)//Bussipro Oy (2296513-7)//Raskone Oy (1513664-8)"
+      },
+      {
+        "date": "2023-01-07",
+        "kind": "framework",
+        "notice": "2023-116938",
+        "buyer": "Tampereen Kaupunkiliikenne Liikelaitos",
+        "title": "Linja-autojen huolto- ja varaosat",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=429043&tpk=af9b671e-aef3-4aa7-a044-61be07337737",
+        "type": "ContractNotices",
+        "period": "2023-01-07..2027-01-07",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2022-12-25",
+        "kind": "framework",
+        "notice": "2022-116278",
+        "buyer": "Tampereen Kaupunkiliikenne Liikelaitos",
+        "title": "Linja-autojen huolto- ja varaosat",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=414040&tpk=bbf2bb3d-e51c-49b7-9bd2-e4e188905f3e",
+        "type": "ContractNotices",
+        "period": "2022-12-25..2026-12-25",
+        "period_basis": "assumed 4 years from publication"
+      }
+    ],
+    "joint_frameworks_naming_buyer": [],
+    "procurement_plans": [],
+    "past_open_calls_listed": [
+      {
+        "date": "2020-06-12",
+        "kind": "call",
+        "notice": "2020-048898",
+        "buyer": "Tampereen kaupunki",
+        "title": "Koukkuniemen Männistön irtokalustehankinta",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=304324&tpk=b0c16b33-3502-45fe-b4fa-4e2ab5860dd1",
+        "type": "ContractNotices"
+      }
+    ],
+    "central_routes_available": [],
+    "as_of": "2026-11-28",
+    "caveat": "verdict FRAMEWORK comes from frameworks that are not for furniture (library machines, bus parts) caught by the CPV 39 title filter; no furniture framework of the buyer was found"
+  },
+  "notes": "Developer is Tampereen Tilapalvelut Oy; the city is the tenant. The statement says the premises are fitted out and in use from August 2025. The kitchen equipment (298,500 EUR) is bought via Pirkanmaan Voimia Oy per the source, not by the city. No notice naming the project with CPV 39 was found for the city ID.",
+  "candidate_notices_count": 11,
+  "dataset_check": "Dataset has 5 Tampere notices from 2026-03 onward; none furniture or naming Lamminpää."
+}

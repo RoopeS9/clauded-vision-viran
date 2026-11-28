@@ -1,0 +1,53 @@
+{
+  "evidence": {
+    "id": "ev_t2_tampere_virastotalo",
+    "source_type": "municipal_news",
+    "url": "https://www.tampere.fi/ajankohtaista/2024/04/10/virastotalon-saasuojan-alta-paljastui-tutunnakoinen-rakennus",
+    "title": "Virastotalon sääsuojan alta paljastui tutunnäköinen rakennus – peruskorjaustyöt ovat edenneet aikataulussa",
+    "publisher": "Tampereen kaupunki",
+    "language": "fi",
+    "published_at": "2024-04-10",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "parallel",
+    "snapshot": "cases/sources/f4cabcb2c365.txt",
+    "excerpt": "Virastotalon peruskorjaus ja laajennus on aloitettu toukokuussa 2023 ja rakennustyöt valmistuvat kesällä 2026.",
+    "excerpt_en": "The renovation and extension of the city office building was started in May 2023 and construction work will be completed in summer 2026.",
+    "facts": [
+      {
+        "key": "scope_item",
+        "value": "Renovation of protected office building plus five-storey new wing, about 900 office workers",
+        "quote": "Urakan valmistuttua virastotalo toimii noin 900 työntekijän toimistona."
+      },
+      {
+        "key": "budget_eur",
+        "value": "49000000",
+        "quote": "Rakennusurakan arvioitu kokonaishinta on noin 49 miljoonaa euroa."
+      },
+      {
+        "key": "expected_completion",
+        "value": "summer 2026",
+        "quote": "Virastotalon peruskorjaus ja laajennus on aloitettu toukokuussa 2023 ja rakennustyöt valmistuvat kesällä 2026."
+      },
+      {
+        "key": "supplier",
+        "value": "YIT Suomi Oy (project management contractor); developer Tampereen Tilapalvelut",
+        "quote": "Hankkeen rakennuttajana toimii Tampereen Tilapalvelut ja projektinjohtourakoitsijana YIT Suomi Oy."
+      },
+      {
+        "key": "other",
+        "value": "published 2024-04-10",
+        "quote": "10.4.2024 09.24"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2026-06-30",
+      "date_is_forecast": true,
+      "quote": "Virastotalon peruskorjaus ja laajennus on aloitettu toukokuussa 2023 ja rakennustyöt valmistuvat kesällä 2026."
+    }
+  ],
+  "about_project": true
+}

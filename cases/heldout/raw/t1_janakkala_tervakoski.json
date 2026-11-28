@@ -1,0 +1,177 @@
+{
+  "slug": "janakkala_tervakoski",
+  "project": "Tervakosken koulu- ja monitoimikeskus, vaihe 1 (Valo)",
+  "buyer": "Janakkalan kunta",
+  "buyer_business_id": "0147510-4",
+  "building_type": "lower and upper secondary school premises (about 280 pupils) in a school and multi-purpose centre",
+  "work_type": "new build",
+  "municipality": "Janakkalan kunta",
+  "evidence_ids": [
+    "ev_t1_janakkala_tervakoski"
+  ],
+  "stated_completion": {
+    "text": "the aim is that users have access to the new facilities in the summer of 2025",
+    "month": "2025-07",
+    "month_range": [
+      "2025-06",
+      "2025-08"
+    ],
+    "precision": "season (summer)"
+  },
+  "signal_knowable_at": "2023-05-05",
+  "signal_knowable_basis": "in_document publication date of the evidence text",
+  "search": {
+    "filter": "organisationNationalRegistrationNumber eq '0147510-4', cpvCodes 39*, datePublished >= 2023-06-01 (24 months before the earliest month of the stated completion) to 2026-11-28, all notice types",
+    "extra": "plus text search of title/description for kalust*/irtokalust*/huonekalu*/sisustu* and project name, to list non-39 notices",
+    "dataset_check": "Viran notices.parquet checked by buyer_id; see notes"
+  },
+  "candidate_notices": [
+    {
+      "notice_number": "2024-003958",
+      "hilma_id": null,
+      "date_published": "2024-01-10",
+      "main_type": "ContractNotices",
+      "type_code": "16",
+      "title": "Tervakosken ja Leppäkosken aluehoitosopimus",
+      "cpv": "50230000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 1200000.0,
+        "result_total_amount": null
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "area maintenance contract, not the school",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2024-015620",
+      "hilma_id": null,
+      "date_published": "2024-10-18",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Tervakosken ja Leppäkosken aluehoitosopimus",
+      "cpv": "50230000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 1200000.0,
+        "result_total_amount": 120000.0
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": false,
+      "names_project_basis": null,
+      "note": "area maintenance contract, not the school",
+      "mentions_project_in_description": false
+    },
+    {
+      "notice_number": "2025-018190",
+      "hilma_id": null,
+      "date_published": "2025-01-14",
+      "main_type": "ContractAwardNotices",
+      "type_code": "29",
+      "title": "Tervakosken koulu- ja monitoimikeskus, Vaihe 1",
+      "cpv": "45000000",
+      "cpv_39": false,
+      "furniture_like": false,
+      "value": {
+        "estimated_value": 13000000.0,
+        "result_total_amount": 17448000.0
+      },
+      "framework_or_dps": false,
+      "cancelled": null,
+      "link": null,
+      "names_project": true,
+      "names_project_basis": "project name in notice title",
+      "note": "not CPV 39*: listed because the title names the project or a furniture word",
+      "mentions_project_in_description": false
+    }
+  ],
+  "first_match": null,
+  "buying_route": {
+    "verdict": "UNCLEAR",
+    "action": "No route of the buyer's own found. Central frameworks/DPSs it could use exist: join the open DPS as insurance and ask the buyer which route it will use.",
+    "own_frameworks_or_dps": [],
+    "joint_frameworks_naming_buyer": [],
+    "procurement_plans": [],
+    "past_open_calls_listed": [],
+    "central_routes_available": [
+      {
+        "date": "2026-05-13",
+        "kind": "framework",
+        "notice": "2026-048920",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Toimistokalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=590003&tpk=1eba3a15-69b7-47ea-b8b9-5c9e9a07818d",
+        "type": "ContractNotices",
+        "period": "2026-05-13..2030-05-13",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2025-10-22",
+        "kind": "framework",
+        "notice": "2025-032476",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Hoivakalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=561496&tpk=4b5d5629-d4ed-4298-8754-80980a9c2573",
+        "type": "ContractNotices",
+        "period": "2025-10-22..2029-10-22",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-29",
+        "kind": "framework",
+        "notice": "2024-015981",
+        "buyer": "Tuomi Logistiikka Oy",
+        "title": "Lastenkalusteet",
+        "url": "https://tarjouspalvelu.fi/tuomilogistiikka?id=532698&tpk=c9028623-f3ae-4336-8797-b9d1ce0d76b6",
+        "type": "ContractNotices",
+        "period": "2024-10-29..2028-10-28",
+        "period_basis": "assumed 4 years from publication"
+      },
+      {
+        "date": "2024-10-08",
+        "kind": "DPS",
+        "notice": "2024-014972",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Päiväkoti- ja koulukalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 14.12.2027 ",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-06",
+        "kind": "DPS",
+        "notice": "2024-014945",
+        "buyer": "Hansel Oy",
+        "title": "Hansel Oy:n \"Toimitilakalusteet 2021–2025\" dynaamisen hankintajärjestelmän voimassaolon jatkaminen 11.11.2027 asti",
+        "url": "https://tarjouspalvelu.fi/hansel?id=368615&tpk=7225dfa9-6493-4839-aea7-6578db522b0a",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2027-12-31",
+        "period_basis": "years in title"
+      },
+      {
+        "date": "2024-10-04",
+        "kind": "DPS",
+        "notice": "2024-014909",
+        "buyer": "Hansel Oy",
+        "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+        "url": "https://tarjouspalvelu.fi/hansel?id=373201&tpk=20a984d2-6bae-456f-a43f-7f79f4cf5e94",
+        "type": "ContractNotices",
+        "period": "2021-01-01..2025-12-31",
+        "period_basis": "years in title"
+      }
+    ],
+    "as_of": "2026-11-28"
+  },
+  "notes": "Season given. Municipality has 29 notices in the index since June 2023; none is for furniture.",
+  "candidate_notices_count": 3,
+  "dataset_check": "No notices for buyer id 0147510-4 in the dataset."
+}

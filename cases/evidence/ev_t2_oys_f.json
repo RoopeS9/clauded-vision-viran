@@ -1,0 +1,43 @@
+{
+  "evidence": {
+    "id": "ev_t2_oys_f",
+    "source_type": "other",
+    "url": "https://www.ncc.fi/tietoa-nccsta/media/ajankohtaista/oysin-uusi-f-rakennus-etenee-suunnitellusti---tyomaalla-vietettiin-harjannostajaisia",
+    "title": "OYSin uusi F-rakennus etenee suunnitellusti - työmaalla vietettiin harjannostajaisia",
+    "publisher": "NCC",
+    "language": "fi",
+    "published_at": "2023-12-07",
+    "date_basis": "in_document",
+    "retrieved_at": "2026-11-28",
+    "retrieved_via": "manual",
+    "snapshot": "cases/sources/596ed52274d4.txt",
+    "excerpt": "Työt ovat edenneet suunnitellusti, ja valmista on tarkoitus olla kesään 2025 mennessä",
+    "excerpt_en": "The work has progressed as planned, and the aim is for it to be ready by summer 2025.",
+    "facts": [
+      {
+        "key": "expected_completion",
+        "value": "by summer 2025",
+        "quote": "valmista on tarkoitus olla kesään 2025 mennessä"
+      },
+      {
+        "key": "scope_item",
+        "value": "Ten-storey hospital building, about 33,000 m2, cancer wards, outpatient clinics, pharmacy, laboratory",
+        "quote": "Bruttoalaa kymmenkerroksisella talolla on noin 33 000 neliötä."
+      },
+      {
+        "key": "other",
+        "value": "published 2023-12-07",
+        "quote": "7.12.2023"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "stage": "expected_completion",
+      "date": "2025-06-30",
+      "date_is_forecast": true,
+      "quote": "valmista on tarkoitus olla kesään 2025 mennessä"
+    }
+  ],
+  "about_project": true
+}

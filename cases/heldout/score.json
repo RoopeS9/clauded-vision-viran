@@ -1,0 +1,578 @@
+{
+ "rule": {
+  "frozen_at": "2026-11-28",
+  "signal_type": "ST02",
+  "anchor": "last day of the stated completion period (see PROTOCOL.md)",
+  "season_end": {
+   "spring": "05-31",
+   "summer": "08-31",
+   "autumn": "11-30",
+   "winter": "02-end of next year",
+   "early_year": "04-30",
+   "end_of_year": "12-31",
+   "year_only": "12-31",
+   "h1": "06-30",
+   "school_start": "08-31"
+  },
+  "primary_window_months": {
+   "from": -14,
+   "to": 3
+  },
+  "secondary_window_months": {
+   "from": -9,
+   "to": 0
+  },
+  "primary_source": "p10..p90 of analysis/results/st02_calibration.md (-13.5..+2.2, n=12), rounded outward",
+  "secondary_source": "schema/signal_types.yaml ST02 months_before_completion [0, 9], commit ed699d0",
+  "outcome_cpv_prefix": "39",
+  "outcome_notice_type": "call for competition naming the project",
+  "evaluated_as_of": "2026-11-28",
+  "baseline": {
+   "window_len_months": 17,
+   "offset_range_months": [
+    0,
+    36
+   ],
+   "draws": 10000
+  },
+  "pass": {
+   "min_hit_rate": 0.5,
+   "min_margin_over_baseline": 0.15
+  }
+ },
+ "n": 17,
+ "all_windows_closed": false,
+ "hit_primary": 1,
+ "hit_primary_rate": 0.059,
+ "hit_primary_ci95": [
+  0.01,
+  0.27
+ ],
+ "hit_secondary": 0,
+ "hit_secondary_rate": 0.0,
+ "hit_secondary_ci95": [
+  0.0,
+  0.184
+ ],
+ "followed": 6,
+ "followed_rate": 0.353,
+ "median_lead_days": 259.5,
+ "lead_days": [
+  -274,
+  170,
+  349,
+  379
+ ],
+ "bid_window_median_days": 30,
+ "baseline_rate": 0.048,
+ "pass": false,
+ "sensitivity_excl_framework": {
+  "n": 15,
+  "hit_primary": 1
+ },
+ "given_visible_call": {
+  "n": 8,
+  "hit_primary": 1,
+  "categories": {
+   "hit": 1,
+   "early": 4,
+   "late": 0,
+   "unknown_call_date": 1
+  }
+ },
+ "cases": [
+  {
+   "id": "t1_hamina_neuvotonkoulu",
+   "project": "Neuvottoman koulu ja päiväkoti",
+   "buyer": "Haminan kaupunki",
+   "made_as_of": "2024-08-15",
+   "stated": "Valiokunta esittää myös, että rakennus olisi aikataulun mukaisesti otettavissa käyttöön elokuussa 2025.",
+   "anchor": "2025-08-31",
+   "anchor_basis": "otettavissa käyttöön elokuussa 2025",
+   "early_signal": null,
+   "window_primary": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "window_secondary": [
+    "2024-11-30",
+    "2025-08-31"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "match_title": null,
+   "match_notice": null,
+   "category_primary": "none",
+   "category_secondary": "none",
+   "framework_label": false,
+   "route_verdict": "OPEN",
+   "lead_days": null,
+   "baseline_p": 0.0,
+   "window_closed": true
+  },
+  {
+   "id": "t1_janakkala_tervakoski",
+   "project": "Tervakosken koulu- ja monitoimikeskus, vaihe 1 (Valo)",
+   "buyer": "Janakkalan kunta",
+   "made_as_of": "2023-05-05",
+   "stated": "the aim is that users have access to the new facilities in the summer of 2025",
+   "anchor": "2025-08-31",
+   "anchor_basis": "in the summer of 2025",
+   "early_signal": null,
+   "window_primary": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "window_secondary": [
+    "2024-11-30",
+    "2025-08-31"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "match_title": null,
+   "match_notice": null,
+   "category_primary": "none",
+   "category_secondary": "none",
+   "framework_label": false,
+   "route_verdict": "UNCLEAR",
+   "lead_days": null,
+   "baseline_p": 0.0,
+   "window_closed": true
+  },
+  {
+   "id": "t1_kouvola_inkeroinen",
+   "project": "Inkeroisten monitoimitalo",
+   "buyer": "Kouvolan kaupunki",
+   "made_as_of": "2023-06-21",
+   "stated": "Rakennus luovutetaan tilaajalle eli Kouvolan kaupungille kesällä 2025 ... Uusi monitoimitalo otetaan käyttöön elokuussa 2025.",
+   "anchor": "2025-08-31",
+   "anchor_basis": "luovutetaan tilaajalle ... kesällä 2025",
+   "early_signal": null,
+   "window_primary": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "window_secondary": [
+    "2024-11-30",
+    "2025-08-31"
+   ],
+   "call_date": "2024-06-04",
+   "award_only_date": null,
+   "match_title": "Inkeroisten monitoimitalon irtokalusteet ja kalustesuunnittelu",
+   "match_notice": "2024-010530",
+   "category_primary": "early",
+   "category_secondary": "early",
+   "framework_label": false,
+   "route_verdict": "OPEN",
+   "lead_days": 349,
+   "baseline_p": 0.318,
+   "window_closed": true
+  },
+  {
+   "id": "t1_lempaala_saaksjarvi",
+   "project": "Sääksjärven koulukeskus, alakoulun laajennus",
+   "buyer": "Lempäälän kunta",
+   "made_as_of": "2023-09-28",
+   "stated": "Rakentaminen aloitetaan loppuvuodesta 2023 ja kohde valmistuu kesällä 2025.",
+   "anchor": "2025-08-31",
+   "anchor_basis": "valmistuu kesällä 2025",
+   "early_signal": null,
+   "window_primary": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "window_secondary": [
+    "2024-11-30",
+    "2025-08-31"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "match_title": null,
+   "match_notice": null,
+   "category_primary": "none",
+   "category_secondary": "none",
+   "framework_label": false,
+   "route_verdict": "OPEN",
+   "lead_days": null,
+   "baseline_p": 0.0,
+   "window_closed": true
+  },
+  {
+   "id": "t1_lieto_keskuskoulu",
+   "project": "Liedon uusi Keskuskoulu (Taatilan yhtenäiskoulun yläkoulu)",
+   "buyer": "Liedon kaupunki",
+   "made_as_of": "2024-03-28",
+   "stated": "uusi noin 500 oppilaan koulurakennus valmistuu keväällä 2026",
+   "anchor": "2026-05-31",
+   "anchor_basis": "valmistuu keväällä 2026",
+   "early_signal": null,
+   "window_primary": [
+    "2025-03-31",
+    "2026-08-31"
+   ],
+   "window_secondary": [
+    "2025-08-31",
+    "2026-05-31"
+   ],
+   "call_date": "2025-04-11",
+   "award_only_date": null,
+   "match_title": "Taatilan yhtenäiskoulun yläkoulun ensikertainen kalustus",
+   "match_notice": "2025-023195",
+   "category_primary": "hit",
+   "category_secondary": "early",
+   "framework_label": false,
+   "route_verdict": "OPEN",
+   "lead_days": 379,
+   "baseline_p": 0.346,
+   "window_closed": true
+  },
+  {
+   "id": "t1_oulu_tuira",
+   "project": "Tuiran monitoimitalo (Tuiran koulu)",
+   "buyer": "Oulun kaupunki",
+   "made_as_of": "2024-11-15",
+   "stated": "Tuiran monitoimitalo valmistuu kesällä 2025 – oppilaat pääsevät uuteen kouluun elokuussa",
+   "anchor": "2025-08-31",
+   "anchor_basis": "valmistuu kesällä 2025",
+   "early_signal": null,
+   "window_primary": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "window_secondary": [
+    "2024-11-30",
+    "2025-08-31"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "match_title": null,
+   "match_notice": null,
+   "category_primary": "none",
+   "category_secondary": "none",
+   "framework_label": true,
+   "route_verdict": "FRAMEWORK",
+   "lead_days": null,
+   "baseline_p": 0.0,
+   "window_closed": true
+  },
+  {
+   "id": "t1_pori_itaporin_paivakoti",
+   "project": "Itä-Porin päiväkoti (Päiväkoti Koivistoinen)",
+   "buyer": "Porin kaupunki",
+   "made_as_of": "2025-04-16",
+   "stated": "Päiväkoti piha-alueineen valmistuu marraskuussa 2025 ja otetaan käyttöön tammikuussa 2026.",
+   "anchor": "2025-11-30",
+   "anchor_basis": "valmistuu marraskuussa 2025",
+   "early_signal": null,
+   "window_primary": [
+    "2024-09-30",
+    "2026-02-28"
+   ],
+   "window_secondary": [
+    "2025-02-28",
+    "2025-11-30"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "match_title": null,
+   "match_notice": null,
+   "category_primary": "none",
+   "category_secondary": "none",
+   "framework_label": false,
+   "route_verdict": "OPEN",
+   "lead_days": null,
+   "baseline_p": 0.0,
+   "window_closed": true
+  },
+  {
+   "id": "t1_rovaniemi_vaaranlampi",
+   "project": "Vaaranlammen monitoimitalo (incl. 8-group daycare)",
+   "buyer": "Rovaniemen kaupunki",
+   "made_as_of": "2023-09-21",
+   "stated": "Vaaranlammen monitoimitalo valmistuu elokuussa 2025.",
+   "anchor": "2025-08-31",
+   "anchor_basis": "valmistuu elokuussa 2025",
+   "early_signal": null,
+   "window_primary": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "window_secondary": [
+    "2024-11-30",
+    "2025-08-31"
+   ],
+   "call_date": null,
+   "award_only_date": "2024-05-14",
+   "match_title": "Vaaranlammen monitoimitalon ensikertaiskalustus",
+   "match_notice": "2024-009397",
+   "category_primary": "early",
+   "category_secondary": "early",
+   "framework_label": false,
+   "route_verdict": "OPEN",
+   "lead_days": null,
+   "baseline_p": 0.0,
+   "window_closed": true
+  },
+  {
+   "id": "t1_tampere_lamminpaa",
+   "project": "Lamminpään koulu, new building (rakennus 2)",
+   "buyer": "Tampereen kaupunki",
+   "made_as_of": "2024-02-15",
+   "stated": "Lamminpään koulun uudisrakennuksen rakentaminen alkaa maaliskuussa ja valmistuu kesäkuun lopussa 2025. Tilat sisustetaan ja saadaan käyttöön elokuussa 2025.",
+   "anchor": "2025-06-30",
+   "anchor_basis": "valmistuu kesäkuun lopussa 2025",
+   "early_signal": null,
+   "window_primary": [
+    "2024-04-30",
+    "2025-09-30"
+   ],
+   "window_secondary": [
+    "2024-09-30",
+    "2025-06-30"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "match_title": null,
+   "match_notice": null,
+   "category_primary": "none",
+   "category_secondary": "none",
+   "framework_label": true,
+   "route_verdict": "FRAMEWORK",
+   "lead_days": null,
+   "baseline_p": 0.0,
+   "window_closed": true
+  },
+  {
+   "id": "t1_ylojarvi_valo",
+   "project": "Koulutuskeskus Valo extension (Ylöjärvi lukio and Tredu)",
+   "buyer": "Ylöjärven kaupunki",
+   "made_as_of": "2025-02-03",
+   "stated": "Uudisrakennuksen rakennustyöt alkavat maaliskuussa 2025, ja uudet tilat valmistuvat kesällä 2026.",
+   "anchor": "2026-08-31",
+   "anchor_basis": "valmistuvat kesällä 2026",
+   "early_signal": null,
+   "window_primary": [
+    "2025-06-30",
+    "2026-11-30"
+   ],
+   "window_secondary": [
+    "2025-11-30",
+    "2026-08-31"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "match_title": null,
+   "match_notice": null,
+   "category_primary": "none_window_open",
+   "category_secondary": "none",
+   "framework_label": false,
+   "route_verdict": "UNCLEAR",
+   "lead_days": null,
+   "baseline_p": 0.0,
+   "window_closed": false
+  },
+  {
+   "id": "t2_astra_abo",
+   "project": "Astra campus building, Åbo Akademi, Turku (10,200 m2)",
+   "buyer": "Åbo Akademi",
+   "made_as_of": "2023-10-31",
+   "stated": "rakennus valmistuu syksyllä 2025",
+   "anchor": "2025-11-30",
+   "anchor_basis": "valmistuu syksyllä 2025",
+   "early_signal": null,
+   "window_primary": [
+    "2024-09-30",
+    "2026-02-28"
+   ],
+   "window_secondary": [
+    "2025-02-28",
+    "2025-11-30"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "match_title": null,
+   "match_notice": null,
+   "category_primary": "none",
+   "category_secondary": "none",
+   "framework_label": false,
+   "route_verdict": null,
+   "lead_days": null,
+   "baseline_p": 0.0,
+   "window_closed": true
+  },
+  {
+   "id": "t2_liminga_koulukoti",
+   "project": "Limingan koulukoti new main building (child-welfare residential home, about 3,000 m2, 24 children)",
+   "buyer": "Valtion koulukodit Limingan koulukoti",
+   "made_as_of": "2025-05-21",
+   "stated": "Uudisrakennus valmistuu elokuussa 2025",
+   "anchor": "2025-08-31",
+   "anchor_basis": "valmistuu elokuussa 2025",
+   "early_signal": null,
+   "window_primary": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "window_secondary": [
+    "2024-11-30",
+    "2025-08-31"
+   ],
+   "call_date": null,
+   "award_only_date": "2026-05-22",
+   "match_title": "Valtion koulukodit Limingan koulukodin uudisrakennuksen kalusteet",
+   "match_notice": "2026-049575",
+   "category_primary": "unknown_call_date",
+   "category_secondary": "unknown_call_date",
+   "framework_label": false,
+   "route_verdict": null,
+   "lead_days": null,
+   "baseline_p": 0.0,
+   "window_closed": true
+  },
+  {
+   "id": "t2_loviisa_pelastusasema",
+   "project": "Loviisa rescue station (shared with police)",
+   "buyer": "Itä-Uudenmaan hyvinvointialue",
+   "made_as_of": "2023-12-18",
+   "stated": "Rakennuksen suunnitellaan valmistuvan alkusyksystä 2025",
+   "anchor": "2025-11-30",
+   "anchor_basis": "valmistuvan alkusyksystä 2025",
+   "early_signal": null,
+   "window_primary": [
+    "2024-09-30",
+    "2026-02-28"
+   ],
+   "window_secondary": [
+    "2025-02-28",
+    "2025-11-30"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "match_title": null,
+   "match_notice": null,
+   "category_primary": "none",
+   "category_secondary": "none",
+   "framework_label": false,
+   "route_verdict": null,
+   "lead_days": null,
+   "baseline_p": 0.0,
+   "window_closed": true
+  },
+  {
+   "id": "t2_oulu_saari",
+   "project": "Oulu central library Saari (renovation of former main library, 7,330 m2)",
+   "buyer": "Oulun kaupunki",
+   "made_as_of": "2025-03-20",
+   "stated": "keskustakirjasto Saari avataan yleisölle marraskuussa 2025",
+   "anchor": "2025-11-30",
+   "anchor_basis": "avataan yleisölle marraskuussa 2025",
+   "early_signal": null,
+   "window_primary": [
+    "2024-09-30",
+    "2026-02-28"
+   ],
+   "window_secondary": [
+    "2025-02-28",
+    "2025-11-30"
+   ],
+   "call_date": "2024-06-19",
+   "award_only_date": null,
+   "match_title": "Oulun pääkirjaston irtaimistohankinnat 2024-2026; kirjahylly-, asiakaspalvelukaluste-, lainauskaluste-. palautuskaluste-, lehtikaluste- ja kiinteä istuinkalustehankinta",
+   "match_notice": "2024-011277",
+   "category_primary": "early",
+   "category_secondary": "early",
+   "framework_label": false,
+   "route_verdict": null,
+   "lead_days": -274,
+   "baseline_p": 0.0,
+   "window_closed": true
+  },
+  {
+   "id": "t2_oys_f",
+   "project": "OYS 2030 hospital building F (cancer care, outpatient clinics, imaging; about 33,000 m2)",
+   "buyer": "Pohjois-Pohjanmaan hyvinvointialue (Pohde)",
+   "made_as_of": "2023-12-07",
+   "stated": "valmista on tarkoitus olla kesään 2025 mennessä",
+   "anchor": "2025-08-31",
+   "anchor_basis": "valmista ... kesään 2025 mennessä",
+   "early_signal": null,
+   "window_primary": [
+    "2024-06-30",
+    "2025-11-30"
+   ],
+   "window_secondary": [
+    "2024-11-30",
+    "2025-08-31"
+   ],
+   "call_date": "2024-05-25",
+   "award_only_date": null,
+   "match_title": "Tulevaisuuden sairaala OYS2030 - F-rakennuksen irtokalusteet",
+   "match_notice": "2024-010180",
+   "category_primary": "early",
+   "category_secondary": "early",
+   "framework_label": false,
+   "route_verdict": null,
+   "lead_days": 170,
+   "baseline_p": 0.155,
+   "window_closed": true
+  },
+  {
+   "id": "t2_tampere_virastotalo",
+   "project": "Tampere city hall (former Virastotalo), renovation and extension",
+   "buyer": "Tampereen kaupunki",
+   "made_as_of": "2024-04-10",
+   "stated": "rakennustyöt valmistuvat kesällä 2026",
+   "anchor": "2026-08-31",
+   "anchor_basis": "valmistuvat kesällä 2026",
+   "early_signal": "2025-02-09",
+   "window_primary": [
+    "2025-06-30",
+    "2026-11-30"
+   ],
+   "window_secondary": [
+    "2025-11-30",
+    "2026-08-31"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "match_title": "Tampereen Kaupungintalon kalustehankinnan markkinavuoropuhelu",
+   "match_notice": "2025-020277",
+   "category_primary": "none_window_open",
+   "category_secondary": "none",
+   "framework_label": false,
+   "route_verdict": null,
+   "lead_days": null,
+   "baseline_p": 0.0,
+   "window_closed": false
+  },
+  {
+   "id": "t2_turku_paihde",
+   "project": "Turku substance-abuse services multi-service centre (Mäntymäki, Luolavuorentie 2)",
+   "buyer": "Varsinais-Suomen hyvinvointialue (Varha)",
+   "made_as_of": "2024-05-30",
+   "stated": "Uudisrakennus valmistuu syksyllä 2025",
+   "anchor": "2025-11-30",
+   "anchor_basis": "valmistuu syksyllä 2025",
+   "early_signal": null,
+   "window_primary": [
+    "2024-09-30",
+    "2026-02-28"
+   ],
+   "window_secondary": [
+    "2025-02-28",
+    "2025-11-30"
+   ],
+   "call_date": null,
+   "award_only_date": null,
+   "match_title": null,
+   "match_notice": null,
+   "category_primary": "none",
+   "category_secondary": "none",
+   "framework_label": false,
+   "route_verdict": null,
+   "lead_days": null,
+   "baseline_p": 0.0,
+   "window_closed": true
+  }
+ ]
+}
