@@ -22,3 +22,10 @@ Run 2026-11-28 night. `opened` = I fetched the page myself (Hilma XML, paatokset
 - Hilma award notices for DPS call-offs carry the building name (Jyväskylä); municipal minutes on cloudnc/Dynasty name it for Hollola.
 - Municipal framework call-offs leave nothing on Hilma (Helsinki, Siilinjärvi).
 - Not done for lack of building-specific hits: Kempele, Saarijärvi, Turku decisions (Turku Dynasty/ Tweb not searched), Vantaa besluten.vantaa.fi decisions, invoices (avoindata) for all.
+
+## Second pass (lead request)
+- Hollola: minutes §95 fetched and read (opened:true). No Hilma DPS award notice by 0146248-5 / 0869681-5 or by text search as of 2026-11-28; label rests on the municipal decision.
+- Simonkallio: finished, school resumed in renovated building Aug 2026 (job advert extract), so not NOT_YET; stays UNKNOWN.
+- Turku Sirkkala: no building-named furniture decision found by web search; stays UNKNOWN.
+- Not done in second pass (time/token cost): avoindata invoice files (Espoo, Vantaa, Turku, Naantali), user-organisation Hilma IDs, Dynasty searches for the other six. The six remain UNKNOWN.
+- Eestinkallio: roof-only project, not a furnishing case.

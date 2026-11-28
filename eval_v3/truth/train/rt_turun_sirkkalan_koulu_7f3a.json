@@ -17,11 +17,12 @@
    "source_type": "news"
   }
  ],
- "notes": "inferred_label: FRAMEWORK_CALL_OFF (weak, circumstantial). Turun kaupunki had its own furniture framework 'Kalusteet 1.4.2021–31.3.2023' (groups incl. learning-space furniture; options to 31.3.2025) in force at completion (Jul 2023), but no document names Sirkkala. Hilma by 0204819-8 shows no Sirkkala furniture notice.",
+ "notes": "inferred_label: FRAMEWORK_CALL_OFF (weak, circumstantial). Turun kaupunki had its own furniture framework 'Kalusteet 1.4.2021–31.3.2023' (groups incl. learning-space furniture; options to 31.3.2025) in force at completion (Jul 2023), but no document names Sirkkala. Hilma by 0204819-8 shows no Sirkkala furniture notice. 2nd pass: web search for Turku decisions naming Sirkkalan koulu furniture found only architect/press pages (Arco interior design page exists, no purchase route). Stays UNKNOWN.",
  "sources_tried": [
   "Hilma by 0204819-8 (CPV 39 list 2022-2026)",
   "web x2 Sirkkalan koulu kalusteet",
-  "Mercell notice (search extract)"
+  "Mercell notice (search extract)",
+  "web search Turku decisions 2nd pass (none)"
  ],
  "value_eur": null,
  "decided_on": null,

@@ -8,12 +8,20 @@
    "quote": "Perusopetuksen vuonna 2026 valmistuvat korjaushankkeet ovat Kivimäen ja Simonkallion koulut.",
    "opened": false,
    "source_type": "construction_doc"
+  },
+  {
+   "url": "https://www.jobly.fi/tyopaikka/laaja-alainen-erityisopettaja-simonkallion-koulu-1-6lk-2708460",
+   "date": "2026-07-15",
+   "quote": "Elokuussa 2026 aloitamme toimintamme peruskorjatussa koulussa - upeissa, moderneissa ja toimivissa tiloissa",
+   "opened": false,
+   "source_type": "reference"
   }
  ],
- "notes": "Partial refurbishment expected ready 2026, so furnishing small and recent or not yet done (possibly NOT_YET, status not verified). Vantaa-Kauniainen framework 'Irtokalusteiden hankinta' (Hilma 2024-08-20) is the likely route; no call-off naming Simonkallio found.",
+ "notes": "2nd pass: school resumed in the renovated building Aug 2026 (job advert, search extract), so NOT NOT_YET. No Simonkallio-named furniture decision found in Vantaa archives via web search (besluten.vantaa.fi not indexed for it). Likely route Vantaa-Kauniainen 'Irtokalusteiden hankinta' framework (Hilma 2024-08-20), not evidenced. Partial refurbishment, so furniture may be mostly reused.",
  "sources_tried": [
   "Hilma by 0124610-9 (CPV 39 list)",
-  "web: Simonkallion koulu kalusteet / Vantaa investment programme"
+  "web: Simonkallion koulu kalusteet / Vantaa investment programme",
+  "web search Vantaa decisions/finish status 2nd pass"
  ],
  "value_eur": null,
  "decided_on": null,
