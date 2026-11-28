@@ -50,7 +50,16 @@ ST02:
     fr: [livraison prévue, ouverture prévue, mise en service]
     es: [finalización prevista, apertura prevista, puesta en marcha]
   follow_on: same as ST01
-  lag: { months_before_completion: [0, 9], source: "hypothesis set on worked examples only (Neumarkt: call 0.5 months before completion; Ikaalinen: ~5 months). Calibrate on the training split before scoring." }
+  lag:
+    months_before_completion: [0, 9]     # default, used for buyers outside the override list (e.g. Neumarkt, DE)
+    source: "hypothesis set on worked examples only (Neumarkt: call 0.5 months before completion; Ikaalinen: ~5 months). Not calibrated; kept for non-Finnish buyers."
+    by_country:                          # per-buyer-country override; verify.registry_window(entry, sign, country) picks it
+      FI:
+        months_before_completion: [8, 17]    # window = completion - 17 months .. completion - 8 months
+        source: "Finnish round-2 window, frozen in 45c5385 before any round-2 case was collected: p10..p90 of 7 Finnish training points (-16.3..-8.5 months), rounded outward; fitted on round 1 + Noodi + Ikaalinen. Held-out round 2: timing 3/4 = 75% (pass, n tiny; 3/12 overall). Promote to calibrated at >= 20 visible dated calls (third round). cases/heldout/RESULTS.md, cases/heldout/r2/PROTOCOL.md"
+  history:
+    - "Round 1 (rule 0..9 months, later -14..+3 dataset proxy; frozen 8991bca): FAILED on 17 Finnish buildings, 1/17 inside the window (random baseline 5%). The proxy came from a mostly German dataset; Finnish furniture calls came about a year before completion. cases/heldout/RESULTS.md"
+    - "Round 2 (FI override -17..-8 months, frozen 45c5385): timing 3/4 inside the window, pass. Still a hypothesis."
 
 ST03:
   name: Political decision with budget

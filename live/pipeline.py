@@ -30,6 +30,7 @@ FIND_MODEL = "claude-opus-5-5"
 COMPLETION_STAGES = ("expected_completion", "opening")
 CONSTRUCTION_STAGES = ("construction_award", "construction_call")
 PROOF = vf.PROOF_DATE_BASES
+BUYER_COUNTRY = "FI"   # the live page serves Finnish buyers (supplier profile region FI); picks the ST02 by_country override
 
 
 def step(name, status, title, detail="", data=None, sources=None) -> dict:
@@ -108,20 +109,21 @@ def pick_anchor(records: list[dict], made_as_of: dt.date, stages: tuple):
     return top[0][0], top[0][1], note
 
 
-def predict_window(records: list[dict], made_as_of: dt.date, registry: dict) -> dict | None:
+def predict_window(records: list[dict], made_as_of: dt.date, registry: dict, country: str = BUYER_COUNTRY) -> dict | None:
     st02 = pick_anchor(records, made_as_of, COMPLETION_STAGES)
     if st02:
         rec, m, note = st02
-        lo, hi = vf.registry_window(registry["ST02"], -1)
+        lo, hi = vf.registry_window(registry["ST02"], -1, country)
         anchor = d(m["date"])
         w = (vf.add_months(anchor, -hi), vf.add_months(anchor, -lo))
         return {"signal": "ST02", "anchor": anchor, "anchor_stage": m["stage"], "record": rec, "milestone": m, "note": note,
                 "lag": (lo, hi), "window": w, "stage_level": "L4",
-                "basis": f"ST02: expected {'opening' if m['stage'] == 'opening' else 'completion'} {anchor} minus {lo}..{hi} months"}
+                "basis": f"ST02: expected {'opening' if m['stage'] == 'opening' else 'completion'} {anchor} minus {lo}..{hi} months"
+                         + (f" ({country} window)" if vf.registry_window(registry["ST02"], -1) != (lo, hi) else "")}
     st01 = pick_anchor(records, made_as_of, CONSTRUCTION_STAGES)
     if st01:
         rec, m, note = st01
-        lo, hi = vf.registry_window(registry["ST01"], +1)
+        lo, hi = vf.registry_window(registry["ST01"], +1, country)
         anchor = d(rec["evidence"]["published_at"])
         w = (vf.add_months(anchor, lo), vf.add_months(anchor, hi))
         return {"signal": "ST01", "anchor": anchor, "anchor_stage": m["stage"], "record": rec, "milestone": m, "note": note,
@@ -259,7 +261,7 @@ def run_pipeline(project: str, buyer: str, url: str | None, made_as_of: dt.date,
     sig_status = registry[pred["signal"]]["status"]
     ev = pred["record"]["evidence"]
     if sig_status == "hypothesis":
-        caveats.append(f"{pred['signal']} is a hypothesis in the registry (window set on worked examples, not yet calibrated).")
+        caveats.append(f"{pred['signal']} is a hypothesis in the registry (the Finnish window was fitted on 17 + 2 cases and passed a small held-out round, 3/4; not yet calibrated).")
     if ev["date_basis"] not in PROOF:
         caveats.append(f"The anchoring page's date is '{ev['date_basis']}', not proof-grade (C07): the page shows no publication date.")
     if pred["note"]:

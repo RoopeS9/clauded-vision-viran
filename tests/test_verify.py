@@ -377,9 +377,10 @@ def test_noodi_case_has_no_failures(ctx, noodi):
 
 def test_noodi_numbers_are_the_ones_we_state(noodi):
     p = {x["id"]: x for x in noodi["predictions"]}
-    assert p["pre_noo_furniture_st02"]["window"] == {"earliest": "2025-11-30", "latest": "2026-08-31"}
+    assert p["pre_noo_furniture_st02"]["window"] == {"earliest": "2025-03-31", "latest": "2025-12-31"}   # FI round-2 window
     out = {o["prediction_id"]: o for o in noodi["outcomes"]}
-    assert out["pre_noo_furniture_st02"]["lead_days"] == 593
+    assert out["pre_noo_furniture_st02"]["status"] == "hit" and out["pre_noo_furniture_st02"]["lead_days"] == 593
+    assert out["pre_noo_labequip_st02"]["status"] == "hit_outside_window"   # first lab-equipment call 2026-03-17, after the furniture-fitted window
     assert out["pre_noo_labequip_st02"]["lead_days"] == 679
     assert len(out["pre_noo_labequip_st02"]["matched_notice_refs"]) == 9
 
@@ -432,3 +433,64 @@ def test_money_in_quote_noodi_award_total(ctx, noodi):
     ev = next(e for e in noodi["evidence"] if e["id"] == "ev_noo_award_61695")
     ev["facts"][0]["value"] = "296600"  # a number the quote does not state
     assert any(f.code == "C17" for f in verify.verify_case(noodi, ctx))
+
+
+# ---------- ST02 per-country override (Finnish round-2 window) ----------
+
+def load_case(name):
+    with open(os.path.join(ROOT, "cases", name)) as f:
+        return json.load(f)
+
+
+@pytest.fixture
+def ika():
+    return load_case("ikaalinen_school.json")
+
+
+def test_registry_window_picks_country_override(ctx):
+    st02 = ctx.registry["ST02"]
+    assert verify.registry_window(st02, -1, "FI") == (8, 17)
+    assert verify.registry_window(st02, -1, "DE") == (0, 9)
+    assert verify.registry_window(st02, -1, None) == (0, 9)
+    assert verify.registry_window(st02, -1) == (0, 9)
+    assert verify.registry_window(ctx.registry["ST01"], +1, "FI") == tuple(ctx.registry["ST01"]["lag"]["iqr_months"])
+
+
+def test_st02_stays_hypothesis_and_records_round_one_failure(ctx):
+    st02 = ctx.registry["ST02"]
+    assert st02["status"] == "hypothesis"
+    assert "1/17" in " ".join(st02["history"])
+    assert st02["lag"]["by_country"]["FI"]["source"]
+
+
+def test_fi_case_uses_8_to_17(ctx, ika):
+    p = next(p for p in ika["predictions"] if p["id"] == "pre_ika_furniture")
+    assert "minus 8..17 months" in p["window_basis"]
+    assert (p["window"]["earliest"], p["window"]["latest"]) == ("2025-06-30", "2026-03-30")
+    assert not codes(verify.verify_case(ika, ctx))
+
+
+def test_de_case_still_uses_0_to_9(ctx, neu):
+    p = neu["predictions"][0]
+    assert neu["project"]["buyer"]["country"] == "DE" and "minus 0..9 months" in p["window_basis"]
+    assert "C10" not in codes(verify.verify_case(neu, ctx))
+
+
+def test_fi_case_with_default_window_now_fails_c10(ctx, ika):
+    p = next(p for p in ika["predictions"] if p["id"] == "pre_ika_furniture")
+    p["window_basis"] = "ST02: expected completion (autumn 2026) minus 0..9 months"
+    p["window"] = {"earliest": "2026-02-28", "latest": "2026-11-30"}
+    fails = [f.msg for f in verify.verify_case(ika, ctx) if f.level == "FAIL" and f.code == "C10"]
+    assert fails and "8..17" in fails[0]
+
+
+def test_de_case_with_fi_window_fails_c10(ctx, neu):
+    p = neu["predictions"][0]
+    p["window_basis"] = "ST02: expected completion (autumn 2026) minus 8..17 months"
+    assert "C10" in codes(verify.verify_case(neu, ctx))
+
+
+def test_country_override_needs_a_source(ctx):
+    reg = copy.deepcopy(ctx.registry)
+    del reg["ST02"]["lag"]["by_country"]["FI"]["source"]
+    assert "R04" in codes(verify.check_registry(reg))

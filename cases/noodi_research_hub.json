@@ -453,35 +453,44 @@
         "label": "Laboratory furniture (chairs, tables, trolleys, cabinets) for the new Research Hub building"
       },
       "window": {
-        "earliest": "2025-11-30",
-        "latest": "2026-08-31"
+        "earliest": "2025-03-31",
+        "latest": "2025-12-31"
       },
-      "window_basis": "ST02: expected completion (summer 2026) minus 0..9 months",
+      "window_basis": "ST02: expected completion (summer 2026) minus 8..17 months (Finnish round-2 window, frozen 45c5385; fitted on round 1 + Noodi + Ikaalinen, so this case is a training point, not a test; see cases/heldout/RESULTS.md)",
       "confidence": "medium",
       "confidence_reasons": [
         "Completion date stated by the contractor",
         "New build of 8,800 m2 explicitly focused on laboratory environments",
-        "ST02 is still a hypothesis (set on worked examples)"
+        "Window is the Finnish ST02 override (8..17 months before completion), still a hypothesis; Noodi was one of its training points"
       ],
-      "supplier_action": "From June 2025: hand to Viran and meet the university's facilities and procurement team before the lab-furniture spec is written.",
+      "supplier_action": "From September 2024 (window opens 31 March 2025): hand to Viran and meet the university's facilities and procurement team before the lab-furniture spec is written.",
       "triage": [
         {
           "as_of": "2024-05-07",
           "supplier_profile": "sup_demo_furniture_fi",
           "stage_level": "L4",
           "timing_anchor": "completion_date",
-          "expected_call": "2025-11-30",
+          "expected_call": "2025-03-31",
           "light": "yellow",
-          "reason": "Tender window opens in about 19 months: too early to act."
+          "reason": "Tender window opens in 10.8 months (2025-03-31): too early to act; turns green on 2024-09-30."
+        },
+        {
+          "as_of": "2024-09-30",
+          "supplier_profile": "sup_demo_furniture_fi",
+          "stage_level": "L4",
+          "timing_anchor": "completion_date",
+          "expected_call": "2025-03-31",
+          "light": "green",
+          "reason": "Tender window opens in 6.0 months (2025-03-31), inside the 6-month runway: hand to Viran."
         },
         {
           "as_of": "2025-06-01",
           "supplier_profile": "sup_demo_furniture_fi",
           "stage_level": "L4",
           "timing_anchor": "completion_date",
-          "expected_call": "2025-11-30",
+          "expected_call": "2025-03-31",
           "light": "green",
-          "reason": "Tender window opens within 6 months: hand to Viran."
+          "reason": "Tender window opened 2025-03-31 and stays open until 2025-12-31: act now, hand to Viran."
         }
       ]
     },
@@ -516,17 +525,17 @@
         "label": "Laboratory equipment and instruments for the new Research Hub building"
       },
       "window": {
-        "earliest": "2025-11-30",
-        "latest": "2026-08-31"
+        "earliest": "2025-03-31",
+        "latest": "2025-12-31"
       },
-      "window_basis": "ST02: expected completion (summer 2026) minus 0..9 months",
+      "window_basis": "ST02: expected completion (summer 2026) minus 8..17 months (Finnish round-2 window, frozen 45c5385; fitted on round 1 + Noodi + Ikaalinen, so this case is a training point, not a test; see cases/heldout/RESULTS.md)",
       "confidence": "medium",
       "confidence_reasons": [
         "Completion date stated by the contractor",
         "A building for experimental research needs instruments before it can be used",
-        "ST02 is still a hypothesis; instruments may arrive after handover (the lab-equipment playbook allows 3 months after)"
+        "Window is the Finnish ST02 override (8..17 months before completion), still a hypothesis; Noodi was one of its training points. Lab instruments may arrive after handover (the lab-equipment playbook allows 3 months after), which this furniture-fitted window does not allow for"
       ],
-      "supplier_action": "From June 2025: meet the research groups that will use the new building; instrument specs are written per group."
+      "supplier_action": "From September 2024: meet the research groups that will use the new building; instrument specs are written per group."
     },
     {
       "id": "pre_noo_labequip_st01",
@@ -576,7 +585,7 @@
     },
     {
       "prediction_id": "pre_noo_labequip_st02",
-      "status": "hit",
+      "status": "hit_outside_window",
       "checked_at": "2026-11-28",
       "matched_notice_refs": [
         "hilma:FI:43988_20260317",

@@ -4,7 +4,7 @@ One input (project, optional buyer, optional URL) -> a streamed run of **find, r
 window on a timeline, traffic light, verbatim-checked quotes, buying route. English, HTTP Basic auth.
 
 All decisions reuse the repo: `extract_evidence.py` (read), `verify.py` C16 quote check / C14 light rule / registry windows (check, predict, decide),
-`buying_route.py` (Hilma), `schema/signal_types.yaml` and `schema/supplier_profile.fi_furniture.yaml`. ST02 (completion-anchored, 0..9 months before)
+`buying_route.py` (Hilma), `schema/signal_types.yaml` and `schema/supplier_profile.fi_furniture.yaml`. ST02 (completion-anchored; Finnish buyers 8..17 months before completion via the registry `lag.by_country.FI` override, default 0..9)
 is used when a dated completion/opening is found, else ST01 (construction + 13..29 months). ST09 caps the light at yellow if the buyer has its own framework/DPS.
 
 ## Environment variables

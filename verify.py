@@ -117,9 +117,15 @@ def parse_basis(basis: str):
     return m.group(1), sign, int(m.group(3)), int(m.group(4))
 
 
-def registry_window(entry: dict, sign: int):
-    """The frozen lag a window must use, as (lo, hi) months, or None if the registry has no number."""
+def registry_window(entry: dict, sign: int, country: str | None = None):
+    """The frozen lag a window must use, as (lo, hi) months, or None if the registry has no number.
+
+    A `lag.by_country.<CC>` override replaces the default lag for buyers of that country (ST02 has one for FI).
+    """
     lag = entry.get("lag") or {}
+    override = (lag.get("by_country") or {}).get(country or "")
+    if override:
+        lag = override
     if sign > 0 and "iqr_months" in lag:
         return tuple(lag["iqr_months"])
     if sign < 0 and "months_before_completion" in lag:
@@ -148,6 +154,10 @@ def check_registry(registry: dict) -> list[Finding]:
                 out.append(Finding("FAIL", "R03", f"{sid} is 'calibrated' but cites no measured source"))
             if "to be calibrated" in json.dumps(e.get("lag", {})):
                 out.append(Finding("FAIL", "R03", f"{sid} is 'calibrated' but its lag says 'to be calibrated'"))
+        for cc, ov in ((e.get("lag") or {}).get("by_country") or {}).items():
+            lohi = ov.get("months_before_completion") or ov.get("iqr_months")
+            if not ov.get("source") or not lohi or lohi[0] > lohi[1]:
+                out.append(Finding("FAIL", "R04", f"{sid} lag.by_country.{cc} needs a source and a lo <= hi window"))
     return out
 
 
@@ -309,11 +319,13 @@ def verify_case(case: dict, ctx: Context) -> list[Finding]:
             entry = ctx.registry.get(st, {})
             if entry.get("status") == "hypothesis":
                 (fail if split == "test" else warn)("C08", f"prediction {p['id']} window comes from {st}, which is still a hypothesis")
-            frozen = registry_window(entry, sign)
+            country = case["project"]["buyer"].get("country")
+            frozen = registry_window(entry, sign, country)
             if frozen is None:
                 warn("C10", f"registry {st} has no numeric lag; window {lo}..{hi} can't be checked against it")
             elif (lo, hi) != frozen:
-                fail("C10", f"prediction {p['id']} uses {lo}..{hi} months, but the registry's frozen {st} lag is {frozen[0]}..{frozen[1]}")
+                fail("C10", f"prediction {p['id']} uses {lo}..{hi} months, but the registry's frozen {st} lag is {frozen[0]}..{frozen[1]}"
+                                      + (f" (override for buyers in {country})" if frozen != registry_window(entry, sign) else ""))
 
             # C10 recompute the window from its anchor
             if sign > 0:

@@ -41,10 +41,10 @@
     "cpv_division": "39",
     "label": "Loose furniture for the new building",
     "window": {
-      "earliest": "2027-02-28",
-      "latest": "2027-11-30"
+      "earliest": "2026-06-30",
+      "latest": "2027-03-30"
     },
-    "window_basis": "ST02: expected completion (autumn 2027) minus 0..9 months",
+    "window_basis": "ST02: expected completion (autumn 2027) minus 8..17 months (Finnish round-2 window, registry ST02 lag.by_country.FI)",
     "anchor": {
       "signal": "ST02",
       "date": "2027-11-30",
@@ -59,16 +59,17 @@
     "timing_light": "green",
     "arithmetic": {
       "today": "2026-11-28",
-      "days_to_window_start": 92,
-      "months_to_window_start": 3.02,
+      "days_to_window_start": -151,
+      "months_to_window_start": -4.96,
+      "days_to_window_end": 122,
       "runway_months": [
         1,
         6
       ],
-      "green_from": "2026-08-28",
-      "rule": "timing alone: stage L4, 3.02 months is inside 1..6 -> green since 2026-08-28"
+      "window": "2027-11-30 minus 17 months = 2026-06-30; 2027-11-30 minus 8 months = 2027-03-30",
+      "rule": "window opened 2026-06-30 (151 days ago) and closes 2027-03-30 (122 days left); verify.py triage_light: stage L4 >= L3 and window start -4.96 months away <= 6 -> green while the window is open"
     },
-    "reason": "Timing is green (window opens in 3.0 months). Held at yellow for a supplier outside the buyer's framework: ST09 caps the light at yellow, and a manual check found Pohde named in Monetra Oulu's 'Irtokalusteiden hankinta' framework (see route). For a framework holder it is green now."
+    "reason": "The window opened 2026-06-30 and closes 2027-03-30: no call seen, act now. Held at yellow for a supplier outside the buyer's framework (ST09 cap); for a holder it is green now."
   },
   "buying_route": {
     "file": "cases/evidence/route_live_pohde_l_talo.json",
@@ -76,10 +77,10 @@
     "note": "buying_route.py returned OPEN: Pohde ran 7 own open furniture calls 2023-2024 (e.g. OYS2030 F-rakennuksen irtokalusteet, 2024-05-25). It missed that Monetra Oulu Oy's framework 'Irtokalusteiden hankinta' (Hilma 2024-012969 / 2024-015758, period assumed 2024-08..2028-08) lists 'Pohjois-Pohjanmaan hyvinvointialue' among participating buyers (the tool's joint search stops at the hyphen in the first name word). So the L building may be a call-off. Unconfirmed: ask Pohde."
   },
   "no_tender_yet_check": "Hilma search by business id 3221326-2, CPV 39*, since 2025-06-01: 2 notices (a lab-supplies award with 39 sub-codes 2026-04-15; Pukukaapit 2025-09-30). No furniture call for the L building.",
-  "supplier_action": "Ask Pohde (OYS 2030 programme) whether L-building furniture goes through the Monetra framework or an open call, same day. Not a holder: partner with a Monetra holder now and watch the framework's re-tender (period ends about Aug 2028). Holder: act now, window opens 28 Feb 2027.",
-  "pitch_sentence": "OYS's EUR 10M child psychiatry and hospital-school building (NCC) opens autumn 2027; its furniture window opens 28 Feb 2027, and the twist is that Pohde may buy it through a framework, which is exactly the check the route step makes.",
+  "supplier_action": "Ask Pohde (OYS 2030 programme) whether L-building furniture goes through the Monetra framework or an open call, same day. Not a holder: partner with a Monetra holder now and watch the framework's re-tender (period ends about Aug 2028). Holder: act now, the window has been open since 30 Jun 2026 and closes 30 Mar 2027.",
+  "pitch_sentence": "OYS's EUR 10M child psychiatry and hospital-school building (NCC) opens autumn 2027; its furniture window opened 30 June 2026 and closes 30 March 2027, and the twist is that Pohde may buy it through a framework, which is exactly the check the route step makes.",
   "caveats": [
-    "ST02 window (0..9 months before completion) is a registry hypothesis; this is a live prediction, not a scored case. Prediction made_as_of 2026-11-28; only evidence published on or before that date is used."
+    "ST02 window uses the Finnish round-2 override (8..17 months before completion; registry lag.by_country.FI). It is still a hypothesis: held-out round 2 hit 3/4 on dated calls (3/12 overall) and round 1 with the old rule failed (1/17). Live prediction, not a scored case. made_as_of 2026-11-28; only evidence published on or before that date is used."
   ],
   "slug": "pohde_l_talo"
 }

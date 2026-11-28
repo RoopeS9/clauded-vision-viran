@@ -40,10 +40,10 @@
     "cpv_division": "39",
     "label": "Loose furniture for the new building",
     "window": {
-      "earliest": "2026-11-30",
-      "latest": "2027-08-31"
+      "earliest": "2026-03-31",
+      "latest": "2026-12-31"
     },
-    "window_basis": "ST02: expected completion (autumn term 2027) minus 0..9 months",
+    "window_basis": "ST02: expected completion (autumn term 2027) minus 8..17 months (Finnish round-2 window, registry ST02 lag.by_country.FI)",
     "anchor": {
       "signal": "ST02",
       "date": "2027-08-31",
@@ -55,19 +55,20 @@
     "supplier_profile": "sup_demo_furniture_fi",
     "as_of": "2026-11-28",
     "light": "yellow",
-    "timing_light": "window opens 2026-11-30",
+    "timing_light": "green",
     "arithmetic": {
       "today": "2026-11-28",
-      "days_to_window_start": 2,
-      "months_to_window_start": 0.07,
-      "days_to_window_end": 276,
+      "days_to_window_start": -242,
+      "months_to_window_start": -7.95,
+      "days_to_window_end": 33,
       "runway_months": [
         1,
         6
       ],
-      "rule": "window opens in 2 days. Literal verify.py rule needs 1..6 months, so 0.07 gives yellow; with ST09 below it is yellow either way."
+      "window": "2027-08-31 minus 17 months = 2026-03-31; 2027-08-31 minus 8 months = 2026-12-31",
+      "rule": "window opened 2026-03-31 (242 days ago) and closes 2026-12-31 (33 days left); verify.py triage_light: stage L4 >= L3 and window start -7.95 months away <= 6 -> green while the window is open"
     },
-    "reason": "Window opens in 2 days. Held at yellow for an outsider: Ii is named in Monetra Oulu's 'Irtokalusteiden hankinta' framework (Hilma 2024-012969 / 2024-015758, period assumed 2024-08..2028-08), so the school's furniture may be a call-off."
+    "reason": "The window opened 2026-03-31 and closes 2026-12-31: no call seen, act now. Held at yellow for a supplier outside the buyer's framework (ST09 cap); for a holder it is green now."
   },
   "buying_route": {
     "file": "cases/evidence/route_live_ii_valtari.json",
@@ -75,10 +76,10 @@
     "note": "Joint framework by Monetra Oulu Oy lists Iin kunta among participating buyers; Ii itself has one past own call (dishwashing equipment and furniture for Valtari school, 2022-03). Framework period assumed 4 years from publication."
   },
   "no_tender_yet_check": "Hilma search by business id 2054621-1, CPV 39*, since 2025-06-01: 2 notices (dishwasher/freezer 2025-07, a small direct award 2025-06). No furniture call for the new school. Dataset: only the 2025-01-29 prior-information notice (CPV 45000000, EUR 8M).",
-  "supplier_action": "Ask Ii's technical director (yhdyskuntajohtaja) whether Valtari furniture is a Monetra call-off. Outsider: partner with a Monetra furniture holder now; the school opens Aug 2027, so any call-off is imminent. Watch Hilma for a mini-competition.",
-  "pitch_sentence": "Ii's new 450-pupil school (Skanska) is ready for the autumn 2027 term and its furniture window opens this Monday, but the municipality sits in a Monetra framework: the live demo shows 'who can bid' rather than 'when'.",
+  "supplier_action": "Ask Ii's technical director (yhdyskuntajohtaja) whether Valtari furniture is a Monetra call-off. Outsider: partner with a Monetra furniture holder now; the Finnish window closes 31 Dec 2026 and the school opens Aug 2027, so any call-off is imminent. Watch Hilma for a mini-competition.",
+  "pitch_sentence": "Ii's new 450-pupil school (Skanska) is ready for the autumn 2027 term and its furniture window has been open since 31 March 2026 and closes on 31 December, but the municipality sits in a Monetra framework: the live demo shows 'who can bid' rather than 'when'.",
   "caveats": [
-    "ST02 window (0..9 months before completion) is a registry hypothesis; this is a live prediction, not a scored case. Prediction made_as_of 2026-11-28; only evidence published on or before that date is used."
+    "ST02 window uses the Finnish round-2 override (8..17 months before completion; registry lag.by_country.FI). It is still a hypothesis: held-out round 2 hit 3/4 on dated calls (3/12 overall) and round 1 with the old rule failed (1/17). Live prediction, not a scored case. made_as_of 2026-11-28; only evidence published on or before that date is used."
   ],
   "slug": "ii_valtari"
 }

@@ -150,7 +150,7 @@ def test_pipeline_live_shape_with_mocked_io(tmp_path):
                                      finder=lambda p, b, u: (b, [{"url": ev["url"], "title": "Page", "published_at": None}]),
                                      reader=lambda s, p, b: rec, router=lambda b, a: route))
     res = out[-1]["result"]
-    assert res["window"] == {"earliest": "2026-02-28", "latest": "2026-11-30", "basis": res["window"]["basis"]}
+    assert res["window"] == {"earliest": "2025-06-30", "latest": "2026-03-30", "basis": res["window"]["basis"]}
     assert res["light"] == "green" and res["buying_route"]["route"] == "OPEN"
     assert res["quote_check"] == {"verified": 3, "total": 4}      # excerpt, good fact, milestone ok; fabricated fact flagged
     done = [e["step"] for e in out if "step" in e and e["status"] == "done"]
@@ -192,3 +192,13 @@ def test_cached_runs_are_reproducible_from_inputs(tmp_path):
     again = build_cache.build("mankala", m["title"], m["project"], m["buyer"], dt.date.fromisoformat(m["made_as_of"]),
                               [os.path.join(ROOT, p) for p in m["evidence_files"]], os.path.join(ROOT, m["route_file"]))
     assert again["result"] == run["result"]
+
+
+def test_st02_window_is_the_registry_override_by_country():
+    reg = pipeline.load_registry()
+    rec = {"evidence": {"id": "e", "published_at": "2025-01-01", "date_basis": "in_document", "url": "u", "title": "t"},
+           "milestones": [{"stage": "expected_completion", "date": "2026-06-30", "quote": "q"}]}
+    fi = pipeline.predict_window([rec], dt.date(2025, 6, 1), reg)
+    assert fi["lag"] == (8, 17) and fi["window"] == (dt.date(2025, 1, 30), dt.date(2025, 10, 30)) and "(FI window)" in fi["basis"]
+    de = pipeline.predict_window([rec], dt.date(2025, 6, 1), reg, country="DE")
+    assert de["lag"] == (0, 9) and de["window"] == (dt.date(2025, 9, 30), dt.date(2026, 6, 30)) and "(DE window)" not in de["basis"]
