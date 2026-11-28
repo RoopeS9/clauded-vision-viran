@@ -6746,6 +6746,8 @@
    "title": "Refurbishment of Cottage No.16 (Mulligan’s Cottage) in Killarney National Park",
    "first_pub": "2026-07-06 20:58:00+00:00",
    "last_pub": "2026-09-23 00:00:00+00:00",
+   "value": 350000.0,
+   "currency": "EUR",
    "cpvs": [
     "45450000",
     "45400000",
@@ -6765,6 +6767,8 @@
    "title": "Maryhill Housing Association - Oran Place Heating & Water Upgrades",
    "first_pub": "2026-07-13 00:00:00+00:00",
    "last_pub": "2026-07-23 00:00:00+00:00",
+   "value": 150000.0,
+   "currency": "GBP",
    "cpvs": [
     "50720000",
     "39715210",
@@ -6799,6 +6803,8 @@
    "title": "Prækvalifikation forud for: Udbud i hovedentreprise, levering og montering af 9 stk. nye ventilationsanlæg på Egelundsskolen i Albertslund Kommune.",
    "first_pub": "2025-10-02 11:10:54+00:00",
    "last_pub": "2025-10-02 11:10:54+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -6815,6 +6821,8 @@
    "title": "SVD G-N, st. Gabčíkovo, st. Čunovo – dodávka sacích bagrov s príslušenstvom",
    "first_pub": "2026-06-28 22:00:00+00:00",
    "last_pub": "2026-06-28 22:00:00+00:00",
+   "value": 27000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45231112-3",
     "43200000-5",
@@ -6834,6 +6842,8 @@
    "title": "Modifikácia Teledozimetrického systému - kontajnery a technologické vybavenie",
    "first_pub": "2026-08-12 22:00:00+00:00",
    "last_pub": "2026-08-12 22:00:00+00:00",
+   "value": 8500000.0,
+   "currency": "EUR",
    "cpvs": [
     "45255400-3",
     "51210000-7",
@@ -6856,6 +6866,8 @@
    "title": "Dobudovanie relax centra DaRZ Pavčina Lehota",
    "first_pub": "2026-09-13 22:00:00+00:00",
    "last_pub": "2026-09-13 22:00:00+00:00",
+   "value": 87826.03,
+   "currency": "EUR",
    "cpvs": [
     "45312310-3",
     "71630000-3",
@@ -6885,6 +6897,8 @@
    "title": "Výstavba tepelných čerpadiel OZE v Teplárni západ",
    "first_pub": "2026-09-27 22:00:00+00:00",
    "last_pub": "2026-09-27 22:00:00+00:00",
+   "value": 10507156.44,
+   "currency": "EUR",
    "cpvs": [
     "45351000-2",
     "71314000-2",
@@ -6912,6 +6926,8 @@
    "title": "Modernizácia a rekonštrukcia na IT sále DC-C",
    "first_pub": "2026-10-12 22:00:00+00:00",
    "last_pub": "2026-10-12 22:00:00+00:00",
+   "value": 3076719.48,
+   "currency": "EUR",
    "cpvs": [
     "45255400-3",
     "42512000-8",
@@ -6933,6 +6949,8 @@
    "title": "Verduurzaming dorpshuis \"Swanla\"",
    "first_pub": "2026-05-19 22:00:00+00:00",
    "last_pub": "2026-10-23 00:00:00+00:00",
+   "value": 800000.0,
+   "currency": "EUR",
    "cpvs": [
     "45421112",
     "42511110",
@@ -6960,6 +6978,8 @@
    "title": "31003668: Aankondiging van een wijziging DBFM Infraprovider Coentunnel Tracé",
    "first_pub": "2026-10-06 22:00:00+00:00",
    "last_pub": "2026-10-07 00:00:00+00:00",
+   "value": 198598.0,
+   "currency": "EUR",
    "cpvs": [
     "72263000",
     "45221248",
@@ -6980,6 +7000,8 @@
    "title": "België – Reparatie en onderhoud van uitrusting in gebouwen – Bestek betreffende het onderhoud van de uitrusting voor de fysieke beveiliging van de gebouwen van de FOD Kanselarij van de Eerste Minister",
    "first_pub": "2026-06-25 00:00:00+00:00",
    "last_pub": "2026-06-25 02:23:10.451058+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "79417000-0",
     "73431000-2",
@@ -7011,6 +7033,8 @@
    "title": "België – Installeren van alarmsystemen en antennes – Branddetectie, Toegangscontrole, Videofooninstallatie, Inbraakbeveiliging, Camerabewaking (CCTV), Verledding en andere technische aanpassingen dienstgebouwen tunnels",
    "first_pub": "2026-09-07 00:00:00+00:00",
    "last_pub": "2026-09-07 02:29:04.155864+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "42961100-1",
     "35125300-2",
@@ -7044,6 +7068,8 @@
    "title": "België – Haalbaarheidsstudie, adviesverlening, analyse – Overheidsopdracht met als onderwerp het verlenen van technische diensten met betrekking tot haalbaarheidsstudies en operationele veiligheid met het oog op de berging van afval van de categorieën B en C.",
    "first_pub": "2026-09-15 00:00:00+00:00",
    "last_pub": "2026-10-12 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "71318000-0",
     "43000000",
@@ -7073,6 +7099,8 @@
    "title": "Cliffe Park Play Area Refurbishment",
    "first_pub": "2026-08-21 11:09:08+00:00",
    "last_pub": "2026-11-03 14:33:00+00:00",
+   "value": 300000.0,
+   "currency": "GBP",
    "cpvs": [
     "45112711",
     "43325000"
@@ -7090,6 +7118,8 @@
    "title": "BMS (Building Management System)",
    "first_pub": "2026-08-18 10:35:36.804667+00:00",
    "last_pub": "2026-09-09 14:32:53.117453+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "72265000-0",
     "72263000-6",
@@ -7113,6 +7143,8 @@
    "title": "Suomi – Aitojen, kaiteiden ja turvalaitteiden asennustyöt – Tikkurilan osaamiskampusalueen Oppilaitoskorttelin tilaturvallisuuskokonaisuuden urakka ja palvelut",
    "first_pub": "2026-08-27 00:00:00+00:00",
    "last_pub": "2026-08-27 02:05:07.120000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45340000",
     "35120000"
@@ -7130,6 +7162,8 @@
    "title": "WBG Pilot Line -hankkeen vesien neutralointijärjestelmän hankinta",
    "first_pub": "2026-10-29 12:44:19.181000+00:00",
    "last_pub": "2026-10-29 12:44:19.181000+00:00",
+   "value": 180000.0,
+   "currency": "EUR",
    "cpvs": [
     "45330000",
     "45252120",
@@ -7149,6 +7183,8 @@
    "title": "Ekstern medarbeider i korttids innleie for oppfølging av kommunale arealplaner",
    "first_pub": "2026-06-04 06:43:20+00:00",
    "last_pub": "2026-06-04 06:43:20+00:00",
+   "value": 1000000.0,
+   "currency": "NOK",
    "cpvs": [
     "71000000",
     "75100000",
@@ -7169,6 +7205,8 @@
    "title": "Rekkverkskontrakt- DoV midt 2023 - 2024",
    "first_pub": "2023-02-27 10:00:00+00:00",
    "last_pub": "2023-02-27 10:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000",
     "45300000",
@@ -7188,6 +7226,8 @@
    "title": "Rammeavtale og vedlikeholdsavtale driftskontroll VA, Sirdal kommune",
    "first_pub": "2025-10-17 06:45:35+00:00",
    "last_pub": "2026-04-29 00:00:00+00:00",
+   "value": 13000000.0,
+   "currency": "NOK",
    "cpvs": [
     "65120000",
     "41100000",
@@ -7230,6 +7270,8 @@
    "title": "Invitasjon til markedsdialog i forbindelse med Nytt Mjøssykehus, på vegne av Helse Sør-Øst RHF",
    "first_pub": "2026-04-22 11:03:30+00:00",
    "last_pub": "2026-04-23 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "33000000",
     "45300000",
@@ -7260,6 +7302,8 @@
    "title": "Obras de reforma interior para la conversión de la Planta de Pediatría en Unidad Materno Infantil del Hospital Don Benito Villanueva de la Serena.",
    "first_pub": "2026-08-16 22:00:00+00:00",
    "last_pub": "2026-08-16 22:00:00+00:00",
+   "value": 480986.09,
+   "currency": "EUR",
    "cpvs": [
     "45215100"
    ],
@@ -7276,6 +7320,8 @@
    "title": "Contracte d'obres obert simplificat abreujat per a la instal.lació d’un sistema de digitalització i gestió del sistema d’abastament d’aigua en alta del municipi de Falset per al control i la gestió remota de les captacions i dipòsits municipals.",
    "first_pub": "2026-08-26 22:00:00+00:00",
    "last_pub": "2026-08-26 22:00:00+00:00",
+   "value": 68853.61,
+   "currency": "EUR",
    "cpvs": [
     "32441100",
     "38420000",
@@ -7294,6 +7340,8 @@
    "title": "Mejora de espacios deportivo (frontón) y de ocio en Veo (Plan Impulsa 2026 - 2027)",
    "first_pub": "2026-09-29 22:00:00+00:00",
    "last_pub": "2026-09-29 22:00:00+00:00",
+   "value": 127626.02,
+   "currency": "EUR",
    "cpvs": [
     "43325000",
     "45212290"
@@ -7311,6 +7359,8 @@
    "title": "Procedimiento abierto simplificado para el suministro de distintos materiales para el Plan de Empleo 2026 (Expte. 21014/2026/",
    "first_pub": "2026-10-08 22:00:00+00:00",
    "last_pub": "2026-10-08 22:00:00+00:00",
+   "value": 90000.0,
+   "currency": "EUR",
    "cpvs": [
     "18830000",
     "14522300",
@@ -7352,6 +7402,8 @@
    "title": "România – Lucrări de construcţii de drumuri – PROIECTARE SI EXECUȚIE LUCRĂRI: „Drum TransRegio Feleac TR 35 – Etapa I Centura Metropolitană TR 35 și Drumuri de Legătură – Faza I Centura Metropolitană TR 35 şi Drumuri de legătură, Lot IV",
    "first_pub": "2026-04-28 00:00:00+00:00",
    "last_pub": "2026-09-03 00:00:00+00:00",
+   "value": 887816391.9,
+   "currency": "RON",
    "cpvs": [
     "71322500",
     "45233120",
@@ -7370,6 +7422,8 @@
    "title": "Italia – Lavori di costruzione di condomini – Proposta di Partenariato Pubblico Privato per l’efficientamento energetico del patrimonio immobiliare di Edilizia Residenziale Pubblica (ERP) di proprietà dello I.A.C.P. di Catania, attraverso il ricorso alla Misura PNRR REPowerEU Missione 7 - Investimento 17 - per n. 9 edifici ERP siti in provincia di Catania",
    "first_pub": "2026-03-04 00:00:00+00:00",
    "last_pub": "2026-05-19 06:00:00.180000+00:00",
+   "value": 18382321.82,
+   "currency": "EUR",
    "cpvs": [
     "45211340"
    ],
@@ -7386,6 +7440,8 @@
    "title": "Danmark – Kedelinstallationer – Udbud af elkedel til hjælpedamp",
    "first_pub": "2025-12-04 00:00:00+00:00",
    "last_pub": "2026-01-21 00:00:00+00:00",
+   "value": 8000000.0,
+   "currency": "DKK",
    "cpvs": [
     "45331110",
     "45317000",
@@ -7405,6 +7461,8 @@
    "title": "Ireland – Lift-maintenance services – Call for Tenders for the Provision of Replacing Three (3) Hydraulic Goods/Passenger Lifts for St James’s Hospital.",
    "first_pub": "2026-06-09 00:00:00+00:00",
    "last_pub": "2026-06-09 00:00:00+00:00",
+   "value": 300000.0,
+   "currency": "EUR",
    "cpvs": [
     "50750000",
     "45313100",
@@ -7432,6 +7490,8 @@
    "title": "Portugal – Obras de sinalização ferroviária – Empreitada \"LC+LAV S&T01-VÁRIOS TROÇOS RFN,CONVENCIONAL E ALTA VELOCIDADE-SINALIZAÇÃO,TELECOMUNICAÇÕES E ETCS-CONCEÇÃO-EXECUÇÃO-MANUTENÇÃO",
    "first_pub": "2026-06-10 00:00:00+00:00",
    "last_pub": "2026-11-17 00:00:00+00:00",
+   "value": 360000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45234115"
    ],
@@ -7448,6 +7508,8 @@
    "title": "Polska – Roboty budowlane – Przebudowa z nadbudową oraz z rozbudową budynku nr 2 wraz z łącznikiem, w których mieszczą się Klinika Kardiologii, Klinika Chorób Wewnętrznych w systemie projektuj i zbuduj - zadanie nr 91837 – etap I budowa Łącznika na zasadach określonych w SWZ.",
    "first_pub": "2026-07-06 00:00:00+00:00",
    "last_pub": "2026-11-04 00:00:00+00:00",
+   "value": 66404642.28,
+   "currency": "PLN",
    "cpvs": [
     "79930000",
     "45000000"
@@ -7465,6 +7527,8 @@
    "title": "Luxembourg – Construction work for swimming pool – Soumission relative aux travaux de bassins inox dans l'intérêt de la construction du Centre sportif à Esch - Belval.",
    "first_pub": "2026-07-20 00:00:00+00:00",
    "last_pub": "2026-07-20 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45212212",
     "43324100"
@@ -7482,6 +7546,8 @@
    "title": "S-gården, sanering/renovering vån 1 Södra delen",
    "first_pub": "2026-08-02 22:00:00+00:00",
    "last_pub": "2026-08-02 22:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45454000",
     "45453000",
@@ -7521,6 +7587,8 @@
    "title": "Rökgasfilter MCP-åtgärder mindre fjv-anläggningar",
    "first_pub": "2026-08-15 13:02:48.231087+00:00",
    "last_pub": "2026-08-17 00:00:00+00:00",
+   "value": 20000000.0,
+   "currency": "SEK",
    "cpvs": [
     "42514000",
     "45250000",
@@ -7540,6 +7608,8 @@
    "title": "Rammeavtale trelast, byggevarer, maling, malervarer, festemidler, verktøy, redskap og maskiner",
    "first_pub": "2026-05-08 13:36:43+00:00",
    "last_pub": "2026-08-20 00:00:00+00:00",
+   "value": 8000000.0,
+   "currency": "NOK",
    "cpvs": [
     "03000000",
     "42611000",
@@ -7592,6 +7662,8 @@
    "title": "Soumission relative aux travaux de bassins inox  dans l'intérêt de la construction du Centre sportif à Esch - Belval.",
    "first_pub": "2026-07-18 06:22:00+00:00",
    "last_pub": "2026-07-18 06:22:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "43324100",
     "45212212"
@@ -7609,6 +7681,8 @@
    "title": "Operations and Engineering Services Framework",
    "first_pub": "2026-08-26 00:00:00+00:00",
    "last_pub": "2026-08-26 00:00:00+00:00",
+   "value": 800000.0,
+   "currency": "GBP",
    "cpvs": [
     "33180000",
     "72300000",
@@ -7629,6 +7703,8 @@
    "title": "Monitorovanie plynných výpustí MO34",
    "first_pub": "2026-09-13 22:00:00+00:00",
    "last_pub": "2026-09-13 22:00:00+00:00",
+   "value": 811442.0,
+   "currency": "EUR",
    "cpvs": [
     "48000000-8",
     "71300000-1",
@@ -7652,6 +7728,8 @@
    "title": "HVAC en RWA  beheer, onderhoud en vervanging",
    "first_pub": "2026-08-22 22:00:00+00:00",
    "last_pub": "2026-08-22 22:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45350000-5",
     "42521000-4",
@@ -7670,6 +7748,8 @@
    "title": "Great Yarmouth Play Area redesign, refurbishment and installation at 8 Sites",
    "first_pub": "2026-07-08 14:29:37+00:00",
    "last_pub": "2026-07-08 14:29:37+00:00",
+   "value": 230750.0,
+   "currency": "GBP",
    "cpvs": [
     "45112711",
     "43325000"
@@ -7687,6 +7767,8 @@
    "title": "EMSR-Technik für das Schmutzwasserpumpwerk in Blankenhagen",
    "first_pub": "2026-06-26 00:00:00+00:00",
    "last_pub": "2026-06-26 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "38424000-3",
     "45311200-2",
@@ -7709,6 +7791,8 @@
    "title": "Deutschland – Bauleistungen im Hochbau – GU-Rahmenvertrag 2026 Los 1 - Hochbau_Schlüsselfertiges Bauen",
    "first_pub": "2026-06-10 00:00:00+00:00",
    "last_pub": "2026-10-29 00:00:00+00:00",
+   "value": 35714285.0,
+   "currency": "EUR",
    "cpvs": [
     "45441000",
     "45324000",
@@ -7735,6 +7819,8 @@
    "title": "Suomi – Korjaus- ja huoltopalvelut – Lasitustyöt, hälytyslasitustyöt ja peilit 1.6.2026 - 31.5.2028",
    "first_pub": "2026-03-06 00:00:00+00:00",
    "last_pub": "2026-06-17 02:05:02.253000+00:00",
+   "value": 320000.0,
+   "currency": "EUR",
    "cpvs": [
     "50000000",
     "45441000",
@@ -7753,6 +7839,8 @@
    "title": "Uudisrakennus Borgå Gymnasiums gymnastiksal",
    "first_pub": "2026-03-20 11:13:47.666000+00:00",
    "last_pub": "2026-03-20 11:13:47.666000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -7769,6 +7857,8 @@
    "title": "WBG Pilot Line -hankkeen puhdasvesijärjestelmän (DIW) hankinta",
    "first_pub": "2026-06-16 11:14:55.238000+00:00",
    "last_pub": "2026-10-16 08:04:47.605000+00:00",
+   "value": 200000.0,
+   "currency": "EUR",
    "cpvs": [
     "45330000",
     "41000000",
@@ -7788,6 +7878,8 @@
    "title": "Rammeavtale tekniske fag ReMidt IKS",
    "first_pub": "2026-05-20 08:39:17+00:00",
    "last_pub": "2026-05-21 00:00:00+00:00",
+   "value": 21200000.0,
+   "currency": "NOK",
    "cpvs": [
     "50532000",
     "45232100",
@@ -7852,6 +7944,8 @@
    "title": "Bjerkreimverden",
    "first_pub": "2024-07-05 07:41:49+00:00",
    "last_pub": "2024-07-05 07:41:49+00:00",
+   "value": 7000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45236200",
     "45236000",
@@ -7889,6 +7983,8 @@
    "title": "Datainnhenting fra luftmålestasjonene i Oslo",
    "first_pub": "2025-08-26 10:50:34+00:00",
    "last_pub": "2025-08-26 10:50:34+00:00",
+   "value": 2300000.0,
+   "currency": "NOK",
    "cpvs": [
     "50323000",
     "38300000",
@@ -7978,6 +8074,8 @@
    "title": "Rammeavtale for utskiftning og modernisering av heis",
    "first_pub": "2026-08-14 09:02:29+00:00",
    "last_pub": "2026-10-27 00:00:00+00:00",
+   "value": 95000000.0,
+   "currency": "NOK",
    "cpvs": [
     "50000000",
     "42400000",
@@ -8010,6 +8108,8 @@
    "title": "Markedsundersøkelse - fjernstyrt- og spesialgraving i områder med eksplosivrisiko - svarfrist 16.11.2026.",
    "first_pub": "2026-10-19 10:54:38+00:00",
    "last_pub": "2026-11-13 11:07:48+00:00",
+   "value": 40000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45112200",
     "45100000",
@@ -8033,6 +8133,8 @@
    "title": "26/6102 Markedsdialog - Nye Sundheim",
    "first_pub": "2026-10-23 09:00:21+00:00",
    "last_pub": "2026-10-26 00:00:00+00:00",
+   "value": 788000000.0,
+   "currency": "NOK",
    "cpvs": [
     "71000000",
     "45200000",
@@ -8060,6 +8162,8 @@
    "title": "Suministro e instalación de sistema de aerotermia y calderas para la Casa Consistorial,",
    "first_pub": "2026-09-22 22:00:00+00:00",
    "last_pub": "2026-09-22 22:00:00+00:00",
+   "value": 92000.0,
+   "currency": "EUR",
    "cpvs": [
     "42512300",
     "44621220",
@@ -8081,6 +8185,8 @@
    "title": "Mejoras en el sistema de abastecimiento de agua de consumo humano, búsqueda de fugas y reducción de pérdidas en sistema de distribución, actuaciones de mejora en infraestructuras asociadas",
    "first_pub": "2026-10-26 23:00:00+00:00",
    "last_pub": "2026-10-26 23:00:00+00:00",
+   "value": 96713.42,
+   "currency": "EUR",
    "cpvs": [
     "45232150",
     "45332200",
@@ -8104,6 +8210,8 @@
    "title": "Polska – Roboty w zakresie budowy dróg wodnych – Zaprojektowanie i wykonanie robót budowlanych dotyczących inwestycji pn. „Poszerzenie odcinka toru wodnego na podejściu do portu morskiego w Świnoujściu”",
    "first_pub": "2026-05-13 00:00:00+00:00",
    "last_pub": "2026-11-24 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "71351700",
     "71322000",
@@ -8123,6 +8231,8 @@
    "title": "România – Lucrări pentru turbine – Achiziție și montaj echipamente mecanice și electrice la CHE Nehoiașu II, extidere stație de transformare 110 kV - AHE Surduc-Siriu. Treapta Surduc-Nehoiașu-",
    "first_pub": "2026-04-20 00:00:00+00:00",
    "last_pub": "2026-09-08 00:00:00+00:00",
+   "value": 49507250.32,
+   "currency": "EUR",
    "cpvs": [
     "71323100",
     "45317200",
@@ -8147,6 +8257,8 @@
    "title": "Polska – Ławki – Dostawa i montaż metalowo-drewnianych ławek miejskich oraz demontaż, utylizacja, relokacja starych ławek na terenie m.st. Warszawy.",
    "first_pub": "2026-06-16 00:00:00+00:00",
    "last_pub": "2026-09-16 00:00:00+00:00",
+   "value": 5934555.0,
+   "currency": "PLN",
    "cpvs": [
     "45233293",
     "43325000",
@@ -8165,6 +8277,8 @@
    "title": "Italia – Lavori di restauro – Indizione appalto lavori procedura aperta ad evidenza europea per “Restauro sanitario e riqualificazione del complesso ospedaliero SS. Giovanni e Paolo di Venezia – Ristrutturazione 1^ Fase Pad. Mendicanti, Palazzina Servizi, Blocco emergenze\" - CUP J75F21000980002",
    "first_pub": "2026-10-27 00:00:00+00:00",
    "last_pub": "2026-10-28 07:00:00.255000+00:00",
+   "value": 34194730.35,
+   "currency": "EUR",
    "cpvs": [
     "45454100"
    ],
@@ -8181,6 +8295,8 @@
    "title": "Markedsdialog - totalentreprise med samspill for Nye Rogaland Teater og Stavanger museum",
    "first_pub": "2026-11-06 13:48:30+00:00",
    "last_pub": "2026-11-10 00:00:00+00:00",
+   "value": 3500000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45000000"
    ],
@@ -8197,6 +8313,8 @@
    "title": "Totalentreprise - Ny Vikersund skole",
    "first_pub": "2026-11-25 12:25:45+00:00",
    "last_pub": "2026-11-26 09:25:45+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45220000",
     "45214000",
@@ -8229,6 +8347,8 @@
    "title": "Service, underhåll och installation av  avloppspumpar",
    "first_pub": "2026-07-03 11:07:09.853607+00:00",
    "last_pub": "2026-09-28 11:28:49.887527+00:00",
+   "value": 6000000.0,
+   "currency": "SEK",
    "cpvs": [
     "45232423",
     "42122220"
@@ -8246,6 +8366,8 @@
    "title": "Sverige – Anläggningsarbete för motorvägar, vägar, järnvägar samt start- och landningsbanor – Beläggningsarbeten och anläggningsarbeten i Habo kommun",
    "first_pub": "2026-08-21 00:00:00+00:00",
    "last_pub": "2026-11-16 09:33:19.357997+00:00",
+   "value": 40000000.0,
+   "currency": "SEK",
    "cpvs": [
     "45233280",
     "45233290",
@@ -8273,6 +8395,8 @@
    "title": "Hyra av isbana 2026/2027",
    "first_pub": "2026-08-25 13:15:22.000540+00:00",
    "last_pub": "2026-09-09 08:41:49.355761+00:00",
+   "value": 600000.0,
+   "currency": "SEK",
    "cpvs": [
     "45212210",
     "44100000",
@@ -8292,6 +8416,8 @@
    "title": "Ireland – Welding equipment – GRETB Single Supplier Framework for the supply of Augmented Reality Welding Equipment",
    "first_pub": "2026-07-13 00:00:00+00:00",
    "last_pub": "2026-07-13 02:02:00+00:00",
+   "value": 300000.0,
+   "currency": "EUR",
    "cpvs": [
     "45262680",
     "42662200",
@@ -8311,6 +8437,8 @@
    "title": "Byggentreprise OB2 - Møllebakken og Brevik pumpestasjoner",
    "first_pub": "2026-03-10 15:41:08+00:00",
    "last_pub": "2026-08-13 00:00:00+00:00",
+   "value": 32274432.0,
+   "currency": "NOK",
    "cpvs": [
     "45232453",
     "45231100",
@@ -8352,6 +8480,8 @@
    "title": "Zeleno-modrá revitalizácia verejného priestranstva obce Bernolákovo II",
    "first_pub": "2026-07-23 22:00:00+00:00",
    "last_pub": "2026-07-23 22:00:00+00:00",
+   "value": 704746.59,
+   "currency": "EUR",
    "cpvs": [
     "43325000-7",
     "77310000-6",
@@ -8370,6 +8500,8 @@
    "title": "CATM 4S Defensie",
    "first_pub": "2026-05-30 22:00:00+00:00",
    "last_pub": "2026-06-01 00:00:00+00:00",
+   "value": 12188000.0,
+   "currency": "EUR",
    "cpvs": [
     "39713410",
     "33700000",
@@ -8395,6 +8527,8 @@
    "title": "15118 | Realisatie Masterplan Rijkskantoor Westraven te Utrecht",
    "first_pub": "2026-07-24 22:00:00+00:00",
    "last_pub": "2026-09-16 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "71540000",
     "35120000-1",
@@ -8424,6 +8558,8 @@
    "title": "Dostawa i montaż sprzętu i wyposażenia edukacyjnego dla publicznych przedszkoli w gminie Świebodzin w ramach realizacji projektu pn. „Akademia Zdolnych Przedszkolaków w gminie Świebodzin”",
    "first_pub": "2026-08-24 09:52:22.439170+00:00",
    "last_pub": "2026-10-01 12:15:57.899996+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "43325000-7",
     "45212140-9",
@@ -8461,6 +8597,8 @@
    "title": "CHANDOS ROAD PLAY AREA  SAFETY SURFACING WORKS",
    "first_pub": "2026-08-20 13:23:41+00:00",
    "last_pub": "2026-08-20 13:23:41+00:00",
+   "value": null,
+   "currency": "GBP",
    "cpvs": [
     "50870000",
     "45233251",
@@ -8481,6 +8619,8 @@
    "title": "Fachraumausstattung - Zahntechnik",
    "first_pub": "2026-07-17 00:00:00+00:00",
    "last_pub": "2026-07-20 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000",
     "39160000",
@@ -8500,6 +8640,8 @@
    "title": "RV Materialbeschaffung Sanitär-Heizung und Baustoffe",
    "first_pub": "2026-08-11 00:00:00+00:00",
    "last_pub": "2026-11-05 00:00:00+00:00",
+   "value": 1470000.0,
+   "currency": "EUR",
    "cpvs": [
     "44620000",
     "44600000",
@@ -8527,6 +8669,8 @@
    "title": "Riikinnevan bio- ja kiertotalousterminaalin kentän rakentaminen",
    "first_pub": "2024-08-27 08:05:07.551000+00:00",
    "last_pub": "2024-08-27 08:05:07.551000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -8543,6 +8687,8 @@
    "title": "Alavuden kaupungin Asfaltointiurakka 2024",
    "first_pub": "2024-05-03 10:26:12.860000+00:00",
    "last_pub": "2024-05-03 10:26:12.860000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45233222"
    ],
@@ -8559,6 +8705,8 @@
    "title": "Alavuden kaupungin Asfaltointiurakka 2025",
    "first_pub": "2025-04-16 10:55:43.719000+00:00",
    "last_pub": "2025-04-16 10:55:43.719000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45233252"
    ],
@@ -8575,6 +8723,8 @@
    "title": "Suomi – Rakennustyöt – Pyhän Kolminaisuuden kirkko, Lahti, seurakuntasalin muutos ja korjaus",
    "first_pub": "2026-03-12 00:00:00+00:00",
    "last_pub": "2026-10-07 03:05:01.104000+00:00",
+   "value": 450000.0,
+   "currency": "EUR",
    "cpvs": [
     "45000000"
    ],
@@ -8591,6 +8741,8 @@
    "title": "Kaukametsän kansalaisopiston korjaustyöt, automaatio-urakka  (sivu-urakka)",
    "first_pub": "2026-03-25 11:32:23.400000+00:00",
    "last_pub": "2026-07-29 11:58:56.514000+00:00",
+   "value": 500000.0,
+   "currency": "EUR",
    "cpvs": [
     "48000000",
     "48921000",
@@ -8609,6 +8761,8 @@
    "title": "Päällystystyöt 2021-2022 Riihimäki",
    "first_pub": "2021-04-11 11:30:15.153000+00:00",
    "last_pub": "2021-04-11 11:30:15.153000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -8625,6 +8779,8 @@
    "title": "Uusi ympärivuorokautisen palveluasumisen yksikkö vuokramallilla",
    "first_pub": "2026-06-24 13:05:01.447000+00:00",
    "last_pub": "2026-09-02 03:05:05.436000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45215200",
     "45215100",
@@ -8643,6 +8799,8 @@
    "title": "WBG Pilot Line -hankkeen paineilmalaitteiston hankinta",
    "first_pub": "2026-08-06 11:01:08.719000+00:00",
    "last_pub": "2026-10-27 12:57:26.244000+00:00",
+   "value": 80000.0,
+   "currency": "EUR",
    "cpvs": [
     "45331000",
     "42123000",
@@ -8661,6 +8819,8 @@
    "title": "Kalajoki Opintie 2 uuden päärakennuksen lukitus, heloitus ja murtoilmaisujärjestelmä sekä vanhojen rakennusten päivitykset, Jokilaaksojen koulutuskuntayhtymä.",
    "first_pub": "2026-09-15 12:50:07.883000+00:00",
    "last_pub": "2026-09-15 12:50:07.883000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -8677,6 +8837,8 @@
    "title": "2026/3927 - Rammeavtale for drift og vedlikehold av heisanlegg - Finnmark",
    "first_pub": "2026-08-03 13:09:44+00:00",
    "last_pub": "2026-09-11 00:00:00+00:00",
+   "value": 2500000.0,
+   "currency": "NOK",
    "cpvs": [
     "42400000",
     "42410000",
@@ -8706,6 +8868,8 @@
    "title": "«Υποέργο 1 «Ανάπτυξη των Δράσεων του Market Place Δήμου Ηράκλειας»",
    "first_pub": "2026-10-12 21:00:00+00:00",
    "last_pub": "2026-10-12 21:00:00+00:00",
+   "value": 270900.0,
+   "currency": "EUR",
    "cpvs": [
     "72262000-9",
     "45316100-6"
@@ -8723,6 +8887,8 @@
    "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ ΠΡΟΜΗΘΕΙΑ ΜΗ ΕΞΟΠΛΙΣΜΟΥ ΤΔ ΔΗΜΟΥ ΤΑΝΑΓΡΑΣ 2026",
    "first_pub": "2026-10-20 21:00:00+00:00",
    "last_pub": "2026-10-20 21:00:00+00:00",
+   "value": 29930.0,
+   "currency": "EUR",
    "cpvs": [
     "38424000-3",
     "34312500-2",
@@ -8746,6 +8912,8 @@
    "title": "Danmark – Bortskaffelse og behandling af affald – Afsætning af affald",
    "first_pub": "2026-02-02 00:00:00+00:00",
    "last_pub": "2026-02-02 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "90918000",
     "90524400",
@@ -8798,6 +8966,8 @@
    "title": "România – Lucrări de construcţii – Achizitia lucrărilor de construcții din cadrul proiectului „REABILITARE IMOBIL STR. MIHAI VITEAZUL NR 12 (FOSTA CASA ARMATEI)”",
    "first_pub": "2026-05-12 00:00:00+00:00",
    "last_pub": "2026-06-04 00:00:00+00:00",
+   "value": 32139845.46,
+   "currency": "RON",
    "cpvs": [
     "45000000",
     "42416000"
@@ -8815,6 +8985,8 @@
    "title": "Polska – Roboty budowlane – Przebudowa stacji 110/15 kV Okonek, S-2025-12596",
    "first_pub": "2026-05-21 00:00:00+00:00",
    "last_pub": "2026-08-24 00:00:00+00:00",
+   "value": 19879000.0,
+   "currency": "PLN",
    "cpvs": [
     "71315300",
     "45316100",
@@ -8857,6 +9029,8 @@
    "title": "France – Travaux de restructuration – Travaux de restructuration des activités de Soins Médicaux de Réadaptation sur le site de Bavilliers (90) pour l'Hôpital Nord Franche-Comté",
    "first_pub": "2026-08-25 00:00:00+00:00",
    "last_pub": "2026-08-25 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45443000",
     "45410000",
@@ -8892,6 +9066,8 @@
    "title": "Obras de acondicionamiento de las plantas 5, 6, 7 y 8 del Hospital Divino Valles y edificio de nueva planta para implantación del Grado en Medicina de la Universidad de Burgos.",
    "first_pub": "2026-11-19 23:00:00+00:00",
    "last_pub": "2026-11-19 23:00:00+00:00",
+   "value": 14359030.73,
+   "currency": "EUR",
    "cpvs": [
     "45215100",
     "45214400"
@@ -8909,6 +9085,8 @@
    "title": "Convection parts (boiler tubes) for Unit 1 in the Uppsala Waste incineration plant",
    "first_pub": "2026-07-19 16:59:58.428790+00:00",
    "last_pub": "2026-07-21 00:00:00+00:00",
+   "value": 25000000.0,
+   "currency": "SEK",
    "cpvs": [
     "44615000",
     "42320000",
@@ -8927,6 +9105,8 @@
    "title": "Ireland – Simulators – Multi Party Framework Agreements for the Provision of Specialist Equipment and Supplies for Apprenticeship and Further Education and Training",
    "first_pub": "2026-09-10 00:00:00+00:00",
    "last_pub": "2026-09-10 02:10:00+00:00",
+   "value": 2000000.0,
+   "currency": "EUR",
    "cpvs": [
     "72263000",
     "31600000",
@@ -8958,6 +9138,8 @@
    "title": "Danmark – Rådgivning i forbindelse med bygge- og anlægsarbejder – Bygherrerådgivning",
    "first_pub": "2026-04-17 00:00:00+00:00",
    "last_pub": "2026-08-31 00:00:00+00:00",
+   "value": 5000000.0,
+   "currency": "DKK",
    "cpvs": [
     "90513300",
     "72250000",
@@ -8991,6 +9173,8 @@
    "title": "Élargissement de l’autoroute A3 - Grutage des ponts provisoires : OA8018, OA8019, OA8020 et OA8021",
    "first_pub": "2026-08-21 12:18:42+00:00",
    "last_pub": "2026-08-21 12:18:42+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "34144300",
     "42414000",
@@ -9009,6 +9193,8 @@
    "title": "CHL NBC VE 4743 Medienversorgungseinheiten - PCN",
    "first_pub": "2026-08-21 12:21:00+00:00",
    "last_pub": "2026-08-21 12:21:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "33162100",
     "45300000"
@@ -9026,6 +9212,8 @@
    "title": "Immersive Theater Installation and Exhibition Alterations",
    "first_pub": "2026-09-18 00:00:00+00:00",
    "last_pub": "2026-09-18 00:00:00+00:00",
+   "value": 265000.0,
+   "currency": "GBP",
    "cpvs": [
     "45331000",
     "45310000",
@@ -9049,6 +9237,8 @@
    "title": "Elektroinstalācijas pārbūve un individuālās patēriņa uzskaites ierīču uzstādīšana Ropažu ambulances ēkā",
    "first_pub": "2026-09-22 00:00:00+00:00",
    "last_pub": "2026-09-22 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "38554000-3",
     "38421100-3",
@@ -9068,6 +9258,8 @@
    "title": "Turniketu piegāde un uzstādīšana",
    "first_pub": "2026-10-07 00:00:00+00:00",
    "last_pub": "2026-10-07 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45222300-2",
     "42961100-1"
@@ -9085,6 +9277,8 @@
    "title": "Woningaanpassingen, deurautomaten en plafondliften",
    "first_pub": "2026-06-05 22:00:00+00:00",
    "last_pub": "2026-06-08 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45211200",
     "45211200-1",
@@ -9104,6 +9298,8 @@
    "title": "Gemeente Overijse: vernieuwing en herontwikkeling van het gebouwencomplex van de Markthalsite en de bijhorende omgevingsaanleg",
    "first_pub": "2026-08-27 07:01:46.022104+00:00",
    "last_pub": "2026-08-27 07:01:46.022104+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "03451000-6",
     "37535200-9",
@@ -9127,6 +9323,8 @@
    "title": "Sanierung Gymnasium Heepen - Geb. 10 - Fassadenarbeiten Aluminium",
    "first_pub": "2026-09-18 00:00:00+00:00",
    "last_pub": "2026-09-21 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45443000",
     "45262670"
@@ -9144,6 +9342,8 @@
    "title": "Gebäudeautomation - Beachvolleyballhalle Münster - Bauwerke Münster GmbH",
    "first_pub": "2026-09-21 00:00:00+00:00",
    "last_pub": "2026-10-16 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "48921000",
     "45317000",
@@ -9162,6 +9362,8 @@
    "title": "Generalsanierung Mittelschule Marktheidenfeld - Einrichtung Fachräume Werken / Handarbeit BT A",
    "first_pub": "2026-10-16 00:00:00+00:00",
    "last_pub": "2026-10-19 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45421153",
     "45214200",
@@ -9185,6 +9387,8 @@
    "title": "Budowa przyłącza elektroenergetycznego średniego napięcia SN-15kV wraz z kontenerową stacją transformatorową Sn-15kV /nN-0,4 kV przy nowej szkole w Biedrusku.",
    "first_pub": "2026-07-16 07:38:51.171217+00:00",
    "last_pub": "2026-09-15 06:30:33.643411+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45232221-7"
    ],
@@ -9201,6 +9405,8 @@
    "title": "Suomi – Rakennusten asennustyöt – Kirkkonummen kunnan pääkirjaston (Kirjastotalo Fyyri) viilennyslaitteiston hankinta ja asennus, urakka",
    "first_pub": "2026-03-03 00:00:00+00:00",
    "last_pub": "2026-07-31 02:05:03.547000+00:00",
+   "value": 330000.0,
+   "currency": "EUR",
    "cpvs": [
     "45331000",
     "45315000",
@@ -9225,6 +9431,8 @@
    "title": "Suomi – Rakennustyöt – Osallistumispyyntö: Malmin uusi sairaala, perhekeskus ja terveys- ja hyvinvointikeskus, päätoteuttajan hankinta",
    "first_pub": "2026-03-13 00:00:00+00:00",
    "last_pub": "2026-09-03 03:05:06.472000+00:00",
+   "value": 200000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45000000"
    ],
@@ -9241,6 +9449,8 @@
    "title": "Viher-, liikuntapaikka- ja katurakentamisen puitejärjestely, keskisuuret hankkeet 2026-2028",
    "first_pub": "2026-03-15 14:05:04.489000+00:00",
    "last_pub": "2026-06-29 00:00:00+00:00",
+   "value": 140000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45200000"
    ],
@@ -9257,6 +9467,8 @@
    "title": "Päällystysurakka 2026",
    "first_pub": "2026-05-08 12:06:26.115000+00:00",
    "last_pub": "2026-05-19 11:32:13.772000+00:00",
+   "value": 350000.0,
+   "currency": "EUR",
    "cpvs": [
     "45233000",
     "45232000",
@@ -9275,6 +9487,8 @@
    "title": "Alavuden kaupungin Asfaltointiurakka 2020",
    "first_pub": "2020-04-28 11:01:35.625000+00:00",
    "last_pub": "2020-04-28 11:01:35.625000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45200000"
    ],
@@ -9291,6 +9505,8 @@
    "title": "Suomi – Rakennustyöt – Ennakkoilmoitus: Laajasalon peruskoulun perusparannus ja laajennus, projektinjohtourakka",
    "first_pub": "2026-06-09 00:00:00+00:00",
    "last_pub": "2026-06-09 03:05:06.293000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -9307,6 +9523,8 @@
    "title": "Suomi – Rakennustyöt – Kutsu markkinavuoropuheluun: Kutilan kanavan toteutusvaiheen urakka- ja materiaalihankinnat",
    "first_pub": "2026-09-16 00:00:00+00:00",
    "last_pub": "2026-09-16 02:05:01.203000+00:00",
+   "value": 20000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45000000",
     "44000000"
@@ -9324,6 +9542,8 @@
    "title": "Totalentreprise Mortensrud Idrettspark; Midlertidigheter, landhockey og øvrige tiltak",
    "first_pub": "2023-01-19 10:00:00+00:00",
    "last_pub": "2023-01-19 10:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -9340,6 +9560,8 @@
    "title": "DoV midt – Rekkverksvedlikehold 2025",
    "first_pub": "2024-11-12 14:49:20+00:00",
    "last_pub": "2024-11-12 14:49:20+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000",
     "45300000",
@@ -9359,6 +9581,8 @@
    "title": "Batteripakke med driftstjenester og markedsoptimalisering",
    "first_pub": "2026-07-08 14:25:40+00:00",
    "last_pub": "2026-09-22 00:00:00+00:00",
+   "value": 20000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45300000",
     "31422000",
@@ -9390,6 +9614,8 @@
    "title": "Subministrament de material tècnic especialitzat pel conveni de seguiment de conques hidrogràfiques de la Xarxa de Parcs Naturals de la Diputació de Barcelona, dividit en 6 lots",
    "first_pub": "2026-09-13 22:00:00+00:00",
    "last_pub": "2026-09-13 22:00:00+00:00",
+   "value": 115349.65,
+   "currency": "EUR",
    "cpvs": [
     "38550000",
     "38300000",
@@ -9409,6 +9635,8 @@
    "title": "Reabilitação da Fábrica de Gelo de Matosinhos.",
    "first_pub": "2026-08-20 23:00:00+00:00",
    "last_pub": "2026-08-21 00:00:00+00:00",
+   "value": 917000.0,
+   "currency": "EUR",
    "cpvs": [
     "45262690",
     "42200000",
@@ -9427,6 +9655,8 @@
    "title": "Polska – Elektroniczne tablice informacyjne – „Wyświetlacze na przystankach z odjazdami autobusów” – zadanie z Budżetu Obywatelskiego edycja XII na 2026 r.",
    "first_pub": "2026-04-23 00:00:00+00:00",
    "last_pub": "2026-09-11 00:00:00+00:00",
+   "value": 159349593.0,
+   "currency": "PLN",
    "cpvs": [
     "45314300",
     "71320000",
@@ -9447,6 +9677,8 @@
    "title": "Danmark – Reparations- og vedligeholdelsestjenester – Malerarbejde i forbindelse med reparationer, drift og vedligehold",
    "first_pub": "2026-01-09 00:00:00+00:00",
    "last_pub": "2026-03-25 00:00:00+00:00",
+   "value": 16000000.0,
+   "currency": "DKK",
    "cpvs": [
     "50000000",
     "45440000",
@@ -9466,6 +9698,8 @@
    "title": "Ireland – Mechanical installations – EWS-Upgrade of Existing Gas Proving Systems and replacement of Oil-Fired Boilers in Coláiste Eoin, Hacketsown, Co Carlow",
    "first_pub": "2026-06-22 00:00:00+00:00",
    "last_pub": "2026-08-28 00:00:00+00:00",
+   "value": 237000.0,
+   "currency": "EUR",
    "cpvs": [
     "51100000",
     "45351000",
@@ -9488,6 +9722,8 @@
    "title": "Polska – Urządzenia medyczne – Zakup robota chirurgicznego wraz z zestawem narzędzi, dostosowaniem i doposażeniem sali operacyjnej i centralnej sterylizatorni dla Miejskiego Szpitala Zespolonego w Częstochowie",
    "first_pub": "2026-08-11 00:00:00+00:00",
    "last_pub": "2026-11-05 00:00:00+00:00",
+   "value": 1034785.0,
+   "currency": "PLN",
    "cpvs": [
     "45453000",
     "33100000",
@@ -9517,6 +9753,8 @@
    "title": "1-W-0064448-26 Van Aerssenlaan; riolerings-, spoor- en verhardingswerkzaamheden en reconstructie",
    "first_pub": "2026-11-19 23:00:00+00:00",
    "last_pub": "2026-11-20 00:00:00+00:00",
+   "value": 7000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45316211",
     "45234121",
@@ -9538,6 +9776,8 @@
    "title": "Sverige – Anläggningsarbete – Nybyggnad av F-3 skola och 6 avdelningsförskola, Stöcke",
    "first_pub": "2026-09-25 00:00:00+00:00",
    "last_pub": "2026-10-01 00:00:00+00:00",
+   "value": 150000000.0,
+   "currency": "SEK",
    "cpvs": [
     "45400000",
     "45300000",
@@ -9559,6 +9799,8 @@
    "title": "Ramavtal för fastighetsservice och anläggningsarbeten",
    "first_pub": "2026-10-22 08:08:22.440246+00:00",
    "last_pub": "2026-10-23 00:00:00+00:00",
+   "value": 120000000.0,
+   "currency": "SEK",
    "cpvs": [
     "79993000",
     "50700000",
@@ -9579,6 +9821,8 @@
    "title": "Café Inis Meáin – Fit-Out, Landscaping and Equipment Supply",
    "first_pub": "2026-07-22 15:14:00+00:00",
    "last_pub": "2026-07-24 00:00:00+00:00",
+   "value": 38000.0,
+   "currency": "EUR",
    "cpvs": [
     "77310000",
     "45442100",
@@ -9648,6 +9892,8 @@
    "title": "2026 48 Single party FWA for the Supply, Delivery, Installation and Commissioning of Culinary Arts Equipment for Dunboyne College of Further Education and Training (Athboy Campus)",
    "first_pub": "2026-09-15 13:25:00+00:00",
    "last_pub": "2026-09-17 00:00:00+00:00",
+   "value": 216000.0,
+   "currency": "EUR",
    "cpvs": [
     "45421151",
     "44211400",
@@ -9673,6 +9919,8 @@
    "title": "Maskinentreprise OM2 - Brevik og Møllebakken pumpestasjoner",
    "first_pub": "2026-03-16 13:58:20+00:00",
    "last_pub": "2026-08-13 00:00:00+00:00",
+   "value": 10771445.0,
+   "currency": "NOK",
    "cpvs": [
     "45350000",
     "45000000",
@@ -9698,6 +9946,8 @@
    "title": "Energetické úspory metodou EPC ve vybraných objektech Nemocnice Pardubice a Nemocnice Chrudim",
    "first_pub": "2026-09-23 22:00:00+00:00",
    "last_pub": "2026-09-23 22:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45310000",
     "09332000",
@@ -9723,6 +9973,8 @@
    "title": "Nemocniční digitální hodiny a stopky pro urgentní příjem",
    "first_pub": "2026-10-15 22:00:00+00:00",
    "last_pub": "2026-10-15 22:00:00+00:00",
+   "value": 79800.0,
+   "currency": "CZK",
    "cpvs": [
     "45310000",
     "38570000",
@@ -9741,6 +9993,8 @@
    "title": "Zlepšovanie energetickej hospodárnosti a obnova verejných budov – STVR Bratislava, ŠB Mlynská dolina",
    "first_pub": "2026-08-09 22:00:00+00:00",
    "last_pub": "2026-08-09 22:00:00+00:00",
+   "value": 6360021.24,
+   "currency": "EUR",
    "cpvs": [
     "09331200-0",
     "45315300-1",
@@ -9769,6 +10023,8 @@
    "title": "Västfastigheter - Ny reservkraft på Norra Älvsborgs Länssjukhus (Byggnad)",
    "first_pub": "2026-10-15 00:00:00+00:00",
    "last_pub": "2026-11-12 00:00:00+00:00",
+   "value": 100000000.0,
+   "currency": "SEK",
    "cpvs": [
     "45262800",
     "45262700",
@@ -9792,6 +10048,8 @@
    "title": "Tartu Ülikooli Eesti mereinstituudi hoone Mäealuse 14, Tallinn remonttööd",
    "first_pub": "2026-05-20 00:00:00+00:00",
    "last_pub": "2026-05-20 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45200000",
     "45300000",
@@ -9814,6 +10072,8 @@
    "title": "Raamovereenkomst voor het leveren van Warmte- en Koude Overdracht en Afleverstations; MT-IWAS, MT-WOS, IKAS en KOS, alsmede het plaatsen & aansluiten tot en met de inbedrijfname",
    "first_pub": "2026-01-08 23:00:00+00:00",
    "last_pub": "2026-01-09 00:00:00+00:00",
+   "value": 2500000.0,
+   "currency": "EUR",
    "cpvs": [
     "09323000-9",
     "42511100-2",
@@ -9843,6 +10103,8 @@
    "title": "Deutschland – Maschinentechnische Installationsarbeiten – OP-Tischsystem mit Zubehör",
    "first_pub": "2026-05-29 00:00:00+00:00",
    "last_pub": "2026-09-18 00:00:00+00:00",
+   "value": 1269635.12,
+   "currency": "EUR",
    "cpvs": [
     "45351000",
     "33192230"
@@ -9860,6 +10122,8 @@
    "title": "Forstzentrum Nord",
    "first_pub": "2026-07-06 00:00:00+00:00",
    "last_pub": "2026-09-25 00:00:00+00:00",
+   "value": 848072.05,
+   "currency": "EUR",
    "cpvs": [
     "45213210",
     "45000000",
@@ -9881,6 +10145,8 @@
    "title": "Lager für übende Truppen Ostenholz, Neubau Feuerwache Ostenholz, Atemschutzwerkstatt",
    "first_pub": "2026-07-17 00:00:00+00:00",
    "last_pub": "2026-10-16 00:00:00+00:00",
+   "value": 425781.0,
+   "currency": "EUR",
    "cpvs": [
     "45351000",
     "42000000"
@@ -9898,6 +10164,8 @@
    "title": "Baugrundvorbereitung und Einbindung eines Pufferspeichers",
    "first_pub": "2026-08-10 00:00:00+00:00",
    "last_pub": "2026-08-10 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000-7",
     "45262350-9",
@@ -9928,6 +10196,8 @@
    "title": "Med. Einbaumöbel Stahlblech BA2",
    "first_pub": "2026-08-18 00:00:00+00:00",
    "last_pub": "2026-11-03 00:00:00+00:00",
+   "value": 108805.88,
+   "currency": "EUR",
    "cpvs": [
     "45421153",
     "39150000",
@@ -9947,6 +10217,8 @@
    "title": "Poprawa gospodarki wodno-ściekowej poprzez modernizację stacji uzdatniania wody II etap oraz instalację wodomierzy zdalnego odczytu",
    "first_pub": "2026-07-17 11:03:47.288040+00:00",
    "last_pub": "2026-08-27 07:45:28.007387+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45231000-5",
     "45310000-3",
@@ -9985,6 +10257,8 @@
    "title": "Saarijärven kaupungin asfaltointi- ja stabilointityöt 2026",
    "first_pub": "2026-03-25 10:28:33.921000+00:00",
    "last_pub": "2026-03-25 10:28:33.921000+00:00",
+   "value": 400000.0,
+   "currency": "EUR",
    "cpvs": [
     "45000000"
    ],
@@ -10001,6 +10275,8 @@
    "title": "Vaasan tekninen virasto, Kirkkopuistikko 26, jäähdytysjärjestelmän ja automaation saneeraus kokonaisurakkana",
    "first_pub": "2026-05-22 10:16:31.676000+00:00",
    "last_pub": "2026-10-23 05:27:14.993000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "48921000",
     "45330000",
@@ -10022,6 +10298,8 @@
    "title": "Suomi – Rakennustyöt – Halkokarin koulun ja päiväkodin Sähkö ja AV-urakka",
    "first_pub": "2026-06-11 00:00:00+00:00",
    "last_pub": "2026-06-11 03:05:10.515000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -10038,6 +10316,8 @@
    "title": "Ennakkoilmoitus ja markkinavuoropuhelukutsu, Pukinmäenkaaren peruskoulun perusparannus",
    "first_pub": "2026-06-14 10:05:03.696000+00:00",
    "last_pub": "2026-06-15 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -10054,6 +10334,8 @@
    "title": "Suomi – Sähköjohtojen asennus ja muut sähköasennustyöt – 931540 HUSK Tele-, pienjännite-, suurjännite- ja sähkönjakelukojeisto-, valaistusohjelmointi- sekä lääkintätilamittaustöiden hankinta",
    "first_pub": "2026-06-30 00:00:00+00:00",
    "last_pub": "2026-11-04 04:05:02.582000+00:00",
+   "value": 30000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45317000",
     "45316000",
@@ -10078,6 +10360,8 @@
    "title": "Ristipellontien porttaalin rakennusurakka",
    "first_pub": "2026-09-04 08:54:50.721000+00:00",
    "last_pub": "2026-11-09 14:06:45.641000+00:00",
+   "value": 35000.0,
+   "currency": "EUR",
    "cpvs": [
     "45000000"
    ],
@@ -10094,6 +10378,8 @@
    "title": "Rammeavtale for byggautomasjon i Fredrikstad Kommune",
    "first_pub": "2026-08-31 12:50:25+00:00",
    "last_pub": "2026-11-13 00:00:00+00:00",
+   "value": 15000000.0,
+   "currency": "NOK",
    "cpvs": [
     "38000000",
     "48000000",
@@ -10126,6 +10412,8 @@
    "title": "Reabilitação de Fábrica de Gelo - Sines",
    "first_pub": "2026-07-14 23:00:00+00:00",
    "last_pub": "2026-08-12 00:00:00+00:00",
+   "value": 1200000.0,
+   "currency": "EUR",
    "cpvs": [
     "45300000",
     "42215200",
@@ -10144,6 +10432,8 @@
    "title": "Προμήθεια αναλώσιμων υλικών, χειροκίνητων και μηχανοκίνητων εργαλείων και υλικών οργανικών επιστρωμά",
    "first_pub": "2026-06-23 21:00:00+00:00",
    "last_pub": "2026-06-23 21:00:00+00:00",
+   "value": 29481.0,
+   "currency": "EUR",
    "cpvs": [
     "44531520-2",
     "44424200-0",
@@ -10204,6 +10494,8 @@
    "title": "Προμήθεια εξοπλισμού για τη συντήρηση όλων των κτιριακών εγκαταστάσεων Δήμου Χερσονήσου",
    "first_pub": "2026-10-18 21:00:00+00:00",
    "last_pub": "2026-10-18 21:00:00+00:00",
+   "value": 30000.0,
+   "currency": "EUR",
    "cpvs": [
     "50750000-7",
     "50850000-8",
@@ -10242,6 +10534,8 @@
    "title": "Ireland – Siteworks – P20787 Civil and Associated Works Qualification System",
    "first_pub": "2026-05-27 00:00:00+00:00",
    "last_pub": "2026-05-27 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "71311240",
     "50800000",
@@ -10332,6 +10626,8 @@
    "title": "Proposta di Partenariato Pubblico Privato per l’efficientamento energetico del patrimonio immobiliare di Edilizia Residenziale Pubblica (ERP) di proprietà dello I.A.C.P. di Catania, attraverso il ricorso alla Misura PNRR REPowerEU Missione 7 - Investimento 17 - per n. 10 edifici ERP siti in provincia di Catania",
    "first_pub": "2026-03-12 07:00:00.605000+00:00",
    "last_pub": "2026-04-15 06:00:00.097000+00:00",
+   "value": 13800886.72,
+   "currency": "EUR",
    "cpvs": [
     "45211340"
    ],
@@ -10348,6 +10644,8 @@
    "title": "România – Lucrări de construcţii pentru instalaţii de securitate – Servicii de proiectare si executie de lucrari, operare, intretinere si reparatii in garantie si postgarantie avand ca obiect “Modernizarea sistemului benzi bagaje Terminal Extindere Plecari AIHCB – BHS NORD”",
    "first_pub": "2026-02-04 00:00:00+00:00",
    "last_pub": "2026-02-11 00:00:00+00:00",
+   "value": 36883460.0,
+   "currency": "EUR",
    "cpvs": [
     "80510000",
     "34961100",
@@ -10377,6 +10675,8 @@
    "title": "Ireland – Drainage works – Single Supplier Framework Agreement for use with the Term Maintenance and Refurbishment Works Contract for the Provision of Drainage Services and Pump Servicing",
    "first_pub": "2026-06-11 00:00:00+00:00",
    "last_pub": "2026-08-21 00:00:00+00:00",
+   "value": 1000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45332000",
     "45330000",
@@ -10396,6 +10696,8 @@
    "title": "Proyecto de rehabilitación y reposición de la capa de rodadura en diversas carreteras de la Red Foral. Año 2026",
    "first_pub": "2026-03-17 23:00:00+00:00",
    "last_pub": "2026-06-01 22:00:00+00:00",
+   "value": 2223673.19,
+   "currency": "EUR",
    "cpvs": [
     "45233220-7"
    ],
@@ -10412,6 +10714,8 @@
    "title": "Ennakkoilmoitus ja kutsu markkinavuoropuheluun: Pienrakennusten SR-urakoiden puitejärjestely",
    "first_pub": "2026-11-22 08:05:02.465000+00:00",
    "last_pub": "2026-11-23 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "71000000",
     "45000000"
@@ -10429,6 +10733,8 @@
    "title": "Pihtiputaan biokaasulaitos – Innovatiiviset ratkaisut toteutukseen ja tuotteistukseen sekä uudet liiketoimintamahdollisuudet",
    "first_pub": "2026-11-22 19:05:00.713000+00:00",
    "last_pub": "2026-11-24 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "09000000",
     "76000000",
@@ -10447,6 +10753,8 @@
    "title": "Sverige – Fjärrvärmepanna – Panncentral Västlunda, ny bioeldad panncentral",
    "first_pub": "2026-08-20 00:00:00+00:00",
    "last_pub": "2026-08-20 13:57:05.608139+00:00",
+   "value": 50000000.0,
+   "currency": "SEK",
    "cpvs": [
     "45251200",
     "44621200",
@@ -10466,6 +10774,8 @@
    "title": "OP DER SCHOCK_ Lot 1.21_Ascenseurs / monte-charges",
    "first_pub": "2026-09-17 12:54:13+00:00",
    "last_pub": "2026-09-17 12:54:13+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "42416120",
     "42416100",
@@ -10484,6 +10794,8 @@
    "title": "Stavebné úpravy existujúcich rozvodov tepla a zmena média z parného na horúcovodné - druhá časť, pokračovanie V2 Mesto - IV. etapa od AUPARK po ZAT",
    "first_pub": "2026-08-09 22:00:00+00:00",
    "last_pub": "2026-08-09 22:00:00+00:00",
+   "value": 27379140.78,
+   "currency": "EUR",
    "cpvs": [
     "45232221-7",
     "45232140-5",
@@ -10514,6 +10826,8 @@
    "title": "Modernizácia expozícií na Oravskom hrade.",
    "first_pub": "2026-08-19 22:00:00+00:00",
    "last_pub": "2026-08-19 22:00:00+00:00",
+   "value": 572240.32,
+   "currency": "EUR",
    "cpvs": [
     "45300000-0",
     "48316000-6",
@@ -10538,6 +10852,8 @@
    "title": "Inovácia a modernizácia Vodnej elektrárne Čunovo",
    "first_pub": "2026-08-23 22:00:00+00:00",
    "last_pub": "2026-08-23 22:00:00+00:00",
+   "value": 34500000.0,
+   "currency": "EUR",
    "cpvs": [
     "45453000-7",
     "45315200-0",
@@ -10572,6 +10888,8 @@
    "title": "Zeppelinstraße 5, Lernort Zeppelinfeld - ehemaliger Bahnhof Dutzendteich, 2_4_120 Tischlerarbeiten Innentüren und Innenausbau",
    "first_pub": "2026-10-20 00:00:00+00:00",
    "last_pub": "2026-10-22 02:34:34+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45422000",
     "38622000",
@@ -10602,6 +10920,8 @@
    "title": "Renovace kulturní památky Zámek Obříství - znovu vyhlášení",
    "first_pub": "2026-09-18 11:55:00+00:00",
    "last_pub": "2026-09-18 11:55:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45453100"
    ],
@@ -10618,6 +10938,8 @@
    "title": "Dijkversterking Sprok-Sterreschans-Heteren",
    "first_pub": "2026-10-19 22:00:00+00:00",
    "last_pub": "2026-10-20 00:00:00+00:00",
+   "value": 450000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45240000",
     "45240000-1"
@@ -10635,6 +10957,8 @@
    "title": "România – Lucrări generale de construcţii de conducte – ATM-CL-06: “Extindere și reabilitare rețele de apă și de canalizare, conducte de aducțiune și gospodării de apă în orașul Copșa Mică și comunele Târnava, Valea Viilor, Axente Sever și Șeica Mare, județul Sibiu”",
    "first_pub": "2026-08-12 00:00:00+00:00",
    "last_pub": "2026-09-03 00:00:00+00:00",
+   "value": 212119478.24,
+   "currency": "RON",
    "cpvs": [
     "45231100-6",
     "45247270",
@@ -10659,6 +10983,8 @@
    "title": "România – Sirene telecomandate – Furnizare, montare și punere în funcțiune 20 bucăți sirene electronice de 1200W în cadrul proiectului „Sustainable Weather Emergency Management (SWEM)”, ROUA00430 programul Interreg NEXT România-Ucraina 2021-2027, prioritatea 1, ”Focus transfrontalier asupra mediului”",
    "first_pub": "2026-08-27 00:00:00+00:00",
    "last_pub": "2026-09-21 00:00:00+00:00",
+   "value": 1230260.82,
+   "currency": "RON",
    "cpvs": [
     "38822000-3",
     "71322000",
@@ -10679,6 +11005,8 @@
    "title": "Provision of replacement Crane Gantry Cabs",
    "first_pub": "2026-07-02 13:51:13+00:00",
    "last_pub": "2026-08-03 10:21:26+00:00",
+   "value": 300000.0,
+   "currency": "GBP",
    "cpvs": [
     "45255400",
     "45255100",
@@ -10697,6 +11025,8 @@
    "title": "SANG Management tender Bassetts Mead April 2027 - March 2031",
    "first_pub": "2026-07-27 08:39:51+00:00",
    "last_pub": "2026-07-28 13:08:06+00:00",
+   "value": 160000.0,
+   "currency": "GBP",
    "cpvs": [
     "77340000",
     "77310000",
@@ -10722,6 +11052,8 @@
    "title": "Waste Service Mobile Plant",
    "first_pub": "2026-08-06 17:58:52+00:00",
    "last_pub": "2026-11-24 12:35:30+00:00",
+   "value": 4420000.0,
+   "currency": "GBP",
    "cpvs": [
     "50000000",
     "42400000",
@@ -10743,6 +11075,8 @@
    "title": "„Podniesienie jakości szkolnictwa zawodowego w powiecie kwidzyńskim – modernizacja obiektów szkolnych wraz z wyposażeniem – etap II” – wyposażenie CKZiU Ogrodowa 4A w Kwidzynie",
    "first_pub": "2026-08-03 07:13:42.726094+00:00",
    "last_pub": "2026-10-01 05:58:24.667104+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45310000-3",
     "45000000-7",
@@ -10770,6 +11104,8 @@
    "title": "Siilinjärven vanhan kansakoulu \"bunkkeri\"- rakennuksen sisätilojen purkutyöt",
    "first_pub": "2025-10-05 10:05:02.910000+00:00",
    "last_pub": "2026-01-27 03:05:03.041000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -10786,6 +11122,8 @@
    "title": "Suomi – Rakennustyöt – Noljakan uusi päiväkoti, KVR-urakka",
    "first_pub": "2026-02-02 00:00:00+00:00",
    "last_pub": "2026-05-26 00:00:00+00:00",
+   "value": 6500000.0,
+   "currency": "EUR",
    "cpvs": [
     "45000000"
    ],
@@ -10802,6 +11140,8 @@
    "title": "UUSI - Rohdaisten koulun vanhan osan kunnostus - Pyhärannan kunta",
    "first_pub": "2026-04-11 14:05:01.121000+00:00",
    "last_pub": "2026-05-06 03:05:06.170000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45454100",
     "45000000"
@@ -10819,6 +11159,8 @@
    "title": "ENNAKKOILMOITUS: Kainuun keskussairaalan uuden valmistuskeittiön tulevan rakennusurakan hankinta",
    "first_pub": "2026-05-02 08:05:04.162000+00:00",
    "last_pub": "2026-05-04 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -10835,6 +11177,8 @@
    "title": "Rammeavtale om kjøp av storkjøkkenutstyr og service",
    "first_pub": "2025-05-08 13:22:01+00:00",
    "last_pub": "2025-08-12 07:25:43+00:00",
+   "value": 7000000.0,
+   "currency": "NOK",
    "cpvs": [
     "55510000",
     "50730000",
@@ -10895,6 +11239,8 @@
    "title": "Rammeavtale for ventilasjon og filter",
    "first_pub": "2025-05-21 11:19:02+00:00",
    "last_pub": "2025-10-13 06:44:51+00:00",
+   "value": 22000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45300000",
     "42910000",
@@ -10943,6 +11289,8 @@
    "title": "Rammeavtale for teaterteknisk utstyr til DNS sitt Moderniseringsprosjekt",
    "first_pub": "2026-03-18 11:43:39+00:00",
    "last_pub": "2026-03-19 00:00:00+00:00",
+   "value": 10000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45212320",
     "43130000",
@@ -10992,6 +11340,8 @@
    "title": "Construcción de báscula municipal",
    "first_pub": "2026-08-24 22:00:00+00:00",
    "last_pub": "2026-08-24 22:00:00+00:00",
+   "value": 81625.12,
+   "currency": "EUR",
    "cpvs": [
     "38311000",
     "45233200"
@@ -11009,6 +11359,8 @@
    "title": "Ireland – Industry specific software package – MI-CFT26-022 - Call for Tenders for the provision of a Chemical Safety: Data Sheet (SDS) Management Platform and Software Services",
    "first_pub": "2026-06-05 00:00:00+00:00",
    "last_pub": "2026-06-05 00:00:00+00:00",
+   "value": 140000.0,
+   "currency": "EUR",
    "cpvs": [
     "73111000",
     "71317000",
@@ -11040,6 +11392,8 @@
    "title": "Danmark – Bygge-anlægsarbejde: drikkevandsbehandlingsanlæg – Kvalifikationsordning: Vandværker, beholderanlæg og øvrige bygninger og bygværker(Proces- og maskinanlæg)",
    "first_pub": "2026-06-09 00:00:00+00:00",
    "last_pub": "2026-06-09 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "44613500",
     "44611500",
@@ -11068,6 +11422,8 @@
    "title": "Sverige – Skyddsrum – Dynamiskt inköpssystem Skyddsrumsåtgärder",
    "first_pub": "2026-11-20 00:00:00+00:00",
    "last_pub": "2026-11-20 00:00:00+00:00",
+   "value": 500000000.0,
+   "currency": "SEK",
    "cpvs": [
     "50000000",
     "45453100",
@@ -11092,6 +11448,8 @@
    "title": "Nytt sykehjem i Bodø, Dialogkonferanse Totalentreprise",
    "first_pub": "2026-11-23 15:09:30+00:00",
    "last_pub": "2026-11-25 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45100000",
     "45210000",
@@ -11121,6 +11479,8 @@
    "title": "Utbyte Entrépartier i Ale kommun",
    "first_pub": "2026-08-31 22:00:00+00:00",
    "last_pub": "2026-09-02 06:08:14.943000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45311000",
     "45000000",
@@ -11141,6 +11501,8 @@
    "title": "Plastsvetsning",
    "first_pub": "2026-10-15 09:10:43.103614+00:00",
    "last_pub": "2026-10-15 09:45:04.937000+00:00",
+   "value": 6000000.0,
+   "currency": "SEK",
    "cpvs": [
     "50000000",
     "45262680",
@@ -11161,6 +11523,8 @@
    "title": "ΜΕΛΕΤΗ ΚΑΙ ΚΑΤΑΣΚΕΥΗ ΤΟΥ ΑΥΤΟΚΙΝΗΤΟΔΡΟΜΟΥ ΔΕΝΕΙΑΣ - ΑΚΑΚΙΟΥ - ΑΣΤΡΟΜΕΡΙΤΗ - ΚΠΣ/19/2025/ΜΚ(Α)",
    "first_pub": "2026-08-28 07:48:27+00:00",
    "last_pub": "2026-11-25 00:00:00+00:00",
+   "value": 138000000.0,
+   "currency": "EUR",
    "cpvs": [
     "71500000",
     "71300000",
@@ -11181,6 +11545,8 @@
    "title": "ΕΝΟΙΚΙΑΣΗ ΜΗΧΑΝΗΜΑΤΩΝ (ΦΟΡΤΗΓΑ, ΒΥΤΙΟΦΟΡΑ, ΟΜΑΛΥΝΤΗΡΕΣ, ΕΣΚΑΦΕΙΣ, Κ.Λ.Π.) ΓΙΑ ΤΗΝ ΕΠΑΡΧΙΑ ΛΕΜΕΣΟΥ",
    "first_pub": "2026-08-28 06:39:30+00:00",
    "last_pub": "2026-08-28 06:39:30+00:00",
+   "value": 527600.0,
+   "currency": "EUR",
    "cpvs": [
     "43310000",
     "34133100",
@@ -11201,6 +11567,8 @@
    "title": "ΕΝΟΙΚΙΑΣΗ ΜΗΧΑΝΙΚΩΝ ΕΚΣΚΑΦΕΩΝ (DIGGER) ΓΙΑ ΤΗΝ ΕΠΑΡΧΙΑ ΛΕΜΕΣΟΥ",
    "first_pub": "2026-08-28 10:15:28+00:00",
    "last_pub": "2026-08-28 10:15:28+00:00",
+   "value": 852800.0,
+   "currency": "EUR",
    "cpvs": [
     "43210000",
     "45500000"
@@ -11218,6 +11586,8 @@
    "title": "Εκτέλεση του έργου 'Ανάπλαση δημοσίων πλατείων στα πλαίσια αναζωογόνησης του αστικού περιβάλλοντος στη Λεμεσο'. (60/2026)",
    "first_pub": "2026-08-03 04:42:23+00:00",
    "last_pub": "2026-08-03 04:42:23+00:00",
+   "value": 1625000.0,
+   "currency": "EUR",
    "cpvs": [
     "43325000",
     "45212130"
@@ -11235,6 +11605,8 @@
    "title": "Ireland – Parts and accessories for metal-working machine tools – The supply and delivery of Metal and Steel Plates for Plumbing and Welding Classes in Tipperary ETB Further Education and Training Centre",
    "first_pub": "2026-07-15 00:00:00+00:00",
    "last_pub": "2026-11-19 00:00:00+00:00",
+   "value": 500000.0,
+   "currency": "EUR",
    "cpvs": [
     "45262680",
     "44315100",
@@ -11260,6 +11632,8 @@
    "title": "Danmark – Reparation og vedligeholdelse af brandslukningsanlæg – Udførelse af serviceeftersyn og ad hoc reparationer på ABA-anlæg i Næstved Kommune",
    "first_pub": "2026-07-08 00:00:00+00:00",
    "last_pub": "2026-09-16 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "75251110",
     "31625100",
@@ -11291,6 +11665,8 @@
    "title": "Zníženie energetickej náročnosti ZŠ Staničná",
    "first_pub": "2026-10-05 22:00:00+00:00",
    "last_pub": "2026-10-05 22:00:00+00:00",
+   "value": 2152137.89,
+   "currency": "EUR",
    "cpvs": [
     "45421100-5",
     "45443000-4",
@@ -11317,6 +11693,8 @@
    "title": "PORT- OCH PASSAGEKONTROLLSYSTEM Majorna",
    "first_pub": "2026-10-08 12:24:55.143000+00:00",
    "last_pub": "2026-10-08 12:24:55.143000+00:00",
+   "value": 5000000.0,
+   "currency": "SEK",
    "cpvs": [
     "45312000",
     "45311000",
@@ -11337,6 +11715,8 @@
    "title": "Sverige – Anläggningsarbete – Leverantörsdialog Anläggningsarbeten",
    "first_pub": "2026-10-27 00:00:00+00:00",
    "last_pub": "2026-10-27 00:00:00+00:00",
+   "value": 400000000.0,
+   "currency": "SEK",
    "cpvs": [
     "45400000",
     "45300000",
@@ -11356,6 +11736,8 @@
    "title": "Vanasadamas Sadama tn 25 jahutussüsteemi projekteerimis- ja ehitustööd ning hooneautomaatika üleviimine Desigo CC-le",
    "first_pub": "2026-09-24 00:00:00+00:00",
    "last_pub": "2026-09-24 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "48921000",
     "42530000",
@@ -11376,6 +11758,8 @@
    "title": "Servera telpas izbūve Acones ielā 4, Ulbrokā",
    "first_pub": "2026-09-30 00:00:00+00:00",
    "last_pub": "2026-09-30 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45331220-4",
     "32323500-8",
@@ -11396,6 +11780,8 @@
    "title": "SUBMINISTRAMENT D’UNA UNITAT MÒBIL D’ASSAIG DE CAPTURA DE CO2 PER ADSORCIÓ PER A L'ICIQ",
    "first_pub": "2026-07-17 02:26:19.306000+00:00",
    "last_pub": "2026-07-17 02:26:19.306000+00:00",
+   "value": 2793600.0,
+   "currency": "EUR",
    "cpvs": [
     "45214620-2",
     "42000000-6"
@@ -11413,6 +11799,8 @@
    "title": "België – Radio-, televisie-, communicatie-, telecommunicatietoestellen en aanverwante apparatuur – Erneuerung der Hörfunkstudios",
    "first_pub": "2026-06-18 00:00:00+00:00",
    "last_pub": "2026-06-18 02:29:02.722886+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "51310000-8",
     "42500000-1",
@@ -11440,6 +11828,8 @@
    "title": "Kijken naar natuur via icoonsoorten in Nationaal Park Scheldevallei",
    "first_pub": "2026-09-28 08:39:45.302442+00:00",
    "last_pub": "2026-09-28 08:39:45.302442+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45212140-9",
     "92330000-3",
@@ -11463,6 +11853,8 @@
    "title": "Lipowy zakątek - Zagospodarowanie terenu przy ul. Leśnej w Orzyszu",
    "first_pub": "2026-07-24 09:14:08.270456+00:00",
    "last_pub": "2026-10-21 12:49:55.775308+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "77310000-6",
     "45233250-6",
@@ -11491,6 +11883,8 @@
    "title": "Einbau eines Schärfraumes FH Holztechnik HLS",
    "first_pub": "2026-06-26 00:00:00+00:00",
    "last_pub": "2026-06-26 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "42512300-1",
     "45332400-7",
@@ -11509,6 +11903,8 @@
    "title": "Ministerium für Wirtschaft, Touris., Landwirt. und Forsten des Landes S.- A. / Modernisierung der Überbetrieblichen Ausbildungsstätte in Iden; Stallausrüstung Trockensteherstall, Los 1 - Entmistung",
    "first_pub": "2026-08-18 00:00:00+00:00",
    "last_pub": "2026-11-16 00:00:00+00:00",
+   "value": 58500.0,
+   "currency": "EUR",
    "cpvs": [
     "51510000",
     "45432130",
@@ -11530,6 +11926,8 @@
    "title": "Asfaltointiurakka 2026",
    "first_pub": "2026-03-05 06:33:11.499000+00:00",
    "last_pub": "2026-05-04 05:34:17.771000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45233252"
    ],
@@ -11546,6 +11944,8 @@
    "title": "Enonkosken vesiviljelylaitoksen hapetusjärjestelmän suunnittelu ja toteutus",
    "first_pub": "2026-05-14 14:05:01.827000+00:00",
    "last_pub": "2026-08-05 03:05:02.716000+00:00",
+   "value": 199456.0,
+   "currency": "EUR",
    "cpvs": [
     "71320000",
     "45240000",
@@ -11564,6 +11964,8 @@
    "title": "Joutsan päiväkoti, uudisrakennushanke - tekninen KVR-urakka",
    "first_pub": "2026-06-18 07:22:46.021000+00:00",
    "last_pub": "2026-06-22 10:57:05.188000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -11580,6 +11982,8 @@
    "title": "Uusi Anttila- päiväkoti",
    "first_pub": "2026-06-25 13:54:11.682000+00:00",
    "last_pub": "2026-11-04 13:29:46.294000+00:00",
+   "value": 5248152.0,
+   "currency": "EUR",
    "cpvs": [
     "45000000"
    ],
@@ -11596,6 +12000,8 @@
    "title": "WBG Pilot Line -hankkeen puhdasvesijärjestelmän (DIW)  hankinta",
    "first_pub": "2026-10-09 07:15:52.095000+00:00",
    "last_pub": "2026-10-09 07:15:52.095000+00:00",
+   "value": 500000.0,
+   "currency": "EUR",
    "cpvs": [
     "45330000",
     "41000000",
@@ -11615,6 +12021,8 @@
    "title": "TIETOPYYNTÖ: Asfaltointitöiden puitejärjestely, Senaatti-konserni",
    "first_pub": "2026-10-13 13:24:15.964000+00:00",
    "last_pub": "2026-10-13 13:24:15.964000+00:00",
+   "value": 5300000.0,
+   "currency": "EUR",
    "cpvs": [
     "45233250",
     "45233223",
@@ -11635,6 +12043,8 @@
    "title": "Primary standard for calibration of gas flow meters (pVTt system)",
    "first_pub": "2024-02-26 07:24:49+00:00",
    "last_pub": "2024-02-26 07:24:49+00:00",
+   "value": 9000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45231000",
     "38430000",
@@ -11701,6 +12111,8 @@
    "title": "Rammeavtale for vedlikehold og utbedring av riksveger i Buskerud og Innlandet i 2025 - 2027",
    "first_pub": "2024-11-22 14:24:47+00:00",
    "last_pub": "2024-11-22 14:24:47+00:00",
+   "value": 500000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45000000"
    ],
@@ -11717,6 +12129,8 @@
    "title": "Adgangskontroll, innbruddsalarm og overfallsalarm til Bergen tinghus",
    "first_pub": "2024-12-11 10:47:36+00:00",
    "last_pub": "2024-12-11 10:47:36+00:00",
+   "value": 4500000.0,
+   "currency": "NOK",
    "cpvs": [
     "35120000",
     "31350000",
@@ -11753,6 +12167,8 @@
    "title": "P - 1120  Hatlestrand skule - Utskiftning av avfuktningsaggregat",
    "first_pub": "2025-09-26 12:25:24+00:00",
    "last_pub": "2025-09-26 12:25:24+00:00",
+   "value": 1500000.0,
+   "currency": "NOK",
    "cpvs": [
     "45300000",
     "45000000",
@@ -11777,6 +12193,8 @@
    "title": "NOKA1 – Konkurranse om samspillskontrakt for ny skole-, idretts- og kulturarena",
    "first_pub": "2026-06-30 13:31:00+00:00",
    "last_pub": "2026-07-02 00:00:00+00:00",
+   "value": 300000000.0,
+   "currency": "PLN",
    "cpvs": [
     "71000000",
     "71400000",
@@ -11799,6 +12217,8 @@
    "title": "Construcción de una fuente en el parque de Zarza de Granadilla",
    "first_pub": "2026-10-01 22:00:00+00:00",
    "last_pub": "2026-10-01 22:00:00+00:00",
+   "value": 42652.22,
+   "currency": "EUR",
    "cpvs": [
     "50850000",
     "45451100",
@@ -11820,6 +12240,8 @@
    "title": "Contrato Mixto para el Suministro, Arrendamiento, Montaje, Desmontaje e Instalación del Alumbrado decorativo para la Navidad 2026-2027 de Ronda y sus pedanías.",
    "first_pub": "2026-10-07 22:00:00+00:00",
    "last_pub": "2026-10-07 22:00:00+00:00",
+   "value": 298155.0,
+   "currency": "EUR",
    "cpvs": [
     "65320000",
     "45317000",
@@ -11839,6 +12261,8 @@
    "title": "Danmark – Reparation og vedligeholdelse af køleanlæg – Aftale omfattende service og vedligeholdelse af klimaanlæg i DSB's tog",
    "first_pub": "2025-12-02 00:00:00+00:00",
    "last_pub": "2026-03-25 00:00:00+00:00",
+   "value": 21600000.0,
+   "currency": "DKK",
    "cpvs": [
     "50730000",
     "50220000",
@@ -11863,6 +12287,8 @@
    "title": "Italia – Ricerca, sperimentazione e simulatori tecnico-scientifici – Progettazione esecutiva e fornitura di un impianto per la realizzazione di rivestimenti protettivi sugli elementi di combustibile - PULSAR",
    "first_pub": "2026-10-07 00:00:00+00:00",
    "last_pub": "2026-10-08 06:00:00.812000+00:00",
+   "value": 5600000.0,
+   "currency": "EUR",
    "cpvs": [
     "45454000",
     "38970000"
@@ -11880,6 +12306,8 @@
    "title": "Niet-openbare Europese aanbesteding installateur nieuwbouw Meander College",
    "first_pub": "2026-11-11 23:00:00+00:00",
    "last_pub": "2026-11-12 00:00:00+00:00",
+   "value": 38000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45300000",
     "45000000"
@@ -11897,6 +12325,8 @@
    "title": "Serviceavtal Bygg och Ventilation",
    "first_pub": "2026-08-11 00:00:00+00:00",
    "last_pub": "2026-08-12 11:44:24.126532+00:00",
+   "value": 10000000.0,
+   "currency": "SEK",
    "cpvs": [
     "45262600",
     "45331210",
@@ -11922,6 +12352,8 @@
    "title": "Anskaffelse av adgangskontrollsystem",
    "first_pub": "2026-06-29 10:57:32+00:00",
    "last_pub": "2026-07-10 00:00:00+00:00",
+   "value": 4900000.0,
+   "currency": "NOK",
    "cpvs": [
     "45312000",
     "45310000",
@@ -11966,6 +12398,8 @@
    "title": "Rammeavtale håndverkertjenester - Rørlegger (Ny utlysning)",
    "first_pub": "2026-06-08 11:43:12+00:00",
    "last_pub": "2026-10-07 00:00:00+00:00",
+   "value": 9000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45231000",
     "45231100",
@@ -12012,6 +12446,8 @@
    "title": "Dodání a instalace mlžítek III.",
    "first_pub": "2026-09-23 22:00:00+00:00",
    "last_pub": "2026-09-23 22:00:00+00:00",
+   "value": 700000.0,
+   "currency": "CZK",
    "cpvs": [
     "45112000",
     "45231300",
@@ -12030,6 +12466,8 @@
    "title": "Spoločenský dom – rekonštrukcia VZT",
    "first_pub": "2026-10-28 23:00:00+00:00",
    "last_pub": "2026-10-28 23:00:00+00:00",
+   "value": 105967.27,
+   "currency": "EUR",
    "cpvs": [
     "45331000-6",
     "42510000-4"
@@ -12047,6 +12485,8 @@
    "title": "Ramavtal Säkerhetstekniska Slussanläggningar",
    "first_pub": "2026-10-09 12:28:44.843000+00:00",
    "last_pub": "2026-10-09 12:28:44.843000+00:00",
+   "value": 50000000.0,
+   "currency": "SEK",
    "cpvs": [
     "45300000",
     "42961100"
@@ -12064,6 +12504,8 @@
    "title": "Ülemiste veepuhastusjaama osoneerimise rekonstrueerimine",
    "first_pub": "2026-04-13 00:00:00+00:00",
    "last_pub": "2026-04-29 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45252200",
     "71320000",
@@ -12083,6 +12525,8 @@
    "title": "Keila Kooli Pargimaja liginullenergia korpuse ehitustööd",
    "first_pub": "2026-09-18 00:00:00+00:00",
    "last_pub": "2026-09-22 00:00:00+00:00",
+   "value": 7015000.0,
+   "currency": "EUR",
    "cpvs": [
     "45214220"
    ],
@@ -12099,6 +12543,8 @@
    "title": "Wmo deurautomaten MVS-gemeenten",
    "first_pub": "2026-06-30 22:00:00+00:00",
    "last_pub": "2026-07-01 00:00:00+00:00",
+   "value": 880000.0,
+   "currency": "EUR",
    "cpvs": [
     "33196200",
     "45211200",
@@ -12118,6 +12564,8 @@
    "title": "Network Services 4",
    "first_pub": "2026-07-03 10:50:17+00:00",
    "last_pub": "2026-08-21 09:32:29+00:00",
+   "value": 8000000000.0,
+   "currency": "GBP",
    "cpvs": [
     "42961000",
     "64222000",
@@ -12229,6 +12677,8 @@
    "title": "Beckenabdeckungen / Sanierung Freibad Remscheid Eschbachtal",
    "first_pub": "2026-06-22 00:00:00+00:00",
    "last_pub": "2026-06-25 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45212212",
     "43324100"
@@ -12246,6 +12696,8 @@
    "title": "Deutschland – Bauleistungen im Hochbau – KÖN_FA,Neubau Bearbeitungsstelle KÖN",
    "first_pub": "2026-06-01 00:00:00+00:00",
    "last_pub": "2026-10-09 00:00:00+00:00",
+   "value": 1660632.98,
+   "currency": "EUR",
    "cpvs": [
     "45421150",
     "45421000",
@@ -12305,6 +12757,8 @@
    "title": "Park linearny przy ul. W. Reymonta i ul. Ogrodowej",
    "first_pub": "2026-07-28 05:27:26.400073+00:00",
    "last_pub": "2026-10-02 05:09:30.486750+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45233228-3",
     "45233161-5",
@@ -12330,6 +12784,8 @@
    "title": "Suomi – Rakennustyöt – Hyvinkään ikääntyneiden asumispalveluyksikkö - rakennettavan vuokratilan hankinta",
    "first_pub": "2026-01-19 00:00:00+00:00",
    "last_pub": "2026-08-31 00:00:00+00:00",
+   "value": 16000000.0,
+   "currency": "EUR",
    "cpvs": [
     "70310000",
     "45000000"
@@ -12347,6 +12803,8 @@
    "title": "Suomi – Rakennustyöt – Mt 8155 Poikkimaantien parantaminen välillä Oulun satama - Terminaalitie, KU",
    "first_pub": "2026-04-22 00:00:00+00:00",
    "last_pub": "2026-08-18 03:05:05.389000+00:00",
+   "value": 4880000.0,
+   "currency": "EUR",
    "cpvs": [
     "45000000"
    ],
@@ -12363,6 +12821,8 @@
    "title": "Suomi – Rakennustyöt – Turun yliopiston kasvitieteellisen puutarhan perusparannusurakat",
    "first_pub": "2026-04-24 00:00:00+00:00",
    "last_pub": "2026-07-23 02:05:03.397000+00:00",
+   "value": 3350000.0,
+   "currency": "EUR",
    "cpvs": [
     "45332000",
     "45330000",
@@ -12389,6 +12849,8 @@
    "title": "Suomi – Rakennustyöt – HUSK Rakennustöiden hankinta",
    "first_pub": "2026-05-22 00:00:00+00:00",
    "last_pub": "2026-08-12 02:05:03.345000+00:00",
+   "value": 60000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45000000"
    ],
@@ -12405,6 +12867,8 @@
    "title": "Alavuden kaupungin Asfaltointiurakka 2021",
    "first_pub": "2021-04-09 14:32:59.698000+00:00",
    "last_pub": "2021-04-09 14:32:59.698000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -12421,6 +12885,8 @@
    "title": "Suomi – Rakennustyöt – Halkokarin koulun ja päiväkodin LVIA-urakka",
    "first_pub": "2026-06-11 00:00:00+00:00",
    "last_pub": "2026-06-11 03:05:10.274000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -12437,6 +12903,8 @@
    "title": "Suomi – Rakennustyöt – Markkinavuoropuhelu/ Urakoitsija kartoitus /Padasjoen Polku /Pappilanmäen koulu",
    "first_pub": "2026-10-01 00:00:00+00:00",
    "last_pub": "2026-10-01 03:05:01.272000+00:00",
+   "value": 10000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45000000"
    ],
@@ -12453,6 +12921,8 @@
    "title": "2026-047 Bypakke Ålesund - Fv.60 Blindheim-Flisnes - Resterende arbeid",
    "first_pub": "2026-05-15 12:06:43+00:00",
    "last_pub": "2026-05-28 00:00:00+00:00",
+   "value": 100000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45233120",
     "45233100",
@@ -12489,6 +12959,8 @@
    "title": "Velferdsteknologiløsning for institusjoner og tjenestemottakere i boliger med tilhørende responssentertjeneste og produkter",
    "first_pub": "2026-04-30 16:12:22+00:00",
    "last_pub": "2026-05-22 00:00:00+00:00",
+   "value": 30000000.0,
+   "currency": "NOK",
    "cpvs": [
     "85310000",
     "85300000",
@@ -12535,6 +13007,8 @@
    "title": "Sollerudveien - Boring",
    "first_pub": "2024-08-28 06:40:16+00:00",
    "last_pub": "2024-08-28 06:40:16+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45232100",
     "45231000",
@@ -12562,6 +13036,8 @@
    "title": "Nye Notodden barne- og ungdomsskole",
    "first_pub": "2026-05-10 15:46:54+00:00",
    "last_pub": "2026-05-12 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "71310000",
     "45214210",
@@ -12590,6 +13066,8 @@
    "title": "KKSRA - ERA01,  Maskin og prosess - Prekvalifisering",
    "first_pub": "2026-06-28 19:25:36+00:00",
    "last_pub": "2026-06-30 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "38800000",
     "38000000",
@@ -12624,6 +13102,8 @@
    "title": "Markedsdialog – Entrepriser for Pumpestasjoner og Transportsystem -Tønsberg Renseanlegg IKS",
    "first_pub": "2026-09-04 10:54:27+00:00",
    "last_pub": "2026-09-07 00:00:00+00:00",
+   "value": 417261000.0,
+   "currency": "NOK",
    "cpvs": [
     "45250000",
     "45232430",
@@ -12678,6 +13158,8 @@
    "title": "Ejecución de los proyectos Proyecto básico y de ejecución del Nuevo Hospital Santísima Trinidad y Proyecto de Urbanización de las calles y carretera alrededor de la parcela del nuevo Hospital Santísima Trinidad.",
    "first_pub": "2026-10-20 22:00:00+00:00",
    "last_pub": "2026-10-20 22:00:00+00:00",
+   "value": 16512497.96,
+   "currency": "EUR",
    "cpvs": [
     "45233140",
     "45233120",
@@ -12697,6 +13179,8 @@
    "title": "Danmark – Udførelse af elektriske installationer – Udskiftning af dataloggere",
    "first_pub": "2026-04-30 00:00:00+00:00",
    "last_pub": "2026-04-30 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45310000",
     "38424000",
@@ -12717,6 +13201,8 @@
    "title": "România – Semafoare – “Modernizarea sistemului de management al traficului în municipiul Zalău” (achiziție produse, inclusiv montaj, punere în funcțiune și documentație tehnică aferentă sistemului)”",
    "first_pub": "2026-02-09 00:00:00+00:00",
    "last_pub": "2026-02-09 00:00:00+00:00",
+   "value": 4441398.09,
+   "currency": "RON",
    "cpvs": [
     "48900000",
     "48820000",
@@ -12737,6 +13223,8 @@
    "title": "România – Sisteme de supraveghere – MANAGEMENTUL TRAFICULUI TRANSPORTULUI PUBLIC ȘI RUTIER – componentele: stații de autobuz și intersecții",
    "first_pub": "2026-06-15 00:00:00+00:00",
    "last_pub": "2026-08-27 00:00:00+00:00",
+   "value": 27186991.91,
+   "currency": "RON",
    "cpvs": [
     "90711500",
     "71322000",
@@ -12765,6 +13253,8 @@
    "title": "Polska – Usługi informatyczne: konsultacyjne, opracowywania oprogramowania, internetowe i wsparcia – Budowy nadrzędnego systemu BMS dla Budynku Parku Wodnego i Hali Sportowej w Tarnowskich Górach, ul. Obwodnica 8",
    "first_pub": "2026-06-30 00:00:00+00:00",
    "last_pub": "2026-11-23 00:00:00+00:00",
+   "value": 1076250.0,
+   "currency": "PLN",
    "cpvs": [
     "72514200",
     "72000000",
@@ -12783,6 +13273,8 @@
    "title": "France – Travaux de construction de bâtiments – MARCHES DE TRAVAUX POUR LA RECONSTRUCTION DES STRUCTURES CONFINEES DE LA STATION EXPERIMENTALE D'ATTON",
    "first_pub": "2026-09-25 00:00:00+00:00",
    "last_pub": "2026-09-25 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "90611000",
     "45442100",
@@ -12814,6 +13306,8 @@
    "title": "Nuevo campo de fútbol 7 en el polideportivo de Txurdínaga",
    "first_pub": "2026-07-27 22:00:00+00:00",
    "last_pub": "2026-09-29 22:00:00+00:00",
+   "value": 1191439.54,
+   "currency": "EUR",
    "cpvs": [
     "45212221-1"
    ],
@@ -12830,6 +13324,8 @@
    "title": "Kaustisen kunnan rakennusammattimiestyöt 2027",
    "first_pub": "2026-11-05 07:39:33.357000+00:00",
    "last_pub": "2026-11-05 07:39:33.357000+00:00",
+   "value": 40000.0,
+   "currency": "EUR",
    "cpvs": [
     "45000000"
    ],
@@ -12846,6 +13342,8 @@
    "title": "Δημιουργία ενός Δυναμικού Συστήματος Αγορών για την Προμήθεια, Εγκατάσταση και Συντήρηση Συσκευών Κλιματισμού Διαιρεμένου Τύπου για Ψύξη και Θέρμανση (Split Type Air Conditioning Units for Cooling and Heating) σε Σχολικά Κτήρια, για Παγκύπρια κάλυψη αναγκών του Υπουργείου Παιδείας, Αθλητισμού και Νεολαίας",
    "first_pub": "2024-04-25 10:19:41+00:00",
    "last_pub": "2024-04-25 10:19:41+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45331200",
     "45331221",
@@ -12868,6 +13366,8 @@
    "title": "South West Wales Regional Civil Engineering Contractors Framework 2027",
    "first_pub": "2026-08-28 13:37:36+00:00",
    "last_pub": "2026-11-18 16:57:58+00:00",
+   "value": 800000000.0,
+   "currency": "GBP",
    "cpvs": [
     "71350000",
     "50232000",
@@ -12891,6 +13391,8 @@
    "title": "Oprava odlučovačov ropných látok pre potreby NDS",
    "first_pub": "2026-08-06 22:00:00+00:00",
    "last_pub": "2026-08-06 22:00:00+00:00",
+   "value": 695056.16,
+   "currency": "EUR",
    "cpvs": [
     "42955000-5",
     "45259100-8",
@@ -12914,6 +13416,8 @@
    "title": "WFSP-43571-3812 Handbediende stuwen en spindelafsluiters",
    "first_pub": "2026-08-25 22:00:00+00:00",
    "last_pub": "2026-11-04 00:00:00+00:00",
+   "value": 900000.0,
+   "currency": "EUR",
    "cpvs": [
     "42131148",
     "45248500-2",
@@ -12933,6 +13437,8 @@
    "title": "PPDB.DZ-DB.Ub.263.2.2026 Najem pojazdów na potrzeby Powiatowego Przedsiębiorstwa Drogowo - Budowlanego Sp. z o.o. z siedzibą w Sokółce",
    "first_pub": "2026-08-10 10:21:00+00:00",
    "last_pub": "2026-09-15 11:16:24.457535+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "60182000-7",
     "45520000-8",
@@ -12958,6 +13464,8 @@
    "title": "România – Echipamente medicale – Achiziția de echipamente și dotări, inclusiv transport, montaj, punere în funcțiune, testare, instruire personal și service în perioada de garanție (după caz) pentru Unitatea de Primiri Urgențe în cadrul proiectului ,,MODERNIZARE, EXTINDERE ȘI DOTARE UNITATE DE PRIMIRI URGENȚE DIN CADRUL SPITALULUI JUDEȚEAN DE URGENȚĂ SATU MARE” - 2 loturi",
    "first_pub": "2026-10-05 00:00:00+00:00",
    "last_pub": "2026-10-05 05:52:30+00:00",
+   "value": 1185933.6,
+   "currency": "RON",
    "cpvs": [
     "33100000-1",
     "72253000",
@@ -12981,6 +13489,8 @@
    "title": "Asfalttipohja-, kivi- ja vihertyöurakka 2026",
    "first_pub": "2026-02-27 12:45:16.982000+00:00",
    "last_pub": "2026-02-27 12:45:16.982000+00:00",
+   "value": 1700000.0,
+   "currency": "EUR",
    "cpvs": [
     "45200000"
    ],
@@ -12997,6 +13507,8 @@
    "title": "Perimetersikring Hamar",
    "first_pub": "2023-11-02 12:33:22+00:00",
    "last_pub": "2023-11-02 12:33:22+00:00",
+   "value": 1700000.0,
+   "currency": "NOK",
    "cpvs": [
     "45300000",
     "45340000",
@@ -13016,6 +13528,8 @@
    "title": "Primary standard for calibration of gas flow meters (pVTt system)",
    "first_pub": "2024-09-02 08:37:04+00:00",
    "last_pub": "2024-09-02 08:37:04+00:00",
+   "value": 8000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45231000",
     "38430000",
@@ -13082,6 +13596,8 @@
    "title": "Åpen anbudskonkurranse - ny skole i Gryllefjord, totalentreprise",
    "first_pub": "2026-03-25 11:29:51+00:00",
    "last_pub": "2026-05-07 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "71000000",
     "45214000",
@@ -13114,6 +13630,8 @@
    "title": "Utslettevegen ferdigstillelse - Veg og VA",
    "first_pub": "2026-06-12 13:04:48+00:00",
    "last_pub": "2026-06-15 08:55:41+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45230000",
     "45200000",
@@ -13132,6 +13650,8 @@
    "title": "Hå Rådhus - Auka arelutnytting",
    "first_pub": "2026-07-06 07:48:41+00:00",
    "last_pub": "2026-07-06 07:48:41+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45231000",
     "76480000",
@@ -13197,6 +13717,8 @@
    "title": "Anskaffelse av Byggherrens rådgiver, arkitekt og rådgivende ingeniørtjenester,  for prosjekt Mjøssykehuset (MJS) på vegne av Helse Sør-Øst RHF",
    "first_pub": "2026-10-05 11:56:44+00:00",
    "last_pub": "2026-10-06 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "71530000",
     "90700000",
@@ -13237,6 +13759,8 @@
    "title": "Danmark – Godsbehandling, -oplagring og hermed beslægtet virksomhed – Udbud af kontrakt om anskaffelse af lager- og logistikløsning for byggeprojekt ved Terminal 3 Airside",
    "first_pub": "2026-02-02 00:00:00+00:00",
    "last_pub": "2026-02-02 00:00:00+00:00",
+   "value": 7500000.0,
+   "currency": "DKK",
    "cpvs": [
     "79991000",
     "72212430",
@@ -13264,6 +13788,8 @@
    "title": "Polska – Zestawy baterii – Instalacja systemów odnawialnych źródeł energii dla mieszkańców Miasta Konina",
    "first_pub": "2026-04-30 00:00:00+00:00",
    "last_pub": "2026-09-28 00:00:00+00:00",
+   "value": 17663357.0,
+   "currency": "PLN",
    "cpvs": [
     "51112000",
     "45331000",
@@ -13286,6 +13812,8 @@
    "title": "Polska – Roboty budowlane – Wykonanie robót budowlanych w formule zaprojektuj i wybuduj dla programu inwestycyjnego pn. „Termomodernizacja budynków SPSK 1 PUM w Policach przy ul. Siedleckiej 2 w Uniwersyteckim Szpitalu Klinicznym nr 1 im. prof. Tadeusza Sokołowskiego PUM w Szczecinie”",
    "first_pub": "2026-06-05 00:00:00+00:00",
    "last_pub": "2026-10-05 00:00:00+00:00",
+   "value": 29936534.75,
+   "currency": "PLN",
    "cpvs": [
     "45232460",
     "71222000",
@@ -13331,6 +13859,8 @@
    "title": "Ireland – HVAC packages – NOHC Energy Improvement Works - AC Replacement Programme",
    "first_pub": "2026-06-12 00:00:00+00:00",
    "last_pub": "2026-08-21 00:00:00+00:00",
+   "value": 209571.93,
+   "currency": "EUR",
    "cpvs": [
     "45331230",
     "42530000",
@@ -13353,6 +13883,8 @@
    "title": "România – Lucrări de construcţii de conducte de apă şi de canalizare a apelor reziduale la mare distanţă – EXECUTIE RETELE DE ALIMENTARE CU APA SI RETELE DE CANALIZARE IN ORASUL HOREZU -VL -CL- 05",
    "first_pub": "2026-06-16 00:00:00+00:00",
    "last_pub": "2026-06-16 00:00:00+00:00",
+   "value": 42264490.13,
+   "currency": "RON",
    "cpvs": [
     "45310000",
     "45232431",
@@ -13375,6 +13907,8 @@
    "title": "Sverige – Lekplatsutrustning – Upphandling av lekplatsutrustning till stadsparken i projekt Täby park område 4",
    "first_pub": "2026-06-17 00:00:00+00:00",
    "last_pub": "2026-06-17 00:01:48+00:00",
+   "value": 6000000.0,
+   "currency": "SEK",
    "cpvs": [
     "43325000",
     "45112723",
@@ -13393,6 +13927,8 @@
    "title": "Samverkansentreprenad för tillbyggnad och ombyggnad av I-huset Huddinge Sjukhus",
    "first_pub": "2026-10-02 07:04:41.907680+00:00",
    "last_pub": "2026-10-05 00:00:00+00:00",
+   "value": 490000000.0,
+   "currency": "SEK",
    "cpvs": [
     "45262800",
     "45215000",
@@ -13413,6 +13949,8 @@
    "title": "K30 E39 Stormyra – Staurset: Fullføring",
    "first_pub": "2026-06-19 11:25:29+00:00",
    "last_pub": "2026-09-21 00:00:00+00:00",
+   "value": 180000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45233120",
     "45233130",
@@ -13435,6 +13973,8 @@
    "title": "Request for information (RFI)- Ny statlig fellesavtale for telefonitjenester",
    "first_pub": "2026-10-22 13:35:19+00:00",
    "last_pub": "2026-10-27 00:00:00+00:00",
+   "value": 500000000.0,
+   "currency": "NOK",
    "cpvs": [
     "32552000",
     "32550000",
@@ -13479,6 +14019,8 @@
    "title": "Obnova a dobudovanie hniezd bezdrôtového rozhlasu",
    "first_pub": "2026-09-14 22:00:00+00:00",
    "last_pub": "2026-09-14 22:00:00+00:00",
+   "value": 156758.5,
+   "currency": "EUR",
    "cpvs": [
     "31620000-8",
     "48000000-8",
@@ -13501,6 +14043,8 @@
    "title": "Renovace kulturní památky Zámek Obříství",
    "first_pub": "2026-07-30 10:20:00+00:00",
    "last_pub": "2026-07-30 10:20:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45453100"
    ],
@@ -13517,6 +14061,8 @@
    "title": "31070569: Aankondiging van een wijziging Hekwerk JS",
    "first_pub": "2026-02-18 23:00:00+00:00",
    "last_pub": "2026-02-19 00:00:00+00:00",
+   "value": 67970.0,
+   "currency": "EUR",
    "cpvs": [
     "45262700",
     "45246410",
@@ -13536,6 +14082,8 @@
    "title": "Levering en onderhoud SEM/EDX t.b.v. NFI",
    "first_pub": "2026-04-23 22:00:00+00:00",
    "last_pub": "2026-09-07 00:00:00+00:00",
+   "value": 485000.0,
+   "currency": "EUR",
    "cpvs": [
     "71900000",
     "45214610",
@@ -13563,6 +14111,8 @@
    "title": "Raamovereenkomst levering woonwagens",
    "first_pub": "2026-07-28 22:00:00+00:00",
    "last_pub": "2026-10-26 00:00:00+00:00",
+   "value": 2170000.0,
+   "currency": "EUR",
    "cpvs": [
     "50800000",
     "45262210",
@@ -13584,6 +14134,8 @@
    "title": "SUBSTITUCIÓ DE TRAMS DE CANONADES D’AIGUA EN BAIXA I DIGITALITZACIÓ DELS COMPTADORS",
    "first_pub": "2026-06-17 15:50:06.825000+00:00",
    "last_pub": "2026-06-17 15:50:06.825000+00:00",
+   "value": 274965.49,
+   "currency": "EUR",
    "cpvs": [
     "45232150-8",
     "38552000-9"
@@ -13601,6 +14153,8 @@
    "title": "Deutschland – Bauarbeiten für Militärgebäude und -einrichtungen – HAB_SaaleckKa, Neubau WiGeb 1800/BetrGeb",
    "first_pub": "2026-04-14 00:00:00+00:00",
    "last_pub": "2026-07-29 00:00:00+00:00",
+   "value": 180442.79,
+   "currency": "EUR",
    "cpvs": [
     "45443000",
     "45331000",
@@ -13635,6 +14189,8 @@
    "title": "Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Heizungsinstallationen - Sanierung Zentralküche",
    "first_pub": "2026-06-19 00:00:00+00:00",
    "last_pub": "2026-09-15 00:00:00+00:00",
+   "value": 420984.38,
+   "currency": "EUR",
    "cpvs": [
     "44621112",
     "44621111",
@@ -13657,6 +14213,8 @@
    "title": "Modernizacja oświetlenia oraz sanitariatów w Powiatowym Międzyszkolnym Ośrodku Sportowym w Busku-Zdroju",
    "first_pub": "2026-07-06 08:14:06.161094+00:00",
    "last_pub": "2026-07-06 08:14:06.161094+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45310000-3",
     "45330000-9",
@@ -13676,6 +14234,8 @@
    "title": "Dostawa wyposażenia Centrum Opiekuńczo-Mieszkaniowego w Siedliszowicach",
    "first_pub": "2026-07-17 08:50:39.715385+00:00",
    "last_pub": "2026-09-29 07:13:21.852885+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45421145-2",
     "39220000-0",
@@ -13714,6 +14274,8 @@
    "title": "Poprawa efektywności energetycznej budynku Szkoły Podstawowej w Kiernozi",
    "first_pub": "2026-08-13 08:42:07.379388+00:00",
    "last_pub": "2026-10-31 19:32:03.624912+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45331220-4",
     "42500000-1",
@@ -13747,6 +14309,8 @@
    "title": "Suomi – Erilaiset päällystystyöt – Tienpäällystysurakat Etelä 1-5 TP 2026",
    "first_pub": "2026-02-18 00:00:00+00:00",
    "last_pub": "2026-02-18 06:05:02.629000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45233200"
    ],
@@ -13763,6 +14327,8 @@
    "title": "Suomi – Rakennustyöt – Halkokarin koulun ja päiväkodin rakennusurakka",
    "first_pub": "2026-06-11 00:00:00+00:00",
    "last_pub": "2026-06-11 03:05:10.171000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -13779,6 +14345,8 @@
    "title": "Rammeavtale for prosjekteringstjenester ved modernisering og/eller utskifting av heiser, samt tilstandsvurdering og oppfølging av serviceavtaler",
    "first_pub": "2025-08-19 10:00:57+00:00",
    "last_pub": "2025-11-19 07:30:44+00:00",
+   "value": 5000000.0,
+   "currency": "NOK",
    "cpvs": [
     "50000000",
     "45300000",
@@ -13830,6 +14398,8 @@
    "title": "Markedsundersøkele - oppføring av ny barnehage august 2027",
    "first_pub": "2026-03-13 13:37:11+00:00",
    "last_pub": "2026-03-17 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45200000",
     "45000000",
@@ -13851,6 +14421,8 @@
    "title": "Brundalen skole - Nytt autismetilbud - Invitasjon til konkurranse med samspill",
    "first_pub": "2026-05-22 12:14:36+00:00",
    "last_pub": "2026-05-22 12:14:36+00:00",
+   "value": 50000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45000000"
    ],
@@ -13867,6 +14439,8 @@
    "title": "KK - Prekvalifisering - 63242 Ny barneskole, Omsundet",
    "first_pub": "2026-09-03 12:56:13+00:00",
    "last_pub": "2026-09-10 00:00:00+00:00",
+   "value": 350000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45210000",
     "45214000",
@@ -13891,6 +14465,8 @@
    "title": "Polska – Maszyny przemysłowe – Modernizacja linii sortowniczej w związku z modernizacją i rozbudową Regionalnego Zakładu Zagospodarowania Odpadów Sp. z o.o. w Ostrowie Wielkopolskim",
    "first_pub": "2026-05-26 00:00:00+00:00",
    "last_pub": "2026-09-23 00:00:00+00:00",
+   "value": 7480000.0,
+   "currency": "PLN",
    "cpvs": [
     "71320000",
     "51500000",
@@ -13912,6 +14488,8 @@
    "title": "Proposta di Partenariato Pubblico Privato per l’efficientamento energetico del patrimonio immobiliare di Edilizia Residenziale Pubblica (ERP) di proprietà dello I.A.C.P. di Catania, attraverso il ricorso alla Misura PNRR REPowerEU Missione 7 - Investimento 17 - per n. 4 edifici ERP",
    "first_pub": "2026-03-16 07:00:00.221000+00:00",
    "last_pub": "2026-04-14 06:00:00.518000+00:00",
+   "value": 16814956.9,
+   "currency": "EUR",
    "cpvs": [
     "45211340"
    ],
@@ -13928,6 +14506,8 @@
    "title": "Het Oosterland, Woonrijp maken Deelgebied 8 te Mijdrecht",
    "first_pub": "2026-11-19 23:00:00+00:00",
    "last_pub": "2026-11-20 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45220000"
    ],
@@ -13944,6 +14524,8 @@
    "title": "Sverige – Installation av hissar och rulltrappor – Ramavtal - Replacementhissar och Modernisering av hissar",
    "first_pub": "2026-06-26 00:00:00+00:00",
    "last_pub": "2026-10-21 10:11:57.241595+00:00",
+   "value": 50000000.0,
+   "currency": "SEK",
    "cpvs": [
     "45313000",
     "45259900",
@@ -13962,6 +14544,8 @@
    "title": "Sverige – Svetsutrustning – Svetsbås",
    "first_pub": "2026-08-13 00:00:00+00:00",
    "last_pub": "2026-08-14 06:09:09.836402+00:00",
+   "value": 650000.0,
+   "currency": "SEK",
    "cpvs": [
     "45420000",
     "44315200",
@@ -13981,6 +14565,8 @@
    "title": "EWS Replacement Boiler Works in Coláiste Cois Suire, Mooncoin, Co Kilkenny",
    "first_pub": "2026-08-31 10:07:00+00:00",
    "last_pub": "2026-09-01 00:00:00+00:00",
+   "value": 195000.0,
+   "currency": "EUR",
    "cpvs": [
     "45351000",
     "51120000",
@@ -14001,6 +14587,8 @@
    "title": "Værktøjsudbud (1)",
    "first_pub": "2026-07-30 00:00:00+00:00",
    "last_pub": "2026-10-12 00:00:00+00:00",
+   "value": 14000000.0,
+   "currency": "DKK",
    "cpvs": [
     "44532000",
     "44512940",
@@ -14058,6 +14646,8 @@
    "title": "RCH688 - Cold Water Booster Pump Installations",
    "first_pub": "2026-08-21 00:00:00+00:00",
    "last_pub": "2026-11-17 00:00:00+00:00",
+   "value": null,
+   "currency": "GBP",
    "cpvs": [
     "45332200",
     "50511000",
@@ -14077,6 +14667,8 @@
    "title": "Lietuva – Vamzdžių tiesimo darbai – Šilumos tiekimo tinklų klojimo darbai",
    "first_pub": "2026-07-27 00:00:00+00:00",
    "last_pub": "2026-11-20 00:00:00+00:00",
+   "value": 2000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45231110"
    ],
@@ -14093,6 +14685,8 @@
    "title": "Lietuva – Vamzdynų, ryšių ir elektros energijos tiekimo linijų, greitkelių, kelių, aerodromų ir geležinkelių statybos darbai; paviršių lyginimo darbai – Greičio valdymo ir įspėjimo sistemos įrengimas valstybinės reikšmės kelio A5 ruože nuo 57 iki 94 km",
    "first_pub": "2026-09-23 00:00:00+00:00",
    "last_pub": "2026-11-10 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45230000",
     "42965000"
@@ -14110,6 +14704,8 @@
    "title": "Elektrodu ūdenssildāmā katla uzstādīšana biokurināmā katlu mājā Rīgā, Meirānu ielā 10",
    "first_pub": "2026-06-17 00:00:00+00:00",
    "last_pub": "2026-06-17 00:00:00+00:00",
+   "value": 1500000.0,
+   "currency": "EUR",
    "cpvs": [
     "71242000-6",
     "31711140-6",
@@ -14133,6 +14729,8 @@
    "title": "Gāzes apkures katla nomaiņa Rēzeknes valstspilsētas pašvaldības pārvaldes “Sociālais dienests” struktūrvienībā Patversme",
    "first_pub": "2026-09-07 00:00:00+00:00",
    "last_pub": "2026-09-07 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45220000-5",
     "45333000-0",
@@ -14156,6 +14754,8 @@
    "title": "31194052: Vernieuwingsopgave Verkeersbrug Dordrecht",
    "first_pub": "2026-06-20 22:00:00+00:00",
    "last_pub": "2026-09-23 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45262330",
     "45221119",
@@ -14181,6 +14781,8 @@
    "title": "Dostawa i montażu urządzeń zapewniających dostępność w budynkach uczelni",
    "first_pub": "2026-08-07 11:18:04.789534+00:00",
    "last_pub": "2026-09-29 08:55:46.754327+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45233161-5",
     "19520000-7",
@@ -14201,6 +14803,8 @@
    "title": "Suomi – Maa-, tie- ja vesirakennustöiden ja muiden rakennustöiden kokonais- tai osaurakat – Saukonlaituri ja liittyvät kadut, vaihe 1, kokonaisurakka",
    "first_pub": "2026-04-10 00:00:00+00:00",
    "last_pub": "2026-06-29 00:00:00+00:00",
+   "value": 15000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45200000"
    ],
@@ -14217,6 +14821,8 @@
    "title": "Solhøy omsorgsboliger - Samspill til totalentreprise",
    "first_pub": "2019-05-01 10:00:00+00:00",
    "last_pub": "2019-05-01 10:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -14233,6 +14839,8 @@
    "title": "Primary standard for calibration of gas flow meters (pVTt system)",
    "first_pub": "2023-12-13 14:49:06+00:00",
    "last_pub": "2023-12-13 14:49:06+00:00",
+   "value": 6000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45231000",
     "38430000",
@@ -14299,6 +14907,8 @@
    "title": "România – Lucrări de reparaţii generale şi de renovare – Acord-cadru de lucrări de „Reparații și întreținere a imobilelor deținute în proprietate sau aflate în administrarea Municipiului Timișoara, precum și a infrastructurii din incinta lor”",
    "first_pub": "2026-05-18 00:00:00+00:00",
    "last_pub": "2026-06-11 00:00:00+00:00",
+   "value": 50470580.17,
+   "currency": "RON",
    "cpvs": [
     "45453000",
     "45400000",
@@ -14321,6 +14931,8 @@
    "title": "Polska – System telemetryczny – Modernizacja oraz uruchomienie inteligentnej sieci wodociągowej w Gminie Suchożebry",
    "first_pub": "2026-06-05 00:00:00+00:00",
    "last_pub": "2026-09-07 00:00:00+00:00",
+   "value": 1853690.0,
+   "currency": "PLN",
    "cpvs": [
     "72212200",
     "48326100",
@@ -14348,6 +14960,8 @@
    "title": "Travaux de réhabilitation du bâtiment V120 de l'hôpital de Villeneuve de Berg",
    "first_pub": "2026-07-30 00:00:00+00:00",
    "last_pub": "2026-07-30 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45443000",
     "45431000",
@@ -14380,6 +14994,8 @@
    "title": "Herontwikkeling Servicewerkplaats Zuid, Van Graftstraat Rotterdam",
    "first_pub": "2026-11-04 23:00:00+00:00",
    "last_pub": "2026-11-05 00:00:00+00:00",
+   "value": 22000000.0,
+   "currency": "EUR",
    "cpvs": [
     "71310000",
     "45000000",
@@ -14407,6 +15023,8 @@
    "title": "Sverige – Maskintekniska installationer – Nitrogen recovery",
    "first_pub": "2026-09-11 00:00:00+00:00",
    "last_pub": "2026-09-11 12:05:34+00:00",
+   "value": 6000000.0,
+   "currency": "SEK",
    "cpvs": [
     "39350000",
     "51514110",
@@ -14429,6 +15047,8 @@
    "title": "ARN Renovering rulltrappa T3",
    "first_pub": "2026-06-29 15:03:19.077000+00:00",
    "last_pub": "2026-10-08 07:40:13.651153+00:00",
+   "value": 2500000.0,
+   "currency": "SEK",
    "cpvs": [
     "42419530",
     "45313200",
@@ -14447,6 +15067,8 @@
    "title": "Sverige – Larmsystem – Mobila trygghetslarm i ordinärt boende",
    "first_pub": "2026-08-18 00:00:00+00:00",
    "last_pub": "2026-11-12 09:12:36.103848+00:00",
+   "value": 15000000.0,
+   "currency": "SEK",
    "cpvs": [
     "64216000",
     "38822000",
@@ -14469,6 +15091,8 @@
    "title": "Sverige – Centrifuger – Centrifug och styrskåp - Hudiksvalls kommun",
    "first_pub": "2026-09-15 00:00:00+00:00",
    "last_pub": "2026-10-20 00:00:00+00:00",
+   "value": 1500000.0,
+   "currency": "SEK",
    "cpvs": [
     "50530000",
     "51110000",
@@ -14488,6 +15112,8 @@
    "title": "Ireland – Inspection of ventilation system – Galway City Council - Single Party Framework for the provision of Heat Pump and Ventilation servicing and maintenance of social housing.",
    "first_pub": "2026-07-10 00:00:00+00:00",
    "last_pub": "2026-07-10 02:22:00+00:00",
+   "value": 500000.0,
+   "currency": "EUR",
    "cpvs": [
     "45331210",
     "42533000",
@@ -14509,6 +15135,8 @@
    "title": "The Upgrade of Playpark at Buchannon Villas, Omagh",
    "first_pub": "2026-09-08 13:23:00+00:00",
    "last_pub": "2026-09-08 13:23:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "43325000",
     "45210000",
@@ -14533,6 +15161,8 @@
    "title": "Nashornanlage - Gerüstarbeiten",
    "first_pub": "2026-07-08 00:00:00+00:00",
    "last_pub": "2026-07-08 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "44000000",
     "43000000",
@@ -14552,6 +15182,8 @@
    "title": "Pořízení dvou autonomních koláren a jejich umístění na vybraná místa ve Středočeském kraji",
    "first_pub": "2026-09-20 22:00:00+00:00",
    "last_pub": "2026-09-20 22:00:00+00:00",
+   "value": 3167768.0,
+   "currency": "CZK",
    "cpvs": [
     "72318000",
     "72267100",
@@ -14578,6 +15210,8 @@
    "title": "Door Entry System Reactive Repairs",
    "first_pub": "2026-07-20 00:00:00+00:00",
    "last_pub": "2026-07-20 00:00:00+00:00",
+   "value": null,
+   "currency": "GBP",
    "cpvs": [
     "71000000",
     "45421131",
@@ -14599,6 +15233,8 @@
    "title": "EDC/2025/4295 - Technical Equipment Maintenance Contract",
    "first_pub": "2026-10-15 00:00:00+00:00",
    "last_pub": "2026-10-15 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "80211000",
     "80210000",
@@ -14626,6 +15262,8 @@
    "title": "France – Travaux de signalisation ferroviaire – Travaux de signalisation Ferroviaire du SMR T13 Phase 2",
    "first_pub": "2026-08-11 00:00:00+00:00",
    "last_pub": "2026-09-14 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "48140000",
     "45315600",
@@ -14646,6 +15284,8 @@
    "title": "Sverige – Anläggningsarbete – Totalentreprenad i partnering - Nytt gymnasium",
    "first_pub": "2026-10-16 00:00:00+00:00",
    "last_pub": "2026-10-16 00:00:00+00:00",
+   "value": 600000000.0,
+   "currency": "SEK",
    "cpvs": [
     "45331000",
     "45310000",
@@ -14670,6 +15310,8 @@
    "title": "België – Elektrotechnische installatiewerken – Raamovereenkomst voor de uitrol, beheer en onderhoud van CCTV in het ambtsgebied van De Vlaamse Waterweg",
    "first_pub": "2026-10-06 00:00:00+00:00",
    "last_pub": "2026-11-09 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "32323000-3",
     "50343000-1",
@@ -14717,6 +15359,8 @@
    "title": "Deutschland – Installation von Aufzügen – Aufzugsanlagen Neubau und Bestandsbau",
    "first_pub": "2026-06-11 00:00:00+00:00",
    "last_pub": "2026-08-21 00:00:00+00:00",
+   "value": 139780.0,
+   "currency": "EUR",
    "cpvs": [
     "50750000",
     "45313100",
@@ -14737,6 +15381,8 @@
    "title": "Haus 46, Neubau Zentrum für Seelische Gesundheit (ZSG), Los 3520 - Bodenbeschichtung Tiefgarage",
    "first_pub": "2026-09-28 00:00:00+00:00",
    "last_pub": "2026-09-30 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45215100"
    ],
@@ -14753,6 +15399,8 @@
    "title": "HS MW, Neubau-Bibliothek",
    "first_pub": "2026-10-07 00:00:00+00:00",
    "last_pub": "2026-10-08 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "48921000",
     "45300000"
@@ -14770,6 +15418,8 @@
    "title": "Dostawa agregatu chłodniczego wraz z wymianą instalacji chłodniczej \nna lodowisku w Siedlcach",
    "first_pub": "2026-07-29 07:25:25.839021+00:00",
    "last_pub": "2026-10-13 07:19:51.102779+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "80531200-7",
     "44621200-1",
@@ -14795,6 +15445,8 @@
    "title": "Valkean ruusun koulun laajennus kvr-urakkana",
    "first_pub": "2025-04-16 07:05:06.872000+00:00",
    "last_pub": "2025-09-06 15:05:01.615000+00:00",
+   "value": 5589000.0,
+   "currency": "EUR",
    "cpvs": [
     "45210000",
     "45000000"
@@ -14812,6 +15464,8 @@
    "title": "Kevytrakenteisen hallin rakentaminen Riikinnevan bio- ja kiertotalousterminaalin kentälle, KVR-urakka",
    "first_pub": "2025-06-26 10:03:53.494000+00:00",
    "last_pub": "2025-06-26 10:03:53.494000+00:00",
+   "value": 400000.0,
+   "currency": "EUR",
    "cpvs": [
     "45213260",
     "45000000"
@@ -14829,6 +15483,8 @@
    "title": "Paloilmoitin- ja turvavalaistusjärjestelmän rakentaminen / Lammenkatu 18, Outokumpu",
    "first_pub": "2026-06-03 13:30:58.847000+00:00",
    "last_pub": "2026-09-23 10:52:23.250000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45312100"
    ],
@@ -14845,6 +15501,8 @@
    "title": "Päällystemerkintäurakka 2026",
    "first_pub": "2026-07-17 07:56:33.306000+00:00",
    "last_pub": "2026-07-17 10:01:47.084000+00:00",
+   "value": 350000.0,
+   "currency": "EUR",
    "cpvs": [
     "45233000",
     "45232000",
@@ -14863,6 +15521,8 @@
    "title": "22500 Hunndalen - ny ungdomsskole - Dialogkonferanse",
    "first_pub": "2025-01-31 12:47:33+00:00",
    "last_pub": "2025-01-31 12:47:33+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45100000",
     "71400000",
@@ -14899,6 +15559,8 @@
    "title": "Oppføring av nytt internat ved Solør vgs.",
    "first_pub": "2026-05-26 06:19:33+00:00",
    "last_pub": "2026-06-17 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45210000",
     "45214500",
@@ -14929,6 +15591,8 @@
    "title": "Ny sjukeheim Bråvolltunet",
    "first_pub": "2026-08-28 14:45:46+00:00",
    "last_pub": "2026-10-19 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45310000",
     "45330000",
@@ -14966,6 +15630,8 @@
    "title": "Innkjøp AV utstyr Mosjøen vgs",
    "first_pub": "2026-10-02 08:29:05+00:00",
    "last_pub": "2026-10-27 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45200000",
     "38650000",
@@ -15032,6 +15698,8 @@
    "title": "Construction du nouveau bâtiment du SAMU / SMUR du CHU Grenoble Alpes",
    "first_pub": "2026-05-22 00:00:00+00:00",
    "last_pub": "2026-06-24 00:00:00+00:00",
+   "value": 11300000.0,
+   "currency": "EUR",
    "cpvs": [
     "45443000",
     "45210000",
@@ -15061,6 +15729,8 @@
    "title": "România – Dispozitive şi instrumente pentru blocul operator – Sistem integrat pentru digitalizarea, trasabilitatea și managementul reprocesarii instrumentarului chirurgical și a dispozitivelor medicale în Unitatea Centrală de Sterilizare și Blocul Operator precum si achizitionarea de instrumentar chirurgical compatibil cu sistemul ”",
    "first_pub": "2026-05-27 00:00:00+00:00",
    "last_pub": "2026-05-27 00:00:00+00:00",
+   "value": 13400211.24,
+   "currency": "RON",
    "cpvs": [
     "80320000",
     "48900000",
@@ -15084,6 +15754,8 @@
    "title": "Proposta di Partenariato Pubblico Privato per l’efficientamento energetico del patrimonio immobiliare di Edilizia Residenziale Pubblica (ERP) di proprietà dello I.A.C.P. di Catania, attraverso il ricorso alla Misura PNRR REPowerEU Missione 7 - Investimento 17 - per n. 7 edifici ERP",
    "first_pub": "2026-03-17 07:00:00.153000+00:00",
    "last_pub": "2026-04-21 06:00:00.813000+00:00",
+   "value": 17089850.8,
+   "currency": "EUR",
    "cpvs": [
     "45211340"
    ],
@@ -15100,6 +15772,8 @@
    "title": "Portugal – Construção de linhas para o transporte de electricidade – Reformulação / Implementação da Rede de Média Tensão 30 kV do Porto de Leixões",
    "first_pub": "2026-04-27 00:00:00+00:00",
    "last_pub": "2026-10-09 00:00:00+00:00",
+   "value": 7000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45231400"
    ],
@@ -15116,6 +15790,8 @@
    "title": "Polska – Roboty budowlane w zakresie układania chodników i asfaltowania – Przebudowa DP 5336W – ul. Godowskiej w Radomiu w zakresie budowy chodnika w ramach zadania „Rozwój infrastruktury mobilności miejskiej na terenie Obszaru Funkcjonalnego Radomia – Etap I”",
    "first_pub": "2026-06-05 00:00:00+00:00",
    "last_pub": "2026-09-14 00:00:00+00:00",
+   "value": 1015578.91,
+   "currency": "PLN",
    "cpvs": [
     "45316110",
     "45310000",
@@ -15135,6 +15811,8 @@
    "title": "România – Sisteme Scada sau sisteme echivalente – BC-CF-01 Furnizare echipamente si dispecerat SCADA",
    "first_pub": "2026-02-09 00:00:00+00:00",
    "last_pub": "2026-02-11 00:00:00+00:00",
+   "value": 23490975.0,
+   "currency": "RON",
    "cpvs": [
     "72212960",
     "51611100",
@@ -15155,6 +15833,8 @@
    "title": "Polska – Roboty budowlane – Roboty w zakresie bieżącego utrzymania dróg na terenie Miasta Szczecin w zakresie robót nawierzchniowych w latach 2026 -2029",
    "first_pub": "2026-06-02 00:00:00+00:00",
    "last_pub": "2026-07-10 00:00:00+00:00",
+   "value": 27463044.86,
+   "currency": "PLN",
    "cpvs": [
     "45233141",
     "45000000"
@@ -15172,6 +15852,8 @@
    "title": "Polska – Roboty budowlane w zakresie lotnisk, pasów startowych i placów manewrowych – Rozbudowa płyty PPS-5C wraz z wyburzeniami i budową bramy nr 14 Lotniska Chopina w Warszawie",
    "first_pub": "2026-07-02 00:00:00+00:00",
    "last_pub": "2026-09-07 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45235000"
    ],
@@ -15188,6 +15870,8 @@
    "title": "Italia – Lavori generali di costruzione di edifici – Manutentore Unico Accordo Quadro 2026-2028",
    "first_pub": "2026-09-16 00:00:00+00:00",
    "last_pub": "2026-09-17 06:00:00.167000+00:00",
+   "value": 107764040.0,
+   "currency": "EUR",
    "cpvs": [
     "45210000"
    ],
@@ -15204,6 +15888,8 @@
    "title": "France – Équipement d'atelier – Acquisition des fournitures pour les ateliers",
    "first_pub": "2026-09-24 00:00:00+00:00",
    "last_pub": "2026-09-24 00:00:00+00:00",
+   "value": 4300000.0,
+   "currency": "EUR",
    "cpvs": [
     "45430000",
     "18143000",
@@ -15233,6 +15919,8 @@
    "title": "France – Travaux de construction d'immeubles collectifs – TARNOS - MADELEINE RIFFAUD - Construction de 89 logements dans un ensemble immobilier de 122 logements à TARNOS (40220)",
    "first_pub": "2026-10-06 00:00:00+00:00",
    "last_pub": "2026-10-06 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45442100",
     "45432111",
@@ -15266,6 +15954,8 @@
    "title": "Suomi – Rakennustyöt – Osallistumispyyntö: Malminkartanon sydän, koulu ja kirjastokampus, projektinjohtourakoitsijan hankinta",
    "first_pub": "2026-11-20 00:00:00+00:00",
    "last_pub": "2026-11-20 06:05:15.094000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -15282,6 +15972,8 @@
    "title": "Sverige – Drift av reningsverk – Hyresupphandling av pilotanläggning för vattenåtervinning",
    "first_pub": "2026-10-14 00:00:00+00:00",
    "last_pub": "2026-10-14 05:15:14+00:00",
+   "value": 15000000.0,
+   "currency": "SEK",
    "cpvs": [
     "42912350",
     "42912330",
@@ -15306,6 +15998,8 @@
    "title": "Service av badvattenrening",
    "first_pub": "2026-08-23 13:01:28.233086+00:00",
    "last_pub": "2026-11-03 12:40:09.725451+00:00",
+   "value": 4000000.0,
+   "currency": "SEK",
    "cpvs": [
     "50700000",
     "50500000",
@@ -15328,6 +16022,8 @@
    "title": "Ombyggnad försedimentsbassänger, Höganäs ARV",
    "first_pub": "2026-10-06 22:00:00+00:00",
    "last_pub": "2026-10-07 08:40:45.327000+00:00",
+   "value": 6000000.0,
+   "currency": "SEK",
    "cpvs": [
     "45262700",
     "45232454",
@@ -15349,6 +16045,8 @@
    "title": "Hyra av byggmaskiner, liftar och bodar",
    "first_pub": "2026-10-12 09:40:55.386673+00:00",
    "last_pub": "2026-10-13 00:00:00+00:00",
+   "value": 5600000.0,
+   "currency": "SEK",
    "cpvs": [
     "43320000",
     "44211100",
@@ -15368,6 +16066,8 @@
    "title": "Dynamic Purchasing System for Repairs and Maintenance 2026 - 31(36)",
    "first_pub": "2026-07-13 00:00:00+00:00",
    "last_pub": "2026-07-13 00:00:00+00:00",
+   "value": 48150000.0,
+   "currency": "GBP",
    "cpvs": [
     "90919200",
     "90911100",
@@ -15450,6 +16150,8 @@
    "title": "Rensavskiljningsutrustning för slam till Skebäcksverket",
    "first_pub": "2026-10-12 06:06:44.817000+00:00",
    "last_pub": "2026-10-12 06:06:44.817000+00:00",
+   "value": 2000000.0,
+   "currency": "SEK",
    "cpvs": [
     "65130000",
     "45252200",
@@ -15469,6 +16171,8 @@
    "title": "Servei i subministrament per a la reposició del deflactor, corona i altres elements metàl·lics del decantador secundari de l'EDAR de Begudà",
    "first_pub": "2026-07-30 10:18:12.196000+00:00",
    "last_pub": "2026-07-30 10:18:12.196000+00:00",
+   "value": 49370.0,
+   "currency": "EUR",
    "cpvs": [
     "50000000-5",
     "45223100-7",
@@ -15487,6 +16191,8 @@
    "title": "België – Installeren van signalisatie-uitrusting – AWV/VW/2026/2_Nieuwbouw, aanpassingen, wegname en onderhoud van biflashes en verkeersborden met veranderlijke informatie (zone 30) in schoolomgevingen langs gewestwegen in Vlaanderen",
    "first_pub": "2026-08-06 00:00:00+00:00",
    "last_pub": "2026-09-01 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "34996000-5",
     "72212100-0",
@@ -15510,6 +16216,8 @@
    "title": "Lichttechnik // Station Beheizen",
    "first_pub": "2026-07-03 00:00:00+00:00",
    "last_pub": "2026-07-03 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45315100-9",
     "31520000-7",
@@ -15530,6 +16238,8 @@
    "title": "Erschließung B-Plan Nr. 33.1 \"Straße der Jugend\" Stadt Sassnitz Los 2 Regenwasser",
    "first_pub": "2026-08-18 00:00:00+00:00",
    "last_pub": "2026-08-18 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "71",
     "45",
@@ -15549,6 +16259,8 @@
    "title": "VE460.2 Aufzug BA 3",
    "first_pub": "2026-08-24 00:00:00+00:00",
    "last_pub": "2026-08-26 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45313100",
     "42417000",
@@ -15567,6 +16279,8 @@
    "title": "Stadt Bochum: Totalunternehmerleistungen / Totalübernehmerleistungen Neubau Gesamtschule Berliner Straße, Bochum-Wattenscheid",
    "first_pub": "2026-10-01 00:00:00+00:00",
    "last_pub": "2026-10-28 00:00:00+00:00",
+   "value": 90000000.0,
+   "currency": "EUR",
    "cpvs": [
     "71320000",
     "71240000",
@@ -15586,6 +16300,8 @@
    "title": "Karhulan uusi päiväkoti, sähköurakka",
    "first_pub": "2025-04-13 12:05:04.673000+00:00",
    "last_pub": "2025-08-13 03:05:03.623000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45210000",
     "45200000"
@@ -15603,6 +16319,8 @@
    "title": "Suomi – Kuorma-autojen vuokraus kuljettajan kanssa – Kone- ja kuljetuspalveluiden dynaaminen hankintajärjestelmä",
    "first_pub": "2026-03-10 00:00:00+00:00",
    "last_pub": "2026-03-10 03:05:02.334000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "60181000",
     "45520000"
@@ -15620,6 +16338,8 @@
    "title": "Cable handling equipment",
    "first_pub": "2026-04-19 07:05:07.103000+00:00",
    "last_pub": "2026-10-29 04:05:05.623000+00:00",
+   "value": 2000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45350000",
     "42418000",
@@ -15638,6 +16358,8 @@
    "title": "Suomi – Purkutyöt – 931533 HUSK Haitallisten aineiden purkutöiden hankinta",
    "first_pub": "2026-05-21 00:00:00+00:00",
    "last_pub": "2026-09-25 03:05:06.152000+00:00",
+   "value": 3000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45262660",
     "45111300"
@@ -15655,6 +16377,8 @@
    "title": "931525 HUSK Sprinklerijärjestelmien hankinta",
    "first_pub": "2026-05-24 07:05:03.937000+00:00",
    "last_pub": "2026-08-27 02:05:04.273000+00:00",
+   "value": 20000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45343230"
    ],
@@ -15671,6 +16395,8 @@
    "title": "Suomi – Rakennustyöt – Ennakkoilmoitus: Rikhardinkadun kirjaston perusparannus, projektinjohtourakka",
    "first_pub": "2026-06-02 00:00:00+00:00",
    "last_pub": "2026-06-02 03:05:04.530000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -15687,6 +16413,8 @@
    "title": "Osallistumispyyntö, Turvajärjestelmät Keravan toimipiste",
    "first_pub": "2026-07-27 13:02:36.581000+00:00",
    "last_pub": "2026-07-27 13:02:36.581000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "51900000",
     "50610000",
@@ -15714,6 +16442,8 @@
    "title": "Sörnäisten metroaseman perusparannus PJU-hankinta",
    "first_pub": "2026-08-30 12:05:04.240000+00:00",
    "last_pub": "2026-08-31 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45400000",
     "45300000",
@@ -15734,6 +16464,8 @@
    "title": "Dov midt Rekkverkskontrakt 2026 - 2027 + opsjon (1+1)",
    "first_pub": "2026-02-20 09:09:11+00:00",
    "last_pub": "2026-05-15 00:00:00+00:00",
+   "value": 112000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45000000",
     "45300000",
@@ -15753,6 +16485,8 @@
    "title": "Varhaug skule - Energisentral - 2.gangs utlysning",
    "first_pub": "2026-05-21 10:23:19+00:00",
    "last_pub": "2026-10-28 09:35:46+00:00",
+   "value": 6000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45232000",
     "45232100",
@@ -15787,6 +16521,8 @@
    "title": "Prekvalifisering R01844 - Fjellsikring og fjellrensk",
    "first_pub": "2026-05-29 11:25:24+00:00",
    "last_pub": "2026-06-01 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "43120000",
     "45500000",
@@ -15813,6 +16549,8 @@
    "title": "Nye Valle Kultursenter - Totalentreprise – sal og scene",
    "first_pub": "2025-02-07 12:33:56+00:00",
    "last_pub": "2025-02-07 12:33:56+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45212000",
     "38000000",
@@ -15848,6 +16586,8 @@
    "title": "Anskaffelse av konsulenttjenester for atomsikkerhet, inkludert håndtering av brukt brensel, strålevern og risikovurdering",
    "first_pub": "2026-10-06 07:19:23+00:00",
    "last_pub": "2026-10-26 00:00:00+00:00",
+   "value": 30000000.0,
+   "currency": "NOK",
    "cpvs": [
     "98110000",
     "98100000",
@@ -15895,6 +16635,8 @@
    "title": "ΔΗΜΙΟΥΡΓΙΑ ΕΛΕΥΘΕΡΟΥ ΤΕΧΝΗΤΟΥ ΥΠΟΒΡΥΧΙΟΥ ΑΞΙΟΘΕΑΤΟΥ ΣΤΟ ΕΠΙΜΕΛΗΤΗΡΙΟ ΛΕΥΚΑΔΑΣ",
    "first_pub": "2026-02-12 22:00:00+00:00",
    "last_pub": "2026-02-12 22:00:00+00:00",
+   "value": 206400.0,
+   "currency": "EUR",
    "cpvs": [
     "79822500-7",
     "72263000-6",
@@ -15920,6 +16662,8 @@
    "title": "Προκήρυξη για Συντήρηση-αποκατάσταση βλαβών εγκαταστ. κλιματισμού του Πανεπιστημίου Πατρών.",
    "first_pub": "2026-09-06 21:00:00+00:00",
    "last_pub": "2026-09-06 21:00:00+00:00",
+   "value": 645161.29,
+   "currency": "EUR",
    "cpvs": [
     "50730000-1",
     "45331230-7",
@@ -15941,6 +16685,8 @@
    "title": "Polska – Hydranty – Zrównoważona gospodarka wodna w Gminie Milanów",
    "first_pub": "2026-05-08 00:00:00+00:00",
    "last_pub": "2026-10-15 00:00:00+00:00",
+   "value": 3102306.97,
+   "currency": "PLN",
    "cpvs": [
     "45332000",
     "45231100",
@@ -15963,6 +16709,8 @@
    "title": "Polska – Urządzenia medyczne – Dostawa chirurgicznego systemu robotycznego z wyposażeniem oraz wykonaniem niezbędnych prac adaptacyjno – instalacyjnych",
    "first_pub": "2026-05-12 00:00:00+00:00",
    "last_pub": "2026-10-23 00:00:00+00:00",
+   "value": 16177437.47,
+   "currency": "PLN",
    "cpvs": [
     "50421000",
     "71220000",
@@ -15983,6 +16731,8 @@
    "title": "Danmark – Bygge- og anlægsarbejder – Udbud af fuldskalaløsning til rensning af PFAS og arsen i perkolat og afværgevand fra Skibstrup Affaldscenter",
    "first_pub": "2026-06-08 00:00:00+00:00",
    "last_pub": "2026-06-08 00:00:00+00:00",
+   "value": 25000000.0,
+   "currency": "DKK",
    "cpvs": [
     "90481000",
     "90420000",
@@ -16003,6 +16753,8 @@
    "title": "Sallilan uusi koulu- ja päiväkotirakennus",
    "first_pub": "2026-11-05 06:36:25.072000+00:00",
    "last_pub": "2026-11-05 06:36:25.072000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -16019,6 +16771,8 @@
    "title": "Kylanläggning Styr- och övervakningssystem",
    "first_pub": "2026-08-09 10:58:11.668627+00:00",
    "last_pub": "2026-10-20 13:25:59.768132+00:00",
+   "value": 2000000.0,
+   "currency": "SEK",
    "cpvs": [
     "48921000",
     "51900000",
@@ -16038,6 +16792,8 @@
    "title": "ΥΔΠ(5)/016/2026 ΠΡΟΣΘΗΚΗ ΟΡΟΦΩΝ ΣΤΟ ΚΤΗΡΙΟ ΤΗΣ ΚΛΙΝΙΚΗΣ ΑΠΟΚΑΤΑΣΤΑΣΗΣ ΤΟΥ ΤΕΧΝΟΛΟΓΙΚΟΥ ΠΑΝΕΠΙΣΤΗΜΙΟΥ ΚΥΠΡΟΥ",
    "first_pub": "2026-10-14 08:18:28+00:00",
    "last_pub": "2026-10-14 08:18:28+00:00",
+   "value": 2415000.0,
+   "currency": "EUR",
    "cpvs": [
     "45215130",
     "45214400"
@@ -16055,6 +16811,8 @@
    "title": "Ireland – Hospital facilities construction work – Works Contract for Proposed Modular Expansions and Internal Refurbishment Works to Emergency Department at Beaumont Hospital",
    "first_pub": "2026-07-20 00:00:00+00:00",
    "last_pub": "2026-07-20 02:10:00+00:00",
+   "value": 7000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45223800",
     "45215140",
@@ -16075,6 +16833,8 @@
    "title": "Ireland – Rescue dinghies – The Provision of Rescue and Emergency Response Equipment and Systems in Eight (8) Lots to Cork College of FET",
    "first_pub": "2026-07-21 00:00:00+00:00",
    "last_pub": "2026-10-23 00:00:00+00:00",
+   "value": 3000000.0,
+   "currency": "EUR",
    "cpvs": [
     "48190000",
     "18100000",
@@ -16104,6 +16864,8 @@
    "title": "T26-072ENV Replacement Boilerhouse Control Panel at Riversdale Leisure Centre",
    "first_pub": "2026-08-27 08:46:00+00:00",
    "last_pub": "2026-08-27 08:46:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "31211110",
     "45331110",
@@ -16125,6 +16887,8 @@
    "title": "Danmark – Godsbehandling, -oplagring og hermed beslægtet virksomhed – Udbud af kontrakt om anskaffelse af lager- og logistikløsning for byggeprojekt ved Terminal 3 Airside (1)",
    "first_pub": "2026-03-13 00:00:00+00:00",
    "last_pub": "2026-07-17 00:00:00+00:00",
+   "value": 7500000.0,
+   "currency": "DKK",
    "cpvs": [
     "79991000",
     "72212430",
@@ -16151,6 +16915,8 @@
    "title": "Lauvstad vassverk",
    "first_pub": "2026-05-29 06:59:58+00:00",
    "last_pub": "2026-10-14 00:00:00+00:00",
+   "value": 8000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45250000",
     "45231000",
@@ -16190,6 +16956,8 @@
    "title": "Travaux d'installation de piscine - bassin en inox à exécuter dans l’intérêt de la construction du Lycée Michel Lucius à Luxembourg-Kirchberg - Lycée + Sport",
    "first_pub": "2026-08-29 07:17:24+00:00",
    "last_pub": "2026-08-29 07:17:24+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "43324100",
     "45212212"
@@ -16207,6 +16975,8 @@
    "title": "II. VS Ružín I. - rekonštrukcia ovládacích prvkov v tlakovej komore",
    "first_pub": "2026-09-23 22:00:00+00:00",
    "last_pub": "2026-09-23 22:00:00+00:00",
+   "value": 294664.4,
+   "currency": "EUR",
    "cpvs": [
     "45259000-7",
     "45246410-0",
@@ -16225,6 +16995,8 @@
    "title": "Āra lifta izbūve Ādažu vidusskolas ēkā Gaujas ielā 30, Ādažos",
    "first_pub": "2026-07-17 00:00:00+00:00",
    "last_pub": "2026-07-17 00:00:00+00:00",
+   "value": 344000.0,
+   "currency": "EUR",
    "cpvs": [
     "42416100-6",
     "45313000-4",
@@ -16243,6 +17015,8 @@
    "title": "Būvprojekta izstrāde, autoruzraudzība un būvdarbi VSAC ,,Latgale’’ filiālē ,,Kalkūni’’",
    "first_pub": "2026-08-20 00:00:00+00:00",
    "last_pub": "2026-08-20 00:00:00+00:00",
+   "value": 2242873.0,
+   "currency": "EUR",
    "cpvs": [
     "71242000-6",
     "71000000-8",
@@ -16262,6 +17036,8 @@
    "title": "Magnētiskās rezonanses iekārtas piegāde SIA “Liepājas reģionālās slimnīca” vajadzībām",
    "first_pub": "2026-09-06 00:00:00+00:00",
    "last_pub": "2026-09-06 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45215143-1",
     "50400000-9",
@@ -16280,6 +17056,8 @@
    "title": "Digitālās rentgeniekārtas piegāde un uzstādīšana",
    "first_pub": "2026-09-11 00:00:00+00:00",
    "last_pub": "2026-09-11 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "50421000-2",
     "45000000-7",
@@ -16298,6 +17076,8 @@
    "title": "Rentgena iekārtas piegāde un uzstādīšana filiālē “Iļģuciems” ES projekta “Infrastruktūras attīstība modernizējot medicīnas tehnoloģijas SIA “Rīgas veselības centrs”” ietvaros",
    "first_pub": "2026-10-07 00:00:00+00:00",
    "last_pub": "2026-10-07 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000-7",
     "33111000-1"
@@ -16315,6 +17095,8 @@
    "title": "31070569: Aankondiging van een wijziging extra CCTV camera's en herpositioneren VOS",
    "first_pub": "2026-06-15 22:00:00+00:00",
    "last_pub": "2026-06-16 00:00:00+00:00",
+   "value": 405131.0,
+   "currency": "EUR",
    "cpvs": [
     "45262700",
     "45259000",
@@ -16336,6 +17118,8 @@
    "title": "Aanschaf en onderhoud Magazijnstellingmateriaal en aanschaf Geautomatiseerde opslagsystemen",
    "first_pub": "2026-08-22 22:00:00+00:00",
    "last_pub": "2026-08-24 00:00:00+00:00",
+   "value": 26830528.13,
+   "currency": "EUR",
    "cpvs": [
     "63122000",
     "42965110-2",
@@ -16365,6 +17149,8 @@
    "title": "(233/2024) Execució de les obres del projecte executiu per la reforma i ampliació de la instal·lació de biomassa, xarxa de calor i subestacions d'intercanvi per l'escola Gira-Sol i l'Ajuntament de Montmajor, de climatització de la Sala Polivalent i l'automatització i control del conjunt",
    "first_pub": "2026-10-05 08:46:10.603000+00:00",
    "last_pub": "2026-10-05 08:46:10.603000+00:00",
+   "value": 236896.57,
+   "currency": "EUR",
    "cpvs": [
     "45331110-0",
     "45331100-7",
@@ -16383,6 +17169,8 @@
    "title": "Umbau und Erweiterung der Katharinengrundschule in Straelen - Heizung, Klima, Sanitär",
    "first_pub": "2026-08-13 00:00:00+00:00",
    "last_pub": "2026-10-26 00:00:00+00:00",
+   "value": 553628.0,
+   "currency": "EUR",
    "cpvs": [
     "45332400",
     "45331000",
@@ -16401,6 +17189,8 @@
    "title": "MSR-Anlagen",
    "first_pub": "2026-09-07 00:00:00+00:00",
    "last_pub": "2026-10-26 00:00:00+00:00",
+   "value": 199841.7,
+   "currency": "EUR",
    "cpvs": [
     "48921000",
     "45315700"
@@ -16418,6 +17208,8 @@
    "title": "Energieverwertung Schwaben gKU, Heizung, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude",
    "first_pub": "2026-10-08 00:00:00+00:00",
    "last_pub": "2026-10-09 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45331110",
     "45331000",
@@ -16442,6 +17234,8 @@
    "title": "TIPA / Kauramäen päiväkotikoulu + liikuntasali",
    "first_pub": "2026-03-15 10:05:05.040000+00:00",
    "last_pub": "2026-11-19 04:05:01.566000+00:00",
+   "value": 14815000.0,
+   "currency": "EUR",
    "cpvs": [
     "45000000"
    ],
@@ -16458,6 +17252,8 @@
    "title": "Musiikkitalon IV-koneiden puhaltimien uusiminen",
    "first_pub": "2026-03-20 09:46:03.184000+00:00",
    "last_pub": "2026-03-20 09:46:03.184000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "42520000",
     "45331200"
@@ -16475,6 +17271,8 @@
    "title": "M051 Papirmagasin til nytt Munchmuseum.",
    "first_pub": "2018-09-17 10:00:00+00:00",
    "last_pub": "2018-09-17 10:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -16491,6 +17289,8 @@
    "title": "Markedsdialog – Byggentreprise for Renseanlegg for Tønsberg Renseanlegg IKS og Sandefjord kommune",
    "first_pub": "2026-07-31 13:33:21+00:00",
    "last_pub": "2026-07-31 13:33:21+00:00",
+   "value": 851000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45252000",
     "45300000",
@@ -16533,6 +17333,8 @@
    "title": "E0011EBE - Entreprise - Hordvik skole, Utomhusplan",
    "first_pub": "2026-09-01 14:24:32+00:00",
    "last_pub": "2026-09-01 14:24:32+00:00",
+   "value": 4000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45233220",
     "45233000",
@@ -16586,6 +17388,8 @@
    "title": "EL-26-08 Totalentreprise for nytt tilbygg ved Vestad skole",
    "first_pub": "2026-10-07 09:47:16+00:00",
    "last_pub": "2026-10-08 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45260000",
     "45223000",
@@ -16612,6 +17416,8 @@
    "title": "Contrato mixto, suministro y servicios, por lotes, consistente en el Apoyo Técnico a la organización de las Grandes Fiestas de julio 2026, de Puerto de la Cruz",
    "first_pub": "2026-06-07 22:00:00+00:00",
    "last_pub": "2026-06-07 22:00:00+00:00",
+   "value": 308294.0,
+   "currency": "EUR",
    "cpvs": [
     "39110000",
     "34928200",
@@ -16643,6 +17449,8 @@
    "title": "Suministro e instalación de estructura de escalada artificial interior (SAE), con puntos de protección (rocódromo) y módulo de muro de escalada en el polideportivo municipal de Villarcayo.",
    "first_pub": "2026-10-22 22:00:00+00:00",
    "last_pub": "2026-10-22 22:00:00+00:00",
+   "value": 39999.81,
+   "currency": "EUR",
    "cpvs": [
     "43325000",
     "37440000",
@@ -16662,6 +17470,8 @@
    "title": "Ireland – Construction work – TR3983 - SUPPLY OF ELECTRIC VEHICLE CHARGERS AND PAY AS YOU GO METERS (ROI)",
    "first_pub": "2026-02-04 00:00:00+00:00",
    "last_pub": "2026-02-04 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45310000",
     "45200000",
@@ -16685,6 +17495,8 @@
    "title": "Danmark – Bygge- og anlægsarbejder – Etablering af varmepumpe på Egå Renseanlæg",
    "first_pub": "2026-03-06 00:00:00+00:00",
    "last_pub": "2026-03-06 00:00:00+00:00",
+   "value": 50000000.0,
+   "currency": "DKK",
    "cpvs": [
     "45251200",
     "45331100",
@@ -16705,6 +17517,8 @@
    "title": "Travaux de reconstruction du collège Honoré de Balzac à Neuilly-sur-Marne. Relance Lot n°15 - Aménagements paysagers - Clôtures et portails",
    "first_pub": "2026-07-01 00:00:00+00:00",
    "last_pub": "2026-07-01 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45112700"
    ],
@@ -16721,6 +17535,8 @@
    "title": "Drevviksparken",
    "first_pub": "2026-08-28 10:57:33.322156+00:00",
    "last_pub": "2026-08-28 12:00:54.990000+00:00",
+   "value": 15000000.0,
+   "currency": "SEK",
    "cpvs": [
     "77300000",
     "77211600",
@@ -16748,6 +17564,8 @@
    "title": "Säkerhetstjänster Finnvedsbostäder AB",
    "first_pub": "2026-09-15 08:32:05.943000+00:00",
    "last_pub": "2026-11-16 13:57:18.003707+00:00",
+   "value": 12000000.0,
+   "currency": "SEK",
    "cpvs": [
     "45312100",
     "45312000",
@@ -16780,6 +17598,8 @@
    "title": "Ireland – Construction work for school buildings – New tender for an extension to Causeway Comprehensive School Kerry",
    "first_pub": "2026-10-19 00:00:00+00:00",
    "last_pub": "2026-10-19 02:20:00+00:00",
+   "value": 9000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45214230",
     "45214220",
@@ -16798,6 +17618,8 @@
    "title": "TENDER FOR THE CONSTRUCTION OF NEW PLAYPARK AT RIVERSIDE WALK, DROMORE",
    "first_pub": "2026-10-20 14:08:00+00:00",
    "last_pub": "2026-10-20 14:08:00+00:00",
+   "value": 310000.0,
+   "currency": "GBP",
    "cpvs": [
     "43325000",
     "45210000",
@@ -16822,6 +17644,8 @@
    "title": "E2 - Automasjon",
    "first_pub": "2026-02-12 21:38:59+00:00",
    "last_pub": "2026-10-19 00:00:00+00:00",
+   "value": 25000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45250000",
     "48000000",
@@ -16854,6 +17678,8 @@
    "title": "Achentoul Estate - Arichlinie & Loch Culaidh Flats - 2027-29 - Peatland ACTION - Proposed Peatland Restoration - Highland",
    "first_pub": "2026-07-07 00:00:00+00:00",
    "last_pub": "2026-07-07 00:00:00+00:00",
+   "value": null,
+   "currency": "GBP",
    "cpvs": [
     "16600000",
     "45454100",
@@ -16878,6 +17704,8 @@
    "title": "S20 Lifts - Avondale, Selwyn Morris & Galleon",
    "first_pub": "2026-10-12 23:00:00+00:00",
    "last_pub": "2026-10-13 12:11:33+00:00",
+   "value": 270000.0,
+   "currency": "GBP",
    "cpvs": [
     "42416100",
     "45313100"
@@ -16895,6 +17723,8 @@
    "title": "Dáta pre inteligentný a udržateľný rozvoj Spišského Hrhova",
    "first_pub": "2026-08-23 22:00:00+00:00",
    "last_pub": "2026-08-23 22:00:00+00:00",
+   "value": 181046.8,
+   "currency": "EUR",
    "cpvs": [
     "35125300-2",
     "35120000-1",
@@ -16920,6 +17750,8 @@
    "title": "Modifikácia diagnostického systému HCČ v EBO",
    "first_pub": "2026-09-14 22:00:00+00:00",
    "last_pub": "2026-09-14 22:00:00+00:00",
+   "value": 440000.0,
+   "currency": "EUR",
    "cpvs": [
     "48900000-7",
     "45310000-3",
@@ -16940,6 +17772,8 @@
    "title": "ACCORD-CADRE MONO ET MULTI-ATTRIBUTAIRES  À BONS DE COMMANDE ET MARCHÉS SUBSÉQUENTS –  PRESTATIONS INTELLECTUELLES",
    "first_pub": "2026-10-05 22:00:00+00:00",
    "last_pub": "2026-10-08 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "79212000",
     "45213320",
@@ -16974,6 +17808,8 @@
    "title": "Samenwerkingsovereenkomst meerjarige binnenstedelijke OV-infrastructuur binnen het Programma Instroom Nieuwe Trams Haagse Regio (INTHR): Lijn 6, Lijn 12 en optionele deelprojecten",
    "first_pub": "2026-01-24 23:00:00+00:00",
    "last_pub": "2026-08-21 00:00:00+00:00",
+   "value": 152900000.0,
+   "currency": "EUR",
    "cpvs": [
     "45234121",
     "45220000",
@@ -16993,6 +17829,8 @@
    "title": "România – Echipamente de răcire şi de ventilare – Echipamente climatizare/ventilație în sediile B.N.R.",
    "first_pub": "2026-09-15 00:00:00+00:00",
    "last_pub": "2026-09-15 12:00:40+00:00",
+   "value": 5982295.0,
+   "currency": "RON",
    "cpvs": [
     "42500000-1",
     "45331230",
@@ -17011,6 +17849,8 @@
    "title": "MUGA Refurbishment, Weston Road, Portland, Dorset",
    "first_pub": "2026-07-23 08:27:32+00:00",
    "last_pub": "2026-09-17 08:34:24+00:00",
+   "value": 134977.19,
+   "currency": "GBP",
    "cpvs": [
     "43325000",
     "45100000",
@@ -17029,6 +17869,8 @@
    "title": "Deutschland – Bau von geothermischen Kraftwerken – Grundschulstandort Schönwalde (Schule, Sporthalle, Buswendeschleife, Sport- und Freianlagen): Restleistung Geothermie",
    "first_pub": "2026-06-17 00:00:00+00:00",
    "last_pub": "2026-07-29 00:00:00+00:00",
+   "value": 165106.0,
+   "currency": "EUR",
    "cpvs": [
     "45251141"
    ],
@@ -17045,6 +17887,8 @@
    "title": "Elisabeth-Selbert-Schule, Babenhausen  -Neubau Grundschule-",
    "first_pub": "2026-10-21 00:00:00+00:00",
    "last_pub": "2026-10-22 00:00:00+00:00",
+   "value": 28086000.0,
+   "currency": "EUR",
    "cpvs": [
     "45262521",
     "45214210",
@@ -17063,6 +17907,8 @@
    "title": "Innowacyjne OZE w Gminie Rutka-Tartak",
    "first_pub": "2026-08-11 12:00:50.584300+00:00",
    "last_pub": "2026-10-06 10:07:13.474853+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45311100-1",
     "45310000-3",
@@ -17091,6 +17937,8 @@
    "title": "Termomodernizacja budynku świetlicy wiejskiej w Gruszkowie",
    "first_pub": "2026-10-05 12:02:05.628945+00:00",
    "last_pub": "2026-11-03 06:22:57.329411+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45112700-2",
     "45260000-7",
@@ -17123,6 +17971,8 @@
    "title": "Päällystysurakka 2026",
    "first_pub": "2026-03-05 12:04:08.913000+00:00",
    "last_pub": "2026-03-05 12:04:08.913000+00:00",
+   "value": 200000.0,
+   "currency": "EUR",
    "cpvs": [
     "45200000"
    ],
@@ -17139,6 +17989,8 @@
    "title": "Suomi – Rakennustyöt – Jämsän sosiaali- ja terveyskeskus, KVR-urakka",
    "first_pub": "2026-05-19 00:00:00+00:00",
    "last_pub": "2026-11-20 06:05:04.802000+00:00",
+   "value": 30000000.0,
+   "currency": "EUR",
    "cpvs": [
     "45000000"
    ],
@@ -17155,6 +18007,8 @@
    "title": "Alavuden kaupungin Asfaltointiurakka 2022",
    "first_pub": "2022-02-23 09:49:08.888000+00:00",
    "last_pub": "2022-02-23 09:49:08.888000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -17171,6 +18025,8 @@
    "title": "Suomi – Säiliöt, altaat, astiat ja paineastiat – Hybridiakun hankinta",
    "first_pub": "2026-10-23 00:00:00+00:00",
    "last_pub": "2026-10-23 02:05:00.901000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "65000000",
     "51820000",
@@ -17191,6 +18047,8 @@
    "title": "Prosessutstyr for to vannbehandlingsanlegg",
    "first_pub": "2025-05-05 18:43:36+00:00",
    "last_pub": "2025-05-05 18:43:36+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45252100",
     "45250000",
@@ -17251,6 +18109,8 @@
    "title": "Bygningsmessige arbeider",
    "first_pub": "2025-10-24 08:08:15+00:00",
    "last_pub": "2026-03-26 00:00:00+00:00",
+   "value": 680000000.0,
+   "currency": "NOK",
    "cpvs": [
     "71000000",
     "45420000",
@@ -17294,6 +18154,8 @@
    "title": "Anskaffelse av rammeavtale  for serviceavtale ventilasjonsanlegg, varmepumper og kjølemaskiner",
    "first_pub": "2025-11-14 07:13:13+00:00",
    "last_pub": "2026-03-04 00:00:00+00:00",
+   "value": 20000000.0,
+   "currency": "NOK",
    "cpvs": [
     "42500000",
     "71310000",
@@ -17330,6 +18192,8 @@
    "title": "2026/3987 - Avtale for service og vedlikehold av Saia PCD automatikkutstyr og Evolo SD anlegg ved Universitetet i Stavanger",
    "first_pub": "2026-08-10 09:37:41+00:00",
    "last_pub": "2026-10-20 00:00:00+00:00",
+   "value": 1000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45250000",
     "48921000",
@@ -17359,6 +18223,8 @@
    "title": "L’objecte del present contracte és dur a terme el subministrament, substitució, instal·lació i posada en marxa dels sistemes d’emmagatzematge d’hipoclorit refrigerat a les instal·lacions del Consorci d’Aigües de Tarragona (d’ara endavant CAT) següents: l’estació de tractament d’aigua potable, (d’ara endavant ETAP), l’Estació de Bombeig EB2 (d’ara endavant EB2) i el Dipòsit Coto del Rei. Els equips a subministrar hauran de respondre als requisits tècnics detallats al Plec de Prescripcions Tècniques (d’ara endavant PPT).\nAquesta prestació inclou tant el subministrament del material com la seva instal·lació, programació, posada en servei i gestió dels residus, amb l’objectiu de garantir la continuïtat operativa i la millora de la qualitat de l’aigua del CAT. Addicionalment, la prestació inclou la modificació del projecte existent i la tramitació de la legalització que correspongui d’acord amb la normativa d’Emmagatzematge de Productes Químics (d’ara endavant APQ) i, en particular, la Instrucció Tècnica Complementària ITC APQ-6.",
    "first_pub": "2026-07-14 22:00:00+00:00",
    "last_pub": "2026-07-14 22:00:00+00:00",
+   "value": 260000.0,
+   "currency": "EUR",
    "cpvs": [
     "44610000",
     "24312220",
@@ -17378,6 +18244,8 @@
    "title": "CU 2757/2026 Instalação de tomadas elétricas e passagem de cabos para a ULSTMAD, EPE.",
    "first_pub": "2026-08-06 23:00:00+00:00",
    "last_pub": "2026-08-06 23:00:00+00:00",
+   "value": 55677.86,
+   "currency": "EUR",
    "cpvs": [
     "45210000-2"
    ],
@@ -17394,6 +18262,8 @@
    "title": "Polska – Roboty budowlane – Roboty budowlane: modernizacja zasilania w stacji transformatorowej ST-2",
    "first_pub": "2026-06-01 00:00:00+00:00",
    "last_pub": "2026-09-08 00:00:00+00:00",
+   "value": 9089700.0,
+   "currency": "PLN",
    "cpvs": [
     "71000000",
     "48151000",
@@ -17413,6 +18283,8 @@
    "title": "România – Lucrări de construcţii – REABILITAREA ȘI REVITALIZAREA INTEGRATĂ A SPAȚIILOR PUBLICE URBANE DIN MUNICIPIUL ORĂȘTIE, JUDEȚUL HUNEDOARA",
    "first_pub": "2026-06-15 00:00:00+00:00",
    "last_pub": "2026-07-16 00:00:00+00:00",
+   "value": 10055637.83,
+   "currency": "RON",
    "cpvs": [
     "45233142",
     "45233161",
@@ -17439,6 +18311,8 @@
    "title": "România – Piese pentru motoare şi generatoare electrice – Achizitie echipamente si lucrari aferente pentru realizarea obiectivul de investitii: “Realizarea unității de producere a energiei termice din biomasă și realizarea rețelei de distribuție a energiei termice din comuna Târlișua, județul Bistrița-Năsăud”",
    "first_pub": "2026-06-18 00:00:00+00:00",
    "last_pub": "2026-06-29 00:00:00+00:00",
+   "value": 10232126.13,
+   "currency": "RON",
    "cpvs": [
     "45255400",
     "45210000",
@@ -17463,6 +18337,8 @@
    "title": "Italia – Lavori generali di costruzione di edifici – A.Q. 2026-2028 per individuazione di 28 operatori economici con i quali stipulare un Accordo Quadro, di cui all art. 59, D.Lgs. 36/2023, per la realizzazione di lavori di manutenzione ordinaria e straordinaria (ivi inclusi interventi di restauro e ristrutturazione, come meglio definiti allart. 3 del D.P.R. 380/2001 TU Edilizia) sugli immobili in uso alle Amministrazioni dello Stato e di interventi",
    "first_pub": "2026-08-13 00:00:00+00:00",
    "last_pub": "2026-08-14 06:00:00.524000+00:00",
+   "value": 141420503.0,
+   "currency": "EUR",
    "cpvs": [
     "45210000"
    ],
@@ -17479,6 +18355,8 @@
    "title": "Applicering av Liner - Bara Badsjö",
    "first_pub": "2026-07-10 12:36:35.078307+00:00",
    "last_pub": "2026-10-19 09:22:40.585474+00:00",
+   "value": 4000000.0,
+   "currency": "SEK",
    "cpvs": [
     "43324100",
     "45212212"
@@ -17496,6 +18374,8 @@
    "title": "Ireland – Construction work – DCC - Home Building Programme Contractor Multi Party Framework Agreement in 2 Lots A and B",
    "first_pub": "2026-07-06 00:00:00+00:00",
    "last_pub": "2026-07-28 00:00:00+00:00",
+   "value": 2500000000.0,
+   "currency": "EUR",
    "cpvs": [
     "70111000",
     "45310000",
@@ -17520,6 +18400,8 @@
    "title": "Lietuva – Kelių remonto darbai – Miško kelių su dirbtine danga kiekio didinimo Valstybinės reikšmės miškuose darbai",
    "first_pub": "2026-03-16 00:00:00+00:00",
    "last_pub": "2026-11-13 00:00:00+00:00",
+   "value": 634800.21,
+   "currency": "EUR",
    "cpvs": [
     "45233142"
    ],
@@ -17536,6 +18418,8 @@
    "title": "België – Bouwwerkzaamheden – Kwalificatiesysteem bouw- en renovatieprojecten",
    "first_pub": "2026-04-03 00:00:00+00:00",
    "last_pub": "2026-05-19 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45111100-9",
     "45262500-6",
@@ -17617,6 +18501,8 @@
    "title": "„Zagospodarowanie terenu po byłym Ośrodku Policji w Kiekrzu – wykonanie \nmonitoringu ścieżki pieszo-rowerowej” - w formule „zaprojektuj i wybuduj",
    "first_pub": "2026-06-23 09:23:15.744794+00:00",
    "last_pub": "2026-08-10 11:09:58.306218+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000-7",
     "71300000-1",
@@ -17646,6 +18532,8 @@
    "title": "New Brize Meadows Primary School Project",
    "first_pub": "2026-07-01 12:57:16+00:00",
    "last_pub": "2026-07-30 06:59:59+00:00",
+   "value": 10200000.0,
+   "currency": "GBP",
    "cpvs": [
     "71000000",
     "45000000"
@@ -17663,6 +18551,8 @@
    "title": "Sanierung Grundschule \"Am Rosarium\"; Los 2 - Trockenbauarbeiten",
    "first_pub": "2026-07-01 00:00:00+00:00",
    "last_pub": "2026-07-01 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45324000-4",
     "44000000",
@@ -17683,6 +18573,8 @@
    "title": "Deutschland – Dachdeckarbeiten und Spezialbauarbeiten – GU-Rahmenvertrag 2026 Los 2 - Dach und Fassade_Schlüsselfertiges Bauen",
    "first_pub": "2026-06-09 00:00:00+00:00",
    "last_pub": "2026-10-29 00:00:00+00:00",
+   "value": 32500000.0,
+   "currency": "EUR",
    "cpvs": [
     "45443000",
     "45262670",
@@ -17704,6 +18596,8 @@
    "title": "Lüftungstechnik und Gebäudeautomation",
    "first_pub": "2026-08-11 00:00:00+00:00",
    "last_pub": "2026-08-12 00:00:00+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45331210",
     "45331200",
@@ -17724,6 +18618,8 @@
    "title": "\"Knajfeld - gramy dalej\" - budowa boiska do mini piłki nożnej przy Szkole Podstawowej nr 36 w Bytomiu",
    "first_pub": "2026-06-24 12:58:13.300483+00:00",
    "last_pub": "2026-08-25 11:06:52.819916+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000-7",
     "71220000-6",
@@ -17753,6 +18649,8 @@
    "title": "Budowa Punktu Selektywnej Zbiórki Odpadów Komunalnych na terenie Gminy Panki",
    "first_pub": "2026-08-12 14:35:22.692016+00:00",
    "last_pub": "2026-11-06 14:03:10.622125+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45231600-1",
     "45231400-9",
@@ -17785,6 +18683,8 @@
    "title": "KOSKENKORVAN KOULU, ILMAJOKI",
    "first_pub": "2023-08-25 09:20:03.473000+00:00",
    "last_pub": "2023-08-25 09:20:03.473000+00:00",
+   "value": 12500000.0,
+   "currency": "EUR",
    "cpvs": [
     "45000000"
    ],
@@ -17801,6 +18701,8 @@
    "title": "CNC-kone",
    "first_pub": "2026-03-08 16:05:04.770000+00:00",
    "last_pub": "2026-06-02 02:05:06.514000+00:00",
+   "value": 140000.0,
+   "currency": "EUR",
    "cpvs": [
     "51540000",
     "45351000",
@@ -17819,6 +18721,8 @@
    "title": "Kalmalahden venesataman uudistaminen, Leppävirran kunta",
    "first_pub": "2026-03-03 08:01:40.103000+00:00",
    "last_pub": "2026-03-10 09:02:24.313000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -17835,6 +18739,8 @@
    "title": "Suomi – Korjaus- ja huoltopalvelut – Pumppaamojen sekä niiden korjaus- ja huoltotöiden hankinta",
    "first_pub": "2026-04-21 00:00:00+00:00",
    "last_pub": "2026-09-07 00:00:00+00:00",
+   "value": 1000000.0,
+   "currency": "EUR",
    "cpvs": [
     "90000000",
     "50000000",
@@ -17854,6 +18760,8 @@
    "title": "Liedon keskuskoulun uusi pajarakennus ja vanhan purku, kokonaisurakka",
    "first_pub": "2026-08-28 20:36:58.221000+00:00",
    "last_pub": "2026-08-28 20:36:58.221000+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -17870,6 +18778,8 @@
    "title": "Innkjøp av sveiseutstyr",
    "first_pub": "2026-06-02 12:20:35+00:00",
    "last_pub": "2026-06-02 12:20:35+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "42660000",
     "42662000",
@@ -17898,6 +18808,8 @@
    "title": "3 batterielektriske materialhåndterere",
    "first_pub": "2023-11-02 14:35:14+00:00",
    "last_pub": "2023-11-02 14:35:14+00:00",
+   "value": 19000000.0,
+   "currency": "NOK",
    "cpvs": [
     "45250000",
     "43260000",
@@ -17944,6 +18856,8 @@
    "title": "Anskaffelse av Rammeavtale om årlig kontroll av brannvern",
    "first_pub": "2024-09-30 12:41:25+00:00",
    "last_pub": "2024-09-30 12:41:25+00:00",
+   "value": 5000000.0,
+   "currency": "NOK",
    "cpvs": [
     "38430000",
     "71310000",
@@ -18018,6 +18932,8 @@
    "title": "Mediekonvertering og sanering av mugg i papirarkiv",
    "first_pub": "2025-09-17 13:50:06+00:00",
    "last_pub": "2025-09-17 13:50:06+00:00",
+   "value": 400000.0,
+   "currency": "NOK",
    "cpvs": [
     "90600000",
     "48300000",
@@ -18075,6 +18991,8 @@
    "title": "K8 Betna – Hestnes: restarbeider",
    "first_pub": "2026-04-29 12:56:18+00:00",
    "last_pub": "2026-04-29 12:56:18+00:00",
+   "value": null,
+   "currency": null,
    "cpvs": [
     "45000000"
    ],
@@ -18091,6 +19009,8 @@
    "title": "2026/1788 - Drift og vedlikehold av heisanlegg for eiendommer i Telemark, Vestfold og Buskerud",
    "first_pub": "2026-06-11 06:50:38+00:00",
    "last_pub": "2026-08-25 00:00:00+00:00",
+   "value": 6000000.0,
+   "currency": "NOK",
    "cpvs": [
     "42400000",
     "42410000",
@@ -18120,6 +19040,8 @@
    "title": "Invitasjon til markedsdialog - Færre unødige alarmer og færre utrykninger innen brannvesenet",
    "first_pub": "2026-10-16 12:57:32+00:00",
    "last_pub": "2026-10-16 12:57:32+00:00",
+   "value": 15000000.0,
+   "currency": "NOK",
    "cpvs": [
     "31625200",
     "31625100",
@@ -18166,6 +19088,8 @@
    "title": "ΑΝΑΚΑΤΑΣΚΕΥΗ - ΕΠΙΣΚΕΥΗ   ΠΑΙΔΙΚΩΝ ΧΑΡΩΝ (2025)",
    "first_pub": "2026-09-28 21:00:00+00:00",
    "last_pub": "2026-09-28 21:00:00+00:00",
+   "value": 1016129.03,
+   "currency": "EUR",
    "cpvs": [
     "50870000-4",
     "45236210-5",
@@ -18186,6 +19110,8 @@
    "title": "Danmark – Reparations- og vedligeholdelsestjenester – Malerarbejde i forbindelse med reparationer, drift og vedligehold",
    "first_pub": "2026-04-24 00:00:00+00:00",
    "last_pub": "2026-11-05 00:00:00+00:00",
+   "value": 16000000.0,
+   "currency": "DKK",
    "cpvs": [
     "50000000",
     "45442100",
@@ -18206,6 +19132,8 @@
    "title": "France – Travaux de construction de foyers et de structures d'accueil à caractère social – Construction d'une Pouponnière, d'une Maison d'Enfants à Caractère Social et d'un accueil de jour",
    "first_pub": "2026-09-29 00:00:00+00:00",
    "last_pub": "2026-09-29 00:00:00+00:00",
+   "value": 5220000.0,
+   "currency": "EUR",
    "cpvs": [
     "45442100",
     "45431000",
@@ -18246,6 +19174,8 @@
    "title": "Italia – Lavori di costruzione di edifici universitari – Procedura aperta per l'appalto integrato relativo alla progettazione esecutiva ed all'esecuzione dei lavori di \"REALIZZAZIONE NUOVO POLO DIDATTICO E UFFICI PRESSO AREA EX VILLAGGIO MEDITERRANEO\"",
    "first_pub": "2026-09-30 00:00:00+00:00",
    "last_pub": "2026-10-01 06:00:00.083000+00:00",
+   "value": 46642006.23,
+   "currency": "EUR",
    "cpvs": [
     "71221000",
     "45214400"
@@ -18263,6 +19193,8 @@
    "title": "Projektiranje i građenje uređaja za pročišćavanje otpadnih voda Ivanić-Grad",
    "first_pub": "2026-11-26 04:07:40.847000+00:00",
    "last_pub": "2026-11-26 04:07:40.847000+00:00",
+   "value": 6958656.85,
+   "currency": "EUR",
    "cpvs": [
     "45252100"
    ],

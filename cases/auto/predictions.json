@@ -1,502 +1,51 @@
 [
  {
-  "tender_id": "01a18deb-dc76-7eb9-83d5-603e2af49c2f",
-  "tender": "Applicering av Liner - Bara Badsjö",
-  "buyer": "Svedala kommun",
-  "buyer_id": "212000-1074",
-  "country": "SE",
-  "made_as_of": "2026-07-10",
-  "quote": "AFD.45 Färdigställandetider Kontraktsarbetena ska vara fullt färdiga och anmälda till slutbesiktning senast 14 maj 2027.",
-  "quote_en": null,
-  "completion": "2027-05-14",
-  "completion_precision": "day",
-  "completion_matched_text": "14 maj 2027",
-  "cue": "slutbesiktning",
-  "predicted_window": {
-   "earliest": "2026-08-14",
-   "latest": "2027-05-14",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "green",
-  "stage_level": "L4",
-  "score": 5.0,
-  "source": {
-   "document_id": 8034056,
-   "file": "6.1 Administrativa föreskrifter.docx",
-   "page": null,
-   "notice_url": "https://www.e-avrop.com/svedala/e-Upphandling/Announcement.aspx?id=73028",
-   "page_marker": null
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
- },
- {
-  "tender_id": "01a18deb-dc7b-70bc-8d22-1fb6f3831a7e",
-  "tender": "S-gården, sanering/renovering vån 1 Södra delen",
-  "buyer": "Landskapets fastighetsverk",
-  "buyer_id": null,
-  "country": "SE",
-  "made_as_of": "2026-08-02",
-  "quote": "Färdigställandetider Arbetet ska färdigställas till 14.06.2027.",
-  "quote_en": null,
-  "completion": "2027-06-14",
-  "completion_precision": "day",
-  "completion_matched_text": "14.06.2027",
-  "cue": "färdigställas",
-  "predicted_window": {
-   "earliest": "2026-09-14",
-   "latest": "2027-06-14",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "green",
-  "stage_level": "L4",
-  "score": 4.2,
-  "source": {
-   "document_id": 12148751,
-   "file": "AF AMA Ombyggnad S-gården Södra.pdf",
-   "page": 17,
-   "notice_url": "https://www.e-avrop.com/Landskapetsfastighetsverk/e-Upphandling/Announcement.aspx?id=72992",
-   "page_marker": "--- page 17 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
- },
- {
-  "tender_id": "01a18deb-eb20-767f-b19c-95c9d2052485",
-  "tender": "Samverkansentreprenad för tillbyggnad och ombyggnad av I-huset Huddinge Sjukhus",
-  "buyer": "Locum AB",
-  "buyer_id": "556438-7909",
-  "country": "SE",
-  "made_as_of": "2026-10-02",
-  "quote": "Preliminärt beräknas färdigställandetiden för projektet i sin helhet vara Q4 2030.",
-  "quote_en": null,
-  "completion": "2030-12-31",
-  "completion_precision": "quarter",
-  "completion_matched_text": "Q4 2030",
-  "cue": "färdigställandetiden",
-  "predicted_window": {
-   "earliest": "2030-03-31",
-   "latest": "2030-12-31",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "yellow",
-  "stage_level": "L4",
-  "score": 3.3,
-  "source": {
-   "document_id": 17484463,
-   "file": "Kontrakt samverkansentreprenad LOC2026-3669.pdf",
-   "page": 17,
-   "notice_url": "https://www.e-avrop.com/locum/e-Upphandling/Announcement.aspx?id=74238",
-   "page_marker": "--- page 17 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
- },
- {
-  "tender_id": "01a18dec-59f5-77ac-ac3d-b345aa707861",
-  "tender": "2026 48 Single party FWA for the Supply, Delivery, Installation and Commissioning of Culinary Arts Equipment for Dunboyne College of Further",
-  "buyer": "Louth and Meath Education and Training Board 1384",
-  "buyer_id": "3185062NH",
-  "country": "IE",
-  "made_as_of": "2026-09-15",
-  "quote": "For this initial project delivery, Installation and Commissioning of the equipment to Dunboyne College of Further Education and Training (Athboy Campus), C15 DK16 must be completed by 30th November 2026.",
-  "quote_en": null,
-  "completion": "2026-11-30",
-  "completion_precision": "month",
-  "completion_matched_text": "November 2026",
-  "cue": "completed",
-  "predicted_window": {
-   "earliest": "2026-02-28",
-   "latest": "2026-11-30",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "green",
-  "stage_level": "L4",
-  "score": 3.8,
-  "source": {
-   "document_id": 16238189,
-   "file": "2026 48 Culinary Arts - 2025_ETBTDRF-1_FW_Single_CFT_OPEN(FINAL).docx",
-   "page": null,
-   "notice_url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9059792",
-   "page_marker": null
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
- },
- {
-  "tender_id": "01a18dee-13d9-7e61-a164-156da9b57d9b",
-  "tender": "Travaux d'installation de piscine - bassin en inox à exécuter dans l’intérêt de la construction du Lycée Michel Lucius à Luxembourg-Kirchber",
-  "buyer": "A MMTP / ABP - Administration des bâtiments publics",
-  "buyer_id": null,
-  "country": "LU",
-  "made_as_of": "2026-08-29",
-  "quote": "Entrées & Sorties occasionnelles des camions de livraison ou des véhicules de secours entre 06/2026 et 05/2030",
-  "quote_en": null,
-  "completion": "2026-06-30",
-  "completion_precision": "month",
-  "completion_matched_text": "06/2026",
-  "cue": "livraison",
-  "predicted_window": {
-   "earliest": "2025-09-30",
-   "latest": "2026-06-30",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "n/a (completion date already passed)",
-  "stage_level": "L4",
-  "score": 3.1,
-  "source": {
-   "document_id": 14719971,
-   "file": "19.036_SOU_G.03.2.A - Grues et base de vie.pdf",
-   "page": 1,
-   "notice_url": "https://pmp.b2g.etat.lu/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=544675&orgAcronyme=t5y",
-   "page_marker": "--- page 1 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
- },
- {
-  "tender_id": "01a18dee-7113-7f99-b6d9-74a367ce4f30",
-  "tender": "Immersive Theater Installation and Exhibition Alterations",
-  "buyer": "Scottish Seabird Centre",
-  "buyer_id": null,
-  "country": "GB",
-  "made_as_of": "2026-09-18",
-  "quote": "Outline Project Programme A Spring opening is targeted for the immersive space and exhibition alterations with all work, commissioning, handover and training to be complete by the end of March 2027.",
-  "quote_en": null,
-  "completion": "2027-03-31",
-  "completion_precision": "month",
-  "completion_matched_text": "March 2027",
-  "cue": "handover",
-  "predicted_window": {
-   "earliest": "2026-06-30",
-   "latest": "2027-03-31",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "green",
-  "stage_level": "L4",
-  "score": 5.2,
-  "source": {
-   "document_id": 19011184,
-   "file": "Lot 1 - SSC ITT and ERs - Base Build Contractor - Exhibition alterations and immersive space installation.zip/ITT Instructions - D+B - BB - Exhibition alterations and immersive space installation (PCS).pdf",
-   "page": 7,
-   "notice_url": null,
-   "page_marker": "--- page 7 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
- },
- {
-  "tender_id": "01a18dfb-61de-732c-b6bc-e85c1f8ee25b",
-  "tender": "Renovace kulturní památky Zámek Obříství - znovu vyhlášení",
-  "buyer": "Zámek Obříství s.r.o.",
-  "buyer_id": null,
-  "country": "CZ",
-  "made_as_of": "2026-09-18",
-  "quote": "Smlouvy a v příloze č. 5 Smlouvy ČKA Česká komora architektů ČKAIT Česká komora autorizovaných inženýrů a techniků činných ve výstavbě Den dokončení Díla Dnem dokončení Díla je z důvodu závazných dotačních podmínek je 30. 6. 2028, případně dřívější den uvedený v Harmonogramu prací.",
-  "quote_en": null,
-  "completion": "2028-06-30",
-  "completion_precision": "month",
-  "completion_matched_text": "6. 2028",
-  "cue": "dokončení",
-  "predicted_window": {
-   "earliest": "2027-09-30",
-   "latest": "2028-06-30",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "yellow",
-  "stage_level": "L4",
-  "score": 3.1,
-  "source": {
-   "document_id": 16506459,
-   "file": "Priloha c. 2 ZD - Navrh smlouvy.docx",
-   "page": null,
-   "notice_url": "https://nen.nipez.cz/en/verejne-zakazky/detail-zakazky/N006-26-V00030265",
-   "page_marker": null
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
- },
- {
-  "tender_id": "01a18e1c-d712-7e4e-9c74-a08ea2ce8cab",
-  "tender": "Deutschland – Bauarbeiten für Militärgebäude und -einrichtungen – HAB_SaaleckKa, Neubau WiGeb 1800/BetrGeb",
-  "buyer": "Staatliches Bauamt Schweinfurt",
-  "buyer_id": "t:09721203305",
-  "country": "DE",
-  "made_as_of": "2026-04-14",
-  "quote": "Die Leistung ist zu vollenden (abnahmereif fertig zu stellen) am 14.05.2027 . innerhalb von Werktagen nach vorstehend angekreuzter Frist für den Ausführungsbeginn. in der KW , spätesten",
-  "quote_en": null,
-  "completion": "2027-05-14",
-  "completion_precision": "day",
-  "completion_matched_text": "14.05.2027",
-  "cue": "abnahme",
-  "predicted_window": {
-   "earliest": "2026-08-14",
-   "latest": "2027-05-14",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "green",
-  "stage_level": "L4",
-  "score": 3.5,
-  "source": {
-   "document_id": 3092924,
-   "file": "Tender Documents of Jun 1, 2026 (PDF)",
-   "page": 22,
-   "notice_url": "https://ted.europa.eu/en/notice/-/detail/252424-2026",
-   "page_marker": "--- page 22 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
- },
- {
-  "tender_id": "01a18e1d-2c1f-75a1-a414-bc4e0bfed60d",
-  "tender": "Umbau und Erweiterung der Katharinengrundschule in Straelen - Heizung, Klima, Sanitär",
-  "buyer": "Stadt Straelen",
-  "buyer_id": "ORG-0001",
-  "country": "DE",
-  "made_as_of": "2026-08-13",
-  "quote": "Fertigstellungsfristen dieses Vertrages sind dabei insbesondere auch deswegen erforderlich, um die rechtzeitige Fertigstellung nach dem Zuwendungsbescheid für das überwiegend zuwendungsfinanzierte Vorhaben, die bis spätestens zum 31.12.2027 für das Gesamtvorhaben erfolgen muss, sicherzustellen.",
-  "quote_en": null,
-  "completion": "2027-12-31",
-  "completion_precision": "day",
-  "completion_matched_text": "31.12.2027",
-  "cue": "Fertigstellung",
-  "predicted_window": {
-   "earliest": "2027-03-31",
-   "latest": "2027-12-31",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "green",
-  "stage_level": "L4",
-  "score": 3.9,
-  "source": {
-   "document_id": 13427198,
-   "file": "Anlage 3a - VOB-B-Vertrag.pdf",
-   "page": 1,
-   "notice_url": "https://oeffentlichevergabe.de/ui/en/search/details?noticeId=597c6d80-f52d-482a-8e30-4018fd859fb1",
-   "page_marker": "--- page 1 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
- },
- {
-  "tender_id": "01a18e1e-3688-7aaa-9fb9-ae0aedb6d4fe",
-  "tender": "Generalsanierung Mittelschule Marktheidenfeld - Einrichtung Fachräume Werken / Handarbeit BT A",
-  "buyer": "Schulverband Mittelschule Marktheidenfeld",
-  "buyer_id": "ORG-0001",
-  "country": "DE",
-  "made_as_of": "2026-10-16",
-  "quote": "Die Leistung ist zu vollenden (abnahmereif fertig zu stellen) am 06.08.2027 . innerhalb von Werktagen nach vorstehend angekreuzter Frist für den Ausführungsbeginn. in der KW , spätesten",
-  "quote_en": null,
-  "completion": "2027-08-06",
-  "completion_precision": "day",
-  "completion_matched_text": "06.08.2027",
-  "cue": "abnahme",
-  "predicted_window": {
-   "earliest": "2026-11-06",
-   "latest": "2027-08-06",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "green",
-  "stage_level": "L4",
-  "score": 3.5,
-  "source": {
-   "document_id": 19173453,
-   "file": "3971646.pdf",
-   "page": 9,
-   "notice_url": "https://oeffentlichevergabe.de/ui/en/search/details?noticeId=ff3a1abc-572c-4550-a290-e6e09e9c0b6d",
-   "page_marker": "--- page 9 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
- },
- {
-  "tender_id": "01a18e2f-30a2-764b-9535-f2fa305bf85e",
-  "tender": "Valkean ruusun koulun laajennus kvr-urakkana",
-  "buyer": "Ikaalisten kaupunki",
-  "buyer_id": "0203797-4",
+  "tender_id": "01a1aa81-fc5b-7713-b58e-f3ff65749af4",
+  "tender": "Sallilan uusi koulu- ja päiväkotirakennus",
+  "buyer": "Huittisten kaupunki, tekniset palvelut",
+  "buyer_id": "0203762-4",
   "country": "FI",
-  "made_as_of": "2025-04-16",
-  "quote": "Rakennustyötä on hoidettava niin, että eri työvaiheet saavutetaan työaikataulun mukaisesti ja että KVR-suoritus on valmis ja luovutetaan tilaajalle viimeistään: 30.9.2026",
-  "quote_en": null,
-  "completion": "2026-09-30",
+  "made_as_of": "2026-11-05",
+  "quote": "Tilojen on oltava paikalleen asennettuna, nollavirheluovutettuna, loppusiivottuna ja rakennusvalvonnan lopputarkastettuna tilaajan kalustusta varten viimeistään 26.11.2027.",
+  "quote_en": "The premises must be installed in place, delivered defect-free, final-cleaned and given a final inspection by the building authority, ready for the client's furnishing, at the latest by 26.11.2027.",
+  "completion": "2027-11-26",
   "completion_precision": "day",
-  "completion_matched_text": "30.9.2026",
-  "cue": "luovutetaan",
+  "completion_matched_text": "26.11.2027",
+  "cue": "luovutettuna",
   "predicted_window": {
-   "earliest": "2025-04-30",
-   "latest": "2026-01-30",
+   "earliest": "2026-06-26",
+   "latest": "2027-03-26",
    "months_before_completion": [
     8,
     17
    ],
    "rule": "registry ST02 lag.by_country.FI (CPV 39)"
   },
-  "light": "n/a (completion date already passed)",
+  "light": "green",
   "stage_level": "L4",
-  "score": 5.6,
+  "score": 5.3,
   "source": {
-   "document_id": 999576,
-   "file": "130134peab_sopimus1979565029.pdf",
-   "page": 6,
-   "notice_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15867/enotice/23379/",
-   "page_marker": "--- page 6 ---"
+   "document_id": 21236707,
+   "file": "TarjouspyyntoRaportti633861.pdf",
+   "page": 2,
+   "notice_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/39720/enotice/61247/",
+   "page_marker": "--- page 2 ---"
   },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": [
-    {
-     "published": "2026-03-13",
-     "ref": "hilma:FI:43609_20260313",
-     "title": "Valkean ruusun koulun lisärakennuksen kalusteet"
-    }
-   ],
-   "hilma": [
-    {
-     "id": "2026-043609",
-     "published": "2026-03-13",
-     "title": "Valkean ruusun koulun lisärakennuksen kalusteet",
-     "cpv": "39000000",
-     "mainType": "ContractNotices",
-     "isPlan": false,
-     "framework_or_dps": false
-    }
-   ]
-  }
- },
- {
-  "tender_id": "01a18e30-49d6-7eb9-aa13-d34d154dd63f",
-  "tender": "Suomi – Rakennusten asennustyöt – Kirkkonummen kunnan pääkirjaston (Kirjastotalo Fyyri) viilennyslaitteiston hankinta ja asennus, urakka",
-  "buyer": "Kirkkonummen kunta",
-  "buyer_id": "0203107-0",
-  "country": "FI",
-  "made_as_of": "2026-03-03",
-  "quote": "Takarajatöiden valmistumiselle on pe 3.7.2026 Työt on toteutettava ja vaiheistettava siten, että kirjaston normaali käyttö on mahdollista ja urakka vaikutt",
-  "quote_en": null,
-  "completion": "2026-07-03",
-  "completion_precision": "day",
-  "completion_matched_text": "3.7.2026",
-  "cue": "valmistumiselle",
-  "predicted_window": {
-   "earliest": "2025-02-03",
-   "latest": "2025-11-03",
-   "months_before_completion": [
-    8,
-    17
-   ],
-   "rule": "registry ST02 lag.by_country.FI (CPV 39)"
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "handover for the buyer's furnishing stated"
   },
-  "light": "n/a (completion date already passed)",
-  "stage_level": "L4",
-  "score": 3.2,
-  "source": {
-   "document_id": 1090765,
-   "file": "Selostus hankinnasta Fyyrin viilennys 2026.pdf",
-   "page": 5,
-   "notice_url": "https://ted.europa.eu/en/notice/-/detail/148498-2026",
-   "page_marker": "--- page 5 ---"
-  },
-  "hand_check": {},
   "furniture_calls_since_made_as_of": {
    "dataset": [],
    "hilma": []
-  }
- },
- {
-  "tender_id": "01a18e30-50a0-7cab-91af-01f2129feb75",
-  "tender": "Suomi – Rakennustyöt – Hyvinkään ikääntyneiden asumispalveluyksikkö - rakennettavan vuokratilan hankinta",
-  "buyer": "Keski-Uudenmaan hyvinvointialue",
-  "buyer_id": "3221340-6",
-  "country": "FI",
-  "made_as_of": "2026-01-19",
-  "quote": "Mikäli Vuokrakohde valmistuu Q1/2028 jälkeen,",
-  "quote_en": null,
-  "completion": "2028-03-31",
-  "completion_precision": "quarter",
-  "completion_matched_text": "Q1/2028",
-  "cue": "valmistuu",
-  "predicted_window": {
-   "earliest": "2026-10-31",
-   "latest": "2027-07-31",
-   "months_before_completion": [
-    8,
-    17
-   ],
-   "rule": "registry ST02 lag.by_country.FI (CPV 39)"
   },
-  "light": "green",
-  "stage_level": "L4",
-  "score": 4.8,
-  "source": {
-   "document_id": 1045737,
-   "file": "Vuokrasopimus Hyvinkää.pdf",
-   "page": 11,
-   "notice_url": "https://ted.europa.eu/en/notice/-/detail/38472-2026",
-   "page_marker": "--- page 11 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": [],
-   "hilma": []
+  "quote_found_in_source": true,
+  "buying_route": {
+   "verdict": "OPEN",
+   "own_frameworks_or_dps": [],
+   "note": "buying_route.py, indicative (known false positives); ST09 cap NOT applied to the light"
   }
  },
  {
@@ -507,7 +56,7 @@
   "country": "FI",
   "made_as_of": "2026-02-02",
   "quote": "8.2 Rakennusaika Kohteen tulee olla valmis ja vastaanotettu 30.11.2027 mennessä.",
-  "quote_en": null,
+  "quote_en": "8.2 Construction period: The building must be complete and accepted by 30.11.2027.",
   "completion": "2027-11-30",
   "completion_precision": "day",
   "completion_matched_text": "30.11.2027",
@@ -531,7 +80,12 @@
    "notice_url": "https://ted.europa.eu/en/notice/-/detail/75679-2026",
    "page_marker": "--- page 12 ---"
   },
-  "hand_check": {},
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
   "furniture_calls_since_made_as_of": {
    "dataset": [],
    "hilma": [
@@ -572,196 +126,65 @@
      "framework_or_dps": false
     }
    ]
+  },
+  "quote_found_in_source": true,
+  "buying_route": {
+   "verdict": "FRAMEWORK",
+   "own_frameworks_or_dps": [
+    "Kiintokalusteet 2027 - 2028 (2029 + 2030)",
+    "Kiintokalusteet 2027 - 2028 (2029 + 2030)",
+    "Keskeytysilmoitus: Uudelleenkilpailutus Kiintokalusteet 2026 - 2028 (2029 + 2030)"
+   ],
+   "note": "buying_route.py, indicative (known false positives); ST09 cap NOT applied to the light"
   }
  },
  {
-  "tender_id": "01a18e30-8694-7279-ad1e-856826a2398b",
-  "tender": "UUSI - Rohdaisten koulun vanhan osan kunnostus - Pyhärannan kunta",
-  "buyer": "PYHÄRANNAN KUNTA",
-  "buyer_id": "0204403-1",
+  "tender_id": "01a18e34-49da-7f7a-a330-cdcf2c8886e1",
+  "tender": "Liedon keskuskoulun uusi pajarakennus ja vanhan purku, kokonaisurakka",
+  "buyer": "Liedon kaupunki",
+  "buyer_id": "0134698-6",
   "country": "FI",
-  "made_as_of": "2026-04-11",
-  "quote": "Työt alkavat 18.5.2026 ????? ja valmistuvat 30.9.2026 ????? mennessä.",
-  "quote_en": null,
-  "completion": "2026-09-30",
+  "made_as_of": "2026-08-28",
+  "quote": "Rakennuksen tulee saada rakennusvalvonnan käyttöönottolupa viimeistään 30.11.2027.",
+  "quote_en": "The building must obtain the building authority's permit to take it into use at the latest by 30.11.2027.",
+  "completion": "2027-11-30",
   "completion_precision": "day",
-  "completion_matched_text": "30.9.2026",
-  "cue": "valmistuvat",
+  "completion_matched_text": "30.11.2027",
+  "cue": "käyttöönottolupa",
   "predicted_window": {
-   "earliest": "2025-04-30",
-   "latest": "2026-01-30",
+   "earliest": "2026-06-30",
+   "latest": "2027-03-30",
    "months_before_completion": [
     8,
     17
    ],
    "rule": "registry ST02 lag.by_country.FI (CPV 39)"
   },
-  "light": "n/a (completion date already passed)",
+  "light": "green",
   "stage_level": "L4",
-  "score": 5.6,
+  "score": 6.3,
   "source": {
-   "document_id": 13146139,
-   "file": "Tarjouspyyntö julkisivuremontista (Rohdaisten koulun julkisivuremontti 2026).pdf",
-   "page": 8,
-   "notice_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/30728/enotice/46077/",
-   "page_marker": "--- page 8 ---"
+   "document_id": 14582363,
+   "file": "Liedon_keskuskoulun_uusi_pajarakennus_urakkaohjelma.pdf",
+   "page": 19,
+   "notice_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/36469/enotice/55852/",
+   "page_marker": "--- page 19 ---"
   },
-  "hand_check": {},
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "workshop building at a school"
+  },
   "furniture_calls_since_made_as_of": {
    "dataset": [],
    "hilma": []
-  }
- },
- {
-  "tender_id": "01a18e30-9e58-7962-ad6e-c1942c331275",
-  "tender": "Suomi – Rakennustyöt – Turun yliopiston kasvitieteellisen puutarhan perusparannusurakat",
-  "buyer": "Turun yliopisto",
-  "buyer_id": "0245896-3",
-  "country": "FI",
-  "made_as_of": "2026-04-24",
-  "quote": "Rakennustyön tulee olla täysin valmis viimeistään 30.3.2027.",
-  "quote_en": null,
-  "completion": "2027-03-30",
-  "completion_precision": "day",
-  "completion_matched_text": "30.3.2027",
-  "cue": "valmis",
-  "predicted_window": {
-   "earliest": "2025-10-30",
-   "latest": "2026-07-30",
-   "months_before_completion": [
-    8,
-    17
-   ],
-   "rule": "registry ST02 lag.by_country.FI (CPV 39)"
   },
-  "light": "red",
-  "stage_level": "L4",
-  "score": 5.5,
-  "source": {
-   "document_id": 616671,
-   "file": "TarjouspyyntoRaportti604361.pdf",
-   "page": 2,
-   "notice_url": "https://ted.europa.eu/en/notice/-/detail/283907-2026",
-   "page_marker": "--- page 2 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": [],
-   "hilma": []
-  }
- },
- {
-  "tender_id": "01a18e30-b52c-77ec-a3e9-abcaa7f2abf4",
-  "tender": "Suomi – Rakennustyöt – Jämsän sosiaali- ja terveyskeskus, KVR-urakka",
-  "buyer": "Keski-Suomen hyvinvointialue/Tilapalvelut",
-  "buyer_id": "3221318-2",
-  "country": "FI",
-  "made_as_of": "2026-05-19",
-  "quote": "Kohteen arvioitu urakka-aika on 09/2026 - 10/2028, joka sisältää toteutussuunnitteluvaiheen.",
-  "quote_en": null,
-  "completion": "2028-10-31",
-  "completion_precision": "month",
-  "completion_matched_text": "10/2028",
-  "cue": "urakka-aika",
-  "predicted_window": {
-   "earliest": "2027-05-31",
-   "latest": "2028-02-29",
-   "months_before_completion": [
-    8,
-    17
-   ],
-   "rule": "registry ST02 lag.by_country.FI (CPV 39)"
-  },
-  "light": "yellow",
-  "stage_level": "L4",
-  "score": 4.5,
-  "source": {
-   "document_id": 499229,
-   "file": "Kosteudenhallintaselvitys.pdf",
-   "page": 7,
-   "notice_url": "https://ted.europa.eu/en/notice/-/detail/340804-2026",
-   "page_marker": "--- page 7 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": [],
-   "hilma": []
-  }
- },
- {
-  "tender_id": "01a18e33-ea49-75ef-9ac0-7eb58129605f",
-  "tender": "Suomi – Rakennustyöt – Ennakkoilmoitus: Laajasalon peruskoulun perusparannus ja laajennus, projektinjohtourakka",
-  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
-  "buyer_id": "0201256-6",
-  "country": "FI",
-  "made_as_of": "2026-06-09",
-  "quote": "AIKATAULU projektinjohtourakoitsijan kilpailutus 08/2026 - 02/2027 rakentaminen 06/2027 - 05/2029 tilojen käyttöönotto 06/2029 toiminnan aloitus 08/2029 Pääasiallinen hankintalaji Rakennusurakka Hankintaa tai osaa koskevat lisätiedot Ha",
-  "quote_en": null,
-  "completion": "2029-06-30",
-  "completion_precision": "month",
-  "completion_matched_text": "06/2029",
-  "cue": "käyttöönotto",
-  "predicted_window": {
-   "earliest": "2028-01-30",
-   "latest": "2028-10-30",
-   "months_before_completion": [
-    8,
-    17
-   ],
-   "rule": "registry ST02 lag.by_country.FI (CPV 39)"
-  },
-  "light": "yellow",
-  "stage_level": "L4",
-  "score": 4.9,
-  "source": {
-   "document_id": 1462555,
-   "file": "TarjouspyyntoRaportti616530.pdf",
-   "page": 2,
-   "notice_url": "https://ted.europa.eu/en/notice/-/detail/392803-2026",
-   "page_marker": "--- page 2 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": [],
-   "hilma": []
-  }
- },
- {
-  "tender_id": "01a18e33-f26d-75ef-8320-4f5fc3b36dd8",
-  "tender": "Ennakkoilmoitus ja markkinavuoropuhelukutsu, Pukinmäenkaaren peruskoulun perusparannus",
-  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
-  "buyer_id": "0201256-6",
-  "country": "FI",
-  "made_as_of": "2026-06-14",
-  "quote": "Rakentamisen tavoiteltu aloitusajankohta on kesäkuussa 2027 ja tavoiteltu valmistumisaika huhtikuussa 2029, joten perusparannuksen urakka-ajan ennakoidaan olevan 22 kuukautta.",
-  "quote_en": null,
-  "completion": "2029-04-30",
-  "completion_precision": "month",
-  "completion_matched_text": "huhtikuussa 2029",
-  "cue": "valmistumisaika",
-  "predicted_window": {
-   "earliest": "2027-11-30",
-   "latest": "2028-08-30",
-   "months_before_completion": [
-    8,
-    17
-   ],
-   "rule": "registry ST02 lag.by_country.FI (CPV 39)"
-  },
-  "light": "yellow",
-  "stage_level": "L4",
-  "score": 5.2,
-  "source": {
-   "document_id": 2725448,
-   "file": "TarjouspyyntoRaportti613560.pdf",
-   "page": 2,
-   "notice_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/34145/enotice/51491/",
-   "page_marker": "--- page 2 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": [],
-   "hilma": []
+  "quote_found_in_source": true,
+  "buying_route": {
+   "verdict": "OPEN",
+   "own_frameworks_or_dps": [],
+   "note": "buying_route.py, indicative (known false positives); ST09 cap NOT applied to the light"
   }
  },
  {
@@ -772,7 +195,7 @@
   "country": "FI",
   "made_as_of": "2026-06-18",
   "quote": "Rakennusaika Hankkeelle annetaan rakennusaikaa siten, että rakennushankeen on oltava valmis ja hyväksytysti vastaanotettu viimeistään 30.07.2027.",
-  "quote_en": null,
+  "quote_en": "Construction time: the construction project must be complete and formally accepted at the latest by 30.07.2027.",
   "completion": "2027-07-30",
   "completion_precision": "day",
   "completion_matched_text": "30.07.2027",
@@ -796,11 +219,281 @@
    "notice_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/34433/enotice/51938/",
    "page_marker": "--- page 15 ---"
   },
-  "hand_check": {},
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
   "furniture_calls_since_made_as_of": {
    "dataset": [],
    "hilma": []
+  },
+  "quote_found_in_source": true,
+  "buying_route": {
+   "verdict": "UNCLEAR",
+   "own_frameworks_or_dps": [],
+   "note": "buying_route.py, indicative (known false positives); ST09 cap NOT applied to the light"
   }
+ },
+ {
+  "tender_id": "01a18e40-6171-78d9-b5a7-73c8e49ef6bc",
+  "tender": "Brundalen skole - Nytt autismetilbud - Invitasjon til konkurranse med samspill",
+  "buyer": "Trondheim kommune",
+  "buyer_id": "942110464",
+  "country": "NO",
+  "made_as_of": "2026-05-22",
+  "quote": "Størst usikkerhet er knyttet til om det vil være tilstrekkelig tid til å gjennomføre prosjektet i henhold til mål om overtakelse 01.05.2027.",
+  "quote_en": "The greatest uncertainty is whether there will be enough time to carry out the project in line with the goal of handover on 01.05.2027.",
+  "completion": "2027-05-01",
+  "completion_precision": "day",
+  "completion_matched_text": "01.05.2027",
+  "cue": "overtakelse",
+  "predicted_window": {
+   "earliest": "2026-08-01",
+   "latest": "2027-05-01",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "green",
+  "stage_level": "L4",
+  "score": 4.8,
+  "source": {
+   "document_id": 2009509,
+   "file": "Del II-Kontraktsgrunnlag _Brundalen skole autismetilbud.docx.pdf",
+   "page": 18,
+   "notice_url": "https://doffin.no/en/Notice/Details/2026-109297",
+   "page_marker": "--- page 18 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18e40-4cd3-790a-acb0-2b1eed2b24a2",
+  "tender": "Markedsundersøkele - oppføring av ny barnehage august 2027",
+  "buyer": "NORDRE FOLLO KOMMUNE",
+  "buyer_id": "922092648",
+  "country": "NO",
+  "made_as_of": "2026-03-13",
+  "quote": "Denne barnehagen må stå ferdig august 2027.",
+  "quote_en": "This kindergarten must be finished in August 2027.",
+  "completion": "2027-08-31",
+  "completion_precision": "month",
+  "completion_matched_text": "august 2027",
+  "cue": "ferdig",
+  "predicted_window": {
+   "earliest": "2026-11-30",
+   "latest": "2027-08-31",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "green",
+  "stage_level": "L4",
+  "score": 3.1,
+  "source": {
+   "document_id": 2221434,
+   "file": "MarkedsundersÃÂ¸kelse - ny barnehage 2027.docx",
+   "page": null,
+   "notice_url": "https://doffin.no/en/Notice/Details/2026-105179",
+   "page_marker": null
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "market survey, deadline August 2027"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18e1d-2c1f-75a1-a414-bc4e0bfed60d",
+  "tender": "Umbau und Erweiterung der Katharinengrundschule in Straelen - Heizung, Klima, Sanitär",
+  "buyer": "Stadt Straelen",
+  "buyer_id": "ORG-0001",
+  "country": "DE",
+  "made_as_of": "2026-08-13",
+  "quote": "Fertigstellungsfristen dieses Vertrages sind dabei insbesondere auch deswegen erforderlich, um die rechtzeitige Fertigstellung nach dem Zuwendungsbescheid für das überwiegend zuwendungsfinanzierte Vorhaben, die bis spätestens zum 31.12.2027 für das Gesamtvorhaben erfolgen muss, sicherzustellen.",
+  "quote_en": "The completion deadlines of this contract are required in particular to ensure timely completion under the grant decision for the largely grant-funded project, which must be completed for the whole project by 31.12.2027 at the latest.",
+  "completion": "2027-12-31",
+  "completion_precision": "day",
+  "completion_matched_text": "31.12.2027",
+  "cue": "Fertigstellung",
+  "predicted_window": {
+   "earliest": "2027-03-31",
+   "latest": "2027-12-31",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "green",
+  "stage_level": "L4",
+  "score": 3.9,
+  "source": {
+   "document_id": 13427198,
+   "file": "Anlage 3a - VOB-B-Vertrag.pdf",
+   "page": 1,
+   "notice_url": "https://oeffentlichevergabe.de/ui/en/search/details?noticeId=597c6d80-f52d-482a-8e30-4018fd859fb1",
+   "page_marker": "--- page 1 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "date is the whole-project grant deadline; this tender is a trade (heating)"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18dee-7113-7f99-b6d9-74a367ce4f30",
+  "tender": "Immersive Theater Installation and Exhibition Alterations",
+  "buyer": "Scottish Seabird Centre",
+  "buyer_id": null,
+  "country": "GB",
+  "made_as_of": "2026-09-18",
+  "quote": "Outline Project Programme A Spring opening is targeted for the immersive space and exhibition alterations with all work, commissioning, handover and training to be complete by the end of March 2027.",
+  "quote_en": "Outline Project Programme A Spring opening is targeted for the immersive space and exhibition alterations with all work, commissioning, handover and training to be complete by the end of March 2027.",
+  "completion": "2027-03-31",
+  "completion_precision": "month",
+  "completion_matched_text": "March 2027",
+  "cue": "handover",
+  "predicted_window": {
+   "earliest": "2026-06-30",
+   "latest": "2027-03-31",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "green",
+  "stage_level": "L4",
+  "score": 5.2,
+  "source": {
+   "document_id": 19011184,
+   "file": "Lot 1 - SSC ITT and ERs - Base Build Contractor - Exhibition alterations and immersive space installation.zip/ITT Instructions - D+B - BB - Exhibition alterations and immersive space installation (PCS).pdf",
+   "page": 7,
+   "notice_url": null,
+   "page_marker": "--- page 7 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "non-EU buyer (UK), dataset only"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18e40-8515-71d1-a269-b63f56da76d3",
+  "tender": "KK - Prekvalifisering - 63242 Ny barneskole, Omsundet",
+  "buyer": "Kristiansund kommune",
+  "buyer_id": "991891919",
+  "country": "NO",
+  "made_as_of": "2026-09-03",
+  "quote": "ingsplan forutsettes vedtatt innen 01.05.27 • Offentlig saksbehandlingstid skal settes til 12 uker for rammesøknad og til 3 uker for igangsettingssøknad, gitt komplette søknader Ønsket overtakelse av samtlige kontraktsarbeider er 31.07.2028, tilsvarende byggetid på 74 uker.",
+  "quote_en": "Desired handover of all contract works is 31.07.2028, corresponding to a construction time of 74 weeks.",
+  "completion": "2028-07-31",
+  "completion_precision": "day",
+  "completion_matched_text": "31.07.2028",
+  "cue": "overtakelse",
+  "predicted_window": {
+   "earliest": "2027-10-31",
+   "latest": "2028-07-31",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "yellow",
+  "stage_level": "L4",
+  "score": 4.2,
+  "source": {
+   "document_id": 15343146,
+   "file": "I.10 Del I - Konkurransegjennomføring (8407, FAO del III).pdf",
+   "page": 20,
+   "notice_url": "https://doffin.no/en/Notice/Details/2026-114006",
+   "page_marker": "--- page 20 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18e30-b52c-77ec-a3e9-abcaa7f2abf4",
+  "tender": "Suomi – Rakennustyöt – Jämsän sosiaali- ja terveyskeskus, KVR-urakka",
+  "buyer": "Keski-Suomen hyvinvointialue/Tilapalvelut",
+  "buyer_id": "3221318-2",
+  "country": "FI",
+  "made_as_of": "2026-05-19",
+  "quote": "Kohteen arvioitu urakka-aika on 09/2026 - 10/2028, joka sisältää toteutussuunnitteluvaiheen.",
+  "quote_en": "The target's estimated contract period is 09/2026 - 10/2028, which includes the implementation-design phase.",
+  "completion": "2028-10-31",
+  "completion_precision": "month",
+  "completion_matched_text": "10/2028",
+  "cue": "urakka-aika",
+  "predicted_window": {
+   "earliest": "2027-05-31",
+   "latest": "2028-02-29",
+   "months_before_completion": [
+    8,
+    17
+   ],
+   "rule": "registry ST02 lag.by_country.FI (CPV 39)"
+  },
+  "light": "yellow",
+  "stage_level": "L4",
+  "score": 4.5,
+  "source": {
+   "document_id": 499229,
+   "file": "Kosteudenhallintaselvitys.pdf",
+   "page": 7,
+   "notice_url": "https://ted.europa.eu/en/notice/-/detail/340804-2026",
+   "page_marker": "--- page 7 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": [],
+   "hilma": []
+  },
+  "quote_found_in_source": true
  },
  {
   "tender_id": "01a18e33-fbc4-7170-83f8-5743725357bb",
@@ -810,7 +503,7 @@
   "country": "FI",
   "made_as_of": "2026-06-24",
   "quote": "Hankkeen kilpailutus 7-9.2026 Toteuttajan valinta ja aiesopimus 10/2026 Suunnitteluvaihe 11/2026-5/2027 Rakentaminen 06/2027-10/2028 Kohteen luovutus ja vuokrasopimus 10/2028",
-  "quote_en": null,
+  "quote_en": "Procurement 7-9.2026; selection and letter of intent 10/2026; design phase 11/2026-5/2027; construction 06/2027-10/2028; handover of the facility and lease agreement 10/2028.",
   "completion": "2028-10-31",
   "completion_precision": "month",
   "completion_matched_text": "10/2028",
@@ -834,11 +527,397 @@
    "notice_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/34560/enotice/52156/",
    "page_marker": "--- page 2 ---"
   },
-  "hand_check": {},
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
   "furniture_calls_since_made_as_of": {
    "dataset": [],
    "hilma": []
+  },
+  "quote_found_in_source": true,
+  "buying_route": {
+   "verdict": "FRAMEWORK",
+   "own_frameworks_or_dps": [
+    "Toimisto- ja yleistilakalusteet",
+    "Toimisto- ja yleistilakalusteet",
+    "Keskeytysilmoitus: Toimisto- ja yleistilakalusteet "
+   ],
+   "note": "buying_route.py, indicative (known false positives); ST09 cap NOT applied to the light"
   }
+ },
+ {
+  "tender_id": "01a18e33-f26d-75ef-8320-4f5fc3b36dd8",
+  "tender": "Ennakkoilmoitus ja markkinavuoropuhelukutsu, Pukinmäenkaaren peruskoulun perusparannus",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_id": "0201256-6",
+  "country": "FI",
+  "made_as_of": "2026-06-14",
+  "quote": "Rakentamisen tavoiteltu aloitusajankohta on kesäkuussa 2027 ja tavoiteltu valmistumisaika huhtikuussa 2029, joten perusparannuksen urakka-ajan ennakoidaan olevan 22 kuukautta.",
+  "quote_en": "The targeted start of construction is June 2027 and the targeted completion April 2029, so the renovation contract period is expected to be 22 months.",
+  "completion": "2029-04-30",
+  "completion_precision": "month",
+  "completion_matched_text": "huhtikuussa 2029",
+  "cue": "valmistumisaika",
+  "predicted_window": {
+   "earliest": "2027-11-30",
+   "latest": "2028-08-30",
+   "months_before_completion": [
+    8,
+    17
+   ],
+   "rule": "registry ST02 lag.by_country.FI (CPV 39)"
+  },
+  "light": "yellow",
+  "stage_level": "L4",
+  "score": 5.2,
+  "source": {
+   "document_id": 2725448,
+   "file": "TarjouspyyntoRaportti613560.pdf",
+   "page": 2,
+   "notice_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/34145/enotice/51491/",
+   "page_marker": "--- page 2 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": [],
+   "hilma": []
+  },
+  "quote_found_in_source": true,
+  "buying_route": {
+   "verdict": "FRAMEWORK",
+   "own_frameworks_or_dps": [
+    "Erityisasumisen kalusteet",
+    "Erilaisten teknisen työn tietokoneohjattujen laitteiden, muovintyöstökoneiden, ja sähkötyöpisteiden hankinta perusopetuk",
+    "Erityisasumisen kalusteet"
+   ],
+   "note": "buying_route.py, indicative (known false positives); ST09 cap NOT applied to the light"
+  }
+ },
+ {
+  "tender_id": "01a18e33-ea49-75ef-9ac0-7eb58129605f",
+  "tender": "Suomi – Rakennustyöt – Ennakkoilmoitus: Laajasalon peruskoulun perusparannus ja laajennus, projektinjohtourakka",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_id": "0201256-6",
+  "country": "FI",
+  "made_as_of": "2026-06-09",
+  "quote": "AIKATAULU projektinjohtourakoitsijan kilpailutus 08/2026 - 02/2027 rakentaminen 06/2027 - 05/2029 tilojen käyttöönotto 06/2029 toiminnan aloitus 08/2029 Pääasiallinen hankintalaji Rakennusurakka Hankintaa tai osaa koskevat lisätiedot Ha",
+  "quote_en": "Schedule: project-management contractor tendering 08/2026-02/2027; construction 06/2027-05/2029; premises taken into use 06/2029; operations start 08/2029.",
+  "completion": "2029-06-30",
+  "completion_precision": "month",
+  "completion_matched_text": "06/2029",
+  "cue": "käyttöönotto",
+  "predicted_window": {
+   "earliest": "2028-01-30",
+   "latest": "2028-10-30",
+   "months_before_completion": [
+    8,
+    17
+   ],
+   "rule": "registry ST02 lag.by_country.FI (CPV 39)"
+  },
+  "light": "yellow",
+  "stage_level": "L4",
+  "score": 4.9,
+  "source": {
+   "document_id": 1462555,
+   "file": "TarjouspyyntoRaportti616530.pdf",
+   "page": 2,
+   "notice_url": "https://ted.europa.eu/en/notice/-/detail/392803-2026",
+   "page_marker": "--- page 2 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "occupation 06/2029"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": [],
+   "hilma": []
+  },
+  "quote_found_in_source": true,
+  "buying_route": {
+   "verdict": "FRAMEWORK",
+   "own_frameworks_or_dps": [
+    "Erityisasumisen kalusteet",
+    "Erilaisten teknisen työn tietokoneohjattujen laitteiden, muovintyöstökoneiden, ja sähkötyöpisteiden hankinta perusopetuk",
+    "Erityisasumisen kalusteet"
+   ],
+   "note": "buying_route.py, indicative (known false positives); ST09 cap NOT applied to the light"
+  }
+ },
+ {
+  "tender_id": "01a18e40-850f-7dbe-aadd-5c003eed898d",
+  "tender": "Ny sjukeheim Bråvolltunet",
+  "buyer": "Norconsult",
+  "buyer_id": "962392687",
+  "country": "NO",
+  "made_as_of": "2026-08-28",
+  "quote": "Kontraktsoppstart er planlagt til 30.11.2026, med forventet ferdigstillelse 30.11.2029.",
+  "quote_en": "Contract start is planned for 30.11.2026, with expected completion 30.11.2029.",
+  "completion": "2029-11-30",
+  "completion_precision": "day",
+  "completion_matched_text": "30.11.2029",
+  "cue": "ferdigstillelse",
+  "predicted_window": {
+   "earliest": "2029-02-28",
+   "latest": "2029-11-30",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "yellow",
+  "stage_level": "L4",
+  "score": 5.0,
+  "source": {
+   "document_id": 14898701,
+   "file": "NS8407_Del I - Bråvolltunet - Ny sjukeheim Kinsarvik.pdf",
+   "page": 4,
+   "notice_url": "https://doffin.no/en/Notice/Details/2026-113709",
+   "page_marker": "--- page 4 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18deb-eb20-767f-b19c-95c9d2052485",
+  "tender": "Samverkansentreprenad för tillbyggnad och ombyggnad av I-huset Huddinge Sjukhus",
+  "buyer": "Locum AB",
+  "buyer_id": "556438-7909",
+  "country": "SE",
+  "made_as_of": "2026-10-02",
+  "quote": "Preliminärt beräknas färdigställandetiden för projektet i sin helhet vara Q4 2030.",
+  "quote_en": "The completion time for the project as a whole is preliminarily estimated at Q4 2030.",
+  "completion": "2030-12-31",
+  "completion_precision": "quarter",
+  "completion_matched_text": "Q4 2030",
+  "cue": "färdigställandetiden",
+  "predicted_window": {
+   "earliest": "2030-03-31",
+   "latest": "2030-12-31",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "yellow",
+  "stage_level": "L4",
+  "score": 3.3,
+  "source": {
+   "document_id": 17484463,
+   "file": "Kontrakt samverkansentreprenad LOC2026-3669.pdf",
+   "page": 17,
+   "notice_url": "https://www.e-avrop.com/locum/e-Upphandling/Announcement.aspx?id=74238",
+   "page_marker": "--- page 17 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "preliminary Q4 2030"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18deb-dc7b-70bc-8d22-1fb6f3831a7e",
+  "tender": "S-gården, sanering/renovering vån 1 Södra delen",
+  "buyer": "Landskapets fastighetsverk",
+  "buyer_id": null,
+  "country": "SE",
+  "made_as_of": "2026-08-02",
+  "quote": "Färdigställandetider Arbetet ska färdigställas till 14.06.2027.",
+  "quote_en": "The work shall be completed by 14.06.2027.",
+  "completion": "2027-06-14",
+  "completion_precision": "day",
+  "completion_matched_text": "14.06.2027",
+  "cue": "färdigställas",
+  "predicted_window": {
+   "earliest": "2026-09-14",
+   "latest": "2027-06-14",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "green",
+  "stage_level": "L4",
+  "score": 4.2,
+  "source": {
+   "document_id": 12148751,
+   "file": "AF AMA Ombyggnad S-gården Södra.pdf",
+   "page": 17,
+   "notice_url": "https://www.e-avrop.com/Landskapetsfastighetsverk/e-Upphandling/Announcement.aspx?id=72992",
+   "page_marker": "--- page 17 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "Aland government property, furniture route unknown"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18e30-50a0-7cab-91af-01f2129feb75",
+  "tender": "Suomi – Rakennustyöt – Hyvinkään ikääntyneiden asumispalveluyksikkö - rakennettavan vuokratilan hankinta",
+  "buyer": "Keski-Uudenmaan hyvinvointialue",
+  "buyer_id": "3221340-6",
+  "country": "FI",
+  "made_as_of": "2026-01-19",
+  "quote": "Mikäli Vuokrakohde valmistuu Q1/2028 jälkeen,",
+  "quote_en": "If the leased object is completed after Q1/2028,",
+  "completion": "2028-03-31",
+  "completion_precision": "quarter",
+  "completion_matched_text": "Q1/2028",
+  "cue": "valmistuu",
+  "predicted_window": {
+   "earliest": "2026-10-31",
+   "latest": "2027-07-31",
+   "months_before_completion": [
+    8,
+    17
+   ],
+   "rule": "registry ST02 lag.by_country.FI (CPV 39)"
+  },
+  "light": "green",
+  "stage_level": "L4",
+  "score": 4.8,
+  "source": {
+   "document_id": 1045737,
+   "file": "Vuokrasopimus Hyvinkää.pdf",
+   "page": 11,
+   "notice_url": "https://ted.europa.eu/en/notice/-/detail/38472-2026",
+   "page_marker": "--- page 11 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "phrase says: if the lease object is completed after Q1/2028 (schedule Q1/2028)"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": [],
+   "hilma": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18df8-6c63-745b-bc7e-5a222dccdcb0",
+  "tender": "Keila Kooli Pargimaja liginullenergia korpuse ehitustööd",
+  "buyer": "Aktsiaselts Keila Vesi",
+  "buyer_id": "10221854",
+  "country": "EE",
+  "made_as_of": "2026-09-18",
+  "quote": "Ehitis on täielikult valmis – tähtaeg 02.07.2028 8.",
+  "quote_en": "The building is fully complete - deadline 02.07.2028.",
+  "completion": "2028-07-02",
+  "completion_precision": "day",
+  "completion_matched_text": "02.07.2028",
+  "cue": "valmis",
+  "predicted_window": {
+   "earliest": "2027-10-02",
+   "latest": "2028-07-02",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "yellow",
+  "stage_level": "L4",
+  "score": 3.5,
+  "source": {
+   "document_id": 16683343,
+   "file": "RH315399_Hankelepingu_projekt.docx",
+   "page": null,
+   "notice_url": "https://riigihanked.riik.ee/rhr-web/#/procurement/10807784/general-info",
+   "page_marker": null
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18e40-5a15-7257-9100-fac228841c9c",
+  "tender": "Invitasjon til markedsdialog i forbindelse med Nytt Mjøssykehus, på vegne av Helse Sør-Øst RHF",
+  "buyer": "Sykehusbygg HF",
+  "buyer_id": "814630722",
+  "country": "NO",
+  "made_as_of": "2026-04-22",
+  "quote": "Det tas sikte på byggestart i 2028 og ferdigstillelse i 2032-2033.",
+  "quote_en": "The aim is construction start in 2028 and completion in 2032-2033.",
+  "completion": "2032-12-31",
+  "completion_precision": "year",
+  "completion_matched_text": "i\n2032",
+  "cue": "ferdigstillelse",
+  "predicted_window": {
+   "earliest": "2032-03-31",
+   "latest": "2032-12-31",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "yellow",
+  "stage_level": "L4",
+  "score": 3.9,
+  "source": {
+   "document_id": 2181008,
+   "file": "2026-04-22 Invitasjon markedsdialog, med lenker.pdf",
+   "page": 1,
+   "notice_url": "https://doffin.no/en/Notice/Details/2026-107325",
+   "page_marker": "--- page 1 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "range 2032-2033, first year used"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": [
+    {
+     "published": "2026-09-22",
+     "ref": "doffin:NO:2026-114931",
+     "title": "9221 Automatisert fryselagringsløsning til Klinikk for laboratoriemedisin ved Oslo universitetssykehus HF i Livsvitenskapsbygget"
+    }
+   ]
+  },
+  "quote_found_in_source": true
  },
  {
   "tender_id": "01a18e34-069d-7786-baf3-f24e8ee31af3",
@@ -848,7 +927,7 @@
   "country": "FI",
   "made_as_of": "2026-06-25",
   "quote": "Vuokra-aika Vuokra-aika alkaa, kun tilat on hyväksytysti viranomaistarkastettu ja tilojen hallinta on luovutettu Vuokralaiselle, viimeistään 1.6.2027.",
-  "quote_en": null,
+  "quote_en": "The lease period begins when the premises have been approved by the authorities and possession has been handed over to the tenant, at the latest on 1.6.2027.",
   "completion": "2027-06-01",
   "completion_precision": "day",
   "completion_matched_text": "1.6.2027",
@@ -872,11 +951,146 @@
    "notice_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/34737/enotice/52505/",
    "page_marker": "--- page 2 ---"
   },
-  "hand_check": {},
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "lease model: premises handed over to the municipality as tenant"
+  },
   "furniture_calls_since_made_as_of": {
    "dataset": [],
    "hilma": []
-  }
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18deb-dc76-7eb9-83d5-603e2af49c2f",
+  "tender": "Applicering av Liner - Bara Badsjö",
+  "buyer": "Svedala kommun",
+  "buyer_id": "212000-1074",
+  "country": "SE",
+  "made_as_of": "2026-07-10",
+  "quote": "AFD.45 Färdigställandetider Kontraktsarbetena ska vara fullt färdiga och anmälda till slutbesiktning senast 14 maj 2027.",
+  "quote_en": null,
+  "completion": "2027-05-14",
+  "completion_precision": "day",
+  "completion_matched_text": "14 maj 2027",
+  "cue": "slutbesiktning",
+  "predicted_window": {
+   "earliest": "2026-08-14",
+   "latest": "2027-05-14",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "green",
+  "stage_level": "L4",
+  "score": 5.0,
+  "source": {
+   "document_id": 8034056,
+   "file": "6.1 Administrativa föreskrifter.docx",
+   "page": null,
+   "notice_url": "https://www.e-avrop.com/svedala/e-Upphandling/Announcement.aspx?id=73028",
+   "page_marker": null
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "contract",
+   "furniture_plausible": false,
+   "note": "sewer relining"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18e1c-d712-7e4e-9c74-a08ea2ce8cab",
+  "tender": "Deutschland – Bauarbeiten für Militärgebäude und -einrichtungen – HAB_SaaleckKa, Neubau WiGeb 1800/BetrGeb",
+  "buyer": "Staatliches Bauamt Schweinfurt",
+  "buyer_id": "t:09721203305",
+  "country": "DE",
+  "made_as_of": "2026-04-14",
+  "quote": "Die Leistung ist zu vollenden (abnahmereif fertig zu stellen) am 14.05.2027 . innerhalb von Werktagen nach vorstehend angekreuzter Frist für den Ausführungsbeginn. in der KW , spätesten",
+  "quote_en": null,
+  "completion": "2027-05-14",
+  "completion_precision": "day",
+  "completion_matched_text": "14.05.2027",
+  "cue": "abnahme",
+  "predicted_window": {
+   "earliest": "2026-08-14",
+   "latest": "2027-05-14",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "green",
+  "stage_level": "L4",
+  "score": 3.5,
+  "source": {
+   "document_id": 3092924,
+   "file": "Tender Documents of Jun 1, 2026 (PDF)",
+   "page": 22,
+   "notice_url": "https://ted.europa.eu/en/notice/-/detail/252424-2026",
+   "page_marker": "--- page 22 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "contract",
+   "furniture_plausible": false,
+   "note": "building type and scope unclear (site code only)"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18e1e-3688-7aaa-9fb9-ae0aedb6d4fe",
+  "tender": "Generalsanierung Mittelschule Marktheidenfeld - Einrichtung Fachräume Werken / Handarbeit BT A",
+  "buyer": "Schulverband Mittelschule Marktheidenfeld",
+  "buyer_id": "ORG-0001",
+  "country": "DE",
+  "made_as_of": "2026-10-16",
+  "quote": "Die Leistung ist zu vollenden (abnahmereif fertig zu stellen) am 06.08.2027 . innerhalb von Werktagen nach vorstehend angekreuzter Frist für den Ausführungsbeginn. in der KW , spätesten",
+  "quote_en": null,
+  "completion": "2027-08-06",
+  "completion_precision": "day",
+  "completion_matched_text": "06.08.2027",
+  "cue": "abnahme",
+  "predicted_window": {
+   "earliest": "2026-11-06",
+   "latest": "2027-08-06",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "green",
+  "stage_level": "L4",
+  "score": 3.5,
+  "source": {
+   "document_id": 19173453,
+   "file": "3971646.pdf",
+   "page": 9,
+   "notice_url": "https://oeffentlichevergabe.de/ui/en/search/details?noticeId=ff3a1abc-572c-4550-a290-e6e09e9c0b6d",
+   "page_marker": "--- page 9 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "contract",
+   "furniture_plausible": false,
+   "note": "this tender IS the furniture fit-out of the school, not a prediction"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
  },
  {
   "tender_id": "01a18e34-49d8-7491-b5f8-e2dfafd76ab5",
@@ -910,240 +1124,147 @@
    "notice_url": "https://ted.europa.eu/en/notice/-/detail/591402-2026",
    "page_marker": "--- page 12 ---"
   },
-  "hand_check": {},
+  "hand_check": {
+   "statement_correct": true,
+   "level": "contract",
+   "furniture_plausible": false,
+   "note": "fences and railings"
+  },
   "furniture_calls_since_made_as_of": {
    "dataset": [],
    "hilma": []
-  }
+  },
+  "quote_found_in_source": true
  },
  {
-  "tender_id": "01a18e34-49da-7f7a-a330-cdcf2c8886e1",
-  "tender": "Liedon keskuskoulun uusi pajarakennus ja vanhan purku, kokonaisurakka",
-  "buyer": "Liedon kaupunki",
-  "buyer_id": "0134698-6",
-  "country": "FI",
-  "made_as_of": "2026-08-28",
-  "quote": "Rakennuksen tulee saada rakennusvalvonnan käyttöönottolupa viimeistään 30.11.2027.",
+  "tender_id": "01a18dec-59f5-77ac-ac3d-b345aa707861",
+  "tender": "2026 48 Single party FWA for the Supply, Delivery, Installation and Commissioning of Culinary Arts Equipment for Dunboyne College of Further",
+  "buyer": "Louth and Meath Education and Training Board 1384",
+  "buyer_id": "3185062NH",
+  "country": "IE",
+  "made_as_of": "2026-09-15",
+  "quote": "For this initial project delivery, Installation and Commissioning of the equipment to Dunboyne College of Further Education and Training (Athboy Campus), C15 DK16 must be completed by 30th November 2026.",
   "quote_en": null,
-  "completion": "2027-11-30",
-  "completion_precision": "day",
-  "completion_matched_text": "30.11.2027",
-  "cue": "käyttöönottolupa",
+  "completion": "2026-11-30",
+  "completion_precision": "month",
+  "completion_matched_text": "November 2026",
+  "cue": "completed",
   "predicted_window": {
-   "earliest": "2026-06-30",
-   "latest": "2027-03-30",
+   "earliest": "2026-02-28",
+   "latest": "2026-11-30",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "green",
+  "stage_level": "L4",
+  "score": 3.8,
+  "source": {
+   "document_id": 16238189,
+   "file": "2026 48 Culinary Arts - 2025_ETBTDRF-1_FW_Single_CFT_OPEN(FINAL).docx",
+   "page": null,
+   "notice_url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9059792",
+   "page_marker": null
+  },
+  "hand_check": {
+   "statement_correct": false,
+   "level": "-",
+   "furniture_plausible": false,
+   "note": "equipment supply, not a building"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18dfb-61de-732c-b6bc-e85c1f8ee25b",
+  "tender": "Renovace kulturní památky Zámek Obříství - znovu vyhlášení",
+  "buyer": "Zámek Obříství s.r.o.",
+  "buyer_id": null,
+  "country": "CZ",
+  "made_as_of": "2026-09-18",
+  "quote": "Smlouvy a v příloze č. 5 Smlouvy ČKA Česká komora architektů ČKAIT Česká komora autorizovaných inženýrů a techniků činných ve výstavbě Den dokončení Díla Dnem dokončení Díla je z důvodu závazných dotačních podmínek je 30. 6. 2028, případně dřívější den uvedený v Harmonogramu prací.",
+  "quote_en": null,
+  "completion": "2028-06-30",
+  "completion_precision": "month",
+  "completion_matched_text": "6. 2028",
+  "cue": "dokončení",
+  "predicted_window": {
+   "earliest": "2027-09-30",
+   "latest": "2028-06-30",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "yellow",
+  "stage_level": "L4",
+  "score": 3.1,
+  "source": {
+   "document_id": 16506459,
+   "file": "Priloha c. 2 ZD - Navrh smlouvy.docx",
+   "page": null,
+   "notice_url": "https://nen.nipez.cz/en/verejne-zakazky/detail-zakazky/N006-26-V00030265",
+   "page_marker": null
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": false,
+   "note": "castle renovation, furniture implausible"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18e30-9e58-7962-ad6e-c1942c331275",
+  "tender": "Suomi – Rakennustyöt – Turun yliopiston kasvitieteellisen puutarhan perusparannusurakat",
+  "buyer": "Turun yliopisto",
+  "buyer_id": "0245896-3",
+  "country": "FI",
+  "made_as_of": "2026-04-24",
+  "quote": "Rakennustyön tulee olla täysin valmis viimeistään 30.3.2027.",
+  "quote_en": null,
+  "completion": "2027-03-30",
+  "completion_precision": "day",
+  "completion_matched_text": "30.3.2027",
+  "cue": "valmis",
+  "predicted_window": {
+   "earliest": "2025-10-30",
+   "latest": "2026-07-30",
    "months_before_completion": [
     8,
     17
    ],
    "rule": "registry ST02 lag.by_country.FI (CPV 39)"
   },
-  "light": "green",
+  "light": "red",
   "stage_level": "L4",
-  "score": 6.3,
+  "score": 5.5,
   "source": {
-   "document_id": 14582363,
-   "file": "Liedon_keskuskoulun_uusi_pajarakennus_urakkaohjelma.pdf",
-   "page": 19,
-   "notice_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/36469/enotice/55852/",
-   "page_marker": "--- page 19 ---"
+   "document_id": 616671,
+   "file": "TarjouspyyntoRaportti604361.pdf",
+   "page": 2,
+   "notice_url": "https://ted.europa.eu/en/notice/-/detail/283907-2026",
+   "page_marker": "--- page 2 ---"
   },
-  "hand_check": {},
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": false,
+   "note": "greenhouse renovation, excluded as furniture-implausible"
+  },
   "furniture_calls_since_made_as_of": {
    "dataset": [],
    "hilma": []
-  }
- },
- {
-  "tender_id": "01a18e40-4cd3-790a-acb0-2b1eed2b24a2",
-  "tender": "Markedsundersøkele - oppføring av ny barnehage august 2027",
-  "buyer": "NORDRE FOLLO KOMMUNE",
-  "buyer_id": "922092648",
-  "country": "NO",
-  "made_as_of": "2026-03-13",
-  "quote": "Denne barnehagen må stå ferdig august 2027.",
-  "quote_en": null,
-  "completion": "2027-08-31",
-  "completion_precision": "month",
-  "completion_matched_text": "august 2027",
-  "cue": "ferdig",
-  "predicted_window": {
-   "earliest": "2026-11-30",
-   "latest": "2027-08-31",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
   },
-  "light": "green",
-  "stage_level": "L4",
-  "score": 3.1,
-  "source": {
-   "document_id": 2221434,
-   "file": "MarkedsundersÃÂ¸kelse - ny barnehage 2027.docx",
-   "page": null,
-   "notice_url": "https://doffin.no/en/Notice/Details/2026-105179",
-   "page_marker": null
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
- },
- {
-  "tender_id": "01a18e40-5a15-7257-9100-fac228841c9c",
-  "tender": "Invitasjon til markedsdialog i forbindelse med Nytt Mjøssykehus, på vegne av Helse Sør-Øst RHF",
-  "buyer": "Sykehusbygg HF",
-  "buyer_id": "814630722",
-  "country": "NO",
-  "made_as_of": "2026-04-22",
-  "quote": "Det tas sikte på byggestart i 2028 og ferdigstillelse i 2032-2033.",
-  "quote_en": null,
-  "completion": "2032-12-31",
-  "completion_precision": "year",
-  "completion_matched_text": "i\n2032",
-  "cue": "ferdigstillelse",
-  "predicted_window": {
-   "earliest": "2032-03-31",
-   "latest": "2032-12-31",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "yellow",
-  "stage_level": "L4",
-  "score": 3.9,
-  "source": {
-   "document_id": 2181008,
-   "file": "2026-04-22 Invitasjon markedsdialog, med lenker.pdf",
-   "page": 1,
-   "notice_url": "https://doffin.no/en/Notice/Details/2026-107325",
-   "page_marker": "--- page 1 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": [
-    {
-     "published": "2026-09-22",
-     "ref": "doffin:NO:2026-114931",
-     "title": "9221 Automatisert fryselagringsløsning til Klinikk for laboratoriemedisin ved Oslo universitetssykehus HF i Livsvitenskapsbygget"
-    }
-   ]
-  }
- },
- {
-  "tender_id": "01a18e40-6171-78d9-b5a7-73c8e49ef6bc",
-  "tender": "Brundalen skole - Nytt autismetilbud - Invitasjon til konkurranse med samspill",
-  "buyer": "Trondheim kommune",
-  "buyer_id": "942110464",
-  "country": "NO",
-  "made_as_of": "2026-05-22",
-  "quote": "Størst usikkerhet er knyttet til om det vil være tilstrekkelig tid til å gjennomføre prosjektet i henhold til mål om overtakelse 01.05.2027.",
-  "quote_en": null,
-  "completion": "2027-05-01",
-  "completion_precision": "day",
-  "completion_matched_text": "01.05.2027",
-  "cue": "overtakelse",
-  "predicted_window": {
-   "earliest": "2026-08-01",
-   "latest": "2027-05-01",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "green",
-  "stage_level": "L4",
-  "score": 4.8,
-  "source": {
-   "document_id": 2009509,
-   "file": "Del II-Kontraktsgrunnlag _Brundalen skole autismetilbud.docx.pdf",
-   "page": 18,
-   "notice_url": "https://doffin.no/en/Notice/Details/2026-109297",
-   "page_marker": "--- page 18 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
- },
- {
-  "tender_id": "01a18e40-850f-7dbe-aadd-5c003eed898d",
-  "tender": "Ny sjukeheim Bråvolltunet",
-  "buyer": "Norconsult",
-  "buyer_id": "962392687",
-  "country": "NO",
-  "made_as_of": "2026-08-28",
-  "quote": "Kontraktsoppstart er planlagt til 30.11.2026, med forventet ferdigstillelse 30.11.2029.",
-  "quote_en": null,
-  "completion": "2029-11-30",
-  "completion_precision": "day",
-  "completion_matched_text": "30.11.2029",
-  "cue": "ferdigstillelse",
-  "predicted_window": {
-   "earliest": "2029-02-28",
-   "latest": "2029-11-30",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "yellow",
-  "stage_level": "L4",
-  "score": 5.0,
-  "source": {
-   "document_id": 14898701,
-   "file": "NS8407_Del I - Bråvolltunet - Ny sjukeheim Kinsarvik.pdf",
-   "page": 4,
-   "notice_url": "https://doffin.no/en/Notice/Details/2026-113709",
-   "page_marker": "--- page 4 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
- },
- {
-  "tender_id": "01a18e40-8515-71d1-a269-b63f56da76d3",
-  "tender": "KK - Prekvalifisering - 63242 Ny barneskole, Omsundet",
-  "buyer": "Kristiansund kommune",
-  "buyer_id": "991891919",
-  "country": "NO",
-  "made_as_of": "2026-09-03",
-  "quote": "ingsplan forutsettes vedtatt innen 01.05.27 • Offentlig saksbehandlingstid skal settes til 12 uker for rammesøknad og til 3 uker for igangsettingssøknad, gitt komplette søknader Ønsket overtakelse av samtlige kontraktsarbeider er 31.07.2028, tilsvarende byggetid på 74 uker.",
-  "quote_en": null,
-  "completion": "2028-07-31",
-  "completion_precision": "day",
-  "completion_matched_text": "31.07.2028",
-  "cue": "overtakelse",
-  "predicted_window": {
-   "earliest": "2027-10-31",
-   "latest": "2028-07-31",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "yellow",
-  "stage_level": "L4",
-  "score": 4.2,
-  "source": {
-   "document_id": 15343146,
-   "file": "I.10 Del I - Konkurransegjennomføring (8407, FAO del III).pdf",
-   "page": 20,
-   "notice_url": "https://doffin.no/en/Notice/Details/2026-114006",
-   "page_marker": "--- page 20 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
+  "quote_found_in_source": true
  },
  {
   "tender_id": "01a18e40-9ac1-7f9d-8b2d-afa5682a1467",
@@ -1177,10 +1298,207 @@
    "notice_url": "https://doffin.no/en/Notice/Details/2026-115642",
    "page_marker": null
   },
-  "hand_check": {},
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": "completion 1.7.2026 already passed; statement published after window closed"
+  },
   "furniture_calls_since_made_as_of": {
    "dataset": []
-  }
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18e30-49d6-7eb9-aa13-d34d154dd63f",
+  "tender": "Suomi – Rakennusten asennustyöt – Kirkkonummen kunnan pääkirjaston (Kirjastotalo Fyyri) viilennyslaitteiston hankinta ja asennus, urakka",
+  "buyer": "Kirkkonummen kunta",
+  "buyer_id": "0203107-0",
+  "country": "FI",
+  "made_as_of": "2026-03-03",
+  "quote": "Takarajatöiden valmistumiselle on pe 3.7.2026 Työt on toteutettava ja vaiheistettava siten, että kirjaston normaali käyttö on mahdollista ja urakka vaikutt",
+  "quote_en": null,
+  "completion": "2026-07-03",
+  "completion_precision": "day",
+  "completion_matched_text": "3.7.2026",
+  "cue": "valmistumiselle",
+  "predicted_window": {
+   "earliest": "2025-02-03",
+   "latest": "2025-11-03",
+   "months_before_completion": [
+    8,
+    17
+   ],
+   "rule": "registry ST02 lag.by_country.FI (CPV 39)"
+  },
+  "light": "n/a (completion date already passed)",
+  "stage_level": "L4",
+  "score": 3.2,
+  "source": {
+   "document_id": 1090765,
+   "file": "Selostus hankinnasta Fyyrin viilennys 2026.pdf",
+   "page": 5,
+   "notice_url": "https://ted.europa.eu/en/notice/-/detail/148498-2026",
+   "page_marker": "--- page 5 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "contract",
+   "furniture_plausible": false,
+   "note": "cooling installation in a library, no furniture"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": [],
+   "hilma": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18e2f-30a2-764b-9535-f2fa305bf85e",
+  "tender": "Valkean ruusun koulun laajennus kvr-urakkana",
+  "buyer": "Ikaalisten kaupunki",
+  "buyer_id": "0203797-4",
+  "country": "FI",
+  "made_as_of": "2025-04-16",
+  "quote": "Rakennustyötä on hoidettava niin, että eri työvaiheet saavutetaan työaikataulun mukaisesti ja että KVR-suoritus on valmis ja luovutetaan tilaajalle viimeistään: 30.9.2026",
+  "quote_en": "The construction work must be run so that the phases are reached according to the work schedule and the turnkey delivery is complete and handed over to the client at the latest by: 30.9.2026",
+  "completion": "2026-09-30",
+  "completion_precision": "day",
+  "completion_matched_text": "30.9.2026",
+  "cue": "luovutetaan",
+  "predicted_window": {
+   "earliest": "2025-04-30",
+   "latest": "2026-01-30",
+   "months_before_completion": [
+    8,
+    17
+   ],
+   "rule": "registry ST02 lag.by_country.FI (CPV 39)"
+  },
+  "light": "n/a (completion date already passed)",
+  "stage_level": "L4",
+  "score": 5.6,
+  "source": {
+   "document_id": 999576,
+   "file": "130134peab_sopimus1979565029.pdf",
+   "page": 6,
+   "notice_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15867/enotice/23379/",
+   "page_marker": "--- page 6 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "building",
+   "furniture_plausible": true,
+   "note": ""
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": [
+    {
+     "published": "2026-03-13",
+     "ref": "hilma:FI:43609_20260313",
+     "title": "Valkean ruusun koulun lisärakennuksen kalusteet"
+    }
+   ],
+   "hilma": [
+    {
+     "id": "2026-043609",
+     "published": "2026-03-13",
+     "title": "Valkean ruusun koulun lisärakennuksen kalusteet",
+     "cpv": "39000000",
+     "mainType": "ContractNotices",
+     "isPlan": false,
+     "framework_or_dps": false
+    }
+   ]
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18e30-8694-7279-ad1e-856826a2398b",
+  "tender": "UUSI - Rohdaisten koulun vanhan osan kunnostus - Pyhärannan kunta",
+  "buyer": "PYHÄRANNAN KUNTA",
+  "buyer_id": "0204403-1",
+  "country": "FI",
+  "made_as_of": "2026-04-11",
+  "quote": "Työt alkavat 18.5.2026 ????? ja valmistuvat 30.9.2026 ????? mennessä.",
+  "quote_en": null,
+  "completion": "2026-09-30",
+  "completion_precision": "day",
+  "completion_matched_text": "30.9.2026",
+  "cue": "valmistuvat",
+  "predicted_window": {
+   "earliest": "2025-04-30",
+   "latest": "2026-01-30",
+   "months_before_completion": [
+    8,
+    17
+   ],
+   "rule": "registry ST02 lag.by_country.FI (CPV 39)"
+  },
+  "light": "n/a (completion date already passed)",
+  "stage_level": "L4",
+  "score": 5.6,
+  "source": {
+   "document_id": 13146139,
+   "file": "Tarjouspyyntö julkisivuremontista (Rohdaisten koulun julkisivuremontti 2026).pdf",
+   "page": 8,
+   "notice_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/30728/enotice/46077/",
+   "page_marker": "--- page 8 ---"
+  },
+  "hand_check": {
+   "statement_correct": true,
+   "level": "contract",
+   "furniture_plausible": false,
+   "note": "facade renovation"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": [],
+   "hilma": []
+  },
+  "quote_found_in_source": true
+ },
+ {
+  "tender_id": "01a18dee-13d9-7e61-a164-156da9b57d9b",
+  "tender": "Travaux d'installation de piscine - bassin en inox à exécuter dans l’intérêt de la construction du Lycée Michel Lucius à Luxembourg-Kirchber",
+  "buyer": "A MMTP / ABP - Administration des bâtiments publics",
+  "buyer_id": null,
+  "country": "LU",
+  "made_as_of": "2026-08-29",
+  "quote": "Entrées & Sorties occasionnelles des camions de livraison ou des véhicules de secours entre 06/2026 et 05/2030",
+  "quote_en": null,
+  "completion": "2026-06-30",
+  "completion_precision": "month",
+  "completion_matched_text": "06/2026",
+  "cue": "livraison",
+  "predicted_window": {
+   "earliest": "2025-09-30",
+   "latest": "2026-06-30",
+   "months_before_completion": [
+    0,
+    9
+   ],
+   "rule": "registry ST02 default lag 0..9 months"
+  },
+  "light": "n/a (completion date already passed)",
+  "stage_level": "L4",
+  "score": 3.1,
+  "source": {
+   "document_id": 14719971,
+   "file": "19.036_SOU_G.03.2.A - Grues et base de vie.pdf",
+   "page": 1,
+   "notice_url": "https://pmp.b2g.etat.lu/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=544675&orgAcronyme=t5y",
+   "page_marker": "--- page 1 ---"
+  },
+  "hand_check": {
+   "statement_correct": false,
+   "level": "-",
+   "furniture_plausible": false,
+   "note": "truck movements, not completion"
+  },
+  "furniture_calls_since_made_as_of": {
+   "dataset": []
+  },
+  "quote_found_in_source": true
  },
  {
   "tender_id": "01a18e40-e4c9-7ca2-8d63-23e0ea80ab0f",
@@ -1214,84 +1532,15 @@
    "notice_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HGJBK9YDsANLAIVZdUs8KA%3D%3D",
    "page_marker": "--- page 20 ---"
   },
-  "hand_check": {},
+  "hand_check": {
+   "statement_correct": false,
+   "level": "-",
+   "furniture_plausible": false,
+   "note": "not construction"
+  },
   "furniture_calls_since_made_as_of": {
    "dataset": []
-  }
- },
- {
-  "tender_id": "01a1aa81-fc5b-7713-b58e-f3ff65749af4",
-  "tender": "Sallilan uusi koulu- ja päiväkotirakennus",
-  "buyer": "Huittisten kaupunki, tekniset palvelut",
-  "buyer_id": "0203762-4",
-  "country": "FI",
-  "made_as_of": "2026-11-05",
-  "quote": "Tilojen on oltava paikalleen asennettuna, nollavirheluovutettuna, loppusiivottuna ja rakennusvalvonnan lopputarkastettuna tilaajan kalustusta varten viimeistään 26.11.2027.",
-  "quote_en": null,
-  "completion": "2027-11-26",
-  "completion_precision": "day",
-  "completion_matched_text": "26.11.2027",
-  "cue": "luovutettuna",
-  "predicted_window": {
-   "earliest": "2026-06-26",
-   "latest": "2027-03-26",
-   "months_before_completion": [
-    8,
-    17
-   ],
-   "rule": "registry ST02 lag.by_country.FI (CPV 39)"
   },
-  "light": "green",
-  "stage_level": "L4",
-  "score": 5.3,
-  "source": {
-   "document_id": 21236707,
-   "file": "TarjouspyyntoRaportti633861.pdf",
-   "page": 2,
-   "notice_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/39720/enotice/61247/",
-   "page_marker": "--- page 2 ---"
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": [],
-   "hilma": []
-  }
- },
- {
-  "tender_id": "01a18df8-6c63-745b-bc7e-5a222dccdcb0",
-  "tender": "Keila Kooli Pargimaja liginullenergia korpuse ehitustööd",
-  "buyer": "Aktsiaselts Keila Vesi",
-  "buyer_id": "10221854",
-  "country": "EE",
-  "made_as_of": "2026-09-18",
-  "quote": "Ehitis on täielikult valmis – tähtaeg 02.07.2028 8.",
-  "quote_en": null,
-  "completion": "2028-07-02",
-  "completion_precision": "day",
-  "completion_matched_text": "02.07.2028",
-  "cue": "valmis",
-  "predicted_window": {
-   "earliest": "2027-10-02",
-   "latest": "2028-07-02",
-   "months_before_completion": [
-    0,
-    9
-   ],
-   "rule": "registry ST02 default lag 0..9 months"
-  },
-  "light": "yellow",
-  "stage_level": "L4",
-  "score": 3.5,
-  "source": {
-   "document_id": 16683343,
-   "file": "RH315399_Hankelepingu_projekt.docx",
-   "page": null,
-   "notice_url": "https://riigihanked.riik.ee/rhr-web/#/procurement/10807784/general-info",
-   "page_marker": null
-  },
-  "hand_check": {},
-  "furniture_calls_since_made_as_of": {
-   "dataset": []
-  }
+  "quote_found_in_source": true
  }
 ]

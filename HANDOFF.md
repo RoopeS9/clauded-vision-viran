@@ -73,6 +73,7 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | Less competition in EU procurement | bidders per procedure 5.7 → 3.2; single bids 23.5% → 41.8% (2011–2021) | European Court of Auditors, SR 28/2023, para 36 |
 | More bidders, lower cost | one extra bidder on a single-bid tender ≈ 9% lower cost (association; weaker for products) | KKV working paper, 25.2.2026 |
 | Re-tender signal (Viran's) in the lab | 11/38 = 29% vs 13% random-offset placebo; median lead 3.5 mo (stated prior window) | `analysis/results/signal_lab_retender_contract_end.md` |
+| Completion dates mined from tender documents (automatic) | 5,589 documents of 466 construction tenders scanned; 294 dated statements; 102 tenders state a completion date (22%; FI whole-building 45%); precision 27/30 hand-checked; backtest 0 hits / 2 resolved, 8 windows still open (documents start June 2026) | `analysis/doc_completion_mining.py`, `analysis/results/doc_completion_*`, `cases/auto/` |
 | Medical equipment (new industry) | health buildings: 16/69 = 23% followed by a CPV 331 call within 36 mo vs 9% placebo | `industries/medical_equipment_st01_check.out.txt` |
 
 **Retired numbers:** "52% / 45 of 86" (matcher v2 merged buyers), "≥ €0.98M" (mixed a budget with awards), "€45B" (2022), "10 tenders, 8 inside" (one was an inferred link), "42 days" (it is 43 calendar days).
@@ -101,6 +102,7 @@ Live-page replays: Noodi (as of 7.5.2024), Ikaalinen, Mankala, Kokkola, Tays psy
 | `signal_lab.py`, `signals/`, `SIGNAL_LAB.md` | Signal lab: YAML signal idea → frozen + hashed backtest → placebos → FP/FN tuning table |
 | `cases/heldout/` | Held-out ST02 rounds: protocols, frozen rules, anchors, raw cases, candidate logs, scorers, `RESULTS.md` |
 | `cases/live/` | Live predictions with evidence and buying routes |
+| `cases/auto/`, `analysis/doc_completion_mining.py` | Completion dates mined automatically from construction tenders' own documents → furniture predictions with verbatim quotes |
 | `cases/noodi_research_hub.json`, `cases/noodi_summary.md` | Noodi verified case file and dated timeline |
 | `analysis/` | DuckDB scripts and `results/` (matcher v3, held-out ST01, ST02 proxy, coverage, signal lab); `money/` money line |
 | `extract_evidence.py` | Fetch page/PDF → snapshot → Claude extracts an Evidence record (verbatim quotes only) |

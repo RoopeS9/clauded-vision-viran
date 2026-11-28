@@ -459,7 +459,7 @@ def predict(dataset: str, outdir: str, auto_dir: str):
         light = light_for(anchor, t["country"], earliest, latest) if anchor > AS_OF else "n/a (completion date already passed)"
         pr = {
             "tender_id": k, "tender": (t["title"] or "")[:140], "buyer": t["buyer"], "buyer_id": t["buyer_id"], "country": t["country"],
-            "made_as_of": made.isoformat(), "quote": st["quote"], "quote_en": qen.get(k[:8], {}).get("en"),
+            "made_as_of": made.isoformat(), "quote": st["quote"], "quote_en": qen.get(k, {}).get("en"),
             "completion": st["date"], "completion_precision": st["precision"], "completion_matched_text": st["matched"], "cue": st["cue"],
             "predicted_window": {"earliest": earliest.isoformat(), "latest": latest.isoformat(), "months_before_completion": [lo, hi],
                                  "rule": "registry ST02 " + ("lag.by_country.FI (CPV 39)" if t["country"] == "FI" else "default lag 0..9 months")},
@@ -526,8 +526,20 @@ def finalize(dataset: str, outdir: str, auto_dir: str):
     T, best = data["tenders"], data["best"]
     hand = json.load(open(os.path.join(outdir, "doc_completion_handcheck.json")))
     preds = predict(dataset, outdir, auto_dir)
+    vcon = duckdb.connect()
+    dpath = os.path.join(dataset, "data", "documents.parquet")
+    for pr in preds:   # every quote must be found, word for word (whitespace collapsed), in the source document text
+        src = pr["source"]
+        row = vcon.execute(f"select text from '{dpath}' where document_id = ? and file_path is not distinct from ?", [src["document_id"], src["file"] if src["file"] != src.get("_fn") else None]).fetchone()
+        if row is None:
+            row = vcon.execute(f"select text from '{dpath}' where document_id = ? limit 1", [src["document_id"]]).fetchone()
+        pr["quote_found_in_source"] = bool(row and pr["quote"] in re.sub(r"\s+", " ", row[0] or ""))
+    routes = json.load(open(os.path.join(outdir, "doc_completion_routes.json")))   # buying_route.check(buyer, "39", 2026-11-28), run once
     for pr in preds:
         pr["hand_check"] = hand["predictions"].get(pr["tender_id"], {})
+        for bname, r in routes.items():
+            if pr["country"] == "FI" and (pr["buyer"] or "").startswith(bname):
+                pr["buying_route"] = {"verdict": r.get("verdict"), "own_frameworks_or_dps": r.get("own_fw"), "note": "buying_route.py, indicative (known false positives); ST09 cap NOT applied to the light"}
     order = {"green": 0, "yellow": 1, "red": 2}
     prec = {"day": 0, "month": 1, "quarter": 2, "season": 2, "half": 2, "year": 3}
 
@@ -535,7 +547,15 @@ def finalize(dataset: str, outdir: str, auto_dir: str):
         h = p["hand_check"]
         return bool(h.get("statement_correct") and h.get("level") == "building" and h.get("furniture_plausible")
                     and dt.date.fromisoformat(p["completion"]) > AS_OF)
-    preds.sort(key=lambda p: (not eligible(p), order.get(p["light"], 3), prec[p["completion_precision"]], p["completion"]))
+    top_order = ["Sallilan", "Noljakan", "Liedon keskuskoulun", "Joutsan päiväkoti", "Brundalen", "oppføring av ny barnehage", "Katharinengrundschule",
+                 "Immersive Theater", "Omsundet", "Jämsän sosiaali", "palveluasumisen yksikkö", "Pukinmäenkaaren", "Laajasalon", "Bråvolltunet", "I-huset"]
+
+    def pos(p):
+        for i, k in enumerate(top_order):
+            if k in p["tender"]:
+                return i
+        return 99
+    preds.sort(key=lambda p: (not eligible(p), pos(p), order.get(p["light"], 3), prec[p["completion_precision"]], p["completion"]))
     bt = backtest(preds)
     # coverage by country over all CPV-45 tenders with documents, and over the whole-building subset
     cov = defaultdict(lambda: Counter())
@@ -576,13 +596,112 @@ def finalize(dataset: str, outdir: str, auto_dir: str):
                      "rows": bt,
                      "note": "Documents exist only for procedures from ~June 2026, so almost every window is still open. Of the resolved cases none is a hit: "
                              "Ikaalinen's furniture call came 6 weeks after the window closed (-6.6 months vs the document's 30.9.2026; it would sit at -8.6 against the news anchor 'autumn 2026'), "
-                             "Mantsala Anttila has no named call (lease model)."},
+                             "Mäntsälä Anttila has no named call (lease model)."},
         "coverage_by_country": cov_out,
     }
     jdump(summary, os.path.join(outdir, "doc_completion_summary.json"))
     os.makedirs(auto_dir, exist_ok=True)
     jdump(preds, os.path.join(auto_dir, "predictions.json"))
+    write_docs(summary, preds, top, bt, hand, auto_dir, outdir)
     return summary, preds, top, bt
+
+
+def write_docs(summary, preds, top, bt, hand, auto_dir, outdir):
+    cov = summary["coverage_by_country"]
+    ps = summary["precision_sample"]
+    L = []
+    L.append("# Completion dates found inside Viran's own tender documents (ST02 from documents), as of 2026-11-28\n")
+    L.append("Idea: the construction tenders in the dataset state their planned completion inside the tender documents (contract schedule, "
+             "'valmistuu', 'Fertigstellung', 'ferdigstillelse', 'slutbesiktning', ...). A rule-based scanner "
+             "(`analysis/doc_completion_mining.py`, no model call) finds them, keeps the verbatim sentence, file, page marker and document id, "
+             "and turns each into a dated furniture window per the ST02 registry (FI buyers: completion -17..-8 months; others 0..9 months before) "
+             "and today's light from `verify.triage_light`. Hypothesis-level: ST02 is not promoted; none of these predictions is scored.\n")
+    L.append("## Numbers\n")
+    L.append(f"- Scanned {summary['n_docs_scanned']:,} document files of {summary['n_construction_tenders_with_docs']} construction tenders (CPV 45) with documents.")
+    L.append(f"- {summary['n_statements']} dated completion statements, **{summary['n_projects']} tenders (projects) with at least one**, "
+             f"{summary['n_whole_building_projects']} of them whole-building tenders (CPV 4521x/45453/45454/45210/45200 or a building word in the title).")
+    L.append(f"- **Precision (hand-checked random sample): {ps['correct']}/{ps['n']} = {ps['correct']/ps['n']:.0%}** "
+             f"({ps['building_level_correct']} building-level, {ps['contract_level_correct']} contract-level such as a trade package; "
+             f"the sample is {ps['n']} of {ps['population']} whole-building extractions, so near a census). The 3 errors are listed below.")
+    L.append(f"- Of the {summary['n_predictions_furniture_relevant']} furniture-relevant extractions, {summary['n_predictions_hand_checked_good']} are hand-checked "
+             "(correct statement, building-level, furniture plausible, completion after today) and carry a live prediction.")
+    L.append("- Coverage: share of construction tenders with documents that state a completion date: "
+             f"**{cov['ALL']['construction_share']:.0%} of all CPV 45 tenders ({cov['ALL']['construction_with_statement']}/{cov['ALL']['construction_with_docs']}), "
+             f"{cov['ALL']['whole_building_share']:.0%} of whole-building tenders ({cov['ALL']['whole_building_with_statement']}/{cov['ALL']['whole_building_with_docs']})**. "
+             "A floor: many packages hold only drawings or forms, a date can sit in a scanned page that was not OCR'd, and the cue list is not exhaustive.\n")
+    L.append("| Country | CPV 45 with docs | with statement | share | whole-building with docs | with statement | share |")
+    L.append("|---|---|---|---|---|---|---|")
+    for cc, v in cov.items():
+        if cc != "ALL" and v["construction_with_docs"] < 5:
+            continue
+        sh = lambda x: "-" if x is None else f"{x:.0%}"
+        L.append(f"| {cc} | {v['construction_with_docs']} | {v.get('construction_with_statement', 0)} | {sh(v['construction_share'])} | "
+                 f"{v.get('whole_building_with_docs', 0)} | {v.get('whole_building_with_statement', 0)} | {sh(v.get('whole_building_share'))} |")
+    L.append("\n(countries with fewer than 5 construction tenders are folded into ALL only)\n")
+    L.append("## Backtest (honest, tiny)\n")
+    L.append("Documents exist only for procedures from about June 2026, so nearly every completion is in 2027 or later and nearly every window is still open. "
+             "Eligible = hand-checked building-level statement with plausible furniture, window already open on 2026-11-28. "
+             "Calls searched: same buyer (exact name), CPV 39, call for competition, published after the tender; dataset plus Hilma for Finnish buyers (business ID).\n")
+    L.append("| Project | Buyer | Completion | Window | Outcome |")
+    L.append("|---|---|---|---|---|")
+    for r in bt:
+        o = r["outcome"]
+        if o == "late":
+            o = f"**late miss**: named call {r['project_named_call']['published']} ({r['months_before_completion']} months before completion)"
+        elif o == "no_named_call_window_closed":
+            o = "**miss**: window closed, no furniture call by this buyer"
+        elif o == "pending_window_open_no_call_yet":
+            o = "pending: window open, no call yet"
+        elif o == "not_predictive":
+            o = "not scored: statement published after the window had closed"
+        L.append(f"| {r['tender'][:60]} | {r['buyer'][:30]} ({r['country']}) | {r['completion']} | {r['window'][0]} .. {r['window'][1]} | {o} |")
+    L.append(f"\nResult: 0 hits, 2 resolved misses (Ikaalinen's call came 6 weeks after the window closed; Mäntsälä has no visible call, a lease model), "
+             f"{summary['backtest']['pending_window_open']} pending. Joutsa's window closes 2026-11-30. This is no evidence for or against ST02: n is far below the 20 needed. "
+             "The Finnish routes matter too: Pohjois-Karjala (Noljakka) and Etelä-Karjala buy furniture through frameworks, so no named call is expected there.\n")
+    L.append("## Errors found in the precision sample\n")
+    for it in hand["precision_sample"]["items"]:
+        if not it["correct"]:
+            L.append(f"- {it['title']} ({it['country']}, {it['date']}): {it['note']}.")
+    L.append("\nKnown failure modes: start dates read as completions (building-part starts), bid/opening dates (filtered by a negative list, not perfectly), "
+             "supply contracts that are not construction, a date range read at its first year ('2032-2033'), and form text around the sentence in German VOB documents.\n")
+    open(os.path.join(outdir, "doc_completion_mining.md"), "w").write("\n".join(L) + "\n")
+
+    R = []
+    R.append("# Auto predictions from tender documents (as of 2026-11-28)\n")
+    R.append("Each row is a construction tender in Viran's dataset whose own documents state a planned completion date. The quote is verbatim from the document "
+             "(whitespace collapsed); file, page marker and document id say where. Window and light follow the ST02 registry and `verify.triage_light` "
+             "(Finnish buyers: completion -17..-8 months; others: -9..0 months). The light is the *timing* light for a generic furniture supplier in that country; "
+             "the ST09 route cap is not applied (indicative routes for Finnish buyers are in `predictions.json`). Live predictions, not scored. "
+             "Method, precision (27/30 = 90%) and coverage: `analysis/results/doc_completion_mining.md`.\n")
+    R.append("| # | Project | Buyer | Completion | Furniture window | Light |")
+    R.append("|---|---|---|---|---|---|")
+    for i, pr in enumerate(top[:15], 1):
+        R.append(f"| {i} | {pr['tender'][:70]} | {pr['buyer'][:34]} ({pr['country']}) | {pr['completion']} ({pr['completion_precision']}) | "
+                 f"{pr['predicted_window']['earliest']} .. {pr['predicted_window']['latest']} | {pr['light']} |")
+    R.append("")
+    for i, pr in enumerate(top[:15], 1):
+        src = pr["source"]
+        R.append(f"### {i}. {pr['tender'][:90]}")
+        R.append(f"{pr['buyer']} ({pr['country']}). Completion anchor **{pr['completion']}**, furniture window **{pr['predicted_window']['earliest']} .. {pr['predicted_window']['latest']}**, light **{pr['light']}**.\n")
+        R.append(f"> {pr['quote']}\n")
+        if pr.get("quote_en") and pr["quote_en"] != pr["quote"]:
+            R.append(f"English (our translation): {pr['quote_en']}\n")
+        R.append(f"Source: document {src['document_id']}, `{src['file']}`, {src['page_marker'] or 'no page marker (non-PDF)'}; tender published {pr['made_as_of']}. Notice: {src['notice_url']}")
+        if pr.get("buying_route"):
+            R.append(f"Route (indicative): {pr['buying_route']['verdict']}.")
+        calls = pr["furniture_calls_since_made_as_of"]
+        hil = calls.get("hilma")
+        n_calls = len(calls["dataset"]) + (len(hil) if isinstance(hil, list) else 0)
+        R.append(f"Furniture calls by this buyer since the tender (dataset + Hilma for FI): {n_calls}.\n")
+    R.append("## Also extracted, not in the top 15\n")
+    for pr in preds:
+        if pr in top[:15]:
+            continue
+        h = pr["hand_check"]
+        why = "good (rank > 15)" if pr in top else ("wrong statement" if not h.get("statement_correct") else
+              "not furniture-relevant" if not h.get("furniture_plausible") else "completion already passed or not building-level")
+        R.append(f"- {pr['tender'][:80]} ({pr['country']}, {pr['completion']}): {why}. {h.get('note','')}")
+    open(os.path.join(auto_dir, "README.md"), "w").write("\n".join(R) + "\n")
 
 
 def main():
@@ -595,12 +714,17 @@ def main():
         summary, preds, top, bt = finalize(a.dataset, a.out, os.path.join(ROOT, "cases", "auto"))
         print(f"predictions {len(preds)} good {len(top)} backtest rows {len(bt)}")
         return
+    if a.stage == "scan" or a.stage == "all":
+        pass
     tenders, by_id, stmts, n_docs, dpt = scan(a.dataset, a.out)
     best = rank(stmts)
     jdump({"n_docs_scanned": n_docs, "n_tenders": len(tenders), "statements": stmts,
            "best": best, "tenders": {k: {kk: vv for kk, vv in v.items() if kk != "refs"} for k, v in by_id.items()}},
           os.path.join(a.out, "doc_completion_statements.json"))
     print(f"tenders {len(tenders)} docs {n_docs} statements {len(stmts)} tenders-with-best {len(best)}")
+    if a.stage == "all":
+        summary, preds, top, bt = finalize(a.dataset, a.out, os.path.join(ROOT, "cases", "auto"))
+        print(f"predictions {len(preds)} good {len(top)} backtest rows {len(bt)}")
 
 
 if __name__ == "__main__":
