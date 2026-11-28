@@ -1,0 +1,17 @@
+{
+  "unit_id": "helsinki_kamppi_thk",
+  "label": "FRAMEWORK_CALL_OFF",
+  "value_eur": 77000,
+  "decided_on": "2026-09-01",
+  "evidence": [
+    {
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2026-009539/fc428e3a-f8a9-ced0-85db-a05cf2400000",
+      "date": "2026-09-01",
+      "quote": "Helsingin kaupungin sosiaali-, terveys- ja pelastustoimialalla on voimassa oleva puitejärjestely (HEL 2024-002789) kymmenen toimisto- ja julkitilakalustetoimittajan kanssa. Hankinta toteutettiin rajoitetulla menettelyllä, ns. minikilpailutuksena puitesopimustoimittajien kesken.",
+      "opened": true,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "Kampin terveys- ja hyvinvointikeskus (not one of the 29 held-out; from route_test/framework_check.md). Mini-competition under HEL 2024-002789 (10 suppliers); covers the armchair / waiting-area lots only, other furniture lots may be separate call-offs not found. Winners Modeo, Input Interior, Vepsäläinen (ranked). About 77,000 EUR excl. VAT. Vepsäläinen's correction request was rejected 6.10.2026. Decision: Hankinta- ja sopimusjohtaja § 16, 01.09.2026.",
+  "confidence": "high"
+}

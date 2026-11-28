@@ -1,0 +1,17 @@
+{
+  "unit_id": "tampere_virastotalo",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "hilma:2025-020277",
+      "date": "2025-02-09",
+      "quote": "Tampereen Kaupungintalon kalustehankinnan markkinavuoropuhelu",
+      "opened": null,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Only a prior information notice (market dialogue on the city hall furniture, 2025-02-09 by Tampereen kaupunki 0211675-2) is public; no contract or award notice found. City news 16.6.2025 said procurement services had just started the furniture competition, so the route probably ran outside the notice index (unverified). Tuomi's 'Toimistokalusteet' framework was awarded only on 8.9.2026, after the building was in use (6/2026); no furniture decision found. Not NOT_YET: building is in use.",
+  "confidence": "n/a"
+}

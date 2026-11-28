@@ -1,0 +1,17 @@
+{
+  "unit_id": "ikaalinen_valkean_ruusun",
+  "label": "OPEN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "hilma:2026-043609",
+      "date": "2026-03-13",
+      "quote": "Valkean ruusun koulun lisärakennuksen kalusteet || CPV 39000000, ContractNotices, framework_or_dps false",
+      "opened": null,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Own call 2026-03-13 by Ikaalisten kaupunki (0203797-4) for the new extension, found in the Viran dataset/Hilma check (cases/auto/predictions.json, cases/ikaalinen_school.json outcomes). Hilma procedureId not recorded in the repo, so the URL is given as hilma: id. No award value recorded. route_test check as of 2025-08-31 said UNCLEAR (no own route found).",
+  "confidence": "high"
+}

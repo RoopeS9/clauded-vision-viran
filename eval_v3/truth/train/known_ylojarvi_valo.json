@@ -1,0 +1,9 @@
+{
+  "unit_id": "ylojarvi_valo",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [],
+  "notes": "No furniture notice found. Building owned by Tredu-Kiinteistöt Oy, developed by Tampereen Tilapalvelut Oy, Ylöjärvi main tenant; furniture buyer may be the city, Tredu or the lessor, only the city's ID was searched. Stated completion summer 2026 (now past on 2026-11-28), so NOT_YET is not claimed. Absence from Hilma is not evidence of a route. Source: raw file in cases/heldout, route_test/buildings.md ('none visible').",
+  "confidence": "n/a"
+}

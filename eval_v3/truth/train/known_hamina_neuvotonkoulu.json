@@ -1,0 +1,31 @@
+{
+  "unit_id": "hamina_neuvotonkoulu",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.hamina.fi/en/neuvottoman-koulu-ja-paivakotihankkeen-sopimukset-allekirjoitettiin-raatihuoneella/",
+      "date": "2024-12-19",
+      "quote": "The purchase of furniture for the school and daycare centre is not included in the cost estimate.",
+      "opened": false,
+      "source_type": "news"
+    },
+    {
+      "url": "https://yle.fi/a/74-20104660",
+      "date": "2024-08-14",
+      "quote": "Kustannusarvio ei sisällä kalustehankintoja.",
+      "opened": false,
+      "source_type": "news"
+    },
+    {
+      "url": "https://yle.fi/a/74-20105065",
+      "date": "2024-08-15",
+      "quote": "Valiokunta esittää, että rakennus hankitaan seitsemän vuoden leasing-sopimuksella.",
+      "opened": null,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Building is leased (7 years, built by Elementit-E, rent 450,000 EUR/yr) but the furniture is explicitly NOT in the cost estimate, so LEASE_OR_LIFECYCLE is not supported for the furniture; how it was bought was not found (web search of decisions and supplier references found nothing; Hamina has no purchase-invoice dataset). Buyer Haminan kaupunki 0242496-6. Heldout raw note: 'furniture may be part of the lease or bought outside Hilma' - the later framework_check evidence points against the lease part.",
+  "confidence": "n/a"
+}

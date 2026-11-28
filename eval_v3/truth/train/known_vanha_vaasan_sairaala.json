@@ -1,0 +1,17 @@
+{
+  "unit_id": "vanha_vaasan_sairaala",
+  "label": "DPS",
+  "value_eur": 175000,
+  "decided_on": "2025-09-04",
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/21836/enotice/32659/",
+      "date": "2025-10-25",
+      "quote": "Vanhan Vaasan sairaala - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Uudisrakennuksen ensikalustus || Award notice by Vanhan Vaasan sairaala (the hospital itself, business ID 0244688-2) for 'Uudisrakennuksen ensikalustus' of the new building opening Dec 2025; run as a call-off under Hansel Oy's Toimitilakalusteet 2021-2025 DPS (class 1 furniture). Estimated value 175,000 EUR; award date 2025-09-04, contract signed 2025-09-24; winner Isku Spaces Oy. The call-off request for tenders is not published as a call notice in Hilma",
+      "opened": true,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Call-off under Hansel's Toimitilakalusteet 2021-2025 DPS (class 1), by the hospital itself (0244688-2; owner Senaatti-kiinteistöt 1503388-4). Award date 2025-09-04, contract 2025-09-24, winner Isku Spaces Oy; only the award is public (call date unknown). value_eur is the ESTIMATED value 175,000 EUR from the notice, not an award sum. opened=true: first_match call_date_basis says the full notice XML was read.",
+  "confidence": "high"
+}

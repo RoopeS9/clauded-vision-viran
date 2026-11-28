@@ -1,0 +1,9 @@
+{
+  "unit_id": "karhula_paloasema",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [],
+  "notes": "No named furniture call. Fire station; small furniture needs, may be bought outside Hilma or via DPS (unverified). Absence from Hilma is not evidence of a route. Source: raw file in cases/heldout, route_test/buildings.md ('none visible').",
+  "confidence": "n/a"
+}

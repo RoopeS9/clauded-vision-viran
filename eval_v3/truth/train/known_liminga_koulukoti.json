@@ -1,0 +1,17 @@
+{
+  "unit_id": "liminga_koulukoti",
+  "label": "DPS",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/32982/enotice/49575/",
+      "date": "2026-05-22",
+      "quote": "Valtion koulukodit Limingan koulukodin uudisrakennuksen kalusteet || Only an award notice was found (published 22.5.2026, no contract notice in the index): 'Valtion koulukodit Limingan koulukodin uudisrakennuksen kalusteet', CPV 39140000, winner Isku Spaces Oy. The text says it is a reverse competition under Hansel Oy's Toimitilakalusteet 2021-2025 DPS, class 1. No value stated in the index.",
+      "opened": null,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Award notice only (2026-05-22), reverse competition under Hansel Oy's Toimitilakalusteet 2021-2025 DPS, class 1; winner Isku Spaces Oy; no value in the index. Buyer is Valtion koulukodit Limingan koulukoti (0186550-8), not Senaatti. Call date unknown.",
+  "confidence": "high"
+}

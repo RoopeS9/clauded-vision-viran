@@ -1,0 +1,17 @@
+{
+  "unit_id": "tuusula_riihikallio",
+  "label": "DPS",
+  "value_eur": null,
+  "decided_on": "2025-02-25",
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/11747/enotice/16738/",
+      "date": "2024-11-15",
+      "quote": "Tuusulan kunta - Päiväkoti- ja koulukalusteet 2021–2025 (DPS) - Riihikallion ja Rykmentinpuiston kampusten kalustehankinnat || DPS internal competition (Hansel Päiväkoti- ja koulukalusteet 2021-2025 DPS). Hilma lists the 4 school-furniture lots (EF-16738) and 2 office/canteen lots (EF-16739) on 2024-11-15 as notice type 29 (award type) with past-tense text; the tender request itself was sent 15.11.2024 per the council minutes, deadline 13.12.2024; award decision 25.2.2025; award notices 2025-04-18 (EF-23564, EF-23566, three winners incl. Isku Spaces, Kuopion Woodi, Lekolar-Printel). One procurement covers Riihikallio and Rykmentinpuisto together; Riihikallio is named in the title.",
+      "opened": null,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "DPS internal competition under Hansel Päiväkoti- ja koulukalusteet 2021-2025 DPS, shared with Rykmentinpuisto campus. Tender request 15.11.2024, award decision 25.2.2025, award notices 2025-04-18 (EF-23564, EF-23566). value_eur left null: only lot ranges are stated (Riihikallio school furniture 490,000-510,000; preschool 10,000-12,000 EUR) and one procurement covers two campuses. Declared in the source: agent saw furniture supplier selections in minutes before fixing the case.",
+  "confidence": "high"
+}

@@ -1,0 +1,9 @@
+{
+  "unit_id": "astra_abo",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [],
+  "notes": "No notice names Astra. buildings.md lists a DPS 'actual' (EF-22660, 2025-04-01, 'Åbo Akademi - Luokka 1 Toimitilakalusteet 2021-2025 (DPS) - Arken telefonkiosker', 30,000 EUR) but the raw file marks it names_project=false, relevance 'unrelated_cpv39_or_other_product', so it is NOT this building's purchase; follows the raw file. Åbo Akademi (0246312-1, tenant; owner Stiftelsen för Åbo Akademi has no Hilma ID) buys many small call-offs under Hansel's Toimitilakalusteet DPS plus generic EF-20441 (13.2.2025, 80,000 EUR, Isku Spaces); whether Astra furniture is inside them is not determinable from the notices.",
+  "confidence": "n/a"
+}

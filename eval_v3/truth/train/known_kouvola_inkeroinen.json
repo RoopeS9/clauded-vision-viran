@@ -1,0 +1,17 @@
+{
+  "unit_id": "kouvola_inkeroinen",
+  "label": "OPEN",
+  "value_eur": 800000,
+  "decided_on": "2024-11-07",
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/7924/enotice/10530/",
+      "date": "2024-06-04",
+      "quote": "Inkeroisten monitoimitalon irtokalusteet ja kalustesuunnittelu || Call 2024-06-04 states 'Monitoimitalon käyttöönotto on 31.07.2025'. Award 2024-11-07: 800,000 EUR total, winners Lekolar-Printel, Martela-Keskus Offimar, F-inno (4 lots). Valkealan monitoimitalon irtokalusteet (2023-06-21) is a different project.",
+      "opened": null,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Own call notice (type 16) by Kouvolan kaupunki naming the project; call 2024-06-04, award 2024-11-07, 800,000 EUR total, 4 lots (Lekolar-Printel, Martela-Keskus Offimar, F-inno). Sources: cases/heldout/raw/t1_kouvola_inkeroinen.json, route_test/buildings.md (URL). opened=null: source files do not say whether the notice was opened.",
+  "confidence": "high"
+}

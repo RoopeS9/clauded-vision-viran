@@ -1,0 +1,17 @@
+{
+  "unit_id": "turku_paihde",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.varha.fi/fi/ajankohtaista/paihdehuollon-monipalvelukeskus-toivo-valmistunut-turun-mantymakeen",
+      "date": "2025-10-30",
+      "quote": "Varsinais-Suomen hyvinvointialue Varha vuokraa tilat Hemsöltä 20 vuoden vuokrasopimuksella.",
+      "opened": false,
+      "source_type": "news"
+    }
+  ],
+  "notes": "Hemsö built it; Varha rents it on a 20-year lease. Nothing found on how the furniture was bought or whether the lease includes it (Varha not in 2025 tutkihankintoja invoice data; Varha's own decision platform not searched). Not labelled LEASE_OR_LIFECYCLE: the lease of the premises is not evidence that furniture is in it. Raw note: Varha awarded the construction as buyer (EF-10374, 2.6.2024, 10,995,000 EUR) while Hemsö announced itself as developer, roles mixed.",
+  "confidence": "n/a"
+}

@@ -1,0 +1,17 @@
+{
+  "unit_id": "lieto_keskuskoulu",
+  "label": "OPEN",
+  "value_eur": 530000,
+  "decided_on": "2025-08-08",
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15736/enotice/23195/",
+      "date": "2025-04-11",
+      "quote": "Taatilan yhtenäiskoulun yläkoulun ensikertainen kalustus || Call 2025-04-11 (CPV 39160000/39110000/39130000), award 2025-08-08 530,000 EUR to Lekolar-Printel. Notice 2024-149565 (air purifier rental for the same school, CPV 39811200) mentions the school only in its description and is not furniture.",
+      "opened": null,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Own call notice (type 16) naming Taatilan yhtenäiskoulun yläkoulu (the new Keskuskoulu per the case evidence). Call 2025-04-11, award 2025-08-08, 530,000 EUR to Lekolar-Printel.",
+  "confidence": "high"
+}

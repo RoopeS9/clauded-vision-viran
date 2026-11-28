@@ -1,0 +1,9 @@
+{
+  "unit_id": "siilinjarvi_ahmo",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [],
+  "notes": "No named furniture call. Life-cycle model (YIT, 20-year service): furniture may be inside the service contract, but no evidence found, so not labelled LEASE_OR_LIFECYCLE. Phase 1 2025, sports hall 2027. Absence from Hilma is not evidence of a route. Source: raw file in cases/heldout, route_test/buildings.md ('none visible').",
+  "confidence": "n/a"
+}

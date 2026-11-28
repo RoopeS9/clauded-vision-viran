@@ -1,0 +1,24 @@
+{
+  "unit_id": "rovaniemi_vaaranlampi",
+  "label": "DPS",
+  "value_eur": 580000,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/7199/enotice/9397/",
+      "date": "2024-05-14",
+      "quote": "Vaaranlammen monitoimitalon ensikertaiskalustus || The earliest notice naming the project is an award notice (type 29, 2024-05-14, winner Martela Oyj, 580,000 EUR, text 'pyysi tarjouksia'); the call notice was not found in the Hilma eForms index (coverage from Aug 2023). The first CALL naming the project that is in the index is 2024-11-25 'Vaaranlammen monitoimitalon päiväkodin kalusteet' (estimated 140,000 EUR, national notice type 9902).",
+      "opened": null,
+      "source_type": "hilma"
+    },
+    {
+      "url": "route_test/RESULTS.md",
+      "date": "2026-11-28",
+      "quote": "Correction to the diagnosis pages: Vaaranlampi was not an early open call. It was a call-off under Hansel's school-furniture DPS (`linkedNotices` 581697-2021, shared with 32 other buyers' DPS notices). The award's own DPS flag is unset.",
+      "opened": null,
+      "source_type": "reference"
+    }
+  ],
+  "notes": "HISTORY: cases/heldout (RESULTS.md, light_score, diagnosis pages) first treated this as an early open call (call-off shown as 'early', route verdict OPEN). Newest correction, route_test/RESULTS.md and buildings.md, says DPS call-off via the linked parent notice 581697-2021; followed here. The award notice's own framework/DPS flag is unset, so the DPS label rests on the linkedNotices parent, hence medium-high. Award notice 2024-05-14, Martela Oyj, 580,000 EUR; call notice not found in Hilma (coverage from Aug 2023). Buyer Rovaniemen kaupunki 1978283-1. A later call 2024-11-25 'Vaaranlammen monitoimitalon päiväkodin kalusteet' (est. 140,000 EUR, national type 9902) is in the raw file.",
+  "confidence": "medium-high"
+}

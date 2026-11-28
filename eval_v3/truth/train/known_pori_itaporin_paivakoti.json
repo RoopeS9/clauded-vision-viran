@@ -1,0 +1,31 @@
+{
+  "unit_id": "pori_itaporin_paivakoti",
+  "label": "FRAMEWORK_CALL_OFF",
+  "value_eur": null,
+  "decided_on": "2025-08-21",
+  "evidence": [
+    {
+      "url": "https://pori.cloudnc.fi/download/noname/%7B543640ba-ebe6-49f2-83e2-25678fd3c92c%7D/2287982",
+      "date": "2025-08-21",
+      "quote": "Kilpailutus toteutettiin Sarastian irtokalusteet-puitesopimuksen sisällä seuraavien sopimustoimittajien kesken ... Päätän, edellä mainittujen kriteerien perusteella, että päiväkoti Koivistoisen ensikertaiskalusteet -sopimustoimittajaksi valitaan varhaiskasvatuksen kalusteiden osalta Lekolar-Printel Oy.",
+      "opened": true,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://pori.cloudnc.fi/download/noname/%7B543640ba-ebe6-49f2-83e2-25678fd3c92c%7D/2287982",
+      "date": "2025-05-19",
+      "quote": "Tarjouskilpailu käydään minikilpailutuksena Sarastia Oy:n kilpailuttaman irtokalusteiden puitejärjestelyn sisällä",
+      "opened": true,
+      "source_type": "decision"
+    },
+    {
+      "url": "https://pori.cloudnc.fi/download/noname/%7B073ae3ff-777f-4f3c-9c84-de65ab11d401%7D/2291084",
+      "date": "2025-10-09",
+      "quote": "Suorahankinta on perusteltu, koska kilpailuttamalla ei saatu yhtään tarjousta ja hankinnan arvo alittaa puitejärjestelyn kilpailutusrajan.",
+      "opened": true,
+      "source_type": "decision"
+    }
+  ],
+  "notes": "Sarastia Oy 'irtokalusteet' framework, mini-competition; winner Lekolar-Printel Oy (both lots). The office-furniture lot got no bids and was bought as a SMALL_DIRECT purchase under the framework's competition limit (decision 9.10.2025). The tender request (second item) is an attachment to the 21.8.2025 decision, dated 19.5.2025. value_eur null: only framework ceiling prices stated (205,000 and 35,000 EUR), not purchase sums. Source: route_test/framework_check.md.",
+  "confidence": "high"
+}

@@ -1,0 +1,17 @@
+{
+  "unit_id": "oys_f",
+  "label": "OPEN",
+  "value_eur": 637666.9,
+  "decided_on": "2024-11-19",
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/7231/enotice/10180/",
+      "date": "2024-05-25",
+      "quote": "Tulevaisuuden sairaala OYS2030 - F-rakennuksen irtokalusteet",
+      "opened": null,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Own call 2024-05-25 by Pohjois-Pohjanmaan hyvinvointialue (3221326-2), awarded EF-16896 2024-11-19 (date as recorded), 637,666.90 EUR. The OYS A-building furniture calls (OLD-142144/142566) are for another building.",
+  "confidence": "high"
+}

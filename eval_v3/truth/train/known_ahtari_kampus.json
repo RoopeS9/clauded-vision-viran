@@ -1,0 +1,24 @@
+{
+  "unit_id": "ahtari_kampus",
+  "label": "OPEN",
+  "value_eur": null,
+  "decided_on": "2025-08-28",
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15021/enotice/22065/",
+      "date": "2025-03-20",
+      "quote": "Irtokalusteiden hankinta, Ähtärin kampus, Tuomarniemi || Call: 'Irtokalusteiden hankinta, Ähtärin kampus, Tuomarniemi', furniture for the Sedu Ähtäri campus new building",
+      "opened": null,
+      "source_type": "hilma"
+    },
+    {
+      "url": "hilma:2025-028882",
+      "date": "2025-08-28",
+      "quote": "Irtokalusteiden hankinta, Ähtärin kampus, Tuomarniemi || Award of EF-22065 (Oy HM Profiili Ab)",
+      "opened": null,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Hilma buyer is Seinäjoen koulutuskuntayhtymä (Sedu, 1007629-5); mixed campus, Sedu vocational college plus Ähtäri upper secondary (city). Call 2025-03-20, awarded 2025-08-28 to Oy HM Profiili Ab (date as recorded in first_match_note). Earlier PIN OLD-153234 (2025-02-03) is a market survey, not a call. Value not stated.",
+  "confidence": "high"
+}

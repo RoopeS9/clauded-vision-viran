@@ -1,0 +1,17 @@
+{
+  "unit_id": "kirkkonummi_gesterby",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://kirkkonummi.oncloudos.com/kokous/20252193-5-133914.PDF",
+      "date": "2025-11-14",
+      "quote": "Hankkeen rahoitus toteutetaan kiinteistöleasingilla",
+      "opened": true,
+      "source_type": "construction_doc"
+    }
+  ],
+  "notes": "Life-cycle project with YIT (20-year service), financed by property leasing. The investment report (status 14.11.2025) says nothing about furniture; nothing found on whether furniture is inside YIT's contract or bought separately (web search in Finnish and Swedish, supplier references, meeting PDFs). So not labelled LEASE_OR_LIFECYCLE. Buyer Kirkkonummen kunta; last own furniture purchase 2022-12-29 was an open call (route test, unrelated to this building).",
+  "confidence": "n/a"
+}

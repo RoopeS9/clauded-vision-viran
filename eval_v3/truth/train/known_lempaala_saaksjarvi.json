@@ -1,0 +1,32 @@
+{
+  "unit_id": "lempaala_saaksjarvi",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "avoindata.suomi.fi: lempaalan-kunnan-ostolaskut-2025.xlsx (account 1195, cost centre 1302)",
+      "date": "2025-04-11",
+      "quote": "Isku Interior Oy/factoring about 196 k EUR on 11.4-14.5.2025 (largest line 92,890 EUR on 16.4.2025); Input interior Oy 103,882.60 EUR on 11.4.2025; Lekolar about 25 k EUR (May 2025); Martela 14,934 EUR (14.5.2025); Kinnarps 14,584.05 EUR (8.8.2025)",
+      "opened": true,
+      "source_type": "invoice"
+    },
+    {
+      "url": "https://www.lempaala.fi/uutiset/saaksjarven-koulun-uusi-laajennusrakennus-on-valmis",
+      "date": "2025-03-31",
+      "quote": "the extension was handed over on 31.3.2025 and teaching started in May",
+      "opened": null,
+      "source_type": "news"
+    },
+    {
+      "url": "https://isku.com/fi/oppimisymparistot/koulureferenssit/saaksjarven-koulu",
+      "date": null,
+      "quote": "Isku Spaces oli mukana toteuttamassa ratkaisuja eri opetustiloihin ja yhteisiin alueisiin",
+      "opened": false,
+      "source_type": "reference"
+    }
+  ],
+  "notes": "INFERRED, not established: supplier Isku is confirmed (invoices + Isku reference), route is inferred as a framework (Tuomi Logistiikka invoiced Lempäälä 1.4 M EUR over 2021-2025, so Tuomi joint purchasing is likely but unconfirmed; framework not named); supplier confidence medium-high, route low-medium. No decision found (Lempäälä's decision system only keeps recent decisions). Labelled UNKNOWN; inferred_label=FRAMEWORK_CALL_OFF. The handover quote is the framework_check paraphrase of the 31.3.2025 news, not a verbatim line from the page. Buyer Lempäälän kunta (see heldout raw).",
+  "confidence": "low",
+  "inferred_label": "FRAMEWORK_CALL_OFF"
+}

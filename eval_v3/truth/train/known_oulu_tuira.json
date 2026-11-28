@@ -1,0 +1,25 @@
+{
+  "unit_id": "oulu_tuira",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "avoindata.suomi.fi: Oulu ostolaskudata_2025.xlsx (cost centre 4234 Uusi Tuiran koulu)",
+      "date": "2025-11-04",
+      "quote": "MARTELA OYJ, account 4580 \"Kalusto\", 28,273.75 EUR, document date 251104; cost centre 4234 totals 288,440 EUR in 2025, all suppliers",
+      "opened": true,
+      "source_type": "invoice"
+    },
+    {
+      "url": "https://www.monetra.fi/oulu/palvelut/hankintapalvelut/hankintakalenteri",
+      "date": "2024-10-01",
+      "quote": "Irtokalusteet | 01.10.2024 | 30.11.2028 | DUO Interior Oy, Isku Spaces Oy, Kuopion Woodi Oy, Lekolar-Printel Oy, Martela Oyj, Tevella Oy, Modeo Oy, Smartblock Oy, Kitman Thulema AS, Framery Oy | Sopimuskausi voimassa",
+      "opened": false,
+      "source_type": "reference"
+    }
+  ],
+  "notes": "INFERRED, not established: route_test/framework_check.md infers a FRAMEWORK call-off from invoices (Martela, Lekolar, Tevella paid to the Tuira cost centre; Monetra 'Irtokalusteet' framework 1.10.2024-30.11.2028) but found no decision (Oulu's decision platform keeps only decisions on display), confidence medium-low. Labelled UNKNOWN so an inference is not used as ground truth; inferred_label=FRAMEWORK_CALL_OFF. Cost centre 4901 Martela invoices (~367 k EUR, 30.6-29.9.2025) cannot be tied to Tuira. Evidence date for the invoice item is the document date 251104. Buyer Oulun kaupunki 0187690-1.",
+  "confidence": "low",
+  "inferred_label": "FRAMEWORK_CALL_OFF"
+}

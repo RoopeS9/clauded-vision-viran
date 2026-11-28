@@ -1,0 +1,24 @@
+{
+  "unit_id": "noodi_research_hub",
+  "label": "OPEN",
+  "value_eur": 286600,
+  "decided_on": "2026-05-11",
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/24827/enotice/37017/",
+      "date": "2025-12-21",
+      "quote": "Noodin laboratoriokalusteiden hankinta || Hankinnassa on neljä (4) osa-aluetta: || Kalusteiden toimituksen aikataulu on vuoden 2026 toukokuun lopulla kohteen valmistumisen yhteydessä.",
+      "opened": true,
+      "source_type": "hilma"
+    },
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/24827/enotice/61695/",
+      "date": "2026-11-12",
+      "quote": "LOT-0001: tenders received 5 ... LOT-0004: tenders received 3 || SettledContract/IssueDate: 2026-05-11+03:00",
+      "opened": true,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Lab-furniture open call 37017 (2025-025-037017) by Tampereen korkeakoulusäätiö sr (2844561-8), 4 lots; contracts concluded 2026-05-11, award notice 2026-11-12. value_eur 286,600 = award notice header (cases/noodi_summary.md; its four winning tenders sum to 286,800.59). opened=true: the quotes are Hilma XML fields (noodi_summary.md). Lab EQUIPMENT tenders (CPV 38) are a separate matter and not labelled here.",
+  "confidence": "high"
+}

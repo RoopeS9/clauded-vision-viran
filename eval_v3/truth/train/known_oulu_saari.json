@@ -1,0 +1,17 @@
+{
+  "unit_id": "oulu_saari",
+  "label": "OPEN",
+  "value_eur": 447575,
+  "decided_on": "2024-10-20",
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8386/enotice/11277/",
+      "date": "2024-06-19",
+      "quote": "Oulun pääkirjaston irtaimistohankinnat 2024-2026; kirjahylly-, asiakaspalvelukaluste-, lainauskaluste-. palautuskaluste-, lehtikaluste- ja kiinteä istuinkalustehankinta",
+      "opened": null,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Own call 2024-06-19 by Oulun kaupunki (0187690-1), awarded EF-15646 2024-10-20 (date as recorded), 447,575 EUR. History: this call was published BEFORE the completion statement (2025-03-20) that the test case used, so it is a late-signal case; ignore its route row in buildings.md (route_test/RESULTS.md).",
+  "confidence": "high"
+}

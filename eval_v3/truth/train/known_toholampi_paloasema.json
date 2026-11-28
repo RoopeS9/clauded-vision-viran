@@ -1,0 +1,9 @@
+{
+  "unit_id": "toholampi_paloasema",
+  "label": "UNKNOWN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [],
+  "notes": "No named furniture call. Small building (about 800 m2, estimate 2.6 M EUR); stated completion June 2026. Route unknown. Absence from Hilma is not evidence of a route. Source: raw file in cases/heldout, route_test/buildings.md ('none visible').",
+  "confidence": "n/a"
+}

@@ -1,0 +1,31 @@
+{
+  "unit_id": "uusikaupunki_kirjasto",
+  "label": "OPEN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/13152/enotice/20465/",
+      "date": "2025-02-13",
+      "quote": "Pääkirjaston irtokalusteiden hankinta / Hyllykalusteet || Call: main library furnishing, shelving part; the other furniture to be tendered later",
+      "opened": null,
+      "source_type": "hilma"
+    },
+    {
+      "url": "hilma:2025-024699",
+      "date": "2025-05-15",
+      "quote": "Pääkirjaston irtokalusteiden hankinta / Muut kalusteet || Call: main library furnishing, other furniture",
+      "opened": null,
+      "source_type": "hilma"
+    },
+    {
+      "url": "hilma:2025-030972",
+      "date": "2025-10-01",
+      "quote": "Pääkirjaston irtokalusteiden hankinta / Muut kalusteet || Award of EF-24699 (five suppliers)",
+      "opened": null,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Own open calls by Uudenkaupungin kaupunki (0144036-6): shelving EF-20465 2025-02-13 (award EF-30970 2025-10-01, F-inno Oy) and other furniture EF-24699 2025-05-15 (award EF-30972 2025-10-01, five suppliers). Values not stated.",
+  "confidence": "high"
+}

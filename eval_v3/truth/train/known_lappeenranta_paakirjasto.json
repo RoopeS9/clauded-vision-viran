@@ -1,0 +1,31 @@
+{
+  "unit_id": "lappeenranta_paakirjasto",
+  "label": "OPEN",
+  "value_eur": null,
+  "decided_on": null,
+  "evidence": [
+    {
+      "url": "hilma:2024-150584",
+      "date": "2024-11-01",
+      "quote": "Lappeenrannan pääkirjaston erikoiskalusteet || Call 'Lappeenrannan pääkirjaston erikoiskalusteet' (service desks, reading tables); text says the renovated main library opens Dec 2025",
+      "opened": null,
+      "source_type": "hilma"
+    },
+    {
+      "url": "hilma:2024-017371",
+      "date": "2024-12-01",
+      "quote": "Lappeenrannan pääkirjaston kirjahyllyjen hankinta || Call for main library bookshelves",
+      "opened": null,
+      "source_type": "hilma"
+    },
+    {
+      "url": "hilma:2025-026595",
+      "date": "2025-06-25",
+      "quote": "Lappeenrannan pääkirjaston kirjahyllyjen hankinta || Award of EF-17371",
+      "opened": null,
+      "source_type": "hilma"
+    }
+  ],
+  "notes": "Several own open calls by Lappeenrannan kaupunki (0162193-3): special furniture OLD-150584 2024-11-01, bookshelves EF-17371 2024-12-01 (awarded EF-26595 2025-06-25), second bookshelf call EF-21091 2025-02-28 (awarded EF-28904 2025-08-29, Kitman Thulema AS). Owner company is Lappeenrannan Toimitilat Oy but calls are the city's. buildings.md URL for OLD-150584 had procedure/0, replaced with hilma: id per format rules. Values not stated.",
+  "confidence": "high"
+}
