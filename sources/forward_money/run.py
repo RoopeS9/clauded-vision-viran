@@ -168,7 +168,17 @@ def step_score() -> None:
     L += ["- The one unfunded row with calls (KPOD.07.02-IP.10-0248/24, Zgorzelec hospital) was on the 'negative on formal criteria' list of "
           "10 March and is on the **funded** list of 24 April 2025 (level SOLO II, after re-assessment; checked in that PDF). Its first call "
           "came on 6 October 2025. So no row that stayed unfunded produced a call.",
-          "- The other 113 application numbers on these calls end in /25: later calls for proposals in the same programme (cardiology), outside this test.", ""]
+          "- The other 113 application numbers on these calls end in /25: later calls for proposals in the same programme (cardiology), outside this test."]
+    bz = os.path.join(HERE, "bzp_posthoc.json")
+    if os.path.exists(bz):
+        b = json.load(open(bz))
+        L += [f"- **Is 38% only a TED effect? No.** The {len(b)} funded rows without a TED call were looked up on Poland's national portal "
+              f"(ezamowienia.gov.pl, full notice text, 11 Mar 2025 to 28 Nov 2026; `bzp_posthoc.py`): the hospital was found for {sum(bool(o['org_prefix']) for o in b)}, "
+              f"and **{sum(1 for o in b if o['bzp_calls_naming_number'])}** of them has a national call naming its application number. "
+              f"Limits: {sum(1 for o in b if not o['org_prefix'])} hospitals were not found by the first words of their name, and for "
+              f"{sum(1 for o in b if o['notices'] >= 1000 or len(o['orgs']) > 1)} the name was too general to read every notice. "
+              "So about 6 in 10 funded projects had not, in 20 months, published a call that prints their number on either portal."]
+    L += [""]
     open(os.path.join(HERE, "RESULTS.md"), "w").write("\n".join(L) + "\n")
     print("\n".join(L))
 

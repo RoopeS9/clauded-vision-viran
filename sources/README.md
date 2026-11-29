@@ -148,7 +148,9 @@ projects funded, 155 not. Every row has an application number, and the tenders p
   of these numbers existed before the list.
 - **Pass lines:** hit rate at least 50%: **fail** (38%; 41% when hospitals whose notices leave the number out are matched by
   name, a check added after the run). Median lead at least 90 days: **pass**.
-- Why 38% is a floor: purchases under the EU threshold are not on TED, and 179 calls mention the programme without the number.
+- Is 38% only because smaller purchases are not on TED? We checked afterwards: of the 63 funded hospitals with no TED call, 43 were
+  found on Poland's national portal and only 1 had a call there naming its number. So "about 4 in 10" stands. It remains a floor
+  for one reason only: 179 TED calls mention the programme without printing a number.
 
 In plain words: the day the list came out, a supplier could know 102 hospitals with money to spend. At least 4 in 10 then
 published tenders we can tie to the grant, starting about four months later. The one turned-down hospital that also did was

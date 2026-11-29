@@ -1,0 +1,738 @@
+[
+ {
+  "application": "KPOD.07.02-IP.10-0039/24",
+  "org_prefix": "SZPITAL POWIATOWY IM. TADEUSZA MALIŃSKIEGO W ŚREMIE SPÓŁKA Z",
+  "notices": 24,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "SZPITAL POWIATOWY IM. TADEUSZA MALIŃSKIEGO W ŚREMIE SPÓŁKA Z"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0040/24",
+  "org_prefix": "Szpital Specjalistyczny Pro-Familia Tomasz Łoziński Spółka Komandytowa",
+  "notices": 4,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "SZPITAL SPECJALISTYCZNY PRO-FAMILIA TOMASZ ŁOZIŃSKI SPÓŁKA K"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0133/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0047/24",
+  "org_prefix": "5 Wojskowy Szpital Kliniczny z Polikliniką",
+  "notices": 1200,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "5 Wojskowy Szpital Kliniczny z POlikliniką SP ZOZ w Krakowie"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0076/24",
+  "org_prefix": "109 Szpital Wojskowy z Przychodnią SP ZOZ",
+  "notices": 37,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "109 Szpital Wojskowy z Przychodnią SP ZOZ"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0082/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0187/24",
+  "org_prefix": "Pabianickie Centrum Medyczne Sp. z",
+  "notices": 47,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Pabianickie Centrum Medyczne Sp. z o. o."
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0177/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0240/24",
+  "org_prefix": "Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Szpital Zespolony im.",
+  "notices": 56,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Sz"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0041/24",
+  "org_prefix": "Szpital Specjalistyczny im. J.",
+  "notices": 1200,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Podhalański Szpital Specjalistyczny im. J. Pawła II w Nowym ",
+   "SZPITAL SPECJALISTYCZNY IM. J. DIETLA W KRAKOWIE",
+   "SZPITAL SPECJALISTYCZNY IM. J. K. ŁUKOWICZA W CHOJNICACH"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0237/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0023/24",
+  "org_prefix": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W CHOSZCZNIE",
+  "notices": 44,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Choszcznie"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0176/24",
+  "org_prefix": "7 Szpital Marynarki Wojennej z Przychodnią Samodzielny Publiczny Zakład",
+  "notices": 27,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "7 Szpital Marynarki Wojennej z Przychodnią Samodzielny Publi"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0238/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0007/24",
+  "org_prefix": "WIELOSPECJALISTYCZNY SZPITAL SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ",
+  "notices": 1200,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Wielospecjalistyczny Szpital Samodzielny Publiczny Zakład Op"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0021/24",
+  "org_prefix": "Samodzielny Publiczny Zakład Opieki Zdrowotnej w",
+  "notices": 1200,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "4. Wojskowy Szpital Kliniczny z Polikliniką Samodzielny Publ",
+   "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W BIELSKU POD",
+   "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W KOLE",
+   "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W KRAŚNIKU"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0126/24",
+  "org_prefix": "Wojewódzki Szpital Podkarpacki im.",
+  "notices": 71,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "WOJEWÓDZKI SZPITAL PODKARPACKI IM.JANA PAWŁA II W KROŚNIE"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0216/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0239/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0146/24",
+  "org_prefix": "Zespół Zakładów Opieki Zdrowotnej w Cieszynie",
+  "notices": 48,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Zespół Zakładów Opieki Zdrowotnej w Cieszynie"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0196/24",
+  "org_prefix": "Szpital Wojewódzki im. dr. Ludwika Rydygiera w",
+  "notices": 92,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Szpital Wojewódzki im. dr. Ludwika Rydygiera w Suwałkach"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0198/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0028/24",
+  "org_prefix": "Samodzielny Publiczny Zespół Opieki Zdrowotnej",
+  "notices": 1200,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "SAMODZIELNY PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ",
+   "SAMODZIELNY PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W BOGATYNI",
+   "SAMODZIELNY PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W BRZESKU",
+   "SAMODZIELNY PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W GOSTYNIU"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0102/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0111/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0199/24",
+  "org_prefix": "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Bochni",
+  "notices": 82,
+  "first_bzp_call": "2026-03-06",
+  "bzp_calls_naming_number": 3,
+  "orgs": [
+   "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Bochni \"Szp"
+  ],
+  "first_title": "Dostawa sprzętu laboratoryjnego na potrzeby Apteki Szpitalnej Samodzielnego Publicznego Zakładu Opieki Zdrowotnej w Boch",
+  "first_notice": "2026/BZP 00143339/01",
+  "first_cpv": "38000000-5"
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0218/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0243/24",
+  "org_prefix": "Szpital Miejski w Siemianowicach Śląskich Sp. z",
+  "notices": 31,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Szpital Miejski w Siemianowicach Śląskich Sp. z o.o."
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0097/24",
+  "org_prefix": "Zagłębiowski Szpital Kliniczny",
+  "notices": 45,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Zagłębiowski Szpital Kliniczny"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0152/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0225/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0017/24",
+  "org_prefix": "Samodzielny Publiczny Zakład Opieki Zdrowotnej Szpital",
+  "notices": 1200,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ SZPITAL POWIA",
+   "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ SZPITAL SPECJ",
+   "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ SZPITAL UNIWE",
+   "Samodzielny Publiczny Zakład Opieki Zdrowotnej Szpital Uniwe"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0059/24",
+  "org_prefix": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ MINISTERSTWA SPRAW WEWNĘTRZNYCH I",
+  "notices": 1200,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ MINISTERSTWA ",
+   "Samodzielny Publiczny Zakład Opieki Zdrowotnej Ministerstwa "
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0066/24",
+  "org_prefix": "Szpital Miejski nr 4 w Gliwicach Sp. z o.o.",
+  "notices": 8,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Szpital Miejski nr 4 w Gliwicach Sp. z o.o."
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0147/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0214/24",
+  "org_prefix": "Sosnowiecki Szpital Miejski sp. z o.o. w",
+  "notices": 52,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Sosnowiecki Szpital Miejski Sp. z o.o. w restrukturyzacji"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0051/24",
+  "org_prefix": "Wojewódzki Specjalistyczny Szpital im. M. Pirogowa w",
+  "notices": 45,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "WOJEWÓDZKI SPECJALISTYCZNY SZPITAL IM. M. PIROGOWA W ŁODZI",
+   "Wojewódzki Specjalistyczny Szpital im. M. Pirogowa w Łodzi"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0072/24",
+  "org_prefix": "Podhalański Szpital Specjalistyczny im.",
+  "notices": 56,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Podhalański Szpital Specjalistyczny im. J. Pawła II w Nowym "
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0118/24",
+  "org_prefix": "SP ZOZ Szpital Wielospecjalistyczny",
+  "notices": 46,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "SP ZOZ Szpital Wielospecjalistyczny w Jaworznie"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0121/24",
+  "org_prefix": "Uniwersytecki Szpital Kliniczny w Opolu",
+  "notices": 1200,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "UNIWERSYTECKI SZPITAL KLINICZNY W OPOLU"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0148/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0004/24",
+  "org_prefix": "Wojewódzki Szpital Specjalistyczny Nr 2 w",
+  "notices": 47,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Sz"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0242/24",
+  "org_prefix": "Szpital Specjalistyczny im. A. Falkiewicza we Wrocławiu",
+  "notices": 45,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "SZPITAL SPECJALISTYCZNY IM. A. FALKIEWICZA WE WROCŁAWIU"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0016/24",
+  "org_prefix": "Wojewódzki Szpital Zespolony w Elblągu",
+  "notices": 35,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Wojewódzki Szpital Zespolony w Elblągu"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0112/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0043/24",
+  "org_prefix": "Samodzielny Publiczny Szpital Wojewódzki im. Papieża Jana Pawła II",
+  "notices": 1200,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "SAMODZIELNY PUBLICZNY SZPITAL WOJEWÓDZKI IM. PAPIEŻA JANA PA"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0207/24",
+  "org_prefix": "Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp.",
+  "notices": 49,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp. sp."
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0100/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0098/24",
+  "org_prefix": "Katowickie Centrum Onkologii",
+  "notices": 86,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Katowickie Centrum Onkologii"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0138/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0101/24",
+  "org_prefix": "Wojewódzki Szpital Specjalistyczny nr",
+  "notices": 1200,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "SP ZOZ WOJEWÓDZKI SZPITAL SPECJALISTYCZNY NR 4 W BYTOMIU",
+   "Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Sz"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0203/24",
+  "org_prefix": "SPECJALISTYCZNY SZPITAL IM. DRA",
+  "notices": 74,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Specjalistyczny Szpital im. dra Alfreda Sokołowskiego"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0018/24",
+  "org_prefix": "Samodzielny Publiczny Szpital Kliniczny Nr 1 im. prof. Stanisława",
+  "notices": 83,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Samodzielny Publiczny Szpital Kliniczny Nr 1 Im. Prof. Stani",
+   "Samodzielny Publiczny Szpital Kliniczny Nr 1 im. prof. Stani"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0025/24",
+  "org_prefix": "Uniwersytecki Szpital Kliniczny nr 2 PUM w",
+  "notices": 73,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Uniwersytecki Szpital Kliniczny nr 2 PUM w Szczecinie"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0071/24",
+  "org_prefix": "Wojewódzki Szpital Zespolony w Płocku",
+  "notices": 60,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "WOJEWÓDZKI SZPITAL ZESPOLONY W PŁOCKU"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0108/24",
+  "org_prefix": "Wojewódzki Szpital Wielospecjalistyczny im. dr. Jana Jonstona w Lesznie",
+  "notices": 1200,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Wojewódzki Szpital Wielospecjalistyczny im. dr. Jana Jonston"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0010/24",
+  "org_prefix": "SZPITAL UNIWERSYTECKI NR 2 IM.",
+  "notices": 51,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Samodzielny Publiczny Zakład Opieki Zdrowotnej Szpital Uniwe"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0069/24",
+  "org_prefix": "Wojewódzki Szpital Specjalistyczny w Olsztynie",
+  "notices": 1200,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Wojewódzki Szpital Specjalistyczny w Olsztynie"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0019/24",
+  "org_prefix": "Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie",
+  "notices": 1200,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "SZPITAL SPECJALISTYCZNY IM. LUDWIKA RYDYGIERA W KRAKOWIE SPÓ"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0048/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0075/24",
+  "org_prefix": "",
+  "notices": 0,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": []
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0180/24",
+  "org_prefix": "Wojskowy Instytut Medyczny - Państwowy Instytut Badawczy",
+  "notices": 75,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Wojskowy Instytut Medyczny - Państwowy Instytut Badawczy"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ },
+ {
+  "application": "KPOD.07.02-IP.10-0195/24",
+  "org_prefix": "Uniwersyteckie Centrum Kliniczne",
+  "notices": 1200,
+  "first_bzp_call": null,
+  "bzp_calls_naming_number": 0,
+  "orgs": [
+   "Uniwersyteckie Centrum Kliniczne",
+   "Uniwersyteckie Centrum Kliniczne Warszawskiego Uniwersytetu ",
+   "Uniwersyteckie Centrum Kliniczne im. prof. K.Gibińskiego Ślą"
+  ],
+  "first_title": null,
+  "first_notice": null,
+  "first_cpv": null
+ }
+]
