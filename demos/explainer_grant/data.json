@@ -1,0 +1,149 @@
+{
+ "title": "One grant, traced step by step",
+ "subtitle": "BioParts, University of Oulu: EU regional money for seven lab instruments. Four tenders are out; three are forecast. As of 29 Nov 2026.",
+ "aria": "Six steps from a grant's launch news to a scored forecast, each with who does it, the rule, the evidence and why; a time line from 10 Sep 2025 to 31 Dec 2027 with four tenders that came true and three still open; a traffic light.",
+ "caption": "Read left to right. A model reads pages; code decides. Every quote was matched word for word against its page.",
+ "steps": [
+  {
+   "letter": "A",
+   "name": "Find the trace",
+   "who": "model",
+   "whotext": "A model searches",
+   "rule": "Look for the grant's launch news and its project page. Only pages actually found count.",
+   "quote": "The BioParts project started in May 2025 and will continue until the end of 2027.",
+   "date": "Launch news, 10 Sep 2025",
+   "why": "A grant is public long before its tenders: the first one came 28 days later."
+  },
+  {
+   "letter": "B",
+   "name": "Read",
+   "who": "model",
+   "whotext": "A model reads",
+   "rule": "Take from the project page what will be bought.",
+   "quote": "Hankittavat laitteistot näytteen käsittelyyn (nanonestegromatografia, ultrasentrifugaatio ja vitrifikaatio), karakterisointiin (dynaaminen valonsironta, massafotometria ja mikrotermoforeesi) sekä mallintamiseen (GPU laskentaklusteri) …",
+   "date": "Project page, read 29 Nov 2026 (page undated)",
+   "gloss": "In English: sample preparation (nano liquid chromatography, ultracentrifugation, vitrification), characterisation (light scattering, mass photometry, microscale thermophoresis), modelling (GPU computing cluster). Seven items.",
+   "why": "The page is a shopping list: each item can be matched to a later tender."
+  },
+  {
+   "letter": "C",
+   "name": "Check",
+   "who": "code",
+   "whotext": "Code decides",
+   "rule": "A quote counts only if it is found word for word on the page. Otherwise the trace is dropped.",
+   "quote": "Hankittavat laitteistot näytteen käsittelyyn … integroidaan osaksi olemassa olevia Biocenter Oulun tutkimusinfrastruktuuripalveluita.",
+   "date": "Found word for word on the project page, 29 Nov 2026 (the same sentence as in step B)",
+   "why": "A model can misread; a string match cannot. No quote, no signal."
+  },
+  {
+   "letter": "D",
+   "name": "Rule",
+   "who": "code",
+   "whotext": "Code decides",
+   "rule": "A funded project buys what its public list names, before the project ends, and its tenders name the project. Written in the source registry, row fi_grant_project_pages.",
+   "quote": "a grant-funded investment project buys what its public equipment list names, before the project's end date; the calls name the project",
+   "date": "Rule text, sources/registry.yaml; project period 1 May 2025 to 31 Dec 2027",
+   "why": "The rule is fixed in writing before any item is scored. The project's name links list to tender exactly, with no name guessing."
+  },
+  {
+   "letter": "E",
+   "name": "Forecast",
+   "who": "code",
+   "whotext": "Code decides",
+   "rule": "Each listed item is a forecast: one tender naming the project, by the project's end date.",
+   "quote": "three more calls by the University of Oulu naming BioParts: a nano liquid chromatography system, a vitrification device and a GPU computing cluster",
+   "date": "Forecast, by 31 Dec 2027",
+   "why": "Four of seven listed items are already tendered, 28 to 351 days after the launch news; the other three are open.",
+   "verdict": [
+    {
+     "c": "go",
+     "t": "4 came true"
+    },
+    {
+     "c": "wait",
+     "t": "3 still open"
+    }
+   ]
+  },
+  {
+   "letter": "F",
+   "name": "Score",
+   "who": "code",
+   "whotext": "Code decides",
+   "rule": "Before forecasting, check the same day that the three are not published yet. After 31 Dec 2027 each item is marked right or wrong.",
+   "quote": "… 'vitrif* OR plunge freez* OR cryo*' -> 0; 'GPU OR laskentaklust*' -> 0",
+   "date": "Check, 29 Nov 2026, 04:25–04:40 Helsinki: Finland's procurement register full-text search and the EU tender portal",
+   "scoring": "Right for an item if a call by the University of Oulu that names BioParts or A81573 and is for that item is published by 31 Dec 2027; otherwise wrong.",
+   "why": "A full-text search for the project's name is needed: two of the four tenders have no Finnish title in the register's index."
+  }
+ ],
+ "timeline": {
+  "from": "2025-09-10",
+  "to": "2027-12-31",
+  "today": "2026-11-29",
+  "launch": {
+   "date": "2025-09-10",
+   "label": "10 Sep 2025 launch news"
+  },
+  "done": [
+   {
+    "date": "2025-10-08",
+    "label": "8 Oct 2025: light-scattering device",
+    "days": 28,
+    "up": 190
+   },
+   {
+    "date": "2025-11-09",
+    "label": "9 Nov 2025: mass photometry system",
+    "days": 60,
+    "up": 140
+   },
+   {
+    "date": "2026-06-12",
+    "label": "12 Jun 2026: ultracentrifuge",
+    "days": 275,
+    "up": 90
+   },
+   {
+    "date": "2026-08-27",
+    "label": "27 Aug 2026: microscale thermophoresis device",
+    "days": 351,
+    "up": 40
+   }
+  ],
+  "open": [
+   "Nano liquid chromatography",
+   "Vitrification device",
+   "GPU computing cluster"
+  ],
+  "deadline_label": "31 Dec 2027 project ends"
+ },
+ "titleblock": {
+  "project": "Clauded Vision: one grant, traced step by step",
+  "sources": "Sources: sources/fi_grants/BIOPARTS.md and bioparts_card.json; sources/README.md section 3; sources/registry.yaml (fi_grant_project_pages); sources/fi_lab/RESULTS.md. Launch news and project page linked below the picture.",
+  "revision": "revision 58440a0",
+  "date": "29 Nov 2026"
+ },
+ "smallprint": "One case read by hand, plus three forecasts. Across Finland: 24 of 263 lab-equipment tenders could be seen this way at least 90 days ahead.",
+ "sources": [
+  {
+   "text": "Launch news, 10 Sep 2025:",
+   "src": "ouluhealth.fi",
+   "url": "https://ouluhealth.fi/biocenter-oulu-launched-a-bioparts-eakr-project/"
+  },
+  {
+   "text": "Project page (read 29 Nov 2026):",
+   "src": "oulu.fi",
+   "url": "https://www.oulu.fi/fi/projektit/bioparts-biologisten-nanopartikkelien-karakterisoimisen-infrastruktuuri"
+  },
+  {
+   "text": "Case file, first calls and the same-day check:",
+   "src": "sources/fi_grants/BIOPARTS.md"
+  },
+  {
+   "text": "Rate across Finland (24 of 263):",
+   "src": "sources/fi_lab/RESULTS.md"
+  }
+ ],
+ "footnote": "Grant: EU regional fund project A81573, University of Oulu, Biocenter Oulu; project period 1 May 2025 to 31 Dec 2027. The check did not search the EU tender portal for computing equipment."
+}
