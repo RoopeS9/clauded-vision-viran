@@ -49,6 +49,7 @@ Every line: the plain sentence, n, frozen test or development number, where the 
 `forecasts/FORECASTS.md` (committed 29 Nov 03:05 Helsinki, `2a4879f`): Halkokari (Kokkola), Tays child psychiatry (Pirkanmaa),
 OYS L-building (Pohde), Valtari (Ii), Mankala (Järvenpää). Each: a completion quote found in the saved page and on the live page that day,
 the frozen window and its arithmetic, the frozen routes and the club check, and a same-day Hilma + TED search showing no call yet.
+Each card also shows the later window v2 (the year before opening), pre-registered in `eval_v3/WINDOW_V2.md` for scoring when the calls arrive.
 Re-run the check before going on stage: `python -m forecasts.make_forecasts && python -m forecasts.render`.
 
 ## Actions only the team can take
