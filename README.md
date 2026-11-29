@@ -11,7 +11,7 @@ Predict public tenders before they are published, from the public traces a proje
 
 ```bash
 pip install -r requirements.txt fastapi uvicorn
-python -m pytest -q tests live/tests
+python -m pytest -q tests live/tests eval_v3/tests eval_intl/tests forecasts/tests sources/tests
 python verify.py
 python signal_lab.py signals/st01_furniture.yaml --dataset <path>/data/notices.parquet
 ```

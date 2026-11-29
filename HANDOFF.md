@@ -89,7 +89,7 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | Completion dates mined from tender documents (automatic) | 5,589 documents of 466 construction tenders scanned; 294 dated statements; 102 tenders state a completion date (22%; FI whole-building 45%); precision 27/30 hand-checked; backtest 0 hits / 2 resolved, 8 windows still open (documents start June 2026) | `analysis/doc_completion_mining.py`, `analysis/results/doc_completion_*`, `cases/auto/` |
 | Medical equipment (new industry) | health buildings: 16/69 = 23% followed by a CPV 331 call within 36 mo vs 9% placebo | `industries/medical_equipment_st01_check.out.txt` |
 
-**Retired numbers:** "52% / 45 of 86" (matcher v2 merged buyers), "≥ €0.98M" (mixed a budget with awards), "€45B" (2022), "10 tenders, 8 inside" (one was an inferred link), "42 days" (it is 43 calendar days). B1 "not measured" and "one in seven" (18 of 120, plain fetch only; 27 of 120 with the rendering fetch, 29 Nov). Top-layer sentence "The light was green in time" (6 of 8, computed afterwards; still row T4) replaced by the grant sentence. G1 "321 days, 20 clean traces" and "up to about 10 months earlier" (re-run: 350 days, 23 clean traces). "Halkokari: route OPEN, expect an open call" (route v2 says DPS since 29 Nov; join the DPS). "Noodi green 18 months before the call" (arithmetic error: 30 Sep 2024 → 21 Dec 2025 is 447 days, about 15 months; corrected 29 Nov).
+**Retired numbers:** "52% / 45 of 86" (matcher v2 merged buyers), "≥ €0.98M" (mixed a budget with awards), "€45B" (2022), "10 tenders, 8 inside" (one was an inferred link), "42 days" (it is 43 calendar days). B1 "not measured", "one in seven" (18 of 120, plain fetch only) and "one in five" (27 of 120 with the rendering fetch; 31 of 120 after the blind third reading, 29 Nov ~05:30). Top-layer sentence "The light was green in time" (6 of 8, computed afterwards; still row T4) replaced by the grant sentence. G1 "321 days, 20 clean traces" and "up to about 10 months earlier" (re-run: 350 days, 23 clean traces; after the third reading 27 clean traces in 11 countries). "Halkokari: route OPEN, expect an open call" (route v2 says DPS since 29 Nov; join the DPS). "Noodi green 18 months before the call" (arithmetic error: 30 Sep 2024 → 21 Dec 2025 is 447 days, about 15 months; corrected 29 Nov).
 
 ## Live predictions (as of 28 Nov 2026)
 
@@ -130,7 +130,7 @@ Live-page replays: Noodi (as of 7.5.2024), Ikaalinen, Mankala, Kokkola, Tays psy
 
 ```bash
 pip install -r requirements.txt fastapi uvicorn
-python -m pytest -q tests live/tests
+python -m pytest -q tests live/tests eval_v3/tests eval_intl/tests forecasts/tests sources/tests
 python verify.py --dataset <path>/win-before-the-tender-drops/data/notices.parquet
 python signal_lab.py signals/st01_furniture.yaml --dataset <path>/data/notices.parquet
 python cases/heldout/score.py && python cases/heldout/r2/score.py
