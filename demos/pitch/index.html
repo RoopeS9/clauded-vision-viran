@@ -3,7 +3,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
 <style>
-/* A click-through pitch. One sentence and one picture per slide. Blue and white only (the drawing set, light). */
+/* One full-window picture per scene. A single field of dots lives behind everything and re-forms into each
+   scene's picture: every dot is one real case. Blue and white only (the drawing set, light). */
 :root{
   --paper:#FFFFFF; --ink:#17202C; --line:#C8D0DB; --wash:#F2F5F9;
   --draft:#1F4FA3; --go:#1F8A4C; --stop:#B4372B; --wait:#A86A00; --muted:#4F5B6B;
@@ -14,64 +15,61 @@
 *{box-sizing:border-box}
 html,body{height:100%}
 body{background:var(--paper); color:var(--ink); font-family:var(--font); font-size:18px; line-height:1.4; margin:0; overflow:hidden}
-.deck{height:100dvh; display:grid; grid-template-rows:1fr auto}
-.stage{overflow:auto; padding:clamp(16px,4vh,40px) max(16px, 4vw); cursor:pointer}
-.slide{display:none; max-width:1080px; margin:0 auto; min-height:100%; flex-direction:column; gap:clamp(12px,2.4vh,22px); justify-content:center}
-.slide.active{display:flex}
-h1{font-size:clamp(40px, 8.4vw, 104px); font-weight:900; font-stretch:115%; line-height:.98; margin:0; text-wrap:balance}
-.say{font-size:clamp(26px, 4.2vw, 50px); font-weight:800; font-stretch:105%; line-height:1.08; margin:0; text-wrap:balance}
-.say .g{color:var(--go)} .say .r{color:var(--stop)} .say .b{color:var(--draft)} .say .y{color:var(--wait)}
-.sub{color:var(--muted); font-size:clamp(17px,2vw,22px); margin:0}
-.small{color:var(--muted); font-size:15px; margin:0}
-.small a, .links a{color:var(--draft)}
-.tag{font-weight:800; font-stretch:105%; color:var(--draft); font-size:17px; margin:0}
-.panel{border:2px solid var(--ink); padding:clamp(14px,2.4vh,24px); display:flex; flex-direction:column; gap:14px}
+#fx{position:fixed; inset:0; width:100%; height:100%; display:block; pointer-events:none}
+.stage{position:fixed; inset:0; cursor:pointer; overflow:auto}
+.slide{display:none; min-height:100%; padding:clamp(20px,6vh,64px) max(20px, 6vw) clamp(36px,8vh,72px); flex-direction:column; gap:clamp(12px,2.6vh,26px); justify-content:center; max-width:1320px; margin:0 auto}
+.slide.active{display:flex; animation:fade .55s ease both}
+@keyframes fade{from{opacity:0} to{opacity:1}}
+h1{font-size:clamp(44px, 9.6vw, 148px); font-weight:900; font-stretch:115%; line-height:.94; margin:0; text-wrap:balance; letter-spacing:-.01em}
+.say{font-size:clamp(28px, 4.6vw, 64px); font-weight:800; font-stretch:105%; line-height:1.05; margin:0; text-wrap:balance}
+.say.mid{font-size:clamp(24px, 3.4vw, 44px)}
+.say .g, .g{color:var(--go)} .say .r{color:var(--stop)} .say .b{color:var(--draft)} .say .y{color:var(--wait)}
+.sub{color:var(--muted); font-size:clamp(18px,2.1vw,26px); margin:0; max-width:60ch}
+.small{color:var(--muted); font-size:clamp(14px,1.3vw,17px); margin:0; max-width:95ch}
+.tag{font-weight:800; font-stretch:105%; color:var(--draft); font-size:clamp(16px,1.5vw,20px); margin:0}
+.links a{color:var(--draft)}
 
-/* builds: hidden until their click, without moving the layout */
-[data-b]{opacity:0; transform:translateY(8px); transition:opacity .35s ease, transform .35s ease; visibility:hidden}
-[data-b].on{opacity:1; transform:none; visibility:visible}
+/* builds: hidden until their click; opacity only, so the dots can find their places at once */
+[data-b]{opacity:0; transition:opacity .45s ease; visibility:hidden}
+[data-b].on{opacity:1; visibility:visible}
 
-.row{display:grid; grid-template-columns:150px 1fr; gap:14px; align-items:center}
-.row .lab{font-weight:800; font-stretch:90%; font-size:18px; line-height:1.15}
-.row .lab small{display:block; font-weight:400; color:var(--muted); font-size:14px}
-@media (max-width:560px){ .row{grid-template-columns:1fr; gap:6px} }
+.slot{display:block; width:100%}            /* the canvas dots land here */
+.slot.disc{width:min(34vh, 300px); aspect-ratio:1}
+.row{display:grid; grid-template-columns:minmax(150px, 230px) 1fr; gap:18px; align-items:center}
+.row .lab{font-weight:800; font-stretch:95%; font-size:clamp(17px,1.7vw,22px); line-height:1.12}
+.row .lab small{display:block; font-weight:400; color:var(--muted); font-size:clamp(13px,1.15vw,15px); margin-top:2px}
+@media (max-width:620px){ .row{grid-template-columns:1fr; gap:6px} }
 
-.days{height:44px; background:var(--draft); display:flex; align-items:center; padding-left:12px; color:var(--paper); font-weight:800; font-stretch:80%; font-size:22px; white-space:nowrap; overflow:hidden; width:0; transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.days{height:clamp(40px,7vh,64px); background:var(--draft); display:flex; align-items:center; padding-left:14px; color:var(--paper); font-weight:800; font-stretch:80%; font-size:clamp(20px,2.4vw,30px); white-space:nowrap; overflow:hidden; width:0; transition:width 1.4s cubic-bezier(.2,.7,.2,1) .15s}
 .days.on{width:100%}
 .days.short{background:var(--stop); padding-left:0; overflow:visible; width:7.25%; transition:none}
-.days.short span{margin-left:calc(100% + 10px); color:var(--stop)}
+.days.short span{margin-left:calc(100% + 12px); color:var(--stop)}
 
-.dots{display:flex; flex-wrap:wrap; gap:7px}
-.dots i{width:22px; height:22px; border-radius:50%; background:var(--line); display:block; transition:background .25s, border-color .25s}
-.dots i.g{background:var(--go)} .dots i.r{background:var(--stop)} .dots i.b{background:var(--draft)}
-.dots i.o{background:var(--paper); border:2px solid var(--draft)}
-.dots.tiny{gap:4px} .dots.tiny i{width:12px; height:12px}
-.dots.big{gap:14px} .dots.big i{width:clamp(34px,5vw,56px); height:clamp(34px,5vw,56px)} .dots.big i.o{border-width:3px}
-.key{display:flex; flex-wrap:wrap; gap:6px 18px; font-size:15px; color:var(--muted)}
-.key span{display:inline-flex; align-items:center; gap:6px}
-.key i{width:12px; height:12px; border-radius:50%; display:inline-block; background:var(--line)}
-.key i.g{background:var(--go)} .key i.o{background:var(--paper); border:2px solid var(--draft)} .key i.r{background:var(--stop)} .key i.b{background:var(--draft)}
-
-.cards{display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:12px}
-.card{border:2px solid var(--line); padding:16px; display:flex; flex-direction:column; gap:8px}
-.card b{font-size:21px; font-weight:800; font-stretch:95%; line-height:1.15}
-.card q{font-size:19px; font-weight:600; quotes:"\201C" "\201D"}
-.card span{font-size:15px; color:var(--muted)}
-.num{width:34px; height:34px; border:2px solid var(--ink); border-radius:50%; display:inline-grid; place-items:center; font-weight:800; font-stretch:80%}
+.cards{display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:14px}
+.card{border:2px solid var(--ink); background:rgba(255,255,255,.92); padding:clamp(14px,2vh,22px); display:flex; flex-direction:column; gap:8px}
+.card b{font-size:clamp(20px,2vw,27px); font-weight:800; font-stretch:95%; line-height:1.12}
+.card q{font-size:clamp(18px,1.8vw,24px); font-weight:600; quotes:"\201C" "\201D"}
+.card span{font-size:clamp(14px,1.25vw,17px); color:var(--muted)}
+.num{width:38px; height:38px; border:2px solid var(--ink); border-radius:50%; display:inline-grid; place-items:center; font-weight:800; font-stretch:80%; color:var(--ink) !important; font-size:18px !important}
+.fix{display:grid; grid-template-columns:minmax(0,1fr) 34px minmax(0,1.25fr); gap:10px 14px; align-items:center}
+.fix .was{border:2px solid var(--line); background:rgba(255,255,255,.92); padding:12px 14px; font-weight:700; font-size:clamp(16px,1.5vw,20px); line-height:1.2; color:var(--stop)}
+.fix .arr{font-size:26px; font-weight:800; color:var(--draft); text-align:center}
+.fix .now{border:2px solid var(--ink); background:rgba(255,255,255,.92); padding:12px 14px; font-size:clamp(16px,1.5vw,20px); line-height:1.25}
+@media (max-width:700px){ .fix{grid-template-columns:1fr} .fix .arr{display:none} }
 
 /* the saved run */
-.run{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:16px; align-items:start}
-@media (max-width:820px){ .run{grid-template-columns:1fr} }
+.run{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:18px; align-items:start}
+@media (max-width:860px){ .run{grid-template-columns:1fr} }
 .pipe{display:flex; flex-direction:column; gap:8px}
-.pstep{display:grid; grid-template-columns:92px 1fr; gap:12px; border:2px solid var(--line); padding:10px 12px; align-items:start}
-.pstep b{font-weight:800; font-stretch:95%; font-size:19px}
-.pstep p{margin:0; font-size:15.5px; line-height:1.35}
+.pstep{display:grid; grid-template-columns:96px 1fr; gap:12px; border:2px solid var(--line); background:rgba(255,255,255,.92); padding:10px 14px; align-items:start}
+.pstep b{font-weight:800; font-stretch:95%; font-size:clamp(18px,1.7vw,23px)}
+.pstep p{margin:0; font-size:clamp(14.5px,1.25vw,17px); line-height:1.35}
 .pstep.on{border-color:var(--ink)}
-.result{border:2px solid var(--ink); padding:16px; display:flex; flex-direction:column; gap:14px}
+.result{border:2px solid var(--ink); background:rgba(255,255,255,.95); padding:18px; display:flex; flex-direction:column; gap:14px}
 .lamp{background:#0B1626; border:2px solid var(--ink); padding:6px; display:inline-grid; grid-auto-flow:column; gap:5px; width:max-content}
-.lamp i{width:26px; height:26px; border-radius:50%; background:#2A3547; display:block; transition:background .3s, box-shadow .3s}
-.lamp i.on.g{background:#35C06F; box-shadow:0 0 12px #35C06F}
-.lamp i.on.y{background:#F2B92B; box-shadow:0 0 12px #F2B92B}
+.lamp i{width:30px; height:30px; border-radius:50%; background:#2A3547; display:block; transition:background .3s, box-shadow .3s}
+.lamp i.on.g{background:#35C06F; box-shadow:0 0 14px #35C06F}
+.lamp i.on.y{background:#F2B92B; box-shadow:0 0 14px #F2B92B}
 .tl{position:relative; height:74px; margin-top:6px}
 .tl .axis{position:absolute; left:0; right:0; top:44px; height:2px; background:var(--ink)}
 .tl .win{position:absolute; top:22px; height:22px; left:29.7%; width:60.3%; border:2px solid var(--draft);
@@ -79,43 +77,44 @@ h1{font-size:clamp(40px, 8.4vw, 104px); font-weight:900; font-stretch:115%; line
 .tl .mk{position:absolute; top:10px; height:36px; width:2px; background:var(--ink)}
 .tl .lb{position:absolute; top:52px; font-size:13px; color:var(--muted); white-space:nowrap; transform:translateX(-50%)}
 .tl .lb.l{transform:none} .tl .lb.r{transform:translateX(-100%)}
-button.play{font:inherit; font-weight:800; font-stretch:95%; background:var(--draft); color:#fff; border:2px solid var(--draft); padding:10px 18px; min-height:44px; cursor:pointer; width:max-content}
-button.play:focus-visible, .nav button:focus-visible{outline:3px solid var(--ink); outline-offset:2px}
+button.play{font:inherit; font-weight:800; font-stretch:95%; background:var(--draft); color:#fff; border:2px solid var(--draft); padding:10px 20px; min-height:44px; cursor:pointer; width:max-content; font-size:18px}
+button.play:focus-visible{outline:3px solid var(--ink); outline-offset:2px}
 
-.counter{font-size:clamp(40px,7vw,84px); font-weight:900; font-stretch:80%; line-height:1; font-variant-numeric:tabular-nums}
-.counter small{font-size:.38em; font-weight:700; color:var(--muted); font-stretch:100%}
-.month{font-weight:800; font-stretch:95%; font-size:20px; color:var(--draft); font-variant-numeric:tabular-nums}
+.counter{font-size:clamp(48px,8vw,120px); font-weight:900; font-stretch:80%; line-height:.95; font-variant-numeric:tabular-nums}
+.counter small{font-size:.34em; font-weight:700; color:var(--muted); font-stretch:100%}
+.month{font-weight:800; font-stretch:95%; font-size:clamp(18px,2vw,26px); color:var(--draft); font-variant-numeric:tabular-nums; margin:0}
 
 .miss{display:grid; gap:10px; margin:0; padding:0; list-style:none}
-.miss li{border:2px solid var(--line); padding:12px 14px; display:grid; grid-template-columns:28px 1fr; gap:12px; font-size:19px; font-weight:700; line-height:1.25}
-.miss li span span{display:block; font-weight:400; color:var(--muted); font-size:15px}
-.x{width:26px; height:26px; border-radius:50%; background:var(--stop); color:#fff; display:inline-grid; place-items:center; font-size:15px; font-weight:800}
-.bigs{display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:12px}
-.bigs div{border:2px solid var(--ink); padding:16px}
-.bigs b{display:block; font-size:clamp(34px,5vw,60px); font-weight:900; font-stretch:80%; line-height:1; color:var(--draft)}
-.bigs span{font-size:16px; color:var(--muted)}
-.links{display:flex; flex-wrap:wrap; gap:8px 20px; font-size:17px}
+.miss li{border:2px solid var(--line); background:rgba(255,255,255,.92); padding:12px 16px; display:grid; grid-template-columns:30px 1fr; gap:12px; font-size:clamp(18px,1.8vw,24px); font-weight:700; line-height:1.2}
+.miss li span span{display:block; font-weight:400; color:var(--muted); font-size:clamp(14px,1.25vw,17px); margin-top:2px}
+.x{width:28px; height:28px; border-radius:50%; background:var(--stop); color:#fff; display:inline-grid; place-items:center; font-size:16px; font-weight:800}
+.pred{border:3px solid var(--ink); background:transparent; padding:clamp(16px,2.6vh,28px); display:grid; grid-template-columns:auto 1fr; gap:clamp(16px,3vw,40px); align-items:center}
+@media (max-width:760px){ .pred{grid-template-columns:1fr} }
+.pred ul{margin:0; padding:0; list-style:none; display:grid; gap:14px}
+.pred li{font-size:clamp(20px,2.3vw,32px); font-weight:800; font-stretch:100%; line-height:1.12}
+.pred li small{display:block; font-weight:400; font-size:clamp(14px,1.25vw,17px); color:var(--muted); margin-top:4px}
 
-.nav{border-top:2px solid var(--ink); display:grid; grid-template-columns:auto 1fr auto; gap:12px; align-items:center; padding:8px max(12px, 3vw)}
-.nav button{font:inherit; font-weight:800; background:var(--paper); color:var(--ink); border:2px solid var(--ink); min-width:48px; min-height:44px; cursor:pointer; font-size:20px}
-.nav button:disabled{opacity:.3; cursor:default}
-.prog{display:flex; gap:6px; align-items:center; justify-content:center; flex-wrap:wrap}
-.prog i{width:10px; height:10px; border-radius:50%; background:var(--line); display:block}
-.prog i.on{background:var(--draft)}
-.prog span{font-size:14px; color:var(--muted); margin-left:10px; font-variant-numeric:tabular-nums}
-@media (prefers-reduced-motion: reduce){ *{transition:none !important} }
+.hud{position:fixed; left:0; right:0; bottom:0; height:4px; background:transparent; pointer-events:none}
+.hud i{display:block; height:100%; width:0; background:var(--draft); transition:width .4s ease}
+.pg{position:fixed; right:14px; bottom:10px; font-size:13px; color:var(--muted); font-variant-numeric:tabular-nums; pointer-events:none}
+.nv{position:fixed; bottom:14px; left:14px; display:flex; gap:6px}
+.nv button{font:inherit; font-weight:800; background:rgba(255,255,255,.9); color:var(--ink); border:2px solid var(--line); width:44px; height:44px; cursor:pointer; font-size:18px; opacity:.55}
+.nv button:hover, .nv button:focus-visible{opacity:1; border-color:var(--ink); outline:none}
+.nv button:disabled{opacity:.2; cursor:default}
+@media (prefers-reduced-motion: reduce){ *{transition:none !important; animation:none !important} }
 </style>
 
-<div class="deck">
+<canvas id="fx" aria-hidden="true"></canvas>
+
 <div class="stage" id="stage">
 
-  <!-- 0 -->
-  <section class="slide" data-builds="0">
-    <h1>Buyer talk. We listen. Tender come.</h1>
-    <p class="sub">Win before the tender drops. Click, tap or press the right arrow.</p>
+  <!-- 0 cold open -->
+  <section class="slide" data-builds="1">
+    <h1>Every tender leaves tracks before it exists.</h1>
+    <p class="sub" data-b="1">We read the tracks. Then we say which tender is coming, and when. Click, tap or press the right arrow.</p>
   </section>
 
-  <!-- 1 -->
+  <!-- 1 the problem -->
   <section class="slide" data-builds="2">
     <p class="say">A tender gives you <span class="r">43 days</span>. The wish list is already written.</p>
     <div class="row"><span class="lab">Without us</span><div class="days short"><span>43 days</span></div></div>
@@ -124,7 +123,7 @@ button.play:focus-visible, .nav button:focus-visible{outline:3px solid var(--ink
     <p class="small" data-b="2">Lab furniture for the Noodi building, Tampere. The builder said "ready in summer 2026" on 7 May 2024. The tender came on 21 Dec 2025. The buyer gave no advance notice. Bars drawn to scale.</p>
   </section>
 
-  <!-- 2 -->
+  <!-- 2 the idea -->
   <section class="slide" data-builds="4">
     <p class="say">Before a buyer buys, it tells the world. <span class="b">Somewhere else.</span></p>
     <div class="cards">
@@ -132,10 +131,10 @@ button.play:focus-visible, .nav button:focus-visible{outline:3px solid var(--ink
       <div class="card" data-b="2"><b>A university</b><q>Our grant will buy seven machines.</q><span>University of Oulu, 10 Sep 2025</span></div>
       <div class="card" data-b="3"><b>A ministry</b><q>These 102 hospitals got money.</q><span>Poland's health ministry, 10 Mar 2025</span></div>
     </div>
-    <p class="say" data-b="4">We read those pages. Then we say what tender comes, and when.</p>
+    <p class="say mid" data-b="4">We read those pages. Then we say what tender comes, and when.</p>
   </section>
 
-  <!-- 3 -->
+  <!-- 3 how -->
   <section class="slide" data-builds="5">
     <p class="say">Four steps. No black box.</p>
     <div class="cards">
@@ -147,10 +146,10 @@ button.play:focus-visible, .nav button:focus-visible{outline:3px solid var(--ink
     <p class="sub" data-b="5">A machine reads. Code does the counting. Every rule is one card anyone can read.</p>
   </section>
 
-  <!-- 4: the saved run -->
+  <!-- 4 the saved run -->
   <section class="slide" data-builds="5" data-hook="run">
     <p class="tag">A saved run of our live page, 28 Nov 2026</p>
-    <p class="say">We typed: <span class="b">Halkokari school, Kokkola.</span></p>
+    <p class="say mid">We typed: <span class="b">Halkokari school, Kokkola.</span></p>
     <div class="run">
       <div class="pipe">
         <div class="pstep" data-b="1"><b>Find</b><p>3 public pages found: the builder's news, the city's project page, the construction tender.</p></div>
@@ -162,10 +161,10 @@ button.play:focus-visible, .nav button:focus-visible{outline:3px solid var(--ink
       <div class="result">
         <div style="display:flex; gap:14px; align-items:center; flex-wrap:wrap">
           <span class="lamp" id="runlamp" role="img" aria-label="traffic light"><i class="r"></i><i class="y"></i><i class="g"></i></span>
-          <b id="runlight" style="font-size:24px; font-weight:800">Waiting</b>
+          <b id="runlight" style="font-size:26px; font-weight:800">Waiting</b>
         </div>
         <div data-b="4">
-          <b style="font-size:20px; font-weight:800">Furniture tender between 30 Apr 2027 and 30 Apr 2028</b>
+          <b style="font-size:21px; font-weight:800">Furniture tender between 30 Apr 2027 and 30 Apr 2028</b>
           <div class="tl" aria-hidden="true">
             <div class="win"></div><div class="axis"></div>
             <div class="mk" style="left:4.6%"></div><div class="lb l" style="left:0">today</div>
@@ -180,57 +179,58 @@ button.play:focus-visible, .nav button:focus-visible{outline:3px solid var(--ink
     <p class="small">Every line comes from the saved run file (live/cache/kokkola.json). Nothing is typed in by hand.</p>
   </section>
 
-  <!-- 5 -->
-  <section class="slide" data-builds="3" data-hook="win">
-    <p class="say">Does the rule work? Old guess caught <span class="r">8</span>. New guess caught <span class="g">22</span>. Out of 32.</p>
-    <div class="row" data-b="1"><span class="lab">Old rule</span><div class="dots" id="w-old"></div></div>
-    <div class="row" data-b="2"><span class="lab">New rule</span><div class="dots" id="w-new"></div></div>
-    <p class="small" data-b="3">32 real furniture purchases in Finland. We wrote the new rule down first, then tested it once. Of its 10 misses, 5 came after opening and 5 came earlier than a year before.</p>
-  </section>
-
-  <!-- 6: the grant -->
+  <!-- 5 the grant -->
   <section class="slide" data-builds="6" data-hook="grant">
     <p class="say">A grant is a shopping list. Grant say: <span class="b">seven machines.</span></p>
-    <div class="dots big" id="g-dots"></div>
+    <div class="slot" data-slot="grant" data-d="64" data-g="22"></div>
     <p class="month" id="g-label">University of Oulu, grant news on 10 Sep 2025.</p>
-    <p class="say" data-b="5"><span class="g">Four</span> tenders came. <span class="b">Three</span> still coming.</p>
+    <p class="say mid" data-b="5"><span class="g">Four</span> tenders came. <span class="b">Three</span> still coming.</p>
     <p class="small" data-b="6">Each tender prints the grant's name, so the match is exact. The buyer gave no advance notice. Our forecast, written down today: the other three (a chromatography system, a freezing device, a computer cluster) before 31 Dec 2027.</p>
   </section>
 
-  <!-- 7: Poland -->
+  <!-- 6 Poland -->
   <section class="slide" data-builds="2" data-hook="pl">
     <p class="say">Poland: <span class="b">102</span> hospitals got money. Watch what happens.</p>
-    <div style="display:flex; gap:24px; align-items:baseline; flex-wrap:wrap">
+    <div style="display:flex; gap:clamp(16px,3vw,40px); align-items:baseline; flex-wrap:wrap">
       <div class="counter"><span id="pl-n">0</span> <small>of 102 tendered</small></div>
-      <div class="month" id="pl-m">March 2025: the list comes out</div>
+      <p class="month" id="pl-m">March 2025: the list comes out</p>
     </div>
-    <div class="dots" id="pl-dots"></div>
+    <div class="slot" data-slot="pl" data-seq="x102" data-d="26" data-g="9"></div>
     <p class="small" data-b="2">Each green dot is a hospital whose tender prints its grant number. None came before the list. We wanted half; we got 39. One night of work, one new country.</p>
   </section>
 
-  <!-- 8: scoreboard -->
-  <section class="slide" data-builds="6" data-hook="score">
+  <!-- 7 scoreboard -->
+  <section class="slide" data-builds="6">
     <p class="say">How good are our predictions?</p>
-    <div class="row" data-b="1"><span class="lab">Furniture rule <small>22 of 32, tested on the past</small></span><div class="dots tiny" data-seq="g22,x10"></div></div>
-    <div class="row" data-b="2"><span class="lab">Poland grant list <small>39 of 102 so far</small></span><div class="dots tiny" data-seq="g39,x63"></div></div>
-    <div class="row" data-b="3"><span class="lab">Oulu grant list <small>4 of 7 so far</small></span><div class="dots tiny" data-seq="g4,o3"></div></div>
-    <div class="row" data-b="4"><span class="lab">Replay of last year <small>1 right, 2 early, 17 no tender</small></span><div class="dots tiny" data-seq="g1,b2,r17"></div></div>
-    <div class="row" data-b="5"><span class="lab">Written today <small>251, none scored yet</small></span><div class="dots tiny" data-seq="o251"></div></div>
-    <p class="sub" data-b="6">Grant forecasts can be checked, because the tender prints the grant. Furniture is often bought with no public tender, so many of those can never be checked. A script fills every open dot when its tender appears.</p>
+    <div class="row" data-b="1"><span class="lab">Furniture rule <small>right for 22 of 32 purchases it had never seen</small></span><div class="slot" data-slot="s1" data-seq="g22,x10" data-d="18" data-g="6"></div></div>
+    <div class="row" data-b="2"><span class="lab">Poland grant list <small>39 of 102 tendered so far</small></span><div class="slot" data-slot="s2" data-seq="g39,x63" data-d="12" data-g="5"></div></div>
+    <div class="row" data-b="3"><span class="lab">Oulu grant list <small>4 of 7 tendered so far</small></span><div class="slot" data-slot="s3" data-seq="g4,o3" data-d="18" data-g="6"></div></div>
+    <div class="row" data-b="4"><span class="lab">If we had started a year ago <small>1 right, 2 early, 17 had no public tender to check</small></span><div class="slot" data-slot="s4" data-seq="g1,b2,r17" data-d="18" data-g="6"></div></div>
+    <div class="row" data-b="5"><span class="lab">Written down today <small>251 forecasts, none scored yet</small></span><div class="slot" data-slot="s5" data-seq="o251" data-d="11" data-g="4"></div></div>
+    <p class="small" data-b="6">"A year ago" means: we ran the cheapest furniture forecast using only what was public on 30 Nov 2025, then checked it against the year since. Grant forecasts can be checked, because the tender prints the grant. A script fills every open dot when its tender appears.</p>
   </section>
 
-  <!-- 9: failed -->
+  <!-- 8 failed -->
   <section class="slide" data-builds="4">
     <p class="say">What failed. <span class="r">We show it.</span></p>
     <ul class="miss">
-      <li data-b="1"><span class="x" aria-hidden="true">×</span><span>Our first timing rule was too early.<span>Right 11 times out of 50. We replaced it.</span></span></li>
+      <li data-b="1"><span class="x" aria-hidden="true">×</span><span>Furniture often leaves no public tender.<span>For 21 of 25 test buildings, no record shows how the furniture was bought. Then a forecast cannot be checked.</span></span></li>
       <li data-b="2"><span class="x" aria-hidden="true">×</span><span>Poland missed our own bar.<span>We wanted half. We got 39 of 102.</span></span></li>
-      <li data-b="3"><span class="x" aria-hidden="true">×</span><span>Furniture often leaves no public tender.<span>For 21 of 25 test buildings, no record shows how the furniture was bought.</span></span></li>
-      <li data-b="4"><span class="x" aria-hidden="true">×</span><span>"A tender with no winner comes back" was not good enough.<span>68 in 100 came back. But so did 51 in 100 that found a winner. Not used.</span></span></li>
+      <li data-b="3"><span class="x" aria-hidden="true">×</span><span>Our first timing rule was too early.<span>Right 11 times out of 50. The new rule is tested in Finland only.</span></span></li>
+      <li data-b="4"><span class="x" aria-hidden="true">×</span><span>Dates in tender notices are often wrong.<span>In the replay, at least 3 "missed" buildings open later than their notice said.</span></span></li>
     </ul>
   </section>
 
-  <!-- 10: supplier -->
+  <!-- 9 what we do about it -->
+  <section class="slide" data-builds="4">
+    <p class="say">What we do about it.</p>
+    <div class="fix" data-b="1"><div class="was">No public tender to check</div><div class="arr">&rarr;</div><div class="now">Lead with grants: the tender prints the grant, so every forecast can be checked. For furniture, forecast the door: which framework the buyer will use.</div></div>
+    <div class="fix" data-b="2"><div class="was">Poland: 4 in 10</div><div class="arr">&rarr;</div><div class="now">A list shows the money, not the timing. Next: read each project's own schedule, and add the national register for small tenders.</div></div>
+    <div class="fix" data-b="3"><div class="was">Timing rule: Finland only</div><div class="arr">&rarr;</div><div class="now">It stays a guess until 20 forecasts are scored forward. Sweden, Norway and Croatia are already in the ledger, each to get its own rule.</div></div>
+    <div class="fix" data-b="4"><div class="was">Wrong dates in notices</div><div class="arr">&rarr;</div><div class="now">Take the opening date from a public page and check the quote. A second reading found that right 43 times out of 50.</div></div>
+  </section>
+
+  <!-- 10 supplier -->
   <section class="slide" data-builds="4">
     <p class="say">Green light. What does a seller do?</p>
     <div class="cards">
@@ -238,79 +238,131 @@ button.play:focus-visible, .nav button:focus-visible{outline:3px solid var(--ink
       <div class="card" data-b="2"><b>Get in the door</b><span>Join the buyer's framework. Or talk to the buyer before the wish list is written.</span></div>
       <div class="card" data-b="3"><b>Watch the register</b><span>We tell you from which day to look.</span></div>
     </div>
-    <div class="panel" data-b="4">
-      <p class="say" style="font-size:clamp(22px,3vw,32px)"><span class="b">Ten</span> funded projects in Finland said what they will buy. No tender names them yet.</p>
-      <div class="dots" data-seq="o10"></div>
+    <div data-b="4" style="display:grid; gap:12px">
+      <p class="say mid"><span class="b">Ten</span> funded projects in Finland said what they will buy. No tender names them yet.</p>
+      <div class="slot" data-slot="watch" data-seq="o10" data-d="30" data-g="12"></div>
       <p class="small">A battery test platform in Turku. Thin-film devices and an electron microscope in Oulu. A seller can call them today.</p>
     </div>
   </section>
 
-  <!-- 11: close -->
-  <section class="slide" data-builds="1">
-    <h1>Buyer talk. We listen. Tender come.</h1>
-    <div class="bigs" data-b="1">
-      <div><b>593 days</b><span>of warning, against 43</span></div>
-      <div><b>90 cases</b><span>in 20 countries, each with its page and its tender</span></div>
-      <div><b>251 forecasts</b><span>written down today, scoring themselves</span></div>
+  <!-- 11 the prediction -->
+  <section class="slide" data-builds="3">
+    <p class="tag">Written down on 29 Nov 2026, before either tender exists</p>
+    <p class="say">Our prediction.</p>
+    <div class="pred">
+      <div class="slot disc" data-slot="lamp" data-seq="g251" data-shape="disc" data-d="9"></div>
+      <ul>
+        <li data-b="1">Kokkola will buy furniture for the Halkokari school between <span class="g">30 Apr 2027</span> and <span class="g">30 Apr 2028</span>.<small>The builder says the school is due in April 2028.</small></li>
+        <li data-b="2">The University of Oulu will tender <span class="g">three more machines</span> before 31 Dec 2027.<small>They are on the same grant list as the four already tendered.</small></li>
+        <li data-b="3">And 249 more. <span class="g">Check us.</span><small>251 forecasts in one ledger. A script marks each right or wrong.</small></li>
+      </ul>
     </div>
-    <p class="links" data-b="1">
-      <a href="https://claude.ai/artifact/U93sW4sJYN8PoNDLEZB1aj">Proof wall</a>
-      <a href="https://claude.ai/artifact/XGhrwcsWV7LL6NSwrVE5SE">Results in dots</a>
-      <a href="https://claude.ai/artifact/BE3LHnefRAMqRtVVx5wXsj">Result sheets</a>
+  </section>
+
+  <!-- 12 the 4 am version -->
+  <section class="slide" data-builds="1">
+    <p class="tag" data-b="1">How we explained it to ourselves at 4 am</p>
+    <h1>Building talk. We listen. Tender come.</h1>
+    <p class="links small" data-b="1">
+      <a href="https://claude.ai/artifact/U93sW4sJYN8PoNDLEZB1aj">Proof wall</a> &nbsp;
+      <a href="https://claude.ai/artifact/XGhrwcsWV7LL6NSwrVE5SE">Results in dots</a> &nbsp;
       <a href="https://github.com/RoopeS9/clauded-vision-viran">Code and rules</a>
     </p>
   </section>
+</div>
 
-</div>
-<div class="nav">
-  <button type="button" id="prev" aria-label="Back">&larr;</button>
-  <div class="prog" id="prog" aria-live="polite"></div>
-  <button type="button" id="next" aria-label="Next">&rarr;</button>
-</div>
-</div>
+<div class="nv"><button type="button" id="prev" aria-label="Back">&larr;</button><button type="button" id="next" aria-label="Next">&rarr;</button></div>
+<div class="pg" id="pg"></div>
+<div class="hud"><i id="bar"></i></div>
 
 <script>
 (function () {
-  var slides = [].slice.call(document.querySelectorAll('.slide'));
+  var slides = [].slice.call(document.querySelectorAll('.slide')), stage = document.getElementById('stage');
   var s = 0, b = 0, reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var PL = [15,23,29,37,46,71,74,81,81,84,84,85,87,93,94,100,113,116,126,127,135,141,144,155,156,161,168,182,184,204,212,225,235,266,284,319,331,332,403];
   var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var COL = { g: [31,138,76], r: [180,55,43], b: [31,79,163], x: [200,208,219], o: [31,79,163], a: [176,190,210] };
 
-  function mk(el, seq) { // "g4,o3" -> dots
-    el.innerHTML = ''; var n = 0, lab = [], names = { g: 'green', r: 'red', b: 'blue', o: 'open', x: 'grey' };
-    seq.split(',').forEach(function (p) { var c = p[0], k = parseInt(p.slice(1), 10);
-      for (var i = 0; i < k; i++) { var d = document.createElement('i'); if (c !== 'x') d.className = c; el.appendChild(d); n++; }
-      lab.push(k + ' ' + names[c]); });
-    el.setAttribute('role', 'img'); el.setAttribute('aria-label', n + ' dots: ' + lab.join(', '));
-  }
-  [].forEach.call(document.querySelectorAll('.dots[data-seq]'), function (el) { mk(el, el.getAttribute('data-seq')); });
-  mk(document.getElementById('w-old'), 'g8,x24'); mk(document.getElementById('w-new'), 'g22,x10');
-  mk(document.getElementById('pl-dots'), 'x102');
+  /* ---------- the dot field ---------- */
+  var cv = document.getElementById('fx'), ctx = cv.getContext('2d'), W = 0, H = 0, DPR = 1, N = 430, P = [], mx = .5, my = .5;
+  function rnd(i) { var x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
+  function size() { DPR = Math.min(2, window.devicePixelRatio || 1); W = window.innerWidth; H = window.innerHeight; cv.width = W * DPR; cv.height = H * DPR; ctx.setTransform(DPR, 0, 0, DPR, 0, 0); }
+  size();
+  for (var i = 0; i < N; i++) P.push({ x: rnd(i) * W, y: rnd(i + 999) * H, tx: 0, ty: 0, r: 3, tr: 3, c: COL.a.slice(), tc: COL.a, a: 0, ta: .3, ring: 0, tring: 0,
+    hx: rnd(i), hy: rnd(i + 999), ph: rnd(i + 55) * 6.283, sp: .15 + rnd(i + 77) * .35, dep: .3 + rnd(i + 31) * .9, amb: true, k: .06 + rnd(i + 13) * .06 });
+  var plParts = [], plDay = 0, plTimer = null;
 
-  // hooks: called with the build number each time a slide's state changes
-  var plTimer = null, runTimer = null;
-  var G = [['28 days later: tender 1, a light-scattering device.', 1], ['60 days later: tender 2, a mass photometry system.', 2],
-           ['275 days later: tender 3, an ultracentrifuge.', 3], ['351 days later: tender 4, a thermophoresis device.', 4]];
-  var hooks = {
-    grant: function (n) {
-      var k = Math.min(n, 4), el = document.getElementById('g-dots');
-      mk(el, (k ? 'g' + k + ',' : '') + 'o' + (7 - k)); el.className = 'dots big';
-      document.getElementById('g-label').textContent = n === 0 ? 'University of Oulu, grant news on 10 Sep 2025.' : G[k - 1][0];
-    },
-    pl: function (n) {
-      var dots = document.getElementById('pl-dots').children, num = document.getElementById('pl-n'), mo = document.getElementById('pl-m');
-      function paint(day) {
-        var c = 0; for (var i = 0; i < PL.length; i++) { var on = day >= PL[i]; dots[i].className = on ? 'g' : ''; if (on) c++; }
-        num.textContent = c;
-        if (day <= 0) { mo.textContent = 'March 2025: the list comes out'; return; }
-        var d = new Date(Date.UTC(2025, 2, 10) + day * 864e5);
-        mo.textContent = day >= 629 ? 'November 2026: today' : MONTHS[d.getUTCMonth()] + ' ' + d.getUTCFullYear();
+  function parse(seq) { var out = []; seq.split(',').forEach(function (p) { var c = p[0], k = parseInt(p.slice(1), 10); for (var j = 0; j < k; j++) out.push(c); }); return out; }
+  function shown(el) { for (var n = el; n && n !== document.body; n = n.parentElement) if (n.hasAttribute && n.hasAttribute('data-b') && !n.classList.contains('on')) return false; return true; }
+  var SEQ = { grant: function () { var k = Math.min(b, 4); return (k ? 'g' + k + ',' : '') + 'o' + (7 - k); } };
+
+  function layout() {
+    var sl = slides[s], slots = [].slice.call(sl.querySelectorAll('.slot')), plan = [];
+    slots.forEach(function (el) {                       // pass 1: sizes, so later slots sit where they will stay
+      var id = el.getAttribute('data-slot'), seq = parse(SEQ[id] ? SEQ[id]() : el.getAttribute('data-seq'));
+      var d = parseFloat(el.getAttribute('data-d') || '14'), g = parseFloat(el.getAttribute('data-g') || '5'), disc = el.getAttribute('data-shape') === 'disc';
+      var w = el.clientWidth;
+      if (!disc) {
+        var cols, rows;
+        for (var tries = 0; tries < 12; tries++) { cols = Math.max(1, Math.floor((w + g) / (d + g))); rows = Math.ceil(seq.length / cols); if (rows * (d + g) <= H * .3 || d <= 6) break; d *= .88; g *= .88; }
+        el.style.height = (rows * (d + g) - g) + 'px'; plan.push({ el: el, id: id, seq: seq, d: d, g: g, cols: cols });
+      } else plan.push({ el: el, id: id, seq: seq, d: d, disc: true });
+    });
+    var idx = 0; plParts = [];
+    plan.forEach(function (q) {                         // pass 2: positions
+      var rc = q.el.getBoundingClientRect(), vis = shown(q.el);
+      for (var j = 0; j < q.seq.length && idx < N; j++, idx++) {
+        var p = P[idx], c = q.seq[j];
+        if (q.disc) { var R = rc.width / 2 - q.d, rr = R * Math.sqrt((j + .5) / q.seq.length), th = j * 2.399963; p.tx = rc.left + rc.width / 2 + rr * Math.cos(th); p.ty = rc.top + rc.height / 2 + rr * Math.sin(th); p.tr = q.d / 2; }
+        else { p.tx = rc.left + (j % q.cols) * (q.d + q.g) + q.d / 2; p.ty = rc.top + Math.floor(j / q.cols) * (q.d + q.g) + q.d / 2; p.tr = q.d / 2; }
+        p.amb = !vis;
+        if (vis) { p.tc = COL[c]; p.tring = c === 'o' ? 1 : 0; p.ta = 1; }
+        if (q.id === 'pl') plParts.push(p);
       }
+    });
+    for (; idx < N; idx++) P[idx].amb = true;
+    P.forEach(function (p) { if (p.amb) { p.tc = COL.a; p.tring = 0; p.tr = 2.5 + p.dep * 3.5; p.ta = (s === 0 || s === slides.length - 1) ? .4 : .2; } });
+  }
+
+  function frame(t) {
+    ctx.clearRect(0, 0, W, H);
+    var T = t / 1000;
+    if (plParts.length) for (var j = 0; j < plParts.length; j++) if (!plParts[j].amb) plParts[j].tc = (j < PL.length && plDay >= PL[j]) ? COL.g : COL.x;
+    for (var pass = 0; pass < 2; pass++) for (var i = 0; i < N; i++) {
+      var p = P[i], tx = p.tx, ty = p.ty;
+      if ((pass === 0) !== p.amb) continue;          // drifting dots first, the picture's dots on top
+      if (p.amb) { tx = p.hx * W + Math.sin(T * p.sp + p.ph) * 26 * p.dep + (mx - .5) * -40 * p.dep; ty = p.hy * H + Math.cos(T * p.sp * .8 + p.ph) * 22 * p.dep + (my - .5) * -28 * p.dep; }
+      var k = reduce ? 1 : p.k;
+      p.x += (tx - p.x) * k; p.y += (ty - p.y) * k; p.r += (p.tr - p.r) * .12; p.a += (p.ta - p.a) * .08; p.ring += (p.tring - p.ring) * .14;
+      for (var q = 0; q < 3; q++) p.c[q] += (p.tc[q] - p.c[q]) * .12;
+      var col = 'rgb(' + (p.c[0] | 0) + ',' + (p.c[1] | 0) + ',' + (p.c[2] | 0) + ')';
+      ctx.globalAlpha = Math.max(0, Math.min(1, p.a)); ctx.beginPath(); ctx.arc(p.x, p.y, Math.max(.5, p.r - (p.ring > .5 ? 1 : 0)), 0, 6.2832);
+      if (p.ring > .5) { ctx.fillStyle = '#fff'; ctx.fill(); ctx.lineWidth = Math.max(1.5, Math.min(3, p.r * .28)); ctx.strokeStyle = col; ctx.stroke(); }
+      else { ctx.fillStyle = col; ctx.fill(); }
+    }
+    ctx.globalAlpha = 1;
+    requestAnimationFrame(frame);
+  }
+
+  /* ---------- hooks ---------- */
+  var runTimer = null;
+  var G = ['28 days later: tender 1, a light-scattering device.', '60 days later: tender 2, a mass photometry system.', '275 days later: tender 3, an ultracentrifuge.', '351 days later: tender 4, a thermophoresis device.'];
+  function plPaint(day) {
+    plDay = day; var c = 0; for (var i = 0; i < PL.length; i++) if (day >= PL[i]) c++;
+    document.getElementById('pl-n').textContent = c;
+    var mo = document.getElementById('pl-m');
+    if (day <= 0) mo.textContent = 'March 2025: the list comes out';
+    else if (day >= 629) mo.textContent = 'November 2026: today';
+    else { var d = new Date(Date.UTC(2025, 2, 10) + day * 864e5); mo.textContent = MONTHS[d.getUTCMonth()] + ' ' + d.getUTCFullYear(); }
+  }
+  var hooks = {
+    grant: function (n) { document.getElementById('g-label').textContent = n === 0 ? 'University of Oulu, grant news on 10 Sep 2025.' : G[Math.min(n, 4) - 1]; },
+    pl: function (n) {
       if (plTimer) { cancelAnimationFrame(plTimer); plTimer = null; }
-      if (n === 0) { paint(0); return; }
-      if (n >= 2 || reduce) { paint(629); return; }
-      var t0 = null, DUR = 5200;
-      (function step(t) { if (t0 === null) t0 = t; var f = Math.min(1, (t - t0) / DUR); paint(Math.round(f * 629)); if (f < 1) plTimer = requestAnimationFrame(step); })(performance.now());
+      if (n === 0) { plPaint(0); return; }
+      if (n >= 2 || reduce) { plPaint(629); return; }
+      var t0 = null, DUR = 6000;
+      (function step(t) { if (t0 === null) t0 = t; var f = Math.min(1, (t - t0) / DUR); plPaint(Math.round(f * 629)); if (f < 1) plTimer = requestAnimationFrame(step); })(performance.now());
     },
     run: function (n) {
       var lamp = document.getElementById('runlamp').children, txt = document.getElementById('runlight');
@@ -321,35 +373,44 @@ button.play:focus-visible, .nav button:focus-visible{outline:3px solid var(--ink
     }
   };
 
+  /* ---------- the deck ---------- */
   function builds(sl) { return parseInt(sl.getAttribute('data-builds') || '0', 10); }
+  function total() { var t = 0; slides.forEach(function (sl) { t += builds(sl) + 1; }); return t; }
+  function done() { var t = 0; for (var i = 0; i < s; i++) t += builds(slides[i]) + 1; return t + b + 1; }
   function paint() {
     slides.forEach(function (sl, i) { sl.classList.toggle('active', i === s); });
     var sl = slides[s];
     [].forEach.call(sl.querySelectorAll('[data-b]'), function (el) { el.classList.toggle('on', b >= parseInt(el.getAttribute('data-b'), 10)); });
     var h = sl.getAttribute('data-hook'); if (h && hooks[h]) hooks[h](b);
-    var p = document.getElementById('prog'); p.innerHTML = '';
-    slides.forEach(function (_, i) { var d = document.createElement('i'); if (i <= s) d.className = 'on'; p.appendChild(d); });
-    var c = document.createElement('span'); c.textContent = (s + 1) + ' / ' + slides.length; p.appendChild(c);
+    if (h !== 'pl' && plTimer) { cancelAnimationFrame(plTimer); plTimer = null; }
+    layout();
+    document.getElementById('bar').style.width = (100 * done() / total()) + '%';
+    document.getElementById('pg').textContent = (s + 1) + ' / ' + slides.length;
     document.getElementById('prev').disabled = (s === 0 && b === 0);
     document.getElementById('next').disabled = (s === slides.length - 1 && b >= builds(sl));
   }
   function stopRun() { if (runTimer) { clearInterval(runTimer); runTimer = null; } }
-  function next() { stopRun(); var n = builds(slides[s]); if (b < n) b++; else if (s < slides.length - 1) { s++; b = 0; document.getElementById('stage').scrollTop = 0; } paint(); }
+  function next() { stopRun(); var n = builds(slides[s]); if (b < n) b++; else if (s < slides.length - 1) { s++; b = 0; stage.scrollTop = 0; } paint(); }
   function prev() { stopRun(); if (b > 0) b--; else if (s > 0) { s--; b = builds(slides[s]); } paint(); }
 
   document.getElementById('next').addEventListener('click', function (e) { e.stopPropagation(); next(); });
   document.getElementById('prev').addEventListener('click', function (e) { e.stopPropagation(); prev(); });
-  document.getElementById('stage').addEventListener('click', function (e) { if (e.target.closest('a,button')) return; next(); });
+  stage.addEventListener('click', function (e) { if (e.target.closest('a,button')) return; next(); });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown' || e.key === 'Enter') { if (e.target.closest && e.target.closest('button,a')) return; e.preventDefault(); next(); }
     else if (e.key === 'ArrowLeft' || e.key === 'PageUp' || e.key === 'Backspace') { e.preventDefault(); prev(); }
     else if (e.key === 'Home') { s = 0; b = 0; paint(); }
+    else if (e.key === 'f' || e.key === 'F') { try { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen(); } catch (err) {} }
   });
+  document.addEventListener('pointermove', function (e) { mx = e.clientX / W; my = e.clientY / H; });
   document.getElementById('runbtn').addEventListener('click', function (e) {
     e.stopPropagation(); stopRun(); b = 0; paint();
     if (reduce) { b = 5; paint(); return; }
-    runTimer = setInterval(function () { if (b < 5) { b++; paint(); } else stopRun(); }, 1100);
+    runTimer = setInterval(function () { if (b < 5) { b++; paint(); } else stopRun(); }, 1150);
   });
-  paint();
+  var rz; window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(function () { size(); layout(); }, 80); });
+  stage.addEventListener('scroll', function () { layout(); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { layout(); });
+  paint(); requestAnimationFrame(frame);
 })();
 </script>
