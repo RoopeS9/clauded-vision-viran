@@ -97,7 +97,7 @@ customer_questions:
 
 # Read by the live page (live/industry.py). 'status: draft' here is the live page's own label: the playbook above was reviewed,
 # but its use on the live page was not: the window is the registry's default ST02 lag (0..9 months before completion), a hypothesis;
-# the Finnish 8..17 month override was fitted on furniture calls and does not apply to CPV 38.
+# the Finnish furniture override (0..12 months since 29 Nov 2026; 8..17 before) was fitted on furniture calls and does not apply to CPV 38.
 live:
   status: draft
   title: Lab equipment
