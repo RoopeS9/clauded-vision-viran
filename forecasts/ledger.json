@@ -1,0 +1,3957 @@
+[
+ {
+  "id": "fi_card_kokkola_halkokari",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Kokkolan kaupunki",
+  "buyer_ids": [
+   "0179377-8"
+  ],
+  "expects": "loose furniture (CPV 39) for Halkokarin koulu ja päiväkoti (new build)",
+  "window_from": "2027-05-01",
+  "window_to": "2028-04-30",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.luja.fi/2026/08/27/lujatalo-valittu-halkokarin-koulu-ja-paivakotihankkeen-toteuttajaksi/",
+  "quote": "Valmistuminen: 04/2028",
+  "door": "DPS",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0179377-8"
+   ],
+   "tokens": [
+    "halkokar"
+   ]
+  },
+  "made_in": "forecasts/forecasts_2026-11-29.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_card_pirha_psykiatria",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Pirkanmaan hyvinvointialue",
+  "buyer_ids": [
+   "3221308-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Tays child and adolescent psychiatry building (Tampere University Hospital, Kauppi)",
+  "window_from": "2027-04-01",
+  "window_to": "2028-03-31",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
+  "quote": "services are scheduled to begin in early 2028",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "3221308-6"
+   ],
+   "tokens": [
+    "psykiatri",
+    "lasten- ja nuoriso"
+   ]
+  },
+  "made_in": "forecasts/forecasts_2026-11-29.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_card_pohde_l_talo",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Pohjois-Pohjanmaan hyvinvointialue (Pohde)",
+  "buyer_ids": [
+   "3221326-2"
+  ],
+  "expects": "loose furniture (CPV 39) for OYS L-rakennus: child psychiatry and hospital school (Oulu University Hospital campus)",
+  "window_from": "2026-11-30",
+  "window_to": "2027-11-30",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.ncc.fi/tietoa-nccsta/media/lehdistotiedotteet/pressrelease/a0a6d6df084d2311/ncc-rakentaa-l-rakennuksen-lastenpsykiatrialle-ja-sairaalakoululle-ouluun/",
+  "quote": "Uudisrakennus on tarkoitus ottaa käyttöön syksyllä 2027.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "3221326-2"
+   ],
+   "tokens": [
+    "l-talo",
+    "l-rakennus",
+    "sairaalakoulu"
+   ]
+  },
+  "made_in": "forecasts/forecasts_2026-11-29.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_card_ii_valtari",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Iin kunta",
+  "buyer_ids": [
+   "2054621-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Valtarin yläkoulu (new lower-secondary school), Ii",
+  "window_from": "2026-08-31",
+  "window_to": "2027-08-31",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.ii.fi/ajankohtaista/valtarin-ylakoulun-rakentaminen-kaynnistyy-helmikuussa-2026",
+  "quote": "koulu valmistuu syyslukukaudelle 2027",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "2054621-1"
+   ],
+   "tokens": [
+    "valtari"
+   ]
+  },
+  "made_in": "forecasts/forecasts_2026-11-29.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_card_jarvenpaa_mankala",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Järvenpään kaupunki",
+  "buyer_ids": [
+   "0126541-4"
+  ],
+  "expects": "loose furniture (CPV 39) for Mankalan koulun peruskorjaus",
+  "window_from": "2027-01-31",
+  "window_to": "2028-01-31",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.jarvenpaa.fi/a/kaupunginhallitus-paatti-erityisopetustilan-toteuttamisesta-mankalan-koulun-peruskorjauksessa",
+  "quote": "Rakennustöiden tavoitteena on edetä siten, että koulutoiminta peruskorjatuissa tiloissa voi alkaa vuoden 2028 alussa.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0126541-4"
+   ],
+   "tokens": [
+    "mankala"
+   ]
+  },
+  "made_in": "forecasts/forecasts_2026-11-29.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_etela_karjalan_ruokolahden_paloasema_e8b4",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Etelä-Karjalan hyvinvointialue",
+  "buyer_ids": [
+   "3221313-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Ruokolahden paloasema",
+  "window_from": "2025-12-15",
+  "window_to": "2026-12-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.uutisvuoksi.fi/paikalliset/9580611",
+  "quote": "Ruokolahden paloasema valmistuu tämän vuoden loppuun mennessä",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "3221313-1"
+   ],
+   "tokens": [
+    "ruokolahd"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_tuusulan_koululammen_puistoalueen_3f4c",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Tuusulan kunta",
+  "buyer_ids": [
+   "0131661-3"
+  ],
+  "expects": "loose furniture (CPV 39) for Koululammen puistoalueen",
+  "window_from": "2025-12-11",
+  "window_to": "2026-12-11",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://urakkahaku.fi/ilmoitus/ef-48866/koululammen-puistoalueen-perusparannus/",
+  "quote": "Sopimuskausi 3.8.2026–11.12.2026",
+  "door": "DPS",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0131661-3"
+   ],
+   "tokens": [
+    "puistoalue"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_kirkkonummen_kirkkonummen_yhteiskampus_3b0e",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Kirkkonummen kunta",
+  "buyer_ids": [
+   "0203107-0"
+  ],
+  "expects": "loose furniture (CPV 39) for Kirkkonummen yhteiskampus",
+  "window_from": "2026-01-06",
+  "window_to": "2027-01-06",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://kirkkonummi.fi/kirkkonummen-vanhan-paakirjastorakennuksen-ikoninen-kello-koristaa-nyt-sivistyksen-talo-lyyran-julkisivua",
+  "quote": "Pitkään ei enää tarvitse odottaa, kertoo vt. toimitilajohtaja Hanne Nylund, sillä Sivistyksen talo Lyyran työmaalla ollaan jo loppusuoralla ja valmistaudutaan rakennuksen käyttöönottoon loppiaisena 2027.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0203107-0"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_vuoniityn_peruskoulun_58ba",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Vuoniityn peruskoulun",
+  "window_from": "2026-04-15",
+  "window_to": "2027-04-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://vuosaarilehti.fi/2026/09/30/heteniityntien-koulurakennukseen-tulee-hissi-ja-esikoulu-opetus-kaynnistynee-elokuussa-2027/",
+  "quote": "Haasteista huolimatta hankkeen noin 16,3 miljoonan euron budjettiarviossa on pysytty, ja valmista pitäisi olla huhtikuussa 2027.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "vuoniit"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_savukosken_kirjaston_savukoski_8df4",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Savukosken kunta",
+  "buyer_ids": [
+   "0210704-7"
+  ],
+  "expects": "loose furniture (CPV 39) for Kirjaston savukoski",
+  "window_from": "2025-12-31",
+  "window_to": "2026-12-31",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.savukoski.fi/wp-content/uploads/2026/09/kirjasto-tarjouspyynto-lvi-tyot.pdf",
+  "quote": "LVI-töiden tulee olla kokonaisuudessaan valmiina viimeistään 31.12.2026.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0210704-7"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_pohjois_pohjanmaan_kuusamon_pelastusasema_d757",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+  "buyer_ids": [
+   "3221326-2"
+  ],
+  "expects": "loose furniture (CPV 39) for Kuusamon pelastusasema",
+  "window_from": "2026-01-15",
+  "window_to": "2027-01-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.koillissanomat.fi/kuusamon-uuden-paloaseman-tyomaalla-sulatellaan-ed/13372920",
+  "quote": "Pelastajat ja ensihoitajat pääsevät yhä muuttamaan alkuvuodesta 2027.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "3221326-2"
+   ],
+   "tokens": [
+    "kuusam"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_kokkolan_kokkolan_suomalaisen_lukion_5956",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Kokkolan kaupunki",
+  "buyer_ids": [
+   "0179377-8"
+  ],
+  "expects": "loose furniture (CPV 39) for Kokkolan suomalaisen lukion",
+  "window_from": "2026-06-15",
+  "window_to": "2027-06-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://yle.fi/a/74-20242768",
+  "quote": "Lukiorakennuksen remontti jatkuu ensi kesään, jolloin työn alle otetaan hallintotilat.",
+  "door": "DPS",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0179377-8"
+   ],
+   "tokens": [
+    "suomalais"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_kotkan_karhulan_koulukeskus_e4de",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Kotkan kaupunki",
+  "buyer_ids": [
+   "0160225-7"
+  ],
+  "expects": "loose furniture (CPV 39) for Karhulan koulukeskus",
+  "window_from": "2026-08-15",
+  "window_to": "2027-08-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.kotka.fi/2026/09/karhulan-koulukeskus-hankkeessa-harjannostajaiset/",
+  "quote": "Koko hanke ulkopuolisine töineen valmistuu kesäkuussa 2027 ja koulukeskus aloittaa toimintansa uusissa tiloissa elokuussa 2027.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0160225-7"
+   ],
+   "tokens": [
+    "karhul"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_jokilaaksojen_jokilaaksojen_koulutuskuntayhtyma_ae65",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Jokilaaksojen koulutuskuntayhtymä",
+  "buyer_ids": [
+   "0210010-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Jokilaaksojen koulutuskuntayhtymä",
+  "window_from": "2025-12-15",
+  "window_to": "2026-12-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://jedu.fi/jedun-kalajoen-yksikon-uusi-paarakennus-valmistuu-kovaa-vauhtia",
+  "quote": "Aikataulutavoite projektissa on saada uusi päärakennus valmiiksi vuoden 2026 loppuun mennessä.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0210010-1"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_lahden_ahtialan_terveysasema_77ab",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Lahden kaupunki",
+  "buyer_ids": [
+   "0149669-3"
+  ],
+  "expects": "loose furniture (CPV 39) for Ahtialan terveysasema",
+  "window_from": "2026-01-15",
+  "window_to": "2027-01-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.lahti.fi/uutiset/herrasmannin-paivakoti-siirtyy-ahtialan-entisen-terveysaseman-tiloihin-vuoden-2027-alusta/",
+  "quote": "Tilojen muutostyöt aloitetaan kesäkuussa 2026 ja ne valmistuvat vuodenvaihteessa 2026–2027.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0149669-3"
+   ],
+   "tokens": [
+    "ahtial"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_turun_turun_yliopiston_4a62",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Turun yliopisto",
+  "buyer_ids": [
+   "0245896-3"
+  ],
+  "expects": "loose furniture (CPV 39) for Turun yliopiston",
+  "window_from": "2027-09-15",
+  "window_to": "2028-09-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://sites.utu.fi/kasvitieteellinen-puutarha/kasvitieteellisen-puutarhan-remontti/",
+  "quote": "Remontin on tarkoitus käynnistyä elokuussa 2026 ja valmistua syyskuussa 2028.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0245896-3"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_jyvaskylan_jyvaskylan_yliopiston_fb5b",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Jyväskylän yliopisto",
+  "buyer_ids": [
+   "0245894-7"
+  ],
+  "expects": "loose furniture (CPV 39) for Jyväskylän yliopiston",
+  "window_from": "2026-03-15",
+  "window_to": "2027-03-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37284/enotice/57185",
+  "quote": "Tilamuutosten töiden tulee olla valmiit viimeistään 31.3.2027.",
+  "door": "DPS",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0245894-7"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_kokkolan_kiviniityn_paivakoti_21da",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Kokkolan kaupunki",
+  "buyer_ids": [
+   "0179377-8"
+  ],
+  "expects": "loose furniture (CPV 39) for Kiviniityn päiväkoti",
+  "window_from": "2026-07-15",
+  "window_to": "2027-07-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/kaupunkirakentaminen/kiviniityn-paivakoti-rakennusprojekti",
+  "quote": "07/2027 Rakennus valmistuu",
+  "door": "DPS",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0179377-8"
+   ],
+   "tokens": [
+    "kiviniit"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_pohjois_karjalan_ylamyllyn_pelastusasema_f711",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Pohjois-Karjalan hyvinvointialue",
+  "buyer_ids": [
+   "3221317-4"
+  ],
+  "expects": "loose furniture (CPV 39) for Ylämyllyn pelastusasema",
+  "window_from": "2026-04-15",
+  "window_to": "2027-04-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://app.cobrief.com/procurements/rakennusurakka-paaurakka-ylamyllyn-pelastusasem-2026-11-06-1679526",
+  "quote": "Sopimus Rakennustyö Apr 2027 asti",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "3221317-4"
+   ],
+   "tokens": [
+    "ylämyll"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_vantaan_ita_hakkilan_koulu_eed3",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Vantaan kaupunki",
+  "buyer_ids": [
+   "0124610-9"
+  ],
+  "expects": "loose furniture (CPV 39) for Itä-hakkilan koulu",
+  "window_from": "2027-01-15",
+  "window_to": "2028-01-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.vantaa.fi/fi/ajankohtaista/uutinen/vantaa-investoi-kouluihin-hyvat-tilat-oppilaille",
+  "quote": "Korjausten jälkeen koulu pääsee takaisin uudistettuihin tiloihinsa vuoden 2028 alussa.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0124610-9"
+   ],
+   "tokens": [
+    "hakkil"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_satakunnan_satakunnan_koulutuskuntayhtyman_70c0",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Satakunnan koulutuskuntayhtymä",
+  "buyer_ids": [
+   "0203929-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Satakunnan koulutuskuntayhtymän",
+  "window_from": "2026-04-15",
+  "window_to": "2027-04-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.hankintailmoitukset.fi/en/public/procedure/40267/enotice/62116",
+  "quote": "Rakennus luovutetaan tilaajalle alustavan aikataulun perusteella, maalis/huhtikuussa 2027.",
+  "door": "UNKNOWN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0203929-1"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_pielaveden_pielaveden_kouluhankkeen_e856",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Pielaveden kunta",
+  "buyer_ids": [
+   "0172446-5"
+  ],
+  "expects": "loose furniture (CPV 39) for Pielaveden kouluhankkeen",
+  "window_from": "2026-05-15",
+  "window_to": "2027-05-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://pielavesi.fi/opinportin-uudisrakennuksen-ja-peruskorjauksen-rakennusurakka",
+  "quote": "Rakennusurakka alkoi elokuussa 2025 ja hanke valmistuu toukokuun 2027 loppuun mennessä.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0172446-5"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_kannelmaen_peruskoulu_3069",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Kannelmäen peruskoulu",
+  "window_from": "2026-08-01",
+  "window_to": "2027-08-01",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://stplattaprod.blob.core.windows.net/kasvatuskoulutus76e5cprod/koulun_esittely_18112026_003.pdf",
+  "quote": "Uusi 5-9 luokkien koulurakennus 1.8.2027",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "kannelmä"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_tuusulan_lahelanorsi_koulu_kunnallistekniikan_dfb2",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Tuusulan kunta",
+  "buyer_ids": [
+   "0131661-3"
+  ],
+  "expects": "loose furniture (CPV 39) for Lahelanorsi-koulu kunnallistekniikan",
+  "window_from": "2028-08-15",
+  "window_to": "2029-08-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.yitgroup.com/fi/news-repository/sijoittajauutiset/yit-toteuttaa-lahelan-koulun-paivakodin-ja-nuorisotilan-elinkaarimallilla-tuusulaan-arvo-yitlle-70-miljoonaa-euroa",
+  "quote": "Rakentaminen on tarkoitus käynnistää alkukeväästä 2027. Rakennustyöt valmistuvat loppukesästä 2029 ja koulun toiminnan on tarkoitus alkaa elokuussa 2029.",
+  "door": "DPS",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0131661-3"
+   ],
+   "tokens": [
+    "lahelanorsi-kou",
+    "kunnallistekniik",
+    "lahelanor"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_vantaan_matarin_leppakorven_paivakotien_ea23",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Vantaan kaupunki",
+  "buyer_ids": [
+   "0124610-9"
+  ],
+  "expects": "loose furniture (CPV 39) for Matarin leppäkorven päiväkotien",
+  "window_from": "2026-08-15",
+  "window_to": "2027-08-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://paatokset.vantaa.fi/ktwebscr/fileshow?doctype=3&docid=3191766",
+  "quote": "Nykyisen rakennuksen purku aloitetaan tammikuussa 2026 ja uusi päiväkoti otetaan käyttöön elokuussa 2027.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0124610-9"
+   ],
+   "tokens": [
+    "matar",
+    "leppäkorv"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_porvoon_borga_gymnasiums_df19",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Porvoon kaupunki",
+  "buyer_ids": [
+   "1061512-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Borgå gymnasiums",
+  "window_from": "2026-06-15",
+  "window_to": "2027-06-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.porvoo.fi/sv/boende-och-miljo/stadens-lokaler/bygg-och-reparationsprojekt",
+  "quote": "Den nya salen kommer att stå klar sommaren 2027 och därefter färdigställs gårdsområdena.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "1061512-1"
+   ],
+   "tokens": [
+    "borgå",
+    "gymnasiu"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_vetelin_vetelin_koulukeskuksen_dacb",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Vetelin kunta",
+  "buyer_ids": [
+   "0184278-7"
+  ],
+  "expects": "loose furniture (CPV 39) for Vetelin koulukeskuksen",
+  "window_from": "2026-09-15",
+  "window_to": "2027-09-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://dynastyjulkaisu.kase.fi/D10_Veteli/kokous/2026243-5.PDF",
+  "quote": "Remontin valmistumisaikataulu on syksy 2027.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0184278-7"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_kruunupyyn_teerijarven_esikoulun_2d6b",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Kruunupyyn kunta",
+  "buyer_ids": [
+   "0180065-9"
+  ],
+  "expects": "loose furniture (CPV 39) for Teerijärven esikoulun",
+  "window_from": "2025-12-15",
+  "window_to": "2026-12-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://yle.fi/a/7-10094598",
+  "quote": "Går allt enligt planerna är den nya skolan inflyttnings­klar redan till jul.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0180065-9"
+   ],
+   "tokens": [
+    "teerijärv",
+    "esikoul"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_vantaan_silva_paivakoti_7f7c",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Vantaan kaupunki",
+  "buyer_ids": [
+   "0124610-9"
+  ],
+  "expects": "loose furniture (CPV 39) for Silva päiväkoti",
+  "window_from": "2026-08-15",
+  "window_to": "2027-08-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.vantaa.fi/fi/ajankohtaista/uutinen/paivakoti-silvan-rakennustyomaalla-puunkaatoa",
+  "quote": "Päiväkoti valmistuu loppukesästä 2027.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0124610-9"
+   ],
+   "tokens": [
+    "silva"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_medialukion_8907",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Medialukion",
+  "window_from": "2026-01-15",
+  "window_to": "2027-01-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.hel.fi/fi/kasvatus-ja-koulutus/helsingin-medialukio/medialukion-ajankohtaiset/toolosta-tapulikaupunkiin-uusi-rakennus-harjakorkeudessa",
+  "quote": "Rakennus otetaan asteittain käyttöön, ja vuoden 2027 alussa Medialukiossa päästään ruokailemaan tähän uuteen rakennukseen.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "medialuki"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_vimpelin_vimpelin_kunnan_koulun_0b09",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Vimpelin kunta",
+  "buyer_ids": [
+   "0184318-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Vimpelin kunnan koulun",
+  "window_from": "2026-07-30",
+  "window_to": "2027-07-30",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://cdn.hankintailmoitukset.fi/public-attachments/dfbb8bdb-49a9-4557-19fc-08de9df30738",
+  "quote": "Tavoitteena on, että koulu ja päiväkoti ovat valmiita viimeistään 30.07.2027.",
+  "door": "UNKNOWN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0184318-1"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_zacharias_topeliusskolan_f175",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Zacharias topeliusskolan",
+  "window_from": "2026-07-15",
+  "window_to": "2027-07-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.hel.fi/en/news/zacharias-topeliusskolan-school-building-renovation-has-started",
+  "quote": "Construction is expected to be completed in July 2027, and the school should start operating in the renovated premises in autumn 2027.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "zachari",
+    "topeliusskol"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_salon_armfeltin_alakoulun_f438",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Salon kaupunki",
+  "buyer_ids": [
+   "0139533-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Armfeltin alakoulun",
+  "window_from": "2026-07-15",
+  "window_to": "2027-07-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://app.cobrief.com/procurements/armfeltin-alakoulun-pesutilojen-ja-pohjaviemareide-2026-04-28-468296",
+  "quote": "Saneeraus toteutetaan kahdessa vaiheessa kesälomakausina 2026 ja 2027.",
+  "door": "DPS",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0139533-1"
+   ],
+   "tokens": [
+    "armfelt"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_malmin_sairaalan_fb8a",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Malmin sairaalan",
+  "window_from": "2026-06-15",
+  "window_to": "2027-06-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37327/enotice/58924",
+  "quote": "Rakentamisen ennakoitu valmistumisaika on kahdeksan kuukautta, jonka kuluessa kaikkien töiden tulee olla valmiina ja hyväksytysti vastaanotettuna sekä viranomaisten vaatimat tarkastukset hyväksytysti pidettynä kesäkuun 2027 loppuun mennessä.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "malmi"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_ylojarven_siltatien_koulu_3d05",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Ylöjärven kaupunki",
+  "buyer_ids": [
+   "0158221-7"
+  ],
+  "expects": "loose furniture (CPV 39) for Siltatien koulu",
+  "window_from": "2026-06-15",
+  "window_to": "2027-06-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.ylojarvi.fi/siltatien-yhtenaiskoulu/",
+  "quote": "Kolmas rakennusvaihe on käynnissä ja sen on tarkoitus valmistua kesäkuussa 2027.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0158221-7"
+   ],
+   "tokens": [
+    "siltati"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_vantaan_viertolan_koulun_40f6",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Vantaan kaupunki",
+  "buyer_ids": [
+   "0124610-9"
+  ],
+  "expects": "loose furniture (CPV 39) for Viertolan koulun",
+  "window_from": "2026-12-15",
+  "window_to": "2027-12-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.vantaa.fi/fi/ajankohtaista/uutinen/viertolan-koulussa-alkaa-peruskorjaus-ja-laajennus-kesalla",
+  "quote": "Rakennustyöt alkavat kesällä ja valmistuvat vuoden 2027 lopulla.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0124610-9"
+   ],
+   "tokens": [
+    "viertol"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_pohjois_pasilan_koulu_d223",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Pohjois-pasilan koulu",
+  "window_from": "2026-08-15",
+  "window_to": "2027-08-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://ted.europa.eu/fi/notice/-/detail/302669-2026",
+  "quote": "Tavoitteena on, että Pohjois-Pasilan koulu ja päiväkoti voidaan luovuttaa kalustettavaksi toukokuussa 2027 ja ottaa käyttöön elokuussa 2027.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "pasil"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_kouvolan_marjoniemen_yhtenaiskoulun_18eb",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Kouvolan kaupunki",
+  "buyer_ids": [
+   "0161075-9"
+  ],
+  "expects": "loose furniture (CPV 39) for Marjoniemen yhtenäiskoulun",
+  "window_from": "2027-08-15",
+  "window_to": "2028-08-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.kouvola.fi/ajankohtaiset/marjoniemen-yhtenaiskoulun-rakentaminen-etenee-kouvolan-keskustassa",
+  "quote": "Uudet tilat on tavoitteena ottaa käyttöön syyslukukaudelle 2028.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0161075-9"
+   ],
+   "tokens": [
+    "marjoniem"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_iin_valtarin_koulu_ee77",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Iin kunta",
+  "buyer_ids": [
+   "2054621-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Valtarin koulu",
+  "window_from": "2026-10-15",
+  "window_to": "2027-10-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.rantapohja.fi/ii/valtarin-koulun-rakentaminen-alkaa-koulutyo-jatkuu-normaalisti-rakennustyomaan-vieressa/",
+  "quote": "Suunnitelman mukaan koulu valmistuu lokakuussa 2027.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "2054621-1"
+   ],
+   "tokens": [
+    "valtar"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_mustasaaren_mustasaaren_koulukeskuksen_e47b",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Mustasaaren kunta",
+  "buyer_ids": [
+   "0181101-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Mustasaaren koulukeskuksen",
+  "window_from": "2026-08-15",
+  "window_to": "2027-08-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://yle.fi/a/7-10106865",
+  "quote": "När läsåret 2027 börjar får eleverna ta i bruk de uppdaterade utrymmena.",
+  "door": "UNKNOWN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0181101-6"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_senaatti_kiinteistot_niuvaniemen_sairaalan_1c01",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Senaatti-kiinteistöt",
+  "buyer_ids": [
+   "1503388-4"
+  ],
+  "expects": "loose furniture (CPV 39) for - -niuvaniemen sairaalan",
+  "window_from": "2026-08-15",
+  "window_to": "2027-08-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://urakkahaku.fi/ilmoitus/ef-49549/niuvanniemen-sairaalan-uuden-tekstiili-ja-keskusvarastohankkeen-sahkourakka/",
+  "quote": "Sopimuskausi 1.8.2026–31.8.2027",
+  "door": "DPS",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "1503388-4"
+   ],
+   "tokens": [
+    "niuvaniem"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_katajanokan_ala_asteen_lastenpaivakoti_6dea",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Katajanokan ala-asteen lastenpäiväkoti",
+  "window_from": "2027-12-15",
+  "window_to": "2028-12-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.ncc.fi/tietoa-nccsta/media/lehdistotiedotteet/pressrelease/2026/cb76a124e8c086aa/",
+  "quote": "Korjaushanke valmistuu loppuvuodesta 2028.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "katajanok",
+    "ala-aste",
+    "astee"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_posion_posion_osaamiskampuksen_alakoulu_f559",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Posion kunta",
+  "buyer_ids": [
+   "0191908-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Posion osaamiskampuksen alakoulu",
+  "window_from": "2026-10-01",
+  "window_to": "2027-10-01",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.posio.fi/rakentamisen-suunnittelu/",
+  "quote": "Uuden koulurakennuksen osalta asetettiin lisäaikaa kaksi kuukautta ja tarkoitus on, että rakentaminen sijoittuu lisäajan myötä 1.6.2026-1.10.2027 väliselle ajalle.",
+  "door": "UNKNOWN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0191908-6"
+   ],
+   "tokens": [
+    "osaamiskampuks"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_ala_aste_mansas_lagstadieskola_8850",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Ala-aste månsas lågstadieskola",
+  "window_from": "2026-10-15",
+  "window_to": "2027-10-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://kuntamonitori.fi/fi/hankintatulos/helsinki-jalki-ilmoitus-maunulan-ala-aste-ja-mansas-lagstadieskola-ef-27962",
+  "quote": "Rakennustyöt on tarkoitus aloittaa elokuussa 2025 ja saada valmiiksi lokakuun 2027 loppuun mennessä.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "ala-as",
+    "månsa",
+    "lågstadiesko"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_pihkapuiston_ala_aste_paivakoti_7f89",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Pihkapuiston ala-aste päiväkoti",
+  "window_from": "2026-08-15",
+  "window_to": "2027-08-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.varte.fi/varte/ajankohtaista/varte-rakennuttaa-ala-asteen-ja-p%C3%A4iv%C3%A4kodin-helsingin-kaupungille",
+  "quote": "Rakennustyöt käynnistyvät huhtikuussa 2026, ja kokonaisuuden on määrä valmistua elokuussa 2027.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "pihkapuist",
+    "ala-as"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_pohjois_pohjanmaan_lastenpsykiatrian_sairaalakoulu_e904",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+  "buyer_ids": [
+   "3221326-2"
+  ],
+  "expects": "loose furniture (CPV 39) for Lastenpsykiatrian sairaalakoulun",
+  "window_from": "2026-10-15",
+  "window_to": "2027-10-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.ncc.fi/projektit/l-rakennus-oulu/",
+  "quote": "Uudisrakennus on tarkoitus ottaa käyttöön syksyllä 2027.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "3221326-2"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_paivakoti_paivapirtti_bd37",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Päiväkoti päiväpirtti",
+  "window_from": "2026-07-15",
+  "window_to": "2027-07-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://jalon.fi/yhteystiedot/tyomaat/",
+  "quote": "Valmistuu 7/2027",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "päiväpirt"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_parkanon_parkanon_paivakoti_1b6a",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Parkanon kaupunki",
+  "buyer_ids": [
+   "0136311-0"
+  ],
+  "expects": "loose furniture (CPV 39) for Parkanon päiväkoti",
+  "window_from": "2026-11-15",
+  "window_to": "2027-11-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.instagram.com/p/DdKGPYKNrju/",
+  "quote": "Uusi Pienten lasten koulu ja päiväkoti valmistuu marraskuussa 2027.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0136311-0"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_etela_karjalan_imatran_paloaseman_d287",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Etelä-Karjalan hyvinvointialue",
+  "buyer_ids": [
+   "3221313-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Imatran paloaseman",
+  "window_from": "2026-12-15",
+  "window_to": "2027-12-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.uutisvuoksi.fi/paikalliset/9580611",
+  "quote": "Arvioitu valmistumisaika Imatran uudelle asemalle on vuoden 2027 loppupuolella.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "3221313-1"
+   ],
+   "tokens": [
+    "imatr"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_huittisten_sallilan_koulu_86f8",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Huittisten kaupunki, tekniset palvelut",
+  "buyer_ids": [
+   "0203762-4"
+  ],
+  "expects": "loose furniture (CPV 39) for Sallilan koulu-",
+  "window_from": "2026-11-26",
+  "window_to": "2027-11-26",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/39720/enotice/61247",
+  "quote": "Tilojen on oltava paikalleen asennettuna, nollavirheluovutettuna, loppusiivottuna ja rakennusvalvonnan lopputarkastettuna tilaajan kalustusta varten viimeistään 26.11.2027.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0203762-4"
+   ],
+   "tokens": [
+    "sallil"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_evijarven_evijarven_ylakoulu_d59e",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Evijärven kunta",
+  "buyer_ids": [
+   "0177804-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Evijärven yläkoulu-",
+  "window_from": "2027-01-15",
+  "window_to": "2028-01-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.jarviseudunsanomat.fi/arkisto/2026/11/11/koulurakentaminen-vauhdissa-evijarvella",
+  "quote": "Urakoitsija on toistaiseksi pysynyt rakentamisaikataulussa ja tavoitteena on edelleen, että tammikuussa 2028 opetus ja kirjastopalvelut aloittavat toimintansa uudessa rakennuksessa, kirjoittaa sivistysjohtaja Leila Qvist-Pettersson kunnan blogissa.",
+  "door": "UNKNOWN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0177804-1"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_jarvenpaan_mankalan_koulun_c03b",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Järvenpään kaupunki",
+  "buyer_ids": [
+   "0126541-4"
+  ],
+  "expects": "loose furniture (CPV 39) for Mankalan koulun",
+  "window_from": "2027-01-15",
+  "window_to": "2028-01-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke",
+  "quote": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0126541-4"
+   ],
+   "tokens": [
+    "mankal"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_pukinmaenkaaren_peruskoulun_606d",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Pukinmäenkaaren peruskoulun",
+  "window_from": "2028-06-15",
+  "window_to": "2029-06-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://paatokset.hel.fi/fi/asia/hel-2025-008563/e1d6fd1d-8d88-475c-9b3b-d42c9cb48d9b",
+  "quote": "Toiminnan on tarkoitus alkaa 6/2029.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "pukinmäenkaar"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_varsinais_suomen_jakarlan_pelastusasema_303d",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Varsinais-Suomen hyvinvointialue",
+  "buyer_ids": [
+   "3221065-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Jäkärlän pelastusasema",
+  "window_from": "2026-12-15",
+  "window_to": "2027-12-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://app.cobrief.com/procurements/jakarlan-pelastusasema-kokonaisurakka-2026-08-13-1572220",
+  "quote": "Sopimus Rakennustyö Dec 2027 asti",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "3221065-1"
+   ],
+   "tokens": [
+    "jäkärl"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_vartiokylan_ala_aste_paivakoti_0912",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Vartiokylän ala-aste päiväkoti",
+  "window_from": "2027-01-15",
+  "window_to": "2028-01-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.hel.fi/fi/uutiset/vartiokylan-yhtenaisen-peruskoulun-ja-paivakodin-uudisrakennuksen-rakentaminen-alkaa-joulukuussa",
+  "quote": "Hankkeen arvioitu kesto on kaksi vuotta, jolloin koulu ja päiväkoti pääsisivät aloittamaan kevätlukukauden 2028 uusissa tiloissa.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "vartiokyl",
+    "ala-as"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_lempaalan_hakkarin_koulun_5550",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Lempäälän kunta",
+  "buyer_ids": [
+   "0150783-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Hakkarin koulun",
+  "window_from": "2026-12-15",
+  "window_to": "2027-12-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://peda.net/lempaala/esi-ja-perusopetus/peruskoulut/hakkari",
+  "quote": "Peruskorjauksen on tarkoitus valmistua jouluksi 2027.",
+  "door": "UNKNOWN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0150783-1"
+   ],
+   "tokens": [
+    "hakkar"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_siltamaen_suutarilan_monitoimitalojen_30b4",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Siltamäen suutarilan monitoimitalojen",
+  "window_from": "2029-01-15",
+  "window_to": "2030-01-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://tarjouspalvelu.fi/UX/TP/SiirryTarjouspyyntoon?tpId=616360",
+  "quote": "Kohteessa on tarkoitus käynnistää perusopetus viimeistään vuoden 2030 alussa.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "siltamä",
+    "suutaril"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_kainuun_kainuun_keskussairaalan_b272",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Kainuun hyvinvointialue",
+  "buyer_ids": [
+   "3221331-8"
+  ],
+  "expects": "loose furniture (CPV 39) for Kainuun keskussairaalan",
+  "window_from": "2026-12-15",
+  "window_to": "2027-12-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.kainuunsanomat.fi/artikkeli/uuden-ravintokeskuksen-tyomaa-muuttaa-liikennetta-kainuun-keskussairaalan-alueella",
+  "quote": "Uuden ravintokeskuksen on määrä valmistua vuoden 2027 loppuun mennessä.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "3221331-8"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_liedon_ilmaristen_koulun_9a06",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Liedon kaupunki",
+  "buyer_ids": [
+   "0134698-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Ilmaristen koulun",
+  "window_from": "2026-12-15",
+  "window_to": "2027-12-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.lieto.fi/lieto-investoi-lasten-arkeen-ilmaristen-paivakodin-ja-koulun-laajennus-kaynnistyy",
+  "quote": "Rakennustyöt alkavat vuoden 2026 aikana ja uudet tilat otetaan käyttöön viimeistään joulukuussa 2027.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0134698-6"
+   ],
+   "tokens": [
+    "ilmarist"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_nurmeksen_paivakoti_nurmes_9445",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Nurmeksen kaupunki",
+  "buyer_ids": [
+   "0207669-0"
+  ],
+  "expects": "loose furniture (CPV 39) for Päiväkoti nurmes",
+  "window_from": "2026-12-15",
+  "window_to": "2027-12-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://kuntamonitori.fi/fi/hankinta/26173",
+  "quote": "2027 — Peltotien päiväkodin arvioitu valmistuminen vuoden loppuun mennessä",
+  "door": "UNKNOWN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0207669-0"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_nokian_nokianvirran_kouluhanke_8e2c",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Nokian kaupunki",
+  "buyer_ids": [
+   "0205717-4"
+  ],
+  "expects": "loose furniture (CPV 39) for Nokianvirran kouluhanke",
+  "window_from": "2027-01-15",
+  "window_to": "2028-01-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.nokianuutiset.fi/uutiset/art-2000012282448.html",
+  "quote": "Uuden Nokianvirran koulun on määrä valmistua alkuvuodesta 2028.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0205717-4"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_kuhmon_kuhmon_terveysaseman_c425",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Kuhmon kaupunki",
+  "buyer_ids": [
+   "0186204-0"
+  ],
+  "expects": "loose furniture (CPV 39) for Kuhmon terveysaseman",
+  "window_from": "2027-01-15",
+  "window_to": "2028-01-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.kuhmolainen.fi/artikkeli/kuhmolainen-seuraa-terveysaseman-valmistumista-videoin",
+  "quote": "Uuden terveysaseman arvioidaan olevan luovutettavissa Kainuun hyvinvointialueelle tammikuun 2028 loppuun mennessä.",
+  "door": "UNKNOWN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0186204-0"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_lapin_rovaniemen_pelastusasema_8f1a",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Lapin hyvinvointialue",
+  "buyer_ids": [
+   "3221332-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Rovaniemen pelastusasema",
+  "window_from": "2027-02-15",
+  "window_to": "2028-02-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://parma.fi/rovaniemen-uuden-pelastusaseman-betonielementit-consolis-parmalta/",
+  "quote": "Pelastusasemaurakan on määrä valmistua helmikuussa 2028.",
+  "door": "UNKNOWN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "3221332-6"
+   ],
+   "tokens": [
+    "rovaniem"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_kangasalan_kirkkoharjun_koulun_0539",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Kangasalan kaupunki",
+  "buyer_ids": [
+   "1923299-5"
+  ],
+  "expects": "loose furniture (CPV 39) for Kirkkoharjun koulun",
+  "window_from": "2027-09-15",
+  "window_to": "2028-09-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.kangasala.fi/tiedotteet/kirkkoharjun-koulun-peruskorjaushanke-etenee/",
+  "quote": "Rakennushankkeen on määrä valmistua syksyllä 2028.",
+  "door": "UNKNOWN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "1923299-5"
+   ],
+   "tokens": [
+    "kirkkoharj"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_oulun_oulun_yliopiston_780c",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Oulun yliopisto",
+  "buyer_ids": [
+   "0245895-5"
+  ],
+  "expects": "loose furniture (CPV 39) for Oulun yliopiston",
+  "window_from": "2027-08-15",
+  "window_to": "2028-08-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.sttinfo.fi/tiedote/72271480/rave-rakennus-toteuttaa-oulun-normaalikoulun-urakan?lang=fi",
+  "quote": "Rakentaminen tontilla on käynnistynyt ja koulutyön uusissa tiloissa on määrä alkaa elokuussa 2028.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0245895-5"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_kiuruveden_kiuruveden_yhtenaiskoulun_8c66",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Kiuruveden kaupunki",
+  "buyer_ids": [
+   "0170843-0"
+  ],
+  "expects": "loose furniture (CPV 39) for Kiuruveden yhtenäiskoulun",
+  "window_from": "2027-05-15",
+  "window_to": "2028-05-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.rpt.fi/blog/uusi-yhten%C3%A4iskoulu-kiuruvedelle",
+  "quote": "Valmis: Toukokuu 2028",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0170843-0"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_kannuksen_kannuksen_paivakoti_ffe1",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Kannuksen kaupunki",
+  "buyer_ids": [
+   "0178455-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Kannuksen päiväkoti",
+  "window_from": "2027-05-31",
+  "window_to": "2028-05-31",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.hellotender.eu/fi/tarjouskilpailut/kannuksen-uusi-paivakoti-ilmanvaihtourakka-825630-2026",
+  "quote": "Urakan suunniteltu toteutus alkaa 15.3.2027 ja päättyy 31.5.2028, jolloin työt tulee saattaa valmiiksi.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0178455-6"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_jyvaskylan_kauramaen_paivakotikoulu_5c81",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Jyväskylän kaupunki",
+  "buyer_ids": [
+   "0174666-4"
+  ],
+  "expects": "loose furniture (CPV 39) for Kauramäen päiväkotikoulu",
+  "window_from": "2027-08-15",
+  "window_to": "2028-08-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.jyvaskyla.fi/uutinen/2026-08-24_kaupunginvaltuusto-paatti-2482026-resurssiviisausohjelmasta-kauramaen-paivakotikoulusta-seka",
+  "quote": "Tavoitteena on, että toiminta uusissa tiloissa voisi alkaa elokuussa 2028.",
+  "door": "DPS",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0174666-4"
+   ],
+   "tokens": [
+    "kauramä"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_kokkolan_halkokarin_koulun_c8a2",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Kokkolan kaupunki",
+  "buyer_ids": [
+   "0179377-8"
+  ],
+  "expects": "loose furniture (CPV 39) for Halkokarin koulun",
+  "window_from": "2027-04-15",
+  "window_to": "2028-04-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/kaupunkirakentaminen/halkokarin-koulu-ja-paivakoti-rakennusprojekti",
+  "quote": "04/2028 Rakennustyöt valmistuvat",
+  "door": "DPS",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0179377-8"
+   ],
+   "tokens": [
+    "halkokar"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_kontulan_paivakoti_048c",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Kontulan päiväkoti",
+  "window_from": "2027-05-15",
+  "window_to": "2028-05-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://paatokset.hel.fi/fi/asia/hel-2026-010551/7ced4536-9029-cf31-a503-a09ef8600000",
+  "quote": "Työ on suunniteltu aloitettavaksi 10-11/2026 ja valmistuvaksi 5/2028.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "kontul"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_koskelan_ala_aste_paivakoti_75d8",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Koskelan ala-aste päiväkoti",
+  "window_from": "2027-06-15",
+  "window_to": "2028-06-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://consti.fi/consti/ajankohtaista/uutiset/consti-toteuttaa-koskelan-ala-asteen-ja-paivakodin-perusparannus-ja-laajennushankkeen",
+  "quote": "Rakentamisvaihe käynnistyy kesällä 2026, ja kohde valmistuu kesällä 2028.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "koskel",
+    "ala-as"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_suonenjoen_suonenjoen_paivakoti_de18",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Suonenjoen kaupunki",
+  "buyer_ids": [
+   "0208061-4"
+  ],
+  "expects": "loose furniture (CPV 39) for Suonenjoen päiväkoti",
+  "window_from": "2027-08-15",
+  "window_to": "2028-08-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.suonenjoki.info/djulkaisu/kokous/2026506-3-21878.PDF",
+  "quote": "käyttöönotto päiväkodin toiminta alkaa elokuussa 2028",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0208061-4"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_paivakoti_myllytupa_57f3",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Päiväkoti myllytupa",
+  "window_from": "2027-06-15",
+  "window_to": "2028-06-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/40395/enotice/62343",
+  "quote": "Rakentamisen ennakoitu valmistumisaika on neljätoista kuukautta, päättyen kesäkuussa 2028.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "myllytu"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_tampereen_hatanpaan_koulun_12a4",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Tampereen Tilapalvelut Oy",
+  "buyer_ids": [
+   "2863261-6",
+   "0211675-2"
+  ],
+  "expects": "loose furniture (CPV 39) for Hatanpään koulun",
+  "window_from": "2027-09-15",
+  "window_to": "2028-09-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://tampere.cloudnc.fi/fi-FI/Toimielimet/Kaupunginhallitus/Kokous_9112026/Hatanpaan_koulun_perusparannus_hankkeen_(529912)",
+  "quote": "Päivitetyn arvion mukaan rakennustyöt valmistuvat syyskuussa 2028.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "2863261-6",
+    "0211675-2"
+   ],
+   "tokens": [
+    "hatanpä"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_raision_myllypellon_koulu_cad3",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Raision kaupunki",
+  "buyer_ids": [
+   "0204428-5"
+  ],
+  "expects": "loose furniture (CPV 39) for Myllypellon koulu",
+  "window_from": "2027-08-15",
+  "window_to": "2028-08-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://raisio.fi/fi/uutiset/myllypellon-koulun-rakentaminen-alkaa",
+  "quote": "Kouluun avautuu 5–9. luokkien opetustilojen lisäksi Mylly-Antin koulun toimintatilat sekä kirjasto- ja nuorisotilat elokuussa 2028.",
+  "door": "UNKNOWN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0204428-5"
+   ],
+   "tokens": [
+    "myllypell"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_hermanninrannan_koulu_638f",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Hermanninrannan koulu",
+  "window_from": "2028-09-15",
+  "window_to": "2029-09-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.hel.fi/fi/uutiset/tallainen-uusi-koulu-rakennetaan-hermanninrantaan",
+  "quote": "Rakentaminen alkaa loppuvuonna 2026, ja tilat on tavoitteena ottaa käyttöön syksyllä 2029.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "hermanninrann"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_pohjois_savon_ikaantyneiden_palvelut_9a95",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Pohjois-Savon hyvinvointialue",
+  "buyer_ids": [
+   "3221316-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Ikääntyneiden palvelut",
+  "window_from": "2026-03-15",
+  "window_to": "2027-03-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://pshyvinvointialue.fi/fi/w/ik%C3%A4%C3%A4ntyneiden-asumisyksikk%C3%B6-mansikkarinne-avautuu-suonenjoella-72-asiakaspaikkaa-ja-poikkeuksellisen-pieni-hiilijalanj%C3%A4lki",
+  "quote": "Suonenjoella käyttöön otetun Mansikkarinteen lisäksi palveluverkko vahvistuu jo maaliskuussa, kun uusi asumisyksikkö Puijonnokka avataan Kuopion Julkulaan.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "3221316-6"
+   ],
+   "tokens": [
+    "ikääntyneid"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_tampereen_kanjonin_koulu_6d1d",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Tampereen Tilapalvelut Oy",
+  "buyer_ids": [
+   "2863261-6",
+   "0211675-2"
+  ],
+  "expects": "loose furniture (CPV 39) for Kanjonin koulu",
+  "window_from": "2028-01-15",
+  "window_to": "2029-01-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.tampere.fi/ajankohtaista/2026/11/23/kanjonin-uuden-koulun-ja-paivakodin-rakentaminen-alkaa-kevaalla",
+  "quote": "Tilat varustellaan loppuvuoden 2028 aikana ja otetaan käyttöön tammikuussa 2029.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "2863261-6",
+    "0211675-2"
+   ],
+   "tokens": [
+    "kanjon"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_katajanokan_ala_asteen_koulun_530e",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Katajanokan ala-asteen koulun",
+  "window_from": "2027-11-15",
+  "window_to": "2028-11-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.ncc.fi/tietoa-nccsta/media/lehdistotiedotteet/pressrelease/2026/cb76a124e8c086aa",
+  "quote": "Korjaushanke valmistuu loppuvuodesta 2028.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "katajanok",
+    "ala-aste",
+    "astee"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_tuusulan_hyrylan_sote_keskus_fab6",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Tuusulan kunta",
+  "buyer_ids": [
+   "0131661-3"
+  ],
+  "expects": "loose furniture (CPV 39) for Hyrylän sote-keskus",
+  "window_from": "2028-05-15",
+  "window_to": "2029-05-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://tuusula.oncloudos.com/kokous/FFDCE3C1X37F4X48D8XBF02XD4DCBCCE8BC3-3-251491.PDF",
+  "quote": "Sote-keskuksen vastaanotto 12/2028 Ensimmäinen asiakas 5/2029",
+  "door": "DPS",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0131661-3"
+   ],
+   "tokens": [
+    "hyryl"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_sodankylan_sodankylan_kunnanviraston_kirjaston_33b8",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Sodankylän kunta",
+  "buyer_ids": [
+   "0193169-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Sodankylän kunnanviraston kirjaston",
+  "window_from": "2026-09-15",
+  "window_to": "2027-09-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.sodankyla.fi/ajankohtaista/kunnanviraston-ja-kirjaston-perusparannuksen-rakennusurakka-kilpailutetaan-uudelleen-2",
+  "quote": "Tämänhetkisen aikataulun mukaan kirjasto muuttaa takaisin tuttuihin, peruskorjattuihin tiloihinsa viimeistään syksyllä 2027.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0193169-1"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_lapin_kemijarven_pelastusasema_52af",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Lapin hyvinvointialue",
+  "buyer_ids": [
+   "3221332-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Kemijärven pelastusasema",
+  "window_from": "2027-12-31",
+  "window_to": "2028-12-31",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.hellotender.eu/fi/tarjouskilpailut/rakennusurakka-lapin-hyvinvointialue-kemijarven-724919-2026",
+  "quote": "Työmaan on määrä alkaa 1.5.2027, ja urakan suunniteltu päättymispäivä on 31.12.2028.",
+  "door": "UNKNOWN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "3221332-6"
+   ],
+   "tokens": [
+    "kemijärv"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_vtk_aviapoliksen_lukion_fcf5",
+  "family": "change",
+  "country": "FI",
+  "buyer": "VTK Kiinteistöt Oy",
+  "buyer_ids": [
+   "0517745-4"
+  ],
+  "expects": "loose furniture (CPV 39) for Aviapoliksen lukion",
+  "window_from": "2026-01-15",
+  "window_to": "2027-01-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://aviapoliksenlukio.vantaa.fi/fi",
+  "quote": "Rakennus otetaan käyttöön alkuvuodesta 2027.",
+  "door": "UNKNOWN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0517745-4"
+   ],
+   "tokens": [
+    "aviapoliks"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_varsinais_suomen_paraisten_asumispalveluyksikko_707c",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Varsinais-Suomen hyvinvointialue",
+  "buyer_ids": [
+   "3221065-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Paraisten asumispalveluyksikkö",
+  "window_from": "2028-02-28",
+  "window_to": "2029-02-28",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/709644-2026",
+  "quote": "Start date : 16/02/2027 Duration end date : 28/02/2029",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "3221065-1"
+   ],
+   "tokens": [
+    "paraist"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_helsingin_pitajanmaen_peruskoulun_dbc1",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Pitäjänmäen peruskoulun",
+  "window_from": "2028-02-15",
+  "window_to": "2029-02-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://consti.fi/consti/ajankohtaista/uutiset/consti-jatkaa-pitajanmaen-peruskoulun-paivakodin-nuorisotalon-jakirjaston-hankkeen-toteutusvaiheeseen",
+  "quote": "Rakennustyöt käynnistyvät välittömästi, ja niiden on määrä valmistua helmikuussa 2029.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "pitäjänmä"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_tampereen_aleksanterin_koulun_1f6f",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Tampereen Tilapalvelut Oy",
+  "buyer_ids": [
+   "2863261-6",
+   "0211675-2"
+  ],
+  "expects": "loose furniture (CPV 39) for Aleksanterin koulun",
+  "window_from": "2026-08-15",
+  "window_to": "2027-08-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.tampere.fi/ajankohtaista/2026/08/13/ahvenisjarven-uusi-koulutalo-otettiin-kayttoon-elokuussa",
+  "quote": "Aleksanterin koulutalon kolmen koulurakennuksen perusparannus odotetaan valmistuvan elokuussa 2027.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "2863261-6",
+    "0211675-2"
+   ],
+   "tokens": [
+    "aleksanter"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_siilinjarven_suininlahden_koulu_b750",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Siilinjärven kunta",
+  "buyer_ids": [
+   "0172718-0"
+  ],
+  "expects": "loose furniture (CPV 39) for Suininlahden koulu",
+  "window_from": "2028-02-15",
+  "window_to": "2029-02-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://cdn.hankintailmoitukset.fi/public-attachments/2f729b69-e9f0-4ebe-2ba1-08dec6fb1182",
+  "quote": "• Käyttöönottovaihe vk 49/2028–vk 5/2029",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0172718-0"
+   ],
+   "tokens": [
+    "suininlahd"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_pornaisten_pornaisten_yhtenaiskoulun_930f",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Pornaisten kunta",
+  "buyer_ids": [
+   "0130095-3"
+  ],
+  "expects": "loose furniture (CPV 39) for Pornaisten yhtenäiskoulun",
+  "window_from": "2028-08-01",
+  "window_to": "2029-08-01",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://ted.europa.eu/fi/notice/-/detail/331841-2026",
+  "quote": "Päättymispäivä : 01/08/2029",
+  "door": "UNKNOWN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0130095-3"
+   ],
+   "tokens": []
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_haapajarven_jukolan_paivakoti_85f2",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Haapajärven kaupunki",
+  "buyer_ids": [
+   "0209756-3"
+  ],
+  "expects": "loose furniture (CPV 39) for Jukolan päiväkoti",
+  "window_from": "2026-07-31",
+  "window_to": "2027-07-31",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://cdn.hankintailmoitukset.fi/public-attachments/4ea15e85-cf58-430b-cdd8-08df212335cf",
+  "quote": "Kohteen tulee olla valmis 31.7.2027 mennessä.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0209756-3"
+   ],
+   "tokens": [
+    "jukol"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_sipoon_soderkulla_skola_61ff",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Sipoon kunta",
+  "buyer_ids": [
+   "0203533-8"
+  ],
+  "expects": "loose furniture (CPV 39) for Söderkulla skola",
+  "window_from": "2026-10-15",
+  "window_to": "2027-10-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.sipoo.fi/fi/uutiset/soderkulla-skolan-rakennustyot-etenevat-aikataulussa/",
+  "quote": "Tavoitteena on, että rakennustyöt valmistuvat lokakuun 2027 loppuun mennessä.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0203533-8"
+   ],
+   "tokens": [
+    "söderkul",
+    "skola"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_forward_salon_tupurin_koulun_4e79",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Salon kaupunki",
+  "buyer_ids": [
+   "0139533-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Tupurin koulun",
+  "window_from": "2028-12-03",
+  "window_to": "2029-12-03",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.hankintailmoitukset.fi/en/public/procedure/38714/enotice/60583",
+  "quote": "Kokonaisurakka julkisivu- vesikatto- ja pihatöineen valmis ja vastaanotettu 3.12.2029.",
+  "door": "DPS",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0139533-1"
+   ],
+   "tokens": [
+    "tupur"
+   ]
+  },
+  "made_in": "forecasts/forward_cards.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_open_windows_helsingin_paivakoti_kannelmaki_5a86",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "expects": "loose furniture (CPV 39) for Päiväkoti kannelmäki",
+  "window_from": "2026-05-15",
+  "window_to": "2027-05-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://paatokset.hel.fi/fi/asia/hel-2026-013767",
+  "quote": "Päiväkoti Kannelmäen perusparannus on arvioitu valmistuvan 5/2027.",
+  "door": "FRAMEWORK_CALL_OFF",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0201256-6"
+   ],
+   "tokens": [
+    "kannelmä"
+   ]
+  },
+  "made_in": "forecasts/open_windows_2026-11-29.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_open_windows_naantalin_kalevanniemen_kampus_ecbb",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Naantalin kaupunki",
+  "buyer_ids": [
+   "0135457-2"
+  ],
+  "expects": "loose furniture (CPV 39) for Kalevanniemen kampus",
+  "window_from": "2025-12-15",
+  "window_to": "2026-12-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.naantali.fi/sites/default/files/media/file/Osavuosikatsaus%201-6_2026%20Naantalin%20kaupunki.pdf",
+  "quote": "Rakennuskannan arvioidaan olevan valmiina ja käytössä 12/2026.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0135457-2"
+   ],
+   "tokens": [
+    "kalevanniem"
+   ]
+  },
+  "made_in": "forecasts/open_windows_2026-11-29.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_open_windows_suupohjan_kauhajoen_lukion_e2ba",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Suupohjan koulutuskuntayhtymä",
+  "buyer_ids": [
+   "0973712-1"
+  ],
+  "expects": "loose furniture (CPV 39) for Kauhajoen lukion",
+  "window_from": "2026-09-15",
+  "window_to": "2027-09-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.facebook.com/vuoksi.fi/videos/t%C3%A4n%C3%A4%C3%A4n-oli-t%C3%A4ydellinen-syksyinen-p%C3%A4iv%C3%A4-tallentaa-droneotoksia-kauhajoen-kehittyv/2653073211857964/",
+  "quote": "Tällä hetkellä eletään vielä työmaan keskellä, mutta jo syksyllä 2027 lukiolaiset pääsevät aloittamaan upeissa, uusissa tiloissa!",
+  "door": "DPS",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0973712-1"
+   ],
+   "tokens": [
+    "kauhajo"
+   ]
+  },
+  "made_in": "forecasts/open_windows_2026-11-29.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_open_windows_vantaan_kivimaen_koulu_2a35",
+  "family": "change",
+  "country": "FI",
+  "buyer": "Vantaan kaupunki",
+  "buyer_ids": [
+   "0124610-9"
+  ],
+  "expects": "loose furniture (CPV 39) for Kivimäen koulu",
+  "window_from": "2026-01-15",
+  "window_to": "2027-01-15",
+  "rule": "window v2: the year before opening (locked test 22 of 32)",
+  "source_url": "https://www.vantaa.fi/fi/ajankohtaista/uutinen/vantaa-investoi-kouluihin-hyvat-tilat-oppilaille",
+  "quote": "Korjatut tilat on tarkoitus ottaa käyttöön vuoden 2027 alkaessa.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_building",
+   "ids": [
+    "0124610-9"
+   ],
+   "tokens": [
+    "kivimä"
+   ]
+  },
+  "made_in": "forecasts/open_windows_2026-11-29.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_grant_bioparts_nano",
+  "family": "money",
+  "country": "FI",
+  "buyer": "Oulun yliopisto (University of Oulu), Biocenter Oulu",
+  "buyer_ids": [
+   "0245895-5"
+  ],
+  "expects": "nano liquid chromatography system (BioParts, ERDF A81573)",
+  "window_from": "2026-11-29",
+  "window_to": "2027-12-31",
+  "rule": "a grant's public equipment list is bought before the project ends (4 of 7 so far)",
+  "source_url": "https://www.oulu.fi/fi/projektit/bioparts-biologisten-nanopartikkelien-karakterisoimisen-infrastruktuuri",
+  "quote": "Hankittavat laitteistot näytteen käsittelyyn (nanonestegromatografia, ultrasentrifugaatio ja vitrifikaatio), karakterisointiin (dynaaminen valonsironta, massafotometria ja mikrotermoforeesi) sekä mallintamiseen (GPU laskentaklusteri) integroidaan osaksi olemassa olevia Biocenter Oulun tutkimusinfrastruktuuripalveluita.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_fulltext",
+   "ids": [
+    "0245895-5"
+   ],
+   "query": "(BioParts OR A81573) AND (chromatograph* OR kromatograf* OR nanoLC)"
+  },
+  "made_in": "sources/fi_grants/bioparts_card.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_grant_bioparts_vitrification",
+  "family": "money",
+  "country": "FI",
+  "buyer": "Oulun yliopisto (University of Oulu), Biocenter Oulu",
+  "buyer_ids": [
+   "0245895-5"
+  ],
+  "expects": "vitrification device (BioParts, ERDF A81573)",
+  "window_from": "2026-11-29",
+  "window_to": "2027-12-31",
+  "rule": "a grant's public equipment list is bought before the project ends (4 of 7 so far)",
+  "source_url": "https://www.oulu.fi/fi/projektit/bioparts-biologisten-nanopartikkelien-karakterisoimisen-infrastruktuuri",
+  "quote": "Hankittavat laitteistot näytteen käsittelyyn (nanonestegromatografia, ultrasentrifugaatio ja vitrifikaatio), karakterisointiin (dynaaminen valonsironta, massafotometria ja mikrotermoforeesi) sekä mallintamiseen (GPU laskentaklusteri) integroidaan osaksi olemassa olevia Biocenter Oulun tutkimusinfrastruktuuripalveluita.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_fulltext",
+   "ids": [
+    "0245895-5"
+   ],
+   "query": "(BioParts OR A81573) AND (vitrif* OR \"plunge freez*\" OR cryo*)"
+  },
+  "made_in": "sources/fi_grants/bioparts_card.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_grant_bioparts_gpu",
+  "family": "money",
+  "country": "FI",
+  "buyer": "Oulun yliopisto (University of Oulu), Biocenter Oulu",
+  "buyer_ids": [
+   "0245895-5"
+  ],
+  "expects": "GPU computing cluster (BioParts, ERDF A81573)",
+  "window_from": "2026-11-29",
+  "window_to": "2027-12-31",
+  "rule": "a grant's public equipment list is bought before the project ends (4 of 7 so far)",
+  "source_url": "https://www.oulu.fi/fi/projektit/bioparts-biologisten-nanopartikkelien-karakterisoimisen-infrastruktuuri",
+  "quote": "Hankittavat laitteistot näytteen käsittelyyn (nanonestegromatografia, ultrasentrifugaatio ja vitrifikaatio), karakterisointiin (dynaaminen valonsironta, massafotometria ja mikrotermoforeesi) sekä mallintamiseen (GPU laskentaklusteri) integroidaan osaksi olemassa olevia Biocenter Oulun tutkimusinfrastruktuuripalveluita.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_fulltext",
+   "ids": [
+    "0245895-5"
+   ],
+   "query": "(BioParts OR A81573) AND (GPU OR laskentaklust*)"
+  },
+  "made_in": "sources/fi_grants/bioparts_card.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_grant_ampeeri_in",
+  "family": "money",
+  "country": "FI",
+  "buyer": "Oulun yliopisto",
+  "buyer_ids": [
+   "0245895-5"
+  ],
+  "expects": "in situ electron microscope (AMPEERI, Research Council of Finland)",
+  "window_from": "2026-11-29",
+  "window_to": "2028-12-31",
+  "rule": "a grant's public equipment list is bought before the roadmap period ends",
+  "source_url": "https://www.oulu.fi/en/news/research-council-finland-grants-funding-for-multidisciplinary-research-infrastructure-centre-for",
+  "quote": "The project will procure, install and start-up thin film fabrication devices, nanoscale 3D printer and in situ -electron microscope.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_fulltext",
+   "ids": [
+    "0245895-5"
+   ],
+   "query": "elektronimikroskoop* OR \"electron microscope\" OR TEM"
+  },
+  "made_in": "forecasts/money_finland/GRANTS.md",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_grant_ampeeri_nanoscale",
+  "family": "money",
+  "country": "FI",
+  "buyer": "Oulun yliopisto",
+  "buyer_ids": [
+   "0245895-5"
+  ],
+  "expects": "nanoscale 3D printer (AMPEERI, Research Council of Finland)",
+  "window_from": "2026-11-29",
+  "window_to": "2028-12-31",
+  "rule": "a grant's public equipment list is bought before the roadmap period ends",
+  "source_url": "https://www.oulu.fi/en/news/research-council-finland-grants-funding-for-multidisciplinary-research-infrastructure-centre-for",
+  "quote": "The project will procure, install and start-up thin film fabrication devices, nanoscale 3D printer and in situ -electron microscope.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_fulltext",
+   "ids": [
+    "0245895-5"
+   ],
+   "query": "\"two-photon\" OR nanoscale OR nanoprint* OR \"3D printer\""
+  },
+  "made_in": "forecasts/money_finland/GRANTS.md",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "fi_grant_ampeeri_thin-film",
+  "family": "money",
+  "country": "FI",
+  "buyer": "Oulun yliopisto",
+  "buyer_ids": [
+   "0245895-5"
+  ],
+  "expects": "thin-film fabrication devices (AMPEERI, Research Council of Finland)",
+  "window_from": "2026-11-29",
+  "window_to": "2028-12-31",
+  "rule": "a grant's public equipment list is bought before the roadmap period ends",
+  "source_url": "https://www.oulu.fi/en/news/research-council-finland-grants-funding-for-multidisciplinary-research-infrastructure-centre-for",
+  "quote": "The project will procure, install and start-up thin film fabrication devices, nanoscale 3D printer and in situ -electron microscope.",
+  "door": "OPEN",
+  "match": {
+   "kind": "hilma_fulltext",
+   "ids": [
+    "0245895-5"
+   ],
+   "query": "\"thin film\" OR ohutkalvo* OR ALD OR sputter* OR \"atomic layer\""
+  },
+  "made_in": "forecasts/money_finland/GRANTS.md",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.0014",
+  "family": "money",
+  "country": "HR",
+  "buyer": "Primorsko-goranska županija",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.0014",
+  "window_from": "2026-03-02",
+  "window_to": "2026-12-02",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/772621-2024",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.0014"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.0018",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD KRIŽEVCI",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.0018",
+  "window_from": "2026-04-23",
+  "window_to": "2027-01-23",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/85469-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.0018"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0002",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD VIROVITICA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0002",
+  "window_from": "2026-05-17",
+  "window_to": "2027-02-16",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/137090-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0002"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0004",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD SLAVONSKI BROD",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0004",
+  "window_from": "2026-03-30",
+  "window_to": "2026-12-30",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/24614-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0004"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0005",
+  "family": "money",
+  "country": "HR",
+  "buyer": "Primorsko-goranska županija",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0005",
+  "window_from": "2026-09-29",
+  "window_to": "2027-07-01",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/462928-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0005"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0010",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD VINKOVCI",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0010",
+  "window_from": "2026-07-07",
+  "window_to": "2027-04-08",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/260853-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0010"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0013",
+  "family": "money",
+  "country": "HR",
+  "buyer": "ŠIBENSKO-KNINSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0013",
+  "window_from": "2026-06-11",
+  "window_to": "2027-03-13",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/202225-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0013"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0021",
+  "family": "money",
+  "country": "HR",
+  "buyer": "SPLITSKO-DALMATINSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0021",
+  "window_from": "2026-06-25",
+  "window_to": "2027-03-27",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/237480-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0021"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0024",
+  "family": "money",
+  "country": "HR",
+  "buyer": "KOPRIVNIČKO-KRIŽEVAČKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0024",
+  "window_from": "2027-05-13",
+  "window_to": "2028-02-12",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/141083-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0024"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0025",
+  "family": "money",
+  "country": "HR",
+  "buyer": "OSNOVNA ŠKOLA SUKOŠAN ZADARSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0025",
+  "window_from": "2026-11-05",
+  "window_to": "2027-08-07",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/550779-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0025"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0030",
+  "family": "money",
+  "country": "HR",
+  "buyer": "ZAGREBAČKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0030",
+  "window_from": "2026-12-29",
+  "window_to": "2027-09-30",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/679083-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0030"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0033",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD POŽEGA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0033",
+  "window_from": "2026-06-09",
+  "window_to": "2027-03-11",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/193079-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0033"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0041",
+  "family": "money",
+  "country": "HR",
+  "buyer": "MEĐIMURSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0041",
+  "window_from": "2026-05-05",
+  "window_to": "2027-02-04",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/111597-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0041"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0051",
+  "family": "money",
+  "country": "HR",
+  "buyer": "ZAGREBAČKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0051",
+  "window_from": "2027-08-02",
+  "window_to": "2028-05-03",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/340294-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0051"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0053",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD ZADAR",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0053",
+  "window_from": "2026-10-19",
+  "window_to": "2027-07-21",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/511538-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0053"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0056",
+  "family": "money",
+  "country": "HR",
+  "buyer": "MEĐIMURSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0056",
+  "window_from": "2026-08-05",
+  "window_to": "2027-05-07",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/330781-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0056"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0068",
+  "family": "money",
+  "country": "HR",
+  "buyer": "SPLITSKO-DALMATINSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0068",
+  "window_from": "2026-11-24",
+  "window_to": "2027-08-26",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/589600-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0068"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0071",
+  "family": "money",
+  "country": "HR",
+  "buyer": "ŠIBENSKO-KNINSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0071",
+  "window_from": "2027-09-15",
+  "window_to": "2028-06-16",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/454958-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0071"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0076",
+  "family": "money",
+  "country": "HR",
+  "buyer": "ZAGREBAČKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0076",
+  "window_from": "2027-05-04",
+  "window_to": "2028-02-03",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/114063-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0076"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0078",
+  "family": "money",
+  "country": "HR",
+  "buyer": "Osnovna škola Biograd ZADARSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0078",
+  "window_from": "2027-07-11",
+  "window_to": "2028-04-11",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/285401-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0078"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0087",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD ZAGREB",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0087",
+  "window_from": "2027-02-02",
+  "window_to": "2027-11-04",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/768746-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0087"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0088",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD ČAKOVEC",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0088",
+  "window_from": "2027-01-18",
+  "window_to": "2027-10-20",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/729179-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0088"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0090",
+  "family": "money",
+  "country": "HR",
+  "buyer": "ZAGREBAČKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0090",
+  "window_from": "2027-05-13",
+  "window_to": "2028-02-12",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/140563-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0090"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0091",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD KARLOVAC",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0091",
+  "window_from": "2026-09-23",
+  "window_to": "2027-06-25",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/450312-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0091"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0096",
+  "family": "money",
+  "country": "HR",
+  "buyer": "VUKOVARSKO-SRIJEMSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0096",
+  "window_from": "2027-04-19",
+  "window_to": "2028-01-19",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/76703-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0096"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0099",
+  "family": "money",
+  "country": "HR",
+  "buyer": "ZAGREBAČKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0099",
+  "window_from": "2027-07-22",
+  "window_to": "2028-04-22",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/316531-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0099"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0108",
+  "family": "money",
+  "country": "HR",
+  "buyer": "MEĐIMURSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0108",
+  "window_from": "2027-06-28",
+  "window_to": "2028-03-29",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/251479-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0108"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0114",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD VRBOVEC",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0114",
+  "window_from": "2027-06-21",
+  "window_to": "2028-03-22",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/235741-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0114"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0122",
+  "family": "money",
+  "country": "HR",
+  "buyer": "MEĐIMURSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0122",
+  "window_from": "2027-06-28",
+  "window_to": "2028-03-29",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/251479-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0122"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0131",
+  "family": "money",
+  "country": "HR",
+  "buyer": "SISAČKO - MOSLAVAČKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0131",
+  "window_from": "2026-10-27",
+  "window_to": "2027-07-29",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/531726-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0131"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0135",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD ZAGREB",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0135",
+  "window_from": "2027-09-30",
+  "window_to": "2028-07-01",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/496319-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0135"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0136",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD VINKOVCI",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0136",
+  "window_from": "2027-04-28",
+  "window_to": "2028-01-28",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/102606-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0136"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0142",
+  "family": "money",
+  "country": "HR",
+  "buyer": "VUKOVARSKO-SRIJEMSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0142",
+  "window_from": "2026-12-14",
+  "window_to": "2027-09-15",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/638063-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0142"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0149",
+  "family": "money",
+  "country": "HR",
+  "buyer": "KOPRIVNIČKO-KRIŽEVAČKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0149",
+  "window_from": "2027-07-08",
+  "window_to": "2028-04-08",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/283077-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0149"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0155",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD VUKOVAR",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0155",
+  "window_from": "2027-06-15",
+  "window_to": "2028-03-16",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/223039-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0155"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0159",
+  "family": "money",
+  "country": "HR",
+  "buyer": "MEĐIMURSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0159",
+  "window_from": "2027-06-28",
+  "window_to": "2028-03-29",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/251479-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0159"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0161",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD ZAGREB",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0161",
+  "window_from": "2027-10-25",
+  "window_to": "2028-07-26",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/555262-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0161"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0168",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD ZAGREB",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0168",
+  "window_from": "2028-02-10",
+  "window_to": "2028-11-11",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/826594-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0168"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0169",
+  "family": "money",
+  "country": "HR",
+  "buyer": "ZADARSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0169",
+  "window_from": "2027-08-24",
+  "window_to": "2028-05-25",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/396114-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0169"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0170",
+  "family": "money",
+  "country": "HR",
+  "buyer": "ZADARSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0170",
+  "window_from": "2027-07-26",
+  "window_to": "2028-04-26",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/324138-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0170"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0178",
+  "family": "money",
+  "country": "HR",
+  "buyer": "KARLOVAČKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0178",
+  "window_from": "2027-10-04",
+  "window_to": "2028-07-05",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/502597-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0178"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0183",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD ZAGREB",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0183",
+  "window_from": "2027-07-12",
+  "window_to": "2028-04-12",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/291754-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0183"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0187",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD KRAPINA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0187",
+  "window_from": "2027-05-20",
+  "window_to": "2028-02-19",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/158868-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0187"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0188",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD PULA - POLA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0188",
+  "window_from": "2027-08-16",
+  "window_to": "2028-05-17",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/377885-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0188"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0202",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD VELIKA GORICA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0202",
+  "window_from": "2028-01-17",
+  "window_to": "2028-10-18",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/763662-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0202"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0209",
+  "family": "money",
+  "country": "HR",
+  "buyer": "BRODSKO-POSAVSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0209",
+  "window_from": "2027-08-01",
+  "window_to": "2028-05-02",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/336869-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0209"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0217",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD ZADAR",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0217",
+  "window_from": "2027-10-17",
+  "window_to": "2028-07-18",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/533473-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0217"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0253",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD ČAKOVEC",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0253",
+  "window_from": "2027-11-08",
+  "window_to": "2028-08-09",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/584469-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0253"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V1.0261",
+  "family": "money",
+  "country": "HR",
+  "buyer": "Dubrovačko-neretvanska županija",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V1.0261",
+  "window_from": "2028-02-09",
+  "window_to": "2028-11-10",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/822690-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V1.0261"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V2.0014",
+  "family": "money",
+  "country": "HR",
+  "buyer": "VUKOVARSKO-SRIJEMSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V2.0014",
+  "window_from": "2026-06-10",
+  "window_to": "2027-03-12",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/198974-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V2.0014"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V2.0017",
+  "family": "money",
+  "country": "HR",
+  "buyer": "MEĐIMURSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V2.0017",
+  "window_from": "2026-05-05",
+  "window_to": "2027-02-04",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/111597-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V2.0017"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V2.0018",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD SLAVONSKI BROD",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V2.0018",
+  "window_from": "2026-06-25",
+  "window_to": "2027-03-27",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/237212-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V2.0018"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V2.0020",
+  "family": "money",
+  "country": "HR",
+  "buyer": "ŠIBENSKO-KNINSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V2.0020",
+  "window_from": "2026-09-17",
+  "window_to": "2027-06-19",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/434717-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V2.0020"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V2.0029",
+  "family": "money",
+  "country": "HR",
+  "buyer": "ŠIBENSKO-KNINSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V2.0029",
+  "window_from": "2026-11-19",
+  "window_to": "2027-08-21",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/581784-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V2.0029"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V2.0053",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD SLAVONSKI BROD",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V2.0053",
+  "window_from": "2027-03-04",
+  "window_to": "2027-12-04",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/846990-2025",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V2.0053"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V2.0072",
+  "family": "money",
+  "country": "HR",
+  "buyer": "KARLOVAČKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V2.0072",
+  "window_from": "2027-09-28",
+  "window_to": "2028-06-29",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/487228-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V2.0072"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V2.0088",
+  "family": "money",
+  "country": "HR",
+  "buyer": "ISTARSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V2.0088",
+  "window_from": "2027-07-29",
+  "window_to": "2028-04-29",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/331580-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V2.0088"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V2.0089",
+  "family": "money",
+  "country": "HR",
+  "buyer": "KARLOVAČKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V2.0089",
+  "window_from": "2027-10-04",
+  "window_to": "2028-07-05",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/501801-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V2.0089"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V2.0091",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD KRAPINA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V2.0091",
+  "window_from": "2027-06-14",
+  "window_to": "2028-03-15",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/221361-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V2.0091"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V2.0094",
+  "family": "money",
+  "country": "HR",
+  "buyer": "ISTARSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V2.0094",
+  "window_from": "2027-09-19",
+  "window_to": "2028-06-20",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/464415-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V2.0094"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V2.0095",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD PULA - POLA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V2.0095",
+  "window_from": "2027-06-13",
+  "window_to": "2028-03-14",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/216166-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V2.0095"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V2.0119",
+  "family": "money",
+  "country": "HR",
+  "buyer": "GRAD PULA - POLA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V2.0119",
+  "window_from": "2027-06-17",
+  "window_to": "2028-03-18",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/232046-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V2.0119"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ },
+ {
+  "id": "hr_NPOO.C3.1.R1-I2.01.V2.0128",
+  "family": "money",
+  "country": "HR",
+  "buyer": "ISTARSKA ŽUPANIJA",
+  "buyer_ids": [],
+  "expects": "school furniture (CPV 39) printing grant NPOO.C3.1.R1-I2.01.V2.0128",
+  "window_from": "2027-09-15",
+  "window_to": "2028-06-16",
+  "rule": "construction call + 440..715 days (window from 3 projects; not powered)",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/454729-2026",
+  "quote": null,
+  "door": "OPEN",
+  "match": {
+   "kind": "ted_number",
+   "number": "NPOO.C3.1.R1-I2.01.V2.0128"
+  },
+  "made_in": "sources/croatia_schools/results.json",
+  "made_on": "2026-11-29"
+ }
+]

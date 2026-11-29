@@ -1,0 +1,994 @@
+{
+ "scored_on": "2026-11-29",
+ "rule": "forecasts/ledger.py (docstring)",
+ "tally": {
+  "open": 141,
+  "open (read by hand)": 23
+ },
+ "rows": [
+  {
+   "id": "fi_card_kokkola_halkokari",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_card_pirha_psykiatria",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_card_pohde_l_talo",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_card_ii_valtari",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_card_jarvenpaa_mankala",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_etela_karjalan_ruokolahden_paloasema_e8b4",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_tuusulan_koululammen_puistoalueen_3f4c",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_kirkkonummen_kirkkonummen_yhteiskampus_3b0e",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_vuoniityn_peruskoulun_58ba",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_savukosken_kirjaston_savukoski_8df4",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_pohjois_pohjanmaan_kuusamon_pelastusasema_d757",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_kokkolan_kokkolan_suomalaisen_lukion_5956",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_kotkan_karhulan_koulukeskus_e4de",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_jokilaaksojen_jokilaaksojen_koulutuskuntayhtyma_ae65",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_lahden_ahtialan_terveysasema_77ab",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_turun_turun_yliopiston_4a62",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_jyvaskylan_jyvaskylan_yliopiston_fb5b",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_kokkolan_kiviniityn_paivakoti_21da",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_pohjois_karjalan_ylamyllyn_pelastusasema_f711",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_vantaan_ita_hakkilan_koulu_eed3",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_satakunnan_satakunnan_koulutuskuntayhtyman_70c0",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_pielaveden_pielaveden_kouluhankkeen_e856",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_kannelmaen_peruskoulu_3069",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_tuusulan_lahelanorsi_koulu_kunnallistekniikan_dfb2",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_vantaan_matarin_leppakorven_paivakotien_ea23",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_porvoon_borga_gymnasiums_df19",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_vetelin_vetelin_koulukeskuksen_dacb",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_kruunupyyn_teerijarven_esikoulun_2d6b",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_vantaan_silva_paivakoti_7f7c",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_medialukion_8907",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_vimpelin_vimpelin_kunnan_koulun_0b09",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_zacharias_topeliusskolan_f175",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_salon_armfeltin_alakoulun_f438",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_malmin_sairaalan_fb8a",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_ylojarven_siltatien_koulu_3d05",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_vantaan_viertolan_koulun_40f6",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_pohjois_pasilan_koulu_d223",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_kouvolan_marjoniemen_yhtenaiskoulun_18eb",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_iin_valtarin_koulu_ee77",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_mustasaaren_mustasaaren_koulukeskuksen_e47b",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_senaatti_kiinteistot_niuvaniemen_sairaalan_1c01",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_katajanokan_ala_asteen_lastenpaivakoti_6dea",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_posion_posion_osaamiskampuksen_alakoulu_f559",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_ala_aste_mansas_lagstadieskola_8850",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_pihkapuiston_ala_aste_paivakoti_7f89",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_pohjois_pohjanmaan_lastenpsykiatrian_sairaalakoulu_e904",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_paivakoti_paivapirtti_bd37",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_parkanon_parkanon_paivakoti_1b6a",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_etela_karjalan_imatran_paloaseman_d287",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_huittisten_sallilan_koulu_86f8",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_evijarven_evijarven_ylakoulu_d59e",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_jarvenpaan_mankalan_koulun_c03b",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_pukinmaenkaaren_peruskoulun_606d",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_varsinais_suomen_jakarlan_pelastusasema_303d",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_vartiokylan_ala_aste_paivakoti_0912",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_lempaalan_hakkarin_koulun_5550",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_siltamaen_suutarilan_monitoimitalojen_30b4",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_kainuun_kainuun_keskussairaalan_b272",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_liedon_ilmaristen_koulun_9a06",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_nurmeksen_paivakoti_nurmes_9445",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_nokian_nokianvirran_kouluhanke_8e2c",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_kuhmon_kuhmon_terveysaseman_c425",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_lapin_rovaniemen_pelastusasema_8f1a",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_kangasalan_kirkkoharjun_koulun_0539",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_oulun_oulun_yliopiston_780c",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_kiuruveden_kiuruveden_yhtenaiskoulun_8c66",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_kannuksen_kannuksen_paivakoti_ffe1",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_jyvaskylan_kauramaen_paivakotikoulu_5c81",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_kokkolan_halkokarin_koulun_c8a2",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_kontulan_paivakoti_048c",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_koskelan_ala_aste_paivakoti_75d8",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_suonenjoen_suonenjoen_paivakoti_de18",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_paivakoti_myllytupa_57f3",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_tampereen_hatanpaan_koulun_12a4",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_raision_myllypellon_koulu_cad3",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_hermanninrannan_koulu_638f",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_pohjois_savon_ikaantyneiden_palvelut_9a95",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_tampereen_kanjonin_koulu_6d1d",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_katajanokan_ala_asteen_koulun_530e",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_tuusulan_hyrylan_sote_keskus_fab6",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_sodankylan_sodankylan_kunnanviraston_kirjaston_33b8",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_lapin_kemijarven_pelastusasema_52af",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_vtk_aviapoliksen_lukion_fcf5",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_varsinais_suomen_paraisten_asumispalveluyksikko_707c",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_helsingin_pitajanmaen_peruskoulun_dbc1",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_tampereen_aleksanterin_koulun_1f6f",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_siilinjarven_suininlahden_koulu_b750",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_pornaisten_pornaisten_yhtenaiskoulun_930f",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_haapajarven_jukolan_paivakoti_85f2",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_sipoon_soderkulla_skola_61ff",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_forward_salon_tupurin_koulun_4e79",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_open_windows_helsingin_paivakoti_kannelmaki_5a86",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_open_windows_naantalin_kalevanniemen_kampus_ecbb",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_open_windows_suupohjan_kauhajoen_lukion_e2ba",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_open_windows_vantaan_kivimaen_koulu_2a35",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_grant_bioparts_nano",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_grant_bioparts_vitrification",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_grant_bioparts_gpu",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_grant_ampeeri_in",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_grant_ampeeri_nanoscale",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "fi_grant_ampeeri_thin-film",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.0014",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.0018",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0002",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0004",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0005",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0010",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0013",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0021",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0024",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0025",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0030",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0033",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0041",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0051",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0053",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0056",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0068",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0071",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0076",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0078",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0087",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0088",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0090",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0091",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0096",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0099",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0108",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0114",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0122",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0131",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0135",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0136",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0142",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0149",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0155",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0159",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0161",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0168",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0169",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0170",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0178",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0183",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0187",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0188",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0202",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0209",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0217",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0253",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V1.0261",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V2.0014",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V2.0017",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V2.0018",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V2.0020",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V2.0029",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V2.0053",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V2.0072",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V2.0088",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V2.0089",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V2.0091",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V2.0094",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V2.0095",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V2.0119",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "hr_NPOO.C3.1.R1-I2.01.V2.0128",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  }
+ ]
+}
