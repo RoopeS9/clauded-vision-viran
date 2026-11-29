@@ -21,6 +21,7 @@ Predict public tenders before they are published, from the public traces a proje
 
 | File | What |
 |---|---|
+| [`WRITEUP.md`](WRITEUP.md) | the short write-up: the idea, three dated cases, what is new, what failed |
 | [`NIGHT_RESULTS.md`](NIGHT_RESULTS.md) | every result in one plain sentence, with its count, whether the rule was fixed before the test, and where the data lives |
 | [`forecasts/FORECASTS.md`](forecasts/FORECASTS.md) | forecast cards: what we saw, what we say, the rule and its arithmetic, and the same-day check that nothing is published yet |
 | [`forecasts/ledger.json`](forecasts/ledger.json) | all open forecasts; `python -m forecasts.ledger score` scores them |
