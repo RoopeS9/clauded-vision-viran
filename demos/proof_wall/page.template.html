@@ -146,7 +146,7 @@ td.dt { white-space: nowrap; }
     <div><small>Date</small>29 Nov 2026</div>
     <div><small>Revision</small><span class="fig" id="rev"></span> (git commit the numbers were built on)</div>
     <div class="wide"><small>Sources</small><ul id="srcs"></ul></div>
-    <div class="wide"><small>Checks</small>Every quote was matched word for word against its page; every row was read once more in a second pass by an AI session (pages not re-opened by a team member).</div>
+    <div class="wide"><small>Checks</small><span id="qc">Every quote was matched word for word against its page when the case was recorded.</span> Every row was read once more in a second pass by an AI session (pages not re-opened by a team member).</div>
   </footer>
 </div>
 <script>
@@ -167,6 +167,8 @@ var DATA = /*DATA*/null;
     '<b>' + S.cases + '</b> cases in <b>' + S.countries + '</b> countries. The tender came a median of <b>' + num(S.median_days) + ' days</b> after the signal was public (range ' + S.min_days + ' to ' + num(S.max_days) + ' days). <b>' + S.actionable + '</b> came between 3 months and 3 years later, the range a supplier can act on; ' + S.over_3y + ' took longer and ' + S.under_90 + ' came sooner. ' +
     'Also: ' + S.hospitals + ' Polish hospital projects (median ' + S.hospital_median + ' days) and ' + S.open_forecasts + ' forecasts still open.';
   document.getElementById('rev').textContent = DATA.revision;
+  var Q = S.quote_check;
+  if (Q && Q.ran) document.getElementById('qc').textContent = 'Every quote was matched word for word against its page when the case was recorded. On 29 Nov 2026 a machine re-opened every signal page: the quote was found word for word on ' + Q.found + ' of ' + Q.rows_with_quote + '; on ' + Q.not_found + ' the page opened but the quote was not found (page changed or blocks machines); ' + Q.not_checkable + ' pages could not be opened or were not tried.';
   document.getElementById('srcs').innerHTML = DATA.sources.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('');
   // axis
   var y = '';
@@ -219,6 +221,7 @@ var DATA = /*DATA*/null;
     else h += '<dt>Tender on</dt><dd>' + fd(r.tender_date) + (r.status === 'open' ? ' <span class="mute">(due date, not a tender yet)</span>' : '') + '. ' + esc(r.title) + (r.tender_ref ? ' <span class="mute">(' + esc(r.tender_ref) + ')</span>' : '') + '</dd>';
     h += '<dt>Days apart</dt><dd class="fig">' + (r.status === 'open' ? 'up to ' : '') + num(r.days) + '</dd>';
     h += '<dt>Sources</dt><dd>' + [link(r.source_url, r.id === 'pl-hospitals' ? 'The funding list' : 'Where it was public'), link(r.tender_url, 'The tender notice')].filter(Boolean).join(' &nbsp; ') + (r.status === 'hit' && !r.tender_url && r.id !== 'pl-hospitals' ? ' <span class="mute">Tender notice: ' + esc(r.tender_ref) + ' (no direct link saved)</span>' : '') + '</dd>';
+    if (r.quote) h += '<dt>Re-check</dt><dd>Quote found on the page on 29 Nov 2026: ' + (r.quote_found_today === true ? 'yes' : r.quote_found_today === false ? 'not found today (page changed or blocks machines)' : 'not checked') + '</dd>';
     h += '<dt>Data file</dt><dd class="mute">' + esc(r.source_file) + (r.also_in ? ' (also in ' + esc(r.also_in.join(', ')) + ')' : '') + '</dd></dl>';
     if (r.items) {
       h += '<div class="hosp"><table><thead><tr><th>Hospital</th><th>First tender</th><th class="n">Days</th><th>Tender</th></tr></thead><tbody>' +

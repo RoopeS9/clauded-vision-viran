@@ -1,0 +1,653 @@
+{
+ "v092": {
+  "found": null,
+  "tier": 0,
+  "note": "TED page, not tried (answers machines with a bot challenge)",
+  "opened": false,
+  "checked": "2026-11-29"
+ },
+ "pl-hospitals": {
+  "found": null,
+  "tier": 0,
+  "note": "no quote stored",
+  "opened": false,
+  "checked": "2026-11-29"
+ },
+ "v011": {
+  "found": null,
+  "tier": 0,
+  "note": "TED page, not tried (answers machines with a bot challenge)",
+  "opened": false,
+  "checked": "2026-11-29"
+ },
+ "noodi": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "bioparts-2026-055613": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "bioparts-2026-051532": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "bioparts-2025-033624": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "bioparts-2025-031597": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "bioparts-open-1": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "bioparts-open-2": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "bioparts-open-3": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "oulu-h2go": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v009": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m022": {
+  "found": false,
+  "tier": 0,
+  "note": "plain fetch 7 chars; rendered 3715 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v035": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v032": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f348898-2025": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f289020-2025": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "tampere-imaging": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v002": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f671245-2025": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f700207-2025": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m075": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m065": {
+  "found": false,
+  "tier": 0,
+  "note": "plain fetch 7 chars; rendered 6154 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v030": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m033": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m024": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v016": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m021": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 7460 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f627486-2025": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m061": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v057": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f734983-2026": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 95201 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f368773-2026": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 95201 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f830726-2025": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 95201 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f788616-2025": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 95201 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v008": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 27059 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v020": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f330963-2026": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m013": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 54489 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m074": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f168168-2025": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m011": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m071": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f140552-2025": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v004": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f169406-2025": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v059": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 2904 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v091": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 51166 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f395399-2025": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f135171-2025": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f826363-2026": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 2964 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m070": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f395532-2026": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 88049 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v013": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v007": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m080": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v055": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m060": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f145932-2025": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f548119-2026": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m072": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m031": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f229894-2025": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m076": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v019": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v023": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v038": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f409475-2025": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m069": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m081": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m089": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m049": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m064": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v005": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v068": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v062": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v058": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v027": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 16021 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v001": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f704825-2026": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f398801-2026": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 82055 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v026": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m038": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 5225 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v012": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 7311 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v094": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 31031 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v084": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 11456 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "v100": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 35027 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m010": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 13483 chars",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m041": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f674904-2025": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m056": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "m034": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ }
+}

@@ -170,6 +170,19 @@ stats = dict(cases=len(hits), countries=len(countries), country_list=countries, 
     min_days=min(d_all), max_days=max(d_all), by_family=fam, hospitals=len(items), hospital_median=hospitals["days"],
     open_forecasts=len(opens), median_incl_hospitals=int(statistics.median(d_all + hl)), cases_over_one_year=sum(1 for d in d_all if d >= 365),
     actionable=sum(1 for d in d_all if 90 <= d <= 1095), over_3y=sum(1 for d in d_all if d > 1095), under_90=sum(1 for d in d_all if d < 90))
+# quote re-check of today (demos/proof_wall/linkcheck.py writes linkcheck.json): true / false / null per row
+lc_path = OUT / "linkcheck.json"
+lc = json.load(open(lc_path, encoding="utf-8")) if lc_path.exists() else {}
+for c in rows:
+    v = lc.get(c["id"])
+    c["quote_found_today"] = v.get("found") if v and v.get("checked") == "2026-11-29" else None
+    c["quote_check_note"] = (v or {}).get("note", "not checked")
+with_quote = [c for c in rows if c.get("quote")]
+stats["quote_check"] = dict(date="2026-11-29", ran=bool(lc), rows_with_quote=len(with_quote),
+    checked=sum(1 for c in with_quote if c["quote_found_today"] is not None),
+    found=sum(1 for c in with_quote if c["quote_found_today"] is True),
+    not_found=sum(1 for c in with_quote if c["quote_found_today"] is False),
+    not_checkable=sum(1 for c in with_quote if c["quote_found_today"] is None))
 try: rev = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "--short", "HEAD"], text=True).strip()
 except Exception: rev = "unknown"
 data = dict(built="2026-11-29", revision=rev, stats=stats, rows=rows,
