@@ -1,0 +1,379 @@
+{
+ "sample_notices": 1500,
+ "sample_dates": [
+  "2025-01-02",
+  "2025-01-23"
+ ],
+ "units": 1282,
+ "followed": 868,
+ "share_failed": 0.6770670826833073,
+ "controls": 1097,
+ "controls_followed": 557,
+ "share_control": 0.5077484047402006,
+ "failed_followed_among_units_with_control": 729,
+ "units_without_control": 185,
+ "ratio": 1.3334696404014148,
+ "days_median": 43.0,
+ "days_q1": 15.0,
+ "days_q3": 107.5,
+ "calls_window": [
+  "2025-01-03",
+  "2026-01-23"
+ ],
+ "calls_fetched": 114226,
+ "calls_kept": 47765,
+ "pass_30pct": true,
+ "pass_1_5x": false,
+ "by_country": {
+  "POL": [
+   462,
+   370,
+   405,
+   268
+  ],
+  "ROU": [
+   267,
+   171,
+   155,
+   63
+  ],
+  "CZE": [
+   81,
+   64,
+   81,
+   46
+  ],
+  "FRA": [
+   71,
+   18,
+   71,
+   15
+  ],
+  "DEU": [
+   59,
+   34,
+   59,
+   20
+  ],
+  "BGR": [
+   54,
+   40,
+   54,
+   22
+  ],
+  "ESP": [
+   37,
+   17,
+   37,
+   17
+  ],
+  "LTU": [
+   31,
+   17,
+   31,
+   15
+  ],
+  "HUN": [
+   27,
+   15,
+   27,
+   9
+  ],
+  "EST": [
+   21,
+   17,
+   21,
+   14
+  ],
+  "SVN": [
+   21,
+   13,
+   17,
+   6
+  ],
+  "LVA": [
+   20,
+   18,
+   14,
+   10
+  ]
+ },
+ "after_the_fact": {
+  "every lot closed with no winner": [
+   458,
+   308,
+   437,
+   217
+  ],
+  "only some lots closed with no winner": [
+   824,
+   560,
+   660,
+   340
+  ],
+  "by_reason": {
+   "all-rej": [
+    514,
+    338
+   ],
+   "no-rece": [
+    522,
+    396
+   ],
+   "tch-pr-error": [
+    59,
+    41
+   ],
+   "other": [
+    177,
+    100
+   ],
+   "ins-fund": [
+    117,
+    82
+   ],
+   "chan-need": [
+    49,
+    33
+   ],
+   "rev-buyer": [
+    4,
+    3
+   ],
+   "one-admis": [
+    32,
+    19
+   ],
+   "no-signed": [
+    24,
+    20
+   ],
+   "(none given)": [
+    6,
+    3
+   ],
+   "rev-body": [
+    4,
+    1
+   ]
+  },
+  "followed_and_titles_share_a_distinctive_word": {
+   "failed": [
+    560,
+    1282
+   ],
+   "control": [
+    367,
+    1097
+   ]
+  }
+ },
+ "examples": [
+  {
+   "x": "2025-01-02",
+   "buyer": "SPITALUL CLINIC DR. C. I. PARHON",
+   "country": "ROU",
+   "title_x": "LICITATIE MEDICAMENTE , PE LOTURI -6 luni,1024",
+   "pub_x": "44-2025",
+   "y": "2025-02-24",
+   "title_y": "LICITATIE MEDICAMENTE , PE LOTURI 012025",
+   "pub_y": "119776-2025",
+   "days": 53,
+   "shared": [
+    "licitatie"
+   ],
+   "lots": 9,
+   "lots_no_winner": 1,
+   "reasons": [
+    "all-rej"
+   ]
+  },
+  {
+   "x": "2025-01-02",
+   "buyer": "Areszt Śledczy w Gdańsku",
+   "country": "POL",
+   "title_x": "DOSTAWY PRODUKTÓW FARMACEUTYCZNYCH",
+   "pub_x": "71-2025",
+   "y": "2025-09-17",
+   "title_y": "DOSTAWY PRODUKTÓW FARMACEUTYCZNYCH",
+   "pub_y": "606124-2025",
+   "days": 258,
+   "shared": [
+    "farmaceutycznych"
+   ],
+   "lots": 8,
+   "lots_no_winner": 1,
+   "reasons": [
+    "no-rece"
+   ]
+  },
+  {
+   "x": "2025-01-02",
+   "buyer": "Ortopedyczno – Rehabilitacyjny Szpital Kliniczny im. Wiktora Degi Uniwersytetu Medycznego im. Karola Marcinkowskiego w Poznaniu",
+   "country": "POL",
+   "title_x": "Dostawa urządzeń oraz aparatury medycznej na potrzeby projektu.",
+   "pub_x": "306-2025",
+   "y": "2025-03-25",
+   "title_y": "Dostawa aparatury medycznej, sprzętu rehabilitacyjnego i mebli medycznych ”1”",
+   "pub_y": "191655-2025",
+   "days": 82,
+   "shared": [
+    "aparatury",
+    "medycznej"
+   ],
+   "lots": 14,
+   "lots_no_winner": 1,
+   "reasons": [
+    "all-rej"
+   ]
+  },
+  {
+   "x": "2025-01-02",
+   "buyer": "Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie Sp. z o.o.",
+   "country": "POL",
+   "title_x": "DOSTARCZANIE LEKÓW RÓŻNYCH WG 32 PAKIETÓW",
+   "pub_x": "317-2025",
+   "y": "2025-01-22",
+   "title_y": "DOSTARCZANIE LEKÓW RÓŻNYCH WG 74 PAKIETÓW",
+   "pub_y": "43849-2025",
+   "days": 20,
+   "shared": [
+    "dostarczanie",
+    "pakietów",
+    "różnych"
+   ],
+   "lots": 32,
+   "lots_no_winner": 1,
+   "reasons": [
+    "tch-pr-error"
+   ]
+  },
+  {
+   "x": "2025-01-02",
+   "buyer": "МНОГОПРОФИЛНА БОЛНИЦА ЗА АКТИВНО ЛЕЧЕНИЕ - СВИЛЕНГРАД ЕООД",
+   "country": "BGR",
+   "title_x": "„Доставка на лекарствени продукти включени в Приложение № 2 на Позитивния лекарствен списък за нуждите на „МБАЛ-Свиленград“ ЕООД - 5”",
+   "pub_x": "436-2025",
+   "y": "2025-02-14",
+   "title_y": "„Доставка на лекарствени продукти включени в Приложение № 2 на Позитивния лекарствен списък за нуждите на „МБАЛ-Свиленград“ ЕООД по три обособени позиции”",
+   "pub_y": "100576-2025",
+   "days": 43,
+   "shared": [
+    "включени",
+    "лекарствен",
+    "лекарствени",
+    "позитивния",
+    "приложение",
+    "продукти",
+    "свиленград",
+    "списък"
+   ],
+   "lots": 2,
+   "lots_no_winner": 2,
+   "reasons": [
+    "other"
+   ]
+  },
+  {
+   "x": "2025-01-02",
+   "buyer": "Szpital Kliniczny im. Karola Jonschera Uniwersytetu Medycznego im. Karola Marcinkowskiego w Poznaniu",
+   "country": "POL",
+   "title_x": "dostawa leków, środków spożywczych specjalnego przeznaczenia żywieniowego - 197 pakietów.",
+   "pub_x": "649-2025",
+   "y": "2025-04-04",
+   "title_y": "dostawa leków, środków spożywczych specjalnego przeznaczenia żywieniowego - 20 pakietów.",
+   "pub_y": "218911-2025",
+   "days": 92,
+   "shared": [
+    "pakietów",
+    "przeznaczenia",
+    "specjalnego",
+    "spożywczych",
+    "żywieniowego"
+   ],
+   "lots": 18,
+   "lots_no_winner": 9,
+   "reasons": [
+    "no-rece"
+   ]
+  },
+  {
+   "x": "2025-01-02",
+   "buyer": "JUDETUL MEHEDINTI",
+   "country": "ROU",
+   "title_x": "Furnizare microbuze electrice pentru proiectul \"Transport școlar verde pentru elevii din Județul Mehedinți\"",
+   "pub_x": "652-2025",
+   "y": "2025-04-16",
+   "title_y": "Furnizare microbuze hibrid plug-in prin proiectul \"Transport școlar verde pentru elevii din Județul Mehedinți\"",
+   "pub_y": "248734-2025",
+   "days": 104,
+   "shared": [
+    "elevii",
+    "județul",
+    "mehedinți",
+    "microbuze",
+    "proiectul",
+    "transport",
+    "școlar"
+   ],
+   "lots": 1,
+   "lots_no_winner": 1,
+   "reasons": [
+    "no-rece"
+   ]
+  },
+  {
+   "x": "2025-01-02",
+   "buyer": "УНИВЕРСИТЕТСКА МНОГОПРОФИЛНА БОЛНИЦА ЗА АКТИВНО ЛЕЧЕНИЕ \"АЛЕКСАНДРОВСКА\" ЕАД",
+   "country": "BGR",
+   "title_x": "Доставка на реактиви и консумативи за нуждите на УМБАЛ “Александровска” ЕАД” за срок от 24 месеца",
+   "pub_x": "703-2025",
+   "y": "2025-03-07",
+   "title_y": "“Доставка на реактиви и консумативи за нуждите на УМБАЛ “Александровска” ЕАД – част 2”",
+   "pub_y": "150256-2025",
+   "days": 64,
+   "shared": [
+    "александровска",
+    "консумативи",
+    "реактиви"
+   ],
+   "lots": 7,
+   "lots_no_winner": 7,
+   "reasons": [
+    "no-rece"
+   ]
+  }
+ ],
+ "common_words_excluded": [
+  "cadrul",
+  "consumabile",
+  "diverse",
+  "dostawa",
+  "dostawy",
+  "echipamente",
+  "fourniture",
+  "furnizare",
+  "jednorazowego",
+  "laborator",
+  "leczniczych",
+  "loturi",
+  "materiale",
+  "materiałów",
+  "medicale",
+  "medicamente",
+  "medycznego",
+  "medycznych",
+  "pentru",
+  "potrzeby",
+  "produktów",
+  "proiectului",
+  "sanitare",
+  "sprzętu",
+  "szpitala",
+  "użytku",
+  "wyrobów",
+  "środków",
+  "доставка",
+  "нуждите"
+ ]
+}
