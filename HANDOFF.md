@@ -221,6 +221,7 @@ An earlier exploratory re-score with the interim `buying_route.py` fix (`cases/h
 
 ## Known issues
 
+- **Club check (frozen v3) end dates:** it reads one end date per club and ignores option years; it also counts a framework from its call notice before any award. Measured: 5 of 8 frameworks with eForms notices have options it ignores; Numera's "Irtokalusteet" (Mankala's door) has no holders yet. `forecasts/club_terms.py` re-reads each club's own notices; the forecast cards quote it (`forecasts/club_terms_audit.md`).
 - **ST02 is still a hypothesis.** Round 2 passed on 4 dated calls; promote at ≥ 20. The FI window (−17..−8 months) is in the registry as an override for Finnish buyers and furniture (CPV 39) only; other countries and divisions keep 0..9.
 - **ST01 gives a horizon, not a date** (held-out window no better than random).
 - **`buying_route.py`:** fixed on 28 Nov (owner + user IDs, furniture-only CPV/title filter, call-off awards counted, tests). Its held-out re-score shows the route is still weak (7 of 23 verdicts right; "open call" predicted for 8 buildings where nothing visible appeared). Users/owners were found from the case text by hand; a shared business ID can't separate a city from its units.

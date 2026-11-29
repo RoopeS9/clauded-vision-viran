@@ -11,7 +11,8 @@
    "cases/evidence/ev_jar_project_page.json"
   ],
   "route_file": "cases/live/routes/route_v2_jarvenpaa_mankala.json",
-  "industry": "furniture"
+  "industry": "furniture",
+  "coverage_terms_added": "2026-11-29"
  },
  "events": [
   {
@@ -258,7 +259,7 @@
    "as_of": "2026-11-28",
    "coverage": {
     "covered": "yes",
-    "summary": "Covered by Numera Palvelut Oy's framework \"Irtokalusteet\", expires 2030-12-27; holders not published.",
+    "summary": "Covered by Numera Palvelut Oy's framework \"Irtokalusteet\", expires 2030-12-27; holders not published. But \"Irtokalusteet\" has no holders yet: its call ended with no winner and the new call has no award (Hilma, as of 2026-11-28).",
     "systems": [
      {
       "scope": "central",
@@ -269,7 +270,16 @@
       "holders": [],
       "used": [
        "named"
-      ]
+      ],
+      "terms": {
+       "status": "re-tendering: no holders yet",
+       "quotes": [
+        "Sopimuskausi on määräaikainen neljä (4) vuotta.",
+        "Sopimuskausi alkaa aikaisintaan hankintapäätöksen saatua lainvoiman tai markkinaoikeuden annettua sopimukselle täytäntöönpanoluvan."
+       ],
+       "source": "https://www.hankintailmoitukset.fi/fi/public/procedure/38276/enotice/58823/",
+       "as_of": "2026-11-28"
+      }
      },
      {
       "scope": "central",

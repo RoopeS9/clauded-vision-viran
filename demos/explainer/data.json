@@ -62,7 +62,7 @@
    "child": "If the buyer is in a club, only club members can sell. We name the members and the day the club ends.",
    "rule": "List every active framework or DPS for this buyer, product and date (own, joint, national). Covered \"yes\" (with proof of use), \"possible\" (exists, no proof), \"no\". Show holders and end date.",
    "found": "Covered \"yes\" for office furniture: its own framework until 27 Nov 2026; holders Martela, Modeo, Vepsäläinen, Input, Isku, Smartblock. National and regional clubs exist (Hansel, Tuomi, Sarastia), with no sign it uses them.",
-   "why": "In Helsinki and Tampere the club orders never appear as public notices; only the club does. Knowing the club, its members and its end date is the early signal."
+   "why": "In Helsinki and Tampere the club orders never appear as public notices; only the club does. Knowing the club, its members and its end date is the early signal. We also re-read each club's own notice: 5 of 8 joint clubs can be extended past the end date the first check reads."
   },
   {
    "letter": "F",

@@ -1,8 +1,10 @@
 # eval_intl results: the exam was not run (power check failed), and why
 
 Protocol: `PROTOCOL.md` (committed before any exam-country outcome was fetched). Data, matchers, hand checks and cache audits:
-`power.md`, `handcheck.json`, `cache_audit.txt`. No exam-country outcome was fetched or read (one practice query returned three 2026
-joint notices with an exam-country co-buyer; the file was deleted unread, the guard tightened, and the audit re-run: pass).
+`power.md`, `handcheck.json`, `cache_audit.txt`. No exam-country outcome was fetched or read by this test (one practice query returned three 2026
+joint notices with an exam-country co-buyer; the file was deleted unread, the guard tightened, and the audit re-run: pass). Note: on 29 Nov a
+different test (`sources/forward_money/`, the Polish funding-list test) fetched Polish medical-equipment calls; this exam was never run, so nothing
+here is affected, but Poland can no longer serve as an unseen exam country for medical equipment.
 
 ## Summary
 1. **Units built automatically from TED:** 1,928 hospital and lab building awards (2016-11 .. 2021-12) in 20 EU/EEA countries, 18,419

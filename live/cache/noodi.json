@@ -14,7 +14,8 @@
   "route_file": "cases/evidence/route_tampere_uni.json",
   "industry": "furniture",
   "case_file": "cases/noodi_research_hub.json",
-  "prediction": "pre_noo_furniture_st02"
+  "prediction": "pre_noo_furniture_st02",
+  "coverage_terms_added": "2026-11-29"
  },
  "events": [
   {
@@ -281,7 +282,13 @@
        "own",
        "named",
        "past_calloff"
-      ]
+      ],
+      "terms": {
+       "status": "old notices only (no eForms XML)",
+       "quotes": [],
+       "source": null,
+       "as_of": "2024-05-07"
+      }
      },
      {
       "scope": "central",

@@ -1,0 +1,398 @@
+[
+ {
+  "owner": "Hansel Oy",
+  "title": "Toimitilakalusteet 2021–2025 (DPS)",
+  "checked_on": "2026-11-29",
+  "notices": [
+   {
+    "notice": "OLD-124074",
+    "date": "2023-03-26",
+    "type": "ContractNotices",
+    "title": "Toimitilakalusteet 2021–2025 (DPS)",
+    "url": "hilma:OLD-124074",
+    "winner_status": [],
+    "bids_due": null
+   },
+   {
+    "notice": "EF-14789",
+    "date": "2024-10-02",
+    "type": "ContractNotices",
+    "title": "Toimitilakalusteet 2021–2025 (DPS)",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10474/enotice/14789/",
+    "winner_status": [],
+    "bids_due": null
+   },
+   {
+    "notice": "EF-54874",
+    "date": "2026-08-16",
+    "type": "ContractAwardNotices",
+    "title": "CSC - Tieteen tietotekniikan keskus Oy - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Irtokalusteet Espoon uuteen pääkonttoriin",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10474/enotice/54874/",
+    "winner_status": [
+     "selec-w"
+    ],
+    "bids_due": null
+   },
+   {
+    "notice": "EF-59499",
+    "date": "2026-10-15",
+    "type": "ContractAwardNotices",
+    "title": "Raaseporin kaupunki - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Standardikalusteet 2026",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10474/enotice/59499/",
+    "winner_status": [
+     "selec-w"
+    ],
+    "bids_due": null
+   }
+  ],
+  "term_quotes": [
+   {
+    "notice": "EF-59499",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10474/enotice/59499/",
+    "date": "2026-10-15",
+    "quotes": [
+     "SOPIMUSKAUSI Kilpailutus koskee sopimuskautta.",
+     "Toimeksiannoista sovitaan sopimuskauden aikana.",
+     "Sopimukseen sisältyy optiokausi."
+    ]
+   }
+  ],
+  "no_winner": [],
+  "open_calls": [],
+  "status": "awarded"
+ },
+ {
+  "owner": "Monetra Oulu Oy",
+  "title": "Irtokalusteiden hankinta",
+  "checked_on": "2026-11-29",
+  "notices": [
+   {
+    "notice": "EF-12969",
+    "date": "2024-08-18",
+    "type": "ContractNotices",
+    "title": "Irtokalusteiden hankinta",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/12969/",
+    "winner_status": [],
+    "bids_due": "2024-09-03"
+   },
+   {
+    "notice": "EF-15758",
+    "date": "2024-10-23",
+    "type": "ContractAwardNotices",
+    "title": " Jälki-ilmoitus Irtokalusteiden hankinta",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/15758/",
+    "winner_status": [
+     "clos-nw",
+     "selec-w"
+    ],
+    "bids_due": null
+   }
+  ],
+  "term_quotes": [
+   {
+    "notice": "EF-15758",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/15758/",
+    "date": "2024-10-23",
+    "quotes": [
+     "Sopimusta on oikeus jatkaa kahdelle erilliselle yhden (1) vuoden mittaiselle optiokaudelle ajalle 1.12.2026 - 30.11.2027 sekä 1.12.2027 - 30.11.2028.",
+     "Optiovuoden käytöstä ilmoitetaan Yhteishankintayksikön toimesta viimeistään kolme (3) kuukautta ennen kulloinkin voimassa olevan sopimuskauden päättymistä.",
+     "Sopimusta on oikeus jatkaa kahdelle erilliselle yhden (1) vuoden mittaiselle optiokaudelle ajalle 1.12.2026 - 30.11.2027 sekä 1.12.2027 - 30.11.2028."
+    ]
+   }
+  ],
+  "no_winner": [],
+  "open_calls": [],
+  "status": "awarded"
+ },
+ {
+  "owner": "Tuomi Logistiikka Oy",
+  "title": "Oppimistilojen kalusteet",
+  "checked_on": "2026-11-29",
+  "notices": [
+   {
+    "notice": "EF-13996",
+    "date": "2024-09-13",
+    "type": "ContractNotices",
+    "title": "Oppimistilojen kalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/13996/",
+    "winner_status": [],
+    "bids_due": "2024-10-18"
+   },
+   {
+    "notice": "EF-18163",
+    "date": "2024-12-17",
+    "type": "ContractAwardNotices",
+    "title": "Oppimistilojen kalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/18163/",
+    "winner_status": [
+     "selec-w"
+    ],
+    "bids_due": null
+   }
+  ],
+  "term_quotes": [
+   {
+    "notice": "EF-18163",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/18163/",
+    "date": "2024-12-17",
+    "quotes": [
+     "Sopimuskausi on 2.12.2024 - 30.11.2026.",
+     "Varsinaisen sopimuskauden jälkeen sopimusta voidaan jatkaa kahdella (2) yhden vuoden (12 kk) optiokaudella.",
+     "Hankinnan arvonlisäveroton arvioitu arvo on sopimuskauden aikana (4 vuotta) 8 000 000 €."
+    ]
+   }
+  ],
+  "no_winner": [],
+  "open_calls": [],
+  "status": "awarded"
+ },
+ {
+  "owner": "Tuomi Logistiikka Oy",
+  "title": "Lastenkalusteet",
+  "checked_on": "2026-11-29",
+  "notices": [
+   {
+    "notice": "EF-12984",
+    "date": "2024-08-18",
+    "type": "PriorInformationNotices",
+    "title": "TIETOPYYNTÖ: Lastenkalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/9348/enotice/12984/",
+    "winner_status": [],
+    "bids_due": null
+   },
+   {
+    "notice": "EF-14778",
+    "date": "2024-10-02",
+    "type": "ContractNotices",
+    "title": "Lastenkalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10466/enotice/14778/",
+    "winner_status": [],
+    "bids_due": "2024-11-04"
+   },
+   {
+    "notice": "EF-15895",
+    "date": "2024-10-27",
+    "type": "ContractAwardNotices",
+    "title": "KESKEYTYSILMOITUS: Lastenkalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10466/enotice/15895/",
+    "winner_status": [
+     "clos-nw"
+    ],
+    "bids_due": null
+   },
+   {
+    "notice": "EF-15981",
+    "date": "2024-10-29",
+    "type": "ContractNotices",
+    "title": "Lastenkalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/11275/enotice/15981/",
+    "winner_status": [],
+    "bids_due": "2024-11-19"
+   },
+   {
+    "notice": "EF-21963",
+    "date": "2025-03-19",
+    "type": "ContractAwardNotices",
+    "title": "Jälki-ilmoitus: Lastenkalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/11275/enotice/21963/",
+    "winner_status": [
+     "selec-w"
+    ],
+    "bids_due": null
+   }
+  ],
+  "term_quotes": [
+   {
+    "notice": "EF-21963",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/11275/enotice/21963/",
+    "date": "2025-03-19",
+    "quotes": [
+     "Sopimuskausi on 1.1.2025-31.12.2026.",
+     "Varsinaisen sopimuskauden jälkeen sopimusta voidaan jatkaa kahdella (2) yhden vuoden (12 kk) optiokaudella.",
+     "Hankinnan arvonlisäveroton arvioitu arvo on sopimuskauden aikana, optiokaudet mukaan laskettuna (4 vuotta) 2 800 000 €."
+    ]
+   }
+  ],
+  "no_winner": [
+   {
+    "notice": "EF-15895",
+    "date": "2024-10-27",
+    "type": "ContractAwardNotices",
+    "title": "KESKEYTYSILMOITUS: Lastenkalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10466/enotice/15895/",
+    "winner_status": [
+     "clos-nw"
+    ],
+    "bids_due": null
+   }
+  ],
+  "open_calls": [],
+  "status": "awarded"
+ },
+ {
+  "owner": "Tuomi Logistiikka Oy",
+  "title": "hoivakalusteet",
+  "checked_on": "2026-11-29",
+  "notices": [
+   {
+    "notice": "EF-27067",
+    "date": "2025-07-01",
+    "type": "PriorInformationNotices",
+    "title": "Tietopyyntö hoivakalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/18144/enotice/27067/",
+    "winner_status": [],
+    "bids_due": null
+   },
+   {
+    "notice": "EF-32476",
+    "date": "2025-10-22",
+    "type": "ContractNotices",
+    "title": "Hoivakalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/21001/enotice/32476/",
+    "winner_status": [],
+    "bids_due": "2025-11-07"
+   },
+   {
+    "notice": "EF-47909",
+    "date": "2026-05-02",
+    "type": "ContractAwardNotices",
+    "title": "Hoivakalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/21001/enotice/47909/",
+    "winner_status": [
+     "selec-w"
+    ],
+    "bids_due": null
+   }
+  ],
+  "term_quotes": [
+   {
+    "notice": "EF-47909",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/21001/enotice/47909/",
+    "date": "2026-05-02",
+    "quotes": [
+     "Sopimuskausi on 1.1.2026-31.12.2026.",
+     "Varsinaisen sopimuskauden jälkeen sopimusta voidaan jatkaa toistaiseksi voimassa olevalla optiokaudella.",
+     "Hankinnan ennakoitu arvonlisäveroton enimmäisarvo sopimuskauden aikana on noin 1 500 000 e."
+    ]
+   }
+  ],
+  "no_winner": [],
+  "open_calls": [],
+  "status": "awarded"
+ },
+ {
+  "owner": "Tuomi Logistiikka Oy",
+  "title": "Toimistokalusteet",
+  "checked_on": "2026-11-29",
+  "notices": [
+   {
+    "notice": "EF-48920",
+    "date": "2026-05-13",
+    "type": "ContractNotices",
+    "title": "Toimistokalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/31826/enotice/48920/",
+    "winner_status": [],
+    "bids_due": "2026-05-29"
+   },
+   {
+    "notice": "EF-56490",
+    "date": "2026-09-08",
+    "type": "ContractAwardNotices",
+    "title": "Toimistokalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/31826/enotice/56490/",
+    "winner_status": [
+     "selec-w"
+    ],
+    "bids_due": null
+   }
+  ],
+  "term_quotes": [
+   {
+    "notice": "EF-56490",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/31826/enotice/56490/",
+    "date": "2026-09-08",
+    "quotes": [
+     "Varsinainen sopimuskausi on yksi (1) vuosi, 5.9.2026-4.9.2027.",
+     "Varsinaisen sopimuskauden jälkeen sopimusta voidaan jatkaa toistaiseksi voimassa olevalla optiokaudella.",
+     "Hankinnan ennakoitu arvonlisäveroton enimmäisarvo koko sopimuskaudella optio mukaan lukien on noin 12 000 000 e."
+    ]
+   }
+  ],
+  "no_winner": [],
+  "open_calls": [],
+  "status": "awarded"
+ },
+ {
+  "owner": "Numera Palvelut Oy",
+  "title": "Irtokalusteet",
+  "checked_on": "2026-11-29",
+  "notices": [
+   {
+    "notice": "EF-57147",
+    "date": "2026-09-16",
+    "type": "ContractNotices",
+    "title": "Irtokalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37255/enotice/57147/",
+    "winner_status": [],
+    "bids_due": "2026-10-19"
+   },
+   {
+    "notice": "EF-58775",
+    "date": "2026-10-07",
+    "type": "ContractAwardNotices",
+    "title": "Irtokalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37255/enotice/58775/",
+    "winner_status": [
+     "clos-nw"
+    ],
+    "bids_due": null
+   },
+   {
+    "notice": "EF-58823",
+    "date": "2026-10-07",
+    "type": "ContractNotices",
+    "title": "Irtokalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/38276/enotice/58823/",
+    "winner_status": [],
+    "bids_due": "2026-11-09"
+   }
+  ],
+  "term_quotes": [
+   {
+    "notice": "EF-58823",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/38276/enotice/58823/",
+    "date": "2026-10-07",
+    "quotes": [
+     "Sopimuskausi on määräaikainen neljä (4) vuotta.",
+     "Sopimuskausi alkaa aikaisintaan hankintapäätöksen saatua lainvoiman tai markkinaoikeuden annettua sopimukselle täytäntöönpanoluvan.",
+     "Tavoitteena on, että sopimuskausi astuu voimaan joulukuussa 2026."
+    ]
+   }
+  ],
+  "no_winner": [
+   {
+    "notice": "EF-58775",
+    "date": "2026-10-07",
+    "type": "ContractAwardNotices",
+    "title": "Irtokalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37255/enotice/58775/",
+    "winner_status": [
+     "clos-nw"
+    ],
+    "bids_due": null
+   }
+  ],
+  "open_calls": [
+   {
+    "notice": "EF-58823",
+    "date": "2026-10-07",
+    "type": "ContractNotices",
+    "title": "Irtokalusteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/38276/enotice/58823/",
+    "winner_status": [],
+    "bids_due": "2026-11-09"
+   }
+  ],
+  "status": "re-tendering: no holders yet"
+ }
+]

@@ -14,7 +14,8 @@
   "route_file": "cases/evidence/route_ikaalinen_2025-08-31.json",
   "industry": "furniture",
   "case_file": "cases/ikaalinen_school.json",
-  "prediction": "pre_ika_furniture"
+  "prediction": "pre_ika_furniture",
+  "coverage_terms_added": "2026-11-29"
  },
  "events": [
   {

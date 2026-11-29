@@ -45,3 +45,39 @@ def test_failure_is_a_note_not_an_exception(monkeypatch):
 def test_wrap_keeps_the_verdict():
     r = route_v3.wrap(lambda b, a: {"buyer": b, "verdict": "DPS"}, "p", "furniture")
     assert r("X", dt.date(2025, 1, 1))["verdict"] == "DPS"
+
+
+def _summ(kind="FRAMEWORK"):
+    s = dict(SYS, kind=kind, owner="Tuomi Logistiikka Oy", title="Lastenkalusteet", end="2026-12-31")
+    return route_v3.summarize({"covered": "yes", "systems": [s]})
+
+
+def test_terms_add_option_sentence(monkeypatch):
+    import forecasts.club_terms as CT
+    seen = {}
+
+    def fake(owner, title, as_of=None):
+        seen["as_of"] = as_of
+        return {"status": "awarded", "checked_on": as_of, "term_quotes": [{"url": "u", "quotes": [
+            "Sopimuskausi on 1.1.2025-31.12.2026.", "Sopimusta voidaan jatkaa kahdella (2) yhden vuoden (12 kk) optiokaudella.",
+            "Arvo on 2 800 000 €."]}]}
+    monkeypatch.setattr(CT, "club_terms", fake)
+    out = route_v3.add_terms(_summ(), dt.date(2025, 6, 1))
+    assert seen["as_of"] == "2025-06-01"  # a replay reads only notices public by then
+    assert out["summary"].endswith("\"Sopimusta voidaan jatkaa kahdella (2) yhden vuoden (12 kk) optiokaudella.\"")
+    assert out["systems"][0]["terms"]["quotes"][0].startswith("Sopimuskausi")
+    assert all("€" not in q for q in out["systems"][0]["terms"]["quotes"])
+
+
+def test_terms_flag_club_without_holders(monkeypatch):
+    import forecasts.club_terms as CT
+    monkeypatch.setattr(CT, "club_terms", lambda o, t, as_of=None: {"status": "re-tendering: no holders yet", "checked_on": as_of, "term_quotes": []})
+    out = route_v3.add_terms(_summ(), dt.date(2026, 11, 29))
+    assert "has no holders yet" in out["summary"] and "as of 2026-11-29" in out["summary"]
+
+
+def test_terms_skip_dps(monkeypatch):
+    import forecasts.club_terms as CT
+    monkeypatch.setattr(CT, "club_terms", lambda *a, **k: (_ for _ in ()).throw(AssertionError("should not be called")))
+    s = _summ(kind="DPS")
+    assert route_v3.add_terms(s, dt.date(2026, 11, 29)) is s
