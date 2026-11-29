@@ -100,6 +100,19 @@ def question(u: dict) -> str:
             "Answer found = no unless a page names this exact project or grant identifier.")
 
 
+def verify_canon(url: str, quote: str) -> tuple[bool, str]:
+    """Fetch the page (HTML or PDF) and check the quote word for word, the way verify.py does: both sides through verify._canon."""
+    if not url or not quote or not url.startswith("http"):
+        return False, "no url or quote"
+    try:
+        import extract_evidence as ee
+        import verify as V
+        final, text = ee.fetch(url)
+        return V.quote_in(quote, V._canon(text)), f"fetched {final[:120]} ({len(text)} chars)"
+    except Exception as e:  # noqa: BLE001 - a page we can't fetch is an unverified lead
+        return False, f"fetch failed: {type(e).__name__}: {str(e)[:120]}"
+
+
 def parse_date(s: str) -> dt.date | None:
     s = (s or "").strip()
     m = re.match(r"^(\d{4})-(\d{2})(?:-(\d{2}))?", s)
@@ -137,7 +150,12 @@ def main(argv: list[str]) -> None:
         if "--limit" in argv:
             units = units[: int(argv[argv.index("--limit") + 1])]
         res = run_batch([{"key": u["unit_id"], "input": question(u)} for u in units], SCHEMA, processor="base", workers=16,
-                        log=lambda s: print(s, flush=True))
+                        verify=False, log=None)
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(max_workers=12) as pool:   # word-for-word check, source and quote both canonicalised (verify._canon)
+            for r, (ok, note) in zip(res, pool.map(lambda r: verify_canon((r.get("content") or {}).get("source_url"),
+                                                                          (r.get("content") or {}).get("quote")), res)):
+                r["verified"], r["verify_note"] = ok, note
         json.dump(res, open(TRACES, "w"), ensure_ascii=False, indent=1)
         print("done", len(res), "verified", sum(bool(r.get("verified")) for r in res))
     elif step == "score":
