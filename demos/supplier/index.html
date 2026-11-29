@@ -18,9 +18,10 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.55; font-variation-settings: "wdth" 100;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-.wrap { max-width: 1040px; margin: 0 auto; padding-block: 40px 72px; display: grid; gap: 40px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 32px 72px; display: grid; gap: 28px; }
+section.sheet { margin-top: 12px; }
 h1, h2, h3 { margin: 0; text-wrap: balance; font-weight: 700; font-variation-settings: "wdth" 112; line-height: 1.15; }
-h1 { font-size: clamp(32px, 5vw, 48px); letter-spacing: -0.015em; }
+h1 { font-size: clamp(32px, 4.6vw, 46px); letter-spacing: -0.015em; }
 h2 { font-size: 28px; }
 h3 { font-size: 19px; }
 p { margin: 0; max-width: 68ch; }
@@ -29,28 +30,31 @@ a:focus-visible { outline: 2px solid var(--draft); outline-offset: 3px; }
 .mute { color: var(--mute); }
 .fig { font-variation-settings: "wdth" 75; font-weight: 600; font-variant-numeric: tabular-nums; }
 header { display: grid; gap: 12px; }
-.lede { font-size: 19px; max-width: 62ch; }
+.lede { font-size: 18px; max-width: none; }
 .sheet { border: 1px solid var(--ink); padding: 32px; display: grid; gap: 24px; min-width: 0; }
 @media (max-width: 640px) { .sheet { padding: 20px 16px; } }
+.plain { display: grid; gap: 14px; min-width: 0; }
+.plain h2 { font-size: 24px; }
 .sheet-h { display: grid; gap: 6px; }
 .kv { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; color: var(--mute); }
 .kv b { color: var(--ink); font-weight: 600; }
 .three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); }
-.three > div { padding: 16px 18px; display: grid; gap: 8px; align-content: start; min-width: 0; border-right: 1px solid var(--line); font-size: 15px; }
+.three > div { padding: 12px 18px; display: grid; gap: 8px; align-content: start; min-width: 0; border-right: 1px solid var(--line); font-size: 15px; }
 .three > div:last-child { border-right: 0; }
 .three h3 { font-size: 19px; }
 @media (max-width: 760px) { .three { grid-template-columns: minmax(0, 1fr); } .three > div { border-right: 0; border-bottom: 1px solid var(--line); } .three > div:last-child { border-bottom: 0; } }
 .lights > div { grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; }
 .lights .txt { display: grid; gap: 6px; align-content: start; }
-.light { width: 48px; background: #0B1626; border: 1px solid var(--ink); padding: 6px; display: grid; gap: 4px; justify-items: center; grid-row: 1; }
-.light i { width: 32px; height: 32px; border-radius: 50%; background: #2A3547; }
+.light { width: 42px; background: #0B1626; border: 1px solid var(--ink); padding: 6px; display: grid; gap: 4px; justify-items: center; grid-row: 1; }
+.light i { width: 26px; height: 26px; border-radius: 50%; background: #2A3547; }
 .light .r.on { background: #E8503F; box-shadow: 0 0 10px #E8503F; }
 .light .y.on { background: #F1B62B; box-shadow: 0 0 10px #F1B62B; }
 .light .g.on { background: #35C06F; box-shadow: 0 0 10px #35C06F; }
-.rule { font-size: 15px; border-left: 3px solid var(--go); padding: 2px 0 2px 14px; max-width: 80ch; }
+.rule { font-size: 15px; line-height: 1.45; max-width: none; border-left: 3px solid var(--go); padding: 2px 0 2px 14px; max-width: 80ch; }
 .rule b { font-weight: 600; }
+.rule { max-width: none !important; }
 .tag { font-size: 14px; font-weight: 600; padding: 1px 8px; border: 1px solid var(--draft); color: var(--draft); justify-self: start; }
-.doorq { font-size: 15px; color: var(--mute); max-width: 80ch; }
+.doorq { font-size: 15px; color: var(--mute); max-width: none; }
 .public { display: grid; gap: 4px; font-size: 15px; }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 14px; color: var(--mute); }
 .legend i { display: inline-block; width: 22px; height: 11px; margin-right: 8px; vertical-align: middle; border: 1px solid var(--draft); }
@@ -84,10 +88,10 @@ header { display: grid; gap: 12px; }
 <div class="wrap">
   <header>
     <h1>What a supplier does with a forecast.</h1>
-    <p class="lede">We predict a public tender before it is published. Here is what you do on Monday morning when one of our lights turns green.</p>
+    <p class="lede">We predict a public tender before it is published. This is what you do on Monday morning when a light turns green.</p>
   </header>
 
-  <section class="sheet" aria-labelledby="lights-h">
+  <section class="plain" aria-labelledby="lights-h">
     <h2 id="lights-h">Three lights, one question each</h2>
     <div class="three lights">
       <div><div class="light" aria-hidden="true"><i class="r on"></i><i class="y"></i><i class="g"></i></div>
@@ -97,19 +101,19 @@ header { display: grid; gap: 12px; }
       <div><div class="light" aria-hidden="true"><i class="r"></i><i class="y"></i><i class="g on"></i></div>
         <div class="txt"><h3>Green</h3><p>Act now. Pick the door below.</p></div></div>
     </div>
-    <p class="rule"><b>When it turns green:</b> the project fits you (your product, your regions, a deal above your smallest size), the building is at least under construction, and the expected call is no more than 6 months away, or already due while the window is still open. Red also covers a cancelled project and a window that has closed. Everything else is yellow. A person sets the 6 months and the smallest deal for each supplier; our demo furniture profile uses 6 months and €30,000.</p>
+    <p class="rule"><b>When it turns green:</b> the project fits you (your product, your regions, a deal above your smallest size), the building is at least under construction, and the expected call is no more than 6 months away, or already due while the window is still open. Red also covers a cancelled project and a closed window; everything else is yellow. The 6 months and smallest deal are set per supplier (our demo furniture profile: 6 months, €30,000).</p>
   </section>
 
-  <section class="sheet" aria-labelledby="doors-h">
+  <section class="plain" aria-labelledby="doors-h">
     <h2 id="doors-h">On green, the first question is which door</h2>
-    <p class="doorq">A "club" is a framework agreement or purchasing system that the buyer orders from without a new public tender. Each forecast card says which door the buyer is expected to use.</p>
+    <p class="doorq">A "club" is a framework agreement or purchasing system that the buyer orders from without a new public tender.</p>
     <div class="three">
-      <div><span class="tag">Door A</span><h3>The buyer runs its own open tender</h3>
-        <p>Prepare to bid. Contact the buyer's facilities or project lead before the specification is written.</p></div>
-      <div><span class="tag">Door B</span><h3>A club anyone can join, at any time</h3>
-        <p>Join it now. It takes new suppliers at any time, and the buyer's order comes later as a call-off notice inside the club. Then watch for that notice.</p></div>
-      <div><span class="tag">Door C</span><h3>A closed club with fixed members</h3>
-        <p>Partner with a member now (as partner or subcontractor), and watch when the club itself is re-tendered. Its end date is not final: of 8 clubs we re-read, 5 can be extended past the date our first check used.</p></div>
+      <div><span class="tag">Door A</span><h3>Its own open tender</h3>
+        <p>The buyer runs it. Prepare to bid, and contact the buyer's facilities or project lead before the specification is written.</p></div>
+      <div><span class="tag">Door B</span><h3>A club anyone can join</h3>
+        <p>Join it now; it takes new members at any time. Then watch for the buyer's order notice inside the club.</p></div>
+      <div><span class="tag">Door C</span><h3>A closed club</h3>
+        <p>Partner with a member now, and watch when the club itself is re-tendered. End dates are soft: 5 of 8 clubs we re-read can be extended.</p></div>
     </div>
   </section>
 

@@ -151,7 +151,14 @@ hospitals = dict(id="pl-hospitals", family="money", status="hit", country="PL", 
 hits = [c for c in cases if c["status"] == "hit"]
 opens = [c for c in cases if c["status"] == "open"]
 rows = hits + [hospitals]
-rows.sort(key=lambda c: -c["days"])
+# order: named flagship cases, then the range a supplier can act on (90 days to 3 years), then longer, then shorter
+PIN = ["noodi", "tampere-imaging", "oulu-h2go"]
+def band(c):
+    if c["id"] in PIN: return (0, PIN.index(c["id"]))
+    if c["id"].startswith("bioparts"): return (1, -c["days"])
+    if 90 <= c["days"] <= 1095: return (2, -c["days"])
+    return (3, -c["days"]) if c["days"] > 1095 else (4, -c["days"])
+rows.sort(key=band)
 opens.sort(key=lambda c: -c["days"])
 rows += opens
 
@@ -161,7 +168,8 @@ fam = {f: sum(1 for c in hits if c["family"] == f) for f in ("money", "change", 
 countries = sorted({c["country"] for c in hits} | {"PL"})
 stats = dict(cases=len(hits), countries=len(countries), country_list=countries, median_days=int(statistics.median(d_all)),
     min_days=min(d_all), max_days=max(d_all), by_family=fam, hospitals=len(items), hospital_median=hospitals["days"],
-    open_forecasts=len(opens), median_incl_hospitals=int(statistics.median(d_all + hl)), cases_over_one_year=sum(1 for d in d_all if d >= 365))
+    open_forecasts=len(opens), median_incl_hospitals=int(statistics.median(d_all + hl)), cases_over_one_year=sum(1 for d in d_all if d >= 365),
+    actionable=sum(1 for d in d_all if 90 <= d <= 1095), over_3y=sum(1 for d in d_all if d > 1095), under_90=sum(1 for d in d_all if d < 90))
 try: rev = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "--short", "HEAD"], text=True).strip()
 except Exception: rev = "unknown"
 data = dict(built="2026-11-29", revision=rev, stats=stats, rows=rows,

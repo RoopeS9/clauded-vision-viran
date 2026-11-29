@@ -17,9 +17,9 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.55; font-variation-settings: "wdth" 100;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-.wrap { max-width: 1040px; margin: 0 auto; padding-block: 48px 72px; display: grid; gap: 40px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 32px 72px; display: grid; gap: 28px; }
 h1, h2, h3 { margin: 0; text-wrap: balance; font-weight: 700; font-variation-settings: "wdth" 112; line-height: 1.15; }
-h1 { font-size: clamp(34px, 6vw, 56px); letter-spacing: -0.015em; max-width: 20ch; }
+h1 { font-size: clamp(34px, 6vw, 56px); letter-spacing: -0.015em; max-width: 30ch; }
 h2 { font-size: 28px; }
 h3 { font-size: 21px; }
 p { margin: 0; max-width: 68ch; }
@@ -28,8 +28,8 @@ a { color: var(--draft); text-underline-offset: 3px; }
 .fig { font-variation-settings: "wdth" 75; font-weight: 600; font-variant-numeric: tabular-nums; }
 header { display: grid; gap: 16px; }
 .lede { font-size: 19px; max-width: 62ch; }
-.diagram { border: 1px solid var(--line); padding: 24px; min-width: 0; }
-.diagram svg { display: block; width: 100%; height: auto; }
+.diagram { border: 1px solid var(--line); padding: 16px 24px; min-width: 0; }
+.diagram svg { display: block; width: 100%; max-width: 820px; height: auto; }
 .diagram .m { display: none; }
 .diagram text { fill: var(--ink); font-family: var(--font); font-size: 15px; font-variation-settings: "wdth" 100; }
 .diagram text.b { font-weight: 700; font-variation-settings: "wdth" 112; font-size: 17px; }
@@ -76,7 +76,7 @@ header { display: grid; gap: 16px; }
   </header>
 
   <section class="diagram" aria-label="How a reason becomes a checked forecast">
-    <svg class="d" viewBox="0 0 960 250" role="img" aria-label="Four reasons a buyer buys (Money, Change, Expiry, Intent) feed a rule, which writes a forecast, which code checks.">
+    <svg class="d" viewBox="0 0 960 240" role="img" aria-label="Four reasons a buyer buys (Money, Change, Expiry, Intent) feed a rule, which writes a forecast, which code checks.">
       <defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="var(--draft)" stroke-width="1.2"/></pattern></defs>
       <g>
         <rect class="fl" x="0" y="8" width="210" height="46"/><text class="b" x="12" y="28">Money</text><text class="s" x="12" y="45">someone was given funds</text>
@@ -86,10 +86,10 @@ header { display: grid; gap: 16px; }
       </g>
       <path class="ln" d="M210 31H250M210 91H250M210 151H250M210 211H250M250 31V211M250 121H300"/>
       <rect class="fr" x="300" y="81" width="170" height="80"/><text class="b" x="316" y="116">A  Rule</text><text class="s" x="316" y="138">when we see, we say</text>
-      <path class="ln" d="M470 121H540M470 113V129M540 113V129"/><text class="f" x="505" y="106" text-anchor="middle">written first</text>
-      <rect class="fr" x="540" y="81" width="170" height="80"/><text class="b" x="556" y="116">B  Forecast</text><text class="s" x="556" y="138">a window, a door, a light</text>
-      <path class="ln" d="M710 121H780M710 113V129M780 113V129"/><text class="f" x="745" y="106" text-anchor="middle">tenders appear</text>
-      <rect class="fr" x="780" y="81" width="170" height="80"/><text class="b" x="796" y="116">C  Check</text><text class="s" x="796" y="138">code marks right or wrong</text>
+      <path class="ln" d="M470 121H550M470 113V129M550 113V129"/><text class="f" x="510" y="106" text-anchor="middle">written first</text>
+      <rect class="fr" x="550" y="81" width="170" height="80"/><text class="b" x="566" y="116">B  Forecast</text><text class="s" x="566" y="138">a window, a door, a light</text>
+      <path class="ln" d="M720 121H810M720 113V129M810 113V129"/><text class="f" x="765" y="106" text-anchor="middle">tenders appear</text>
+      <rect class="fr" x="810" y="81" width="150" height="80"/><text class="b" x="822" y="116">C  Check</text><text class="s" x="822" y="138">code scores it</text>
       <rect class="hat" x="300" y="176" width="170" height="10"/><text class="s" x="300" y="206">Every rule is a card below.</text>
     </svg>
     <svg class="m" viewBox="0 0 340 440" role="img" aria-label="Four reasons a buyer buys feed a rule, which writes a forecast, which code checks.">

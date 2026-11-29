@@ -73,7 +73,7 @@ svg { display: block; width: 100%; height: auto; overflow: visible; }
 svg text { font-family: var(--font); fill: var(--mute); font-variation-settings: "wdth" 75; font-weight: 600; font-size: 15px; font-variant-numeric: tabular-nums; }
 svg text.ink { fill: var(--ink); }
 svg text.big { fill: var(--ink); font-weight: 800; font-size: 28px; }
-svg text.dr { fill: var(--draft); }
+svg text.dr { fill: var(--draft); paint-order: stroke; stroke: var(--paper); stroke-width: 4px; }
 svg text.st { fill: var(--stop); }
 .d-go { fill: var(--go); } .d-ln { fill: var(--line); } .d-dr { stroke: var(--draft); stroke-width: 1.2; }
 .d-wt { fill: var(--wait); }
@@ -342,7 +342,6 @@ svg text.st { fill: var(--stop); }
     function ln(x1_,y1,x2,y2,cls,st){var e=el("line",{x1:x1_,y1:y1,x2:x2,y2:y2});e.setAttribute("style",st||"stroke:var(--ink);stroke-width:1");return e}
     // axis with year ticks
     svg.appendChild(ln(x0,ya,x1,ya));
-    [[2025,1],[2026,1]].forEach(function(p){var xx=x(p[0],p[1],1);svg.appendChild(ln(xx,ya,xx,ya+6,0,"stroke:var(--line);stroke-width:1"))});
     // tested window: hatched band on the axis
     svg.appendChild(el("rect",{x:w0,y:134,width:w1-w0,height:ya-134-2,fill:"url(#hp_noodi)",style:"stroke:var(--draft);stroke-width:1"}));
     svg.appendChild(el("text",{x:b+10,y:126,"class":"dr"},"Tested window: the year before the building opens"));
@@ -358,7 +357,7 @@ svg text.st { fill: var(--stop); }
     svg.appendChild(el("text",{x:(a+b)/2,y:yD+24,"text-anchor":"middle"},"from the builder's news to the furniture tender"));
     // 43 days dimension line
     var yE=100;
-    svg.appendChild(ln(c,yE-8,c,134,0,"stroke:var(--line);stroke-width:1"));
+    svg.appendChild(ln(c,yE-8,c,yE+8,0,"stroke:var(--line);stroke-width:1"));
     svg.appendChild(ln(b,yE,c,yE));
     [b,c].forEach(function(xx){svg.appendChild(ln(xx-5,yE+5,xx+5,yE-5,0,"stroke:var(--ink);stroke-width:1.5"))});
     svg.appendChild(el("text",{x:c+12,y:yE+5,"class":"ink"},"43 days: what bidders got"));

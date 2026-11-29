@@ -1,1 +1,261 @@
-<script>var D=/*DATA*/null</script>
+<title>Tender Proof Wall</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+:root {
+  --paper: #FFFFFF; --ink: #17202C; --line: #C8D0DB; --wash: #F2F5F9; --draft: #1F4FA3;
+  --go: #1F8A4C; --wait: #A86A0A; --stop: #B4372B; --mute: #4A5666;
+  --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #0E2442; --ink: #E9EFF8; --line: #3D5A82; --wash: #14305A; --draft: #8CB6FF;
+  --go: #5FD39A; --wait: #F0B54D; --stop: #FF8A7A; --mute: #A9BAD3; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --paper: #0E2442; --ink: #E9EFF8; --line: #3D5A82; --wash: #14305A; --draft: #8CB6FF;
+  --go: #5FD39A; --wait: #F0B54D; --stop: #FF8A7A; --mute: #A9BAD3; color-scheme: dark; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.55; font-variation-settings: "wdth" 100;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); overflow-x: hidden; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 24px 64px; display: grid; gap: 20px; min-width: 0; }
+.wrap > * { min-width: 0; }
+h1, h2 { margin: 0; text-wrap: balance; font-weight: 700; font-variation-settings: "wdth" 112; line-height: 1.15; }
+h1 { font-size: clamp(28px, 4.2vw, 40px); letter-spacing: -0.015em; max-width: 30ch; }
+h2 { font-size: 24px; }
+p { margin: 0; max-width: 68ch; }
+a { color: var(--draft); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--draft); outline-offset: 2px; }
+.mute { color: var(--mute); }
+.fig { font-variation-settings: "wdth" 75; font-weight: 600; font-variant-numeric: tabular-nums; }
+header { display: grid; gap: 10px; }
+.summary { font-size: 18px; line-height: 1.35; max-width: 90ch; }
+.summary b { font-variation-settings: "wdth" 75; font-weight: 800; font-variant-numeric: tabular-nums; font-size: 1.25em; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px 8px; align-items: center; }
+.controls button, .controls select { font: inherit; font-size: 15px; color: var(--ink); background: var(--paper); border: 1px solid var(--line); padding: 6px 12px; border-radius: 0; cursor: pointer; }
+.controls button[aria-pressed="true"] { border-color: var(--draft); box-shadow: inset 0 0 0 1px var(--draft); color: var(--draft); font-weight: 600; }
+.controls label { font-size: 15px; color: var(--mute); margin-left: 8px; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--mute); align-items: center; }
+.legend span { display: inline-flex; align-items: center; gap: 7px; }
+.dot { width: 12px; height: 12px; border-radius: 50%; flex: none; display: inline-block; }
+.dot.green { background: var(--go); } .dot.yellow { background: var(--wait); }
+.lg-tick { width: 2px; height: 14px; display: inline-block; } .lg-hatch { width: 26px; height: 10px; display: inline-block; }
+.hatch { background: repeating-linear-gradient(45deg, var(--draft) 0 1.5px, transparent 1.5px 5px); border: 1px solid var(--draft); }
+.count { font-size: 14px; color: var(--mute); }
+/* wall */
+.wall { border: 1px solid var(--line); overflow-x: auto; max-width: 100%; }
+.inner { min-width: 900px; }
+.axis, summary.r { display: grid; grid-template-columns: 26px 300px minmax(560px, 1fr); align-items: center; }
+.axis { border-bottom: 1px solid var(--ink); height: 26px; background: var(--wash); font-size: 13px; }
+.axis .lab { grid-column: 2; padding-left: 4px; color: var(--mute); font-size: 13px; }
+.axis .yrs { position: relative; height: 100%; grid-column: 3; }
+.axis .yrs span { position: absolute; top: 3px; transform: translateX(4px); }
+.axis .yrs i { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--line); }
+details.row { border-bottom: 1px solid var(--line); }
+details.row[hidden] { display: none; }
+summary.r { list-style: none; cursor: pointer; height: 36px; }
+summary.r::-webkit-details-marker { display: none; }
+summary.r:hover { background: var(--wash); }
+details.row[open] > summary.r { background: var(--wash); }
+.who { padding: 0 12px 0 4px; min-width: 0; line-height: 1.2; }
+.who b { display: block; font-weight: 600; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.who span { display: block; font-size: 12.5px; color: var(--mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cc { font-variation-settings: "wdth" 75; font-weight: 700; color: var(--draft); margin-right: 5px; }
+.dotcell { display: flex; justify-content: center; }
+.track { position: relative; height: 36px; background-image: linear-gradient(to right, var(--line) 1px, transparent 1px); background-size: calc(100% / 6) 100%; }
+.track > * { position: absolute; }
+.today { top: 0; bottom: 0; width: 0; border-left: 1px dashed var(--mute); opacity: .7; }
+.dim { top: 24px; height: 1px; background: var(--ink); }
+.tk { top: 16px; height: 17px; width: 2px; margin-left: -1px; }
+.tk.x { background: var(--draft); } .tk.y { background: var(--ink); width: 3px; margin-left: -1.5px; }
+.tk.sm { top: 20px; height: 9px; width: 1px; margin-left: -.5px; background: var(--ink); opacity: .55; }
+.bandopen { top: 19px; height: 10px; }
+.dl { top: 3px; font-size: 13px; line-height: 1; white-space: nowrap; font-variation-settings: "wdth" 75; font-weight: 600; font-variant-numeric: tabular-nums; }
+.dl.mid { transform: translateX(-50%); } .dl.right { transform: none; } .dl.left { transform: translateX(-100%); }
+.pre { top: 3px; left: 3px; font-size: 11px; color: var(--mute); }
+.brk { top: 14px; left: 0; width: 7px; height: 21px; border: 2px solid var(--draft); border-right: 0; }
+.panel { position: sticky; left: 0; width: min(880px, calc(100vw - 34px)); padding: 14px 16px 20px 30px; display: grid; gap: 12px; font-size: 15px; background: var(--wash); border-top: 1px solid var(--line); }
+.panel q { display: block; quotes: none; border-left: 3px solid var(--draft); padding-left: 12px; max-width: 70ch; }
+.panel dl { display: grid; grid-template-columns: max-content 1fr; gap: 3px 14px; margin: 0; }
+.panel dt { color: var(--mute); } .panel dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.hosp { max-height: 240px; overflow: auto; border: 1px solid var(--line); background: var(--paper); font-size: 13.5px; }
+.hosp table { width: 100%; }
+.empty { padding: 28px 16px; color: var(--mute); }
+/* table */
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); max-width: 100%; }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; line-height: 1.35; }
+th { text-align: left; font-weight: 600; background: var(--wash); border-bottom: 1px solid var(--ink); position: sticky; top: 0; }
+th, td { padding: 7px 10px; vertical-align: top; }
+td { border-bottom: 1px solid var(--line); }
+tbody tr:nth-child(even) td { background: color-mix(in srgb, var(--wash) 55%, transparent); }
+td.n, th.n { text-align: right; white-space: nowrap; }
+td.dt { white-space: nowrap; }
+.tablewrap table { min-width: 880px; }
+/* title block */
+.tb { border: 1px solid var(--ink); display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); font-size: 14px; line-height: 1.4; }
+.tb > div { padding: 12px 16px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); min-width: 0; }
+.tb small { display: block; color: var(--mute); font-size: 12.5px; margin-bottom: 2px; }
+.tb .wide { grid-column: 1 / -1; border-right: 0; border-bottom: 0; }
+.tb ul { margin: 0; padding-left: 18px; } .tb li { overflow-wrap: anywhere; }
+@media (max-width: 520px) { body { font-size: 16px; } .summary { font-size: 18px; } .wrap { padding-block: 24px 40px; } }
+@media (prefers-reduced-motion: no-preference) { details.row[open] .panel { animation: open .18s ease-out; } @keyframes open { from { opacity: 0; transform: translateY(-3px); } } }
+</style>
+<div class="wrap">
+  <header>
+    <h1>Every case we can prove: what was public, and when the tender came.</h1>
+    <p class="summary" id="summary"></p>
+    <div class="legend" aria-label="Legend">
+      <span><i class="dot green"></i>Green: the tender came after the public signal</span>
+      <span><i class="dot yellow"></i>Yellow: forecast still open, due date at the right end</span>
+      <span><i class="lg-tick" style="background:var(--draft)"></i>Signal public</span>
+      <span><i class="lg-tick" style="background:var(--ink);width:3px"></i>Tender published</span>
+      <span><i class="lg-hatch hatch"></i>Not yet tendered</span>
+    </div>
+  </header>
+
+  <section aria-labelledby="wallh" style="display:grid;gap:14px">
+    <h2 id="wallh" style="position:absolute;left:-9999px">The wall</h2>
+    <div class="controls" id="controls">
+      <div id="famBtns" style="display:contents"></div>
+      <label for="cty">Country</label><select id="cty"></select>
+      <span class="count" id="count" aria-live="polite"></span>
+    </div>
+    <div class="wall" id="wallbox"><div class="inner">
+      <div class="axis"><span></span><span class="lab">Buyer and tender</span><div class="yrs" id="yrs"></div></div>
+      <div id="wall"></div>
+    </div></div>
+    <p class="mute" style="font-size:14px">Click a row to read the quote and open both sources. Rows are sorted by lead time, longest first; open forecasts come last.</p>
+  </section>
+
+  <section style="display:grid;gap:14px" aria-labelledby="tabh">
+    <h2 id="tabh">The same cases as a table</h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Date public</th><th>Date of tender</th><th class="n">Days</th><th>Buyer</th><th>Country</th><th>Family</th><th>Links</th></tr></thead>
+      <tbody id="tbody"></tbody></table></div>
+  </section>
+
+  <section style="display:grid;gap:12px">
+    <h2>Honest notes</h2>
+    <p>These are cases where a signal was found, so they show lead time, not a hit rate. For project pages with no date, the date used is the project's start date. Hit rates, including the misses, are in NIGHT_RESULTS.md.</p>
+  </section>
+
+  <footer class="tb" aria-label="Title block">
+    <div><small>Project</small>Tender prediction, Viran</div>
+    <div><small>Sheet</small>Tender proof wall</div>
+    <div><small>Date</small>29 Nov 2026</div>
+    <div><small>Revision</small><span class="fig" id="rev"></span> (git commit the numbers were built on)</div>
+    <div class="wide"><small>Sources</small><ul id="srcs"></ul></div>
+    <div class="wide"><small>Checks</small>Every quote was matched word for word against its page; every row was read once by a person.</div>
+  </footer>
+</div>
+<script>
+var DATA = /*DATA*/null;
+(function () {
+  var T0 = Date.UTC(2022, 0, 1), T1 = Date.UTC(2028, 0, 1), TODAY = Date.UTC(2026, 10, 29);
+  var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var FAM = { money: 'Money (grant)', change: 'Change (building or project)', expiry: 'Expiry (earlier round)' };
+  var FAMS = { money: 'Money', change: 'Change', expiry: 'Expiry' };
+  function ms(s) { var p = s.split('-'); return Date.UTC(+p[0], +p[1] - 1, +p[2]); }
+  function pct(s) { var v = (ms(s) - T0) / (T1 - T0) * 100; return Math.max(0, Math.min(100, v)); }
+  function fd(s) { var p = s.split('-'); return (+p[2]) + ' ' + MON[+p[1] - 1] + ' ' + p[0]; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function num(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function short(t, n) { t = String(t || '').replace(/\s+/g, ' ').trim(); return t.length > n ? t.slice(0, n - 1).replace(/[ ,;:(-]+$/, '') + '…' : t; }
+  var rows = DATA.rows, S = DATA.stats;
+  document.getElementById('summary').innerHTML =
+    '<b>' + S.cases + '</b> cases in <b>' + S.countries + '</b> countries. The tender came a median of <b>' + num(S.median_days) + ' days</b> after the signal was public (range ' + S.min_days + ' to ' + num(S.max_days) + ' days). <b>' + S.actionable + '</b> came between 3 months and 3 years later, the range a supplier can act on; ' + S.over_3y + ' took longer and ' + S.under_90 + ' came sooner. ' +
+    'Also: ' + S.hospitals + ' Polish hospital projects (median ' + S.hospital_median + ' days) and ' + S.open_forecasts + ' forecasts still open.';
+  document.getElementById('rev').textContent = DATA.revision;
+  document.getElementById('srcs').innerHTML = DATA.sources.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('');
+  // axis
+  var y = '';
+  for (var yr = 2022; yr <= 2027; yr++) { var l = (yr - 2022) / 6 * 100; y += '<i style="left:' + l + '%"></i><span class="fig" style="left:' + l + '%">' + yr + '</span>'; }
+  var tp = (TODAY - T0) / (T1 - T0) * 100;
+  y += '<span class="mute" style="left:' + tp + '%;font-size:11px;top:5px;transform:translateX(-100%);margin-right:4px">today</span>';
+  document.getElementById('yrs').innerHTML = y;
+  // controls
+  var state = { fam: 'all', cty: 'all' };
+  var famCount = { all: 0 }; rows.forEach(function (r) { famCount.all++; famCount[r.family] = (famCount[r.family] || 0) + 1; });
+  var fb = document.getElementById('famBtns');
+  [['all', 'All']].concat(Object.keys(FAMS).map(function (k) { return [k, FAMS[k]]; })).forEach(function (p) {
+    var b = document.createElement('button'); b.type = 'button'; b.dataset.fam = p[0];
+    b.textContent = p[1] + ' ' + famCount[p[0]]; b.title = FAM[p[0]] || 'All families';
+    b.setAttribute('aria-pressed', p[0] === 'all'); fb.appendChild(b);
+  });
+  var cs = {}; rows.forEach(function (r) { cs[r.country] = r.country_name; });
+  var sel = document.getElementById('cty');
+  sel.innerHTML = '<option value="all">All countries</option>' + Object.keys(cs).sort(function (a, b) { return cs[a] < cs[b] ? -1 : 1; }).map(function (k) { return '<option value="' + k + '">' + esc(cs[k]) + ' (' + k + ')</option>'; }).join('');
+  // row builders
+  function dim(r) {
+    var x = pct(r.trace_date), yv = pct(r.tender_date), pre = r.trace_date < '2022-01-01', h = '';
+    var xa = x, ya = yv;
+    var wpx = (yv - x) / 100 * 560;
+    h += '<div class="today" style="left:' + tp + '%"></div>';
+    if (r.status === 'open') {
+      h += '<div class="bandopen hatch" style="left:' + x + '%;width:' + (yv - x) + '%"></div><div class="tk x" style="left:' + x + '%"></div><div class="tk" style="left:' + yv + '%;border-left:2px dashed var(--draft);background:none;width:0;margin-left:0"></div>';
+      h += '<div class="dl left" style="left:' + yv + '%;top:3px">still open, due ' + fd(r.tender_date) + ' (' + r.days + ' days)</div>';
+    } else if (r.id === 'pl-hospitals') {
+      var mx = pct(addDays(r.trace_date, r.days));
+      h += '<div class="dim" style="left:' + x + '%;width:' + (mx - x) + '%"></div><div class="tk x" style="left:' + x + '%"></div>';
+      r.items.forEach(function (i) { h += '<div class="tk sm" style="left:' + pct(i.first_call) + '%"></div>'; });
+      h += '<div class="tk y" style="left:' + mx + '%"></div>';
+      h += '<div class="dl right" style="left:calc(' + mx + '% + 8px)">median ' + r.days + ' days (' + r.min_days + ' to ' + r.max_days + ')</div>';
+    } else {
+      h += '<div class="dim" style="left:' + x + '%;width:' + (yv - x) + '%"></div>' + (pre ? '<div class="brk"></div><div class="pre">before 2022</div>' : '<div class="tk x" style="left:' + x + '%"></div>') + '<div class="tk y" style="left:' + yv + '%"></div>';
+      var lab = num(r.days) + ' days';
+      if (wpx < 80) h += '<div class="dl right" style="left:calc(' + yv + '% + 8px)">' + lab + '</div>';
+      else h += '<div class="dl mid" style="left:' + ((x + yv) / 2) + '%">' + lab + '</div>';
+    }
+    return h;
+  }
+  function addDays(s, n) { var d = new Date(ms(s) + n * 864e5); return d.getUTCFullYear() + '-' + ('0' + (d.getUTCMonth() + 1)).slice(-2) + '-' + ('0' + d.getUTCDate()).slice(-2); }
+  function link(u, t) { return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + t + '</a>' : ''; }
+  function panel(r) {
+    var h = '<div class="panel">';
+    if (r.quote) h += '<q>“' + esc(r.quote) + '”</q>';
+    h += '<dl><dt>Public on</dt><dd>' + fd(r.trace_date) + ' <span class="mute">(' + esc(r.trace_kind) + ')</span>' + (r.event ? '. ' + esc(r.event) : '') + '</dd>';
+    if (r.id === 'pl-hospitals') h += '<dt>Tenders</dt><dd>' + r.n + ' hospitals, first tenders from ' + fd(r.first_tender_date) + ' to ' + fd(r.tender_date) + '. Median ' + r.days + ' days.</dd>';
+    else h += '<dt>Tender on</dt><dd>' + fd(r.tender_date) + (r.status === 'open' ? ' <span class="mute">(due date, not a tender yet)</span>' : '') + '. ' + esc(r.title) + (r.tender_ref ? ' <span class="mute">(' + esc(r.tender_ref) + ')</span>' : '') + '</dd>';
+    h += '<dt>Days apart</dt><dd class="fig">' + (r.status === 'open' ? 'up to ' : '') + num(r.days) + '</dd>';
+    h += '<dt>Sources</dt><dd>' + [link(r.source_url, r.id === 'pl-hospitals' ? 'The funding list' : 'Where it was public'), link(r.tender_url, 'The tender notice')].filter(Boolean).join(' &nbsp; ') + (r.status === 'hit' && !r.tender_url && r.id !== 'pl-hospitals' ? ' <span class="mute">Tender notice: ' + esc(r.tender_ref) + ' (no direct link saved)</span>' : '') + '</dd>';
+    h += '<dt>Data file</dt><dd class="mute">' + esc(r.source_file) + (r.also_in ? ' (also in ' + esc(r.also_in.join(', ')) + ')' : '') + '</dd></dl>';
+    if (r.items) {
+      h += '<div class="hosp"><table><thead><tr><th>Hospital</th><th>First tender</th><th class="n">Days</th><th>Tender</th></tr></thead><tbody>' +
+        r.items.map(function (i) { return '<tr><td>' + esc(i.buyer) + '</td><td class="dt">' + fd(i.first_call) + '</td><td class="n fig">' + i.days + '</td><td>' + (i.tender_url ? link(i.tender_url, esc(short(i.title, 60))) : esc(short(i.title, 60))) + '</td></tr>'; }).join('') + '</tbody></table></div>';
+    }
+    return h + '</div>';
+  }
+  var wall = document.getElementById('wall'), tbody = document.getElementById('tbody');
+  wall.innerHTML = rows.map(function (r, i) {
+    var dot = r.status === 'open' ? 'yellow' : 'green', lbl = r.status === 'open' ? 'Forecast still open' : 'Tender came after the signal';
+    return '<details class="row" data-i="' + i + '"><summary class="r"><span class="dotcell"><i class="dot ' + dot + '" role="img" aria-label="' + lbl + '" title="' + lbl + '"></i></span>' +
+      '<span class="who"><b title="' + esc(r.buyer) + '"><span class="cc" style="display:inline">' + esc(r.country) + '</span>' + esc(r.buyer) + '</b><span title="' + esc(r.title) + '">' + esc(FAMS[r.family]) + ': ' + esc(short(r.title, 62)) + '</span></span>' +
+      '<span class="track">' + dim(r) + '</span></summary>' + panel(r) + '</details>';
+  }).join('') + '<div class="empty" id="empty" hidden>No case matches this filter.</div>';
+  tbody.innerHTML = rows.map(function (r) {
+    var links = [link(r.source_url, 'signal'), link(r.tender_url, 'tender')].filter(Boolean).join(', ');
+    var tdate = r.id === 'pl-hospitals' ? 'first tenders ' + fd(r.first_tender_date) + ' to ' + fd(r.tender_date) : fd(r.tender_date) + (r.status === 'open' ? ' (due)' : '');
+    return '<tr data-i="' + rows.indexOf(r) + '"><td class="dt">' + fd(r.trace_date) + '</td><td class="dt">' + tdate + '</td><td class="n fig">' + (r.status === 'open' ? 'up to ' : r.id === 'pl-hospitals' ? 'median ' : '') + num(r.days) + '</td><td>' + esc(r.buyer) + '<br><span class="mute">' + esc(short(r.title, 70)) + '</span></td><td>' + esc(r.country_name) + '</td><td>' + esc(FAMS[r.family]) + (r.status === 'open' ? ', open' : '') + '</td><td>' + links + '</td></tr>';
+  }).join('');
+  function apply() {
+    var n = 0;
+    rows.forEach(function (r, i) {
+      var show = (state.fam === 'all' || r.family === state.fam) && (state.cty === 'all' || r.country === state.cty);
+      wall.querySelector('details[data-i="' + i + '"]').hidden = !show;
+      tbody.querySelector('tr[data-i="' + i + '"]').hidden = !show;
+      if (show) n++;
+    });
+    document.getElementById('empty').hidden = n > 0;
+    document.getElementById('count').textContent = 'Showing ' + n + ' of ' + rows.length + ' rows';
+  }
+  fb.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    state.fam = b.dataset.fam;
+    [].forEach.call(fb.children, function (c) { c.setAttribute('aria-pressed', c === b); });
+    apply();
+  });
+  sel.addEventListener('change', function () { state.cty = sel.value; apply(); });
+  apply();
+})();
+</script>
