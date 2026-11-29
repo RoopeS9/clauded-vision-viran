@@ -202,6 +202,10 @@ An earlier exploratory re-score with the interim `buying_route.py` fix (`cases/h
   live run 70 s of 90, quotes 29/29).
 - **One-picture explainer:** `demos/explainer/` (PNG + page; link below): six steps on Noodi, each with a plain sentence, the
   rule, the real evidence and why we chose it, plus the exam result.
+- **After 02:00 (details in `NIGHT_RESULTS.md`, `PIPELINE.md`):** research passes finished; automatic evidence finder (Parallel Task
+  API + word-for-word quote check) validated, 21/21 verified answers agree with the agents; completion dates checked (61 of 88 within
+  3 months); international TED test pre-registered but not powered (not run); Finnish hospital-equipment cases (97 named calls);
+  5 pitch forecasts with a same-day "not published yet" check (`forecasts/FORECASTS.md`); optional Parallel finder on the live page.
 - **The route the live page shows is still v2** (frozen; it drives the light). v3 is in `eval_v3/` and the explainer; for Noodi
   they differ (v2: office framework; v3: own open call, which matches the real lab-furniture call).
 
