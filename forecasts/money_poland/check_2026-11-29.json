@@ -1,0 +1,1446 @@
+[
+ {
+  "level": "OK I",
+  "lp": 46,
+  "hospital": "Bonifraterskie Centrum Medyczne",
+  "list_date": "2026-03-19",
+  "row": "46 Bonifraterskie Centrum Medyczne sp. z o.o. Modernizacja infrastruktury Poradni Kardiologicznej oraz Oddziału Chorób Wewnętrznych poprzez zakup specjalistycznych urządzeń medycznych niezbędnych do sprawowania opieki kardiologicznej w Bonifraterskim Centrum Medycznym Sp. z o.o. - Szpitalu Zakonu Bonifratrów św. Jana Grandego w Krakowie 1 832 279,49 1 972 331,73 1 832 279,49 pozytywna 58** tak",
+  "checked_utc": "2026-11-29T01:58+00:00",
+  "queries": [
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Bonifraterskie\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Bonifraterskie\" AND classification-cpv IN (33000000) AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Bonifraterskie\"",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Bonifraterskim\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Bonifraterskim\" AND classification-cpv IN (33000000) AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Bonifraterskim\"",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"BONIFRATERSKIE\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"BONIFRATERSKIE\" AND classification-cpv IN (33000000) AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"BONIFRATERSKIE\"",
+    "n": 0,
+    "error": null
+   }
+  ],
+  "ted_programme_hits": [],
+  "ted_programme_n": 0,
+  "ted_medical_n": 0,
+  "ted_medical_hits": [],
+  "buyer_ever_on_ted": 0,
+  "cached_programme_calls": [],
+  "already_published": false
+ },
+ {
+  "level": "OK I",
+  "lp": 58,
+  "hospital": "SP ZOZ MSWiA we Wrocławiu",
+  "list_date": "2026-03-19",
+  "row": "58 SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI WE WROCŁAWIU Modernizacja wyposażenia diagnostycznego w zakresie kardiologii w Ośrodku Koordynującym I poziomu przy SPZOZ MSWiA we Wrocławiu 1 781 379,06 1 924 865,00 1 781 379,06 pozytywna 57** tak",
+  "checked_utc": "2026-11-29T01:58+00:00",
+  "queries": [
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Wrocławiu\" AND buyer-name ~ \"Wewnętrznych\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Wrocławiu\" AND buyer-name ~ \"Wewnętrznych\" AND classification-cpv IN (33000000) AND publication-date >= 20260319",
+    "n": 32,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Wrocławiu\" AND buyer-name ~ \"Wewnętrznych\"",
+    "n": 169,
+    "error": null
+   },
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Wrocławiu\" AND buyer-name ~ \"MSWiA\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Wrocławiu\" AND buyer-name ~ \"MSWiA\" AND classification-cpv IN (33000000) AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Wrocławiu\" AND buyer-name ~ \"MSWiA\"",
+    "n": 188,
+    "error": null
+   }
+  ],
+  "ted_programme_hits": [],
+  "ted_programme_n": 0,
+  "ted_medical_n": 32,
+  "ted_medical_hits": [
+   {
+    "pub": "205391-2026",
+    "date": "2026-03-25",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej Ministerstwa Spraw Wewnętrznych i Administracji we Wrocławiu\"]}",
+    "title": "{\"hun\": \"Lengyelország – Ortopédiai implantátumok – Dostawa endoprotez kończyn górnych dla Oddziału Urazowo – Ortopedycznego\", \"lav\": \"Polija – Ortopēdiskie imp"
+   },
+   {
+    "pub": "223461-2026",
+    "date": "2026-04-01",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej Ministerstwa Spraw Wewnętrznych i Administracji we Wrocławiu\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawa rękawic diagnostycznych i chirurgicznych do Apteki Szpitalnej w podziale na zadania\", \"lav\": \"Polija – M"
+   },
+   {
+    "pub": "224734-2026",
+    "date": "2026-04-01",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej Ministerstwa Spraw Wewnętrznych i Administracji we Wrocławiu\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa videogastroskopu dla Pracowni Endoskopowej do Szpitala SP ZOZ MSWiA we Wrocławiu, przy ul. Ołbińskiej 32"
+   },
+   {
+    "pub": "240223-2026",
+    "date": "2026-04-09",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej Ministerstwa Spraw Wewnętrznych i Administracji we Wrocławiu\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa sprzętu medycznego do Szpitala SP ZOZ MSWiA we Wrocławiu, przy ul. Ołbińskiej 32\", \"lav\": \"Polija – Medi"
+   },
+   {
+    "pub": "292741-2026",
+    "date": "2026-04-29",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej Ministerstwa Spraw Wewnętrznych i Administracji we Wrocławiu\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa i montaż sprzętu medycznego, w ramach projektu pt. ,,Modernizacja wyposażenia diagnostycznego w zakresie"
+   },
+   {
+    "pub": "309251-2026",
+    "date": "2026-05-06",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej Ministerstwa Spraw Wewnętrznych i Administracji we Wrocławiu\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawa wyrobów medycznych dla ginekologii do Apteki Szpitalnej w podziale na zadania\", \"lav\": \"Polija – Medicīn"
+   },
+   {
+    "pub": "317886-2026",
+    "date": "2026-05-08",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej Ministerstwa Spraw Wewnętrznych i Administracji we Wrocławiu\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawa materiałów szewnych do Apteki Szpitalnej w podziale na zadania\", \"lav\": \"Polija – Medicīnas palīgmateriā"
+   },
+   {
+    "pub": "379202-2026",
+    "date": "2026-06-03",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej Ministerstwa Spraw Wewnętrznych i Administracji we Wrocławiu\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawa wyrobów medycznych (innych) w podziale na zadania\", \"lav\": \"Polija – Medicīnas palīgmateriāli – Dostawa "
+   },
+   {
+    "pub": "379811-2026",
+    "date": "2026-06-03",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej Ministerstwa Spraw Wewnętrznych i Administracji we Wrocławiu\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa sprzętu medycznego do Szpitala SP ZOZ MSWiA we Wrocławiu, przy ul. Ołbińskiej 32\", \"lav\": \"Polija – Medi"
+   },
+   {
+    "pub": "393383-2026",
+    "date": "2026-06-09",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej Ministerstwa Spraw Wewnętrznych i Administracji we Wrocławiu\"]}",
+    "title": "{\"hun\": \"Lengyelország – Gyógyszerészeti termékek – Dostawa leków, szczepionek, płynów infuzyjnych, surowców recepturowych oraz wyrobów medycznych do Apteki Szp"
+   }
+  ],
+  "buyer_ever_on_ted": 188,
+  "cached_programme_calls": [],
+  "already_published": false
+ },
+ {
+  "level": "OK I",
+  "lp": 108,
+  "hospital": "Szpital Powiatowy Gajda-Med (Pułtusk)",
+  "list_date": "2026-03-19",
+  "row": "108 SZPITAL POWIATOWY GAJDA-MED SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ Rozwój i modernizacja kardiologii Szpitala Powiatowego Gajda-Med sp. z o.o. - Przychodnia Rejonowa w Pułtusku 1 299 972,03 1 399 392,55 1 299 972,03 pozytywna 50** tak",
+  "checked_utc": "2026-11-29T01:58+00:00",
+  "queries": [
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Gajda\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Gajda\" AND classification-cpv IN (33000000) AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Gajda\"",
+    "n": 23,
+    "error": null
+   },
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"GAJDA-MED\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"GAJDA-MED\" AND classification-cpv IN (33000000) AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"GAJDA-MED\"",
+    "n": 23,
+    "error": null
+   },
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Pułtusku\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Pułtusku\" AND classification-cpv IN (33000000) AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Pułtusku\"",
+    "n": 18,
+    "error": null
+   }
+  ],
+  "ted_programme_hits": [],
+  "ted_programme_n": 0,
+  "ted_medical_n": 0,
+  "ted_medical_hits": [],
+  "buyer_ever_on_ted": 23,
+  "cached_programme_calls": [],
+  "already_published": false
+ },
+ {
+  "level": "OK I",
+  "lp": 126,
+  "hospital": "Brzeskie Centrum Medyczne (Brzeg)",
+  "list_date": "2026-03-19",
+  "row": "126 Brzeskie Centrum Medyczne Zakup sprzętu medycznego dla Brzeskiego Centrum Medycznego w Brzegu w celu poprawy jakości i efektywności opieki kardiologicznej. 1 280 687,69 1 379 607,44 1 280 687,69 pozytywna 47** tak",
+  "checked_utc": "2026-11-29T01:58+00:00",
+  "queries": [
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Brzeskie\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Brzeskie\" AND classification-cpv IN (33000000) AND publication-date >= 20260319",
+    "n": 17,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Brzeskie\"",
+    "n": 598,
+    "error": null
+   },
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Brzegu\" AND buyer-name ~ \"Centrum\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Brzegu\" AND buyer-name ~ \"Centrum\" AND classification-cpv IN (33000000) AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Brzegu\" AND buyer-name ~ \"Centrum\"",
+    "n": 9,
+    "error": null
+   }
+  ],
+  "ted_programme_hits": [],
+  "ted_programme_n": 0,
+  "ted_medical_n": 17,
+  "ted_medical_hits": [
+   {
+    "pub": "197634-2026",
+    "date": "2026-03-23",
+    "buyer": "{\"pol\": [\"Brzeskie Centrum Medyczne\"]}",
+    "title": "{\"hun\": \"Lengyelország – Nem vegyi egyszer használatos fogyóeszközök és hematológiai fogyóeszközök – Dostawa materiałów opatrunkowych, pieluchomajtek i środków "
+   },
+   {
+    "pub": "234388-2026",
+    "date": "2026-04-07",
+    "buyer": "{\"pol\": [\"BRZESKIE CENTRUM MEDYCZNE Samodzielny Publiczny Zakład Opieki\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Zakup sprzętu medycznego dla Brzeskiego Centrum Medycznego w Brzegu w celu poprawy jakości i efektywności opieki"
+   },
+   {
+    "pub": "281094-2026",
+    "date": "2026-04-24",
+    "buyer": "{\"pol\": [\"Brzeskie Centrum Medyczne\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawa zespoleń ortopedycznych dla Brzeskiego Centrum Medycznego w Brzegu.\", \"lav\": \"Polija – Medicīnas palīgma"
+   },
+   {
+    "pub": "281927-2026",
+    "date": "2026-04-24",
+    "buyer": "{\"pol\": [\"Brzeskie Centrum Medyczne\"]}",
+    "title": "{\"hun\": \"Lengyelország – Gyógyszerészeti termékek – Dostawa leków dla Brzeskiego Centrum Medycznego w Brzegu.\", \"lav\": \"Polija – Farmācijas izstrādājumi – Dosta"
+   },
+   {
+    "pub": "374791-2026",
+    "date": "2026-06-02",
+    "buyer": "{\"pol\": [\"BRZESKIE CENTRUM MEDYCZNE Samodzielny Publiczny Zakład Opieki\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Zakup sprzętu medycznego dla Brzeskiego Centrum Medycznego w Brzegu w celu poprawy jakości i efektywności opieki"
+   },
+   {
+    "pub": "535110-2026",
+    "date": "2026-08-03",
+    "buyer": "{\"pol\": [\"Brzeskie Centrum Medyczne\"]}",
+    "title": "{\"hun\": \"Lengyelország – Gyógyszerészeti termékek – Dostawa leków dla Brzeskiego Centrum Medycznego w Brzegu.\", \"lav\": \"Polija – Farmācijas izstrādājumi – Dosta"
+   },
+   {
+    "pub": "535242-2026",
+    "date": "2026-08-03",
+    "buyer": "{\"pol\": [\"Brzeskie Centrum Medyczne\"]}",
+    "title": "{\"hun\": \"Lengyelország – Gyógyszerészeti termékek – Dostawa leków dla Brzeskiego Centrum Medycznego w Brzegu.\", \"lav\": \"Polija – Farmācijas izstrādājumi – Dosta"
+   },
+   {
+    "pub": "540234-2026",
+    "date": "2026-08-04",
+    "buyer": "{\"pol\": [\"Brzeskie Centrum Medyczne\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawa odzieży i obłożeń operacyjnych dla Brzeskiego Centrum Medycznego w Brzegu.\", \"lav\": \"Polija – Medicīnas "
+   },
+   {
+    "pub": "543979-2026",
+    "date": "2026-08-06",
+    "buyer": "{\"pol\": [\"Brzeskie Centrum Medyczne\"]}",
+    "title": "{\"hun\": \"Lengyelország – Gyógyszerészeti termékek – Dostawa leków dla Brzeskiego Centrum Medycznego w Brzegu.\", \"lav\": \"Polija – Farmācijas izstrādājumi – Dosta"
+   },
+   {
+    "pub": "632413-2026",
+    "date": "2026-09-14",
+    "buyer": "{\"pol\": [\"Powiat Brzeski - Starostwo Powiatowe w Brzesku\"]}",
+    "title": "{\"hun\": \"Lengyelország – Tanítási berendezések – Dostawa i zakup pomocy dydaktycznych do pracowni zawodowych w ramach realizacji projektu „Wsparcie infrastruktu"
+   }
+  ],
+  "buyer_ever_on_ted": 598,
+  "cached_programme_calls": [],
+  "already_published": false
+ },
+ {
+  "level": "OK I",
+  "lp": 127,
+  "hospital": "SP ZZOZ w Płońsku",
+  "list_date": "2026-03-19",
+  "row": "127 Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej im. Marszałka Józefa Piłsudskiego w Płońsku (Zakład Świadczeń Szpitalnych) Rozwój infrastruktury w obszarze kardiologii w Szpitalu Powiatowym w Płońsku poprzez zakup urządzeń i wyrobów medycznych. 935 782,98 1 010 645,62 935 782,98 pozytywna 47** tak",
+  "checked_utc": "2026-11-29T01:58+00:00",
+  "queries": [
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Płońsku\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Płońsku\" AND classification-cpv IN (33000000) AND publication-date >= 20260319",
+    "n": 18,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Płońsku\"",
+    "n": 332,
+    "error": null
+   }
+  ],
+  "ted_programme_hits": [],
+  "ted_programme_n": 0,
+  "ted_medical_n": 18,
+  "ted_medical_hits": [
+   {
+    "pub": "198510-2026",
+    "date": "2026-03-23",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej im. Marszałka Józefa Piłsudskiego w Płońsku\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawy materiałów medycznych jednorazowego użytku\", \"lav\": \"Polija – Medicīnas palīgmateriāli – Dostawy materia"
+   },
+   {
+    "pub": "276011-2026",
+    "date": "2026-04-22",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej im. Marszałka Józefa Piłsudskiego w Płońsku\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawy materiałów medycznych jednorazowego użytku\", \"lav\": \"Polija – Medicīnas palīgmateriāli – Dostawy materia"
+   },
+   {
+    "pub": "404967-2026",
+    "date": "2026-06-12",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej im. Marszałka Józefa Piłsudskiego w Płońsku\"]}",
+    "title": "{\"hun\": \"Lengyelország – Injekciós oldatok – Dostawy płynów infuzyjnych i produktów do żywienia do i pozajelitowego\", \"lav\": \"Polija – Šķīdumi, kas paredzēti in"
+   },
+   {
+    "pub": "545089-2026",
+    "date": "2026-08-06",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej im. Marszałka Józefa Piłsudskiego w Płońsku\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawy materiałów medycznych jednorazowego użytku\", \"lav\": \"Polija – Medicīnas palīgmateriāli – Dostawy materia"
+   },
+   {
+    "pub": "548148-2026",
+    "date": "2026-08-07",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej im. Marszałka Józefa Piłsudskiego w Płońsku\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawy materiałów medycznych jednorazowego użytku\", \"lav\": \"Polija – Medicīnas palīgmateriāli – Dostawy materia"
+   },
+   {
+    "pub": "549066-2026",
+    "date": "2026-08-07",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej im. Marszałka Józefa Piłsudskiego w Płońsku\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawy materiałów medycznych jednorazowego użytku\", \"lav\": \"Polija – Medicīnas palīgmateriāli – Dostawy materia"
+   },
+   {
+    "pub": "559992-2026",
+    "date": "2026-08-12",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej im. Marszałka Józefa Piłsudskiego w Płońsku\"]}",
+    "title": "{\"hun\": \"Lengyelország – Vérvizsgálati reagensek – Dostawy odczynników do badań biochemicznych i immunochemicznych wraz z dzierżawą analizatorów do ww. badań\", "
+   },
+   {
+    "pub": "586921-2026",
+    "date": "2026-08-25",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej im. Marszałka Józefa Piłsudskiego w Płońsku\"]}",
+    "title": "{\"hun\": \"Lengyelország – Ortopédiai implantátumok – Dostawy implantów ortopedycznych i materiałów zużywalnych\", \"lav\": \"Polija – Ortopēdiskie implanti – Dostawy"
+   },
+   {
+    "pub": "628496-2026",
+    "date": "2026-09-11",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej im. Marszałka Józefa Piłsudskiego w Płońsku\"]}",
+    "title": "{\"hun\": \"Lengyelország – Ortopédiai implantátumok – Dostawy implantów ortopedycznych i materiałów zużywalnych\", \"lav\": \"Polija – Ortopēdiskie implanti – Dostawy"
+   },
+   {
+    "pub": "629381-2026",
+    "date": "2026-09-14",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej im. Marszałka Józefa Piłsudskiego w Płońsku\"]}",
+    "title": "{\"hun\": \"Lengyelország – Vérvizsgálati reagensek – Dostawy odczynników do badań biochemicznych i immunochemicznych wraz z dzierżawą analizatorów do ww. badań\", "
+   }
+  ],
+  "buyer_ever_on_ted": 332,
+  "cached_programme_calls": [],
+  "already_published": false
+ },
+ {
+  "level": "OK I",
+  "lp": 192,
+  "hospital": "SP ZOZ w Rypinie",
+  "list_date": "2026-03-19",
+  "row": "192 Samodzielny Publiczny Zakład Opieki Zdrowotnej w Rypinie Zakup sprzętu i wyposażenia na potrzeby sprawowania opieki kardiologicznej w SPZOZ Rypin 722 791,73 777 908,52 722 791,73 pozytywna 39** tak",
+  "checked_utc": "2026-11-29T01:58+00:00",
+  "queries": [
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Rypin\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Rypin\" AND classification-cpv IN (33000000) AND publication-date >= 20260319",
+    "n": 3,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Rypin\"",
+    "n": 101,
+    "error": null
+   },
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Rypinie\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260319",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Rypinie\" AND classification-cpv IN (33000000) AND publication-date >= 20260319",
+    "n": 3,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Rypinie\"",
+    "n": 101,
+    "error": null
+   }
+  ],
+  "ted_programme_hits": [],
+  "ted_programme_n": 0,
+  "ted_medical_n": 3,
+  "ted_medical_hits": [
+   {
+    "pub": "227714-2026",
+    "date": "2026-04-02",
+    "buyer": "{\"pol\": [\"SPZOZ RYPIN\"]}",
+    "title": "{\"hun\": \"Lengyelország – Ortopédiai implantátumok – DOSTAWA PROTEZ, IMPLATÓW ORAZ INNYCH WYROBÓW ORTOPEDYCZNYCH Z PODZIAŁEM NA 6 ZADAŃ\", \"lav\": \"Polija – Ortopē"
+   },
+   {
+    "pub": "266475-2026",
+    "date": "2026-04-20",
+    "buyer": "{\"pol\": [\"SPZOZ RYPIN\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa sprzętu i wyposażenia medycznego realizowanego w ramach projekt: ,, Rozwój Ambulatoryjnej Opieki Specjal"
+   },
+   {
+    "pub": "407921-2026",
+    "date": "2026-06-15",
+    "buyer": "{\"pol\": [\"SPZOZ RYPIN\"]}",
+    "title": "{\"hun\": \"Lengyelország – Különféle orvosi eszközök és készítmények – Dostawa produktów 1 x użytku z podziałem na 33 pakiety\", \"lav\": \"Polija – Dažādas medicīnis"
+   }
+  ],
+  "buyer_ever_on_ted": 101,
+  "cached_programme_calls": [],
+  "already_published": false
+ },
+ {
+  "level": "OK II",
+  "lp": 46,
+  "hospital": "SP ZOZ MSWiA w Rzeszowie",
+  "list_date": "2026-02-12",
+  "row": "46 Samodzielny Publiczny Zakład Opieki Zdrowotnej Ministerstwa Spraw Wewnętrznych i Administracji w Rzeszowie Poprawa dostępu oraz jakości opieki kardiologicznej w Samodzielnym Publicznym Zakładzie Opieki Zdrowotnej Ministerstwa Spraw Wewnętrznych i Administracji w Rzeszowie 20 000 000,00 22 386 276,10 20 000 000,00 pozytywna*** 81 tak",
+  "checked_utc": "2026-11-29T01:58+00:00",
+  "queries": [
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Rzeszowie\" AND buyer-name ~ \"Wewnętrznych\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260212",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Rzeszowie\" AND buyer-name ~ \"Wewnętrznych\" AND classification-cpv IN (33000000) AND publication-date >= 20260212",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Rzeszowie\" AND buyer-name ~ \"Wewnętrznych\"",
+    "n": 61,
+    "error": null
+   },
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Rzeszowie\" AND buyer-name ~ \"MSWiA\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260212",
+    "n": 5,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Rzeszowie\" AND buyer-name ~ \"MSWiA\" AND classification-cpv IN (33000000) AND publication-date >= 20260212",
+    "n": 29,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Rzeszowie\" AND buyer-name ~ \"MSWiA\"",
+    "n": 109,
+    "error": null
+   }
+  ],
+  "ted_programme_hits": [
+   {
+    "pub": "265768-2026",
+    "date": "2026-04-20",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa urządzeń medycznych oraz różnych sprzętów\", \"lav\": \"Polija – Medicīniskās ierīces – Dostawa urządzeń med"
+   },
+   {
+    "pub": "272293-2026",
+    "date": "2026-04-21",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa urządzeń i wyrobów medycznych oraz wyposażenia socjalno-bytowego\", \"lav\": \"Polija – Medicīniskās ierīces"
+   },
+   {
+    "pub": "273187-2026",
+    "date": "2026-04-22",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa sprzętu medycznego oraz systemów do diagnostyki i rehabilitacji kardiologicznej\", \"lav\": \"Polija – Medic"
+   },
+   {
+    "pub": "274356-2026",
+    "date": "2026-04-22",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa urządzeń i wyrobów medycznych oraz wyposażenia socjalno-bytowego\", \"lav\": \"Polija – Medicīniskās ierīces"
+   },
+   {
+    "pub": "339238-2026",
+    "date": "2026-05-18",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa zestawu do diagnostyki omdleń z ciągłym, nieinwazyjnym pomiarem ciśnienia tętniczego i możliwością testó"
+   }
+  ],
+  "ted_programme_n": 5,
+  "ted_medical_n": 29,
+  "ted_medical_hits": [
+   {
+    "pub": "109710-2026",
+    "date": "2026-02-16",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa urządzeń do endoskopii\", \"lav\": \"Polija – Medicīniskās ierīces – Dostawa urządzeń do endoskopii\", \"swe\":"
+   },
+   {
+    "pub": "115752-2026",
+    "date": "2026-02-18",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa angiografów wraz z niezbędnymi pracami dostosowawczo - adaptacyjnymi\", \"lav\": \"Polija – Medicīniskās ier"
+   },
+   {
+    "pub": "145072-2026",
+    "date": "2026-03-03",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Szívmasszázskészülékek – Dostawa urządzeń do wspomagania serca\", \"lav\": \"Polija – Sirds stimulēšanas ierīces – Dostawa urządzeń do wspo"
+   },
+   {
+    "pub": "151281-2026",
+    "date": "2026-03-04",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa łóżek\", \"lav\": \"Polija – Medicīniskās ierīces – Dostawa łóżek\", \"swe\": \"Polen – Medicinsk utrustning – D"
+   },
+   {
+    "pub": "157235-2026",
+    "date": "2026-03-06",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa angiografów wraz z niezbędnymi pracami dostosowawczo - adaptacyjnymi\", \"lav\": \"Polija – Medicīniskās ier"
+   },
+   {
+    "pub": "175909-2026",
+    "date": "2026-03-13",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa angiografów wraz z niezbędnymi pracami dostosowawczo - adaptacyjnymi\", \"lav\": \"Polija – Medicīniskās ier"
+   },
+   {
+    "pub": "181995-2026",
+    "date": "2026-03-17",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa angiografów wraz z niezbędnymi pracami dostosowawczo - adaptacyjnymi\", \"lav\": \"Polija – Medicīniskās ier"
+   },
+   {
+    "pub": "218821-2026",
+    "date": "2026-03-31",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa ultrasonografów\", \"lav\": \"Polija – Medicīniskās ierīces – Dostawa ultrasonografów\", \"swe\": \"Polen – Medi"
+   },
+   {
+    "pub": "224789-2026",
+    "date": "2026-04-01",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Szívmasszázskészülékek – Dostawa urządzeń do wspomagania serca\", \"lav\": \"Polija – Sirds stimulēšanas ierīces – Dostawa urządzeń do wspo"
+   },
+   {
+    "pub": "246093-2026",
+    "date": "2026-04-10",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Zakład Opieki Zdrowotnej MSWiA w Rzeszowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa angiografów wraz z niezbędnymi pracami dostosowawczo - adaptacyjnymi\", \"lav\": \"Polija – Medicīniskās ier"
+   }
+  ],
+  "buyer_ever_on_ted": 109,
+  "cached_programme_calls": [
+   {
+    "pub": "265768-2026",
+    "date": "2026-04-20",
+    "title": "Dostawa urządzeń medycznych oraz różnych sprzętów"
+   },
+   {
+    "pub": "272293-2026",
+    "date": "2026-04-21",
+    "title": "Dostawa urządzeń i wyrobów medycznych oraz wyposażenia socjalno-bytowego"
+   },
+   {
+    "pub": "273187-2026",
+    "date": "2026-04-22",
+    "title": "Dostawa sprzętu medycznego oraz systemów do diagnostyki i rehabilitacji kardiologicznej"
+   },
+   {
+    "pub": "274356-2026",
+    "date": "2026-04-22",
+    "title": "Dostawa urządzeń i wyrobów medycznych oraz wyposażenia socjalno-bytowego"
+   },
+   {
+    "pub": "339238-2026",
+    "date": "2026-05-18",
+    "title": "Dostawa zestawu do diagnostyki omdleń z ciągłym, nieinwazyjnym pomiarem ciśnienia tętniczego i możliwością testów autono"
+   }
+  ],
+  "already_published": true
+ },
+ {
+  "level": "OK II",
+  "lp": 89,
+  "hospital": "Szpital Wojewódzki w Bielsku-Białej",
+  "list_date": "2026-02-12",
+  "row": "89 Samodzielny Publiczny Zakład Opieki Zdrowotnej Szpital Wojewódzki w Bielsku - Białej Rozwój i modernizacja infrastruktury Szpitala Wojewódzkiego w Bielsku-Białej poprzez zakup sprzętu i aparatury medycznej dla Oddziału Kardiologicznego 11 243 074,50 12 147 689,70 11 190 574,50 pozytywna*** 69 tak",
+  "checked_utc": "2026-11-29T01:58+00:00",
+  "queries": [
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Bielsku-Białej\" AND buyer-name ~ \"Wojewódzki\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260212",
+    "n": 0,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Bielsku-Białej\" AND buyer-name ~ \"Wojewódzki\" AND classification-cpv IN (33000000) AND publication-date >= 20260212",
+    "n": 73,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Bielsku-Białej\" AND buyer-name ~ \"Wojewódzki\"",
+    "n": 821,
+    "error": null
+   },
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Bielsku-Białej\" AND buyer-name ~ \"Szpital\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260212",
+    "n": 2,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Bielsku-Białej\" AND buyer-name ~ \"Szpital\" AND classification-cpv IN (33000000) AND publication-date >= 20260212",
+    "n": 167,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Bielsku-Białej\" AND buyer-name ~ \"Szpital\"",
+    "n": 1721,
+    "error": null
+   }
+  ],
+  "ted_programme_hits": [
+   {
+    "pub": "160631-2026",
+    "date": "2026-03-09",
+    "buyer": "{\"pol\": [\"Beskidzkie Centrum Onkologii- Szpital Miejski im. Jana Pawła II w Bielsku-Białej.\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Rozwój i modernizacja infrastruktury w zakresie zakupu urządzeń medycznych dla Oddziału Kardiologii i Kardioonko"
+   },
+   {
+    "pub": "243712-2026",
+    "date": "2026-04-09",
+    "buyer": "{\"pol\": [\"Beskidzkie Centrum Onkologii- Szpital Miejski im. Jana Pawła II w Bielsku-Białej.\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Rozwój i modernizacja infrastruktury w zakresie zakupu urządzeń medycznych dla Oddziału Kardiologii i Kardioonko"
+   }
+  ],
+  "ted_programme_n": 2,
+  "ted_medical_n": 81,
+  "ted_medical_hits": [
+   {
+    "pub": "110084-2026",
+    "date": "2026-02-16",
+    "buyer": "{\"pol\": [\"Szpital Wojewódzki w Bielsku-Białej\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – 3/26 – Dostawa i montaż sprzętu i aparatury medycznej dla Oddziału Urologii i Onkologii Urologicznej i Centralne"
+   },
+   {
+    "pub": "111444-2026",
+    "date": "2026-02-17",
+    "buyer": "{\"pol\": [\"Szpital Wojewódzki w Bielsku-Białej\"]}",
+    "title": "{\"hun\": \"Lengyelország – Toalettpapír, zsebkendő, kéztörlő és szalvéta – „10/26 – Dostawa środków czystości i artykułów przemysłowych”\", \"lav\": \"Polija – Tualet"
+   },
+   {
+    "pub": "144769-2026",
+    "date": "2026-03-02",
+    "buyer": "{\"pol\": [\"Szpital Wojewódzki w Bielsku-Białej\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – 4/26 – Dostawa i montaż sprzętu i aparatury medycznej dla Oddziału Kardiologicznego oraz Pracowni Elektrofizjolo"
+   },
+   {
+    "pub": "160049-2026",
+    "date": "2026-03-09",
+    "buyer": "{\"pol\": [\"Szpital Wojewódzki w Bielsku-Białej\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – 4/26 – Dostawa i montaż sprzętu i aparatury medycznej dla Oddziału Kardiologicznego oraz Pracowni Elektrofizjolo"
+   },
+   {
+    "pub": "185071-2026",
+    "date": "2026-03-17",
+    "buyer": "{\"pol\": [\"Szpital Wojewódzki w Bielsku-Białej\"]}",
+    "title": "{\"hun\": \"Lengyelország – Angioplasztikai kellékek – 6/26 – Dostawa sprzętu endowaskularnego do zabiegów neuroradiologicznych\", \"lav\": \"Polija – Angioplastijas p"
+   },
+   {
+    "pub": "192006-2026",
+    "date": "2026-03-19",
+    "buyer": "{\"pol\": [\"Szpital Wojewódzki w Bielsku-Białej\"]}",
+    "title": "{\"hun\": \"Lengyelország – Ortopédiai implantátumok – „52/25 – Dostawa implantów i materiałów operacyjnych do zabiegów neurochirurgicznych”\", \"lav\": \"Polija – Ort"
+   },
+   {
+    "pub": "197424-2026",
+    "date": "2026-03-23",
+    "buyer": "{\"pol\": [\"Szpital Wojewódzki w Bielsku-Białej\"]}",
+    "title": "{\"hun\": \"Lengyelország – Toalettpapír, zsebkendő, kéztörlő és szalvéta – „10/26 – Dostawa środków czystości i artykułów przemysłowych”\", \"lav\": \"Polija – Tualet"
+   },
+   {
+    "pub": "211082-2026",
+    "date": "2026-03-27",
+    "buyer": "{\"pol\": [\"Szpital Wojewódzki w Bielsku-Białej\"]}",
+    "title": "{\"hun\": \"Lengyelország – Gyógyszerészeti termékek – 55/25 – Dostawa produktów leczniczych\", \"lav\": \"Polija – Farmācijas izstrādājumi – 55/25 – Dostawa produktów"
+   },
+   {
+    "pub": "211593-2026",
+    "date": "2026-03-27",
+    "buyer": "{\"pol\": [\"Szpital Wojewódzki w Bielsku-Białej\"]}",
+    "title": "{\"hun\": \"Lengyelország – Gyógyszerészeti termékek – 55/25 – Dostawa produktów leczniczych\", \"lav\": \"Polija – Farmācijas izstrādājumi – 55/25 – Dostawa produktów"
+   },
+   {
+    "pub": "235465-2026",
+    "date": "2026-04-07",
+    "buyer": "{\"pol\": [\"Szpital Wojewódzki w Bielsku-Białej\"]}",
+    "title": "{\"hun\": \"Lengyelország – Toalettpapír, zsebkendő, kéztörlő és szalvéta – „10/26 – Dostawa środków czystości i artykułów przemysłowych”\", \"lav\": \"Polija – Tualet"
+   }
+  ],
+  "buyer_ever_on_ted": 1721,
+  "cached_programme_calls": [
+   {
+    "pub": "160631-2026",
+    "date": "2026-03-09",
+    "title": "Rozwój i modernizacja infrastruktury w zakresie zakupu urządzeń medycznych dla Oddziału Kardiologii i Kardioonkologii Be"
+   },
+   {
+    "pub": "243712-2026",
+    "date": "2026-04-09",
+    "title": "Rozwój i modernizacja infrastruktury w zakresie zakupu urządzeń medycznych dla Oddziału Kardiologii i Kardioonkologii Be"
+   }
+  ],
+  "already_published": true
+ },
+ {
+  "level": "OK II",
+  "lp": 94,
+  "hospital": "5 Wojskowy Szpital Kliniczny z Polikliniką (Kraków)",
+  "list_date": "2026-02-12",
+  "row": "94 5 Wojskowy Szpital Kliniczny z Polikliniką SPZOZ w Krakowie Doposażenie infrastruktury 5 Wojskowego Szpitala Klinicznego z Polikliniką – Samodzielnego Publicznego Zakładu Opieki Zdrowotnej w Krakowie w zakresie leczenia kardiologicznego 19 999 999,97 21 599 483,43 19999999,97 pozytywna*** 66 tak",
+  "checked_utc": "2026-11-29T01:58+00:00",
+  "queries": [
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"5\" AND buyer-name ~ \"Wojskowy\" AND buyer-name ~ \"Szpital\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20260212",
+    "n": 18,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"5\" AND buyer-name ~ \"Wojskowy\" AND buyer-name ~ \"Szpital\" AND classification-cpv IN (33000000) AND publication-date >= 20260212",
+    "n": 191,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"5\" AND buyer-name ~ \"Wojskowy\" AND buyer-name ~ \"Szpital\"",
+    "n": 1454,
+    "error": null
+   }
+  ],
+  "ted_programme_hits": [
+   {
+    "pub": "237083-2026",
+    "date": "2026-04-08",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Poliklinika SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Különféle orvosi eszközök és készítmények – Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności zgodn"
+   },
+   {
+    "pub": "269902-2026",
+    "date": "2026-04-21",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Poliklinika SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Különféle orvosi eszközök és készítmények – Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności II zg"
+   },
+   {
+    "pub": "277571-2026",
+    "date": "2026-04-23",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Poliklinika SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Különféle orvosi eszközök és készítmények – Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności zgodn"
+   },
+   {
+    "pub": "301876-2026",
+    "date": "2026-05-04",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Poliklinika SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Különféle orvosi eszközök és készítmények – Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności II zg"
+   },
+   {
+    "pub": "316853-2026",
+    "date": "2026-05-08",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Poliklinika SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Különféle orvosi eszközök és készítmények – Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności III z"
+   },
+   {
+    "pub": "322916-2026",
+    "date": "2026-05-11",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Poliklinika SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Különféle orvosi eszközök és készítmények – Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności II zg"
+   },
+   {
+    "pub": "324038-2026",
+    "date": "2026-05-12",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Poliklinika SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Angiográfiai eszközök – Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności IV zgodnie z załącznikiem"
+   },
+   {
+    "pub": "344783-2026",
+    "date": "2026-05-20",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Poliklinika SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Különféle orvosi eszközök és készítmények – Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności III z"
+   },
+   {
+    "pub": "354594-2026",
+    "date": "2026-05-26",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Poliklinika SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Különféle orvosi eszközök és készítmények – Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności II zg"
+   },
+   {
+    "pub": "358683-2026",
+    "date": "2026-05-27",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Poliklinika SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Angiográfiai eszközök – Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności IV zgodnie z załącznikiem"
+   }
+  ],
+  "ted_programme_n": 18,
+  "ted_medical_n": 50,
+  "ted_medical_hits": [
+   {
+    "pub": "106633-2026",
+    "date": "2026-02-13",
+    "buyer": "{\"pol\": [\"5. Wojskowy Szpital Kliniczny z Polikliniką, Samodzielny Publiczny Zakład Opieki Zdrowotnej\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – dostawy materiałów okulistycznych\", \"lav\": \"Polija – Medicīnas palīgmateriāli – dostawy materiałów okulistycznyc"
+   },
+   {
+    "pub": "107304-2026",
+    "date": "2026-02-16",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Polikliniką SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawy materiałów okulistycznych\", \"lav\": \"Polija – Medicīnas palīgmateriāli – Dostawy materiałów okulistycznyc"
+   },
+   {
+    "pub": "111502-2026",
+    "date": "2026-02-17",
+    "buyer": "{\"pol\": [\"5. Wojskowy Szpital Kliniczny z Polikliniką, Samodzielny Publiczny Zakład Opieki Zdrowotnej\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – dostawy materiałów okulistycznych\", \"lav\": \"Polija – Medicīnas palīgmateriāli – dostawy materiałów okulistycznyc"
+   },
+   {
+    "pub": "111727-2026",
+    "date": "2026-02-17",
+    "buyer": "{\"pol\": [\"5. Wojskowy Szpital Kliniczny z Polikliniką, Samodzielny Publiczny Zakład Opieki Zdrowotnej\"]}",
+    "title": "{\"hun\": \"Lengyelország – Antiszeptikumok és fertőtlenítő szerek – dostawy materiałów do dezynfekcji\", \"lav\": \"Polija – Antiseptiskie un dezinfekcijas līdzekļi –"
+   },
+   {
+    "pub": "115966-2026",
+    "date": "2026-02-18",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Polikliniką SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawy materiałów okulistycznych\", \"lav\": \"Polija – Medicīnas palīgmateriāli – Dostawy materiałów okulistycznyc"
+   },
+   {
+    "pub": "117808-2026",
+    "date": "2026-02-19",
+    "buyer": "{\"pol\": [\"5. Wojskowy Szpital Kliniczny z Polikliniką, Samodzielny Publiczny Zakład Opieki Zdrowotnej\"]}",
+    "title": "{\"hun\": \"Lengyelország – Nem vegyi egyszer használatos fogyóeszközök és hematológiai fogyóeszközök – Dostawy obłożeń operacyjnych\", \"lav\": \"Polija – Vienreizlie"
+   },
+   {
+    "pub": "127257-2026",
+    "date": "2026-02-23",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Polikliniką SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawy materiałów do dezynfekcji\", \"lav\": \"Polija – Medicīnas palīgmateriāli – Dostawy materiałów do dezynfekcj"
+   },
+   {
+    "pub": "128413-2026",
+    "date": "2026-02-24",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Polikliniką SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Gyógyszerészeti termékek – Dostawy płynów infuzyjnych\", \"lav\": \"Polija – Farmācijas izstrādājumi – Dostawy płynów infuzyjnych\", \"swe\": "
+   },
+   {
+    "pub": "142292-2026",
+    "date": "2026-03-02",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Poliklinika SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Különféle orvosi eszközök és készítmények – dostawa sprzętu medycznego cz. VI w ramach KPO\", \"lav\": \"Polija – Dažādas medicīniskās ierī"
+   },
+   {
+    "pub": "151218-2026",
+    "date": "2026-03-04",
+    "buyer": "{\"pol\": [\"5 Wojskowy Szpital Kliniczny z Poliklinika SP ZOZ w Krakowie\"]}",
+    "title": "{\"hun\": \"Lengyelország – Különféle orvosi eszközök és készítmények – dostawa sprzętu medycznego cz. VI w ramach KPO\", \"lav\": \"Polija – Dažādas medicīniskās ierī"
+   }
+  ],
+  "buyer_ever_on_ted": 1454,
+  "cached_programme_calls": [
+   {
+    "pub": "133410-2026",
+    "date": "2026-02-25",
+    "title": "Dostawa sprzętu medycznego w ramach realizacji projektu pn. „Rozwój i modernizacja infrastruktury 105 Kresowego Szpitala"
+   },
+   {
+    "pub": "195124-2026",
+    "date": "2026-03-20",
+    "title": "Dostawa sprzętu medycznego w ramach realizacji projektu pn. „Rozwój i modernizacja infrastruktury 105 Kresowego Szpitala"
+   },
+   {
+    "pub": "237083-2026",
+    "date": "2026-04-08",
+    "title": "Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności zgodnie z załącznikiem nr 1 do SWZ"
+   },
+   {
+    "pub": "269902-2026",
+    "date": "2026-04-21",
+    "title": "Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności II zgodnie z załącznikiem nr 1 do "
+   },
+   {
+    "pub": "277571-2026",
+    "date": "2026-04-23",
+    "title": "Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności zgodnie z załącznikiem nr 1 do SWZ"
+   },
+   {
+    "pub": "301876-2026",
+    "date": "2026-05-04",
+    "title": "Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności II zgodnie z załącznikiem nr 1 do "
+   },
+   {
+    "pub": "316853-2026",
+    "date": "2026-05-08",
+    "title": "Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności III zgodnie z załącznikiem nr 1 do"
+   },
+   {
+    "pub": "322916-2026",
+    "date": "2026-05-11",
+    "title": "Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności II zgodnie z załącznikiem nr 1 do "
+   },
+   {
+    "pub": "324038-2026",
+    "date": "2026-05-12",
+    "title": "Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności IV zgodnie z załącznikiem nr 1 do "
+   },
+   {
+    "pub": "344783-2026",
+    "date": "2026-05-20",
+    "title": "Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności III zgodnie z załącznikiem nr 1 do"
+   },
+   {
+    "pub": "358683-2026",
+    "date": "2026-05-27",
+    "title": "Dostawa sprzętu medycznego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności IV zgodnie z załącznikiem nr 1 do "
+   }
+  ],
+  "already_published": true
+ },
+ {
+  "level": "OK III",
+  "lp": 23,
+  "hospital": "Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp.",
+  "list_date": "2025-12-03",
+  "row": "23 Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp. spółka z ograniczoną odpowiedzialnością Zakup i wymiana specjalistycznego sprzętu medycznego na potrzeby komórek medycznych Szpitala udzielających świadczeń zdrowotnych z zakresu kardiologii i kardiochirurgii. 30 000 000,00 32 967 445,42 18 331 750,38 pozytywna 37 tak",
+  "checked_utc": "2026-11-29T01:58+00:00",
+  "queries": [
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Gorzowie\" AND buyer-name ~ \"Wielospecjalistyczny\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20251203",
+    "n": 1,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Gorzowie\" AND buyer-name ~ \"Wielospecjalistyczny\" AND classification-cpv IN (33000000) AND publication-date >= 20251203",
+    "n": 76,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Gorzowie\" AND buyer-name ~ \"Wielospecjalistyczny\"",
+    "n": 579,
+    "error": null
+   },
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Gorzowie\" AND buyer-name ~ \"Szpital\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20251203",
+    "n": 1,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Gorzowie\" AND buyer-name ~ \"Szpital\" AND classification-cpv IN (33000000) AND publication-date >= 20251203",
+    "n": 76,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Gorzowie\" AND buyer-name ~ \"Szpital\"",
+    "n": 585,
+    "error": null
+   }
+  ],
+  "ted_programme_hits": [
+   {
+    "pub": "303684-2026",
+    "date": "2026-05-04",
+    "buyer": "{\"pol\": [\"Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp. sp. z o.o.\"]}",
+    "title": "{\"hun\": \"Lengyelország – Diagnosztikai röntgenrendszerek – Zakup i wymiana specjalistycznego sprzętu medycznego na potrzeby komórek medycznych Szpitala udzielaj"
+   }
+  ],
+  "ted_programme_n": 1,
+  "ted_medical_n": 50,
+  "ted_medical_hits": [
+   {
+    "pub": "806699-2025",
+    "date": "2025-12-04",
+    "buyer": "{\"pol\": [\"Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp. Spółka z ograniczoną odpowiedzialnością\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawa sprzętu medycznego jednorazowego użytku na potrzeby Pracowni Elektrofizologii\", \"lav\": \"Polija – Medicīn"
+   },
+   {
+    "pub": "822717-2025",
+    "date": "2025-12-11",
+    "buyer": "{\"pol\": [\"Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp. Spółka z ograniczoną odpowiedzialnością\"]}",
+    "title": "{\"hun\": \"Lengyelország – Szívműködést (keringést) támogató eszközök – Dostawa sprzętu do przezskórnej implantacji zastawki aortalnej (TAVI)\", \"lav\": \"Polija – S"
+   },
+   {
+    "pub": "843334-2025",
+    "date": "2025-12-18",
+    "buyer": "{\"pol\": [\"Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp. sp. z o.o.\"]}",
+    "title": "{\"hun\": \"Lengyelország – Testápoló termékek – Dostawa środków czystości na potrzeby WSzW sp. z o.o. w Gorzowie Wlkp.\", \"lav\": \"Polija – Higiēnas preces – Dostaw"
+   },
+   {
+    "pub": "859204-2025",
+    "date": "2025-12-23",
+    "buyer": "{\"pol\": [\"Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp. Spółka z ograniczoną odpowiedzialnością\"]}",
+    "title": "{\"hun\": \"Lengyelország – Laboratóriumi reagensek – Dostawa odczynników i materiałów zużywalnych wraz z dzierżawą analizatorów do oznaczeń PCR RT\", \"lav\": \"Polij"
+   },
+   {
+    "pub": "16460-2026",
+    "date": "2026-01-12",
+    "buyer": "{\"pol\": [\"Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp. Spółka z ograniczoną odpowiedzialnością\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawa sprzętu medycznego jednorazowego użytku na potrzeby Pracowni Elektrofizologii\", \"lav\": \"Polija – Medicīn"
+   },
+   {
+    "pub": "18563-2026",
+    "date": "2026-01-12",
+    "buyer": "{\"pol\": [\"Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp. Spółka z ograniczoną odpowiedzialnością\"]}",
+    "title": "{\"hun\": \"Lengyelország – Sterilizáló-, fertőtlenítő- és egészségügyi eszközök – Dostawa, instalacja i uruchomienie urządzeń do centralnej sterylizacji\", \"lav\": "
+   },
+   {
+    "pub": "24650-2026",
+    "date": "2026-01-14",
+    "buyer": "{\"pol\": [\"Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp. Spółka z ograniczoną odpowiedzialnością\"]}",
+    "title": "{\"hun\": \"Lengyelország – Képalkotó berendezés orvosi, fogászati és állatorvosi használatra – Dostawa aparatury medycznej wraz z modernizacją pomieszczeń\", \"lav\""
+   },
+   {
+    "pub": "26998-2026",
+    "date": "2026-01-15",
+    "buyer": "{\"pol\": [\"Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp. sp. z o.o.\"]}",
+    "title": "{\"hun\": \"Lengyelország – Testápoló termékek – Dostawa środków czystości na potrzeby WSzW sp. z o.o. w Gorzowie Wlkp.\", \"lav\": \"Polija – Higiēnas preces – Dostaw"
+   },
+   {
+    "pub": "28814-2026",
+    "date": "2026-01-15",
+    "buyer": "{\"pol\": [\"Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp. Spółka z ograniczoną odpowiedzialnością\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawa sprzętu medycznego jednorazowego użytku na potrzeby Pracowni Elektrofizologii\", \"lav\": \"Polija – Medicīn"
+   },
+   {
+    "pub": "30816-2026",
+    "date": "2026-01-16",
+    "buyer": "{\"pol\": [\"Wielospecjalistyczny Szpital Wojewódzki w Gorzowie Wlkp. Spółka z ograniczoną odpowiedzialnością\"]}",
+    "title": "{\"hun\": \"Lengyelország – Laboratóriumi reagensek – Dostawa odczynników i materiałów zużywalnych wraz z dzierżawą analizatorów do oznaczeń PCR RT\", \"lav\": \"Polij"
+   }
+  ],
+  "buyer_ever_on_ted": 585,
+  "cached_programme_calls": [],
+  "already_published": true
+ },
+ {
+  "level": "OK III",
+  "lp": 24,
+  "hospital": "Mazowiecki Szpital Specjalistyczny (Radom)",
+  "list_date": "2025-12-03",
+  "row": "24 Mazowiecki Szpital Specjalistyczny Sp. z o.o. Poprawa jakości oraz dostępu do opieki kardiologicznej świadczonej w Mazowieckim Szpitalu Specjalistycznym Sp. z o.o. w Radomiu 21 962 042,81 24 880 391,27 21 962 042,81 pozytywna 36 tak",
+  "checked_utc": "2026-11-29T01:58+00:00",
+  "queries": [
+   {
+    "kind": "programme",
+    "query": "buyer-name ~ \"Mazowiecki\" AND buyer-name ~ \"Specjalistyczny\" AND FT ~ (\"KPOD.07.02\") AND publication-date >= 20251203",
+    "n": 35,
+    "error": null
+   },
+   {
+    "kind": "medical",
+    "query": "buyer-name ~ \"Mazowiecki\" AND buyer-name ~ \"Specjalistyczny\" AND classification-cpv IN (33000000) AND publication-date >= 20251203",
+    "n": 271,
+    "error": null
+   },
+   {
+    "kind": "ever",
+    "query": "buyer-name ~ \"Mazowiecki\" AND buyer-name ~ \"Specjalistyczny\"",
+    "n": 1641,
+    "error": null
+   }
+  ],
+  "ted_programme_hits": [
+   {
+    "pub": "807731-2025",
+    "date": "2025-12-05",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim\"]}",
+    "title": "{\"hun\": \"Lengyelország – Sterilizálóberendezés – Dostawa sprzętu medycznego – Sterylizator plazmowy\", \"lav\": \"Polija – Sterilizators – Dostawa sprzętu medyczneg"
+   },
+   {
+    "pub": "98647-2026",
+    "date": "2026-02-11",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – DOSTAWA SPRZĘTU MEDYCZNEGO – ANGIOGRAF, LAMPY, KOLUMNY DLA SZPITALA ZACHODNIEGO W GRODZISKU MAZOWIECKIM.\", \"lav\""
+   },
+   {
+    "pub": "136271-2026",
+    "date": "2026-02-26",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim\"]}",
+    "title": "{\"hun\": \"Lengyelország – Sterilizálóberendezés – Dostawa sprzętu medycznego – Sterylizator plazmowy\", \"lav\": \"Polija – Sterilizators – Dostawa sprzętu medyczneg"
+   },
+   {
+    "pub": "136937-2026",
+    "date": "2026-02-26",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa sprzętu medycznego – 9 pakietów\", \"lav\": \"Polija – Medicīniskās ierīces – Dostawa sprzętu medycznego – 9"
+   },
+   {
+    "pub": "143652-2026",
+    "date": "2026-03-02",
+    "buyer": "{\"pol\": [\"Mazowiecki Szpital Specjalistyczny Sp. z o. o.\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – MODERNIZACJA I DOPOSAŻENIE ZAKŁADU HEMODYNAMIKI I INTERWENCJI SERCOWO-NACZYNIOWEJ MAZOWIECKIEGO SZPITALA SPECJAL"
+   },
+   {
+    "pub": "144389-2026",
+    "date": "2026-03-02",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa sprzętu medycznego – 9 pakietów\", \"lav\": \"Polija – Medicīniskās ierīces – Dostawa sprzętu medycznego – 9"
+   },
+   {
+    "pub": "153752-2026",
+    "date": "2026-03-05",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim\"]}",
+    "title": "{\"hun\": \"Lengyelország – Sterilizáló-, fertőtlenítő- és egészségügyi eszközök – Dostawa sprzętu medycznego – Sterylizator parowy i Myjnia dezynfektor\", \"lav\": \""
+   },
+   {
+    "pub": "156880-2026",
+    "date": "2026-03-06",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – DOSTAWA SPRZĘTU MEDYCZNEGO – ANGIOGRAF, LAMPY, KOLUMNY DLA SZPITALA ZACHODNIEGO W GRODZISKU MAZOWIECKIM.\", \"lav\""
+   },
+   {
+    "pub": "170936-2026",
+    "date": "2026-03-12",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa sprzętu medycznego – 9 pakietów\", \"lav\": \"Polija – Medicīniskās ierīces – Dostawa sprzętu medycznego – 9"
+   },
+   {
+    "pub": "198160-2026",
+    "date": "2026-03-23",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa sprzętu medycznego - aparaty do USG, aparaty do znieczulenia, nóż ultradźwiękowy , tor wizyjny, system s"
+   }
+  ],
+  "ted_programme_n": 35,
+  "ted_medical_n": 50,
+  "ted_medical_hits": [
+   {
+    "pub": "804340-2025",
+    "date": "2025-12-04",
+    "buyer": "{\"pol\": [\"Mazowiecki Szpital Specjalistyczny Sp. z o. o.\"]}",
+    "title": "{\"hun\": \"Lengyelország – Nem vegyi egyszer használatos fogyóeszközök és hematológiai fogyóeszközök – Dostawę preparatów do higieny rąk, dezynfekcji skóry, cewni"
+   },
+   {
+    "pub": "804717-2025",
+    "date": "2025-12-04",
+    "buyer": "{\"pol\": [\"Mazowiecki Szpital Specjalistyczny im. dr. Józefa Psarskiego w Ostrołęce\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi fogyóeszközök – Dostawa implantów do endoprotez pierwotnych i rewizyjnych bioder i kolan, endoprotez jednoprzedziałowych kolan o"
+   },
+   {
+    "pub": "806782-2025",
+    "date": "2025-12-04",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim\"]}",
+    "title": "{\"hun\": \"Lengyelország – Gyógyszerészeti termékek – Dostawy leków\", \"lav\": \"Polija – Farmācijas izstrādājumi – Dostawy leków\", \"swe\": \"Polen – Läkemedel – Dosta"
+   },
+   {
+    "pub": "807731-2025",
+    "date": "2025-12-05",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim\"]}",
+    "title": "{\"hun\": \"Lengyelország – Sterilizálóberendezés – Dostawa sprzętu medycznego – Sterylizator plazmowy\", \"lav\": \"Polija – Sterilizators – Dostawa sprzętu medyczneg"
+   },
+   {
+    "pub": "821645-2025",
+    "date": "2025-12-11",
+    "buyer": "{\"pol\": [\"Mazowiecki Szpital Specjalistyczny im. dr. Józefa Psarskiego w Ostrołęce\"]}",
+    "title": "{\"hun\": \"Lengyelország – Műtőtermi készülékek és műszerek – Dostawa asortymentu i materiałów medycznych do zabiegów laparoskopowych dla Bloku Operacyjnego.\", \"l"
+   },
+   {
+    "pub": "821966-2025",
+    "date": "2025-12-11",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim\"]}",
+    "title": "{\"hun\": \"Lengyelország – Gyógyszerészeti termékek – Dostawy leków\", \"lav\": \"Polija – Farmācijas izstrādājumi – Dostawy leków\", \"swe\": \"Polen – Läkemedel – Dosta"
+   },
+   {
+    "pub": "844696-2025",
+    "date": "2025-12-18",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Dostawa dwóch zestawów pomp infuzyjnych i dostawa cyfrowego aparatu RTG wraz z montażem, instalacją, uruchomieni"
+   },
+   {
+    "pub": "846271-2025",
+    "date": "2025-12-19",
+    "buyer": "{\"pol\": [\"Mazowiecki Szpital Specjalistyczny im. dr. Józefa Psarskiego w Ostrołęce\"]}",
+    "title": "{\"hun\": \"Lengyelország – Orvosi felszerelések – Zakup sprzętu do rehabilitacji leczniczej dla pacjentów onkologicznych w ramach realizacji programu wieloletnieg"
+   },
+   {
+    "pub": "853461-2025",
+    "date": "2025-12-22",
+    "buyer": "{\"pol\": [\"Mazowiecki Szpital Specjalistyczny im. dr. Józefa Psarskiego w Ostrołęce\"]}",
+    "title": "{\"hun\": \"Lengyelország – Defibrillátor – Dostawa implantowalnych stymulatorów serca, kardiowerterów – defibrylatorów oraz akcesoria do implantacji,\", \"lav\": \"Po"
+   },
+   {
+    "pub": "868999-2025",
+    "date": "2025-12-31",
+    "buyer": "{\"pol\": [\"Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim\"]}",
+    "title": "{\"hun\": \"Lengyelország – Gyógyszerészeti termékek – Dostawy leków\", \"lav\": \"Polija – Farmācijas izstrādājumi – Dostawy leków\", \"swe\": \"Polen – Läkemedel – Dosta"
+   }
+  ],
+  "buyer_ever_on_ted": 1641,
+  "cached_programme_calls": [
+   {
+    "pub": "807731-2025",
+    "date": "2025-12-05",
+    "title": "Dostawa sprzętu medycznego – Sterylizator plazmowy"
+   },
+   {
+    "pub": "98647-2026",
+    "date": "2026-02-11",
+    "title": "DOSTAWA SPRZĘTU MEDYCZNEGO – ANGIOGRAF, LAMPY, KOLUMNY DLA SZPITALA ZACHODNIEGO W GRODZISKU MAZOWIECKIM."
+   },
+   {
+    "pub": "136937-2026",
+    "date": "2026-02-26",
+    "title": "Dostawa sprzętu medycznego – 9 pakietów"
+   },
+   {
+    "pub": "144389-2026",
+    "date": "2026-03-02",
+    "title": "Dostawa sprzętu medycznego – 9 pakietów"
+   },
+   {
+    "pub": "153752-2026",
+    "date": "2026-03-05",
+    "title": "Dostawa sprzętu medycznego – Sterylizator parowy i Myjnia dezynfektor"
+   },
+   {
+    "pub": "156880-2026",
+    "date": "2026-03-06",
+    "title": "DOSTAWA SPRZĘTU MEDYCZNEGO – ANGIOGRAF, LAMPY, KOLUMNY DLA SZPITALA ZACHODNIEGO W GRODZISKU MAZOWIECKIM."
+   },
+   {
+    "pub": "170936-2026",
+    "date": "2026-03-12",
+    "title": "Dostawa sprzętu medycznego – 9 pakietów"
+   },
+   {
+    "pub": "198160-2026",
+    "date": "2026-03-23",
+    "title": "Dostawa sprzętu medycznego - aparaty do USG, aparaty do znieczulenia, nóż ultradźwiękowy , tor wizyjny, system stereotak"
+   },
+   {
+    "pub": "206893-2026",
+    "date": "2026-03-25",
+    "title": "Dostawa łóżek szpitalnych, materaców, szafek przyłóżkowych dla Szpitala Zachodniego w Grodzisku Mazowieckim"
+   },
+   {
+    "pub": "210440-2026",
+    "date": "2026-03-26",
+    "title": "Dostawa sprzętu medycznego – 9 pakietów"
+   },
+   {
+    "pub": "220260-2026",
+    "date": "2026-03-31",
+    "title": "Dostawa sprzętu medycznego – 10 pakietów"
+   },
+   {
+    "pub": "230525-2026",
+    "date": "2026-04-03",
+    "title": "Dostawa sprzętu medycznego – Sterylizator parowy i Myjnia dezynfektor"
+   },
+   {
+    "pub": "246014-2026",
+    "date": "2026-04-10",
+    "title": "Dostawa sprzętu medycznego – system elektrofizjologiczny, aparat USG, aparat RTG, aparaty do telemetrii, moduły do kapno"
+   },
+   {
+    "pub": "248766-2026",
+    "date": "2026-04-13",
+    "title": "Dostawa różnego sprzętu medycznego– 6 pakietów"
+   },
+   {
+    "pub": "253863-2026",
+    "date": "2026-04-14",
+    "title": "Dostawa sprzętu medycznego – 10 pakietów"
+   },
+   {
+    "pub": "261992-2026",
+    "date": "2026-04-16",
+    "title": "Dostawa sprzętu medycznego - aparaty do USG, aparaty do znieczulenia, nóż ultradźwiękowy , tor wizyjny, system stereotak"
+   },
+   {
+    "pub": "292816-2026",
+    "date": "2026-04-29",
+    "title": "Dostawa sprzętu medycznego – 10 pakietów"
+   },
+   {
+    "pub": "309021-2026",
+    "date": "2026-05-06",
+    "title": "Dostawa sprzętu medycznego – system elektrofizjologiczny, aparat USG, aparat RTG, aparaty do telemetrii, moduły do kapno"
+   },
+   {
+    "pub": "310088-2026",
+    "date": "2026-05-06",
+    "title": "Dostawa różnego sprzętu medycznego– 6 pakietów"
+   },
+   {
+    "pub": "350367-2026",
+    "date": "2026-05-22",
+    "title": "Dostawa oprogramowania do integracji aparatury medycznej na bloku operacyjnym wraz modułem zarządzania salami, niezbędny"
+   },
+   {
+    "pub": "359890-2026",
+    "date": "2026-05-27",
+    "title": "Doposażenie Oddziału Kardiologii Inwazyjnej oraz Oddziału Kardiologicznego i Pracowni Elektrofizjologii - 4 pakiety"
+   }
+  ],
+  "already_published": true
+ }
+]

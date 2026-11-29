@@ -51,3 +51,7 @@ A forecast counts as right if a furniture call or a club-order decision for the 
 
 ## Flag: a club at the end of its first term
 Monetra Oulu's joint loose-furniture framework "Irtokalusteiden hankinta" (Hilma EF-12969; Pohjois-Pohjanmaan hyvinvointialue and Iin kunta are named parties) ends its first term on **30 Nov 2026** and may be extended by two one-year options to 30 Nov 2028. On 29 Nov no new furniture call by Monetra is in TED or Hilma, so an extension is likely; if not, a new call. Cards 3 and 4 assume the club continues. Our club check read only the first term (a known limit, now listed in NIGHT_RESULTS).
+
+## Money, Poland (hospital equipment): no open forecast left
+
+From grant lists instead of buildings: the Polish health ministry's cardiology funding lists. The big projects added in the list updates have all tendered already (inside the rule's window); the small ones are invisible on TED. Details and the check: `forecasts/money_poland/RESULT.md`.
