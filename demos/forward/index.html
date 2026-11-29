@@ -1,0 +1,252 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+  .fl { display: flex; flex-direction: column; gap: var(--cds-gap-xl); max-width: 1100px; }
+  .fl h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+  .fl h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; text-wrap: balance; }
+  .fl p { margin: 0; max-width: 68ch; line-height: 1.5; }
+  .fl-lede { font-size: var(--cds-font-size-heading); line-height: 1.45; }
+  .fl-lede b, .fl-num { font-variant-numeric: tabular-nums; }
+  .fl-muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .fl-section { display: flex; flex-direction: column; gap: var(--cds-gap-md); min-width: 0; }
+  .fl-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-lg); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .fl-legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .fl-sw { width: 14px; height: 8px; border-radius: 2px; display: inline-block; background: var(--cds-chart-muted); }
+  .fl-sw-today { width: 2px; height: 14px; border-radius: 0; background: var(--color-fg); }
+  .fl-chart { position: relative; min-height: 420px; min-width: 0; }
+  .fl-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .fl-chart text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+  .fl-tip { position: absolute; pointer-events: none; max-width: 320px; background: var(--cds-surface-popover); border: 1px solid var(--cds-border);
+            box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md);
+            font-size: var(--cds-font-size-caption); line-height: 1.4; z-index: 2; }
+  .fl-tip strong { display: block; font-size: var(--cds-font-size-body); }
+  .fl-tip q { color: var(--cds-text-secondary); display: block; margin-top: 4px; }
+  .fl-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-xl); }
+  .fl-bars { min-height: 150px; position: relative; }
+  .fl-funnel { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-height: 180px; }
+  .fl-frow { display: grid; grid-template-columns: 3.5em 1fr; gap: var(--cds-gap-sm); align-items: baseline; }
+  .fl-frow .fl-num { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-heading); text-align: right; }
+  .fl-tablewrap { overflow-x: auto; max-height: 520px; overflow-y: auto; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+  .fl-table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); }
+  .fl-table th, .fl-table td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+  .fl-table th { position: sticky; top: 0; background: var(--color-panel); font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+  .fl-table td.fl-date { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .fl-pill { display: inline-block; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--color-border-line); white-space: nowrap; }
+  .fl-pill.is-green { border-color: var(--color-ok); color: var(--color-ok); }
+  .fl-pill.is-yellow { border-color: var(--color-warn); color: var(--color-warn); }
+  .fl details { max-width: 72ch; }
+  .fl details p { margin-top: var(--cds-gap-sm); }
+</style>
+
+<div class="fl">
+  <header class="fl-section" id="top">
+    <h1>The Forward List</h1>
+    <p class="fl-lede" id="lede">
+      Of <b data-draw="cards" data-source="summary" data-field="cards" data-row="0">—</b> public buildings under construction in Finland
+      with a confirmed opening date, <b data-draw="open-total" data-source="summary" data-field="open_total" data-row="0">—</b> have not
+      published a furniture call yet. For <b data-draw="open-now" data-source="summary" data-field="open_now" data-row="0">—</b> of them the
+      buying window, the year before the building opens, is open today; for
+      <b data-draw="later" data-source="summary" data-field="later" data-row="0">—</b> it opens later.
+    </p>
+    <p class="fl-muted">Made on 29 Nov 2026 from every construction notice in Hilma, Finland's procurement register, with no person in the loop.
+      The window rule (the year before opening) passed a locked test on 32 earlier purchases: 22 inside.</p>
+  </header>
+
+  <section class="fl-section" id="timeline-section">
+    <h2>Each bar is one building's furniture window, coloured by how the buyer is expected to buy</h2>
+    <div class="fl-legend" id="legend">
+      <span><i class="fl-sw" data-door="0"></i>Club order (framework)</span>
+      <span><i class="fl-sw" data-door="1"></i>Order in a DPS</span>
+      <span><i class="fl-sw" data-door="2"></i>Own open call</span>
+      <span><i class="fl-sw"></i>Not known</span>
+      <span><i class="fl-sw fl-sw-today"></i>Today</span>
+    </div>
+    <div class="fl-chart dash-skeleton" id="timeline" data-draw="timeline" data-source="forward"></div>
+    <p class="fl-muted">Sorted by when the window opens. Faded bars already have a named furniture call. Point at a bar for the building, its buyer and the sentence its opening date comes from.</p>
+  </section>
+
+  <div class="fl-two">
+    <section class="fl-section" id="doors-section">
+      <h2>How the open forecasts will buy</h2>
+      <div class="fl-bars dash-skeleton" id="doors" data-draw="doors" data-source="bydoor"></div>
+      <p class="fl-muted">From the buyer's own purchase history and the clubs it belongs to (frozen rules). A club order usually leaves no public call: the visible event is the buyer's order decision.</p>
+    </section>
+    <section class="fl-section" id="funnel-section">
+      <h2>From notices to forecasts</h2>
+      <div class="fl-funnel dash-skeleton" id="funnel" data-draw="funnel" data-source="funnel"></div>
+    </section>
+  </div>
+
+  <section class="fl-section" id="check-section">
+    <h2>How right are the opening dates?</h2>
+    <p>Read by hand on a random sample of cards, the opening sentence really states when the building opens in
+      <b data-draw="chk-right" data-source="checks" data-field="right" data-row="0">—</b> of
+      <b data-draw="chk-n" data-source="checks" data-field="n" data-row="0">—</b>. The misses are contract periods copied from tender
+      aggregators, a heating and plumbing deadline, and a sentence without a year. A filter for them failed its own test and was not used.</p>
+  </section>
+
+  <section class="fl-section" id="table-section">
+    <h2>All buildings</h2>
+    <div class="fl-tablewrap">
+      <table class="fl-table" data-source="forward" data-row-key="unit_id">
+        <thead><tr>
+          <th data-field="building">Building</th><th data-field="type">Type</th><th data-field="buyer">Buyer</th>
+          <th data-field="opens">Opens</th><th data-field="window_start">Window from</th><th data-field="light">Light</th>
+          <th data-field="door">Door</th><th data-field="status">Status</th><th data-field="quote">Opening date says</th>
+        </tr></thead>
+        <tbody data-draw="table"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details id="method">
+    <summary>How the list is made</summary>
+    <p>Construction notices (CPV 45) for schools, daycares, libraries, health and care buildings and rescue stations are grouped into buildings
+      with the same rules as our study population. An evidence finder then asks, for each building, when it will be completed or taken into use;
+      an answer counts only if its quote is found word for word on the page it cites. The window is the year before that date. The door comes
+      from rules frozen in git before our exam. Every card is scored later: right if the first furniture purchase naming the building falls
+      inside its window.</p>
+  </details>
+</div>
+
+<script>
+  const DOORS = ['Club order (framework)', 'Order in a DPS', 'Own open call', 'Not known'];
+  function doorColor(d) {
+    const i = DOORS.indexOf(d);
+    return i >= 0 && i < 3 ? dash.colors[i] : 'var(--cds-chart-muted)';
+  }
+  document.querySelectorAll('.fl-sw[data-door]').forEach((el) => { el.style.background = dash.colors[+el.dataset.door]; });
+
+  const today = () => d3.utcDay.floor(new Date());
+  const iso = d3.utcFormat('%Y-%m-%d');
+  const nice = d3.utcFormat('%-d %b %Y');
+  const parse = d3.utcParse('%Y-%m-%d');
+
+  dash.calc('summary', {
+    title: 'Summary counts',
+    description: 'Cards, open forecasts, and how many of those have their window open on the day the page is read.',
+    inputs: ['forward'],
+    fn: (forward) => {
+      const t = iso(today());
+      const open = forward.filter((r) => r.status === 'Open forecast');
+      return [{ cards: forward.length, open_total: open.length,
+                open_now: open.filter((r) => r.window_start <= t && t <= r.window_end).length,
+                later: open.filter((r) => r.window_start > t).length }];
+    }
+  });
+  dash.calc('bydoor', {
+    title: 'Open forecasts by door',
+    description: 'Open forecasts counted by the frozen route rule\'s door.',
+    inputs: ['forward'],
+    fn: (forward) => DOORS.map((door) => ({ door, count: forward.filter((r) => r.status === 'Open forecast' && r.door === door).length }))
+  });
+
+  function drawNumber(name, source, field) {
+    dash.draw(name, (el) => {
+      const s = dash.data(source);
+      el.classList.toggle('dash-skeleton', s.status === 'loading');
+      el.textContent = s.status === 'ok' && s.data.length ? d3.format(',')(s.data[0][field]) : '—';
+    });
+  }
+  drawNumber('cards', 'summary', 'cards');
+  drawNumber('open-total', 'summary', 'open_total');
+  drawNumber('open-now', 'summary', 'open_now');
+  drawNumber('later', 'summary', 'later');
+  drawNumber('chk-right', 'checks', 'right');
+  drawNumber('chk-n', 'checks', 'n');
+
+  dash.draw('timeline', (el) => {
+    const s = dash.data('forward');
+    el.classList.toggle('dash-skeleton', s.status === 'loading');
+    if (s.status !== 'ok') { el.textContent = s.status === 'error' ? 'The building list did not load.' : '—'; return; }
+    el.replaceChildren();
+    const rows = s.data.slice().sort((a, b) => d3.ascending(a.window_start, b.window_start) || d3.ascending(a.building, b.building));
+    const W = Math.max(280, el.clientWidth), m = { t: 8, r: 12, b: 28, l: 12 };
+    const step = W < 500 ? 6 : 8, bar = step - 2;
+    const H = m.t + rows.length * step + m.b;
+    const t0 = d3.min(rows, (r) => parse(r.window_start)), t1 = d3.max(rows, (r) => parse(r.window_end));
+    const x = d3.scaleUtc().domain([d3.utcMonth.floor(d3.min([t0, today()])), d3.utcMonth.ceil(t1)]).range([m.l, W - m.r]);
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+      .attr('aria-label', `Furniture windows of ${rows.length} buildings on a time line, coloured by door, with today marked.`);
+    const ticks = x.ticks(W < 500 ? d3.utcYear.every(1) : d3.utcMonth.every(6));
+    svg.append('g').selectAll('line').data(ticks).join('line')
+      .attr('x1', (d) => x(d)).attr('x2', (d) => x(d)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data(ticks).join('text')
+      .attr('x', (d) => x(d)).attr('y', H - m.b + 18).attr('text-anchor', 'middle')
+      .text((d) => d.getUTCMonth() === 0 ? d3.utcFormat('%Y')(d) : d3.utcFormat('%b')(d));
+    const g = svg.append('g');
+    g.selectAll('rect').data(rows).join('rect')
+      .attr('x', (r) => x(parse(r.window_start))).attr('y', (r, i) => m.t + i * step)
+      .attr('width', (r) => Math.max(2, x(parse(r.window_end)) - x(parse(r.window_start)))).attr('height', bar).attr('rx', 2)
+      .style('fill', (r) => doorColor(r.door)).style('opacity', (r) => r.status === 'Open forecast' ? 1 : 0.3);
+    const tx = x(today());
+    svg.append('line').attr('x1', tx).attr('x2', tx).attr('y1', m.t - 4).attr('y2', H - m.b).style('stroke', 'var(--color-fg)').style('stroke-width', 2);
+    svg.append('text').attr('x', tx + 4).attr('y', m.t + 8).text('Today').style('fill', 'var(--color-fg)');
+    const tip = d3.select(el).append('div').attr('class', 'fl-tip').attr('hidden', true);
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', rows.length * step)
+      .style('fill', 'transparent')
+      .on('pointermove', (ev) => {
+        const [px, py] = d3.pointer(ev, svg.node());
+        const sc = el.clientWidth / W;
+        const i = Math.max(0, Math.min(rows.length - 1, Math.floor((py - m.t) / step)));
+        const r = rows[i];
+        tip.attr('hidden', null); tip.node().replaceChildren();
+        tip.append('strong').text(r.building);
+        tip.append('div').text(`${r.type}, ${r.buyer}`);
+        tip.append('div').text(`Opens ${nice(parse(r.opens))}. Window ${nice(parse(r.window_start))} to ${nice(parse(r.window_end))}.`);
+        tip.append('div').text(`${r.door}. ${r.status}.`);
+        tip.append('q').text(r.quote);
+        const left = Math.min(px * sc + 12, el.clientWidth - 330);
+        tip.style('left', `${Math.max(0, left)}px`).style('top', `${py * sc + 12}px`);
+      })
+      .on('pointerleave', () => tip.attr('hidden', true));
+  });
+
+  dash.draw('doors', (el) => {
+    const s = dash.data('bydoor');
+    el.classList.toggle('dash-skeleton', s.status === 'loading');
+    if (s.status !== 'ok') { el.textContent = s.status === 'error' ? 'The counts did not load.' : '—'; return; }
+    el.replaceChildren();
+    const rows = s.data, W = Math.max(260, el.clientWidth), rowH = 30;
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${rows.length * rowH}`).attr('role', 'img')
+      .attr('aria-label', 'Open forecasts by door: ' + rows.map((r) => `${r.door} ${r.count}`).join(', '));
+    const labelW = 160, x = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.count) || 1]).range([0, W - labelW - 40]);
+    const g = svg.selectAll('g').data(rows).join('g').attr('transform', (r, i) => `translate(0,${i * rowH})`);
+    g.append('text').attr('x', 0).attr('y', rowH / 2 + 4).text((r) => r.door);
+    g.append('rect').attr('x', labelW).attr('y', 7).attr('height', rowH - 14).attr('rx', 2)
+      .attr('width', (r) => Math.max(2, x(r.count))).style('fill', (r) => doorColor(r.door));
+    g.append('text').attr('x', (r) => labelW + x(r.count) + 6).attr('y', rowH / 2 + 4).text((r) => r.count)
+      .style('fill', 'var(--color-fg)').attr('data-source', 'bydoor').attr('data-field', 'count').attr('data-where', (r) => 'door=' + encodeURIComponent(r.door));
+  });
+
+  dash.draw('funnel', (el) => {
+    const s = dash.data('funnel');
+    el.classList.toggle('dash-skeleton', s.status === 'loading');
+    if (s.status !== 'ok') { el.textContent = s.status === 'error' ? 'The steps did not load.' : '—'; return; }
+    el.replaceChildren(...s.data.map((r, i) => {
+      const row = document.createElement('div'); row.className = 'fl-frow';
+      const n = document.createElement('span'); n.className = 'fl-num'; n.textContent = d3.format(',')(+r.count);
+      n.dataset.source = 'funnel'; n.dataset.field = 'count'; n.dataset.row = String(i);
+      const t = document.createElement('span'); t.textContent = r.step;
+      row.append(n, t); return row;
+    }));
+  });
+
+  dash.draw('table', (tb) => {
+    const s = dash.data('forward');
+    if (s.status !== 'ok') { tb.replaceChildren(); return; }
+    const rows = s.data.slice().sort((a, b) => d3.ascending(a.window_start, b.window_start));
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.unit_id);
+      const cell = (txt, cls) => { const td = document.createElement('td'); if (cls) td.className = cls; td.textContent = txt; return td; };
+      const light = document.createElement('td'); const pill = document.createElement('span');
+      pill.className = 'fl-pill is-' + r.light; pill.textContent = r.light === 'green' ? 'Green' : r.light === 'yellow' ? 'Yellow' : r.light; light.append(pill);
+      const q = document.createElement('td');
+      if (/^https?:\/\//.test(r.source_url)) { const a = document.createElement('a'); a.href = r.source_url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.quote; q.append(a); }
+      else q.textContent = r.quote;
+      tr.append(cell(r.building), cell(r.type), cell(r.buyer), cell(nice(parse(r.opens)), 'fl-date'), cell(nice(parse(r.window_start)), 'fl-date'),
+                light, cell(r.door), cell(r.status), q);
+      return tr;
+    }));
+  });
+</script>

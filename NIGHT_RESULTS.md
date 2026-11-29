@@ -84,7 +84,7 @@ Re-run the check before going on stage: `python -m forecasts.make_forecasts && p
 
 ## Actions only the team can take
 1. **Share** the artifact links from their Share menu (they are private): explainer https://claude.ai/artifact/Gnm3o96uZzbGXwgmZKRwjc,
-   scorecard https://claude.ai/artifact/X7sWsEWCkK19wf9h9YQ9YS, proof page, pipeline demo, field guide (links in `HANDOFF.md`).
+   scorecard https://claude.ai/artifact/X7sWsEWCkK19wf9h9YQ9YS, forward list https://claude.ai/artifact/Y4VYjunuPS1Bcj1dGU3pC2, proof page, pipeline demo, field guide (links in `HANDOFF.md`).
 2. **Pick a host** and deploy the live page (`live/README.md`; Docker image verified; set `LIVE_USER`, `LIVE_PASSWORD`,
    `ANTHROPIC_API_KEY`, `HILMA_API_KEY`, optional `PARALLEL_API_KEY`).
 3. `sources/` (the coach session's branch `claude/eager-rubin-rqejup`) is already merged into this branch. **Submit** on the hub; merge `claude/relaxed-bell-y0v3nl` into `main` if wanted (freeze tags couldn't be pushed from the cloud

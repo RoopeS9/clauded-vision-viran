@@ -47,6 +47,8 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | **One-picture explainer** (six steps on Noodi, rule + evidence + why, exam result) | https://claude.ai/artifact/Gnm3o96uZzbGXwgmZKRwjc (source: `demos/explainer/`, PNG `demos/explainer/explainer.png`) |
 | Test scorecard (every test, incl. the eval_v3 night run) | https://claude.ai/artifact/X7sWsEWCkK19wf9h9YQ9YS (source: `demos/diagnosis/test-scorecard.html`) |
 
+- **The Forward List** (dashboard: every public building under construction, its furniture window on a time line, door, table): https://claude.ai/artifact/Y4VYjunuPS1Bcj1dGU3pC2
+
 ## Pitch (5–10 min)
 
 1. **Ongelma** (20–30 s): by publication the spec is written. 36% of contracts in the data get one bid; across the EU bidders per procedure fell from 5.7 to 3.2 and single bids rose from 23.5% to 41.8% (2011–2021, ECA SR 28/2023). Noodi lab furniture: six weeks to bid on a finished spec.
