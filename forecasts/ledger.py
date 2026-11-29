@@ -8,6 +8,7 @@ Sources (each row keeps a pointer to the file it came from):
   hand cards        forecasts/forecasts_2026-11-29.json (5 Finnish buildings; window v2)
   forward list      forecasts/forward_cards.json (open forecasts) and forecasts/open_windows_2026-11-29.json
   Swedish list      forecasts/forward_se_cards.json (open forecasts), if it exists
+  Norwegian list    forecasts/forward_no_cards.json (open forecasts), if it exists (added 29 Nov ~05:30, before Norway's cards existed)
   Finnish grants    sources/fi_grants/bioparts_card.json (3 instruments) and forecasts/money_finland/GRANTS.md (AMPEERI, 3 instruments)
   Croatian schools  sources/croatia_schools/results.json (64 projects; their window comes from 3 projects)
 
@@ -76,14 +77,15 @@ def build() -> int:
                          "rule": "window v2: the year before opening (locked test 22 of 32)", "source_url": c.get("source_url"),
                          "quote": c.get("quote"), "door": c.get("route_v3"),
                          "match": {"kind": "hilma_building", "ids": c["business_ids"], "tokens": toks}, "made_in": path, "made_on": MADE})
-    for c in _load("forecasts/forward_se_cards.json") or []:
+    for path, cc in (("forecasts/forward_se_cards.json", "SE"), ("forecasts/forward_no_cards.json", "NO")):
+      for c in _load(path) or []:
         if not c["status"].startswith("open forecast"):
             continue
-        rows.append({"id": "se_" + c["unit_id"], "family": "change", "country": "SE", "buyer": c["buyer"], "buyer_ids": [],
+        rows.append({"id": cc.lower() + "_" + c["unit_id"], "family": "change", "country": cc, "buyer": c["buyer"], "buyer_ids": [],
                      "expects": "loose furniture (CPV 39) for " + c["building"], "window_from": c["window_v2"][0], "window_to": c["window_v2"][1],
-                     "rule": "window v2, the Finnish rule; untested in Sweden", "source_url": c.get("source_url"), "quote": c.get("quote"),
+                     "rule": "window v2, the Finnish rule; untested here", "source_url": c.get("source_url"), "quote": c.get("quote"),
                      "door": "not known", "match": {"kind": "ted_building", "buyer": c["buyer"], "token": c["ted_check"]["token"]},
-                     "made_in": "forecasts/forward_se_cards.json", "made_on": MADE})
+                     "made_in": path, "made_on": MADE})
     b = _load("sources/fi_grants/bioparts_card.json")
     if b:
         for item, q in (("nano liquid chromatography system", "chromatograph* OR kromatograf* OR nanoLC"),
@@ -166,7 +168,7 @@ def find(row: dict) -> dict | None:
         words = " ".join(re.findall(r"[A-Za-zÅÄÖåäö]{3,}", m["buyer"])[:3])
         ns = [n for n in _ted(f'buyer-name ~ "{words}" AND classification-cpv IN (39000000) AND publication-date > {after.replace("-", "")}',
                               ["publication-number", "publication-date", "title-proc"])
-              if m["token"] in ((n.get("title-proc") or {}).get("swe", "")).lower()]
+              if m["token"] in (next(iter((n.get("title-proc") or {}).values()), "") or "").lower()]   # any language
     else:
         return None
     ns = sorted(ns, key=lambda n: n["publication-date"])
