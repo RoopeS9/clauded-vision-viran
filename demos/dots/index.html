@@ -1,0 +1,154 @@
+<title>Results in Dots</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<style>
+/* One column of big panels. Each panel = one picture + one sentence. Blue and white only (the drawing set, light). */
+:root{
+  --paper:#FFFFFF; --ink:#17202C; --line:#C8D0DB; --wash:#F2F5F9;
+  --draft:#1F4FA3; --go:#1F8A4C; --stop:#B4372B; --wait:#A86A00; --muted:#4F5B6B;
+  --font:"Archivo", "Helvetica Neue", Arial, sans-serif; color-scheme:light;
+}
+:root[data-theme="dark"], :root:not([data-theme="light"]){ color-scheme:light; }
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --paper:#FFFFFF; --ink:#17202C; } }
+:root[data-theme="dark"]{ --paper:#FFFFFF; --ink:#17202C; }
+*{box-sizing:border-box}
+body{background:var(--paper); color:var(--ink); font-family:var(--font); font-size:18px; line-height:1.4; margin:0;
+  padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px))}
+main{max-width:880px; margin:0 auto; padding-block:48px 64px; display:flex; flex-direction:column; gap:28px}
+h1{font-size:clamp(40px, 8vw, 72px); font-weight:900; font-stretch:115%; line-height:1; margin:0; text-wrap:balance}
+h2{font-size:22px; font-weight:800; font-stretch:105%; margin:20px 0 -8px; color:var(--draft)}
+.sub{color:var(--muted); font-size:20px; margin:0}
+.panel{border:2px solid var(--ink); padding:28px; display:flex; flex-direction:column; gap:18px}
+.say{font-size:clamp(26px, 4.4vw, 38px); font-weight:800; font-stretch:105%; line-height:1.1; margin:0; text-wrap:balance}
+.say .g{color:var(--go)} .say .r{color:var(--stop)} .say .b{color:var(--draft)} .say .y{color:var(--wait)}
+.small{color:var(--muted); font-size:15px; margin:0}
+.small a{color:var(--draft)}
+.row{display:grid; grid-template-columns:120px 1fr; gap:16px; align-items:center}
+.row .lab{font-weight:800; font-stretch:90%; font-size:18px}
+.row .lab small{display:block; font-weight:400; color:var(--muted); font-size:14px}
+@media (max-width:520px){ .row{grid-template-columns:1fr; gap:6px} }
+.days{height:40px; background:var(--draft); display:flex; align-items:center; padding-left:12px; color:var(--paper); font-weight:800; font-stretch:80%; font-size:20px; white-space:nowrap}
+.days.short{background:var(--stop); padding-left:0; overflow:visible}
+.days.short span{margin-left:calc(100% + 10px); color:var(--stop)}
+.dots{display:flex; flex-wrap:wrap; gap:7px}
+.dots i{width:22px; height:22px; border-radius:50%; background:var(--line); display:block}
+.dots i.g{background:var(--go)} .dots i.r{background:var(--stop)} .dots i.b{background:var(--draft)}
+.dots i.o{background:var(--paper); border:2px solid var(--draft)}
+.dots.tiny{gap:4px} .dots.tiny i{width:12px; height:12px} .dots.tiny i.o{border-width:2px}
+.key{display:flex; flex-wrap:wrap; gap:6px 18px; font-size:15px; color:var(--muted)}
+.key span{display:inline-flex; align-items:center; gap:6px}
+.key i{width:12px; height:12px; border-radius:50%; display:inline-block; background:var(--line)}
+.key i.g{background:var(--go)} .key i.r{background:var(--stop)} .key i.b{background:var(--draft)} .key i.o{background:var(--paper); border:2px solid var(--draft)}
+.steps{display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:12px}
+.step{border:2px solid var(--line); padding:18px; display:flex; flex-direction:column; gap:10px; align-items:flex-start}
+.step b{font-size:22px; font-weight:800; font-stretch:95%}
+.step span{font-size:15px; color:var(--muted)}
+.lamp{background:#0B1626; border:2px solid var(--ink); padding:5px; display:inline-grid; grid-auto-flow:column; gap:4px}
+.lamp i{width:22px; height:22px; border-radius:50%; background:#2A3547; display:block}
+.lamp .g.on{background:#35C06F; box-shadow:0 0 10px #35C06F}
+.lamp .y.on{background:#F2B92B; box-shadow:0 0 10px #F2B92B}
+</style>
+
+<main>
+  <header style="display:flex; flex-direction:column; gap:12px">
+    <h1>Buyer talk. We listen. Tender come.</h1>
+    <p class="sub">Our results, one picture each. Each dot is one real case. Numbers as of 29 Nov 2026.</p>
+  </header>
+
+  <h2>We can see tenders coming</h2>
+
+  <section class="panel" aria-label="Noodi: days of warning">
+    <p class="say">We knew <span class="b">593 days</span> before. Suppliers normally get <span class="r">43</span>.</p>
+    <div class="row"><span class="lab">With us</span><div class="days" style="width:100%">593 days</div></div>
+    <div class="row"><span class="lab">Without us</span><div class="days short" style="width:7.25%"><span>43 days</span></div></div>
+    <p class="small">Lab furniture for the Noodi building, Tampere. The builder said "ready in summer 2026" on 7 May 2024. The tender came on 21 Dec 2025 and gave 43 days to bid. The buyer published no advance notice. Bars drawn to scale.</p>
+  </section>
+
+  <section class="panel" aria-label="Grant shopping list">
+    <p class="say">Grant say: seven machines. <span class="g">Four</span> tenders came. <span class="b">Three</span> still coming.</p>
+    <div class="dots" data-seq="g4,o3"></div>
+    <div class="key"><span><i class="g"></i>tender came, and it prints the grant's name</span><span><i class="o"></i>our forecast: before 31 Dec 2027</span></div>
+    <p class="small">University of Oulu, BioParts grant. The four tenders came 28, 60, 275 and 351 days after the grant news of 10 Sep 2025.</p>
+  </section>
+
+  <section class="panel" aria-label="Poland">
+    <p class="say">Poland: 102 hospitals got money. <span class="g">39</span> then tendered.</p>
+    <div class="dots tiny" data-seq="g39,x63"></div>
+    <p class="small">The ministry's list came out on 10 Mar 2025. Each of the 39 tenders prints its grant number, so the match is exact. The first tender came about four months after the list. None came before it. We wanted half; we got 39.</p>
+  </section>
+
+  <section class="panel" aria-label="Market visibility">
+    <p class="say">We picked 120 tenders at random. For <span class="g">31</span>, the reason was already public.</p>
+    <div class="dots tiny" data-seq="g31,x89"></div>
+    <p class="small">A public page showed the reason at least 90 days before the tender: 11 grants, 10 buildings, 10 earlier rounds of the same contract.</p>
+  </section>
+
+  <section class="panel" aria-label="Proof wall">
+    <p class="say"><span class="g">90</span> cases. 20 countries. Each with its page and its tender.</p>
+    <div class="dots tiny" data-seq="g90"></div>
+    <p class="small">We re-opened the pages today. The quote was still there, word for word, on 91 of 93. Team members opened a sample by hand. <a href="https://claude.ai/artifact/U93sW4sJYN8PoNDLEZB1aj">Open the proof wall</a>.</p>
+  </section>
+
+  <h2>How good are our predictions?</h2>
+
+  <section class="panel" aria-label="Window test">
+    <p class="say">Old guess caught <span class="r">8</span>. New guess caught <span class="g">22</span>. Out of 32.</p>
+    <div class="row"><span class="lab">Old rule</span><div class="dots" data-seq="g8,x24"></div></div>
+    <div class="row"><span class="lab">New rule</span><div class="dots" data-seq="g22,x10"></div></div>
+    <p class="small">New rule: "furniture is bought in the year before the building opens". We wrote it down first, then tested it once. Of the 10 misses, 5 came after opening and 5 came earlier than a year before.</p>
+  </section>
+
+  <section class="panel" aria-label="Forecast ledger">
+    <p class="say">The machine wrote <span class="b">251</span> forecasts. <span class="y">None is scored yet.</span></p>
+    <div class="row"><span class="lab">Finland <small>97</small></span><div class="dots tiny" data-seq="o97"></div></div>
+    <div class="row"><span class="lab">Croatia <small>63</small></span><div class="dots tiny" data-seq="o63"></div></div>
+    <div class="row"><span class="lab">Sweden <small>49</small></span><div class="dots tiny" data-seq="o49"></div></div>
+    <div class="row"><span class="lab">Norway <small>42</small></span><div class="dots tiny" data-seq="o42"></div></div>
+    <p class="small">Every forecast is written down today with its rule and its dates. A script fills each dot green or red when the tender appears. Nothing can be changed afterwards.</p>
+  </section>
+
+  <section class="panel" aria-label="Replay">
+    <p class="say">We replayed last year. <span class="g">1</span> right. <span class="b">2</span> early. <span class="r">17</span> had no tender to check.</p>
+    <div class="dots" data-seq="g1,b2,r17"></div>
+    <p class="small">The cheapest version of the furniture forecast, as it could have run on 30 Nov 2025. Furniture is often bought with no public tender, so the forecast cannot be checked. Grant forecasts can: the tender prints the grant. That is where we are strongest.</p>
+  </section>
+
+  <section class="panel" aria-label="What failed">
+    <p class="say">Ideas that failed. <span class="r">We show them.</span></p>
+    <div class="row"><span class="lab">First timing rule <small>11 of 50</small></span><div class="dots tiny" data-seq="g11,x39"></div></div>
+    <div class="row"><span class="lab">Tender with no winner comes back <small>68% vs 51%</small></span><p class="small" style="margin:0">It did come back 68 times in 100. But tenders that found a winner came back 51 times in 100. Our bar was one and a half times. Not used.</p></div>
+    <p class="small">Where a test had a bar, the bar was written down before the run.</p>
+  </section>
+
+  <h2>What a supplier does now</h2>
+
+  <section class="panel" aria-label="Next case: Halkokari">
+    <p class="say">Next: school furniture, Kokkola. Between <span class="b">30 Apr 2027</span> and <span class="b">30 Apr 2028</span>.</p>
+    <div class="steps">
+      <div class="step"><span class="lamp" aria-hidden="true"><i class="r"></i><i class="y"></i><i class="g on"></i></span><b>Light is green</b><span>The builder says the school is due in April 2028.</span></div>
+      <div class="step"><b>Join the framework</b><span>Kokkola buys furniture through Hansel's framework. Any supplier can join it.</span></div>
+      <div class="step"><b>Watch the register</b><span>From 30 Apr 2027, watch Finland's tender register for Kokkola's order.</span></div>
+    </div>
+  </section>
+
+  <section class="panel" aria-label="Watch list">
+    <p class="say"><span class="b">Ten</span> funded projects in Finland said what they will buy. No tender names them yet.</p>
+    <div class="dots" data-seq="o10"></div>
+    <p class="small">Thin-film devices and an electron microscope in Oulu, a battery test platform in Turku, a pipetting robot at the University of Eastern Finland, and more. A supplier can call them today. Two others on the same list already tendered, 139 and 225 days after the funding news. One of the ten, the Tampere imaging grant, has a tender we linked by content.</p>
+  </section>
+</main>
+
+<script>
+/* data-seq="g4,o3": 4 green dots then 3 open (forecast) dots. g green, r red, b blue, o open blue ring, x grey. */
+document.querySelectorAll('.dots[data-seq]').forEach(function (el) {
+  var n = 0, parts = el.getAttribute('data-seq').split(','), label = [];
+  var names = { g: 'green', r: 'red', b: 'blue', o: 'open', x: 'grey' };
+  parts.forEach(function (p) {
+    var c = p[0], k = parseInt(p.slice(1), 10);
+    for (var i = 0; i < k; i++) { var d = document.createElement('i'); if (c !== 'x') d.className = c; el.appendChild(d); n++; }
+    label.push(k + ' ' + names[c]);
+  });
+  el.setAttribute('role', 'img'); el.setAttribute('aria-label', n + ' dots: ' + label.join(', '));
+});
+</script>
