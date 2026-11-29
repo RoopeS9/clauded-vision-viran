@@ -9,6 +9,14 @@ ROUTE_WORDS = {"DPS": "a call-off under a DPS (a club anyone can join)", "FRAMEW
                "OPEN": "the buyer's own open call", "UNCLEAR": "unclear", "UNKNOWN": "unknown"}
 
 
+def later(c):
+    import re as _re
+    m = _re.search(r"completion (\d{4}-\d{2}-\d{2})", c["arithmetic"])
+    d = dt.date.fromisoformat(m.group(1))
+    a, b = d - dt.timedelta(days=round(11.5 * 30.44)), d - dt.timedelta(days=round(1.8 * 30.44))
+    return f"{a.strftime('%-d %b %Y')} to {b.strftime('%-d %b %Y')}"
+
+
 def fmt(d):
     return dt.date.fromisoformat(d).strftime("%-d %b %Y")
 
@@ -30,6 +38,8 @@ def main():
                 f"{'yes' if t['in_snapshot'] else 'no'}; on the live page today: {'yes' if t['in_page_today'] else 'no'}.",
                 f"- **Say:** {c['tender'].lower()}, for a furniture supplier, between **{fmt(c['window'][0])} and {fmt(c['window'][1])}**. "
                 f"Rule: {c['rule']}. Arithmetic: {c['arithmetic']}. Light today: **{c['light']}**.",
+                f"- **What 50 recent purchases suggest (development, `eval_v3/st02_window_check.md`):** the middle half came 1.8–11.5 months "
+                f"before completion, here **{later(c)}**; club orders came closest to opening (median 3.6 months before).",
                 f"- **Which door:** frozen route rule (v2): {ROUTE_WORDS.get(c['route_frozen_v2'], c['route_frozen_v2'])}; frozen v3: "
                 f"{ROUTE_WORDS.get(c['route_frozen_v3'], c['route_frozen_v3'])} ({c['route_v3_why']}).",
                 f"- **Who can sell:** {c['coverage']}",
