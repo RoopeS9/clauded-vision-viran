@@ -35,6 +35,18 @@ Every line: the plain sentence, n, frozen test or development number, where the 
 | H1 | Finnish hospitals: medical-equipment calls that name the new hospital (Nova, Siltasairaala, Tyks T3, Joensuu J2): 97 calls; half (50) within 12 months either side of completion, median 2.7 months before it; the default 0–9-months-before window held 35 (36%), so the equipment window needs to be wider. Lapin keskussairaala: 15 named calls, no verified completion date | 4 hospitals, 97 calls | worked cases (development) | `cases/hospital_equipment_cases.md`, `.json` | completion quotes re-fetched and matched; a call counts only if its title or description names the building |
 | G1 | EU regional-fund grant → equipment tender cases: handled by the coach session (`sources/`, branch `claude/eager-rubin-rqejup`) | | | | |
 
+## Data quality: every dataset made tonight
+| Dataset | n | Every row traceable to | Checked how | Result of the check | Known error types |
+|---|---|---|---|---|---|
+| Building population (`eval_v3/units.json`) | 134 (109 practice, 25 exam) | Hilma construction notice IDs + URLs | opening date found in a public source and quote matched (D1) | 61 of 88 within 3 months of the stated opening; 11 not finished yet | completion = contract end (≥ 10 wrong); 8 units aren't furnishing cases (road works, roof, cooling, shelter, closed school) |
+| Practice truths (agents) | 80 new + 41 earlier | URL + date + verbatim quote per label | two research passes; evidence finder as an independent second source | 50 of 80 new files have a source the agent opened itself; verified finder answers agree 21 of 21 | many decision quotes were search extracts; Espoo officeholder decisions not retrievable |
+| Exam truths (blind agents + finder) | 25 buildings, 12 re-tender units | same | two blind passes + blind finder | 3 buildings with a route (1 flagged leak); re-tender: 12 of 12 labelled | most exam buildings leave no public trace |
+| Exam predictions | 25 + 26 (exam B) + 12 re-tender | notice IDs in each rule's evidence | frozen code, one run, leak check | 1 leak found by hand (Paavola), scored both ways | the automatic leak check misses a truth cited from a different site |
+| Evidence finder answers | 134 + 109 + 25 runs | URL + verbatim quote | quote re-fetched and matched word for word (verify.py's rule, both sides normalised) | verified answers agree 21 of 21 with agents | pages behind scripts or PDFs often can't be re-fetched (counted as unverified, not wrong) |
+| International anchors/outcomes (`eval_intl/`) | 1,928 awards, 18,419 calls | TED publication numbers | hand check of matches (30 strict, 22 readable); cache audit | strict matcher 5 of 30 right, readable 13 of 22 | old TED notices lack titles and descriptions through the API |
+| Hospital cases (`cases/hospital_equipment_cases.*`) | 5 hospitals, 112 calls | Hilma notice URLs; completion quote URL | completion quotes re-fetched and matched; a call counts only if it names the building | 4 of 5 completions verified | calls years later name the hospital only as a delivery address |
+| Forecasts (`forecasts/`) | 5 | quote URL + snapshot + Hilma/TED queries | quote in saved page and live page; same-day search | 5 of 5 quotes found in both; none published yet | a club call-off is usually never published, so "not out yet" can't be proven for club orders |
+
 ## Scale, measured
 | For one new industry or country | Today |
 |---|---|
