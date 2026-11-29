@@ -1,0 +1,20 @@
+[
+ {
+  "buyer": "Wojewódzki Szpital Zespolony w Elblągu",
+  "application": "KPOD.07.02-IP.10-0016/24",
+  "first_call": "2025-04-25",
+  "calls": 22
+ },
+ {
+  "buyer": "Samodzielny Publiczny Zakład Opieki Zdrowotnej Wojewódzki Sz",
+  "application": "KPOD.07.02-IP.10-0051/24",
+  "first_call": "2025-11-07",
+  "calls": 1
+ },
+ {
+  "buyer": "Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej w Żu",
+  "application": "KPOD.07.02-IP.10-0146/24",
+  "first_call": "2026-02-13",
+  "calls": 1
+ }
+]

@@ -130,6 +130,30 @@ What this does and does not show:
 - 51 of 83 found records could not be matched word for word (tables in PDFs, script-rendered registers). They are leads, not counted.
 - Poland is 11 of the 20.
 
+### The same family tested forward: one funding list, watched from the day it was published
+
+`forward_money/` (protocol and pass lines committed in `a3235d8` before any row was linked to a tender; one run).
+
+On **10 March 2025** the Polish Ministry of Health published who would get recovery-plan money for hospital cancer care: 102
+projects funded, 155 not. Every row has an application number, and the tenders print that number. So the match is exact, by code.
+
+| On the list of 10 March 2025 | Rows | Published an EU-level call naming their number by 28 Nov 2026 |
+|---|---|---|
+| **Funded** | 102 | **39 (38%**, 95% interval 29–48%) |
+| Not funded | 155 | 1 (1%) |
+
+- The 39 hospitals published **719 calls**, a median of 11 each. 36 of the 39 bought medical equipment; 10 construction, 8 software,
+  6 lab equipment, 5 furniture.
+- First call a **median of 127 days after the list** (middle half 84 to 204 days); 38 of the 39 within a year. No call naming one
+  of these numbers existed before the list.
+- **Pass lines:** hit rate at least 50%: **fail** (38%; 41% when hospitals whose notices leave the number out are matched by
+  name, a check added after the run). Median lead at least 90 days: **pass**.
+- Why 38% is a floor: purchases under the EU threshold are not on TED, and 179 calls mention the programme without the number.
+
+In plain words: the day the list came out, a supplier could know 102 hospitals with money to spend. At least 4 in 10 then
+published tenders we can tie to the grant, starting about four months later, and almost none of the hospitals that were turned
+down did.
+
 **The forward source this points to.** By EU law every managing authority must publish its list of funded operations, with a
 unique code, beneficiary, start date, expected completion date and total cost, in machine-readable form, updated at least every
 four months ([Regulation (EU) 2021/1060, Article 49(3)–(4)](https://eur-lex.europa.eu/eli/reg/2021/1060/oj/eng)).
@@ -145,6 +169,7 @@ forward, and the Kohesio query service refused requests from this environment (H
 | `family_markers.py`, `results/family_markers.md` | check A |
 | `cause_sample.py`, `results/cause_sample/` | check B: labels, quotes, scored table |
 | `traceback_money.py`, `score_money.py`, `results/money_*.json|md` | the Money trace-back, hand check, case cards |
+| `forward_money/` | the forward test of one funding list: protocol, list rows, TED calls, result |
 
 ```bash
 python -m sources.family_markers --dataset <dir with notices.parquet>

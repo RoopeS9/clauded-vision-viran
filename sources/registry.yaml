@@ -1,6 +1,6 @@
 # Source registry v0.1 (29 Nov 2026). One row = one place where a family's trace becomes public.
 # Fields are defined in sources/README.md, section 2. status: in_use (the pipeline reads it today), traced (found by walking
-# back from real tenders, with counts), candidate (defined, not yet measured).
+# back from real tenders, with counts), tested (followed forward with a rule fixed before the run), candidate (defined, not yet measured).
 # A row is added by the process in README section 3, not by hand-picking: counts under `evidence` say how it got here.
 
 # ---------------------------------------------------------------- EU-wide (any EU/EEA country, one format)
@@ -101,6 +101,20 @@
   feeds: [ST04]
   status: traced
   evidence: "15 of the 20 clean traces; median lead of the clean set 321 days, middle half 160-459 (sources/results/money_traceback.md). Reached by search, so cost is $0.01 per buyer per look."
+
+- id: pl_moh_recovery_plan_result_lists
+  country: PL
+  family: money
+  source_type: eu_funding_record
+  holds: "result lists of a call for proposals: application number, hospital, project title, amounts, funded yes/no"
+  reach: "gov.pl/web/zdrowie news pages; PDF or XLSX attachments (fetch with retries: the site resets some connections)"
+  date_field: publication date of the result page
+  key: "application number (KPOD.07.02-IP.10-NNNN/YY), printed on the later tenders: exact match, no names"
+  cues:
+    pl: [wyniki naboru, lista przedsięwzięć rekomendowanych do objęcia wsparciem]
+  feeds: [ST04]
+  status: tested
+  evidence: "Forward test, rule fixed before the run (sources/forward_money/): 39 of 102 funded rows published a TED call naming their number (38%, floor), 1 of 155 unfunded; first call a median 127 days after the list; 719 calls. Hit-rate pass line (50%) failed, lead pass line (90 days) passed."
 
 # ---------------------------------------------------------------- Finland (what the furniture work used; counts = evidence records in cases/)
 - id: fi_hilma

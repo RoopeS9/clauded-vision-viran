@@ -14,6 +14,7 @@ import math
 import os
 import re
 import statistics
+import subprocess
 import sys
 import time
 import urllib.request
@@ -37,12 +38,16 @@ TEXT_FIELDS = ["eu-funds-financing-id-lot", "eu-funds-details-lot", "description
 
 
 def step_lists() -> None:
-    import extract_evidence as ee
     rows, seen = [], set()
     for group, lv in LISTS.items():
         for level, att in lv.items():
             url = f"https://www.gov.pl/attachment/{att}"
-            _, text = ee.fetch(url)
+            pdf = os.path.join(HERE, ".cache", att + ".pdf")   # gov.pl resets the repo fetcher's connection; curl with a browser-like agent works
+            os.makedirs(os.path.dirname(pdf), exist_ok=True)
+            if not os.path.exists(pdf) or os.path.getsize(pdf) < 1000:
+                subprocess.run(["curl", "-sS", "-L", "-m", "90", "--retry", "6", "--retry-all-errors", "--retry-delay", "4", "-A", "Mozilla/5.0 (X11; Linux x86_64) research-client", "-o", pdf, url], check=True)
+            from pypdf import PdfReader
+            text = "\n".join((pg.extract_text() or "") for pg in PdfReader(pdf).pages)
             open(os.path.join(HERE, f"list_{group}_{level.replace(' ', '_')}.txt"), "w").write(text)
             found = list(NUM.finditer(text))
             for i, m in enumerate(found):
@@ -150,6 +155,19 @@ def step_score() -> None:
               "- Product divisions of those calls (rows with at least one call in the division): " + ", ".join(f"{k}: {v}" for k, v in cp.most_common(8)) + ".", ""]
     L += [f"**Pass lines:** hit rate at least 50%: **{'pass' if len(hit) * 2 >= len(F) and F else 'fail'}**; "
           f"median lead at least 90 days: **{'pass' if leads and statistics.median(leads) >= 90 else 'fail'}**.\n"]
+    ph = os.path.join(HERE, "posthoc_name_match.json")
+    first24 = min((c["date"] for c in calls if any(a.endswith("/24") for a in c["applications"])), default=None)
+    nonum = sum(1 for c in calls if not c["applications"])
+    L += ["## Read after the run (post hoc, not part of the pass lines)\n",
+          f"- No call naming a 2024 application number was published before the list: the earliest is {first24}, {(dt.date.fromisoformat(first24) - X).days} days after it.",
+          f"- {nonum} calls mention the programme without printing an application number, so the number match misses them (the floor stated in the protocol)."]
+    if os.path.exists(ph):
+        extra = json.load(open(ph))
+        L += [f"- Matching those calls' buyers to funded rows by name (80% of the buyer's name words in the row, `posthoc_name_match.json`) adds {len(extra)} rows: "
+              f"**{len(hit) + len(extra)} of {len(F)} ({100 * (len(hit) + len(extra)) / len(F):.0f}%)**. Still under the 50% line."]
+    L += ["- The one unfunded row with calls (KPOD.07.02-IP.10-0248/24) was on the 'negative on formal criteria' list of 10 March; its calls start later, "
+          "consistent with the list updates of 24 April and 4 June 2025. Not checked against those lists row by row.",
+          "- The other 113 application numbers on these calls end in /25: later calls for proposals in the same programme (cardiology), outside this test.", ""]
     open(os.path.join(HERE, "RESULTS.md"), "w").write("\n".join(L) + "\n")
     print("\n".join(L))
 
