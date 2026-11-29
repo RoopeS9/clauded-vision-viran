@@ -46,7 +46,7 @@ Confidence has two separate parts, and they come from different evidence:
    | L4 | Completion date stated | "Due to be finished in autumn 2026" |
    | L5 | Fit-out announced | Heads-up or market consultation for the fit-out |
 
-2. **When?** Set by the best timing anchor available. Priority: fit-out heads-up, then stated completion date, then construction, then decision. Construction alone gives a wide window: fit-out came 13 to 29 months after the first construction notice (middle half, n=45, matcher_v2). A completion date narrows it.
+2. **When?** Set by the best timing anchor available. Priority: fit-out heads-up, then stated completion date, then construction, then decision. Construction alone gives a wide window: fit-out came 13 to 29 months after the first construction notice (middle half, n=50, matcher_v3; a horizon, not a dated window: held out, a dated window did not beat a random one). A completion date narrows it.
 
 **The rule** (evaluated per supplier profile, re-run whenever new evidence arrives):
 

@@ -26,7 +26,7 @@ Exit code is 1 if any check fails.
 | C07 | Proof-grade dates | A **test** case relies on a page-metadata or inferred date (warning elsewhere) |
 | C08 | Window rule is traceable | The window doesn't name a signal the prediction uses, or a **test** case is scored with a hypothesis rule |
 | C09 | Window is sane | Ends before it starts, or closed before the prediction was made |
-| C10 | Frozen lags | The window's months differ from the registry, or its dates don't follow from its anchor. A `lag.by_country` override (ST02: FI, CPV 39, 8..17 months) applies only when the buyer's country and the prediction's `expected.cpv_division` both match; otherwise the default lag (0..9) is the frozen one |
+| C10 | Frozen lags | The window's months differ from the registry, or its dates don't follow from its anchor. A `lag.by_country` override (ST02: FI, CPV 39, 0..12 months, window v2 since 29 Nov 2026; a window made with the superseded 8..17 passes with a warning) applies only when the buyer's country and the prediction's `expected.cpv_division` both match; otherwise the default lag (0..9) is the frozen one |
 | C11 | Honest outcomes | A `hit` outside the window, wrong `lead_days`, a `miss` before the window closed, or a framework excuse with no ST09 signal |
 | C12 | Matches are real (`--dataset`) | A matched notice isn't in the dataset, has the wrong date or CPV, or its title doesn't contain a project alias. Dates are compared in the notice's country timezone (`local_date`, `COUNTRY_TZ`). A `hilma:FI:<id>_<yyyymmdd>` ref missing from the dataset is a WARN only if the case holds a snapshot-backed evidence record (`offline_notice`); otherwise FAIL |
 | C13 | Human check | Warning only: a hit hasn't been confirmed by a person |

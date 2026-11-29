@@ -226,7 +226,7 @@ An earlier exploratory re-score with the interim `buying_route.py` fix (`cases/h
 
 ## Known issues
 
-- **Still showing the superseded window (−17..−8):** the teaser video (`demos/teaser/`), the proof page (`demos/proof.html`) and the pipeline demo (`demos/pipeline-demo.html`); `analysis/doc_completion_mining.py` outputs in `cases/auto/` were made with it. Everything that reads the registry now uses window v2.
+- **Still showing the superseded window (−17..−8):** the teaser video (`demos/teaser/`); the proof page and the pipeline demo now carry a dated note at the top saying they predate the change; `analysis/doc_completion_mining.py` outputs in `cases/auto/` were made with it. Everything that reads the registry now uses window v2.
 - **Club check (frozen v3) end dates:** it reads one end date per club and ignores option years; it also counts a framework from its call notice before any award. Measured: 5 of 8 frameworks with eForms notices have options it ignores; Numera's "Irtokalusteet" (Mankala's door) has no holders yet. `forecasts/club_terms.py` re-reads each club's own notices; the forecast cards quote it (`forecasts/club_terms_audit.md`).
 - **ST02 is still a hypothesis.** The FI furniture window in the registry is window v2 (−12..0 months) since 29 Nov, after its locked test (22 of 32); promote ST02 to calibrated at ≥ 20 more dated calls scored forward. The superseded −17..−8 (round 2: 3 of 4) stays in the registry. Other countries and divisions keep 0..9.
 - **ST01 gives a horizon, not a date** (held-out window no better than random).
