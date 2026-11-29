@@ -687,6 +687,9 @@ def main(argv=None) -> int:
     for path in files:
         with open(path) as fh:
             case = json.load(fh)
+        if not isinstance(case, dict) or "project" not in case:   # a table of worked cases, not a case file in the checked format
+            print(f"{os.path.relpath(path, ROOT)}  [skipped: a table of worked cases, not a case file]")
+            continue
         cases.append(case)
         findings = verify_case(case, ctx)
         print(f"{os.path.relpath(path, ROOT)}  [{case.get('split', 'no split')}]")
