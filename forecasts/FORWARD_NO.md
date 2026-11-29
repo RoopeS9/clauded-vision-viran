@@ -78,3 +78,4 @@ Made 29 Nov 2026 by `python -m forecasts.forward_no population|verify|cards`; ru
 - **What did not transfer:** the club check, buyer IDs, and below-threshold calls (Doffin, Norway's national portal). Window rule: Finland's.
 - **Effort:** the Swedish file copied and edited in about 15 minutes (country code, building words in English and Norwegian), 2,978
   TED notices, about 25 minutes of finder time.
+- **Does the window hold here?** Worked cases, not a test: of 12 past Swedish and Norwegian furniture calls naming one building, 9 came in the year before opening, 3 earlier, none after (`forecasts/NORDIC_WINDOW_CASES.md`).
