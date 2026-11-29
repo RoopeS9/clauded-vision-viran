@@ -68,7 +68,7 @@ positions:
       - 13
       - 29
       status: calibrated
-      source: 'Registry ST01 lag, n=45, Viran dataset, matcher_v2, middle half. It covers all fit-out notices, mostly CPV
+      source: 'Registry ST01 lag (schema/signal_types.yaml, single source: n=50, matcher_v3, middle half 13..29 months). It covers all fit-out notices, mostly CPV
         39, and is applied here to separate AV/IT calls. Noodi (n=1) sits inside it: SRV''s contract was announced 7 May 2024
         and the CCTV call followed 24 months later. A recut on CPV 30/32/35/48 only would sharpen it.'
   - family: expiry

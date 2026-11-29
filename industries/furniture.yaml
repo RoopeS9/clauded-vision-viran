@@ -35,9 +35,9 @@ positions:
         signals: [ST01, ST02]
         clocks:
           - { signal: ST02, anchor: expected_completion, window_months: [-9, 0], status: hypothesis,
-              source: "set on worked examples (Neumarkt 0.5, Ikaalinen ~5 months before completion)" }
+              source: "registry schema/signal_types.yaml ST02 (single source): default 0..9 months before completion; Finnish buyers override -17..-8 (frozen 45c5385, used by the live page and forecasts via verify.registry_window)" }
           - { signal: ST01, anchor: construction_call, window_months: [13, 29], status: calibrated,
-              source: "n=45 Viran dataset, matcher_v2, middle half" }
+              source: "registry schema/signal_types.yaml ST01 (single source): n=50, matcher_v3, middle half 13..29 months; verify.py I07 fails if this copy differs" }
       - family: expiry
         used: true
         why: A buyer's furniture framework ending means a new framework tender.
