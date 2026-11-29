@@ -172,6 +172,15 @@ same: 101 school projects print their grant number, but only 7 have both a const
 required). In all 7 the furniture call came after, a median of 440 days later. The 64 schools with a construction call and no
 furniture call yet are registered as forecasts; they score themselves when a furniture call with the same number appears.
 
+### The Money box in Finland, for lab equipment: one grant's shopping list
+
+`fi_grants/BIOPARTS.md`. The University of Oulu's BioParts project (ERDF, code A81573, 1 May 2025 to 31 Dec 2027) lists seven
+purchases on its public project page. Four have been tendered so far (light scattering 8 Oct 2025, mass photometry 9 Nov 2025,
+ultracentrifuge 12 Jun 2026, microscale thermophoresis 27 Aug 2026), and every one of those calls names "BioParts". Three have
+not (nano liquid chromatography, a vitrification device, a GPU cluster): they are registered as forecasts, due before the
+project ends. A worked case and three forecasts, not a rate. The same search found 23 Finnish equipment grants in 12 regions
+(15 with a verified quote); the larger ones are listed there as leads.
+
 **The forward source this points to.** By EU law every managing authority must publish its list of funded operations, with a
 unique code, beneficiary, start date, expected completion date and total cost, in machine-readable form, updated at least every
 four months ([Regulation (EU) 2021/1060, Article 49(3)–(4)](https://eur-lex.europa.eu/eli/reg/2021/1060/oj/eng)).
@@ -239,6 +248,7 @@ check_quote`; re-run old answers with `python -m sources.reverify <traces.json>`
 | `visibility.py`, `results/visibility/` | section 5: units, traces, hand check, result |
 | `fetch2.py`, `reverify.py` | section 6: the rendering fetcher and the re-check of old answers |
 | `croatia_schools/` | Croatian school grants: construction call → furniture call by grant number (not powered: 7 projects with both; 64 registered forecasts) |
+| `fi_grants/` | Finnish equipment grants: the BioParts card (4 of 7 tendered, 3 forecast) and 23 candidate projects |
 | `grant_chain/` | the grant number as a building's ID: protocol, 36,830 TED calls, result (not powered) |
 
 ```bash

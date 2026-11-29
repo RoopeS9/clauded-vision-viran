@@ -186,6 +186,21 @@
   status: in_use
   evidence: "9 evidence records."
 
+- id: fi_grant_project_pages
+  country: FI
+  family: money
+  source_type: municipal_news       # the beneficiary's own project page or news; the schema has no 'beneficiary_news' type yet
+  holds: "a funded investment project's page: funder, period, and the list of equipment it will buy"
+  reach: "search question per region (sources/fi_grants/find.py, Parallel Task API); university project pages (oulu.fi/fi/projektit, uefconnect.uef.fi, tuni.fi news), regional council decisions (*.cloudnc.fi), Research Council of Finland FIRI decisions"
+  date_field: "launch news date or decision date; project pages are often undated (use the project start date as a floor)"
+  key: "project name or EURA 2021 code (A8xxxx), which the later calls print in their text"
+  cues:
+    fi: [investointihanke, hankittavat laitteistot, laitehankin, EAKR]
+    en: [will acquire, will procure, partially funded by]
+  feeds: [ST04]
+  status: traced
+  evidence: "University of Oulu BioParts (A81573): 4 of 7 listed instruments tendered 28 to 351 days after the launch news, each call naming the project; 3 registered as forecasts (sources/fi_grants/BIOPARTS.md). 23 candidate projects in 12 regions, 15 with a verified quote. The 'not out yet' check must search Hilma's full text for the project name: English-only notices have no Finnish title in the index."
+
 # ---------------------------------------------------------------- To add a country
 # 1. Run sources/family_markers.py and sources/traceback_money.py on that country's TED calls: the EU-wide rows above already apply.
 # 2. For Change, run the trace-back on 30 tenders whose documents name a building: the accepted traces name the country's own
