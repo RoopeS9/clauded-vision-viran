@@ -1,0 +1,31 @@
+{
+ "disagreements": [
+  "money:m022",
+  "money:m034",
+  "money:m058",
+  "money:m061",
+  "money:m065",
+  "money:m072",
+  "money:m077",
+  "money:m079",
+  "money:m088",
+  "vis:v004",
+  "vis:v005",
+  "vis:v024",
+  "vis:v030",
+  "vis:v084",
+  "vis:v091",
+  "filab:f596386-2025",
+  "filab:f674904-2025"
+ ],
+ "controls": [
+  "vis:v020",
+  "vis:v092",
+  "filab:f398801-2026",
+  "money:m021",
+  "filab:f274661-2026",
+  "vis:v093",
+  "money:m082",
+  "money:m067"
+ ]
+}

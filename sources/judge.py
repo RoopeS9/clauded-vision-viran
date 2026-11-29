@@ -77,6 +77,17 @@ def score() -> None:
          f"- Of the {a + c} traces the hand check kept, the judge kept {a} ({100 * a / max(1, a + c):.0f}%).",
          "- By run: " + "; ".join(f"{k}: {sum(1 for x in v if x['key'].startswith(k) and keep(x) == ok(x))} of {sum(1 for x in v if x['key'].startswith(k))} agree" for k in ("money", "vis", "filab")) + ".", "",
          "## Disagreements (for re-reading)\n"]
+    ident = [x for x in v if x["hand"] in ("ok", "programme_level", "uncertain_match")]
+    rest = [x for x in v if x not in ident]
+    L[-2:-2] = ["## Read after the run (post hoc)\n",
+                f"- {len(rest)} of the hand check's set-asides were for reasons the judge was not asked about and that code can check (no date in the quote, "
+                f"duplicate, the source is the tender itself, grant after the call). The judge kept {sum(keep(x) for x in rest)} of them, as expected.",
+                f"- On the one question it was asked (is this the buyer's own cause?), {len(ident)} traces: both keep {sum(keep(x) and ok(x) for x in ident)}; "
+                f"judge keeps what the reader set aside {sum(keep(x) and not ok(x) for x in ident)}; judge sets aside what the reader kept {sum(not keep(x) and ok(x) for x in ident)}; "
+                f"both set aside {sum(not keep(x) and not ok(x) for x in ident)}.",
+                "- The reader's set-asides here were mostly 'could not tell from the quote alone' or 'looks like a programme, not the buyer's project'. The judge opened the "
+                "page and gives a specific reason each time (for example a register naming the buyer as beneficiary). Who is right needs a third, careful reading of "
+                "those traces; until then the hand check stays, and the judge is not adopted.", ""]
     for x in v:
         if keep(x) != ok(x):
             L.append(f"- `{x['key']}` hand: {x['hand']}; judge: {x['verdict']}: {(x['reason'] or '')[:220]}")

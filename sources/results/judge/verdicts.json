@@ -1,0 +1,800 @@
+[
+ {
+  "key": "money:m010",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes the EU-funded FAIRway Danube II project, and the tender identifies that same project and identifier as the purchase’s cause, so this is the buyer’s own project rather than a general programme or the tender notice itself.",
+  "error": null
+ },
+ {
+  "key": "money:m011",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes a 100%-funded project for Kelet-Pesti Tankerületi Központ focused on institutions serving students with special educational needs, matching the buyer and the tender’s stated funding cause.",
+  "error": null
+ },
+ {
+  "key": "money:m012",
+  "hand": "date_not_in_quote",
+  "verdict": "own",
+  "reason": "The page lists project HUSKROUA/23/RI/2.1/001 and names St. Damjan Greek Catholic Hospital among its partners, so it concerns the buyer’s own project identified as the tender’s funding cause.",
+  "error": null
+ },
+ {
+  "key": "money:m013",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes the HEARTS project and names Hódmezővásárhely–Makó Health Care Center as a project partner; the tender identifies that same project as the purchase’s cause.",
+  "error": null
+ },
+ {
+  "key": "money:m014",
+  "hand": "grant_after_call",
+  "verdict": "own",
+  "reason": "The page describes SIBA’s own rehabilitation project, identifies the equipment as needed for it, and schedules a contract for the equipment, linking the tender to that project.",
+  "error": null
+ },
+ {
+  "key": "money:m021",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes a Kupiškio municipal project executed by the buyer, and identifies the same EU funding measure stated as the tender’s cause.",
+  "error": null
+ },
+ {
+  "key": "money:m022",
+  "hand": "uncertain_match",
+  "verdict": "own",
+  "reason": "Kohesio identifies Université Clermont Auvergne as the beneficiary of the MODE project for acquiring scientific equipment, matching the project named as the tender’s cause.",
+  "error": null
+ },
+ {
+  "key": "money:m024",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page records a grant to the City of Namur for the named urban-games project, identifies the associated supply contract for urban games and routes, and states that the expenditure will be covered by FEDER.",
+  "error": null
+ },
+ {
+  "key": "money:m027",
+  "hand": "circular_source_is_the_tender",
+  "verdict": "the_tender_itself",
+  "reason": "This is the tender notice itself, naming Stadtwirtschaft Weimar GmbH and the 12-bus procurement; the buyer’s own page confirms that its grant funds those buses.",
+  "error": null
+ },
+ {
+  "key": "money:m029",
+  "hand": "date_not_in_quote",
+  "verdict": "own",
+  "reason": "The page describes HaminaKotka Satama Oy’s own onshore-power project at the Port of HaminaKotka, including equipment needed for the purchase, so it is the project causing this tender—not the tender itself.",
+  "error": null
+ },
+ {
+  "key": "money:m030",
+  "hand": "date_not_in_quote",
+  "verdict": "own",
+  "reason": "The page describes Finland’s specific EU-funded CBRN stockpiling project 101101706, lists the National Emergency Supply Agency among its consortium members, and includes CBRN identification and monitoring equipment in the planned capacity; the tender identifies that project as its cause.",
+  "error": null
+ },
+ {
+  "key": "money:m031",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes RZZO’s own grant-funded modernization and expansion project, and specifically includes modernization of the sorting line that is the subject of the tender.",
+  "error": null
+ },
+ {
+  "key": "money:m033",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes EU funding for the Kalvebod passing-track project, matching the tender’s identified project and scope, so it concerns the project causing this tender rather than a general programme or the tender notice itself.",
+  "error": null
+ },
+ {
+  "key": "money:m034",
+  "hand": "uncertain_match",
+  "verdict": "own",
+  "reason": "The PDF lists Gmina Milanów’s grant for a project with the same title, and the municipality says that project includes replacing hydrants; the tender notice’s 001/25 is the call number, while its explanatory text gives 0033/25, an apparent identifier discrepancy with the grant’s 0032/25.",
+  "error": null
+ },
+ {
+  "key": "money:m038",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes SUM’s own grant-funded project, and its grant agreement number matches the project identifier stated as the cause of this tender.",
+  "error": null
+ },
+ {
+  "key": "money:m041",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes the City’s own funded project, and its project name matches the project identified as the cause of this tender.",
+  "error": null
+ },
+ {
+  "key": "money:m043",
+  "hand": "circular_source_is_the_tender",
+  "verdict": "own",
+  "reason": "The page identifies the same EU-funded digital-transformation project that UCK WUM itself is carrying out, and the tender names that project as the purchase’s cause.",
+  "error": null
+ },
+ {
+  "key": "money:m046",
+  "hand": "date_not_in_quote",
+  "verdict": "own",
+  "reason": "The page identifies a specific CEF-funded HSL Eurolink project coordinated by SNCF Réseau, matching the tender’s project and buyer rather than describing only a general programme or the tender notice itself.",
+  "error": null
+ },
+ {
+  "key": "money:m048",
+  "hand": "date_not_in_quote",
+  "verdict": "own",
+  "reason": "The page lists a funded project for RPWiK Tychy itself, and the company’s description of that project includes rebuilding its water-meter reading system, matching the purpose of this remote-reading tender.",
+  "error": null
+ },
+ {
+  "key": "money:m049",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes USK Opole’s own cardiac-equipment project under the same grant agreement cited as funding the tender, so it is the cause of this purchase.",
+  "error": null
+ },
+ {
+  "key": "money:m053",
+  "hand": "date_not_in_quote",
+  "verdict": "own",
+  "reason": "The page describes e-Zdrowie KPO as a project for which Centrum e-Zdrowia is the beneficiary, matching the project named as the cause of this tender.",
+  "error": null
+ },
+ {
+  "key": "money:m055",
+  "hand": "date_not_in_quote",
+  "verdict": "own",
+  "reason": "The page concerns the Latvia–Estonia ULP-RES wind park grant, lists Utilitas Wind SIA and Utilitas Wind OU as applicants, and identifies the funded action as part of Utilitas’ wind park project, matching the project cited as the cause of this tender.",
+  "error": null
+ },
+ {
+  "key": "money:m056",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes a funding agreement signed by the Kraków University Hospital for the exact named equipment project cited as the tender’s cause, so it concerns the buyer’s own project rather than a general programme or the tender notice itself.",
+  "error": null
+ },
+ {
+  "key": "money:m057",
+  "hand": "duplicate_of_m038",
+  "verdict": "own",
+  "reason": "The page describes SUM’s own KPO-funded teaching-facilities project under the same support-agreement number cited as the tender’s funding cause, so it is about the buyer’s own project, not the tender itself.",
+  "error": null
+ },
+ {
+  "key": "money:m058",
+  "hand": "programme_level",
+  "verdict": "own",
+  "reason": "The page describes the same EU-funded project, identifying project 101181576 and the matching project title; although it describes KAS-wide activity and is hosted by Olsztyn’s tax administration chamber, this is the project named as the tender’s cause, not the tender notice itself.",
+  "error": null
+ },
+ {
+  "key": "money:m060",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The agreement is for Katowickie Centrum Onkologii’s own funded project, and the centre identifies the exact LSI/Oracle upgrade as a task under the project associated with tender call number KPOD.07.03-IP.10-001/25.",
+  "error": null
+ },
+ {
+  "key": "money:m061",
+  "hand": "programme_level",
+  "verdict": "own",
+  "reason": "The page concerns an EU-funded project implemented by Narodowy Fundusz Zdrowia under project FERS.04.15-IP.07-0003/23, matching one of the tender’s stated project identifiers, so it is the buyer’s own project and the stated cause.",
+  "error": null
+ },
+ {
+  "key": "money:m064",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes a grant-funded project whose consortium includes Górnośląskie Towarzystwo Lotnicze S.A., and the tender notice identifies that same project as the funding basis for the charging and aircraft-power works.",
+  "error": null
+ },
+ {
+  "key": "money:m065",
+  "hand": "uncertain_match",
+  "verdict": "own",
+  "reason": "The page is about the Silesian Interdepartmental Laboratory of Aviation Technology, and the matching project is identified as a grant beneficiary project of Silesian University of Technology—the same project named as the tender’s cause.",
+  "error": null
+ },
+ {
+  "key": "money:m067",
+  "hand": "programme_level",
+  "verdict": "programme_or_general",
+  "reason": "The page describes NFZ’s wider primary-care support project, not the hospital’s own grant; the hospital’s grant appears separately under application 07OW/8059/I/2024, so the page is programme-level background rather than the tender’s project-specific cause.",
+  "error": null
+ },
+ {
+  "key": "money:m069",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page is about an EU-funded project led by PPL, and the tender identifies that same project as its funding cause.",
+  "error": null
+ },
+ {
+  "key": "money:m070",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page concerns Shumen’s own approved tourism project: the official project record names the matching grant-contract number and Shumen as beneficiary, and the municipal announcement describes that project’s approval; the tender’s stated grant ID links it to this project.",
+  "error": null
+ },
+ {
+  "key": "money:m071",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes e-Universities as a project implemented and held by CARNET, the buyer named in the tender; because the notice identifies that same project as the purchase’s cause, this is the buyer’s own project rather than just the wider recovery programme.",
+  "error": null
+ },
+ {
+  "key": "money:m072",
+  "hand": "uncertain_match",
+  "verdict": "own",
+  "reason": "The page describes B-BAND as a project led by the Kineziological Faculty of Split, and the tender notice links its EU funding to that same B-BAND project.",
+  "error": null
+ },
+ {
+  "key": "money:m074",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page announces funding for Ilioupoli’s own digital-transformation project, matching the tender’s named project, so it concerns the buyer’s grant and project rather than the wider programme.",
+  "error": null
+ },
+ {
+  "key": "money:m075",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page announces funding for GUGiK’s own PZGiK integration project under FERC.02.01, matching the project cited as the cause of this tender.",
+  "error": null
+ },
+ {
+  "key": "money:m076",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes Plavecký Štvrtok’s own new school project and says its €9.88 million construction project was approved; the matching grant agreement identifies project 401402B261 by the same school-project title.",
+  "error": null
+ },
+ {
+  "key": "money:m077",
+  "hand": "ok",
+  "verdict": "programme_or_general",
+  "reason": "The page describes a grant project supporting a network of mental-health facilities, not a grant or project identified as the Opole hospital’s own; the tender’s funding reference links it to that wider project.",
+  "error": null
+ },
+ {
+  "key": "money:m078",
+  "hand": "date_not_in_quote",
+  "verdict": "own",
+  "reason": "The page describes the e-Zdrowie KPO project with Centrum e-Zdrowia as its beneficiary, and the tender identifies that same project as the purchase’s cause.",
+  "error": null
+ },
+ {
+  "key": "money:m079",
+  "hand": "programme_level",
+  "verdict": "own",
+  "reason": "The page names LIFE Living Rivers as a specific 2023–2032 Slovak project, and the project partner listing identifies Slovak Water Management Enterprise (SVP) as an associated beneficiary; because the tender notice names that project as the purchase’s cause, this is the buyer’s own project, not the general LIFE programme or the tender notice itself.",
+  "error": null
+ },
+ {
+  "key": "money:m080",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes Kielce’s own funded sustainable-mobility project, and the tender identifies that same project and funding agreement as the purchase’s cause.",
+  "error": null
+ },
+ {
+  "key": "money:m081",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page documents a €300,000 grant to the Comune di Martina Franca for an AI and process-orchestration project, and the municipality identifies that funded project as the reason for this tender.",
+  "error": null
+ },
+ {
+  "key": "money:m082",
+  "hand": "programme_level",
+  "verdict": "programme_or_general",
+  "reason": "The page describes the EU-wide European Battery Innovation IPCEI—its participating companies, value-chain scope, and Member State funding—not an ENEA-specific project or the tender itself.",
+  "error": null
+ },
+ {
+  "key": "money:m088",
+  "hand": "programme_level",
+  "verdict": "own",
+  "reason": "Although the page provides broader ESPON programme context, it explicitly identifies ESPON EGTC as the single beneficiary of Priority Axis 1 and describes that programme’s funded single operation, so it concerns the buyer’s own funded project underlying the stated cause of the tender—not the tender itself.",
+  "error": null
+ },
+ {
+  "key": "money:m089",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The county’s page describes the reconstruction and extension of the named school as a project and reports that it received €11,275,292.25 in grant funding, matching the project identified as the cause of the tender.",
+  "error": null
+ },
+ {
+  "key": "vis:v001",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page is a 2022 contract notice for educational equipment for schools and centres under Cavan and Monaghan ETB, making it the buyer’s own earlier procurement and consistent with the stated framework-expiry cause.",
+  "error": null
+ },
+ {
+  "key": "vis:v002",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes a funded modernization of the Museum’s Bishop’s Palace that includes a modern cultural offering, matching the buyer, building, and exhibition-related purpose stated for the tender.",
+  "error": null
+ },
+ {
+  "key": "vis:v004",
+  "hand": "uncertain_match",
+  "verdict": "own",
+  "reason": "The notice concerns Galway City Council’s earlier air-to-water maintenance contract for the Radharc na Greinne housing scheme, making it an own-project contract trace consistent with the stated expiry cause—not a general programme or the 2026 tender itself.",
+  "error": null
+ },
+ {
+  "key": "vis:v005",
+  "hand": "programme_level",
+  "verdict": "own",
+  "reason": "The page describes HOFOR’s Brøndbyvester Waterworks expansion with a pellet reactor and a pilot project to soften drinking water, matching the tender’s stated modernization and central-softening cause.",
+  "error": null
+ },
+ {
+  "key": "vis:v007",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page concerns Ikaalinen’s own Valkean ruusu school extension, and that building project matches the stated cause of the furniture purchase.",
+  "error": null
+ },
+ {
+  "key": "vis:v008",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page lists Haukipudas food-sector facilities as a construction project in OSAO’s 2025–2027 budget, matching the tender’s stated cause of moving food-sector training to new premises.",
+  "error": null
+ },
+ {
+  "key": "vis:v009",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page records Umeå municipality’s earlier office-furniture procurement and says the existing agreement was ending while the need continued, making it the buyer’s own earlier contract round and a cause of this tender.",
+  "error": null
+ },
+ {
+  "key": "vis:v011",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The notice concerns Kildare and Wicklow ETB’s earlier single-supplier loose-furniture framework, matching the buyer and furniture procurement described as the cause of this tender.",
+  "error": null
+ },
+ {
+  "key": "vis:v012",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page records OFA’s 2022 framework agreement for institutional textiles, matching the stated reason that the current tender follows the agreement’s expiry; it is the buyer’s own earlier contract round.",
+  "error": null
+ },
+ {
+  "key": "vis:v013",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page reports a school-modernization grant allocation that specifically names Ādaži Municipality, making it the buyer’s own funding rather than a separate tender or unrelated project.",
+  "error": null
+ },
+ {
+  "key": "vis:v016",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes Limbaži Municipality’s agreement with the Central Finance and Contracts Agency for project 4.3.5.1/1/24/A/009, and that project number matches the tender’s stated cause.",
+  "error": null
+ },
+ {
+  "key": "vis:v018",
+  "hand": "earlier_round_of_the_same_tender",
+  "verdict": "the_tender_itself",
+  "reason": "The page is the earlier competition for the same Bodø packaging framework, which was required to be canceled and reissued; it is not evidence of the expired agreement itself.",
+  "error": null
+ },
+ {
+  "key": "vis:v019",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes UPT’s own PNRR–IPCEI projects, and its first project includes laboratories for testing and mechanical characterization, matching the tender’s stated research-equipment purpose.",
+  "error": null
+ },
+ {
+  "key": "vis:v020",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page reports Orahovica’s decision to give land to Virovitica-Podravina County to build a new primary school, matching the stated cause of this tender.",
+  "error": null
+ },
+ {
+  "key": "vis:v023",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes a European-funded education project to be carried out by Piątnica’s local government in municipal primary schools, matching the tender’s stated project cause rather than being the tender notice itself.",
+  "error": null
+ },
+ {
+  "key": "vis:v024",
+  "hand": "ok",
+  "verdict": "the_tender_itself",
+  "reason": "The page is Cork Education and Training Board’s prior-information notice for the same clinical simulation and veterinary assessment equipment procurement, so it is part of this tender rather than evidence of a separate earlier contract that caused it.",
+  "error": null
+ },
+ {
+  "key": "vis:v025",
+  "hand": "earlier_round_of_the_same_tender",
+  "verdict": "own",
+  "reason": "The page is Region Hovedstaden’s earlier procurement for storage units for its Center for Properties, and the 2026 notice describes the same purchase as a re-tender, making it the buyer’s earlier contract round and the stated cause.",
+  "error": null
+ },
+ {
+  "key": "vis:v026",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes an earlier Danske Lotteri Spil A/S framework for distribution and warehousing, awarded in 2022 for a 48-month term, matching the stated expired four-year framework behind this tender.",
+  "error": null
+ },
+ {
+  "key": "vis:v027",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page concerns the OGP’s planned 2022 competition for the same cleaning, paper and personal hygiene supplies, and the earlier framework is consistent with the stated expiry cause of the 2026 tender.",
+  "error": null
+ },
+ {
+  "key": "vis:v030",
+  "hand": "uncertain_match",
+  "verdict": "own",
+  "reason": "The page concerns APAVIL’s own funded connection project and includes distribution-network extensions, which align with the tender’s stated network-extension rationale, though it does not link the failed-meter replacements to that project.",
+  "error": null
+ },
+ {
+  "key": "vis:v032",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page records a grant allocation to Jelgava Municipality for Vircava and Staļģene schools under the education-infrastructure investment, matching the buyer and project context of this tender.",
+  "error": null
+ },
+ {
+  "key": "vis:v035",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page concerns Solar Foods’ own first commercial factory, and Factory 01 was its first production facility under construction, linking the page to the project behind the stated laboratory-space need.",
+  "error": null
+ },
+ {
+  "key": "vis:v038",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page announces ESF+ funding for the named prison-system addiction-management project and identifies the Ministry of Justice’s Prison Administration as its beneficiary, linking it to this buyer’s project rather than just the wider programme or the tender notice itself.",
+  "error": null
+ },
+ {
+  "key": "vis:v055",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page is for the buyer’s EduStomaTech project and gives SMIS code 341497, matching the project named as the tender’s funding cause; it is not a general programme page or the tender notice itself.",
+  "error": null
+ },
+ {
+  "key": "vis:v057",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes Compania de Apă Târgoviște-Dâmbovița’s own regional water and wastewater infrastructure project and states that it is co-funded through the Sustainable Development Programme 2021–2027, matching the tender’s stated cause.",
+  "error": null
+ },
+ {
+  "key": "vis:v058",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page concerns funding for the University of Oslo Life Science Building—the same building named as the cause of the tender—not a general programme or the tender itself.",
+  "error": null
+ },
+ {
+  "key": "vis:v059",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page is about the school’s own grant for the same modernization project named in the tender, and the tender identifies project code 401403C521 as its funding source.",
+  "error": null
+ },
+ {
+  "key": "vis:v062",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page records the same buyer’s earlier procurement of NGS reagents for its existing MiSeq, making it a prior consumables contract relevant to the stated framework-agreement expiry—not the 2026 tender itself.",
+  "error": null
+ },
+ {
+  "key": "vis:v068",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page records the Heidekreis district council’s instruction to approve search area F4 for planning the Heidekreis-Klinikum’s new central hospital, matching the tender’s stated cause and identifying it as the buyer’s own project.",
+  "error": null
+ },
+ {
+  "key": "vis:v079",
+  "hand": "uncertain_match",
+  "verdict": "different_thing",
+  "reason": "The page describes Region Hovedstaden’s 2017 award for one SPECT/CT system at Hillerød Hospital, whereas the 2026 tender is a framework agreement; the page does not identify that expiring framework agreement and is therefore a separate purchase, not the stated cause.",
+  "error": null
+ },
+ {
+  "key": "vis:v084",
+  "hand": "ok",
+  "verdict": "different_thing",
+  "reason": "The page concerns a separate 2023 Tartu University Hospital tender for infusion and transfusion systems; the 2026 notice is for supplies and sets new framework agreements through 30 June 2029, so the page does not establish the cause of the 2026 tender.",
+  "error": null
+ },
+ {
+  "key": "vis:v091",
+  "hand": "uncertain_match",
+  "verdict": "own",
+  "reason": "The page is DDLETB’s own 2025 tender for an industrial-equipment framework for its training-centre apprentice courses, making it a directly related earlier contract round consistent with the 2026 tender’s stated framework-expiry cause.",
+  "error": null
+ },
+ {
+  "key": "vis:v092",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The notice is a contract award by DB InfraGO’s Fahrweg division for the Guben and Wellmitz ESTW project, matching the project named as the cause of this tender, though it is a separate procurement.",
+  "error": null
+ },
+ {
+  "key": "vis:v093",
+  "hand": "uncertain_match",
+  "verdict": "different_thing",
+  "reason": "The page concerns funding to improve AMIU Puglia’s anaerobic-digestion plant in Bari, not the stated POC-funded purchase of autogru and dump trucks, so it is about a different project rather than the cause of this tender.",
+  "error": null
+ },
+ {
+  "key": "vis:v094",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes the Commission-funded rescEU reserve project in Finland and says the National Emergency Supply Agency is responsible for its procurement, connecting the project to this buyer’s tender.",
+  "error": null
+ },
+ {
+  "key": "vis:v100",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes Finland’s rescEU CBRN reserve project, identifies the National Emergency Supply Agency as a project partner, and assigns it procurement responsibilities for measurement equipment, tying the tender to the buyer’s own project.",
+  "error": null
+ },
+ {
+  "key": "vis:v101",
+  "hand": "uncertain_match",
+  "verdict": "different_thing",
+  "reason": "The page reports Örnsköldsvik’s 2022 two-year pilot of an externally procured public car pool, not the 2026 tender or the expiry of its vehicle-rental framework agreement; the shared short-term-hire subject does not establish that this pilot caused the tender.",
+  "error": null
+ },
+ {
+  "key": "vis:v110",
+  "hand": "earlier_round_of_the_same_tender",
+  "verdict": "the_tender_itself",
+  "reason": "The page is Banedanmark’s result notice for the same fasteners-and-rail-pads procurement, and it records that no winner was chosen and the competition was closed, identifying it as the failed earlier round behind the retender.",
+  "error": null
+ },
+ {
+  "key": "filab:f135171-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes a UEF-implemented, ERDF-funded project to build a battery laboratory and equip it for battery testing, which matches the stated cause of this tender.",
+  "error": null
+ },
+ {
+  "key": "filab:f140552-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes the University of Oulu’s own Magnetic Resonance for Green Transition project and says its ERDF funding will purchase the 400 MHz NMR spectrometer and 5 mm and 10 mm probes specified in the tender.",
+  "error": null
+ },
+ {
+  "key": "filab:f145932-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes LUT’s own electronics-reliability research and testing centre, identifies its project funding, and notes an environmental test chamber among planned purchases—making it the project behind this tender.",
+  "error": null
+ },
+ {
+  "key": "filab:f161500-2025",
+  "hand": "uncertain_match",
+  "verdict": "different_thing",
+  "reason": "The page describes GTK’s Research Council-funded NOMAD groundwater nanoplastics project, while the tender is marked as EU-funded and does not identify NOMAD as the purchase’s cause.",
+  "error": null
+ },
+ {
+  "key": "filab:f168168-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes the University of Oulu’s own project to upgrade live-cell analysis equipment, including continuous live-cell imaging equipment, matching the subject of this grant-funded tender.",
+  "error": null
+ },
+ {
+  "key": "filab:f169406-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes UEF’s own ERDF-funded project to establish a battery testing laboratory, and that project’s purpose matches the tender’s stated procurement for a new battery lab.",
+  "error": null
+ },
+ {
+  "key": "filab:f229894-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes Luke’s own EU-co-funded investment project at its Ruukki station, and the tender is an EU-funded Luke purchase for that same station, making this the best-supported project cause even though the tender notice does not name VEKSI.",
+  "error": null
+ },
+ {
+  "key": "filab:f289020-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes the University of Helsinki’s funded Flow Cytometry Unit project to replace old instruments, matching the tender’s purchase for that same unit.",
+  "error": null
+ },
+ {
+  "key": "filab:f348898-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes the University of Helsinki’s flow-cytometry-unit project to replace old instruments with modern machines, matching the purpose of this flow-cytometer purchase.",
+  "error": null
+ },
+ {
+  "key": "filab:f395399-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "It is about UEF’s own photonics investment: the announcement says UEF will acquire an electron-beam writer with EU and state co-funding, matching the UEF tender for a photonics-use electron-beam writer.",
+  "error": null
+ },
+ {
+  "key": "filab:f409475-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page names OperaRI as one of the new research infrastructures Tampere University participates in on Finland’s 2025–2028 roadmap, matching the tender’s stated project cause, though the article is framed around the wider roadmap.",
+  "error": null
+ },
+ {
+  "key": "filab:f596386-2025",
+  "hand": "uncertain_match",
+  "verdict": "own",
+  "reason": "The PDF lists Savonia’s JTF-funded investment project that the tender notice names as its funding source; the quoted Energy Cluster entry is a different project in the same PDF.",
+  "error": null
+ },
+ {
+  "key": "filab:f627486-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes Oulu University’s own ERDF-funded GeoInfra project and says it includes purchasing analysers through a procurement procedure, matching the stated cause of this tender.",
+  "error": null
+ },
+ {
+  "key": "filab:f671245-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes the University of Oulu’s own hydrogen research-infrastructure project and lists the same TDS-MS equipment as the tender; it names regional co-funding but identifies JTF rather than the tender’s stated ERDF.",
+  "error": null
+ },
+ {
+  "key": "filab:f674904-2025",
+  "hand": "uncertain_match",
+  "verdict": "own",
+  "reason": "The page concerns the University of Helsinki’s own cryoEM facility, reports 2025 instrument funding, and describes plans for the same 300 keV microscope and cryo-FIB/SEM sought in the tender, although it does not explicitly identify this procurement or reconcile its Research Council of Finland funding with the notice’s EU-funding statement.",
+  "error": null
+ },
+ {
+  "key": "filab:f700207-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes the University of Oulu-coordinated hydrogen research infrastructure project and explicitly lists a TDS-MS setup, matching the tender’s purchase, although it identifies JTF—not ERDF—as the funding source.",
+  "error": null
+ },
+ {
+  "key": "filab:f741767-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes the University of Oulu’s Biocenter Oulu BioParts project, and the project’s ERDF-funded investment includes mass photometry, matching the tender’s stated cause and equipment.",
+  "error": null
+ },
+ {
+  "key": "filab:f788616-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes Finnish Customs’ own CCEI2 Customs Laboratory project funding 38 laboratory equipment, and its stated analytical aims fit the FTIR microscope purchase.",
+  "error": null
+ },
+ {
+  "key": "filab:f830726-2025",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes Finnish Customs Laboratory’s own second-round CCEI project, which funds 38 pieces of laboratory equipment and calls for procurement; the tender is for a replacement microscope for that same laboratory, linking the purchase to the buyer’s grant.",
+  "error": null
+ },
+ {
+  "key": "filab:f274661-2026",
+  "hand": "uncertain_match",
+  "verdict": "different_thing",
+  "reason": "The page is about the same Noodi building, but its €500,000 donation funded MBE equipment; the tender says its €351,000 came from the university’s procurement programme, so the page is about a separate purchase rather than the cause of this tender.",
+  "error": null
+ },
+ {
+  "key": "filab:f330963-2026",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page records LAB University of Applied Sciences’ ERDF funding application for its Green Solvents Experimental Environment project, and the related LAB tender is described as part of that same investment.",
+  "error": null
+ },
+ {
+  "key": "filab:f368773-2026",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes Finnish Customs Laboratory’s own CCEI2 grant for 38 laboratory instruments, including equipment to improve pesticide analysis; the tender is for a pesticide-analysis UHPLC-MS/MS system at that same laboratory and is marked as EU-cofinanced, making this the relevant project cause.",
+  "error": null
+ },
+ {
+  "key": "filab:f395532-2026",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes Finnish Customs’ own approved CCEI2 funding, and the related Customs Laboratory project uses CCEI funding for laboratory equipment, aligning with the tender’s stated cause, although the page does not name the sulfur analyzer.",
+  "error": null
+ },
+ {
+  "key": "filab:f398801-2026",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes CCEI2-funded equipment purchases for Finnish Customs’ own Customs Laboratory and specifically identifies the LSC device, matching the stated cause of this tender.",
+  "error": null
+ },
+ {
+  "key": "filab:f548119-2026",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page concerns VTT’s own Micronova cleanroom conversion to 200 mm wafers and identifies EU PREVAIL among the upgrade’s funders; the tender is for equipment for that same cleanroom and wafer size, linking the page to this purchase.",
+  "error": null
+ },
+ {
+  "key": "filab:f593251-2026",
+  "hand": "date_not_supported",
+  "verdict": "own",
+  "reason": "The page describes the University of Oulu’s own ERDF-funded BioParts project and says it will add microthermophoresis equipment to Biocenter Oulu’s research services, matching the tender’s stated BioParts funding cause.",
+  "error": null
+ },
+ {
+  "key": "filab:f704825-2026",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The LUT HELIA project is EU-funded and develops technology based on circulating fluidized beds, matching the tender’s stated funding cause and CFB pilot-plant purpose.",
+  "error": null
+ },
+ {
+  "key": "filab:f719403-2026",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes LUT’s own EU-co-funded HELIA project, and its 100 kW CFB research with heat recovery closely matches the tendered CFB/HRSG pilot plant; although the notice does not name HELIA, this is the best-supported explanation of the purchase.",
+  "error": null
+ },
+ {
+  "key": "filab:f734983-2026",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page describes Tulli’s own CCEI-funded Customs Laboratory project for 38 lab instruments, and its funding, pesticide-analysis scope, and procurement timing align with the EU-funded GC-MSMS purchase.",
+  "error": null
+ },
+ {
+  "key": "filab:f826363-2026",
+  "hand": "ok",
+  "verdict": "own",
+  "reason": "The page records €895,719 in funding to Lasse Pulkkinen at Xamk and describes the NOHEVA Forest Bioeconomy Research Infrastructure, including facilities belonging to Xamk, matching the project identified as the cause of this tender.",
+  "error": null
+ },
+ {
+  "key": "filab:f827374-2026",
+  "hand": "date_not_supported",
+  "verdict": "own",
+  "reason": "The page describes Tulli’s own CCEI-funded Finnish Customs Laboratory project, whose instrument-acquisition and pesticide-analysis objectives match the GC-MSMS purchase, making it the project-level cause rather than the tender itself.",
+  "error": null
+ }
+]
