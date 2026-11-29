@@ -1,6 +1,6 @@
 {
  "unit_id": "helsingin_malmin_peruskoulu_2e71",
- "label": "UNKNOWN",
+ "label": "FRAMEWORK_CALL_OFF",
  "value_eur": "Approx. €116,000 (VAT 0%)",
  "decided_on": "2025-06-11",
  "evidence": [
@@ -8,14 +8,14 @@
    "url": "https://paatokset.hel.fi/fi/asia/hel-2025-005760",
    "date": "2025-06-11",
    "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Malmin peruskoulun ja päiväkoti Kotinummen irtokalusteet seuraavien, Helsingin kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena: H018-24/HEL 2024-002789 Toimisto- ja julkitilakalusteet ja/tai H029-21/HEL 2021-005362 Oppilas- ja päiväkotikalusteet",
-   "opened": false,
+   "opened": true,
    "source_type": "collector"
   }
  ],
  "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98e1f19e64fb541a8); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://paatokset.hel.fi/fi/asia/hel-2025-005760",
  "collector": {
   "raw_label": "FRAMEWORK_CALL_OFF",
-  "verified": false,
+  "verified": true,
   "seconds": 64.2,
   "basis": [
    {

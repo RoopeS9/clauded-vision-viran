@@ -108,8 +108,8 @@ v3's DPS precision 8/13 = 0.62 passes criterion (1) barely; framework call-offs 
 ## Exam A re-scored with collector truths (rule committed before the collector ran on test, `2785d9b`)
 A batch collector (`collect/parallel_task.py`, Parallel Task API, one structured question per building, every quote re-checked word
 for word against the fetched page) was validated on the 109 practice buildings first: where the agents had found a route, its raw
-answers agreed 41 of 44 times and its **verified** answers 14 of 14; it added 6 verified labels the agents missed; the whole run took
-about 10 minutes (`eval_v3/truth/collector/train/`). Run blind on the 25 exam buildings, it added **2 verified truths**:
+answers agreed 41 of 44 times and its **verified** answers 21 of 21 (14 of 14 before a quote-check fix: the fetched page is now canonicalised exactly as verify.py does); it added 7 verified labels the agents missed; the whole run took
+about 10 minutes (`eval_v3/truth/collector/train/`). Run blind on the 25 exam buildings, it added **2 verified truths** (the same 2 before and after the fix):
 - **Pehula (Sastamala): framework call-off** (Sastamala minutes: "Tuomi Logistiikka Oy pyysi Sastamalan kaupungin toimeksiannosta
   tarjouksia Pehulan monipalvelukeskuksen irtokalusteiden hankinnasta minikilpailutuksen…"). v3 said OPEN: **miss**; its coverage
   check said **covered: yes**: right.

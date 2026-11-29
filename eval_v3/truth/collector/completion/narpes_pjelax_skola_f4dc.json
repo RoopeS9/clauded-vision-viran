@@ -13,7 +13,7 @@
   "status": "COMPLETED"
  },
  "verified": false,
- "verify_note": "fetch failed: HTTPError: HTTP Error 429: Too Many Requests",
+ "verify_note": "fetched https://www.instagram.com/p/Db5ebuqjQc2/",
  "run_id": "trun_eb6e96ee161b44cdbaeb303b7255f96a",
  "seconds": 113.3
 }

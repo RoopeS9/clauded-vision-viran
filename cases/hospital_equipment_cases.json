@@ -1,0 +1,1012 @@
+[
+ {
+  "hospital": "Sairaala Nova (Jyväskylä)",
+  "buyer": "Keski-Suomen sairaanhoitopiiri / Keski-Suomen hyvinvointialue",
+  "token": "Sairaala Nova",
+  "signal": {
+   "date": "2020-10-30",
+   "what": "Handover of Nova from builder SRV to the hospital district (Yle)",
+   "quote": "Sairaala Nova siirtyy nyt rakentajalta sairaanhoitopiirille - keskussairaala muuttaa uusiin tiloihin helmikuun loppuun mennessä",
+   "url": "https://yle.fi/a/3-11620527",
+   "verified": true
+  },
+  "completion": {
+   "date": "2020-10-30",
+   "quote": "Sairaala Nova siirtyy nyt rakentajalta sairaanhoitopiirille - keskussairaala muuttaa uusiin tiloihin helmikuun loppuun mennessä",
+   "url": "https://yle.fi/a/3-11620527",
+   "verified": true
+  },
+  "notes": "Hilma notices start Sept 2018, so the construction award (pre-2018) is not in the data; signal = completion handover. Most named calls precede handover.",
+  "calls": [
+   {
+    "date": "2018-09-27",
+    "title": "Radiofarmasiakaappi",
+    "url": "hilma:2018-020074",
+    "notice_id": "OLD-10964"
+   },
+   {
+    "date": "2018-11-14",
+    "title": "Hammashoidon laitteet ja hammashoitohuoneiden kalusteet Sairaala Novaan",
+    "url": "https://ted.europa.eu/en/notice/-/detail/503583-2018",
+    "notice_id": "OLD-35561"
+   },
+   {
+    "date": "2019-01-11",
+    "title": "Endoskopialaitteistojen hankinta",
+    "url": "https://ted.europa.eu/en/notice/-/detail/015956-2019",
+    "notice_id": "OLD-15165"
+   },
+   {
+    "date": "2019-02-21",
+    "title": "Lääkintälaitekokonaisuuden yhteistyökumppanuus",
+    "url": "https://ted.europa.eu/en/notice/-/detail/085141-2019",
+    "notice_id": "OLD-17620"
+   },
+   {
+    "date": "2019-03-06",
+    "title": "Kuvansiirtojärjestelmä",
+    "url": "https://ted.europa.eu/en/notice/-/detail/107218-2019",
+    "notice_id": "OLD-18264"
+   },
+   {
+    "date": "2019-05-29",
+    "title": "Sairaala Novan defibrillaattorit",
+    "url": "https://ted.europa.eu/en/notice/-/detail/252304-2019",
+    "notice_id": "OLD-23511"
+   },
+   {
+    "date": "2019-06-05",
+    "title": "Lämpökaapit",
+    "url": "hilma:2019-012572",
+    "notice_id": "OLD-23795"
+   },
+   {
+    "date": "2020-01-31",
+    "title": "Hemodialyysi- ja jatkuvien munuaiskorvaushoitojen laitteet sekä niiden tarvikkeet",
+    "url": "https://ted.europa.eu/en/notice/-/detail/048247-2020",
+    "notice_id": "OLD-37504"
+   },
+   {
+    "date": "2020-02-02",
+    "title": "Sairaala Novan konepesunkestävät sairaalasängyt ja potilaspöydät",
+    "url": "https://ted.europa.eu/en/notice/-/detail/050557-2020",
+    "notice_id": "OLD-37678"
+   },
+   {
+    "date": "2020-03-18",
+    "title": "Sairaala Novan ultraäänilaitteet",
+    "url": "https://ted.europa.eu/en/notice/-/detail/130110-2020",
+    "notice_id": "OLD-41677"
+   },
+   {
+    "date": "2020-04-02",
+    "title": "Sairaala Novan tehohoitosängyt",
+    "url": "https://ted.europa.eu/en/notice/-/detail/157272-2020",
+    "notice_id": "OLD-43035"
+   },
+   {
+    "date": "2020-05-01",
+    "title": "Sairaala Novan tutkimuspöydät ja paarit",
+    "url": "https://ted.europa.eu/en/notice/-/detail/203938-2020",
+    "notice_id": "OLD-45379"
+   },
+   {
+    "date": "2020-05-10",
+    "title": "Diatermia-, savuimulaitteet ja argongeneraattorit sekä niiden laitekohtaiset tarvikkeet",
+    "url": "https://ted.europa.eu/en/notice/-/detail/216519-2020",
+    "notice_id": "OLD-46030"
+   },
+   {
+    "date": "2020-05-29",
+    "title": "Sairaala Novan patjat",
+    "url": "https://ted.europa.eu/en/notice/-/detail/250226-2020",
+    "notice_id": "OLD-47606"
+   },
+   {
+    "date": "2020-05-29",
+    "title": "Sairaala Novan synnytyssängyt",
+    "url": "hilma:2020-047809",
+    "notice_id": "OLD-47809"
+   },
+   {
+    "date": "2020-08-27",
+    "title": "Sairaala Novan synnytyssängyt",
+    "url": "hilma:2020-052828",
+    "notice_id": "OLD-52828"
+   },
+   {
+    "date": "2020-09-03",
+    "title": "Sairaalasänkyjen vaahtomuovipatjat",
+    "url": "https://ted.europa.eu/en/notice/-/detail/414699-2020",
+    "notice_id": "OLD-53106"
+   },
+   {
+    "date": "2020-09-04",
+    "title": "Laitevaunut",
+    "url": "hilma:2020-053303",
+    "notice_id": "OLD-53303"
+   },
+   {
+    "date": "2020-09-14",
+    "title": "Sairaala Novan videolaryngoskoopit",
+    "url": "hilma:2020-053870",
+    "notice_id": "OLD-53870"
+   },
+   {
+    "date": "2020-09-17",
+    "title": "Toimenpidepöydät",
+    "url": "hilma:2020-054180",
+    "notice_id": "OLD-54180"
+   },
+   {
+    "date": "2020-09-20",
+    "title": "Sairaala Novan pediatriset ultraäänilaitteet",
+    "url": "https://ted.europa.eu/en/notice/-/detail/446498-2020",
+    "notice_id": "OLD-54228"
+   },
+   {
+    "date": "2020-09-27",
+    "title": "Hoitotarvikevaunut",
+    "url": "https://ted.europa.eu/en/notice/-/detail/458016-2020",
+    "notice_id": "OLD-54683"
+   },
+   {
+    "date": "2020-10-01",
+    "title": "Vaa'at ja pituusmitat",
+    "url": "hilma:2020-055132",
+    "notice_id": "OLD-55132"
+   },
+   {
+    "date": "2020-10-07",
+    "title": "Sairaala Novan imuejektorit, happi- ja ilmavirtausmittarit sekä kaasusekoittajat",
+    "url": "https://ted.europa.eu/en/notice/-/detail/475624-2020",
+    "notice_id": "OLD-55326"
+   },
+   {
+    "date": "2020-10-11",
+    "title": "Mobiilityöpisteet",
+    "url": "https://ted.europa.eu/en/notice/-/detail/484299-2020",
+    "notice_id": "OLD-55722"
+   },
+   {
+    "date": "2020-10-24",
+    "title": "Hoitotarvikevaunut",
+    "url": "https://ted.europa.eu/en/notice/-/detail/509602-2020",
+    "notice_id": "OLD-56625"
+   },
+   {
+    "date": "2021-03-01",
+    "title": "Potilaan lämpötaloutta ylläpitävät lämpöpeitteet ja lämpöpuhaltimet",
+    "url": "hilma:2021-066342",
+    "notice_id": "OLD-66342"
+   },
+   {
+    "date": "2022-06-23",
+    "title": "ENMG- ja herätepotentiaalimittausjärjestelmät",
+    "url": "hilma:2022-104253",
+    "notice_id": "OLD-104253"
+   },
+   {
+    "date": "2022-06-23",
+    "title": "ENMG- ja herätepotentiaalimittausjärjestelmät",
+    "url": "hilma:2022-104257",
+    "notice_id": "OLD-104257"
+   },
+   {
+    "date": "2023-01-29",
+    "title": "Ultraääniaspiraattori sairaala Novaan",
+    "url": "https://ted.europa.eu/en/notice/-/detail/065026-2023",
+    "notice_id": "OLD-118596"
+   },
+   {
+    "date": "2023-04-26",
+    "title": "Ultraäänilaitteet",
+    "url": "https://ted.europa.eu/en/notice/-/detail/257155-2023",
+    "notice_id": "OLD-126734"
+   },
+   {
+    "date": "2024-10-20",
+    "title": "Kapseliendoskopialaiteisto",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/11070/enotice/15663/",
+    "notice_id": "EF-15663"
+   },
+   {
+    "date": "2024-11-29",
+    "title": "Kapseliendoskopialaitteisto",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/12089/enotice/17307/",
+    "notice_id": "EF-17307"
+   },
+   {
+    "date": "2025-05-07",
+    "title": "EEG-laitteistohankinta",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/16422/enotice/24273/",
+    "notice_id": "EF-24273"
+   },
+   {
+    "date": "2025-05-15",
+    "title": "Leikkauskypärät",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/16666/enotice/24695/",
+    "notice_id": "EF-24695"
+   },
+   {
+    "date": "2025-05-15",
+    "title": "KNK -leikkauksiin käytettävä leikkausnavigaattori kulutustarvikkeineen",
+    "url": "hilma:2025-157417",
+    "notice_id": "OLD-157417"
+   },
+   {
+    "date": "2025-06-11",
+    "title": "Sädehoidon pintatunnistusjärjestelmä",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/17497/enotice/26020/",
+    "notice_id": "EF-26020"
+   },
+   {
+    "date": "2025-11-20",
+    "title": "Hoito- ja sairaalasänkyjen, potilas- ja tutkimuspöytien sekä paarien huolto- ja korjauspalvelu",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/22580/enotice/34521/",
+    "notice_id": "EF-34521"
+   },
+   {
+    "date": "2026-07-14",
+    "title": "PET-radiolääkeinjektori kulutustarvikkeineen",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/35282/enotice/53455/",
+    "notice_id": "EF-53455"
+   },
+   {
+    "date": "2026-10-01",
+    "title": "Sädehoidon dosimetrialaitteet",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37642/enotice/58431/",
+    "notice_id": "EF-58431"
+   }
+  ],
+  "months_before_completion": [
+   25.1,
+   23.5,
+   21.6,
+   20.3,
+   19.8,
+   17.1,
+   16.9,
+   9.0,
+   8.9,
+   7.4,
+   6.9,
+   6.0,
+   5.7,
+   5.1,
+   5.1,
+   2.1,
+   1.9,
+   1.8,
+   1.5,
+   1.4,
+   1.3,
+   1.1,
+   1.0,
+   0.8,
+   0.6,
+   0.2,
+   -4.0,
+   -19.7,
+   -19.7,
+   -27.0,
+   -29.8,
+   -47.7,
+   -49.0,
+   -54.2,
+   -54.5,
+   -54.5,
+   -55.4,
+   -60.7,
+   -68.4,
+   -71.0
+  ],
+  "inside_0_9_months": 19,
+  "lags_days": [
+   -764,
+   -716,
+   -658,
+   -617,
+   -604,
+   -520,
+   -513,
+   -273,
+   -271,
+   -226,
+   -211,
+   -182,
+   -173,
+   -154,
+   -154,
+   -64,
+   -57,
+   -56,
+   -46,
+   -43,
+   -40,
+   -33,
+   -29,
+   -23,
+   -19,
+   -6,
+   122,
+   601,
+   601,
+   821,
+   908,
+   1451,
+   1491,
+   1650,
+   1658,
+   1658,
+   1685,
+   1847,
+   2083,
+   2162
+  ]
+ },
+ {
+  "hospital": "HUS Siltasairaala (Helsinki, Meilahti)",
+  "buyer": "HUS (Helsingin ja Uudenmaan sairaanhoitopiiri) / HUS Kiinteistöt Oy",
+  "token": "Siltasairaala",
+  "signal": {
+   "date": "2022-07-01",
+   "what": "SRV press release: building work completed",
+   "quote": "SRV:n toteuttaman Siltasairaalan rakennustyöt ovat valmistuneet aikataulun mukaisesti Helsingin Meilahdessa.",
+   "url": "https://www.srv.fi/srv-yrityksena/ajankohtaista/lehdistotiedote/siltasairaala-valmistui-aikataulussaan-meilahden-sairaalaalueen-ytimeen-uusissa-tiloissa-runsaasti-teknisesti-vaativaa-kuumaa-sairaalaa",
+   "verified": true
+  },
+  "completion": {
+   "date": "2022-07-01",
+   "quote": "SRV:n toteuttaman Siltasairaalan rakennustyöt ovat valmistuneet aikataulun mukaisesti Helsingin Meilahdessa.",
+   "url": "https://www.srv.fi/srv-yrityksena/ajankohtaista/lehdistotiedote/siltasairaala-valmistui-aikataulussaan-meilahden-sairaalaalueen-ytimeen-uusissa-tiloissa-runsaasti-teknisesti-vaativaa-kuumaa-sairaalaa",
+   "verified": true
+  },
+  "notes": "Completion date taken as release date 2022-07-01 (Parallel: handover 2022-06-30). No Hilma construction award for the building found.",
+  "calls": [
+   {
+    "date": "2019-02-26",
+    "title": "Leikkaussalin kuvansiirtojärjestelmä",
+    "url": "https://ted.europa.eu/en/notice/-/detail/092512-2019",
+    "notice_id": "OLD-17635"
+   },
+   {
+    "date": "2019-06-03",
+    "title": "RAPTOR laitteistokokonaisuuden sekä liukukiskoilla toimivan tietokonegrafialaitteiston hankinta HUSin Siltasairaalaan",
+    "url": "https://ted.europa.eu/en/notice/-/detail/258352-2019",
+    "notice_id": "OLD-23310"
+   },
+   {
+    "date": "2019-07-03",
+    "title": "HUS, Siltasairaala, Osallistumishakemus KSL 1-KSL 2",
+    "url": "https://ted.europa.eu/en/notice/-/detail/310044-2019",
+    "notice_id": "OLD-15875"
+   },
+   {
+    "date": "2020-03-31",
+    "title": "Siltasairaala, Kiinteät sairaalalaitteet, KSL3",
+    "url": "https://ted.europa.eu/en/notice/-/detail/152408-2020",
+    "notice_id": "OLD-41932"
+   },
+   {
+    "date": "2021-04-14",
+    "title": "HUS Siltasairaala Kiinteät sairaalalitteet KSL4",
+    "url": "https://ted.europa.eu/en/notice/-/detail/186284-2021",
+    "notice_id": "OLD-70185"
+   },
+   {
+    "date": "2021-04-30",
+    "title": "Erikoistehohoitosänkyjen hankinta",
+    "url": "https://ted.europa.eu/en/notice/-/detail/219728-2021",
+    "notice_id": "OLD-71916"
+   },
+   {
+    "date": "2021-06-03",
+    "title": "Leikkauspöydät vaativaan kirurgiaan",
+    "url": "https://ted.europa.eu/en/notice/-/detail/280540-2021",
+    "notice_id": "OLD-74921"
+   },
+   {
+    "date": "2021-06-25",
+    "title": "Magneettikuvauslaitteistojen hankinta HUS Siltasairaalaan",
+    "url": "https://ted.europa.eu/en/notice/-/detail/323376-2021",
+    "notice_id": "OLD-77660"
+   },
+   {
+    "date": "2021-07-02",
+    "title": "Siltasairaala Tarjouspyyntö KSL6, Hammashoidon laitteet ja kalusteet",
+    "url": "https://ted.europa.eu/en/notice/-/detail/336098-2021",
+    "notice_id": "OLD-78142"
+   },
+   {
+    "date": "2021-07-11",
+    "title": "Erikoistehohoitosänkyjen hankinta",
+    "url": "https://ted.europa.eu/en/notice/-/detail/355583-2021",
+    "notice_id": "OLD-78726"
+   },
+   {
+    "date": "2021-08-12",
+    "title": "Tietokonetomografialaitteiden (3 kpl) hankinta Siltasairaalaan",
+    "url": "https://ted.europa.eu/en/notice/-/detail/412698-2021",
+    "notice_id": "OLD-79720"
+   },
+   {
+    "date": "2021-12-15",
+    "title": "Brakyterapiatilan laitteisto",
+    "url": "https://ted.europa.eu/en/notice/-/detail/643646-2021",
+    "notice_id": "OLD-88306"
+   },
+   {
+    "date": "2021-12-19",
+    "title": "HUS Meilahden sairaala Välinehuoltokeskuksen pakkaustilan korjaus, tarjouspyyntö KSL",
+    "url": "https://ted.europa.eu/en/notice/-/detail/655644-2021",
+    "notice_id": "OLD-88648"
+   },
+   {
+    "date": "2021-12-23",
+    "title": "Angiografialaitteistojen hankinta HUS Siltasairaalaan",
+    "url": "https://ted.europa.eu/en/notice/-/detail/659987-2021",
+    "notice_id": "OLD-88925"
+   },
+   {
+    "date": "2022-02-09",
+    "title": "K10M400001 Ultraääniaspiraattorit Siltasairaalaan",
+    "url": "https://ted.europa.eu/en/notice/-/detail/073859-2022",
+    "notice_id": "OLD-92447"
+   },
+   {
+    "date": "2022-03-11",
+    "title": "Natiivikuvauslaitteistojen (4 kpl) hankinta HUS Siltasairaalaan",
+    "url": "https://ted.europa.eu/en/notice/-/detail/132050-2022",
+    "notice_id": "OLD-95377"
+   },
+   {
+    "date": "2022-03-24",
+    "title": "Osastokuvauslaitteiden (6 kpl + 3 optiota) hankinta HUS Diagnostiikkakeskukseen",
+    "url": "https://ted.europa.eu/en/notice/-/detail/154920-2022",
+    "notice_id": "OLD-96600"
+   },
+   {
+    "date": "2022-04-08",
+    "title": "Raaja-KKTT laitteen hankinta Siltasairaalan röntgenosastolle + 1 optio",
+    "url": "https://ted.europa.eu/en/notice/-/detail/188584-2022",
+    "notice_id": "OLD-97894"
+   },
+   {
+    "date": "2022-04-11",
+    "title": "KKTT-kombikuvauslaitteen hankinta HUS Siltasairaalaan",
+    "url": "hilma:2022-098286",
+    "notice_id": "OLD-98286"
+   },
+   {
+    "date": "2022-05-20",
+    "title": "Siltasairaalan kirurgiset instrumentit",
+    "url": "https://ted.europa.eu/en/notice/-/detail/273283-2022",
+    "notice_id": "OLD-101379"
+   },
+   {
+    "date": "2022-06-03",
+    "title": "K10M400001 Hydraulinen kirurginen käsituki neurokirurgialle Siltasairaalaan (6kpl)",
+    "url": "hilma:2022-102691",
+    "notice_id": "OLD-102691"
+   },
+   {
+    "date": "2022-06-10",
+    "title": "Siltasairaalan ACT-vieritestausanalytiikan hankinta",
+    "url": "https://ted.europa.eu/en/notice/-/detail/314748-2022",
+    "notice_id": "OLD-103113"
+   },
+   {
+    "date": "2022-06-25",
+    "title": "Monitoimituolien hankinta",
+    "url": "https://ted.europa.eu/en/notice/-/detail/346212-2022",
+    "notice_id": "OLD-104364"
+   },
+   {
+    "date": "2022-07-03",
+    "title": "K10M400001 Aivokudoksen happiosapainemittari Siltasairaalaan",
+    "url": "https://ted.europa.eu/en/notice/-/detail/363673-2022",
+    "notice_id": "OLD-104855"
+   },
+   {
+    "date": "2022-07-03",
+    "title": "K10M400001 Traumapöytä Siltasairaalaan",
+    "url": "https://ted.europa.eu/en/notice/-/detail/363672-2022",
+    "notice_id": "OLD-104856"
+   },
+   {
+    "date": "2022-08-21",
+    "title": "HUS 037-2022 Raajojen virheasentojen ja pituuserojen tasaamiseen käytettävät ydinnaulat",
+    "url": "https://ted.europa.eu/en/notice/-/detail/460668-2022",
+    "notice_id": "OLD-106788"
+   },
+   {
+    "date": "2022-08-28",
+    "title": "HUS 803-2021 Sublaminaarinen nauhakiinnitysjärjestelmä; implantit ja  instrumentaatio",
+    "url": "https://ted.europa.eu/en/notice/-/detail/473225-2022",
+    "notice_id": "OLD-107197"
+   },
+   {
+    "date": "2022-09-04",
+    "title": "Liikuteltavan TT-laitteen hankinta, HUS Siltasairaala + yksi (1) optiolaite",
+    "url": "https://ted.europa.eu/en/notice/-/detail/486403-2022",
+    "notice_id": "OLD-107591"
+   },
+   {
+    "date": "2022-10-16",
+    "title": "HUS 246-2022 Pohjeluun murtumien ydinnaulat",
+    "url": "https://ted.europa.eu/en/notice/-/detail/571097-2022",
+    "notice_id": "OLD-110591"
+   },
+   {
+    "date": "2022-10-19",
+    "title": "Kallotelineet, HUS Siltasairaala",
+    "url": "https://ted.europa.eu/en/notice/-/detail/577697-2022",
+    "notice_id": "OLD-110807"
+   },
+   {
+    "date": "2023-01-28",
+    "title": "Kirurgiset instrumentit ",
+    "url": "https://ted.europa.eu/en/notice/-/detail/061315-2023",
+    "notice_id": "OLD-118518"
+   },
+   {
+    "date": "2023-05-23",
+    "title": "K262350034 Hiilidioksidipumppu Siltasairaalaan",
+    "url": "hilma:2023-129119",
+    "notice_id": "OLD-129119"
+   },
+   {
+    "date": "2024-02-18",
+    "title": "Ortopediset kaula-, lanne- ja selkäranganhoitovälineet ja implantit",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/4627/enotice/5728/",
+    "notice_id": "EF-5728"
+   },
+   {
+    "date": "2024-03-19",
+    "title": "Ortopediset kaula-, lanne- ja selkäranganhoitovälineet ja implantit",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/5631/enotice/7126/",
+    "notice_id": "EF-7126"
+   },
+   {
+    "date": "2024-06-02",
+    "title": "IOM-laitteiston hankinta",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/7916/enotice/10519/",
+    "notice_id": "EF-10519"
+   },
+   {
+    "date": "2024-06-21",
+    "title": "Robotisoitu digitaalinen 3D -eksoskooppi ",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8466/enotice/11410/",
+    "notice_id": "EF-11410"
+   },
+   {
+    "date": "2024-06-21",
+    "title": "Stereotaktinen kehikkojärjestelmä ja lisäosat neurokirurgiaan  ",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8470/enotice/11414/",
+    "notice_id": "EF-11414"
+   }
+  ],
+  "months_before_completion": [
+   40.1,
+   36.9,
+   35.9,
+   27.0,
+   14.6,
+   14.0,
+   12.9,
+   12.2,
+   12.0,
+   11.7,
+   10.6,
+   6.5,
+   6.4,
+   6.2,
+   4.7,
+   3.7,
+   3.3,
+   2.8,
+   2.7,
+   1.4,
+   0.9,
+   0.7,
+   0.2,
+   -0.1,
+   -0.1,
+   -1.7,
+   -1.9,
+   -2.1,
+   -3.5,
+   -3.6,
+   -6.9,
+   -10.7,
+   -19.6,
+   -20.6,
+   -23.1,
+   -23.7,
+   -23.7
+  ],
+  "inside_0_9_months": 12,
+  "lags_days": [
+   -1221,
+   -1124,
+   -1094,
+   -822,
+   -443,
+   -427,
+   -393,
+   -371,
+   -364,
+   -355,
+   -323,
+   -198,
+   -194,
+   -190,
+   -142,
+   -112,
+   -99,
+   -84,
+   -81,
+   -42,
+   -28,
+   -21,
+   -6,
+   2,
+   2,
+   51,
+   58,
+   65,
+   107,
+   110,
+   211,
+   326,
+   597,
+   627,
+   702,
+   721,
+   721
+  ]
+ },
+ {
+  "hospital": "Tyks T3 / Majakkasairaala (Turku)",
+  "buyer": "Varsinais-Suomen sairaanhoitopiiri / hyvinvointialue",
+  "token": "T3-sairaala / Majakkasairaala",
+  "signal": {
+   "date": "2018-09-18",
+   "what": "Hilma award notice: T3 sairaalan hissiurakka (earliest T3 construction award in Hilma; main contracts followed 2018-11 to 2019-12)",
+   "quote": null,
+   "url": "hilma OLD-10091",
+   "verified": null
+  },
+  "completion": {
+   "date": "2021-10-11",
+   "quote": "Rakennustyö on valmistunut aikataulussa ja maksanut kustannusarvion mukaisesti 185 miljoonaa.",
+   "url": "https://www.rannikkoseutu.fi/uutiset/art-2000008324469.html",
+   "verified": true
+  },
+  "notes": "Plain 'T-sairaala' calls (older wing) excluded. Post-completion calls name 'Tyks Majakkasairaala' as placement.",
+  "calls": [
+   {
+    "date": "2019-01-25",
+    "title": "T3 sairaalan kattokeskukset, seinäpilarit, leikkaus-, toimenpide- ja tutkimusvalaisimet, kirjaus- ja monitorivarret sekä pistorasiavarret",
+    "url": "https://ted.europa.eu/en/notice/-/detail/040337-2019",
+    "notice_id": "OLD-17843"
+   },
+   {
+    "date": "2019-01-31",
+    "title": "Potilasnosturit",
+    "url": "hilma:2019-002261",
+    "notice_id": "OLD-16437"
+   },
+   {
+    "date": "2019-05-11",
+    "title": "T3 Välinehuollon laitteet",
+    "url": "https://ted.europa.eu/en/notice/-/detail/218438-2019",
+    "notice_id": "OLD-22590"
+   },
+   {
+    "date": "2019-06-04",
+    "title": "Suoja- ja vetokaapit",
+    "url": "https://ted.europa.eu/en/notice/-/detail/260737-2019",
+    "notice_id": "OLD-23786"
+   },
+   {
+    "date": "2019-11-07",
+    "title": "T3 sairaalan lämpökaapit TP 238/19",
+    "url": "hilma:2019-023026",
+    "notice_id": "OLD-29503"
+   },
+   {
+    "date": "2020-04-07",
+    "title": "Lääkekylmälaitteiden, näytejääkaappien ja laboratoriopakastimien puitesopimus",
+    "url": "https://ted.europa.eu/en/notice/-/detail/163555-2020",
+    "notice_id": "OLD-43357"
+   },
+   {
+    "date": "2020-04-11",
+    "title": "Magneettikuvauslaitteet",
+    "url": "https://ted.europa.eu/en/notice/-/detail/174033-2020",
+    "notice_id": "OLD-43798"
+   },
+   {
+    "date": "2020-05-13",
+    "title": "Leikkauspöydät ja toimenpidetasot puitesopimus",
+    "url": "https://ted.europa.eu/en/notice/-/detail/221613-2020",
+    "notice_id": "OLD-46269"
+   },
+   {
+    "date": "2020-06-13",
+    "title": "Leikkauspöydät ja toimenpidetasot puitesopimus",
+    "url": "https://ted.europa.eu/en/notice/-/detail/275878-2020",
+    "notice_id": "OLD-48747"
+   },
+   {
+    "date": "2021-04-13",
+    "title": "Tutkimuspöydät, tutkimustuolit ja näytteenottotuolit puitesopimus",
+    "url": "hilma:2021-070221",
+    "notice_id": "OLD-70221"
+   },
+   {
+    "date": "2021-04-26",
+    "title": "Mobiilityöpiste",
+    "url": "hilma:2021-071516",
+    "notice_id": "OLD-71516"
+   },
+   {
+    "date": "2021-05-06",
+    "title": "T3 Ilokaasusekoittajat",
+    "url": "hilma:2021-072878",
+    "notice_id": "OLD-72878"
+   },
+   {
+    "date": "2023-04-20",
+    "title": "Kartiokeilatietokonetomografialaite",
+    "url": "https://ted.europa.eu/en/notice/-/detail/238467-2023",
+    "notice_id": "OLD-126138"
+   },
+   {
+    "date": "2023-04-28",
+    "title": "TP211/23EU Mammografialaite",
+    "url": "https://ted.europa.eu/en/notice/-/detail/251083-2023",
+    "notice_id": "OLD-126924"
+   },
+   {
+    "date": "2023-05-25",
+    "title": "TP214/23 Luuntiheysmittalaite (dexa)",
+    "url": "hilma:2023-129431",
+    "notice_id": "OLD-129431"
+   },
+   {
+    "date": "2024-08-18",
+    "title": "TP31/24EU Mammografialaite ",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8134/enotice/12986/",
+    "notice_id": "EF-12986"
+   },
+   {
+    "date": "2025-09-17",
+    "title": "TP29/25EU Suoradigitaalinen natiivikuvauslaite",
+    "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/20039/enotice/30047/",
+    "notice_id": "EF-30047"
+   }
+  ],
+  "months_before_completion": [
+   32.5,
+   32.3,
+   29.0,
+   28.3,
+   23.1,
+   18.1,
+   18.0,
+   17.0,
+   15.9,
+   5.9,
+   5.5,
+   5.2,
+   -18.3,
+   -18.5,
+   -19.4,
+   -34.2,
+   -47.2
+  ],
+  "inside_0_9_months": 3,
+  "lags_days": [
+   129,
+   135,
+   235,
+   259,
+   415,
+   567,
+   571,
+   603,
+   634,
+   938,
+   951,
+   961,
+   1675,
+   1683,
+   1710,
+   2161,
+   2556
+  ]
+ },
+ {
+  "hospital": "Lapin keskussairaalan laajennushanke (Rovaniemi)",
+  "buyer": "Lapin sairaanhoitopiiri",
+  "token": "Lapin keskussairaalan laajennus(hanke) / Verso",
+  "signal": {
+   "date": "2019-01-03",
+   "what": "Hilma award notice: Lapin keskussairaalan laajennushanke, allianssiurakka (125 MEUR)",
+   "quote": null,
+   "url": "hilma OLD-14608",
+   "verified": null
+  },
+  "completion": {
+   "date": null,
+   "quote": null,
+   "url": null,
+   "verified": null
+  },
+  "notes": "No verified completion statement for the main extension (brado.fi reference concerns a psychiatric ward building, quote not verified), so months-to-completion not scored. Lags measured from the award.",
+  "calls": [
+   {
+    "date": "2020-09-09",
+    "title": "Lapin keskussairaalan laajennushanke / Välinehuollon instrumenttienpesu- ja desinfiointikoneet, vaununpesu- ja desinfiointikoneet, endoskooppien pesu- ja desinfiointikoneet ja autoklaavit ",
+    "url": "https://ted.europa.eu/en/notice/-/detail/424925-2020",
+    "notice_id": "OLD-53388"
+   },
+   {
+    "date": "2020-09-13",
+    "title": "Lapin keskussairaalan laajennushanke/ Leikkaustasot",
+    "url": "https://ted.europa.eu/en/notice/-/detail/434375-2020",
+    "notice_id": "OLD-53765"
+   },
+   {
+    "date": "2020-09-26",
+    "title": "Lapin keskussairaalan laajennushanke/ Sairaala-apteekin keräilyvarastoautomaatti ja huumevarastoautomaatti ",
+    "url": "https://ted.europa.eu/en/notice/-/detail/456226-2020",
+    "notice_id": "OLD-54617"
+   },
+   {
+    "date": "2021-01-22",
+    "title": "Lapin keskussairaalan laajennushanke - Leikkaussalin kuvansiirtojärjestelmä",
+    "url": "https://ted.europa.eu/en/notice/-/detail/036303-2021",
+    "notice_id": "OLD-62644"
+   },
+   {
+    "date": "2021-02-25",
+    "title": "Lapin keskussairaalan laajennus / RST-kalusteet",
+    "url": "https://ted.europa.eu/en/notice/-/detail/097551-2021",
+    "notice_id": "OLD-65710"
+   },
+   {
+    "date": "2021-03-06",
+    "title": "Lapin keskussairaalan laajennushanke leikkausosaston kattokeskukset, pistorasiavarret, leikkausvalaisimet ja monitorivarret",
+    "url": "https://ted.europa.eu/en/notice/-/detail/117925-2021",
+    "notice_id": "OLD-66608"
+   },
+   {
+    "date": "2021-03-11",
+    "title": "Lapin keskussairaalan laajennushanke / Sairaala-apteekin laboratoriopesukoneet ja autoklaavi",
+    "url": "https://ted.europa.eu/en/notice/-/detail/123175-2021",
+    "notice_id": "OLD-67033"
+   },
+   {
+    "date": "2021-04-01",
+    "title": "Lapin keskussairaalan laajennus / Endoskooppien esikäsittelypisteet ja instumenttien esipesupöydät",
+    "url": "https://ted.europa.eu/en/notice/-/detail/165199-2021",
+    "notice_id": "OLD-69226"
+   },
+   {
+    "date": "2021-04-03",
+    "title": "Lapin keskussairaalan laajennushanke / Biologiset suojakaapit ja vetokaapit",
+    "url": "https://ted.europa.eu/en/notice/-/detail/171149-2021",
+    "notice_id": "OLD-69520"
+   },
+   {
+    "date": "2021-04-29",
+    "title": "Lapin keskussairaalan laajennushanke / Desinfioivat huuhtelulaitteet, sairaalavälineiden pesukoneet ja kuivauskaapit",
+    "url": "https://ted.europa.eu/en/notice/-/detail/214048-2021",
+    "notice_id": "OLD-71682"
+   },
+   {
+    "date": "2021-06-06",
+    "title": "Lapin keskussairaalan laajennushanke / Sairaala-apteekin laboratoriopesukoneet",
+    "url": "https://ted.europa.eu/en/notice/-/detail/288508-2021",
+    "notice_id": "OLD-75243"
+   },
+   {
+    "date": "2021-07-01",
+    "title": "Lapin keskussairaalan laajennus / Instumenttien esipesupöydät",
+    "url": "https://ted.europa.eu/en/notice/-/detail/331118-2021",
+    "notice_id": "OLD-77947"
+   },
+   {
+    "date": "2021-10-03",
+    "title": "Lapin keskussairaalan laajennus / Kattokeskukset, pistorasiakeskukset, monitori- ja kirjausvarret, tutkimus- ja toimenpidevalaisimet, kattopalkit (päivystys- ja teho-osasto) ",
+    "url": "https://ted.europa.eu/en/notice/-/detail/504658-2021",
+    "notice_id": "OLD-83049"
+   },
+   {
+    "date": "2022-03-04",
+    "title": "Lapin keskussairaalan laajennushanke - Natiivikuvauslaite päivystykseen",
+    "url": "https://ted.europa.eu/en/notice/-/detail/118827-2022",
+    "notice_id": "OLD-94841"
+   },
+   {
+    "date": "2022-10-16",
+    "title": "Lapin keskussairaalan laajennushanke / Kardiologinen angiografialaitteisto",
+    "url": "https://ted.europa.eu/en/notice/-/detail/574026-2022",
+    "notice_id": "OLD-110610"
+   }
+  ],
+  "months_before_completion": null,
+  "inside_0_9_months": null,
+  "lags_days": [
+   615,
+   619,
+   632,
+   750,
+   784,
+   793,
+   798,
+   819,
+   821,
+   847,
+   885,
+   910,
+   1004,
+   1156,
+   1382
+  ]
+ },
+ {
+  "hospital": "Pohjois-Karjalan keskussairaala J2-laajennus (Joensuu)",
+  "buyer": "Siun sote / Pohjois-Karjalan hankintatoimi",
+  "token": "J2",
+  "signal": {
+   "date": "2020-02-12",
+   "what": "Press release: J2 extension completed",
+   "quote": "Pohjois-Karjalan keskussairaalan uusin rakennus, J2-laajennus, on valmistunut ja muutot rakennukseen alkavat helmikuun aikana.",
+   "url": "https://www.epressi.com/tiedotteet/terveys/pohjois-karjalan-keskussairaalan-uusin-laajennus-yhdistaa-nykyaikaisen-paivystyssairaalan-kaikki-toiminnot.html",
+   "verified": true
+  },
+  "completion": {
+   "date": "2020-02-12",
+   "quote": "Pohjois-Karjalan keskussairaalan uusin rakennus, J2-laajennus, on valmistunut ja muutot rakennukseen alkavat helmikuun aikana.",
+   "url": "https://www.epressi.com/tiedotteet/terveys/pohjois-karjalan-keskussairaalan-uusin-laajennus-yhdistaa-nykyaikaisen-paivystyssairaalan-kaikki-toiminnot.html",
+   "verified": true
+  },
+  "notes": "Only 3 named calls; small sample. Token 'J2' matched only with 'keskussairaalan laajennus J2' / 'J2-lastenkeskus' wording.",
+  "calls": [
+   {
+    "date": "2019-03-05",
+    "title": "Pohjois-Karjalan keskussairaalan laajennus J2:n suojakaapit, Siun sote",
+    "url": "hilma:2019-004810",
+    "notice_id": "OLD-18101"
+   },
+   {
+    "date": "2019-04-26",
+    "title": "Rintapumput, J2-lastenkeskus / Siun sote",
+    "url": "hilma:2019-009387",
+    "notice_id": "OLD-21547"
+   },
+   {
+    "date": "2019-08-21",
+    "title": "Lämpösäteilijät, Siun Sote",
+    "url": "hilma:2019-017188",
+    "notice_id": "OLD-33310"
+   }
+  ],
+  "months_before_completion": [
+   11.3,
+   9.6,
+   5.7
+  ],
+  "inside_0_9_months": 1,
+  "lags_days": [
+   -344,
+   -292,
+   -175
+  ]
+ }
+]

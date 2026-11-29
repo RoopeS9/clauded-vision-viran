@@ -3,8 +3,8 @@
  "split": "train",
  "population_date": "2025-12-20",
  "population_basis": "eForms contract period: DurationMeasure from publication date (weak)",
- "status": "UNKNOWN",
- "opened_on": null,
+ "status": "COMPLETED",
+ "opened_on": "2025-08-01",
  "raw": {
   "quote": "Kuloistenniityn päiväkoti otettiin käyttöön 1.8.2025 ja kaikki ryhmät aloittivat toimintansa vuoden loppuun mennessä.",
   "names_building": "yes",
@@ -12,7 +12,7 @@
   "source_url": "https://raisio.fi/sites/default/files/media/file/tilinpaatos-2025.pdf",
   "status": "COMPLETED"
  },
- "verified": false,
+ "verified": true,
  "verify_note": "fetched https://raisio.fi/sites/default/files/media/file/tilinpaatos-2025.pdf",
  "run_id": "trun_eb6e96ee161b44cd95c894f0de07c03e",
  "seconds": 38.9
