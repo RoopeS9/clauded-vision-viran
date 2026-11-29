@@ -26,7 +26,16 @@ Made on 29 Nov 2026 by the process in `sources/README.md` (section 3). Every quo
 
 - The diagram's Money box for lab equipment works as drawn: the grant comes first, the list of instruments is public, and each tender prints the grant's name. The link from list to tender is exact, with no name guessing.
 - The public list alone is not enough to say "not out yet": two of the four published calls are too small for TED and have no Finnish title in Hilma's index. A TED-only or title-only check would have wrongly forecast them. The check must search Hilma's full text for the project's name.
-- One case, read by hand. It is a worked example and three registered forecasts, not a rate.
+- One case, read by hand. It is a worked example and three registered forecasts. For the rate across all Finnish lab-equipment calls see `sources/fi_lab/RESULTS.md` (a grant was visible at least 90 days ahead for 24 of 263).
+
+## Two more grants, checked the same way
+
+| Grant (page says it will buy) | Then, in Hilma | Status |
+|---|---|---|
+| **University of Oulu, H2Go Invest** (ERDF, 1 May 2025 to 31 Dec 2027): "a mobile hydrogen refueling station will be acquired" ([page](https://www.oulu.fi/en/projects/h2go-invest)) | 10 Jun 2026, call 2026-051165: "Procurement of Relocatable filling and Hydrogen Production (electrolyser) device with transportable hydrogen storage (H2Go Invest Project)"; the notice says it "is carried out as part of the H2Go Invest project". Award notice 16 Aug 2026, a further call 22 Aug 2026 | **happened**; notice opened and read |
+| **University of Eastern Finland, cancer laboratory SYLI** (ERDF, 1 Jan 2025 to 30 Jun 2027): "soludiagnistiikkalaite syöpäsolujen eristämiseksi verenkierrosta, kuoppalevypipetointirobotti" (an instrument to isolate cancer cells from the bloodstream, a microplate pipetting robot) ([page](https://uefconnect.uef.fi/syli-investointihanke)) | 3 Jul 2025, call 2025-158829: "Identification, isolation, and enumeration of circulating tumor cells"; 26 Nov 2024, call 2024-151290: "An automated pipetting system" | **titles match the list**; these notices are in Hilma's older format and could not be opened through the API, so whether they name SYLI was not confirmed |
+
+Full-text check of Hilma for the other leads' project names (all buyers, notices since Jan 2025, `hilma_project_name_check.json`): KiertoBIO 0 notices, AMPEERI 0, MAGICS 0. Kajaani's "Teknologia kehittyy" investment has four notices so far (a cobot welding station and others, by the City of Kajaani and the university of applied sciences).
 
 ## Other Finnish equipment grants found by the same search (leads; not yet checked against Hilma)
 
