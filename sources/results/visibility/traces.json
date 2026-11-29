@@ -115,7 +115,8 @@
   "error": null,
   "key": "v001",
   "verified": true,
-  "verify_note": "fetched https://ie.openprocurements.com/tender/2022-supply-delivery-installation-assembly-and-commissioning-of-equipment-require (6845 chars)"
+  "verify_note": "fetched https://ie.openprocurements.com/tender/2022-supply-delivery-installation-assembly-and-commissioning-of-equipment-require (6845 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -234,7 +235,8 @@
   "error": null,
   "key": "v002",
   "verified": true,
-  "verify_note": "fetched https://www.krosno112.pl/artykul/20975,muzeum-podkarpackie-w-krosnie-zyska-nowa-szate-bedzie-remont-na-zewnatrz-i-wewnat (8269 chars)"
+  "verify_note": "fetched https://www.krosno112.pl/artykul/20975,muzeum-podkarpackie-w-krosnie-zyska-nowa-szate-bedzie-remont-na-zewnatrz-i-wewnat (8269 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -353,7 +355,8 @@
   "error": null,
   "key": "v004",
   "verified": true,
-  "verify_note": "fetched https://www.etenders.gov.ie/epps/notices/viewPublishedContractNotice.do?resourceId=9826&documentId=5549179&noticeType=38 (5039 chars)"
+  "verify_note": "fetched https://www.etenders.gov.ie/epps/notices/viewPublishedContractNotice.do?resourceId=9826&documentId=5549179&noticeType=38 (5039 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -475,7 +478,8 @@
   "error": null,
   "key": "v005",
   "verified": true,
-  "verify_note": "fetched https://ing.dk/artikel/broendby-faar-landets-foerste-bloedgjorte-vand (6102 chars)"
+  "verify_note": "fetched https://ing.dk/artikel/broendby-faar-landets-foerste-bloedgjorte-vand (6102 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -600,7 +604,8 @@
   "error": null,
   "key": "v007",
   "verified": true,
-  "verify_note": "fetched https://www.aamulehti.fi/pirkanmaa/art-2000011155332.html (1330 chars)"
+  "verify_note": "fetched https://www.aamulehti.fi/pirkanmaa/art-2000011155332.html (1330 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -720,8 +725,9 @@
   "seconds": 134.8,
   "error": null,
   "key": "v008",
-  "verified": false,
-  "verify_note": "fetch failed: HTTPError: HTTP Error 404: Not Found"
+  "verified": true,
+  "verify_note": "rendered 27059 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -843,7 +849,8 @@
   "error": null,
   "key": "v009",
   "verified": true,
-  "verify_note": "fetched https://www.umea.se/download/18.5c850d8018b3b4dc3f2e9d3b/1699887646170/KSNAU_2023-10-24_protokoll.pdf (43245 chars)"
+  "verify_note": "fetched https://www.umea.se/download/18.5c850d8018b3b4dc3f2e9d3b/1699887646170/KSNAU_2023-10-24_protokoll.pdf (43245 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -1017,7 +1024,8 @@
   "error": null,
   "key": "v010",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -1150,8 +1158,9 @@
   "seconds": 220.2,
   "error": null,
   "key": "v011",
-  "verified": false,
-  "verify_note": "fetched https://ted.europa.eu/udl?uri=TED:NOTICE:624243-2020:TEXT:EN:HTML (0 chars)"
+  "verified": true,
+  "verify_note": "rendered 46932 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -1270,8 +1279,9 @@
   "seconds": 163.3,
   "error": null,
   "key": "v012",
-  "verified": false,
-  "verify_note": "fetched https://doffin.no/notices/2022-383588 (39 chars)"
+  "verified": true,
+  "verify_note": "rendered 7311 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -1391,7 +1401,8 @@
   "error": null,
   "key": "v013",
   "verified": true,
-  "verify_note": "fetched https://www.izm.gov.lv/lv/jaunums/apstiprina-es-fondu-investicijas-35-miljonu-eiro-apmera-sadalijumu-18-pasvaldibu-skolu (5566 chars)"
+  "verify_note": "fetched https://www.izm.gov.lv/lv/jaunums/apstiprina-es-fondu-investicijas-35-miljonu-eiro-apmera-sadalijumu-18-pasvaldibu-skolu (5566 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -1509,7 +1520,8 @@
   "error": null,
   "key": "v016",
   "verified": true,
-  "verify_note": "fetched https://www.limbazunovads.lv/lv/projekts/sabiedriba-balstitu-socialo-pakalpojumu-pieejamibas-palielinasana-limbazu-novad (6862 chars)"
+  "verify_note": "fetched https://www.limbazunovads.lv/lv/projekts/sabiedriba-balstitu-socialo-pakalpojumu-pieejamibas-palielinasana-limbazu-novad (6862 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -1676,7 +1688,8 @@
   "error": null,
   "key": "v017",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -1793,8 +1806,9 @@
   "seconds": 168.2,
   "error": null,
   "key": "v018",
-  "verified": false,
-  "verify_note": "fetched https://www.doffin.no/notices/2025-118294 (39 chars)"
+  "verified": true,
+  "verify_note": "rendered 13358 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -1914,7 +1928,8 @@
   "error": null,
   "key": "v019",
   "verified": true,
-  "verify_note": "fetched https://www.upt.ro/articole/ipcei--cel-mai-important-proiect-din-istoria-universitatii-politehnica-timisoara-cercetare-d (15969 chars)"
+  "verify_note": "fetched https://www.upt.ro/articole/ipcei--cel-mai-important-proiect-din-istoria-universitatii-politehnica-timisoara-cercetare-d (15969 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -2032,7 +2047,8 @@
   "error": null,
   "key": "v020",
   "verified": true,
-  "verify_note": "fetched https://www.orahovica.hr/2025/02/sjednica-gradskog-vijeca-grada-orahovice-donesene-odluke-o-porezima-te-darovanju-nekret (7759 chars)"
+  "verify_note": "fetched https://www.orahovica.hr/2025/02/sjednica-gradskog-vijeca-grada-orahovice-donesene-odluke-o-porezima-te-darovanju-nekret (7759 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -2151,7 +2167,8 @@
   "error": null,
   "key": "v023",
   "verified": true,
-  "verify_note": "fetched https://funduszeuepodlaskie.pl/aktualnosci/wsparcie-dla-edukacji-w-gminie-piatnica/ (1953 chars)"
+  "verify_note": "fetched https://funduszeuepodlaskie.pl/aktualnosci/wsparcie-dla-edukacji-w-gminie-piatnica/ (1953 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -2271,8 +2288,9 @@
   "seconds": 79.0,
   "error": null,
   "key": "v024",
-  "verified": false,
-  "verify_note": "fetched https://ted.europa.eu/udl?uri=TED:NOTICE:478715-2026:PDF:EN:HTML (0 chars)"
+  "verified": true,
+  "verify_note": "rendered 5000 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -2399,8 +2417,9 @@
   "seconds": 119.1,
   "error": null,
   "key": "v025",
-  "verified": false,
-  "verify_note": "fetched https://ted.europa.eu/en/notice/854186-2025/pdf (0 chars)"
+  "verified": true,
+  "verify_note": "rendered 17312 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -2520,7 +2539,8 @@
   "error": null,
   "key": "v026",
   "verified": true,
-  "verify_note": "fetched https://dk.openprocurements.com/tender/2021-rammeaftale-om-levering-af-distribution-og-lager-nyt-udbud/ (17047 chars)"
+  "verify_note": "fetched https://dk.openprocurements.com/tender/2021-rammeaftale-om-levering-af-distribution-og-lager-nyt-udbud/ (17047 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -2651,8 +2671,9 @@
   "seconds": 236.2,
   "error": null,
   "key": "v027",
-  "verified": false,
-  "verify_note": "fetch failed: HTTPError: HTTP Error 403: Forbidden"
+  "verified": true,
+  "verify_note": "rendered 16021 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -2786,7 +2807,8 @@
   "error": null,
   "key": "v030",
   "verified": true,
-  "verify_note": "fetched https://apavil.ro/?p=7171 (9530 chars)"
+  "verify_note": "fetched https://apavil.ro/?p=7171 (9530 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -2908,7 +2930,8 @@
   "error": null,
   "key": "v032",
   "verified": true,
-  "verify_note": "fetched https://www.vestnesis.lv/op/2023/223.28 (17048 chars)"
+  "verify_note": "fetched https://www.vestnesis.lv/op/2023/223.28 (17048 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -3037,7 +3060,8 @@
   "error": null,
   "key": "v035",
   "verified": true,
-  "verify_note": "fetched https://solarfoods.com/our-news-solar-foods-closes-series-a-financing-for-its-first-commercial-factory/ (8542 chars)"
+  "verify_note": "fetched https://solarfoods.com/our-news-solar-foods-closes-series-a-financing-for-its-first-commercial-factory/ (8542 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -3157,7 +3181,8 @@
   "error": null,
   "key": "v038",
   "verified": true,
-  "verify_note": "fetched https://evropskasredstva.si/medijsko-sredisce/vsi-mediji/evropska-sredstva-za-projekt-obvladovanje-odvisnosti-v-zaporske (3252 chars)"
+  "verify_note": "fetched https://evropskasredstva.si/medijsko-sredisce/vsi-mediji/evropska-sredstva-za-projekt-obvladovanje-odvisnosti-v-zaporske (3252 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -3275,7 +3300,8 @@
   "error": null,
   "key": "v043",
   "verified": false,
-  "verify_note": "fetched https://app.cobrief.com/procurements/laboratoriumi-eszkozok-dbr-2-2026-ii-nev-2026-07-20-530770 (11776 chars)"
+  "verify_note": "rendered 6299 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -3396,7 +3422,8 @@
   "error": null,
   "key": "v044",
   "verified": false,
-  "verify_note": "fetched https://www.researchireland.ie/news/national-challenge-fund-prize-phase (9976 chars)"
+  "verify_note": "rendered 10571 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -3514,7 +3541,8 @@
   "error": null,
   "key": "v055",
   "verified": true,
-  "verify_note": "fetched https://www.umfcv.ro/ro/cercetare/granturi/proiecte-in-derulare/programul-regional-sud-vest-oltenia-2021-2027/edustomate (3877 chars)"
+  "verify_note": "fetched https://www.umfcv.ro/ro/cercetare/granturi/proiecte-in-derulare/programul-regional-sud-vest-oltenia-2021-2027/edustomate (3877 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -3646,7 +3674,8 @@
   "error": null,
   "key": "v056",
   "verified": false,
-  "verify_note": "fetched https://www.fkit.unizg.hr/novosti?@=23ol5 (4787 chars)"
+  "verify_note": "rendered 5332 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -3783,7 +3812,8 @@
   "error": null,
   "key": "v057",
   "verified": true,
-  "verify_note": "fetched https://dambovitanews.com/administratie/compania-de-apa-targoviste-dambovita-sa-continua-investitiile-majore-derulate-pr (9748 chars)"
+  "verify_note": "fetched https://dambovitanews.com/administratie/compania-de-apa-targoviste-dambovita-sa-continua-investitiile-majore-derulate-pr (9748 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -3901,7 +3931,8 @@
   "error": null,
   "key": "v058",
   "verified": true,
-  "verify_note": "fetched https://www.uniforum.uio.no/leserbrev/2017/livsvitenskapsbygget-ma-finansieres-na!.html (4064 chars)"
+  "verify_note": "fetched https://www.uniforum.uio.no/leserbrev/2017/livsvitenskapsbygget-ma-finansieres-na!.html (4064 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -4019,8 +4050,9 @@
   "seconds": 158.0,
   "error": null,
   "key": "v059",
-  "verified": false,
-  "verify_note": "fetched https://crp.gov.sk/modernizacia-strednej-odbornej-skoly-strojnickej-v-povazskej-bystrici-ako-centra-excelentnosti-odborn (1676 chars)"
+  "verified": true,
+  "verify_note": "rendered 2904 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -4153,7 +4185,8 @@
   "error": null,
   "key": "v060",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -4285,7 +4318,8 @@
   "error": null,
   "key": "v062",
   "verified": true,
-  "verify_note": "fetched https://tenderimpulse.com/government-tenders/slovenia/the-subject-of-the-public-procurement-is-the-purchase-of-ngs-reage (7834 chars)"
+  "verify_note": "fetched https://tenderimpulse.com/government-tenders/slovenia/the-subject-of-the-public-procurement-is-the-purchase-of-ngs-reage (7834 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -4405,7 +4439,8 @@
   "error": null,
   "key": "v066",
   "verified": false,
-  "verify_note": "fetched https://elbonillo.es/wp-content/uploads/2026/10/Firma-SACAM-LEADER-1.pdf (8564 chars)"
+  "verify_note": "rendered 8405 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -4523,7 +4558,8 @@
   "error": null,
   "key": "v068",
   "verified": true,
-  "verify_note": "fetched https://www.heidekreis.de/bekanntmachungen/bekanntmachung-des-weisungsbeschlusses-fuer-die-gesellschafterversammlung-der (1025 chars)"
+  "verify_note": "fetched https://www.heidekreis.de/bekanntmachungen/bekanntmachung-des-weisungsbeschlusses-fuer-die-gesellschafterversammlung-der (1025 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -4648,7 +4684,8 @@
   "error": null,
   "key": "v071",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -4766,7 +4803,8 @@
   "error": null,
   "key": "v074",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -4933,7 +4971,8 @@
   "error": null,
   "key": "v077",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -5053,8 +5092,9 @@
   "seconds": 89.7,
   "error": null,
   "key": "v079",
-  "verified": false,
-  "verify_note": "fetched https://www.mercell.com/da-dk/udbud/75461198/specct-til-hilleroed-hospital-udbud.aspx (30 chars)"
+  "verified": true,
+  "verify_note": "rendered 4340 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -5174,8 +5214,9 @@
   "seconds": 129.3,
   "error": null,
   "key": "v084",
-  "verified": false,
-  "verify_note": "fetch failed: HTTPError: HTTP Error 403: Forbidden"
+  "verified": true,
+  "verify_note": "rendered 11456 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -5299,8 +5340,9 @@
   "seconds": 45.7,
   "error": null,
   "key": "v091",
-  "verified": false,
-  "verify_note": "fetched https://www.etenders.gov.ie/epps/cft/downloadNoticeForAdvSearch.do?resourceId=5847304 (47640 chars)"
+  "verified": true,
+  "verify_note": "rendered 51166 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -5420,8 +5462,9 @@
   "seconds": 48.5,
   "error": null,
   "key": "v092",
-  "verified": false,
-  "verify_note": "fetched https://ted.europa.eu/de/notice/312378-2026/pdfs (0 chars)"
+  "verified": true,
+  "verify_note": "rendered 8396 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -5539,7 +5582,8 @@
   "error": null,
   "key": "v093",
   "verified": true,
-  "verify_note": "fetched https://ager.puglia.it/wp-content/uploads/2022/09/Delibera-num.-7-del-26.09.2022-Finanziamento-lavori-di-miglioramento-f (7215 chars)"
+  "verify_note": "fetched https://ager.puglia.it/wp-content/uploads/2022/09/Delibera-num.-7-del-26.09.2022-Finanziamento-lavori-di-miglioramento-f (7215 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -5665,8 +5709,9 @@
   "seconds": 42.5,
   "error": null,
   "key": "v094",
-  "verified": false,
-  "verify_note": "fetch failed: HTTPError: HTTP Error 403: Forbidden"
+  "verified": true,
+  "verify_note": "rendered 31031 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -5791,7 +5836,8 @@
   "error": null,
   "key": "v097",
   "verified": false,
-  "verify_note": "fetched https://fourni.gov.gr/genikes-plirofories/ (6293 chars)"
+  "verify_note": "rendered 7171 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -5909,7 +5955,8 @@
   "error": null,
   "key": "v099",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -6027,8 +6074,9 @@
   "seconds": 101.7,
   "error": null,
   "key": "v100",
-  "verified": false,
-  "verify_note": "fetch failed: HTTPError: HTTP Error 403: Forbidden"
+  "verified": true,
+  "verify_note": "rendered 35027 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -6147,7 +6195,8 @@
   "error": null,
   "key": "v101",
   "verified": true,
-  "verify_note": "fetched https://via.tt.se/pressmeddelande/3319688/information-fran-kommunstyrelsen-i-ornskoldsvik?publisherId=1010168 (7246 chars)"
+  "verify_note": "fetched https://via.tt.se/pressmeddelande/3319688/information-fran-kommunstyrelsen-i-ornskoldsvik?publisherId=1010168 (7246 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -6270,8 +6319,9 @@
   "seconds": 71.0,
   "error": null,
   "key": "v110",
-  "verified": false,
-  "verify_note": "fetched https://ted.europa.eu/en/notice/854053-2025/pdf (0 chars)"
+  "verified": true,
+  "verify_note": "rendered 35812 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -6438,7 +6488,8 @@
   "error": null,
   "key": "v115",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -6556,6 +6607,7 @@
   "error": null,
   "key": "v118",
   "verified": false,
-  "verify_note": "fetched https://www.cfla.gov.lv/lv/4-2-1-8 (3609 chars)"
+  "verify_note": "rendered 6381 chars",
+  "verified_tier": 0
  }
 ]

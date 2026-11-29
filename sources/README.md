@@ -107,15 +107,15 @@ So a tender names its own grant, and the grant has a date.
 | ... and name the grant | 205 |
 | Distinct grants researched | 90, in 12 countries |
 | A public record reported found | 83 |
-| **Accepted by the rule** (quote matched word for word, and a grant date) | **31** |
-| ... the grant came before the call | 30 of 31 |
-| **Clean after a hand check** (the buyer's own grant, date in the quote, source separate from the tender) | **20**, in 9 countries |
+| **Accepted by the rule** (quote matched word for word, and a grant date) | **45** (31 with the plain fetcher, 14 more with the rendering fetcher, section 6) |
+| ... the grant came before the call | 44 of 45 |
+| **Clean after a hand check** (the buyer's own grant, date in the quote, source separate from the tender) | **23**, in 10 countries |
 
-**Lead time, clean set (n = 20): the grant was decided a median of 321 days (10.5 months) before the call; middle half 160 to
-459 days; shortest 78 days.** 18 of 20 gave at least 3 months, 14 of 20 at least 6.
+**Lead time, clean set (n = 23): the grant was decided a median of 350 days (11.5 months) before the call; middle half 188 to
+641 days; shortest 78 days.** 21 of 23 gave at least 3 months, 17 of 23 at least 6.
 
-Where the grant was public: the buyer's own "EU projects" news page in 15 of 20, a government news page in 3, a funding register
-in 1, other in 1.
+Where the grant was public: the buyer's own "EU projects" news page in 16 of 23, a government news page in 3, a funding register
+in 2, other in 2.
 
 What this does and does not show:
 - It shows **lead time**: when a tender is grant-funded, the grant was visible months earlier, in any of these countries, found
@@ -123,12 +123,12 @@ What this does and does not show:
 - It does **not** show a hit rate. We started from tenders, so every grant here led to one. How many grants lead to a tender,
   and in what window, needs the forward test (step 5).
 - The date is the **decision or signing date**. Some pages that state it were published later (an annual report, a council
-  minute). So 321 days is the most a watcher could have had; the true lead is the same or shorter.
-- 11 of 31 accepted traces failed the hand check: 4 were programme-level dates (not the buyer's grant), 2 had no date in the
-  quote, 2 uncertain matches, 1 duplicate, 1 where the "source" was the tender itself, 1 where the grant came after the call.
+  minute). So 350 days is the most a watcher could have had; the true lead is the same or shorter.
+- 22 of 45 accepted traces failed the hand check: 8 had no date in the quote, 6 were programme-level dates (not the buyer's
+  grant), 4 uncertain matches, 2 where the "source" was the tender itself, 1 duplicate, 1 where the grant came after the call.
   The rule alone is not enough; the hand check stays in the process until a stricter rule replaces it.
-- 51 of 83 found records could not be matched word for word (tables in PDFs, script-rendered registers). They are leads, not counted.
-- Poland is 11 of the 20.
+- 37 of 83 found records could still not be matched word for word, even with the rendering fetcher. They are leads, not counted.
+- Poland is 11 of the 23.
 
 ### The same family tested forward: one funding list, watched from the day it was published
 
@@ -188,26 +188,46 @@ check.
 
 | Product group (CPV division) | Sampled | States a cause in one of the four families | Verified earlier trace, at least 90 days ahead |
 |---|---|---|---|
-| Furniture and furnishings (39) | 30 | 21 | 10 |
-| Lab equipment (38) | 30 | 11 | 6 |
-| Medical equipment (33) | 30 | 9 | 2 |
-| Vehicles (34) | 30 | 11 | 0 |
-| **All** | **120** | **52** | **18 (15%)** |
+| Furniture and furnishings (39) | 30 | 21 | 14 |
+| Lab equipment (38) | 30 | 11 | 7 |
+| Medical equipment (33) | 30 | 9 | 3 |
+| Vehicles (34) | 30 | 11 | 3 |
+| **All** | **120** | **52** | **27 (22%)** |
 
-- **Floor: 15%.** For 18 of 120 random tenders we found and checked a public page, at least 200 days before the tender, that
-  showed why it was coming: 8 grants, 6 buildings, 4 earlier rounds of the same contract. Median lead of those 18: 740 days.
-- **Upper range: 37% to 43%.** A page was reported for 44 of the 52, but 21 quotes could not be matched word for word and 5 failed
-  the hand check; 52 of 120 tenders state a traceable cause at all.
+- **Floor: 22%.** For 27 of 120 random tenders we found and checked a public page, at least 90 days before the tender, that
+  showed why it was coming: 11 grants, 8 buildings or projects, 8 earlier rounds of the same contract. (One more verified trace
+  came only 21 days ahead.) Median lead of the verified traces: 871 days.
+- **How the floor moved:** 18 (15%) with the plain fetcher; 27 (22%) after the rendering fetcher of section 6 recovered 15 more
+  quotes, 9 of which passed the hand check with at least 90 days.
+- **Upper range: 37% to 43%.** A page was reported for 44 of the 52; 52 of 120 tenders state a traceable cause at all.
 - **The rest (57%) give no reason in their own documents.** They can only be seen from outside, by watching buildings, grants
   and contract ends without knowing which tender they will produce.
-- One of the 18 is Ikaalinen's school furniture call, which the random sample drew by chance; it is also one of the Finnish cases.
-- Limits: 30 per product group is small; page dates are as reported by the research answer and were not re-read by a person;
-  "at least 90 days" turned out not to bind (the shortest verified lead is 200 days).
+- Set aside in the hand check: 6 uncertain matches, 1 programme-level, and 3 where the "earlier page" was a failed first round
+  of the same tender. That last kind is a signal of its own (a tender closed without a winner comes back), but a supplier who
+  saw the first round had already seen the tender, so it is not counted.
+- One of the 27 is Ikaalinen's school furniture call, which the random sample drew by chance; it is also one of the Finnish cases.
+- Limits: 30 per product group is small; page dates are as reported by the research answer and were not re-read by a person.
 
-In plain words: pick a tender at random; in at least one case out of seven, the reason for it was written on a public page
-more than half a year earlier, and a machine found that page.
+In plain words: pick a tender at random; in at least one case out of five, the reason for it was written on a public page
+months earlier, and a machine found that page.
 
-## 6. Files
+## 6. A second fetcher for the quote check
+
+The quote check fetches the page and looks for the quote word for word. Its blind spot was pages built by scripts and tables
+inside PDFs: the plain fetcher gets an empty shell or scrambled columns, and a true quote is counted as unverified.
+`fetch2.py` adds a rendering fetch (Parallel Extract API: scripts run, PDF tables read) as a second tier. The rule does not
+change: every word of the quote, in order. Tier 2 only removes markup (link targets, emphasis marks, table bars) from both sides.
+
+| Run | Pages reported | Verified with the plain fetcher | Verified after adding the rendering fetcher |
+|---|---|---|---|
+| Money trace-back (`money_traces.json`) | 83 | 32 | 46 |
+| Market visibility (`visibility/traces.json`) | 44 | 23 | 38 |
+
+Every newly verified trace went through the same hand check; 13 of the 29 passed (3 money, 10 visibility). Both tiers are stored
+per trace (`verified_tier`), so every number can be reported with the plain fetcher only. Use: `from sources.fetch2 import
+check_quote`; re-run old answers with `python -m sources.reverify <traces.json>`.
+
+## 7. Files
 
 | File | What |
 |---|---|
@@ -217,6 +237,7 @@ more than half a year earlier, and a machine found that page.
 | `traceback_money.py`, `score_money.py`, `results/money_*.json|md` | the Money trace-back, hand check, case cards |
 | `forward_money/` | the forward test of one funding list: protocol, list rows, TED calls, result |
 | `visibility.py`, `results/visibility/` | section 5: units, traces, hand check, result |
+| `fetch2.py`, `reverify.py` | section 6: the rendering fetcher and the re-check of old answers |
 | `croatia_schools/` | Croatian school grants: construction call → furniture call by grant number (not powered: 7 projects with both; 64 registered forecasts) |
 | `grant_chain/` | the grant number as a building's ID: protocol, 36,830 TED calls, result (not powered) |
 

@@ -32,6 +32,21 @@
   "m080": "ok",
   "m081": "ok",
   "m082": "programme_level",
-  "m089": "ok"
- }
+  "m089": "ok",
+  "m010": "ok",
+  "m013": "ok",
+  "m021": "ok",
+  "m022": "uncertain_match",
+  "m065": "uncertain_match",
+  "m030": "date_not_in_quote",
+  "m046": "date_not_in_quote",
+  "m048": "date_not_in_quote",
+  "m053": "date_not_in_quote",
+  "m078": "date_not_in_quote",
+  "m055": "date_not_in_quote",
+  "m043": "circular_source_is_the_tender",
+  "m061": "programme_level",
+  "m088": "programme_level"
+ },
+ "second_pass": "04:30, 29 Nov: 14 traces newly verified by the rendering fetcher (tier 2) read the same way"
 }
