@@ -34,8 +34,8 @@
    "icon": "count",
    "child": "New buildings buy their furniture about 8 to 17 months before they open. So we know roughly when they will shop.",
    "rule": "Furniture window = completion − 17 to − 8 months (Finnish buyers, furniture CPV 39). Elsewhere: 0 to 9 months.",
-   "found": "31 Aug 2026 − 17 … − 8 months = 31 Mar – 31 Dec 2025. The lab-furniture call came on 21 Dec 2025: inside.",
-   "why": "A window, not a day. It passed a small locked test (3 of 4), but on 50 purchases found later only 11 fell inside: most came about half a year before opening, club orders even later. So this window is too early and needs a new locked test.",
+   "found": "31 Aug 2026 − 17 … − 8 months = 31 Mar – 31 Dec 2025. The lab-furniture call came on 21 Dec 2025: inside (and inside the later window too).",
+   "why": "A window, not a day. This first window passed a small locked test (3 of 4) but was too early on 50 later purchases (11 inside). The fix, \"the year before it opens\", was locked first and then caught 22 of 32 new purchases (the old one: 8).",
    "verdict": {
     "ok": true,
     "text": "Hit: call inside the window"

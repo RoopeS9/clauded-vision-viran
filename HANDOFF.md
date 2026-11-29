@@ -68,6 +68,7 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | ST02 held-out round 1 (pre-registered) | 1/17 inside −14..+3 mo, **not shown** | `cases/heldout/score.md`, `RESULTS.md` |
 | ST02 held-out round 2 (pre-registered) | timing **3/4 inside −17..−8 mo, pass** (95% CI 30–95%); 3/12 overall | `cases/heldout/r2/score.md`, `RESULTS.md` |
 | Same frozen window, after-the-fact on 50 purchases found 29 Nov | **11/50 inside (22%)**; median purchase 5.6 months before completion; club orders 3.6 | `eval_v3/st02_window_check.md` |
+| Window v2 (the year before opening), locked test on 32 new purchases | **22/32 inside (69%)** vs 8/32 for the frozen window: pass; registry not switched yet (team's call: it moves the live page's windows) | `eval_v3/WINDOW_V2.md` |
 | Finnish furniture call timing | −17.4 … −2.5 months vs stated completion (10 dated calls plus Vaaranlampi's award as an upper bound, incl. Noodi −8.3, Ikaalinen −8.6) | `cases/heldout/RESULTS.md` |
 | Named furniture call never appears | 18 of 29 held-out buildings (DPS/framework call-offs, life-cycle contracts) | `cases/heldout/RESULTS.md` |
 | Noodi completion stated | "Research Hub valmistuu kesällä 2026", 7.5.2024 | SRV release; `cases/evidence/ev_noo_srv_2024.json` |
