@@ -1,0 +1,284 @@
+<title>Tender Rulebook</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+:root {
+  --paper: #FFFFFF; --ink: #17202C; --line: #C8D0DB; --wash: #F2F5F9; --draft: #1F4FA3;
+  --go: #1F8A4C; --wait: #A86A0A; --stop: #B4372B; --mute: #4A5666;
+  --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #0E2442; --ink: #E9EFF8; --line: #3D5A82; --wash: #14305A; --draft: #8CB6FF;
+  --go: #5FD39A; --wait: #F0B54D; --stop: #FF8A7A; --mute: #A9BAD3; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --paper: #0E2442; --ink: #E9EFF8; --line: #3D5A82; --wash: #14305A; --draft: #8CB6FF;
+  --go: #5FD39A; --wait: #F0B54D; --stop: #FF8A7A; --mute: #A9BAD3; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.55; font-variation-settings: "wdth" 100;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 48px 72px; display: grid; gap: 40px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; font-weight: 700; font-variation-settings: "wdth" 112; line-height: 1.15; }
+h1 { font-size: clamp(34px, 6vw, 56px); letter-spacing: -0.015em; max-width: 20ch; }
+h2 { font-size: 28px; }
+h3 { font-size: 21px; }
+p { margin: 0; max-width: 68ch; }
+a { color: var(--draft); text-underline-offset: 3px; }
+.mute { color: var(--mute); }
+.fig { font-variation-settings: "wdth" 75; font-weight: 600; font-variant-numeric: tabular-nums; }
+header { display: grid; gap: 16px; }
+.lede { font-size: 19px; max-width: 62ch; }
+.diagram { border: 1px solid var(--line); padding: 24px; min-width: 0; }
+.diagram svg { display: block; width: 100%; height: auto; }
+.diagram .m { display: none; }
+.diagram text { fill: var(--ink); font-family: var(--font); font-size: 15px; font-variation-settings: "wdth" 100; }
+.diagram text.b { font-weight: 700; font-variation-settings: "wdth" 112; font-size: 17px; }
+.diagram text.s { fill: var(--mute); font-size: 13px; }
+.diagram text.f { font-variation-settings: "wdth" 75; font-weight: 700; font-size: 14px; fill: var(--draft); }
+.diagram .fr { fill: var(--paper); stroke: var(--ink); stroke-width: 1.25; }
+.diagram .fl { fill: var(--paper); stroke: var(--line); stroke-width: 1.25; }
+.diagram .ln { stroke: var(--ink); stroke-width: 1.25; fill: none; }
+.diagram .bub { fill: var(--paper); stroke: var(--draft); stroke-width: 1.5; }
+.diagram .hat { fill: url(#hatch); stroke: var(--draft); stroke-width: 1; }
+@media (max-width: 640px) { .diagram { padding: 16px 12px; } .diagram .d { display: none; } .diagram .m { display: block; } }
+.key { display: grid; gap: 8px; border: 1px solid var(--line); padding: 20px 24px; font-size: 15px; }
+.key h2 { font-size: 19px; }
+.key ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.lamp { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
+.lamp i { width: 16px; height: 16px; border-radius: 50%; display: inline-block; border: 1px solid var(--ink); flex: none; }
+.lamp.g i { background: var(--go); } .lamp.y i { background: var(--wait); } .lamp.r i { background: var(--stop); }
+.lamp.g span { color: var(--go); } .lamp.y span { color: var(--wait); } .lamp.r span { color: var(--stop); }
+.cards { display: grid; gap: 28px; }
+.card { border: 1px solid var(--ink); padding: 32px; display: grid; gap: 20px; min-width: 0; max-width: 820px; }
+.card-h { display: flex; gap: 16px; align-items: baseline; }
+.num { font-variation-settings: "wdth" 75; font-weight: 800; font-size: 40px; line-height: 1; color: var(--draft); font-variant-numeric: tabular-nums; flex: none; }
+.row { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 4px 20px; padding-top: 14px; border-top: 1px solid var(--line); }
+.row dt { font-weight: 700; font-variation-settings: "wdth" 112; font-size: 16px; }
+.row dd { margin: 0; display: grid; gap: 8px; min-width: 0; }
+.row dd p { max-width: 60ch; }
+.tested .lamp { margin-bottom: 2px; }
+.knob b { font-weight: 700; }
+.where { font-variation-settings: "wdth" 75; font-weight: 600; font-size: 15px; overflow-wrap: anywhere; color: var(--mute); }
+@media (max-width: 640px) { .card { padding: 20px 16px; } .row { grid-template-columns: 1fr; } .num { font-size: 32px; } h2 { font-size: 24px; } }
+.titleblock { border: 1px solid var(--ink); display: grid; grid-template-columns: 2fr 2fr 1fr 1fr; font-size: 14px; line-height: 1.35; }
+.titleblock > div { padding: 10px 14px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); min-width: 0; }
+.titleblock > div:nth-child(4n) { border-right: 0; }
+.titleblock small { display: block; color: var(--mute); font-size: 12px; margin-bottom: 2px; }
+.titleblock b { font-variation-settings: "wdth" 75; font-weight: 600; font-size: 16px; font-variant-numeric: tabular-nums; }
+.titleblock .src { grid-column: 1 / -1; border-right: 0; border-bottom: 0; overflow-wrap: anywhere; }
+@media (max-width: 640px) { .titleblock { grid-template-columns: 1fr 1fr; } .titleblock > div:nth-child(4n) { border-right: 1px solid var(--line); } .titleblock > div:nth-child(2n) { border-right: 0; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>The rulebook: every rule the system uses, in plain words.</h1>
+    <p class="lede">Eleven rules, in the order the system uses them. Each one is a card you can read without knowing procurement: what we see, what we say, why, how it did in a test, and the one knob to turn if you want fewer false alarms or fewer misses.</p>
+  </header>
+
+  <section class="diagram" aria-label="How a reason becomes a checked forecast">
+    <svg class="d" viewBox="0 0 960 250" role="img" aria-label="Four reasons a buyer buys (Money, Change, Expiry, Intent) feed a rule, which writes a forecast, which code checks.">
+      <defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="var(--draft)" stroke-width="1.2"/></pattern></defs>
+      <g>
+        <rect class="fl" x="0" y="8" width="210" height="46"/><text class="b" x="12" y="28">Money</text><text class="s" x="12" y="45">someone was given funds</text>
+        <rect class="fl" x="0" y="68" width="210" height="46"/><text class="b" x="12" y="88">Change</text><text class="s" x="12" y="105">something new needs filling</text>
+        <rect class="fl" x="0" y="128" width="210" height="46"/><text class="b" x="12" y="148">Expiry</text><text class="s" x="12" y="165">the old deal runs out</text>
+        <rect class="fl" x="0" y="188" width="210" height="46"/><text class="b" x="12" y="208">Intent</text><text class="s" x="12" y="225">the buyer says it will buy</text>
+      </g>
+      <path class="ln" d="M210 31H250M210 91H250M210 151H250M210 211H250M250 31V211M250 121H300"/>
+      <rect class="fr" x="300" y="81" width="170" height="80"/><text class="b" x="316" y="116">A  Rule</text><text class="s" x="316" y="138">when we see, we say</text>
+      <path class="ln" d="M470 121H540M470 113V129M540 113V129"/><text class="f" x="505" y="106" text-anchor="middle">written first</text>
+      <rect class="fr" x="540" y="81" width="170" height="80"/><text class="b" x="556" y="116">B  Forecast</text><text class="s" x="556" y="138">a window, a door, a light</text>
+      <path class="ln" d="M710 121H780M710 113V129M780 113V129"/><text class="f" x="745" y="106" text-anchor="middle">tenders appear</text>
+      <rect class="fr" x="780" y="81" width="170" height="80"/><text class="b" x="796" y="116">C  Check</text><text class="s" x="796" y="138">code marks right or wrong</text>
+      <rect class="hat" x="300" y="176" width="170" height="10"/><text class="s" x="300" y="206">Every rule is a card below.</text>
+    </svg>
+    <svg class="m" viewBox="0 0 340 440" role="img" aria-label="Four reasons a buyer buys feed a rule, which writes a forecast, which code checks.">
+      <defs><pattern id="hatch2" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="var(--draft)" stroke-width="1.2"/></pattern></defs>
+      <rect class="fl" x="0" y="0" width="164" height="44"/><text class="b" x="10" y="19">Money</text><text class="s" x="10" y="36">given funds</text>
+      <rect class="fl" x="176" y="0" width="164" height="44"/><text class="b" x="186" y="19">Change</text><text class="s" x="186" y="36">something new</text>
+      <rect class="fl" x="0" y="54" width="164" height="44"/><text class="b" x="10" y="73">Expiry</text><text class="s" x="10" y="90">old deal ends</text>
+      <rect class="fl" x="176" y="54" width="164" height="44"/><text class="b" x="186" y="73">Intent</text><text class="s" x="186" y="90">buyer says so</text>
+      <path class="ln" d="M82 44V49M258 44V49M82 98V112M258 98V112M82 112H258M170 112V138"/>
+      <rect class="fr" x="60" y="138" width="220" height="56"/><text class="b" x="76" y="161">A  Rule</text><text class="s" x="76" y="181">when we see, we say</text>
+      <path class="ln" d="M170 194V252M162 194H178M162 252H178"/><text class="f" x="186" y="228">written first</text>
+      <rect class="fr" x="60" y="252" width="220" height="56"/><text class="b" x="76" y="275">B  Forecast</text><text class="s" x="76" y="295">a window, a door, a light</text>
+      <path class="ln" d="M170 308V366M162 308H178M162 366H178"/><text class="f" x="186" y="342">tenders appear</text>
+      <rect class="fr" x="60" y="366" width="220" height="56"/><text class="b" x="76" y="389">C  Check</text><text class="s" x="76" y="409">code marks right or wrong</text>
+    </svg>
+  </section>
+
+  <section class="key" aria-label="What the lights mean">
+    <h2>What the lights mean</h2>
+    <ul>
+      <li><span class="lamp g"><i></i><span>Green</span></span> passed a test whose rule was fixed in git first.</li>
+      <li><span class="lamp y"><i></i><span>Yellow</span></span> measured but not a locked test, or not yet scored. "Not tested" is said plainly where true.</li>
+      <li><span class="lamp r"><i></i><span>Red</span></span> failed its bar. We keep the rule on the page and say so.</li>
+    </ul>
+    <p class="mute">"Frozen" means the rule was saved in git before anyone looked at the answers, then run once. "Development" means we tuned the rule on those same cases, so the number is a guide, not proof.</p>
+  </section>
+
+  <section class="cards" aria-label="The rules">
+
+    <article class="card" id="r1">
+      <div class="card-h"><span class="num">1</span><h3>A quote only counts if it is on the page, word for word</h3></div>
+      <dl style="margin:0;display:grid;gap:14px">
+        <div class="row"><dt>When we see</dt><dd><p>A web page seems to give a reason for a prediction, such as "the building is ready in summer 2026".</p></dd></div>
+        <div class="row"><dt>We say</dt><dd><p>We use the reason only if the quoted words are found on the saved page, in the same order, every word. If not, it is a lead, not evidence.</p></dd></div>
+        <div class="row"><dt>Because</dt><dd><p>A quote we cannot find on the page may be something a model made up.</p></dd></div>
+        <div class="row tested"><dt>Tested</dt><dd><span class="lamp y"><i></i><span>Yellow: development numbers</span></span><p>On practice buildings the checked answers matched the human researchers 21 of 21 times. Adding a second page reader (it runs page scripts and reads PDF tables) gave 34 matches out of 37. A hand check of 50 random forecast cards found the opening quote right in 43. A checked quote can still back a wrong label (3 of 37).</p></dd></div>
+        <div class="row knob"><dt>To get fewer false alarms / fewer misses</dt><dd>
+          <p><b>Fewer false alarms:</b> also require a year in the quote. A quote with no year caused wrong cards. Cost: some true dates are dropped.</p>
+          <p><b>Fewer misses:</b> use the second page reader for pages that need scripts. Cost: slower, and markup is stripped from both sides before comparing.</p></dd></div>
+        <div class="row"><dt>Where it lives</dt><dd><p class="where">verify.py (check C16) · sources/fetch2.py · eval_v3/reverify_tier2.md</p></dd></div>
+      </dl>
+    </article>
+
+    <article class="card" id="r2">
+      <div class="card-h"><span class="num">2</span><h3>A source is admitted only if a machine can reach it, date it and quote it</h3></div>
+      <dl style="margin:0;display:grid;gap:14px">
+        <div class="row"><dt>When we see</dt><dd><p>A finished tender, and a public page that was the first sign of why it was bought: a grant, a building, an old deal ending, a plan.</p></dd></div>
+        <div class="row"><dt>We say</dt><dd><p>That kind of page joins the source list only if a machine can fetch it, it shows a date, its quotes pass rule 1, and it came before the tender often enough.</p></dd></div>
+        <div class="row"><dt>Because</dt><dd><p>A source we cannot re-run or date cannot be traced by a judge.</p></dd></div>
+        <div class="row tested"><dt>Tested</dt><dd><span class="lamp y"><i></i><span>Yellow: development numbers</span></span><p>Walking back from 90 grant-funded tenders, 45 passed the rule and 27 stayed clean after a hand check. The grant was public a median 350 days before the call. A model standing in for the hand check agreed 83 of 114 times against a 90% bar: it failed, so people still do that step.</p></dd></div>
+        <div class="row knob"><dt>To get fewer false alarms / fewer misses</dt><dd>
+          <p><b>Fewer false alarms:</b> keep the hand check on every accepted trace. Cost: it is the slow step and does not scale to 1,000 clients.</p>
+          <p><b>Fewer misses:</b> add the page reader that runs scripts. It lifted traced tenders from 18 to 27 of 120. Cost: more pages to check by hand.</p></dd></div>
+        <div class="row"><dt>Where it lives</dt><dd><p class="where">sources/README.md (section 3) · sources/registry.yaml · sources/results/money_traceback.md</p></dd></div>
+      </dl>
+    </article>
+
+    <article class="card" id="r3">
+      <div class="card-h"><span class="num">3</span><h3>A grant buys what its public list names, before the project ends</h3></div>
+      <dl style="margin:0;display:grid;gap:14px">
+        <div class="row"><dt>When we see</dt><dd><p>A grant page for a lab or university project that lists the instruments it will buy.</p></dd></div>
+        <div class="row"><dt>We say</dt><dd><p>Each listed instrument gets a tender that names the grant, before the project ends.</p></dd></div>
+        <div class="row"><dt>Because</dt><dd><p>Grant money has a spending deadline, and the page is the shopping list.</p></dd></div>
+        <div class="row tested"><dt>Tested</dt><dd><span class="lamp y"><i></i><span>Yellow: worked cases, six forecasts not yet scored</span></span><p>Oulu's BioParts project listed 7 instruments. 4 have been tendered, each call naming the project, 28 to 351 days after the launch news. 3 are still open. Across Finland, 24 of 263 lab-equipment calls (9%) had a grant page at least 90 days earlier (development).</p></dd></div>
+        <div class="row knob"><dt>To get fewer false alarms / fewer misses</dt><dd>
+          <p><b>Fewer false alarms:</b> require the tender to name the grant. Cost: calls that name it only in their documents are missed.</p>
+          <p><b>Fewer misses:</b> widen the wait after the grant (set to 3 to 18 months, "to be calibrated"). Cost: a wider window tells a supplier less about when to act.</p></dd></div>
+        <div class="row"><dt>Where it lives</dt><dd><p class="where">industries/lab_equipment.yaml · sources/fi_grants/BIOPARTS.md · forecasts/money_finland/GRANTS.md · sources/fi_lab/RESULTS.md</p></dd></div>
+      </dl>
+    </article>
+
+    <article class="card" id="r4">
+      <div class="card-h"><span class="num">4</span><h3>A funding list becomes tenders (Poland, hospitals)</h3></div>
+      <dl style="margin:0;display:grid;gap:14px">
+        <div class="row"><dt>When we see</dt><dd><p>A ministry publishes the list of hospital projects that got recovery money.</p></dd></div>
+        <div class="row"><dt>We say</dt><dd><p>Funded projects will publish tenders that print their application number. Projects not funded will not.</p></dd></div>
+        <div class="row"><dt>Because</dt><dd><p>The number on the list is the number printed on the tender, so no guessing by name is needed.</p></dd></div>
+        <div class="row tested"><dt>Tested</dt><dd><span class="lamp r"><i></i><span>Red: failed its bar (frozen test)</span></span><p>39 of 102 funded projects (38%) published such a call; the bar was 50%. Of 155 not funded, 1 did, and it was funded six weeks later. The first call came a median 127 days after the list (bar 90 days: passed). Reading Poland's national portal and matching hospital names lifted it only to 42 of 102 (41%).</p></dd></div>
+        <div class="row knob"><dt>To get fewer false alarms / fewer misses</dt><dd>
+          <p><b>Fewer false alarms:</b> keep the exact number match. Cost: calls that do not print the number are missed.</p>
+          <p><b>Fewer misses:</b> also match by hospital name. Cost: wrong matches become possible, and it moved the result by 3 projects.</p></dd></div>
+        <div class="row"><dt>Where it lives</dt><dd><p class="where">sources/forward_money/PROTOCOL.md · sources/forward_money/RESULTS.md</p></dd></div>
+      </dl>
+    </article>
+
+    <article class="card" id="r5">
+      <div class="card-h"><span class="num">5</span><h3>A construction call leads to a fit-out, within three years</h3></div>
+      <dl style="margin:0;display:grid;gap:14px">
+        <div class="row"><dt>When we see</dt><dd><p>A buyer publishes a construction call or award for a named building.</p></dd></div>
+        <div class="row"><dt>We say</dt><dd><p>The same buyer will buy furniture and equipment for it within three years. We state that horizon, not a date.</p></dd></div>
+        <div class="row"><dt>Because</dt><dd><p>Fitting out the building is the last step of building it.</p></dd></div>
+        <div class="row tested"><dt>Tested</dt><dd><span class="lamp y"><i></i><span>Yellow: measured, a dated window did not hold</span></span><p>50 of 86 whole-building tenders (58%) were followed by a fit-out within 36 months (18 of 20 matches spot-checked right). On held-out 2022-23 starts it was 11 of 20 (55%). A dated window did not beat a random one (6 of 20 against 27%), so we do not give a date from this rule.</p></dd></div>
+        <div class="row knob"><dt>To get fewer false alarms / fewer misses</dt><dd>
+          <p><b>Fewer false alarms:</b> keep only new buildings and extensions (17 of 23 and 19 of 26); renovations followed up only 14 of 37. Cost: fewer buildings covered.</p>
+          <p><b>Fewer misses:</b> add the opening date (rule 6), which narrows the window. Cost: needs a second page that states it.</p></dd></div>
+        <div class="row"><dt>Where it lives</dt><dd><p class="where">schema/signal_types.yaml (ST01) · analysis/results/heldout_st01.md</p></dd></div>
+      </dl>
+    </article>
+
+    <article class="card" id="r6">
+      <div class="card-h"><span class="num">6</span><h3>The year before a building opens, furniture is bought</h3></div>
+      <dl style="margin:0;display:grid;gap:14px">
+        <div class="row"><dt>When we see</dt><dd><p>A public page says when a Finnish public building will open.</p></dd></div>
+        <div class="row"><dt>We say</dt><dd><p>The furniture call comes from 12 months before the opening day up to the opening day.</p></dd></div>
+        <div class="row"><dt>Because</dt><dd><p>Finnish buyers order furniture about a year ahead. Our first window (17 to 8 months before) caught only 11 of 50 purchases.</p></dd></div>
+        <div class="row tested"><dt>Tested</dt><dd><span class="lamp g"><i></i><span>Green: passed a frozen test</span></span><p>Locked before testing, run once on 32 new purchases: 22 inside (69%, range 51 to 82%). The old window caught 8 of 32. Misses: 5 came after opening, 2 more than 12 months before, 3 more than 20 months before. It is in the registry since 29 Nov and still called a hypothesis until 20 more calls are scored forward.</p></dd></div>
+        <div class="row knob"><dt>To get fewer false alarms / fewer misses</dt><dd>
+          <p><b>Fewer false alarms:</b> narrow the window to the last months. Club orders came a median 3.6 months before opening, open calls 7.4. Cost: more misses.</p>
+          <p><b>Fewer misses:</b> start the window earlier than 12 months. Cost: a wider window says less about when to act. It was fitted on Finnish furniture only.</p></dd></div>
+        <div class="row"><dt>Where it lives</dt><dd><p class="where">schema/signal_types.yaml (ST02, FI) · eval_v3/WINDOW_V2.md · eval_v3/window_v2_test.json</p></dd></div>
+      </dl>
+    </article>
+
+    <article class="card" id="r7">
+      <div class="card-h"><span class="num">7</span><h3>When a buyer's club ends, it buys a new one</h3></div>
+      <dl style="margin:0;display:grid;gap:14px">
+        <div class="row"><dt>When we see</dt><dd><p>A buyer has its own furniture deal with a stated end date. We call such a deal a club: a framework or purchasing system that suppliers join.</p></dd></div>
+        <div class="row"><dt>We say</dt><dd><p>The buyer will tender a new club from 12 to 3 months before the end date.</p></dd></div>
+        <div class="row"><dt>Because</dt><dd><p>Old deals are usually replaced, and the winners are chosen again.</p></dd></div>
+        <div class="row tested"><dt>Tested</dt><dd><span class="lamp r"><i></i><span>Red: failed its bar (frozen test)</span></span><p>Of 4 eligible buyers, 1 re-tendered inside the window (25%); 3 had not re-tendered at all by 28 Nov. Also, 5 of 8 clubs can run past the end date we read, through option years.</p></dd></div>
+        <div class="row knob"><dt>To get fewer false alarms / fewer misses</dt><dd>
+          <p><b>Fewer false alarms:</b> predict only when the end date is stated and the club is really used. Cost: far fewer forecasts.</p>
+          <p><b>Fewer misses:</b> read option years and extensions into the end date. Cost: the end date moves later, so the supplier waits longer.</p></dd></div>
+        <div class="row"><dt>Where it lives</dt><dd><p class="where">schema/signal_types.yaml (ST05, ST09) · eval_v3/RESULTS.md · forecasts/club_terms_audit.md</p></dd></div>
+      </dl>
+    </article>
+
+    <article class="card" id="r8">
+      <div class="card-h"><span class="num">8</span><h3>Which door: the club or an open call</h3></div>
+      <dl style="margin:0;display:grid;gap:14px">
+        <div class="row"><dt>When we see</dt><dd><p>A building will need furniture, and we look at what its buyer, or the buying body it uses, bought before.</p></dd></div>
+        <div class="row"><dt>We say</dt><dd><p>One of three doors. Club the buyer already uses: partner with a member and watch the club's end. Club open to join any time: join now. Otherwise an open call: prepare a bid.</p></dd></div>
+        <div class="row"><dt>Because</dt><dd><p>A buyer that bought through a club before usually does so again, and then there is no public call to bid on.</p></dd></div>
+        <div class="row tested"><dt>Tested</dt><dd><span class="lamp y"><i></i><span>Yellow: mixed, 2 of 3 frozen bars passed</span></span><p>On 65 purchases, when it said "join the club open to all", it was right 14 of 15 times, a year ahead, and found 14 of 22 such purchases (the older check found 1). But its overall accuracy was 51% against 66% for always saying "open call": that bar failed. Club orders are rarely published, so they cannot be scored as right.</p></dd></div>
+        <div class="row knob"><dt>To get fewer false alarms / fewer misses</dt><dd>
+          <p><b>Fewer false alarms:</b> say "club" only when the buyer or its buying body has a past club order. Cost: more "unclear" (13 of 65).</p>
+          <p><b>Fewer misses:</b> add the owner and user IDs from past orders. Cost: more lookups, and some buyers have no history.</p></dd></div>
+        <div class="row"><dt>Where it lives</dt><dd><p class="where">industries/furniture.yaml (buying_route) · route_test/RESULTS.md · eval_v3/coverage.py</p></dd></div>
+      </dl>
+    </article>
+
+    <article class="card" id="r9">
+      <div class="card-h"><span class="num">9</span><h3>The traffic light: red, yellow, green</h3></div>
+      <dl style="margin:0;display:grid;gap:14px">
+        <div class="row"><dt>When we see</dt><dd><p>A project, and a supplier who has told us what they sell, where, and the smallest deal worth bidding for.</p></dd></div>
+        <div class="row"><dt>We say</dt><dd><p>Red: wrong product, region or size, project cancelled, or window over. Green: the project has reached the stage the supplier set, and the window opens within their runway or is open now. Yellow: everything else, watch it.</p></dd></div>
+        <div class="row"><dt>Because</dt><dd><p>Green means "call the buyer now", so it must not fire early. The light is always computed from the rule, never placed by hand.</p></dd></div>
+        <div class="row tested"><dt>Tested</dt><dd><span class="lamp y"><i></i><span>Yellow: scored afterwards, not a locked test</span></span><p>The light was green before the call in 6 of 8 dated calls. One miss (Saari library) never turned green. A code check re-computes every light in every case file.</p></dd></div>
+        <div class="row knob"><dt>To get fewer false alarms / fewer misses</dt><dd>
+          <p><b>Fewer false alarms:</b> require a later project stage for green (from "construction under way" to "opening date stated"). Cost: green comes later, so less warning.</p>
+          <p><b>Fewer misses:</b> lengthen the runway (now 1 to 6 months). Cost: more green lights that turn out early.</p></dd></div>
+        <div class="row"><dt>Where it lives</dt><dd><p class="where">schema/README.md · schema/supplier_profile.fi_furniture.yaml · verify.py (check C14)</p></dd></div>
+      </dl>
+    </article>
+
+    <article class="card" id="r10">
+      <div class="card-h"><span class="num">10</span><h3>A forecast is written down before the outcome, and scored by code</h3></div>
+      <dl style="margin:0;display:grid;gap:14px">
+        <div class="row"><dt>When we see</dt><dd><p>Any forecast we make: a building, a grant, a funding list.</p></dd></div>
+        <div class="row"><dt>We say</dt><dd><p>It goes into one ledger that day with its window, door and rule. A script marks it right, early, late or missed when the first matching notice appears. No model decides.</p></dd></div>
+        <div class="row"><dt>Because</dt><dd><p>So nobody can pick the winners afterwards.</p></dd></div>
+        <div class="row tested"><dt>Tested</dt><dd><span class="lamp y"><i></i><span>Yellow: not yet scored</span></span><p>255 forecasts written on 29 Nov (Finland 101, Sweden 49, Norway 42, Croatia 63). All open. Club orders with no public notice are marked "cannot be scored from notices", not as misses.</p></dd></div>
+        <div class="row knob"><dt>To get fewer false alarms / fewer misses</dt><dd>
+          <p><b>Fewer false alarms:</b> publish only cards whose opening date is confirmed on a public page (right in 43 of 50 by hand). Cost: fewer forecasts. A filter for the other 7 failed its test.</p>
+          <p><b>Fewer misses:</b> match notices by full-text search as well as building name. Cost: wrong matches; a person may reject one, never change the rule.</p></dd></div>
+        <div class="row"><dt>Where it lives</dt><dd><p class="where">forecasts/ledger.py · forecasts/ledger.json · forecasts/FORWARD.md</p></dd></div>
+      </dl>
+    </article>
+
+    <article class="card" id="r11">
+      <div class="card-h"><span class="num">11</span><h3>A rule is frozen in git before its test</h3></div>
+      <dl style="margin:0;display:grid;gap:14px">
+        <div class="row"><dt>When we see</dt><dd><p>A new rule, or a change to a rule, that we want to test.</p></dd></div>
+        <div class="row"><dt>We say</dt><dd><p>Save the rule and its pass line in git first, then run it once on cases nobody has looked at, and report failures next to the first result.</p></dd></div>
+        <div class="row"><dt>Because</dt><dd><p>A rule fitted after seeing the answers will always look good.</p></dd></div>
+        <div class="row tested"><dt>Tested</dt><dd><span class="lamp y"><i></i><span>Yellow: not tested</span></span><p>This is a habit, not a prediction. It can only be checked from the commit history. The freeze points are listed in one file. The checker refuses a test case that uses a rule still marked a hypothesis.</p></dd></div>
+        <div class="row knob"><dt>To get fewer false alarms / fewer misses</dt><dd>
+          <p><b>Fewer false alarms:</b> set the pass line higher before the run. Cost: fewer rules pass.</p>
+          <p><b>Fewer misses:</b> lower the pass line. Cost: weaker rules reach green. Change it only before a run, never after.</p></dd></div>
+        <div class="row"><dt>Where it lives</dt><dd><p class="where">eval_v3/FREEZES.md · VERIFY.md · verify.py</p></dd></div>
+      </dl>
+    </article>
+  </section>
+
+  <div class="titleblock">
+    <div><small>Project</small><b>Win before the tender drops</b></div>
+    <div><small>Sheet</small><b>The rulebook</b></div>
+    <div><small>Rules in</small><b>schema/signal_types.yaml</b></div>
+    <div><small>Numbers as of</small><b>29.11.2026</b></div>
+    <div class="src"><small>Sources</small>schema/signal_types.yaml · schema/README.md · industries/furniture.yaml · industries/lab_equipment.yaml · sources/README.md · sources/registry.yaml · eval_v3/WINDOW_V2.md · NIGHT_RESULTS.md · sources/forward_money/PROTOCOL.md and RESULTS.md · route_test/RESULTS.md · eval_v3/RESULTS.md · forecasts/ledger.py · VERIFY.md</div>
+  </div>
+</div>
