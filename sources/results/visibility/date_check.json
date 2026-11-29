@@ -1,0 +1,281 @@
+[
+ {
+  "unit_id": "v001",
+  "reported": "2022-06-08",
+  "second_fetch": null,
+  "tender": "2026-06-22",
+  "status": "no_date_from_second_fetch",
+  "lead_days": 1475,
+  "url": "https://ie.openprocurements.com/tender/2022-supply-delivery-installation-assembly-and-commissioning-of-equipment-required-for-cmetb/"
+ },
+ {
+  "unit_id": "v002",
+  "reported": "2024-04-30",
+  "second_fetch": "2024-04-30",
+  "tender": "2026-07-07",
+  "status": "same_within_31_days",
+  "lead_days": 798,
+  "url": "https://www.krosno112.pl/artykul/20975,muzeum-podkarpackie-w-krosnie-zyska-nowa-szate-bedzie-remont-na-zewnatrz-i-wewnatrz"
+ },
+ {
+  "unit_id": "v004",
+  "reported": "2025-04-24",
+  "second_fetch": "2025-04-24",
+  "tender": "2026-07-10",
+  "status": "same_within_31_days",
+  "lead_days": 442,
+  "url": "https://www.etenders.gov.ie/epps/notices/viewPublishedContractNotice.do?resourceId=9826&documentId=5549179&noticeType=38&extId=02def391-4ec5-4498-975f-a33d0fa657fc&lang=en&noticeId=5462912&isNational=true"
+ },
+ {
+  "unit_id": "v005",
+  "reported": "2014-05-23",
+  "second_fetch": null,
+  "tender": "2026-06-09",
+  "status": "no_date_from_second_fetch",
+  "lead_days": 4400,
+  "url": "https://ing.dk/artikel/broendby-faar-landets-foerste-bloedgjorte-vand"
+ },
+ {
+  "unit_id": "v007",
+  "reported": "2025-04-08",
+  "second_fetch": "2025-04-08",
+  "tender": "2026-03-13",
+  "status": "same_within_31_days",
+  "lead_days": 339,
+  "url": "https://www.aamulehti.fi/pirkanmaa/art-2000011155332.html"
+ },
+ {
+  "unit_id": "v008",
+  "reported": "2025-04-01",
+  "second_fetch": null,
+  "tender": "2026-10-08",
+  "status": "no_date_from_second_fetch",
+  "lead_days": 555,
+  "url": "https://www.osao.fi/wp-content/uploads/2025/04/talousarvio_ja_suunnitelma_vuosille_2025_2027.pdf"
+ },
+ {
+  "unit_id": "v009",
+  "reported": "2023-10-24",
+  "second_fetch": "2023-10-24",
+  "tender": "2026-09-10",
+  "status": "same_within_31_days",
+  "lead_days": 1052,
+  "url": "http://www.umea.se/download/18.5c850d8018b3b4dc3f2e9d3b/1699887646170/KSNAU_2023-10-24_protokoll.pdf"
+ },
+ {
+  "unit_id": "v011",
+  "reported": "2020-12-23",
+  "second_fetch": null,
+  "tender": "2026-09-02",
+  "status": "no_date_from_second_fetch",
+  "lead_days": 2079,
+  "url": "https://ted.europa.eu/udl?uri=TED:NOTICE:624243-2020:TEXT:EN:HTML"
+ },
+ {
+  "unit_id": "v012",
+  "reported": "2022-07-13",
+  "second_fetch": "2022-07-13",
+  "tender": "2026-03-23",
+  "status": "same_within_31_days",
+  "lead_days": 1349,
+  "url": "https://doffin.no/notices/2022-383588"
+ },
+ {
+  "unit_id": "v013",
+  "reported": "2025-06-17",
+  "second_fetch": null,
+  "tender": "2026-06-21",
+  "status": "no_date_from_second_fetch",
+  "lead_days": 369,
+  "url": "https://www.izm.gov.lv/lv/jaunums/apstiprina-es-fondu-investicijas-35-miljonu-eiro-apmera-sadalijumu-18-pasvaldibu-skolu-modernizacijai"
+ },
+ {
+  "unit_id": "v016",
+  "reported": "2024-11-20",
+  "second_fetch": "2025-05-14",
+  "tender": "2026-10-02",
+  "status": "different_but_still_before_tender",
+  "lead_days": 681,
+  "url": "https://www.limbazunovads.lv/lv/projekts/sabiedriba-balstitu-socialo-pakalpojumu-pieejamibas-palielinasana-limbazu-novada"
+ },
+ {
+  "unit_id": "v019",
+  "reported": "2026-01-19",
+  "second_fetch": null,
+  "tender": "2026-08-07",
+  "status": "no_date_from_second_fetch",
+  "lead_days": 200,
+  "url": "https://www.upt.ro/articole/ipcei--cel-mai-important-proiect-din-istoria-universitatii-politehnica-timisoara-cercetare-de-varf-infrastructura-strategica-si-un-nou-ecosistem-al-inovarii"
+ },
+ {
+  "unit_id": "v020",
+  "reported": "2025-02-27",
+  "second_fetch": "2025-02-27",
+  "tender": "2026-09-13",
+  "status": "same_within_31_days",
+  "lead_days": 563,
+  "url": "https://www.orahovica.hr/2025/02/sjednica-gradskog-vijeca-grada-orahovice-donesene-odluke-o-porezima-te-darovanju-nekretnine-u-vlasnistvu-grada-za-potrebe-gradnje-nove-osnovne-skole/"
+ },
+ {
+  "unit_id": "v023",
+  "reported": "2025-12-30",
+  "second_fetch": null,
+  "tender": "2026-08-07",
+  "status": "no_date_from_second_fetch",
+  "lead_days": 220,
+  "url": "https://funduszeuepodlaskie.pl/aktualnosci/wsparcie-dla-edukacji-w-gminie-piatnica/"
+ },
+ {
+  "unit_id": "v026",
+  "reported": "2022-03-25",
+  "second_fetch": null,
+  "tender": "2025-12-23",
+  "status": "no_date_from_second_fetch",
+  "lead_days": 1369,
+  "url": "https://dk.openprocurements.com/tender/2021-rammeaftale-om-levering-af-distribution-og-lager-nyt-udbud/"
+ },
+ {
+  "unit_id": "v027",
+  "reported": "2022-05-02",
+  "second_fetch": "2023-05-02",
+  "tender": "2026-09-18",
+  "status": "different_but_still_before_tender",
+  "lead_days": 1600,
+  "url": "https://www.tendersontime.com/tenders-details/fcl030f-framework-cleaning-supplies-paper-and-personal-hygiene-products-3efc22d"
+ },
+ {
+  "unit_id": "v030",
+  "reported": "2024-09-20",
+  "second_fetch": null,
+  "tender": "2026-08-19",
+  "status": "no_date_from_second_fetch",
+  "lead_days": 698,
+  "url": "https://apavil.ro/?p=7171"
+ },
+ {
+  "unit_id": "v032",
+  "reported": "2023-11-16",
+  "second_fetch": null,
+  "tender": "2026-06-17",
+  "status": "no_date_from_second_fetch",
+  "lead_days": 944,
+  "url": "https://www.vestnesis.lv/op/2023/223.28"
+ },
+ {
+  "unit_id": "v035",
+  "reported": "2020-09-01",
+  "second_fetch": "2020-09-01",
+  "tender": "2023-05-19",
+  "status": "same_within_31_days",
+  "lead_days": 990,
+  "url": "https://solarfoods.com/our-news-solar-foods-closes-series-a-financing-for-its-first-commercial-factory"
+ },
+ {
+  "unit_id": "v038",
+  "reported": "2026-01-12",
+  "second_fetch": "2026-01-12",
+  "tender": "2026-07-31",
+  "status": "same_within_31_days",
+  "lead_days": 200,
+  "url": "https://evropskasredstva.si/medijsko-sredisce/vsi-mediji/evropska-sredstva-za-projekt-obvladovanje-odvisnosti-v-zaporskem-sistemu"
+ },
+ {
+  "unit_id": "v055",
+  "reported": "2025-08-28",
+  "second_fetch": null,
+  "tender": "2026-06-30",
+  "status": "no_date_from_second_fetch",
+  "lead_days": 306,
+  "url": "https://www.umfcv.ro/ro/cercetare/granturi/proiecte-in-derulare/programul-regional-sud-vest-oltenia-2021-2027/edustomatech-est-infrastructura-inovativa-pentru-educatie-tertiara-incluziva-si-rezilienta"
+ },
+ {
+  "unit_id": "v057",
+  "reported": "2024-10-02",
+  "second_fetch": null,
+  "tender": "2026-06-17",
+  "status": "no_date_from_second_fetch",
+  "lead_days": 623,
+  "url": "https://dambovitanews.com/administratie/compania-de-apa-targoviste-dambovita-sa-continua-investitiile-majore-derulate-prin-proiectul-regional-de-dezvoltare-a-infrastructurii-de-apa-si-apa-uzata-din-judetul-dambovita-cod-smis-2014-152415/"
+ },
+ {
+  "unit_id": "v058",
+  "reported": "2017-08-24",
+  "second_fetch": "2017-08-24",
+  "tender": "2026-05-06",
+  "status": "same_within_31_days",
+  "lead_days": 3177,
+  "url": "http://www.uniforum.uio.no/leserbrev/2017/livsvitenskapsbygget-ma-finansieres-na!.html"
+ },
+ {
+  "unit_id": "v059",
+  "reported": "2025-08-26",
+  "second_fetch": null,
+  "tender": "2026-10-12",
+  "status": "no_date_from_second_fetch",
+  "lead_days": 412,
+  "url": "https://crp.gov.sk/modernizacia-strednej-odbornej-skoly-strojnickej-v-povazskej-bystrici-ako-centra-excelentnosti-odborneho-vzdelavania-a-pripravy-pre-strojarstvo/"
+ },
+ {
+  "unit_id": "v062",
+  "reported": "2021-09-13",
+  "second_fetch": "2021-09-13",
+  "tender": "2026-09-15",
+  "status": "same_within_31_days",
+  "lead_days": 1828,
+  "url": "https://tenderimpulse.com/government-tenders/slovenia/the-subject-of-the-public-procurement-is-the-purchase-of-ngs-reagents-for-the-ex-1226518"
+ },
+ {
+  "unit_id": "v068",
+  "reported": "2020-07-02",
+  "second_fetch": null,
+  "tender": "2026-10-06",
+  "status": "no_date_from_second_fetch",
+  "lead_days": 2287,
+  "url": "https://www.heidekreis.de/bekanntmachungen/bekanntmachung-des-weisungsbeschlusses-fuer-die-gesellschafterversammlung-der-heidekreis-klinikum-gmbh.html"
+ },
+ {
+  "unit_id": "v084",
+  "reported": "2023-03-29",
+  "second_fetch": "2023-04-26",
+  "tender": "2026-05-05",
+  "status": "same_within_31_days",
+  "lead_days": 1133,
+  "url": "https://www.tendersontime.com/tenders-details/purchase-infusion-and-transfusion-systems-4d451f1"
+ },
+ {
+  "unit_id": "v091",
+  "reported": "2025-06-10",
+  "second_fetch": "2025-06-10",
+  "tender": "2026-09-10",
+  "status": "same_within_31_days",
+  "lead_days": 457,
+  "url": "https://www.etenders.gov.ie/epps/cft/downloadNoticeForAdvSearch.do?resourceId=5847304"
+ },
+ {
+  "unit_id": "v092",
+  "reported": "2026-05-07",
+  "second_fetch": "2026-05-06",
+  "tender": "2026-11-16",
+  "status": "same_within_31_days",
+  "lead_days": 193,
+  "url": "https://ted.europa.eu/de/notice/312378-2026/pdfs"
+ },
+ {
+  "unit_id": "v094",
+  "reported": "2023-01-17",
+  "second_fetch": "2023-01-17",
+  "tender": "2026-11-04",
+  "status": "same_within_31_days",
+  "lead_days": 1387,
+  "url": "https://intermin.fi/en/-/eu-s-common-reserve-of-rescue-equipment-and-medical-supplies-to-be-located-in-finland-project-budget-eur-242-million"
+ },
+ {
+  "unit_id": "v100",
+  "reported": "2023-01-17",
+  "second_fetch": "2023-01-17",
+  "tender": "2026-07-05",
+  "status": "same_within_31_days",
+  "lead_days": 1265,
+  "url": "https://valtioneuvosto.fi/en/-/1410869/eu-s-common-reserve-of-rescue-equipment-and-medical-supplies-to-be-located-in-finland-project-budget-eur-242-million"
+ }
+]

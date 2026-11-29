@@ -253,7 +253,10 @@ check.
   same tender. That last kind is a signal of its own (a tender closed without a winner comes back), but a supplier who
   saw the first round had already seen the tender, so it is not counted.
 - One of the 31 is Ikaalinen's school furniture call, which the random sample drew by chance; it is also one of the Finnish cases.
-- Limits: 30 per product group is small; page dates are as reported by the research answer and were not re-read by a person.
+- Page dates, checked a second way (`results/visibility/date_check.json`): a separate fetch returned a publication date for 17 of the
+  31 pages. 15 match the reported date within a month; 2 differ but are still 500 days or more before the tender; none falls
+  after it. The other 14 pages carry no machine-readable date, so their dates rest on the research answer alone.
+- Limits: 30 per product group is small.
 
 In plain words: pick a tender at random; in about one case out of four, the reason for it was written on a public page
 months earlier, and a machine found that page.
