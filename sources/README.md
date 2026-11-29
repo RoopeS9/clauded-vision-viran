@@ -3,6 +3,23 @@
 Everything here is on branch `claude/eager-rubin-rqejup`. Numbers are from the night of 28–29 Nov 2026 and are **development
 numbers** unless a line says "rule fixed before the run".
 
+## In six lines
+
+1. **The framework holds on data.** Of 60 random tenders that state a reason, 52 name one of the four families (Money, Change,
+   Expiry, Intent). Lab equipment is the Money industry (21% grant-funded); furniture and medical are led by Expiry.
+2. **A source is defined by walking back from finished tenders**, not by guessing: read the cause off the tender, find where it
+   was first public, admit the source only if a machine can reach it, date it and check its quotes. Fourteen sources are in the registry.
+3. **A grant is a shopping list.** University of Oulu, BioParts: seven instruments listed, four tendered naming the grant, three
+   registered as forecasts. Across Finland a grant page was public at least 90 days ahead for 24 of 263 lab-equipment calls.
+4. **The same thing shows in another country.** Poland: 39 of 102 funded hospital projects published tenders printing their grant
+   number, the first a median 127 days after the list (our 50% bar was not met; the national portal adds one more).
+5. **At least one tender in five can be seen coming**: for 27 of 120 random tenders a public page, found by a machine and checked
+   word for word, showed the cause months earlier. Upper range about 40%.
+6. **Two tests did not have enough cases yet** (the grant number as a building's ID across the EU, and Croatian schools). They are
+   reported as not powered; 64 Croatian school forecasts will score themselves.
+
+Everything below gives the tables, the rules and the limits. Tests for the rules: `python -m pytest -q sources/tests`.
+
 ## 1. The framework: four reasons a public buyer buys
 
 ![Framework](framework.jpg)
