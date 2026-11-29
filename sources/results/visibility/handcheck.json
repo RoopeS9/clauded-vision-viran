@@ -1,0 +1,29 @@
+{
+ "reviewer": "coach session, 29 Nov 2026",
+ "method": "each accepted trace read once from its quote, event and URL: is it this buyer's own cause and the one the tender states; pages not re-opened by a person",
+ "labels": {
+  "v001": "ok",
+  "v002": "ok",
+  "v007": "ok",
+  "v009": "ok",
+  "v013": "ok",
+  "v016": "ok",
+  "v019": "ok",
+  "v020": "ok",
+  "v023": "ok",
+  "v026": "ok",
+  "v032": "ok",
+  "v035": "ok",
+  "v038": "ok",
+  "v055": "ok",
+  "v057": "ok",
+  "v058": "ok",
+  "v062": "ok",
+  "v068": "ok",
+  "v004": "uncertain_match",
+  "v030": "uncertain_match",
+  "v093": "uncertain_match",
+  "v101": "uncertain_match",
+  "v005": "programme_level"
+ }
+}

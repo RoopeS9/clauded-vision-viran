@@ -167,6 +167,11 @@ under the 30 the protocol required, so the test is not powered and proves nothin
 grant numbers on notices exist only since 2024, and fit-out usually comes later than one year after the construction call.
 The method is in place; the data needs another year.
 
+The one country with many such projects, Croatia's school-building grants (`croatia_schools/`, own protocol, one run), says the
+same: 101 school projects print their grant number, but only 7 have both a construction and a furniture call so far (30 were
+required). In all 7 the furniture call came after, a median of 440 days later. The 64 schools with a construction call and no
+furniture call yet are registered as forecasts; they score themselves when a furniture call with the same number appears.
+
 **The forward source this points to.** By EU law every managing authority must publish its list of funded operations, with a
 unique code, beneficiary, start date, expected completion date and total cost, in machine-readable form, updated at least every
 four months ([Regulation (EU) 2021/1060, Article 49(3)–(4)](https://eur-lex.europa.eu/eli/reg/2021/1060/oj/eng)).
@@ -174,7 +179,35 @@ four months ([Regulation (EU) 2021/1060, Article 49(3)–(4)](https://eur-lex.eu
 deadline before any tender, for every EU country, in one format. It is in the registry as a candidate; it has not been tested
 forward, and the Kohesio query service refused requests from this environment (HTTP 403).
 
-## 5. Files
+## 5. How much of the market can be seen coming? A first floor
+
+`visibility.py` (acceptance rule committed in `1cafa6e` before the run). The same 120 random tenders as check B. For each of
+the 52 that state a cause in one of the four families, one research question: where was this cause public before the tender?
+A trace counts only if its quote is found word for word on the page, the page is dated before the tender, and it passes a hand
+check.
+
+| Product group (CPV division) | Sampled | States a cause in one of the four families | Verified earlier trace, at least 90 days ahead |
+|---|---|---|---|
+| Furniture and furnishings (39) | 30 | 21 | 10 |
+| Lab equipment (38) | 30 | 11 | 6 |
+| Medical equipment (33) | 30 | 9 | 2 |
+| Vehicles (34) | 30 | 11 | 0 |
+| **All** | **120** | **52** | **18 (15%)** |
+
+- **Floor: 15%.** For 18 of 120 random tenders we found and checked a public page, at least 200 days before the tender, that
+  showed why it was coming: 8 grants, 6 buildings, 4 earlier rounds of the same contract. Median lead of those 18: 740 days.
+- **Upper range: 37% to 43%.** A page was reported for 44 of the 52, but 21 quotes could not be matched word for word and 5 failed
+  the hand check; 52 of 120 tenders state a traceable cause at all.
+- **The rest (57%) give no reason in their own documents.** They can only be seen from outside, by watching buildings, grants
+  and contract ends without knowing which tender they will produce.
+- One of the 18 is Ikaalinen's school furniture call, which the random sample drew by chance; it is also one of the Finnish cases.
+- Limits: 30 per product group is small; page dates are as reported by the research answer and were not re-read by a person;
+  "at least 90 days" turned out not to bind (the shortest verified lead is 200 days).
+
+In plain words: pick a tender at random; in at least one case out of seven, the reason for it was written on a public page
+more than half a year earlier, and a machine found that page.
+
+## 6. Files
 
 | File | What |
 |---|---|
@@ -183,6 +216,8 @@ forward, and the Kohesio query service refused requests from this environment (H
 | `cause_sample.py`, `results/cause_sample/` | check B: labels, quotes, scored table |
 | `traceback_money.py`, `score_money.py`, `results/money_*.json|md` | the Money trace-back, hand check, case cards |
 | `forward_money/` | the forward test of one funding list: protocol, list rows, TED calls, result |
+| `visibility.py`, `results/visibility/` | section 5: units, traces, hand check, result |
+| `croatia_schools/` | Croatian school grants: construction call → furniture call by grant number (not powered: 7 projects with both; 64 registered forecasts) |
 | `grant_chain/` | the grant number as a building's ID: protocol, 36,830 TED calls, result (not powered) |
 
 ```bash
