@@ -101,6 +101,46 @@ button.play:focus-visible{outline:3px solid var(--ink); outline-offset:2px}
 .nv button{font:inherit; font-weight:800; background:rgba(255,255,255,.9); color:var(--ink); border:2px solid var(--line); width:44px; height:44px; cursor:pointer; font-size:18px; opacity:.55}
 .nv button:hover, .nv button:focus-visible{opacity:1; border-color:var(--ink); outline:none}
 .nv button:disabled{opacity:.2; cursor:default}
+.hero{display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:clamp(16px,3vw,40px); align-items:center}
+.hero h1{font-size:clamp(36px, 6.2vw, 100px)}
+@media (max-width:760px){ .hero{grid-template-columns:1fr} }
+.slot.globe{width:min(46vh, 100%, 420px); aspect-ratio:1; justify-self:center}
+/* tracks: a page on the left, a tender on the right, the track between them */
+.trk{display:grid; grid-template-columns:minmax(0,1fr) minmax(90px,1.1fr) minmax(0,1fr); gap:0; align-items:center}
+.pagec, .tend{border:2px solid var(--ink); background:#fff; padding:12px 14px; display:flex; flex-direction:column; gap:4px}
+.pagec{transform:perspective(900px) rotateY(24deg); transform-origin:left center; box-shadow:7px 7px 0 var(--line)}
+.tend{transform:perspective(900px) rotateY(-24deg); transform-origin:right center; box-shadow:-7px 7px 0 var(--go); border-color:var(--go)}
+.pagec b, .tend b{font-size:clamp(17px,1.7vw,23px); font-weight:800; font-stretch:95%; line-height:1.1}
+.pagec q{font-size:clamp(15px,1.4vw,19px); font-weight:600; quotes:"\201C" "\201D"}
+.pagec span, .tend span{font-size:clamp(13px,1.1vw,15px); color:var(--muted)}
+.line{position:relative; height:44px}
+.line i{position:absolute; left:0; top:50%; height:6px; margin-top:-3px; width:0; transition:width 1.2s cubic-bezier(.3,.7,.2,1) .2s;
+  background:radial-gradient(circle, var(--draft) 2.6px, transparent 3px) left center/14px 6px repeat-x}
+.on .line i, .line.on i{width:100%}
+.line em{position:absolute; left:50%; top:-6px; transform:translateX(-50%); font-style:normal; font-weight:800; font-stretch:90%; color:var(--draft); font-size:clamp(15px,1.5vw,21px); white-space:nowrap; background:#fff; padding:0 8px}
+@media (max-width:700px){ .trk{grid-template-columns:1fr} .pagec,.tend{transform:none} .line{height:30px} }
+/* flow chart */
+.flow{width:100%; height:auto; max-height:52vh}
+.flow rect, .flow polygon{fill:#fff; stroke:var(--ink); stroke-width:2.5}
+.flow .no rect{stroke:var(--stop)} .flow .no text{fill:var(--stop)}
+.flow text{font-family:var(--font); fill:var(--ink)}
+.flow .t{font-size:21px; font-weight:800; font-stretch:95%}
+.flow .u{font-size:14.5px; fill:var(--muted)}
+.flow .e{font-size:15px; font-weight:700; fill:var(--draft)}
+.flow path{fill:none; stroke:var(--draft); stroke-width:2.5}
+.flow g[data-b]{transition:opacity .45s ease}
+.stats{display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:14px}
+.stats div{border:2px solid var(--ink); background:rgba(255,255,255,.93); padding:clamp(12px,2vh,20px)}
+.stats b{display:block; font-size:clamp(34px,5vw,68px); font-weight:900; font-stretch:80%; line-height:1; color:var(--draft)}
+.stats span{font-size:clamp(14px,1.3vw,18px); color:var(--muted)}
+.globes{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:12px; align-items:end; justify-items:center}
+.globes figure{margin:0; display:grid; justify-items:center; gap:6px; width:100%}
+.globes figcaption{font-weight:800; font-stretch:95%; font-size:clamp(16px,1.6vw,22px); text-align:center}
+.globes figcaption small{display:block; font-weight:400; color:var(--muted); font-size:14px}
+.two{display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:14px}
+.two div{border:2px solid var(--ink); background:rgba(255,255,255,.93); padding:clamp(14px,2.2vh,22px)}
+.two b{display:block; font-size:clamp(20px,2.1vw,28px); font-weight:800; line-height:1.12}
+.two span{font-size:clamp(15px,1.35vw,19px); color:var(--muted)}
 @media (prefers-reduced-motion: reduce){ *{transition:none !important; animation:none !important} }
 </style>
 
@@ -110,7 +150,10 @@ button.play:focus-visible{outline:3px solid var(--ink); outline-offset:2px}
 
   <!-- 0 cold open -->
   <section class="slide" data-builds="1">
-    <h1>Every tender leaves tracks before it exists.</h1>
+    <div class="hero">
+      <h1>Every tender leaves tracks before it exists.</h1>
+      <div class="slot globe" data-slot="open" data-seq="b251" data-shape="sphere" data-d="9"></div>
+    </div>
     <p class="sub" data-b="1">We read the tracks. Then we say which tender is coming, and when. Click, tap or press the right arrow.</p>
   </section>
 
@@ -123,27 +166,29 @@ button.play:focus-visible{outline:3px solid var(--ink); outline-offset:2px}
     <p class="small" data-b="2">Lab furniture for the Noodi building, Tampere. The builder said "ready in summer 2026" on 7 May 2024. The tender came on 21 Dec 2025. The buyer gave no advance notice. Bars drawn to scale.</p>
   </section>
 
-  <!-- 2 the idea -->
+  <!-- 2 the idea: tracks -->
   <section class="slide" data-builds="4">
     <p class="say">Before a buyer buys, it tells the world. <span class="b">Somewhere else.</span></p>
-    <div class="cards">
-      <div class="card" data-b="1"><b>A builder</b><q>The building is ready in summer 2026.</q><span>Builder's news, Tampere, 7 May 2024</span></div>
-      <div class="card" data-b="2"><b>A university</b><q>Our grant will buy seven machines.</q><span>University of Oulu, 10 Sep 2025</span></div>
-      <div class="card" data-b="3"><b>A ministry</b><q>These 102 hospitals got money.</q><span>Poland's health ministry, 10 Mar 2025</span></div>
-    </div>
-    <p class="say mid" data-b="4">We read those pages. Then we say what tender comes, and when.</p>
+    <div class="trk" data-b="1"><div class="pagec"><b>A builder</b><q>Ready in summer 2026.</q><span>News, Tampere, 7 May 2024</span></div><div class="line"><i></i><em>593 days</em></div><div class="tend"><b>Lab furniture tender</b><span>Tampere, 21 Dec 2025</span></div></div>
+    <div class="trk" data-b="2"><div class="pagec"><b>A university</b><q>Our grant will buy seven machines.</q><span>Oulu, 10 Sep 2025</span></div><div class="line"><i></i><em>28 to 351 days</em></div><div class="tend"><b>Four machine tenders</b><span>Each prints the grant's name</span></div></div>
+    <div class="trk" data-b="3"><div class="pagec"><b>A ministry</b><q>These 102 hospitals got money.</q><span>Poland, 10 Mar 2025</span></div><div class="line"><i></i><em>about 4 months</em></div><div class="tend"><b>39 hospital tenders</b><span>Each prints the grant's number</span></div></div>
+    <p class="say mid" data-b="4">We read the page. We say the tender.</p>
   </section>
 
-  <!-- 3 how -->
-  <section class="slide" data-builds="5">
-    <p class="say">Four steps. No black box.</p>
-    <div class="cards">
-      <div class="card" data-b="1"><span class="num">1</span><b>Find the page</b><span>A machine searches public pages.</span></div>
-      <div class="card" data-b="2"><span class="num">2</span><b>Use a written rule</b><span>"Furniture is bought in the year before the building opens."</span></div>
-      <div class="card" data-b="3"><span class="num">3</span><b>Check the words</b><span>The quote must be on the page, word for word. If not, no forecast.</span></div>
-      <div class="card" data-b="4"><span class="num">4</span><b>Write it down</b><span>Later a script marks it right or wrong.</span></div>
-    </div>
-    <p class="sub" data-b="5">A machine reads. Code does the counting. Every rule is one card anyone can read.</p>
+  <!-- 3 how: a flow chart -->
+  <section class="slide" data-builds="6">
+    <p class="say">How it works. No black box.</p>
+    <svg class="flow" viewBox="0 0 1100 360" role="img" aria-label="Flow chart: find the page, use a written rule, check the words are on the page; if not, no forecast; if yes, write the forecast and score it later; a miss changes the rule.">
+      <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:#1F4FA3;stroke:none"/></marker></defs>
+      <g data-b="1"><rect x="10" y="70" width="180" height="84"/><text class="t" x="100" y="106" text-anchor="middle">Find the page</text><text class="u" x="100" y="132" text-anchor="middle">a machine searches</text></g>
+      <g data-b="2"><path d="M190 112 H236" marker-end="url(#ah)"/><rect x="240" y="70" width="190" height="84"/><text class="t" x="335" y="106" text-anchor="middle">Use a written rule</text><text class="u" x="335" y="132" text-anchor="middle">one card per rule</text></g>
+      <g data-b="3"><path d="M430 112 H476" marker-end="url(#ah)"/><polygon points="480,112 580,48 680,112 580,176"/><text class="t" x="580" y="108" text-anchor="middle">Words on</text><text class="t" x="580" y="132" text-anchor="middle">the page?</text>
+        <g class="no"><path d="M580 176 V232" marker-end="url(#ah)" style="stroke:#B4372B"/><text class="e" x="592" y="208" style="fill:#B4372B">no</text><rect x="495" y="236" width="170" height="60"/><text class="t" x="580" y="273" text-anchor="middle">No forecast</text></g></g>
+      <g data-b="4"><path d="M680 112 H726" marker-end="url(#ah)"/><text class="e" x="692" y="100">yes</text><rect x="730" y="70" width="170" height="84"/><text class="t" x="815" y="106" text-anchor="middle">Write it down</text><text class="u" x="815" y="132" text-anchor="middle">tender, dates, light</text></g>
+      <g data-b="5"><path d="M900 112 H926" marker-end="url(#ah)"/><rect x="930" y="70" width="160" height="84"/><text class="t" x="1010" y="106" text-anchor="middle">Score it later</text><text class="u" x="1010" y="132" text-anchor="middle">right or wrong</text>
+        <path d="M1010 154 V330 H335 V158" marker-end="url(#ah)" stroke-dasharray="7 7"/><text class="e" x="700" y="322" text-anchor="middle">a miss changes the rule</text></g>
+    </svg>
+    <p class="sub" data-b="6">A machine reads. Code does the counting. Every rule is one card anyone can read.</p>
   </section>
 
   <!-- 4 the saved run -->
@@ -200,14 +245,13 @@ button.play:focus-visible{outline:3px solid var(--ink); outline-offset:2px}
   </section>
 
   <!-- 7 scoreboard -->
-  <section class="slide" data-builds="6">
+  <section class="slide" data-builds="5">
     <p class="say">How good are our predictions?</p>
     <div class="row" data-b="1"><span class="lab">Furniture rule <small>right for 22 of 32 purchases it had never seen</small></span><div class="slot" data-slot="s1" data-seq="g22,x10" data-d="18" data-g="6"></div></div>
     <div class="row" data-b="2"><span class="lab">Poland grant list <small>39 of 102 tendered so far</small></span><div class="slot" data-slot="s2" data-seq="g39,x63" data-d="12" data-g="5"></div></div>
     <div class="row" data-b="3"><span class="lab">Oulu grant list <small>4 of 7 tendered so far</small></span><div class="slot" data-slot="s3" data-seq="g4,o3" data-d="18" data-g="6"></div></div>
-    <div class="row" data-b="4"><span class="lab">If we had started a year ago <small>1 right, 2 early, 17 had no public tender to check</small></span><div class="slot" data-slot="s4" data-seq="g1,b2,r17" data-d="18" data-g="6"></div></div>
-    <div class="row" data-b="5"><span class="lab">Written down today <small>251 forecasts, none scored yet</small></span><div class="slot" data-slot="s5" data-seq="o251" data-d="11" data-g="4"></div></div>
-    <p class="small" data-b="6">"A year ago" means: we ran the cheapest furniture forecast using only what was public on 30 Nov 2025, then checked it against the year since. Grant forecasts can be checked, because the tender prints the grant. A script fills every open dot when its tender appears.</p>
+    <div class="row" data-b="4"><span class="lab">Written down today <small>251 forecasts, none scored yet</small></span><div class="slot" data-slot="s5" data-seq="o251" data-d="11" data-g="4"></div></div>
+    <p class="small" data-b="5">Grant forecasts can be checked, because the tender prints the grant. A script fills every open dot green or red when its tender appears.</p>
   </section>
 
   <!-- 8 failed -->
@@ -217,7 +261,7 @@ button.play:focus-visible{outline:3px solid var(--ink); outline-offset:2px}
       <li data-b="1"><span class="x" aria-hidden="true">×</span><span>Furniture often leaves no public tender.<span>For 21 of 25 test buildings, no record shows how the furniture was bought. Then a forecast cannot be checked.</span></span></li>
       <li data-b="2"><span class="x" aria-hidden="true">×</span><span>Poland missed our own bar.<span>We wanted half. We got 39 of 102.</span></span></li>
       <li data-b="3"><span class="x" aria-hidden="true">×</span><span>Our first timing rule was too early.<span>Right 11 times out of 50. The new rule is tested in Finland only.</span></span></li>
-      <li data-b="4"><span class="x" aria-hidden="true">×</span><span>Dates in tender notices are often wrong.<span>In the replay, at least 3 "missed" buildings open later than their notice said.</span></span></li>
+      <li data-b="4"><span class="x" aria-hidden="true">×</span><span>Dates in tender notices are often wrong.<span>At least 3 buildings we counted as missed open later than their notice said.</span></span></li>
     </ul>
   </section>
 
@@ -245,12 +289,44 @@ button.play:focus-visible{outline:3px solid var(--ink); outline-offset:2px}
     </div>
   </section>
 
+  <!-- scale -->
+  <section class="slide" data-builds="3">
+    <p class="say">It scales. Same steps, <span class="b">new country.</span></p>
+    <div class="globes" data-b="1">
+      <figure><div class="slot globe" data-slot="fi" data-seq="b97" data-shape="sphere" data-d="8" style="width:min(26vh,100%,230px)"></div><figcaption>Finland<small>97 forecasts</small></figcaption></figure>
+      <figure><div class="slot globe" data-slot="hr" data-seq="b63" data-shape="sphere" data-d="8" style="width:min(21vh,82%,185px)"></div><figcaption>Croatia<small>63</small></figcaption></figure>
+      <figure><div class="slot globe" data-slot="se" data-seq="b49" data-shape="sphere" data-d="8" style="width:min(18.5vh,72%,165px)"></div><figcaption>Sweden<small>49</small></figcaption></figure>
+      <figure><div class="slot globe" data-slot="no" data-seq="b42" data-shape="sphere" data-d="8" style="width:min(17vh,66%,150px)"></div><figcaption>Norway<small>42</small></figcaption></figure>
+    </div>
+    <div class="stats" data-b="2">
+      <div><b>1 night</b><span>to add Poland: one ministry list, 719 tenders matched by grant number</span></div>
+      <div><b>15 min</b><span>to copy the Swedish recipe to Norway</span></div>
+      <div><b>1 cent</b><span>per building for the machine that finds and checks the page</span></div>
+    </div>
+    <p class="small" data-b="3">No person in the loop from tender register to forecast. The tender registers are free. A new country needs its public sources listed and one rule fitted.</p>
+  </section>
+
+  <!-- business -->
+  <section class="slide" data-builds="3">
+    <p class="say">Why it pays.</p>
+    <div class="stats" data-b="1">
+      <div><b>&euro;32 M</b><span>of furniture contracts published by Finnish public buyers in 2025</span></div>
+      <div><b>6 in 10</b><span>or more of them were for a building project</span></div>
+      <div><b>43 days</b><span>is what a supplier gets today. The wish list is already written.</span></div>
+    </div>
+    <div class="two" data-b="2">
+      <div><b>For a supplier</b><span>Months, not days. Time to get into the framework, meet the buyer and shape the wish list.</span></div>
+      <div><b>For Viran</b><span>One more feed for the same clients. Today: "this tender is out." Next: "this tender is coming."</span></div>
+    </div>
+    <p class="small" data-b="3">This is the step before Viran's collection of published tenders. Furniture numbers: 81 award notices in Finland's tender register, 2025, our count.</p>
+  </section>
+
   <!-- 11 the prediction -->
   <section class="slide" data-builds="3">
     <p class="tag">Written down on 29 Nov 2026, before either tender exists</p>
     <p class="say">Our prediction.</p>
     <div class="pred">
-      <div class="slot disc" data-slot="lamp" data-seq="g251" data-shape="disc" data-d="9"></div>
+      <div class="slot disc" data-slot="lamp" data-seq="g251" data-shape="sphere" data-d="9"></div>
       <ul>
         <li data-b="1">Kokkola will buy furniture for the Halkokari school between <span class="g">30 Apr 2027</span> and <span class="g">30 Apr 2028</span>.<small>The builder says the school is due in April 2028.</small></li>
         <li data-b="2">The University of Oulu will tender <span class="g">three more machines</span> before 31 Dec 2027.<small>They are on the same grant list as the four already tendered.</small></li>
@@ -289,7 +365,7 @@ button.play:focus-visible{outline:3px solid var(--ink); outline-offset:2px}
   function size() { DPR = Math.min(2, window.devicePixelRatio || 1); W = window.innerWidth; H = window.innerHeight; cv.width = W * DPR; cv.height = H * DPR; ctx.setTransform(DPR, 0, 0, DPR, 0, 0); }
   size();
   for (var i = 0; i < N; i++) P.push({ x: rnd(i) * W, y: rnd(i + 999) * H, tx: 0, ty: 0, r: 3, tr: 3, c: COL.a.slice(), tc: COL.a, a: 0, ta: .3, ring: 0, tring: 0,
-    hx: rnd(i), hy: rnd(i + 999), ph: rnd(i + 55) * 6.283, sp: .15 + rnd(i + 77) * .35, dep: .3 + rnd(i + 31) * .9, amb: true, k: .06 + rnd(i + 13) * .06 });
+    hx: rnd(i), hy: rnd(i + 999), hz: rnd(i + 4242) * 2 - 1, sph: null, sc: 1, ph: rnd(i + 55) * 6.283, sp: .15 + rnd(i + 77) * .35, dep: .3 + rnd(i + 31) * .9, amb: true, k: .06 + rnd(i + 13) * .06 });
   var plParts = [], plDay = 0, plTimer = null;
 
   function parse(seq) { var out = []; seq.split(',').forEach(function (p) { var c = p[0], k = parseInt(p.slice(1), 10); for (var j = 0; j < k; j++) out.push(c); }); return out; }
@@ -300,27 +376,29 @@ button.play:focus-visible{outline:3px solid var(--ink); outline-offset:2px}
     var sl = slides[s], slots = [].slice.call(sl.querySelectorAll('.slot')), plan = [];
     slots.forEach(function (el) {                       // pass 1: sizes, so later slots sit where they will stay
       var id = el.getAttribute('data-slot'), seq = parse(SEQ[id] ? SEQ[id]() : el.getAttribute('data-seq'));
-      var d = parseFloat(el.getAttribute('data-d') || '14'), g = parseFloat(el.getAttribute('data-g') || '5'), disc = el.getAttribute('data-shape') === 'disc';
+      var d = parseFloat(el.getAttribute('data-d') || '14'), g = parseFloat(el.getAttribute('data-g') || '5'), shape = el.getAttribute('data-shape'), disc = shape === 'disc' || shape === 'sphere';
       var w = el.clientWidth;
       if (!disc) {
         var cols, rows;
         for (var tries = 0; tries < 12; tries++) { cols = Math.max(1, Math.floor((w + g) / (d + g))); rows = Math.ceil(seq.length / cols); if (rows * (d + g) <= H * .3 || d <= 6) break; d *= .88; g *= .88; }
         el.style.height = (rows * (d + g) - g) + 'px'; plan.push({ el: el, id: id, seq: seq, d: d, g: g, cols: cols });
-      } else plan.push({ el: el, id: id, seq: seq, d: d, disc: true });
+      } else plan.push({ el: el, id: id, seq: seq, d: d, disc: true, sphere: shape === 'sphere' });
     });
     var idx = 0; plParts = [];
     plan.forEach(function (q) {                         // pass 2: positions
       var rc = q.el.getBoundingClientRect(), vis = shown(q.el);
       for (var j = 0; j < q.seq.length && idx < N; j++, idx++) {
-        var p = P[idx], c = q.seq[j];
-        if (q.disc) { var R = rc.width / 2 - q.d, rr = R * Math.sqrt((j + .5) / q.seq.length), th = j * 2.399963; p.tx = rc.left + rc.width / 2 + rr * Math.cos(th); p.ty = rc.top + rc.height / 2 + rr * Math.sin(th); p.tr = q.d / 2; }
+        var p = P[idx], c = q.seq[j]; p.sph = null;
+        if (q.sphere && vis) { var n = q.seq.length, yy = 1 - 2 * (j + .5) / n, rad = Math.sqrt(1 - yy * yy), th2 = j * 2.399963;
+          p.sph = { cx: rc.left + rc.width / 2, cy: rc.top + rc.height / 2, R: rc.width / 2 - q.d, x: rad * Math.cos(th2), y: yy, z: rad * Math.sin(th2) }; p.tr = q.d / 2; }
+        else if (q.disc) { var R = rc.width / 2 - q.d, rr = R * Math.sqrt((j + .5) / q.seq.length), th = j * 2.399963; p.tx = rc.left + rc.width / 2 + rr * Math.cos(th); p.ty = rc.top + rc.height / 2 + rr * Math.sin(th); p.tr = q.d / 2; }
         else { p.tx = rc.left + (j % q.cols) * (q.d + q.g) + q.d / 2; p.ty = rc.top + Math.floor(j / q.cols) * (q.d + q.g) + q.d / 2; p.tr = q.d / 2; }
         p.amb = !vis;
         if (vis) { p.tc = COL[c]; p.tring = c === 'o' ? 1 : 0; p.ta = 1; }
         if (q.id === 'pl') plParts.push(p);
       }
     });
-    for (; idx < N; idx++) P[idx].amb = true;
+    for (; idx < N; idx++) { P[idx].amb = true; P[idx].sph = null; }
     P.forEach(function (p) { if (p.amb) { p.tc = COL.a; p.tring = 0; p.tr = 2.5 + p.dep * 3.5; p.ta = (s === 0 || s === slides.length - 1) ? .4 : .2; } });
   }
 
@@ -331,12 +409,21 @@ button.play:focus-visible{outline:3px solid var(--ink); outline-offset:2px}
     for (var pass = 0; pass < 2; pass++) for (var i = 0; i < N; i++) {
       var p = P[i], tx = p.tx, ty = p.ty;
       if ((pass === 0) !== p.amb) continue;          // drifting dots first, the picture's dots on top
-      if (p.amb) { tx = p.hx * W + Math.sin(T * p.sp + p.ph) * 26 * p.dep + (mx - .5) * -40 * p.dep; ty = p.hy * H + Math.cos(T * p.sp * .8 + p.ph) * 22 * p.dep + (my - .5) * -28 * p.dep; }
-      var k = reduce ? 1 : p.k;
+      var sc = 1, al = 1;
+      if (p.amb) {                                   // a slowly turning 3D cloud, seen in perspective
+        var ang = T * .045 + (mx - .5) * .7, X = (p.hx - .5) * 2.3, Z = p.hz, cs = Math.cos(ang), sn = Math.sin(ang), xr = X * cs - Z * sn, zr = X * sn + Z * cs;
+        sc = 1 / (1 + zr * .42); tx = W / 2 + xr * W * .52 * sc; ty = H / 2 + ((p.hy - .5) * H * 1.15 + Math.cos(T * p.sp * .8 + p.ph) * 18 + (my - .5) * -36) * sc; al = Math.max(.25, Math.min(1.3, sc));
+      } else if (p.sph) {                            // a turning globe of dots
+        var a2 = T * .32 + (mx - .5) * 1.2, c2 = Math.cos(a2), s2 = Math.sin(a2), tilt = .38, x1 = p.sph.x * c2 - p.sph.z * s2, z1 = p.sph.x * s2 + p.sph.z * c2,
+            y1 = p.sph.y * Math.cos(tilt) - z1 * Math.sin(tilt), z2 = p.sph.y * Math.sin(tilt) + z1 * Math.cos(tilt);
+        sc = 1 / (1 - z2 * .28); tx = p.sph.cx + x1 * p.sph.R * sc; ty = p.sph.cy + y1 * p.sph.R * sc; al = .35 + .65 * (z2 + 1) / 2; sc *= .75 + .25 * (z2 + 1) / 2;
+      }
+      p.sc += (sc - p.sc) * .2;
+      var k = reduce ? 1 : (p.sph ? Math.max(p.k, .16) : p.k);
       p.x += (tx - p.x) * k; p.y += (ty - p.y) * k; p.r += (p.tr - p.r) * .12; p.a += (p.ta - p.a) * .08; p.ring += (p.tring - p.ring) * .14;
       for (var q = 0; q < 3; q++) p.c[q] += (p.tc[q] - p.c[q]) * .12;
       var col = 'rgb(' + (p.c[0] | 0) + ',' + (p.c[1] | 0) + ',' + (p.c[2] | 0) + ')';
-      ctx.globalAlpha = Math.max(0, Math.min(1, p.a)); ctx.beginPath(); ctx.arc(p.x, p.y, Math.max(.5, p.r - (p.ring > .5 ? 1 : 0)), 0, 6.2832);
+      ctx.globalAlpha = Math.max(0, Math.min(1, p.a * al)); ctx.beginPath(); ctx.arc(p.x, p.y, Math.max(.5, p.r * p.sc - (p.ring > .5 ? 1 : 0)), 0, 6.2832);
       if (p.ring > .5) { ctx.fillStyle = '#fff'; ctx.fill(); ctx.lineWidth = Math.max(1.5, Math.min(3, p.r * .28)); ctx.strokeStyle = col; ctx.stroke(); }
       else { ctx.fillStyle = col; ctx.fill(); }
     }
