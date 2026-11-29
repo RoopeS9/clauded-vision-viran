@@ -118,3 +118,6 @@ Made 29 Nov 2026 by `python -m forecasts.forward population|verify|cards`, no ha
   labelled (`forecasts/forward_filter.py`, labels in `forward_handcheck.json`). On the 20: right 19 of 20 without the filter, 18 of 19
   with it (it dropped Myllytupa, whose duration sentence does end in a month, and kept Kannus, whose date is a ventilation contract's
   end). So the list stays unfiltered. **Both samples together: 43 of 50 opening quotes right (86%).**
+
+## Scoring
+`python -m forecasts.score_forward` grades every open forecast (this list and `OPEN_WINDOWS.md`) by its first named furniture call after 29 Nov 2026: right if inside the window, early or late if not, unknown if nothing public by three months after the window. Baseline on 29 Nov 2026: 90 open (67 scorable by code, 23 to read by hand: no distinctive name stem).

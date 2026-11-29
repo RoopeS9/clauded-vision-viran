@@ -1,0 +1,1604 @@
+{
+ "scored_on": "2026-11-29",
+ "rule": "forecasts/score_forward.py (docstring)",
+ "tally": {
+  "open": 67,
+  "open (no name stem: read by hand)": 23
+ },
+ "rows": [
+  {
+   "unit_id": "etela_karjalan_ruokolahden_paloasema_e8b4",
+   "building": "Ruokolahden paloasema",
+   "ids": [
+    "3221313-1"
+   ],
+   "window": [
+    "2025-12-15",
+    "2026-12-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "ruokolahd"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "tuusulan_koululammen_puistoalueen_3f4c",
+   "building": "Koululammen puistoalueen",
+   "ids": [
+    "0131661-3"
+   ],
+   "window": [
+    "2025-12-11",
+    "2026-12-11"
+   ],
+   "source": "forward",
+   "tokens": [
+    "puistoalue"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "kirkkonummen_kirkkonummen_yhteiskampus_3b0e",
+   "building": "Kirkkonummen yhteiskampus",
+   "ids": [
+    "0203107-0"
+   ],
+   "window": [
+    "2026-01-06",
+    "2027-01-06"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_vuoniityn_peruskoulun_58ba",
+   "building": "Vuoniityn peruskoulun",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2026-04-15",
+    "2027-04-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "vuoniit"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "savukosken_kirjaston_savukoski_8df4",
+   "building": "Kirjaston savukoski",
+   "ids": [
+    "0210704-7"
+   ],
+   "window": [
+    "2025-12-31",
+    "2026-12-31"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "pohjois_pohjanmaan_kuusamon_pelastusasema_d757",
+   "building": "Kuusamon pelastusasema",
+   "ids": [
+    "3221326-2"
+   ],
+   "window": [
+    "2026-01-15",
+    "2027-01-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "kuusam"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "kokkolan_kokkolan_suomalaisen_lukion_5956",
+   "building": "Kokkolan suomalaisen lukion",
+   "ids": [
+    "0179377-8"
+   ],
+   "window": [
+    "2026-06-15",
+    "2027-06-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "suomalais"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "kotkan_karhulan_koulukeskus_e4de",
+   "building": "Karhulan koulukeskus",
+   "ids": [
+    "0160225-7"
+   ],
+   "window": [
+    "2026-08-15",
+    "2027-08-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "karhul"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "jokilaaksojen_jokilaaksojen_koulutuskuntayhtyma_ae65",
+   "building": "Jokilaaksojen koulutuskuntayhtymä",
+   "ids": [
+    "0210010-1"
+   ],
+   "window": [
+    "2025-12-15",
+    "2026-12-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "lahden_ahtialan_terveysasema_77ab",
+   "building": "Ahtialan terveysasema",
+   "ids": [
+    "0149669-3"
+   ],
+   "window": [
+    "2026-01-15",
+    "2027-01-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "ahtial"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "turun_turun_yliopiston_4a62",
+   "building": "Turun yliopiston",
+   "ids": [
+    "0245896-3"
+   ],
+   "window": [
+    "2027-09-15",
+    "2028-09-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "jyvaskylan_jyvaskylan_yliopiston_fb5b",
+   "building": "Jyväskylän yliopiston",
+   "ids": [
+    "0245894-7"
+   ],
+   "window": [
+    "2026-03-15",
+    "2027-03-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "kokkolan_kiviniityn_paivakoti_21da",
+   "building": "Kiviniityn päiväkoti",
+   "ids": [
+    "0179377-8"
+   ],
+   "window": [
+    "2026-07-15",
+    "2027-07-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "kiviniit"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "pohjois_karjalan_ylamyllyn_pelastusasema_f711",
+   "building": "Ylämyllyn pelastusasema",
+   "ids": [
+    "3221317-4"
+   ],
+   "window": [
+    "2026-04-15",
+    "2027-04-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "ylämyll"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "vantaan_ita_hakkilan_koulu_eed3",
+   "building": "Itä-hakkilan koulu",
+   "ids": [
+    "0124610-9"
+   ],
+   "window": [
+    "2027-01-15",
+    "2028-01-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "hakkil"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "satakunnan_satakunnan_koulutuskuntayhtyman_70c0",
+   "building": "Satakunnan koulutuskuntayhtymän",
+   "ids": [
+    "0203929-1"
+   ],
+   "window": [
+    "2026-04-15",
+    "2027-04-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "pielaveden_pielaveden_kouluhankkeen_e856",
+   "building": "Pielaveden kouluhankkeen",
+   "ids": [
+    "0172446-5"
+   ],
+   "window": [
+    "2026-05-15",
+    "2027-05-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_kannelmaen_peruskoulu_3069",
+   "building": "Kannelmäen peruskoulu",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2026-08-01",
+    "2027-08-01"
+   ],
+   "source": "forward",
+   "tokens": [
+    "kannelmä"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "tuusulan_lahelanorsi_koulu_kunnallistekniikan_dfb2",
+   "building": "Lahelanorsi-koulu kunnallistekniikan",
+   "ids": [
+    "0131661-3"
+   ],
+   "window": [
+    "2028-08-15",
+    "2029-08-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "lahelanorsi-kou",
+    "kunnallistekniik",
+    "lahelanor"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "vantaan_matarin_leppakorven_paivakotien_ea23",
+   "building": "Matarin leppäkorven päiväkotien",
+   "ids": [
+    "0124610-9"
+   ],
+   "window": [
+    "2026-08-15",
+    "2027-08-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "matar",
+    "leppäkorv"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "porvoon_borga_gymnasiums_df19",
+   "building": "Borgå gymnasiums",
+   "ids": [
+    "1061512-1"
+   ],
+   "window": [
+    "2026-06-15",
+    "2027-06-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "borgå",
+    "gymnasiu"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "vetelin_vetelin_koulukeskuksen_dacb",
+   "building": "Vetelin koulukeskuksen",
+   "ids": [
+    "0184278-7"
+   ],
+   "window": [
+    "2026-09-15",
+    "2027-09-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "kruunupyyn_teerijarven_esikoulun_2d6b",
+   "building": "Teerijärven esikoulun",
+   "ids": [
+    "0180065-9"
+   ],
+   "window": [
+    "2025-12-15",
+    "2026-12-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "teerijärv",
+    "esikoul"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "vantaan_silva_paivakoti_7f7c",
+   "building": "Silva päiväkoti",
+   "ids": [
+    "0124610-9"
+   ],
+   "window": [
+    "2026-08-15",
+    "2027-08-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "silva"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_medialukion_8907",
+   "building": "Medialukion",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2026-01-15",
+    "2027-01-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "medialuki"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "vimpelin_vimpelin_kunnan_koulun_0b09",
+   "building": "Vimpelin kunnan koulun",
+   "ids": [
+    "0184318-1"
+   ],
+   "window": [
+    "2026-07-30",
+    "2027-07-30"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_zacharias_topeliusskolan_f175",
+   "building": "Zacharias topeliusskolan",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2026-07-15",
+    "2027-07-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "zachari",
+    "topeliusskol"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "salon_armfeltin_alakoulun_f438",
+   "building": "Armfeltin alakoulun",
+   "ids": [
+    "0139533-1"
+   ],
+   "window": [
+    "2026-07-15",
+    "2027-07-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "armfelt"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_malmin_sairaalan_fb8a",
+   "building": "Malmin sairaalan",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2026-06-15",
+    "2027-06-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "malmi"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "ylojarven_siltatien_koulu_3d05",
+   "building": "Siltatien koulu",
+   "ids": [
+    "0158221-7"
+   ],
+   "window": [
+    "2026-06-15",
+    "2027-06-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "siltati"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "vantaan_viertolan_koulun_40f6",
+   "building": "Viertolan koulun",
+   "ids": [
+    "0124610-9"
+   ],
+   "window": [
+    "2026-12-15",
+    "2027-12-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "viertol"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_pohjois_pasilan_koulu_d223",
+   "building": "Pohjois-pasilan koulu",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2026-08-15",
+    "2027-08-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "pasil"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "kouvolan_marjoniemen_yhtenaiskoulun_18eb",
+   "building": "Marjoniemen yhtenäiskoulun",
+   "ids": [
+    "0161075-9"
+   ],
+   "window": [
+    "2027-08-15",
+    "2028-08-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "marjoniem"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "iin_valtarin_koulu_ee77",
+   "building": "Valtarin koulu",
+   "ids": [
+    "2054621-1"
+   ],
+   "window": [
+    "2026-10-15",
+    "2027-10-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "valtar"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "mustasaaren_mustasaaren_koulukeskuksen_e47b",
+   "building": "Mustasaaren koulukeskuksen",
+   "ids": [
+    "0181101-6"
+   ],
+   "window": [
+    "2026-08-15",
+    "2027-08-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "senaatti_kiinteistot_niuvaniemen_sairaalan_1c01",
+   "building": "- -niuvaniemen sairaalan",
+   "ids": [
+    "1503388-4"
+   ],
+   "window": [
+    "2026-08-15",
+    "2027-08-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "niuvaniem"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_katajanokan_ala_asteen_lastenpaivakoti_6dea",
+   "building": "Katajanokan ala-asteen lastenpäiväkoti",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2027-12-15",
+    "2028-12-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "katajanok",
+    "ala-aste",
+    "astee"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "posion_posion_osaamiskampuksen_alakoulu_f559",
+   "building": "Posion osaamiskampuksen alakoulu",
+   "ids": [
+    "0191908-6"
+   ],
+   "window": [
+    "2026-10-01",
+    "2027-10-01"
+   ],
+   "source": "forward",
+   "tokens": [
+    "osaamiskampuks"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_ala_aste_mansas_lagstadieskola_8850",
+   "building": "Ala-aste månsas lågstadieskola",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2026-10-15",
+    "2027-10-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "ala-as",
+    "månsa",
+    "lågstadiesko"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_pihkapuiston_ala_aste_paivakoti_7f89",
+   "building": "Pihkapuiston ala-aste päiväkoti",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2026-08-15",
+    "2027-08-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "pihkapuist",
+    "ala-as"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "pohjois_pohjanmaan_lastenpsykiatrian_sairaalakoulu_e904",
+   "building": "Lastenpsykiatrian sairaalakoulun",
+   "ids": [
+    "3221326-2"
+   ],
+   "window": [
+    "2026-10-15",
+    "2027-10-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_paivakoti_paivapirtti_bd37",
+   "building": "Päiväkoti päiväpirtti",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2026-07-15",
+    "2027-07-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "päiväpirt"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "parkanon_parkanon_paivakoti_1b6a",
+   "building": "Parkanon päiväkoti",
+   "ids": [
+    "0136311-0"
+   ],
+   "window": [
+    "2026-11-15",
+    "2027-11-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "etela_karjalan_imatran_paloaseman_d287",
+   "building": "Imatran paloaseman",
+   "ids": [
+    "3221313-1"
+   ],
+   "window": [
+    "2026-12-15",
+    "2027-12-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "imatr"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "huittisten_sallilan_koulu_86f8",
+   "building": "Sallilan koulu-",
+   "ids": [
+    "0203762-4"
+   ],
+   "window": [
+    "2026-11-26",
+    "2027-11-26"
+   ],
+   "source": "forward",
+   "tokens": [
+    "sallil"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "evijarven_evijarven_ylakoulu_d59e",
+   "building": "Evijärven yläkoulu-",
+   "ids": [
+    "0177804-1"
+   ],
+   "window": [
+    "2027-01-15",
+    "2028-01-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "jarvenpaan_mankalan_koulun_c03b",
+   "building": "Mankalan koulun",
+   "ids": [
+    "0126541-4"
+   ],
+   "window": [
+    "2027-01-15",
+    "2028-01-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "mankal"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_pukinmaenkaaren_peruskoulun_606d",
+   "building": "Pukinmäenkaaren peruskoulun",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2028-06-15",
+    "2029-06-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "pukinmäenkaar"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "varsinais_suomen_jakarlan_pelastusasema_303d",
+   "building": "Jäkärlän pelastusasema",
+   "ids": [
+    "3221065-1"
+   ],
+   "window": [
+    "2026-12-15",
+    "2027-12-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "jäkärl"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_vartiokylan_ala_aste_paivakoti_0912",
+   "building": "Vartiokylän ala-aste päiväkoti",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2027-01-15",
+    "2028-01-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "vartiokyl",
+    "ala-as"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "lempaalan_hakkarin_koulun_5550",
+   "building": "Hakkarin koulun",
+   "ids": [
+    "0150783-1"
+   ],
+   "window": [
+    "2026-12-15",
+    "2027-12-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "hakkar"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_siltamaen_suutarilan_monitoimitalojen_30b4",
+   "building": "Siltamäen suutarilan monitoimitalojen",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2029-01-15",
+    "2030-01-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "siltamä",
+    "suutaril"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "kainuun_kainuun_keskussairaalan_b272",
+   "building": "Kainuun keskussairaalan",
+   "ids": [
+    "3221331-8"
+   ],
+   "window": [
+    "2026-12-15",
+    "2027-12-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "liedon_ilmaristen_koulun_9a06",
+   "building": "Ilmaristen koulun",
+   "ids": [
+    "0134698-6"
+   ],
+   "window": [
+    "2026-12-15",
+    "2027-12-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "ilmarist"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "nurmeksen_paivakoti_nurmes_9445",
+   "building": "Päiväkoti nurmes",
+   "ids": [
+    "0207669-0"
+   ],
+   "window": [
+    "2026-12-15",
+    "2027-12-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "nokian_nokianvirran_kouluhanke_8e2c",
+   "building": "Nokianvirran kouluhanke",
+   "ids": [
+    "0205717-4"
+   ],
+   "window": [
+    "2027-01-15",
+    "2028-01-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "kuhmon_kuhmon_terveysaseman_c425",
+   "building": "Kuhmon terveysaseman",
+   "ids": [
+    "0186204-0"
+   ],
+   "window": [
+    "2027-01-15",
+    "2028-01-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "lapin_rovaniemen_pelastusasema_8f1a",
+   "building": "Rovaniemen pelastusasema",
+   "ids": [
+    "3221332-6"
+   ],
+   "window": [
+    "2027-02-15",
+    "2028-02-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "rovaniem"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "kangasalan_kirkkoharjun_koulun_0539",
+   "building": "Kirkkoharjun koulun",
+   "ids": [
+    "1923299-5"
+   ],
+   "window": [
+    "2027-09-15",
+    "2028-09-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "kirkkoharj"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "oulun_oulun_yliopiston_780c",
+   "building": "Oulun yliopiston",
+   "ids": [
+    "0245895-5"
+   ],
+   "window": [
+    "2027-08-15",
+    "2028-08-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "kiuruveden_kiuruveden_yhtenaiskoulun_8c66",
+   "building": "Kiuruveden yhtenäiskoulun",
+   "ids": [
+    "0170843-0"
+   ],
+   "window": [
+    "2027-05-15",
+    "2028-05-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "kannuksen_kannuksen_paivakoti_ffe1",
+   "building": "Kannuksen päiväkoti",
+   "ids": [
+    "0178455-6"
+   ],
+   "window": [
+    "2027-05-31",
+    "2028-05-31"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "jyvaskylan_kauramaen_paivakotikoulu_5c81",
+   "building": "Kauramäen päiväkotikoulu",
+   "ids": [
+    "0174666-4"
+   ],
+   "window": [
+    "2027-08-15",
+    "2028-08-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "kauramä"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "kokkolan_halkokarin_koulun_c8a2",
+   "building": "Halkokarin koulun",
+   "ids": [
+    "0179377-8"
+   ],
+   "window": [
+    "2027-04-15",
+    "2028-04-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "halkokar"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_kontulan_paivakoti_048c",
+   "building": "Kontulan päiväkoti",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2027-05-15",
+    "2028-05-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "kontul"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_koskelan_ala_aste_paivakoti_75d8",
+   "building": "Koskelan ala-aste päiväkoti",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2027-06-15",
+    "2028-06-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "koskel",
+    "ala-as"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "suonenjoen_suonenjoen_paivakoti_de18",
+   "building": "Suonenjoen päiväkoti",
+   "ids": [
+    "0208061-4"
+   ],
+   "window": [
+    "2027-08-15",
+    "2028-08-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_paivakoti_myllytupa_57f3",
+   "building": "Päiväkoti myllytupa",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2027-06-15",
+    "2028-06-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "myllytu"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "tampereen_hatanpaan_koulun_12a4",
+   "building": "Hatanpään koulun",
+   "ids": [
+    "2863261-6",
+    "0211675-2"
+   ],
+   "window": [
+    "2027-09-15",
+    "2028-09-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "hatanpä"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "raision_myllypellon_koulu_cad3",
+   "building": "Myllypellon koulu",
+   "ids": [
+    "0204428-5"
+   ],
+   "window": [
+    "2027-08-15",
+    "2028-08-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "myllypell"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_hermanninrannan_koulu_638f",
+   "building": "Hermanninrannan koulu",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2028-09-15",
+    "2029-09-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "hermanninrann"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "pohjois_savon_ikaantyneiden_palvelut_9a95",
+   "building": "Ikääntyneiden palvelut",
+   "ids": [
+    "3221316-6"
+   ],
+   "window": [
+    "2026-03-15",
+    "2027-03-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "ikääntyneid"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "tampereen_kanjonin_koulu_6d1d",
+   "building": "Kanjonin koulu",
+   "ids": [
+    "2863261-6",
+    "0211675-2"
+   ],
+   "window": [
+    "2028-01-15",
+    "2029-01-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "kanjon"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_katajanokan_ala_asteen_koulun_530e",
+   "building": "Katajanokan ala-asteen koulun",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2027-11-15",
+    "2028-11-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "katajanok",
+    "ala-aste",
+    "astee"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "tuusulan_hyrylan_sote_keskus_fab6",
+   "building": "Hyrylän sote-keskus",
+   "ids": [
+    "0131661-3"
+   ],
+   "window": [
+    "2028-05-15",
+    "2029-05-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "hyryl"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "sodankylan_sodankylan_kunnanviraston_kirjaston_33b8",
+   "building": "Sodankylän kunnanviraston kirjaston",
+   "ids": [
+    "0193169-1"
+   ],
+   "window": [
+    "2026-09-15",
+    "2027-09-15"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "lapin_kemijarven_pelastusasema_52af",
+   "building": "Kemijärven pelastusasema",
+   "ids": [
+    "3221332-6"
+   ],
+   "window": [
+    "2027-12-31",
+    "2028-12-31"
+   ],
+   "source": "forward",
+   "tokens": [
+    "kemijärv"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "vtk_aviapoliksen_lukion_fcf5",
+   "building": "Aviapoliksen lukion",
+   "ids": [
+    "0517745-4"
+   ],
+   "window": [
+    "2026-01-15",
+    "2027-01-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "aviapoliks"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "varsinais_suomen_paraisten_asumispalveluyksikko_707c",
+   "building": "Paraisten asumispalveluyksikkö",
+   "ids": [
+    "3221065-1"
+   ],
+   "window": [
+    "2028-02-28",
+    "2029-02-28"
+   ],
+   "source": "forward",
+   "tokens": [
+    "paraist"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_pitajanmaen_peruskoulun_dbc1",
+   "building": "Pitäjänmäen peruskoulun",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2028-02-15",
+    "2029-02-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "pitäjänmä"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "tampereen_aleksanterin_koulun_1f6f",
+   "building": "Aleksanterin koulun",
+   "ids": [
+    "2863261-6",
+    "0211675-2"
+   ],
+   "window": [
+    "2026-08-15",
+    "2027-08-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "aleksanter"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "siilinjarven_suininlahden_koulu_b750",
+   "building": "Suininlahden koulu",
+   "ids": [
+    "0172718-0"
+   ],
+   "window": [
+    "2028-02-15",
+    "2029-02-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "suininlahd"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "pornaisten_pornaisten_yhtenaiskoulun_930f",
+   "building": "Pornaisten yhtenäiskoulun",
+   "ids": [
+    "0130095-3"
+   ],
+   "window": [
+    "2028-08-01",
+    "2029-08-01"
+   ],
+   "source": "forward",
+   "tokens": [],
+   "match": null,
+   "verdict": "open (no name stem: read by hand)",
+   "rejected": null
+  },
+  {
+   "unit_id": "haapajarven_jukolan_paivakoti_85f2",
+   "building": "Jukolan päiväkoti",
+   "ids": [
+    "0209756-3"
+   ],
+   "window": [
+    "2026-07-31",
+    "2027-07-31"
+   ],
+   "source": "forward",
+   "tokens": [
+    "jukol"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "sipoon_soderkulla_skola_61ff",
+   "building": "Söderkulla skola",
+   "ids": [
+    "0203533-8"
+   ],
+   "window": [
+    "2026-10-15",
+    "2027-10-15"
+   ],
+   "source": "forward",
+   "tokens": [
+    "söderkul",
+    "skola"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "salon_tupurin_koulun_4e79",
+   "building": "Tupurin koulun",
+   "ids": [
+    "0139533-1"
+   ],
+   "window": [
+    "2028-12-03",
+    "2029-12-03"
+   ],
+   "source": "forward",
+   "tokens": [
+    "tupur"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "helsingin_paivakoti_kannelmaki_5a86",
+   "building": "Päiväkoti kannelmäki",
+   "ids": [
+    "0201256-6"
+   ],
+   "window": [
+    "2026-05-15",
+    "2027-05-15"
+   ],
+   "source": "open_windows",
+   "tokens": [
+    "kannelmä"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "naantalin_kalevanniemen_kampus_ecbb",
+   "building": "Kalevanniemen kampus",
+   "ids": [
+    "0135457-2"
+   ],
+   "window": [
+    "2025-12-15",
+    "2026-12-15"
+   ],
+   "source": "open_windows",
+   "tokens": [
+    "kalevanniem"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "suupohjan_kauhajoen_lukion_e2ba",
+   "building": "Kauhajoen lukion",
+   "ids": [
+    "0973712-1"
+   ],
+   "window": [
+    "2026-09-15",
+    "2027-09-15"
+   ],
+   "source": "open_windows",
+   "tokens": [
+    "kauhajo"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  },
+  {
+   "unit_id": "vantaan_kivimaen_koulu_2a35",
+   "building": "Kivimäen koulu",
+   "ids": [
+    "0124610-9"
+   ],
+   "window": [
+    "2026-01-15",
+    "2027-01-15"
+   ],
+   "source": "open_windows",
+   "tokens": [
+    "kivimä"
+   ],
+   "match": null,
+   "verdict": "open",
+   "rejected": null
+  }
+ ]
+}
