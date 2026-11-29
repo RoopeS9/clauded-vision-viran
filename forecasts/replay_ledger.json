@@ -1,0 +1,2286 @@
+[
+ {
+  "id": "replay_uudenkaupungin_kalannin_koulun_fead",
+  "unit_id": "uudenkaupungin_kalannin_koulun_fead",
+  "building": "Kalannin koulun",
+  "type": "school",
+  "buyer": "Uudenkaupungin kaupunki",
+  "buyer_ids": [
+   "0144036-6"
+  ],
+  "completion": {
+   "date": "2025-12-15",
+   "basis": "stated in notice text (day precision)",
+   "notice": "OLD-159372"
+  },
+  "window_from": "2024-12-15",
+  "window_to": "2025-12-15",
+  "door": "OPEN",
+  "tokens": [
+   "kalann"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-74417",
+   "OLD-97090",
+   "OLD-100463",
+   "OLD-100721",
+   "OLD-159372"
+  ]
+ },
+ {
+  "id": "replay_raision_kuloistenniityn_paivakoti_a8f1",
+  "unit_id": "raision_kuloistenniityn_paivakoti_a8f1",
+  "building": "Kuloistenniityn päiväkoti",
+  "type": "daycare",
+  "buyer": "Raision kaupunki",
+  "buyer_ids": [
+   "0204428-5"
+  ],
+  "completion": {
+   "date": "2025-12-20",
+   "basis": "eForms contract period",
+   "notice": "EF-3440"
+  },
+  "window_from": "2024-12-20",
+  "window_to": "2025-12-20",
+  "door": "UNKNOWN",
+  "tokens": [
+   "kuloistenniit"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-3440"
+  ]
+ },
+ {
+  "id": "replay_lempaalan_saaksjarven_koulukeskuksen_f2e0",
+  "unit_id": "lempaalan_saaksjarven_koulukeskuksen_f2e0",
+  "building": "Sääksjärven koulukeskuksen",
+  "type": "school",
+  "buyer": "Lempäälän kunta",
+  "buyer_ids": [
+   "0150783-1"
+  ],
+  "completion": {
+   "date": "2025-12-31",
+   "basis": "stated in notice text (year precision)",
+   "notice": "OLD-99201"
+  },
+  "window_from": "2024-12-31",
+  "window_to": "2025-12-31",
+  "door": "UNKNOWN",
+  "tokens": [
+   "sääksjärv"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-99201",
+   "OLD-140677"
+  ]
+ },
+ {
+  "id": "replay_hameenlinnan_verkatehtaan_opistotalon_218f",
+  "unit_id": "hameenlinnan_verkatehtaan_opistotalon_218f",
+  "building": "Verkatehtaan opistotalon",
+  "type": "school",
+  "buyer": "Hämeenlinnan kaupunki",
+  "buyer_ids": [
+   "0146921-4"
+  ],
+  "completion": {
+   "date": "2025-12-31",
+   "basis": "stated in eForms notice text (month precision)",
+   "notice": "EF-12536"
+  },
+  "window_from": "2024-12-31",
+  "window_to": "2025-12-31",
+  "door": "UNKNOWN",
+  "tokens": [
+   "verkatehta"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-12536",
+   "EF-21001"
+  ]
+ },
+ {
+  "id": "replay_varsinais_suomen_paraisten_pelastusasema_553f",
+  "unit_id": "varsinais_suomen_paraisten_pelastusasema_553f",
+  "building": "Paraisten pelastusasema",
+  "type": "rescue_station",
+  "buyer": "Varsinais-Suomen hyvinvointialue",
+  "buyer_ids": [
+   "3221065-1"
+  ],
+  "completion": {
+   "date": "2025-12-31",
+   "basis": "stated in eForms notice text (year precision)",
+   "notice": "EF-20522"
+  },
+  "window_from": "2024-12-31",
+  "window_to": "2025-12-31",
+  "door": "OPEN",
+  "tokens": [
+   "paraist"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-20522"
+  ]
+ },
+ {
+  "id": "replay_haminan_pyhallon_koulun_999a",
+  "unit_id": "haminan_pyhallon_koulun_999a",
+  "building": "Pyhällön koulun",
+  "type": "school",
+  "buyer": "Haminan kaupunki",
+  "buyer_ids": [
+   "0242496-6"
+  ],
+  "completion": {
+   "date": "2025-12-31",
+   "basis": "stated in notice text (day precision)",
+   "notice": "OLD-156369"
+  },
+  "window_from": "2024-12-31",
+  "window_to": "2025-12-31",
+  "door": "OPEN",
+  "tokens": [
+   "pyhäll"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-156369"
+  ]
+ },
+ {
+  "id": "replay_vaasan_kasarmialueen_paivakoti_e12f",
+  "unit_id": "vaasan_kasarmialueen_paivakoti_e12f",
+  "building": "Kasarmialueen päiväkoti",
+  "type": "daycare",
+  "buyer": "Vaasan kaupunki / Vaasan Talotoimi -liikelaitos",
+  "buyer_ids": [
+   "0209602-6"
+  ],
+  "completion": {
+   "date": "2026-02-28",
+   "basis": "eForms contract period",
+   "notice": "EF-14420"
+  },
+  "window_from": "2025-02-28",
+  "window_to": "2026-02-28",
+  "door": "UNKNOWN",
+  "tokens": [
+   "kasarmialue"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-9793",
+   "EF-11531",
+   "EF-14420"
+  ]
+ },
+ {
+  "id": "replay_vantaan_karhunkierroksen_paivakoti_b734",
+  "unit_id": "vantaan_karhunkierroksen_paivakoti_b734",
+  "building": "Karhunkierroksen päiväkoti",
+  "type": "daycare",
+  "buyer": "Vantaan kaupunki",
+  "buyer_ids": [
+   "0124610-9"
+  ],
+  "completion": {
+   "date": "2026-03-11",
+   "basis": "eForms contract period",
+   "notice": "EF-18849"
+  },
+  "window_from": "2025-03-11",
+  "window_to": "2026-03-11",
+  "door": "OPEN",
+  "tokens": [
+   "karhunkierroks"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-18849",
+   "EF-18949",
+   "EF-18967",
+   "EF-18968"
+  ]
+ },
+ {
+  "id": "replay_narpes_pjelax_skola_f4dc",
+  "unit_id": "narpes_pjelax_skola_f4dc",
+  "building": "Pjelax skola",
+  "type": "school",
+  "buyer": "Närpes stad - Närpiön kaupunki",
+  "buyer_ids": [
+   "0181367-9"
+  ],
+  "completion": {
+   "date": "2026-03-31",
+   "basis": "eForms contract period",
+   "notice": "EF-5913"
+  },
+  "window_from": "2025-03-31",
+  "window_to": "2026-03-31",
+  "door": "UNKNOWN",
+  "tokens": [
+   "pjela",
+   "skola"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-5913",
+   "EF-5919",
+   "EF-5920",
+   "EF-5921",
+   "EF-5924"
+  ]
+ },
+ {
+  "id": "replay_vantaan_kivimaen_koulu_2a35",
+  "unit_id": "vantaan_kivimaen_koulu_2a35",
+  "building": "Kivimäen koulu",
+  "type": "school",
+  "buyer": "Vantaan kaupunki",
+  "buyer_ids": [
+   "0124610-9"
+  ],
+  "completion": {
+   "date": "2026-04-15",
+   "basis": "eForms contract period",
+   "notice": "EF-20444"
+  },
+  "window_from": "2025-04-15",
+  "window_to": "2026-04-15",
+  "door": "OPEN",
+  "tokens": [
+   "kivimä"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-20444",
+   "EF-21025",
+   "EF-21026",
+   "EF-21030"
+  ]
+ },
+ {
+  "id": "replay_etela_karjalan_imatran_kampus_fb6e",
+  "unit_id": "etela_karjalan_imatran_kampus_fb6e",
+  "building": "Imatran kampus",
+  "type": "school",
+  "buyer": "Etelä-Karjalan koulutuskuntayhtymä",
+  "buyer_ids": [
+   "1027740-9"
+  ],
+  "completion": {
+   "date": "2026-05-29",
+   "basis": "eForms contract period",
+   "notice": "EF-5040"
+  },
+  "window_from": "2025-05-29",
+  "window_to": "2026-05-29",
+  "door": "OPEN",
+  "tokens": [
+   "imatr"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-5040",
+   "EF-9620"
+  ]
+ },
+ {
+  "id": "replay_nousiaisten_henrikin_yhtenaiskoulu_c1a1",
+  "unit_id": "nousiaisten_henrikin_yhtenaiskoulu_c1a1",
+  "building": "Henrikin yhtenäiskoulu",
+  "type": "school",
+  "buyer": "Nousiaisten kunta",
+  "buyer_ids": [
+   "0135821-5"
+  ],
+  "completion": {
+   "date": "2026-06-12",
+   "basis": "eForms contract period",
+   "notice": "EF-7327"
+  },
+  "window_from": "2025-06-12",
+  "window_to": "2026-06-12",
+  "door": "UNKNOWN",
+  "tokens": [
+   "henrik"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-7327",
+   "EF-7592",
+   "EF-8988",
+   "EF-8992",
+   "EF-8996",
+   "OLD-153969"
+  ]
+ },
+ {
+  "id": "replay_naantalin_kalevanniemen_kampus_ecbb",
+  "unit_id": "naantalin_kalevanniemen_kampus_ecbb",
+  "building": "Kalevanniemen kampus",
+  "type": "school",
+  "buyer": "Naantalin kaupunki",
+  "buyer_ids": [
+   "0135457-2"
+  ],
+  "completion": {
+   "date": "2026-06-30",
+   "basis": "eForms contract period",
+   "notice": "EF-17729"
+  },
+  "window_from": "2025-06-30",
+  "window_to": "2026-06-30",
+  "door": "OPEN",
+  "tokens": [
+   "kalevanniem"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-148326",
+   "OLD-148327",
+   "OLD-148328",
+   "OLD-148329",
+   "OLD-148330",
+   "EF-17729",
+   "EF-18718",
+   "EF-19039",
+   "EF-19041",
+   "EF-19048",
+   "EF-19049"
+  ]
+ },
+ {
+  "id": "replay_pyhajoen_pyhajoen_sote_aseman_deb6",
+  "unit_id": "pyhajoen_pyhajoen_sote_aseman_deb6",
+  "building": "Pyhäjoen sote-aseman",
+  "type": "hospital_health",
+  "buyer": "Pyhäjoen kunta",
+  "buyer_ids": [
+   "0189127-1"
+  ],
+  "completion": {
+   "date": "2026-06-30",
+   "basis": "stated in notice text (day precision)",
+   "notice": "OLD-155177"
+  },
+  "window_from": "2025-06-30",
+  "window_to": "2026-06-30",
+  "door": "OPEN",
+  "tokens": [],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-155177"
+  ]
+ },
+ {
+  "id": "replay_vaasan_palosaaren_paivakoti_a150",
+  "unit_id": "vaasan_palosaaren_paivakoti_a150",
+  "building": "Palosaaren päiväkoti",
+  "type": "daycare",
+  "buyer": "Vaasan kaupunki",
+  "buyer_ids": [
+   "0209602-6"
+  ],
+  "completion": {
+   "date": "2026-07-31",
+   "basis": "eForms contract period",
+   "notice": "EF-18350"
+  },
+  "window_from": "2025-07-31",
+  "window_to": "2026-07-31",
+  "door": "UNKNOWN",
+  "tokens": [
+   "palosaar"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-1715",
+   "EF-3159",
+   "EF-7448",
+   "EF-7797",
+   "EF-18199",
+   "EF-18350",
+   "EF-18352",
+   "EF-18354"
+  ]
+ },
+ {
+  "id": "replay_vaasan_isolahden_koulun_7384",
+  "unit_id": "vaasan_isolahden_koulun_7384",
+  "building": "Isolahden koulun",
+  "type": "school",
+  "buyer": "Vaasan kaupunki",
+  "buyer_ids": [
+   "0209602-6"
+  ],
+  "completion": {
+   "date": "2026-07-31",
+   "basis": "eForms contract period",
+   "notice": "EF-28277"
+  },
+  "window_from": "2025-07-31",
+  "window_to": "2026-07-31",
+  "door": "UNKNOWN",
+  "tokens": [
+   "isolahd"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-123958",
+   "EF-23306",
+   "EF-28277"
+  ]
+ },
+ {
+  "id": "replay_tervon_tervon_yhtenaiskoulu_cf56",
+  "unit_id": "tervon_tervon_yhtenaiskoulu_cf56",
+  "building": "Tervon yhtenäiskoulu",
+  "type": "school",
+  "buyer": "Tervon kunta",
+  "buyer_ids": [
+   "0173081-4"
+  ],
+  "completion": {
+   "date": "2026-07-31",
+   "basis": "eForms contract period",
+   "notice": "EF-8073"
+  },
+  "window_from": "2025-07-31",
+  "window_to": "2026-07-31",
+  "door": "UNKNOWN",
+  "tokens": [],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-8073",
+   "EF-13254"
+  ]
+ },
+ {
+  "id": "replay_suupohjan_kauhajoen_lukion_e2ba",
+  "unit_id": "suupohjan_kauhajoen_lukion_e2ba",
+  "building": "Kauhajoen lukion",
+  "type": "school",
+  "buyer": "Suupohjan koulutuskuntayhtymä",
+  "buyer_ids": [
+   "0973712-1"
+  ],
+  "completion": {
+   "date": "2026-07-31",
+   "basis": "eForms contract period",
+   "notice": "EF-22546"
+  },
+  "window_from": "2025-07-31",
+  "window_to": "2026-07-31",
+  "door": "DPS",
+  "tokens": [
+   "kauhajo"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-22546"
+  ]
+ },
+ {
+  "id": "replay_sastamalan_sylvaan_koulun_89ca",
+  "unit_id": "sastamalan_sylvaan_koulun_89ca",
+  "building": "Sylvään koulun",
+  "type": "school",
+  "buyer": "Sastamalan kaupunki",
+  "buyer_ids": [
+   "0144411-3"
+  ],
+  "completion": {
+   "date": "2026-08-07",
+   "basis": "eForms contract period",
+   "notice": "EF-31838"
+  },
+  "window_from": "2025-08-07",
+  "window_to": "2026-08-07",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "sylvä"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-125612",
+   "EF-31838"
+  ]
+ },
+ {
+  "id": "replay_kymenlaakson_siltakylan_paloasema_ecf1",
+  "unit_id": "kymenlaakson_siltakylan_paloasema_ecf1",
+  "building": "Siltakylän paloasema",
+  "type": "rescue_station",
+  "buyer": "Kymenlaakson hyvinvointialueen tuki- ja kiinteistöpalvelut Oy",
+  "buyer_ids": [
+   "3144631-2",
+   "3221311-5"
+  ],
+  "completion": {
+   "date": "2026-08-13",
+   "basis": "eForms contract period",
+   "notice": "EF-29844"
+  },
+  "window_from": "2025-08-13",
+  "window_to": "2026-08-13",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "siltakyl"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-29844"
+  ]
+ },
+ {
+  "id": "replay_helsingin_paivakoti_kannelmaki_5a86",
+  "unit_id": "helsingin_paivakoti_kannelmaki_5a86",
+  "building": "Päiväkoti kannelmäki",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2026-08-30",
+   "basis": "eForms contract period",
+   "notice": "EF-33048"
+  },
+  "window_from": "2025-08-30",
+  "window_to": "2026-08-30",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "kannelmä"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-158912",
+   "EF-33048"
+  ]
+ },
+ {
+  "id": "replay_ruokolahden_hyvinvointiasema_41be",
+  "unit_id": "ruokolahden_hyvinvointiasema_41be",
+  "building": "Hyvinvointiasema",
+  "type": "hospital_health",
+  "buyer": "Ruokolahden kunta",
+  "buyer_ids": [
+   "0163013-5"
+  ],
+  "completion": {
+   "date": "2026-09-02",
+   "basis": "eForms contract period",
+   "notice": "EF-17808"
+  },
+  "window_from": "2025-09-02",
+  "window_to": "2026-09-02",
+  "door": "UNKNOWN",
+  "tokens": [],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-17535",
+   "OLD-151635",
+   "OLD-151634",
+   "EF-17808",
+   "EF-17900",
+   "EF-17909"
+  ]
+ },
+ {
+  "id": "replay_kotkan_karhulan_paivakoti_e59b",
+  "unit_id": "kotkan_karhulan_paivakoti_e59b",
+  "building": "Karhulan päiväkoti",
+  "type": "daycare",
+  "buyer": "Kotkan kaupunki",
+  "buyer_ids": [
+   "0160225-7"
+  ],
+  "completion": {
+   "date": "2026-10-13",
+   "basis": "eForms contract period",
+   "notice": "EF-28211"
+  },
+  "window_from": "2025-10-13",
+  "window_to": "2026-10-13",
+  "door": "OPEN",
+  "tokens": [
+   "karhul"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-23272",
+   "EF-23275",
+   "EF-23279",
+   "EF-28211",
+   "EF-28212",
+   "EF-28213"
+  ]
+ },
+ {
+  "id": "replay_helsingin_kontulan_ala_aste_paivakoti_6bea",
+  "unit_id": "helsingin_kontulan_ala_aste_paivakoti_6bea",
+  "building": "Kontulan ala-aste päiväkoti",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2026-11-11",
+   "basis": "eForms contract period",
+   "notice": "EF-20235"
+  },
+  "window_from": "2025-11-11",
+  "window_to": "2026-11-11",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "kontul",
+   "ala-as"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-123301",
+   "EF-20235"
+  ]
+ },
+ {
+  "id": "replay_hyvinkaan_hangonsillan_koulu_eb6d",
+  "unit_id": "hyvinkaan_hangonsillan_koulu_eb6d",
+  "building": "Hangonsillan koulu",
+  "type": "school",
+  "buyer": "Hyvinkään kaupunki",
+  "buyer_ids": [
+   "0125866-0"
+  ],
+  "completion": {
+   "date": "2026-11-30",
+   "basis": "eForms contract period",
+   "notice": "EF-11728"
+  },
+  "window_from": "2025-11-30",
+  "window_to": "2026-11-30",
+  "door": "UNKNOWN",
+  "tokens": [
+   "hangonsill"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-11728"
+  ]
+ },
+ {
+  "id": "replay_etela_karjalan_ruokolahden_paloasema_e8b4",
+  "unit_id": "etela_karjalan_ruokolahden_paloasema_e8b4",
+  "building": "Ruokolahden paloasema",
+  "type": "rescue_station",
+  "buyer": "Etelä-Karjalan hyvinvointialue",
+  "buyer_ids": [
+   "3221313-1"
+  ],
+  "completion": {
+   "date": "2026-12-03",
+   "basis": "eForms contract period",
+   "notice": "EF-31260"
+  },
+  "window_from": "2025-12-03",
+  "window_to": "2026-12-03",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "ruokolahd"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-159044",
+   "EF-31260",
+   "EF-31261",
+   "EF-31262",
+   "EF-31264",
+   "EF-31446",
+   "EF-34674"
+  ]
+ },
+ {
+  "id": "replay_siuntion_daghemmet_lilla_107c",
+  "unit_id": "siuntion_daghemmet_lilla_107c",
+  "building": "Daghemmet lilla",
+  "type": "daycare",
+  "buyer": "Siuntion kunta",
+  "buyer_ids": [
+   "0131156-4"
+  ],
+  "completion": {
+   "date": "2026-12-18",
+   "basis": "eForms contract period",
+   "notice": "EF-32417"
+  },
+  "window_from": "2025-12-18",
+  "window_to": "2026-12-18",
+  "door": "UNKNOWN",
+  "tokens": [
+   "daghemm",
+   "lilla"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-32417"
+  ]
+ },
+ {
+  "id": "replay_kirkkonummen_kirkkonummen_yhteiskampus_3b0e",
+  "unit_id": "kirkkonummen_kirkkonummen_yhteiskampus_3b0e",
+  "building": "Kirkkonummen yhteiskampus",
+  "type": "school",
+  "buyer": "Kirkkonummen kunta",
+  "buyer_ids": [
+   "0203107-0"
+  ],
+  "completion": {
+   "date": "2026-12-31",
+   "basis": "stated in notice text (year precision)",
+   "notice": "OLD-121991"
+  },
+  "window_from": "2025-12-31",
+  "window_to": "2026-12-31",
+  "door": "OPEN",
+  "tokens": [],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-121991"
+  ]
+ },
+ {
+  "id": "replay_helsingin_vuoniityn_peruskoulun_58ba",
+  "unit_id": "helsingin_vuoniityn_peruskoulun_58ba",
+  "building": "Vuoniityn peruskoulun",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2026-12-31",
+   "basis": "stated in eForms notice text (day precision)",
+   "notice": "EF-22041"
+  },
+  "window_from": "2025-12-31",
+  "window_to": "2026-12-31",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "vuoniit"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-22041",
+   "EF-25408"
+  ]
+ },
+ {
+  "id": "replay_kouvolan_kaunisnurmen_paivakoti_1c09",
+  "unit_id": "kouvolan_kaunisnurmen_paivakoti_1c09",
+  "building": "Kaunisnurmen päiväkoti",
+  "type": "daycare",
+  "buyer": "Kouvolan kaupunki",
+  "buyer_ids": [
+   "0161075-9"
+  ],
+  "completion": {
+   "date": "2026-12-31",
+   "basis": "eForms contract period",
+   "notice": "EF-29755"
+  },
+  "window_from": "2025-12-31",
+  "window_to": "2026-12-31",
+  "door": "OPEN",
+  "tokens": [
+   "kaunisnurm"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-29755"
+  ]
+ },
+ {
+  "id": "replay_pohjois_pohjanmaan_kuusamon_pelastusasema_d757",
+  "unit_id": "pohjois_pohjanmaan_kuusamon_pelastusasema_d757",
+  "building": "Kuusamon pelastusasema",
+  "type": "rescue_station",
+  "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+  "buyer_ids": [
+   "3221326-2"
+  ],
+  "completion": {
+   "date": "2027-01-04",
+   "basis": "eForms contract period",
+   "notice": "EF-20438"
+  },
+  "window_from": "2026-01-04",
+  "window_to": "2027-01-04",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "kuusam"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-20438",
+   "EF-33052"
+  ]
+ },
+ {
+  "id": "replay_kotkan_karhulan_koulukeskus_e4de",
+  "unit_id": "kotkan_karhulan_koulukeskus_e4de",
+  "building": "Karhulan koulukeskus",
+  "type": "school",
+  "buyer": "Kotkan kaupunki",
+  "buyer_ids": [
+   "0160225-7"
+  ],
+  "completion": {
+   "date": "2027-01-22",
+   "basis": "eForms contract period",
+   "notice": "EF-19438"
+  },
+  "window_from": "2026-01-22",
+  "window_to": "2027-01-22",
+  "door": "OPEN",
+  "tokens": [
+   "karhul"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-19438",
+   "EF-19448",
+   "EF-19459",
+   "EF-25543",
+   "EF-25544",
+   "EF-25551"
+  ]
+ },
+ {
+  "id": "replay_varsinais_suomen_t_sairaalan_lisaosan_6c91",
+  "unit_id": "varsinais_suomen_t_sairaalan_lisaosan_6c91",
+  "building": "T-sairaalan lisäosan",
+  "type": "hospital_health",
+  "buyer": "Varsinais-Suomen hyvinvointialue",
+  "buyer_ids": [
+   "3221065-1"
+  ],
+  "completion": {
+   "date": "2027-03-24",
+   "basis": "eForms contract period",
+   "notice": "EF-32"
+  },
+  "window_from": "2026-03-24",
+  "window_to": "2027-03-24",
+  "door": "OPEN",
+  "tokens": [
+   "t-sairaal",
+   "lisäos"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-115327",
+   "OLD-115568",
+   "OLD-122637",
+   "OLD-124042",
+   "OLD-130489",
+   "EF-32",
+   "EF-149",
+   "EF-163",
+   "EF-909",
+   "EF-913",
+   "EF-3369",
+   "EF-3420",
+   "EF-4908",
+   "EF-4960",
+   "EF-5105",
+   "EF-5263",
+   "EF-7293",
+   "EF-7664",
+   "EF-10037",
+   "EF-12860",
+   "EF-11244",
+   "EF-15964",
+   "EF-16015",
+   "EF-18981"
+  ]
+ },
+ {
+  "id": "replay_ylojarven_vuorentaustan_koulu_c939",
+  "unit_id": "ylojarven_vuorentaustan_koulu_c939",
+  "building": "Vuorentaustan koulu",
+  "type": "school",
+  "buyer": "Ylöjärven kaupunki",
+  "buyer_ids": [
+   "0158221-7"
+  ],
+  "completion": {
+   "date": "2027-03-29",
+   "basis": "stated in eForms notice text (day precision)",
+   "notice": "EF-20147"
+  },
+  "window_from": "2026-03-29",
+  "window_to": "2027-03-29",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "vuorentaust"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-120013",
+   "OLD-123248",
+   "OLD-126149",
+   "EF-2976",
+   "EF-8417",
+   "EF-11180",
+   "EF-20140",
+   "EF-20144",
+   "EF-20147",
+   "EF-20149",
+   "EF-20694",
+   "EF-25977",
+   "EF-25979",
+   "EF-25980",
+   "EF-25981",
+   "EF-25982",
+   "EF-33105"
+  ]
+ },
+ {
+  "id": "replay_kokkolan_kiviniityn_paivakoti_21da",
+  "unit_id": "kokkolan_kiviniityn_paivakoti_21da",
+  "building": "Kiviniityn päiväkoti",
+  "type": "daycare",
+  "buyer": "Kokkolan kaupunki",
+  "buyer_ids": [
+   "0179377-8"
+  ],
+  "completion": {
+   "date": "2027-03-31",
+   "basis": "eForms contract period",
+   "notice": "EF-31265"
+  },
+  "window_from": "2026-03-31",
+  "window_to": "2027-03-31",
+  "door": "DPS",
+  "tokens": [
+   "kiviniit"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-29724",
+   "EF-31265",
+   "EF-31266"
+  ]
+ },
+ {
+  "id": "replay_satakunnan_satakunnan_koulutuskuntayhtyman_70c0",
+  "unit_id": "satakunnan_satakunnan_koulutuskuntayhtyman_70c0",
+  "building": "Satakunnan koulutuskuntayhtymän",
+  "type": "school",
+  "buyer": "Satakunnan koulutuskuntayhtymä",
+  "buyer_ids": [
+   "0203929-1"
+  ],
+  "completion": {
+   "date": "2027-04-30",
+   "basis": "eForms contract period",
+   "notice": "EF-23446"
+  },
+  "window_from": "2026-04-30",
+  "window_to": "2027-04-30",
+  "door": "UNKNOWN",
+  "tokens": [],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-85402",
+   "OLD-151086",
+   "OLD-151087",
+   "EF-19951",
+   "EF-23446",
+   "EF-34188"
+  ]
+ },
+ {
+  "id": "replay_merijarven_koivupuhdon_koulun_357f",
+  "unit_id": "merijarven_koivupuhdon_koulun_357f",
+  "building": "Koivupuhdon koulun",
+  "type": "school",
+  "buyer": "Merijärven kunta",
+  "buyer_ids": [
+   "0186588-2"
+  ],
+  "completion": {
+   "date": "2027-04-30",
+   "basis": "eForms contract period",
+   "notice": "EF-25760"
+  },
+  "window_from": "2026-04-30",
+  "window_to": "2027-04-30",
+  "door": "OPEN",
+  "tokens": [
+   "koivupuhd"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-25760"
+  ]
+ },
+ {
+  "id": "replay_varkauden_kankun_koulu_53aa",
+  "unit_id": "varkauden_kankun_koulu_53aa",
+  "building": "Kankun koulu",
+  "type": "school",
+  "buyer": "Varkauden kaupunki",
+  "buyer_ids": [
+   "0173416-1"
+  ],
+  "completion": {
+   "date": "2027-05-21",
+   "basis": "stated in eForms notice text (day precision)",
+   "notice": "EF-19161"
+  },
+  "window_from": "2026-05-21",
+  "window_to": "2027-05-21",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "kanku"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-19161",
+   "EF-31432"
+  ]
+ },
+ {
+  "id": "replay_helsingin_pihkapuiston_ala_aste_paivakoti_7f89",
+  "unit_id": "helsingin_pihkapuiston_ala_aste_paivakoti_7f89",
+  "building": "Pihkapuiston ala-aste päiväkoti",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2027-05-23",
+   "basis": "eForms contract period",
+   "notice": "EF-34595"
+  },
+  "window_from": "2026-05-23",
+  "window_to": "2027-05-23",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "pihkapuist",
+   "ala-as"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-28998",
+   "EF-34595"
+  ]
+ },
+ {
+  "id": "replay_pielaveden_pielaveden_kouluhankkeen_e856",
+  "unit_id": "pielaveden_pielaveden_kouluhankkeen_e856",
+  "building": "Pielaveden kouluhankkeen",
+  "type": "school",
+  "buyer": "Pielaveden kunta",
+  "buyer_ids": [
+   "0172446-5"
+  ],
+  "completion": {
+   "date": "2027-05-28",
+   "basis": "eForms contract period",
+   "notice": "EF-27718"
+  },
+  "window_from": "2026-05-28",
+  "window_to": "2027-05-28",
+  "door": "UNKNOWN",
+  "tokens": [],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-24341",
+   "EF-27718"
+  ]
+ },
+ {
+  "id": "replay_helsingin_kannelmaen_peruskoulu_3069",
+  "unit_id": "helsingin_kannelmaen_peruskoulu_3069",
+  "building": "Kannelmäen peruskoulu",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2027-05-31",
+   "basis": "eForms contract period",
+   "notice": "EF-16924"
+  },
+  "window_from": "2026-05-31",
+  "window_to": "2027-05-31",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "kannelmä"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-104725",
+   "OLD-104727",
+   "EF-16924",
+   "EF-28014"
+  ]
+ },
+ {
+  "id": "replay_oulun_teuvo_pakkalan_koulun_262c",
+  "unit_id": "oulun_teuvo_pakkalan_koulun_262c",
+  "building": "Teuvo pakkalan koulun",
+  "type": "school",
+  "buyer": "Oulun kaupunki",
+  "buyer_ids": [
+   "0187690-1"
+  ],
+  "completion": {
+   "date": "2029-06-04",
+   "basis": "eForms contract period",
+   "notice": "EF-19926"
+  },
+  "window_from": "2028-06-04",
+  "window_to": "2029-06-04",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "teuvo",
+   "pakkal"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-141828",
+   "EF-5090",
+   "EF-11854",
+   "OLD-148435",
+   "EF-12845",
+   "EF-16375",
+   "EF-16368",
+   "EF-19926"
+  ]
+ },
+ {
+  "id": "replay_tuusulan_lahelanorsi_koulu_kunnallistekniikan_dfb2",
+  "unit_id": "tuusulan_lahelanorsi_koulu_kunnallistekniikan_dfb2",
+  "building": "Lahelanorsi-koulu kunnallistekniikan",
+  "type": "school",
+  "buyer": "Tuusulan kunta",
+  "buyer_ids": [
+   "0131661-3"
+  ],
+  "completion": {
+   "date": "2027-06-01",
+   "basis": "eForms contract period",
+   "notice": "EF-29542"
+  },
+  "window_from": "2026-06-01",
+  "window_to": "2027-06-01",
+  "door": "DPS",
+  "tokens": [
+   "lahelanorsi-kou",
+   "kunnallistekniik",
+   "lahelanor"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-29542",
+   "EF-30398",
+   "EF-30711"
+  ]
+ },
+ {
+  "id": "replay_vantaan_matarin_leppakorven_paivakotien_ea23",
+  "unit_id": "vantaan_matarin_leppakorven_paivakotien_ea23",
+  "building": "Matarin leppäkorven päiväkotien",
+  "type": "daycare",
+  "buyer": "Vantaan kaupunki",
+  "buyer_ids": [
+   "0124610-9"
+  ],
+  "completion": {
+   "date": "2027-06-17",
+   "basis": "eForms contract period",
+   "notice": "EF-12296"
+  },
+  "window_from": "2026-06-17",
+  "window_to": "2027-06-17",
+  "door": "OPEN",
+  "tokens": [
+   "matar",
+   "leppäkorv"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-12296"
+  ]
+ },
+ {
+  "id": "replay_vetelin_vetelin_koulukeskuksen_dacb",
+  "unit_id": "vetelin_vetelin_koulukeskuksen_dacb",
+  "building": "Vetelin koulukeskuksen",
+  "type": "school",
+  "buyer": "Vetelin kunta",
+  "buyer_ids": [
+   "0184278-7"
+  ],
+  "completion": {
+   "date": "2027-06-30",
+   "basis": "eForms contract period",
+   "notice": "EF-24446"
+  },
+  "window_from": "2026-06-30",
+  "window_to": "2027-06-30",
+  "door": "UNKNOWN",
+  "tokens": [],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-154183",
+   "OLD-156162",
+   "OLD-156163",
+   "OLD-156164",
+   "EF-24446",
+   "EF-24447",
+   "EF-24449"
+  ]
+ },
+ {
+  "id": "replay_pohjois_pohjanmaan_lastenpsykiatrian_sairaalakoulu_e904",
+  "unit_id": "pohjois_pohjanmaan_lastenpsykiatrian_sairaalakoulu_e904",
+  "building": "Lastenpsykiatrian sairaalakoulun",
+  "type": "hospital_health",
+  "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+  "buyer_ids": [
+   "3221326-2"
+  ],
+  "completion": {
+   "date": "2027-06-30",
+   "basis": "stated in eForms notice text (month precision)",
+   "notice": "EF-23739"
+  },
+  "window_from": "2026-06-30",
+  "window_to": "2027-06-30",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-23739"
+  ]
+ },
+ {
+  "id": "replay_helsingin_medialukion_8907",
+  "unit_id": "helsingin_medialukion_8907",
+  "building": "Medialukion",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2027-07-15",
+   "basis": "eForms contract period",
+   "notice": "EF-28063"
+  },
+  "window_from": "2026-07-15",
+  "window_to": "2027-07-15",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "medialuki"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-28063",
+   "EF-31682"
+  ]
+ },
+ {
+  "id": "replay_kuopion_minna_canthin_koulu_94c1",
+  "unit_id": "kuopion_minna_canthin_koulu_94c1",
+  "building": "Minna canthin koulu",
+  "type": "school",
+  "buyer": "Kuopion kaupunki",
+  "buyer_ids": [
+   "0171450-7"
+  ],
+  "completion": {
+   "date": "2027-07-30",
+   "basis": "eForms contract period",
+   "notice": "EF-25037"
+  },
+  "window_from": "2026-07-30",
+  "window_to": "2027-07-30",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "minna",
+   "canth"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-2468",
+   "EF-25037"
+  ]
+ },
+ {
+  "id": "replay_helsingin_zacharias_topeliusskolan_f175",
+  "unit_id": "helsingin_zacharias_topeliusskolan_f175",
+  "building": "Zacharias topeliusskolan",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2027-07-31",
+   "basis": "eForms contract period",
+   "notice": "EF-21496"
+  },
+  "window_from": "2026-07-31",
+  "window_to": "2027-07-31",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "zachari",
+   "topeliusskol"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-21496",
+   "EF-22189",
+   "EF-22567"
+  ]
+ },
+ {
+  "id": "replay_enontekion_karesuvannon_monitoimitalon_6087",
+  "unit_id": "enontekion_karesuvannon_monitoimitalon_6087",
+  "building": "Karesuvannon monitoimitalon",
+  "type": "school",
+  "buyer": "Enontekiön kunta",
+  "buyer_ids": [
+   "0190662-1"
+  ],
+  "completion": {
+   "date": "2027-07-31",
+   "basis": "stated in eForms notice text (month precision)",
+   "notice": "EF-34465"
+  },
+  "window_from": "2026-07-31",
+  "window_to": "2027-07-31",
+  "door": "UNKNOWN",
+  "tokens": [
+   "karesuvann"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-34465"
+  ]
+ },
+ {
+  "id": "replay_ylojarven_siltatien_koulu_3d05",
+  "unit_id": "ylojarven_siltatien_koulu_3d05",
+  "building": "Siltatien koulu",
+  "type": "school",
+  "buyer": "Ylöjärven kaupunki",
+  "buyer_ids": [
+   "0158221-7"
+  ],
+  "completion": {
+   "date": "2027-08-03",
+   "basis": "eForms contract period",
+   "notice": "EF-33115"
+  },
+  "window_from": "2026-08-03",
+  "window_to": "2027-08-03",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "siltati"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-23463",
+   "EF-33115"
+  ]
+ },
+ {
+  "id": "replay_satakunnan_harjavallan_sairaalan_d23d",
+  "unit_id": "satakunnan_harjavallan_sairaalan_d23d",
+  "building": "Harjavallan sairaalan",
+  "type": "hospital_health",
+  "buyer": "Satakunnan hyvinvointialue",
+  "buyer_ids": [
+   "3221304-3"
+  ],
+  "completion": {
+   "date": "2027-08-15",
+   "basis": "stated in eForms notice text (day precision)",
+   "notice": "EF-27292"
+  },
+  "window_from": "2026-08-15",
+  "window_to": "2027-08-15",
+  "door": "OPEN",
+  "tokens": [
+   "harjavall"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-146894",
+   "OLD-148763",
+   "OLD-148787",
+   "OLD-158213",
+   "EF-27292"
+  ]
+ },
+ {
+  "id": "replay_helsingin_vartiokylan_ala_aste_paivakoti_0912",
+  "unit_id": "helsingin_vartiokylan_ala_aste_paivakoti_0912",
+  "building": "Vartiokylän ala-aste päiväkoti",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2027-08-24",
+   "basis": "eForms contract period",
+   "notice": "EF-28689"
+  },
+  "window_from": "2026-08-24",
+  "window_to": "2027-08-24",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "vartiokyl",
+   "ala-as"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-28689"
+  ]
+ },
+ {
+  "id": "replay_helsingin_pohjois_pasilan_koulu_d223",
+  "unit_id": "helsingin_pohjois_pasilan_koulu_d223",
+  "building": "Pohjois-pasilan koulu",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2028-08-31",
+   "basis": "stated in eForms notice text (month precision)",
+   "notice": "EF-223"
+  },
+  "window_from": "2027-08-31",
+  "window_to": "2028-08-31",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "pasil"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-121747",
+   "OLD-125583",
+   "OLD-128485",
+   "EF-223",
+   "EF-5496",
+   "EF-23830",
+   "EF-30943"
+  ]
+ },
+ {
+  "id": "replay_helsingin_terveys_hyvinvointikeskuksen_laajentamin_fddf",
+  "unit_id": "helsingin_terveys_hyvinvointikeskuksen_laajentamin_fddf",
+  "building": "Terveys- hyvinvointikeskuksen laajentaminen",
+  "type": "hospital_health",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2028-01-31",
+   "basis": "stated in eForms notice text (month precision)",
+   "notice": "EF-989"
+  },
+  "window_from": "2027-01-31",
+  "window_to": "2028-01-31",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "laajentamin",
+   "päätoteuttaja"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-93296",
+   "OLD-117581",
+   "OLD-127336",
+   "EF-989"
+  ]
+ },
+ {
+  "id": "replay_kouvolan_marjoniemen_yhtenaiskoulun_18eb",
+  "unit_id": "kouvolan_marjoniemen_yhtenaiskoulun_18eb",
+  "building": "Marjoniemen yhtenäiskoulun",
+  "type": "school",
+  "buyer": "Kouvolan kaupunki",
+  "buyer_ids": [
+   "0161075-9"
+  ],
+  "completion": {
+   "date": "2027-08-31",
+   "basis": "stated in eForms notice text (month precision)",
+   "notice": "EF-13574"
+  },
+  "window_from": "2026-08-31",
+  "window_to": "2027-08-31",
+  "door": "OPEN",
+  "tokens": [
+   "marjoniem"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-12655",
+   "EF-13574",
+   "EF-13601",
+   "EF-14129",
+   "EF-15508"
+  ]
+ },
+ {
+  "id": "replay_iin_valtarin_koulu_ee77",
+  "unit_id": "iin_valtarin_koulu_ee77",
+  "building": "Valtarin koulu",
+  "type": "school",
+  "buyer": "Iin kunta",
+  "buyer_ids": [
+   "2054621-1"
+  ],
+  "completion": {
+   "date": "2027-08-31",
+   "basis": "eForms contract period",
+   "notice": "EF-22239"
+  },
+  "window_from": "2026-08-31",
+  "window_to": "2027-08-31",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "valtar"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-22239"
+  ]
+ },
+ {
+  "id": "replay_helsingin_katajanokan_ala_asteen_lastenpaivakoti_6dea",
+  "unit_id": "helsingin_katajanokan_ala_asteen_lastenpaivakoti_6dea",
+  "building": "Katajanokan ala-asteen lastenpäiväkoti",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2027-09-15",
+   "basis": "eForms contract period",
+   "notice": "EF-24772"
+  },
+  "window_from": "2026-09-15",
+  "window_to": "2027-09-15",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "katajanok",
+   "ala-aste",
+   "astee"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-24772"
+  ]
+ },
+ {
+  "id": "replay_hus_peijaksen_sairaalan_cfcd",
+  "unit_id": "hus_peijaksen_sairaalan_cfcd",
+  "building": "Peijaksen sairaalan",
+  "type": "hospital_health",
+  "buyer": "HUS Kiinteistöt Oy",
+  "buyer_ids": [
+   "0821653-5"
+  ],
+  "completion": {
+   "date": "2027-09-27",
+   "basis": "eForms contract period",
+   "notice": "EF-14566"
+  },
+  "window_from": "2026-09-27",
+  "window_to": "2027-09-27",
+  "door": "UNKNOWN",
+  "tokens": [
+   "peijaks"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-103724",
+   "EF-14566"
+  ]
+ },
+ {
+  "id": "replay_seinajoen_lintuviidan_koulun_e86f",
+  "unit_id": "seinajoen_lintuviidan_koulun_e86f",
+  "building": "Lintuviidan koulun",
+  "type": "school",
+  "buyer": "Seinäjoen kaupunki",
+  "buyer_ids": [
+   "1928736-3"
+  ],
+  "completion": {
+   "date": "2027-10-20",
+   "basis": "eForms contract period",
+   "notice": "EF-34308"
+  },
+  "window_from": "2026-10-20",
+  "window_to": "2027-10-20",
+  "door": "OPEN",
+  "tokens": [
+   "lintuviid"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-27854",
+   "EF-27853",
+   "EF-27839",
+   "EF-27848",
+   "EF-34308",
+   "EF-34310"
+  ]
+ },
+ {
+  "id": "replay_helsingin_ala_aste_mansas_lagstadieskola_8850",
+  "unit_id": "helsingin_ala_aste_mansas_lagstadieskola_8850",
+  "building": "Ala-aste månsas lågstadieskola",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2027-10-29",
+   "basis": "eForms contract period",
+   "notice": "EF-24112"
+  },
+  "window_from": "2026-10-29",
+  "window_to": "2027-10-29",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "ala-as",
+   "månsa",
+   "lågstadiesko"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-24112",
+   "EF-27962"
+  ]
+ },
+ {
+  "id": "replay_hattulan_parolan_kampus_67dd",
+  "unit_id": "hattulan_parolan_kampus_67dd",
+  "building": "Parolan kampus",
+  "type": "school",
+  "buyer": "Hattulan kunta",
+  "buyer_ids": [
+   "0145801-3"
+  ],
+  "completion": {
+   "date": "2027-10-29",
+   "basis": "eForms contract period",
+   "notice": "EF-25193"
+  },
+  "window_from": "2026-10-29",
+  "window_to": "2027-10-29",
+  "door": "UNKNOWN",
+  "tokens": [
+   "parol"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-25193"
+  ]
+ },
+ {
+  "id": "replay_helsingin_malmin_kampus_e3d0",
+  "unit_id": "helsingin_malmin_kampus_e3d0",
+  "building": "Malmin kampus",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2027-11-30",
+   "basis": "eForms contract period",
+   "notice": "EF-18985"
+  },
+  "window_from": "2026-11-30",
+  "window_to": "2027-11-30",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "malmi"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-18985",
+   "EF-28995"
+  ]
+ },
+ {
+  "id": "replay_kuopion_pirtin_koulu_178d",
+  "unit_id": "kuopion_pirtin_koulu_178d",
+  "building": "Pirtin koulu",
+  "type": "school",
+  "buyer": "Kuopion kaupunki",
+  "buyer_ids": [
+   "0171450-7"
+  ],
+  "completion": {
+   "date": "2027-12-24",
+   "basis": "eForms contract period",
+   "notice": "EF-8918"
+  },
+  "window_from": "2026-12-24",
+  "window_to": "2027-12-24",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "pirti"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-85218",
+   "OLD-131103",
+   "EF-8918"
+  ]
+ },
+ {
+  "id": "replay_helsingin_siltamaen_suutarilan_monitoimitalojen_30b4",
+  "unit_id": "helsingin_siltamaen_suutarilan_monitoimitalojen_30b4",
+  "building": "Siltamäen suutarilan monitoimitalojen",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2027-12-31",
+   "basis": "stated in notice text (year precision)",
+   "notice": "OLD-107554"
+  },
+  "window_from": "2026-12-31",
+  "window_to": "2027-12-31",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "siltamä",
+   "suutaril"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-107554"
+  ]
+ },
+ {
+  "id": "replay_jokilaaksojen_jokilaaksojen_koulutuskuntayhtyma_ae65",
+  "unit_id": "jokilaaksojen_jokilaaksojen_koulutuskuntayhtyma_ae65",
+  "building": "Jokilaaksojen koulutuskuntayhtymä",
+  "type": "school",
+  "buyer": "Jokilaaksojen koulutuskuntayhtymä",
+  "buyer_ids": [
+   "0210010-1"
+  ],
+  "completion": {
+   "date": "2027-12-31",
+   "basis": "stated in eForms notice text (year precision)",
+   "notice": "EF-34700"
+  },
+  "window_from": "2026-12-31",
+  "window_to": "2027-12-31",
+  "door": "UNKNOWN",
+  "tokens": [],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-155678",
+   "EF-33327",
+   "EF-33955",
+   "EF-34700"
+  ]
+ },
+ {
+  "id": "replay_pirkanmaan_tays_lasten_nuorisopsykiatrian_65cc",
+  "unit_id": "pirkanmaan_tays_lasten_nuorisopsykiatrian_65cc",
+  "building": "Tays lasten- nuorisopsykiatrian",
+  "type": "hospital_health",
+  "buyer": "Pirkanmaan hyvinvointialue",
+  "buyer_ids": [
+   "3221308-6"
+  ],
+  "completion": {
+   "date": "2028-02-29",
+   "basis": "eForms contract period",
+   "notice": "EF-10403"
+  },
+  "window_from": "2027-02-28",
+  "window_to": "2028-02-29",
+  "door": "OPEN",
+  "tokens": [],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-129103",
+   "EF-10403",
+   "EF-10587",
+   "EF-19716",
+   "EF-19840"
+  ]
+ },
+ {
+  "id": "replay_helsingin_rudolf_steiner_koulun_0f63",
+  "unit_id": "helsingin_rudolf_steiner_koulun_0f63",
+  "building": "Rudolf steiner -koulun",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2028-05-31",
+   "basis": "eForms contract period",
+   "notice": "EF-24489"
+  },
+  "window_from": "2027-05-31",
+  "window_to": "2028-05-31",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "rudol",
+   "stein"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-24489"
+  ]
+ },
+ {
+  "id": "replay_seinajoen_hyllykallion_paivakoti_6859",
+  "unit_id": "seinajoen_hyllykallion_paivakoti_6859",
+  "building": "Hyllykallion päiväkoti",
+  "type": "daycare",
+  "buyer": "Seinäjoen kaupunki",
+  "buyer_ids": [
+   "1928736-3"
+  ],
+  "completion": {
+   "date": "2028-05-31",
+   "basis": "eForms contract period",
+   "notice": "EF-29741"
+  },
+  "window_from": "2027-05-31",
+  "window_to": "2028-05-31",
+  "door": "OPEN",
+  "tokens": [
+   "hyllykalli"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-29741",
+   "EF-30697",
+   "EF-30686",
+   "EF-30707",
+   "EF-30665"
+  ]
+ },
+ {
+  "id": "replay_helsingin_koskelan_ala_aste_paivakoti_75d8",
+  "unit_id": "helsingin_koskelan_ala_aste_paivakoti_75d8",
+  "building": "Koskelan ala-aste päiväkoti",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2028-06-30",
+   "basis": "eForms contract period",
+   "notice": "EF-15342"
+  },
+  "window_from": "2027-06-30",
+  "window_to": "2028-06-30",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "koskel",
+   "ala-as"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-8361",
+   "EF-15342",
+   "EF-22735",
+   "EF-25661"
+  ]
+ },
+ {
+  "id": "replay_raision_myllypellon_koulu_cad3",
+  "unit_id": "raision_myllypellon_koulu_cad3",
+  "building": "Myllypellon koulu",
+  "type": "school",
+  "buyer": "Raision kaupunki",
+  "buyer_ids": [
+   "0204428-5"
+  ],
+  "completion": {
+   "date": "2028-08-31",
+   "basis": "stated in eForms notice text (month precision)",
+   "notice": "EF-11855"
+  },
+  "window_from": "2027-08-31",
+  "window_to": "2028-08-31",
+  "door": "UNKNOWN",
+  "tokens": [
+   "myllypell"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-11855",
+   "EF-12758",
+   "EF-13339"
+  ]
+ },
+ {
+  "id": "replay_helsingin_hermanninrannan_koulu_638f",
+  "unit_id": "helsingin_hermanninrannan_koulu_638f",
+  "building": "Hermanninrannan koulu",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2028-08-31",
+   "basis": "stated in eForms notice text (month precision)",
+   "notice": "EF-13502"
+  },
+  "window_from": "2027-08-31",
+  "window_to": "2028-08-31",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "hermanninrann"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-13502"
+  ]
+ },
+ {
+  "id": "replay_akaan_toijalan_alakoulu_974e",
+  "unit_id": "akaan_toijalan_alakoulu_974e",
+  "building": "Toijalan alakoulu",
+  "type": "school",
+  "buyer": "Akaan kaupunki",
+  "buyer_ids": [
+   "2050864-5"
+  ],
+  "completion": {
+   "date": "2028-11-04",
+   "basis": "eForms contract period",
+   "notice": "EF-16275"
+  },
+  "window_from": "2027-11-04",
+  "window_to": "2028-11-04",
+  "door": "OPEN",
+  "tokens": [
+   "toijal"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-117102",
+   "EF-16275"
+  ]
+ },
+ {
+  "id": "replay_espoon_sunan_koulu_bbf4",
+  "unit_id": "espoon_sunan_koulu_bbf4",
+  "building": "Sunan koulu",
+  "type": "school",
+  "buyer": "Espoon kaupunki",
+  "buyer_ids": [
+   "0101263-6"
+  ],
+  "completion": {
+   "date": "2028-12-21",
+   "basis": "eForms contract period",
+   "notice": "EF-3510"
+  },
+  "window_from": "2027-12-21",
+  "window_to": "2028-12-21",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "sunan"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-3510"
+  ]
+ },
+ {
+  "id": "replay_kempeleen_ylikylan_koulun_8013",
+  "unit_id": "kempeleen_ylikylan_koulun_8013",
+  "building": "Ylikylän koulun",
+  "type": "school",
+  "buyer": "Kempeleen kunta",
+  "buyer_ids": [
+   "0186002-9"
+  ],
+  "completion": {
+   "date": "2028-12-31",
+   "basis": "eForms contract period",
+   "notice": "EF-1891"
+  },
+  "window_from": "2027-12-31",
+  "window_to": "2028-12-31",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "ylikyl"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-1891"
+  ]
+ },
+ {
+  "id": "replay_tuusulan_hyrylan_sote_keskus_fab6",
+  "unit_id": "tuusulan_hyrylan_sote_keskus_fab6",
+  "building": "Hyrylän sote-keskus",
+  "type": "hospital_health",
+  "buyer": "Tuusulan kunta",
+  "buyer_ids": [
+   "0131661-3"
+  ],
+  "completion": {
+   "date": "2028-12-31",
+   "basis": "stated in eForms notice text (year precision)",
+   "notice": "EF-17998"
+  },
+  "window_from": "2027-12-31",
+  "window_to": "2028-12-31",
+  "door": "DPS",
+  "tokens": [
+   "hyryl"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-17998"
+  ]
+ },
+ {
+  "id": "replay_vtk_aviapoliksen_lukion_fcf5",
+  "unit_id": "vtk_aviapoliksen_lukion_fcf5",
+  "building": "Aviapoliksen lukion",
+  "type": "school",
+  "buyer": "VTK Kiinteistöt Oy",
+  "buyer_ids": [
+   "0517745-4"
+  ],
+  "completion": {
+   "date": "2029-01-31",
+   "basis": "eForms contract period",
+   "notice": "EF-19099"
+  },
+  "window_from": "2028-01-31",
+  "window_to": "2029-01-31",
+  "door": "UNKNOWN",
+  "tokens": [
+   "aviapoliks"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-19099",
+   "EF-19579",
+   "EF-19752",
+   "EF-19936",
+   "EF-30802"
+  ]
+ },
+ {
+  "id": "replay_helsingin_pitajanmaen_peruskoulun_dbc1",
+  "unit_id": "helsingin_pitajanmaen_peruskoulun_dbc1",
+  "building": "Pitäjänmäen peruskoulun",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2029-03-31",
+   "basis": "eForms contract period",
+   "notice": "EF-24700"
+  },
+  "window_from": "2028-03-31",
+  "window_to": "2029-03-31",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "pitäjänmä"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-18634",
+   "EF-24700"
+  ]
+ },
+ {
+  "id": "replay_tampereen_aleksanterin_koulun_1f6f",
+  "unit_id": "tampereen_aleksanterin_koulun_1f6f",
+  "building": "Aleksanterin koulun",
+  "type": "school",
+  "buyer": "Tampereen Tilapalvelut Oy",
+  "buyer_ids": [
+   "2863261-6",
+   "0211675-2"
+  ],
+  "completion": {
+   "date": "2029-04-30",
+   "basis": "eForms contract period",
+   "notice": "EF-23749"
+  },
+  "window_from": "2028-04-30",
+  "window_to": "2029-04-30",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "aleksanter"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-3359",
+   "EF-5870",
+   "EF-23749"
+  ]
+ },
+ {
+  "id": "replay_oulun_pateniemen_koulun_5cbc",
+  "unit_id": "oulun_pateniemen_koulun_5cbc",
+  "building": "Pateniemen koulun",
+  "type": "school",
+  "buyer": "Oulun kaupunki",
+  "buyer_ids": [
+   "0187690-1"
+  ],
+  "completion": {
+   "date": "2029-06-29",
+   "basis": "eForms contract period",
+   "notice": "EF-5753"
+  },
+  "window_from": "2028-06-29",
+  "window_to": "2029-06-29",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "pateniem"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-2447",
+   "EF-5753",
+   "EF-11313"
+  ]
+ },
+ {
+  "id": "replay_oulun_oulun_paakirjaston_67ba",
+  "unit_id": "oulun_oulun_paakirjaston_67ba",
+  "building": "Oulun pääkirjaston",
+  "type": "library",
+  "buyer": "Oulun kaupunki",
+  "buyer_ids": [
+   "0187690-1"
+  ],
+  "completion": {
+   "date": "2029-06-30",
+   "basis": "eForms contract period",
+   "notice": "EF-11643"
+  },
+  "window_from": "2028-06-30",
+  "window_to": "2029-06-30",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "pääkirjast"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "OLD-117747",
+   "OLD-123502",
+   "OLD-123503",
+   "OLD-128855",
+   "OLD-129556",
+   "OLD-131467",
+   "OLD-132010",
+   "OLD-134119",
+   "EF-11640",
+   "EF-11643",
+   "EF-11645"
+  ]
+ },
+ {
+  "id": "replay_helsingin_meri_rastilan_monitoimitalo_9abe",
+  "unit_id": "helsingin_meri_rastilan_monitoimitalo_9abe",
+  "building": "Meri-rastilan monitoimitalo",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "buyer_ids": [
+   "0201256-6"
+  ],
+  "completion": {
+   "date": "2029-06-30",
+   "basis": "eForms contract period",
+   "notice": "EF-33469"
+  },
+  "window_from": "2028-06-30",
+  "window_to": "2029-06-30",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "meri-rastil",
+   "rastil"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-33469"
+  ]
+ },
+ {
+  "id": "replay_kuopion_saarikellon_paivakoti_8083",
+  "unit_id": "kuopion_saarikellon_paivakoti_8083",
+  "building": "Saarikellon päiväkoti",
+  "type": "daycare",
+  "buyer": "Kuopion kaupunki",
+  "buyer_ids": [
+   "0171450-7"
+  ],
+  "completion": {
+   "date": "2029-12-31",
+   "basis": "eForms contract period",
+   "notice": "EF-9833"
+  },
+  "window_from": "2028-12-31",
+  "window_to": "2029-12-31",
+  "door": "FRAMEWORK_CALL_OFF",
+  "tokens": [
+   "saarikell"
+  ],
+  "made_as_of": "2025-11-30",
+  "construction_notices": [
+   "EF-9833",
+   "EF-26580"
+  ]
+ }
+]
