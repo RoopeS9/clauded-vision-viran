@@ -1,0 +1,1902 @@
+[
+ {
+  "unit_id": "helsingborgs_stad_möllarps_lss_boende",
+  "title": "Möllarps LSS boende",
+  "buyer": "Helsingborgs stad",
+  "notice": "350540-2025",
+  "date": "2025-06-02",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/350540-2025",
+  "token": "möllarps"
+ },
+ {
+  "unit_id": "borås_stad_bäckängsgymnasiet_campus_om_och_tillbyggnad",
+  "title": "BÄCKÄNGSGYMNASIET CAMPUS OM- och TILLBYGGNAD",
+  "buyer": "Borås Stad",
+  "notice": "356831-2025",
+  "date": "2025-06-03",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/356831-2025",
+  "token": "bäckängsgymnasiet"
+ },
+ {
+  "unit_id": "sameskolstyrelsen_om_tillbyggnad_av_sameskolan_älgen_1_kiruna",
+  "title": "Om- tillbyggnad av Sameskolan Älgen 1 Kiruna",
+  "buyer": "SAMESKOLSTYRELSEN",
+  "notice": "364969-2025",
+  "date": "2025-06-05",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/364969-2025",
+  "token": "sameskolan"
+ },
+ {
+  "unit_id": "norrköpings_kommun_rambodalsskolan_ombyggnation_skola_samt_idrottshall",
+  "title": "Rambodalsskolan, ombyggnation skola samt idrottshall",
+  "buyer": "Norrköpings kommun",
+  "notice": "373047-2025",
+  "date": "2025-06-11",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/373047-2025",
+  "token": "rambodalsskolan"
+ },
+ {
+  "unit_id": "uppsala_kommun_skolfastigheter_ab_gamla_uppsala_nya_skola",
+  "title": "Gamla Uppsala nya skola",
+  "buyer": "Uppsala Kommun Skolfastigheter AB",
+  "notice": "412320-2025",
+  "date": "2025-06-26",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/412320-2025",
+  "token": "uppsala"
+ },
+ {
+  "unit_id": "västra_götalandsregionen_vf_östra_sjukhuset_4200_borrhålslager",
+  "title": "VF - Östra sjukhuset 4200 Borrhålslager",
+  "buyer": "Västra Götalandsregionen",
+  "notice": "412202-2025",
+  "date": "2025-06-26",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/412202-2025",
+  "token": "borrhålslager"
+ },
+ {
+  "unit_id": "köpings_kommun_totalentreprenad_nyproduktion_nyckelbergsskolan_köping",
+  "title": "Totalentreprenad Nyproduktion Nyckelbergsskolan, Köping",
+  "buyer": "Köpings kommun",
+  "notice": "417093-2025",
+  "date": "2025-06-27",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/417093-2025",
+  "token": "nyckelbergsskolan"
+ },
+ {
+  "unit_id": "upphandlingscenter_falun_borlänge_regionen_om_och_tillbyggnad_av_jonsboskolan",
+  "title": "Om- och tillbyggnad av Jonsboskolan",
+  "buyer": "Upphandlingscenter Falun Borlänge-regionen",
+  "notice": "418612-2025",
+  "date": "2025-06-30",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/418612-2025",
+  "token": "jonsboskolan"
+ },
+ {
+  "unit_id": "ramunderstaden_aktiebolag_särskilt_boende_älgstigen",
+  "title": "Särskilt boende Älgstigen",
+  "buyer": "Ramunderstaden Aktiebolag",
+  "notice": "424596-2025",
+  "date": "2025-07-01",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/424596-2025",
+  "token": "älgstigen"
+ },
+ {
+  "unit_id": "göteborgs_stad_stadsfastighetsförvaltningen_bergumskolan_f_9_renovering_till_och",
+  "title": "Bergumskolan F-9, Renovering, till- och nybyggnad",
+  "buyer": "Göteborgs Stad, Stadsfastighetsförvaltningen",
+  "notice": "423126-2025",
+  "date": "2025-07-01",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/423126-2025",
+  "token": "bergumskolan"
+ },
+ {
+  "unit_id": "fastighetskontoret_kämpingeskolan_ombyggnad_till_järva_sdf_förvaltningskontor_sa",
+  "title": "Kämpingeskolan, ombyggnad till Järva SDF förvaltningskontor - samverkansentreprenad",
+  "buyer": "Fastighetskontoret",
+  "notice": "424713-2025",
+  "date": "2025-07-01",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/424713-2025",
+  "token": "samverkansentreprenad"
+ },
+ {
+  "unit_id": "göteborgs_stad_stadsfastighetsförvaltningen_skra_bro_nybyggnad_vård_och_omsorgsb",
+  "title": "Skra Bro Nybyggnad vård- och omsorgsboende",
+  "buyer": "Göteborgs Stad, Stadsfastighetsförvaltningen",
+  "notice": "428675-2025",
+  "date": "2025-07-02",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/428675-2025",
+  "token": "omsorgsboende"
+ },
+ {
+  "unit_id": "locum_ab_samverkansentreprenad_för_uppförande_av_ny_byggnad_l9_på_solna_sjukhuso",
+  "title": "Samverkansentreprenad för uppförande av ny byggnad L9 på Solna sjukhusområde.",
+  "buyer": "Locum AB",
+  "notice": "428880-2025",
+  "date": "2025-07-02",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/428880-2025",
+  "token": "samverkansentreprenad"
+ },
+ {
+  "unit_id": "nynäshamns_kommun_om_och_tillbyggnad_sorunda_brandstation",
+  "title": "Om- och tillbyggnad Sorunda brandstation",
+  "buyer": "Nynäshamns kommun",
+  "notice": "429560-2025",
+  "date": "2025-07-02",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/429560-2025",
+  "token": "sorunda"
+ },
+ {
+  "unit_id": "karlstads_kommun_nybyggnad_av_vallargärdets_skola_förskola_och_idrottshall",
+  "title": "Nybyggnad av Vallargärdets skola, förskola och idrottshall",
+  "buyer": "Karlstads kommun",
+  "notice": "436791-2025",
+  "date": "2025-07-04",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/436791-2025",
+  "token": "vallargärdets"
+ },
+ {
+  "unit_id": "skolfastigheter_i_stockholm_aktiebolag_sisab__vällingbyskolan_hus_a_rot_arbeten",
+  "title": "Vällingbyskolan Hus A: ROT-arbeten",
+  "buyer": "Skolfastigheter i Stockholm Aktiebolag (SISAB)",
+  "notice": "435879-2025",
+  "date": "2025-07-04",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/435879-2025",
+  "token": "vällingbyskolan"
+ },
+ {
+  "unit_id": "serviceförvaltningen_sef__ängslätts_förskola_nybyggnad",
+  "title": "Ängslätts förskola nybyggnad",
+  "buyer": "Serviceförvaltningen (SEF)",
+  "notice": "447074-2025",
+  "date": "2025-07-09",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/447074-2025",
+  "token": "ängslätts"
+ },
+ {
+  "unit_id": "järfälla_kommun_berghem_ny_skola_och_idrottshall",
+  "title": "Berghem - Ny skola och idrottshall",
+  "buyer": "Järfälla kommun",
+  "notice": "466421-2025",
+  "date": "2025-07-17",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/466421-2025",
+  "token": "berghem"
+ },
+ {
+  "unit_id": "ab_tierps_kommunfastigheter_aspensskola_aula",
+  "title": "Aspensskola aula",
+  "buyer": "AB Tierps kommunfastigheter",
+  "notice": "485329-2025",
+  "date": "2025-07-24",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/485329-2025",
+  "token": "aspensskola"
+ },
+ {
+  "unit_id": "östersunds_kommun_hyresavtal_för_särskilt_boende_för_äldre_i_östersunds_kommun",
+  "title": "Hyresavtal för särskilt boende, för äldre i Östersunds kommun",
+  "buyer": "Östersunds kommun",
+  "notice": "487676-2025",
+  "date": "2025-07-25",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/487676-2025",
+  "token": "hyresavtal"
+ },
+ {
+  "unit_id": "karlskrona_kommun_nybyggnad_kulturskola_karlskrona",
+  "title": "Nybyggnad Kulturskola, Karlskrona",
+  "buyer": "Karlskrona kommun",
+  "notice": "512353-2025",
+  "date": "2025-08-05",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/512353-2025",
+  "token": "kulturskola"
+ },
+ {
+  "unit_id": "uddevalla_kommun_bokenäs_förskola",
+  "title": "Bokenäs Förskola",
+  "buyer": "Uddevalla kommun",
+  "notice": "518745-2025",
+  "date": "2025-08-07",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/518745-2025",
+  "token": "bokenäs"
+ },
+ {
+  "unit_id": "inköp_gävleborg_ny_skola_harmånger_f_6",
+  "title": "Ny skola Harmånger F-6",
+  "buyer": "Inköp Gävleborg",
+  "notice": "527525-2025",
+  "date": "2025-08-12",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/527525-2025",
+  "token": "harmånger"
+ },
+ {
+  "unit_id": "nynäshamns_kommun_sunnerbyskolan",
+  "title": "Sunnerbyskolan",
+  "buyer": "Nynäshamns kommun",
+  "notice": "525997-2025",
+  "date": "2025-08-12",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/525997-2025",
+  "token": "sunnerbyskolan"
+ },
+ {
+  "unit_id": "eskilstuna_kommunfastigheter_aktiebolag_räddningsstation_syd_partnering",
+  "title": "Räddningsstation Syd Partnering",
+  "buyer": "Eskilstuna Kommunfastigheter Aktiebolag",
+  "notice": "544856-2025",
+  "date": "2025-08-20",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/544856-2025",
+  "token": null
+ },
+ {
+  "unit_id": "ljusdals_kommun_totalentreprenad_om_och_tillbyggnad_särskilt_boende_källbacka_lj",
+  "title": "Totalentreprenad - Om- och tillbyggnad särskilt boende Källbacka, Ljusdal",
+  "buyer": "Ljusdals kommun",
+  "notice": "551506-2025",
+  "date": "2025-08-25",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/551506-2025",
+  "token": "källbacka"
+ },
+ {
+  "unit_id": "hebyfastigheter_ab_totalentreprenad_tallgårdens_äldreboende_östervåla",
+  "title": "Totalentreprenad Tallgårdens äldreboende, Östervåla",
+  "buyer": "Hebyfastigheter AB",
+  "notice": "560035-2025",
+  "date": "2025-08-27",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/560035-2025",
+  "token": "tallgårdens"
+ },
+ {
+  "unit_id": "göteborgs_stad_stadsfastighetsförvaltningen_noleredsskolan_f_6_nybyggnad_totalen",
+  "title": "Noleredsskolan F-6 nybyggnad, totalentreprenad",
+  "buyer": "Göteborgs Stad, Stadsfastighetsförvaltningen",
+  "notice": "565066-2025",
+  "date": "2025-08-29",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/565066-2025",
+  "token": "noleredsskolan"
+ },
+ {
+  "unit_id": "skellefteå_kommun_sunnanåskolan_om_tillbyggnad_ab04_partnering",
+  "title": "Sunnanåskolan om-, tillbyggnad AB04/Partnering",
+  "buyer": "Skellefteå kommun",
+  "notice": "582368-2025",
+  "date": "2025-09-05",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/582368-2025",
+  "token": "sunnanåskolan"
+ },
+ {
+  "unit_id": "tjörns_bostads_ab_nybyggnation_av_bleketskolan_efg_tjörn_rönnäng_1_476",
+  "title": "Nybyggnation av Bleketskolan EFG Tjörn, Rönnäng 1:476",
+  "buyer": "Tjörns Bostads AB",
+  "notice": "593278-2025",
+  "date": "2025-09-11",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/593278-2025",
+  "token": "nybyggnation"
+ },
+ {
+  "unit_id": "region_kronoberg_ombyggnad_teleborgs_vårdcentral_växjö",
+  "title": "Ombyggnad Teleborgs Vårdcentral, Växjö",
+  "buyer": "Region Kronoberg",
+  "notice": "597506-2025",
+  "date": "2025-09-12",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/597506-2025",
+  "token": "teleborgs"
+ },
+ {
+  "unit_id": "norrköpings_kommun_vilbergsskolan_nybyggnation_av_skola_samt_idrottshall",
+  "title": "Vilbergsskolan - nybyggnation av skola samt idrottshall",
+  "buyer": "Norrköpings kommun",
+  "notice": "599601-2025",
+  "date": "2025-09-15",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/599601-2025",
+  "token": "vilbergsskolan"
+ },
+ {
+  "unit_id": "region_gävleborg_om_och_tillbyggnation_forsa_folkhögskola",
+  "title": "Om- och tillbyggnation Forsa folkhögskola",
+  "buyer": "Region Gävleborg",
+  "notice": "601304-2025",
+  "date": "2025-09-15",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/601304-2025",
+  "token": "tillbyggnation"
+ },
+ {
+  "unit_id": "telge_inköp_ab_ti_2025_1001_nybyggnation_förskola_igelsta",
+  "title": "TI 2025-1001 Nybyggnation Förskola, Igelsta",
+  "buyer": "Telge Inköp AB",
+  "notice": "602549-2025",
+  "date": "2025-09-16",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/602549-2025",
+  "token": "nybyggnation"
+ },
+ {
+  "unit_id": "botkyrka_kommun_björkhaga_skola_om_och_tillbyggnad_samt_ny_sporthall",
+  "title": "Björkhaga skola om- och tillbyggnad samt ny sporthall",
+  "buyer": "Botkyrka kommun",
+  "notice": "611354-2025",
+  "date": "2025-09-18",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/611354-2025",
+  "token": "björkhaga"
+ },
+ {
+  "unit_id": "nora_fastigheter_ab_byggentreprenad_karlsängsskolan_i_nora",
+  "title": "Byggentreprenad Karlsängsskolan i Nora",
+  "buyer": "Nora Fastigheter AB",
+  "notice": "609737-2025",
+  "date": "2025-09-18",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/609737-2025",
+  "token": "byggentreprenad"
+ },
+ {
+  "unit_id": "adda_inköpscentral_ab_förskole_och_skolbyggnader_2025",
+  "title": "Förskole- och skolbyggnader 2025",
+  "buyer": "Adda Inköpscentral AB",
+  "notice": "619966-2025",
+  "date": "2025-09-23",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/619966-2025",
+  "token": "skolbyggnader"
+ },
+ {
+  "unit_id": "västra_götalandsregionen_om_och_tillbyggnation_fristads_folkhögskola",
+  "title": "Om- och tillbyggnation Fristads folkhögskola",
+  "buyer": "Västra Götalandsregionen",
+  "notice": "627628-2025",
+  "date": "2025-09-25",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/627628-2025",
+  "token": "tillbyggnation"
+ },
+ {
+  "unit_id": "varbergs_fastighetsaktiebolag_hagaskolan_rot_projekt",
+  "title": "Hagaskolan, ROT-projekt",
+  "buyer": "Varbergs fastighetsaktiebolag",
+  "notice": "628163-2025",
+  "date": "2025-09-25",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/628163-2025",
+  "token": "hagaskolan"
+ },
+ {
+  "unit_id": "jönköpings_kommun_lekeryds_förskola",
+  "title": "Lekeryds förskola",
+  "buyer": "Jönköpings kommun",
+  "notice": "631525-2025",
+  "date": "2025-09-26",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/631525-2025",
+  "token": "lekeryds"
+ },
+ {
+  "unit_id": "uppsala_kommun_skolfastigheter_ab_bälinge_nya_skola",
+  "title": "Bälinge nya skola",
+  "buyer": "Uppsala Kommun Skolfastigheter AB",
+  "notice": "654910-2025",
+  "date": "2025-10-07",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/654910-2025",
+  "token": "bälinge"
+ },
+ {
+  "unit_id": "region_norrbotten_2025_hyresvärdsupphandling_hälsocentral_samt_ambulansstation_i",
+  "title": "2025 Hyresvärdsupphandling Hälsocentral samt Ambulansstation i Älvsbyn",
+  "buyer": "Region Norrbotten",
+  "notice": "655643-2025",
+  "date": "2025-10-07",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/655643-2025",
+  "token": "hyresvärdsupphandling"
+ },
+ {
+  "unit_id": "helsingborgs_stad_olympia_fotbollsstadion_omläggning_av_gräsmatta",
+  "title": "Olympia Fotbollsstadion, omläggning av gräsmatta",
+  "buyer": "Helsingborgs stad",
+  "notice": "672238-2025",
+  "date": "2025-10-13",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/672238-2025",
+  "token": "fotbollsstadion"
+ },
+ {
+  "unit_id": "locum_ab_samverkansentreprenad_ny_permanent_reservkraft_på_södersjukhuset",
+  "title": "Samverkansentreprenad ny permanent reservkraft på Södersjukhuset",
+  "buyer": "Locum AB",
+  "notice": "671343-2025",
+  "date": "2025-10-13",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/671343-2025",
+  "token": "samverkansentreprenad"
+ },
+ {
+  "unit_id": "norrköpings_kommun_upphandling_av_hyresvärd_lss_gruppbostad_i_norrköpings_kommun",
+  "title": "Upphandling av hyresvärd - LSS Gruppbostad i Norrköpings kommun",
+  "buyer": "Norrköpings kommun",
+  "notice": "677395-2025",
+  "date": "2025-10-15",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/677395-2025",
+  "token": "gruppbostad"
+ },
+ {
+  "unit_id": "tornberget_fastighetsförvaltningsaktiebolag_i_haninge_upphandling_samverkansentr",
+  "title": "Upphandling samverkansentreprenad LSS boende",
+  "buyer": "Tornberget Fastighetsförvaltningsaktiebolag i Haninge",
+  "notice": "705904-2025",
+  "date": "2025-10-27",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/705904-2025",
+  "token": "samverkansentreprenad"
+ },
+ {
+  "unit_id": "stadsfastighetsförvaltningen_aschebergsgymnasiet_ombyggnad_och_gårdsanpassning",
+  "title": "Aschebergsgymnasiet Ombyggnad och gårdsanpassning",
+  "buyer": "Stadsfastighetsförvaltningen",
+  "notice": "741024-2025",
+  "date": "2025-11-07",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/741024-2025",
+  "token": "aschebergsgymnasiet"
+ },
+ {
+  "unit_id": "umeå_kommun_nybyggnad_umeå_östra_brandstation",
+  "title": "Nybyggnad Umeå Östra Brandstation",
+  "buyer": "Umeå kommun",
+  "notice": "751252-2025",
+  "date": "2025-11-12",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/751252-2025",
+  "token": "östra"
+ },
+ {
+  "unit_id": "uppsala_kommun_skolfastigheter_ab_entreprenad_byggnation_av_gåvsta_förskola",
+  "title": "Entreprenad byggnation av Gåvsta förskola",
+  "buyer": "Uppsala Kommun Skolfastigheter AB",
+  "notice": "757775-2025",
+  "date": "2025-11-14",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/757775-2025",
+  "token": "byggnation"
+ },
+ {
+  "unit_id": "region_gävleborg_ny_och_tillbyggnation_hus_23_hudiksvall_sjukhus",
+  "title": "Ny- och tillbyggnation Hus 23 Hudiksvall sjukhus",
+  "buyer": "Region Gävleborg",
+  "notice": "757935-2025",
+  "date": "2025-11-14",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/757935-2025",
+  "token": "tillbyggnation"
+ },
+ {
+  "unit_id": "upphandlingscenter_falun_borlänge_regionen_renovering_västra_skolan_falun",
+  "title": "Renovering Västra skolan, Falun",
+  "buyer": "Upphandlingscenter Falun Borlänge-regionen",
+  "notice": "762623-2025",
+  "date": "2025-11-18",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/762623-2025",
+  "token": "västra"
+ },
+ {
+  "unit_id": "serviceförvaltningen_sef__ombyggnad_till_förskola_fastighet_kranen_7",
+  "title": "Ombyggnad till förskola, fastighet KRANEN 7",
+  "buyer": "Serviceförvaltningen (SEF)",
+  "notice": "766762-2025",
+  "date": "2025-11-19",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/766762-2025",
+  "token": "fastighet"
+ },
+ {
+  "unit_id": "göteborgs_stad_stadsfastighetsförvaltningen_lundenskolan_lokalanpassning",
+  "title": "Lundenskolan - Lokalanpassning",
+  "buyer": "Göteborgs Stad, Stadsfastighetsförvaltningen",
+  "notice": "780849-2025",
+  "date": "2025-11-25",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/780849-2025",
+  "token": "lokalanpassning"
+ },
+ {
+  "unit_id": "region_västmanland_nytt_akutsjukhus_västerås_etapp_2_byggnad_95",
+  "title": "NYTT AKUTSJUKHUS VÄSTERÅS ETAPP 2, BYGGNAD 95",
+  "buyer": "Region Västmanland",
+  "notice": "792938-2025",
+  "date": "2025-11-28",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/792938-2025",
+  "token": "akutsjukhus"
+ },
+ {
+  "unit_id": "locum_ab_stambyte_rosenlunds_sjukhus",
+  "title": "Stambyte Rosenlunds sjukhus",
+  "buyer": "Locum AB",
+  "notice": "806512-2025",
+  "date": "2025-12-04",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/806512-2025",
+  "token": "rosenlunds"
+ },
+ {
+  "unit_id": "ab_tierps_kommunfastigheter_utbyggnad_av_matsal_örbyhus_skola",
+  "title": "Utbyggnad av matsal Örbyhus skola",
+  "buyer": "AB Tierps kommunfastigheter",
+  "notice": "804477-2025",
+  "date": "2025-12-04",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/804477-2025",
+  "token": "utbyggnad"
+ },
+ {
+  "unit_id": "region_kalmar_län_partnering_om_och_tillbyggnad_av_hus_07_västerviks_sjukhus_",
+  "title": "Partnering - Om- och tillbyggnad av Hus 07, Västerviks sjukhus.",
+  "buyer": "Region Kalmar Län",
+  "notice": "808543-2025",
+  "date": "2025-12-05",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/808543-2025",
+  "token": "västerviks"
+ },
+ {
+  "unit_id": "tranemo_kommun_nybyggnation_vård_och_omsorgsboende_solbacken",
+  "title": "Nybyggnation Vård- och Omsorgsboende, Solbacken",
+  "buyer": "Tranemo kommun",
+  "notice": "807763-2025",
+  "date": "2025-12-05",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/807763-2025",
+  "token": "omsorgsboende"
+ },
+ {
+  "unit_id": "stadsfastighetsförvaltningen_smörslottsgatan_69_förskola_nybyggnad",
+  "title": "Smörslottsgatan 69 förskola nybyggnad",
+  "buyer": "Stadsfastighetsförvaltningen",
+  "notice": "812034-2025",
+  "date": "2025-12-08",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/812034-2025",
+  "token": "smörslottsgatan"
+ },
+ {
+  "unit_id": "göteborgs_stad_stadsfastighetsförvaltningen_ryaskolan_f_6_ombyggnad_hus_a_och_öv",
+  "title": "Ryaskolan F-6, ombyggnad hus A och övre skolgården",
+  "buyer": "Göteborgs Stad, Stadsfastighetsförvaltningen",
+  "notice": "815273-2025",
+  "date": "2025-12-09",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/815273-2025",
+  "token": "skolgården"
+ },
+ {
+  "unit_id": "östersunds_kommun_säbo_solliden_nybyggnad_särskilt_boende_karlslund_2_1_östersun",
+  "title": "SÄBO Solliden - Nybyggnad särskilt boende, Karlslund 2:1, Östersunds kommun",
+  "buyer": "Östersunds kommun",
+  "notice": "826456-2025",
+  "date": "2025-12-12",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/826456-2025",
+  "token": "östersunds"
+ },
+ {
+  "unit_id": "älvkarleby_kommun_sörgärdets_skola_om_och_tillbyggnad_hus_a_c",
+  "title": "Sörgärdets skola, om- och tillbyggnad hus A-C",
+  "buyer": "Älvkarleby kommun",
+  "notice": "830243-2025",
+  "date": "2025-12-15",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/830243-2025",
+  "token": "sörgärdets"
+ },
+ {
+  "unit_id": "region_kalmar_län_nybyggnad_mönsterås_hälsocentral",
+  "title": "Nybyggnad Mönsterås Hälsocentral",
+  "buyer": "Region Kalmar Län",
+  "notice": "833255-2025",
+  "date": "2025-12-16",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/833255-2025",
+  "token": "mönsterås"
+ },
+ {
+  "unit_id": "uppsala_kommun_skolfastigheter_ab_fyrisskolan_renovering",
+  "title": "Fyrisskolan - Renovering",
+  "buyer": "Uppsala Kommun Skolfastigheter AB",
+  "notice": "834629-2025",
+  "date": "2025-12-16",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/834629-2025",
+  "token": "fyrisskolan"
+ },
+ {
+  "unit_id": "borås_stad_trandaredskolan_ombyggnad",
+  "title": "Trandaredskolan ombyggnad",
+  "buyer": "Borås Stad",
+  "notice": "839025-2025",
+  "date": "2025-12-17",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/839025-2025",
+  "token": "trandaredskolan"
+ },
+ {
+  "unit_id": "perstorps_kommun_ombyggnad_och_renovering_av_särskilt_boende_ybbåsen_perstorps_k",
+  "title": "Ombyggnad och renovering av särskilt boende Ybbåsen Perstorps kommun",
+  "buyer": "Perstorps kommun",
+  "notice": "847249-2025",
+  "date": "2025-12-19",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/847249-2025",
+  "token": "perstorps"
+ },
+ {
+  "unit_id": "inköpssamverkan_motala_nya_fridtjuv_bergskolan_f_6",
+  "title": "Nya Fridtjuv Bergskolan F-6",
+  "buyer": "Inköpssamverkan Motala",
+  "notice": "854826-2025",
+  "date": "2025-12-22",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/854826-2025",
+  "token": "bergskolan"
+ },
+ {
+  "unit_id": "luleå_kommun_tunaskolan_om_och_tillbyggnad_mjölkudden_3_36",
+  "title": "Tunaskolan om- och tillbyggnad, Mjölkudden 3:36",
+  "buyer": "Luleå kommun",
+  "notice": "852157-2025",
+  "date": "2025-12-22",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/852157-2025",
+  "token": "tunaskolan"
+ },
+ {
+  "unit_id": "solna_stad_modernisering_av_berga_äldreboende_hus_b_och_c",
+  "title": "Modernisering av Berga äldreboende hus B och C",
+  "buyer": "Solna stad",
+  "notice": "8360-2026",
+  "date": "2026-01-08",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/8360-2026",
+  "token": "modernisering"
+ },
+ {
+  "unit_id": "region_kalmar_län_nybyggnad_hälsocentral_och_distriktshabilitering_mönsterås_2_0",
+  "title": "Nybyggnad Hälsocentral och distriktshabilitering, Mönsterås 2.0",
+  "buyer": "Region Kalmar Län",
+  "notice": "12301-2026",
+  "date": "2026-01-09",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/12301-2026",
+  "token": "distriktshabilitering"
+ },
+ {
+  "unit_id": "ab_edethus_gossagården_nybyggnad_av_skola",
+  "title": "Gossagården - Nybyggnad av skola",
+  "buyer": "AB EdetHus",
+  "notice": "18743-2026",
+  "date": "2026-01-12",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/18743-2026",
+  "token": "gossagården"
+ },
+ {
+  "unit_id": "skolfastigheter_i_stockholm_aktiebolag_sisab__abrahamsbergsskolan_renovering_och",
+  "title": "Abrahamsbergsskolan, renovering och ombyggnad av hus A, B, C, D, E, F, G",
+  "buyer": "Skolfastigheter i Stockholm Aktiebolag (SISAB)",
+  "notice": "66684-2026",
+  "date": "2026-01-29",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/66684-2026",
+  "token": "abrahamsbergsskolan"
+ },
+ {
+  "unit_id": "göteborgs_stad_stadsfastighetsförvaltningen_fredagstomten_23_ny_förskola_och_sol",
+  "title": "Fredagstomten 23 - Ny förskola och Solvädersbyn 60 – Ny förskola.",
+  "buyer": "Göteborgs Stad, Stadsfastighetsförvaltningen",
+  "notice": "64599-2026",
+  "date": "2026-01-29",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/64599-2026",
+  "token": "fredagstomten"
+ },
+ {
+  "unit_id": "töreboda_kommun_nybyggnation_f_6_skola_och_idrottshall_partnering_ii",
+  "title": "Nybyggnation F-6 skola och idrottshall, Partnering II",
+  "buyer": "Töreboda kommun",
+  "notice": "65963-2026",
+  "date": "2026-01-29",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/65963-2026",
+  "token": "nybyggnation"
+ },
+ {
+  "unit_id": "region_jönköpings_län_f0350_operationssalar_för_ren_kirurgi_länssjukhuset_ryhov_",
+  "title": "F0350 Operationssalar för ren kirurgi, Länssjukhuset Ryhov Jönköping",
+  "buyer": "Region Jönköpings län",
+  "notice": "67621-2026",
+  "date": "2026-01-29",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/67621-2026",
+  "token": "operationssalar"
+ },
+ {
+  "unit_id": "uppsala_kommun_skol_och_omsorgsfastigheter_ab_bälinge_nya_skola",
+  "title": "Bälinge nya skola",
+  "buyer": "Uppsala kommun skol- och omsorgsfastigheter AB",
+  "notice": "78944-2026",
+  "date": "2026-02-03",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/78944-2026",
+  "token": "bälinge"
+ },
+ {
+  "unit_id": "region_norrbotten_läkemedelstillverkningen_sunderby_sjukhus",
+  "title": "Läkemedelstillverkningen Sunderby Sjukhus",
+  "buyer": "Region Norrbotten",
+  "notice": "88061-2026",
+  "date": "2026-02-06",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/88061-2026",
+  "token": "läkemedelstillverkningen"
+ },
+ {
+  "unit_id": "göteborgs_stad_stadsfastighetsförvaltningen_nya_gårdstensskolan_f_6_nybyggnad",
+  "title": "Nya Gårdstensskolan F-6 Nybyggnad",
+  "buyer": "Göteborgs Stad, Stadsfastighetsförvaltningen",
+  "notice": "91049-2026",
+  "date": "2026-02-09",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/91049-2026",
+  "token": "gårdstensskolan"
+ },
+ {
+  "unit_id": "ab_tierps_kommunfastigheter_renovering_centralskolan_tierp",
+  "title": "Renovering Centralskolan Tierp",
+  "buyer": "AB Tierps kommunfastigheter",
+  "notice": "95233-2026",
+  "date": "2026-02-10",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/95233-2026",
+  "token": "centralskolan"
+ },
+ {
+  "unit_id": "mariehus_ab_nybyggnation_av_särskilt_boende_med_verksamhetslokaler_ssb_mariestad",
+  "title": "Nybyggnation av Särskilt boende med verksamhetslokaler ”SSB Mariestad”",
+  "buyer": "Mariehus AB",
+  "notice": "97820-2026",
+  "date": "2026-02-11",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/97820-2026",
+  "token": "verksamhetslokaler"
+ },
+ {
+  "unit_id": "ab_tierps_kommunfastigheter_tallbacksskolan_om_och_tillbyggnad",
+  "title": "Tallbacksskolan om- och tillbyggnad",
+  "buyer": "AB Tierps kommunfastigheter",
+  "notice": "97977-2026",
+  "date": "2026-02-11",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/97977-2026",
+  "token": "tallbacksskolan"
+ },
+ {
+  "unit_id": "tierpsbyggen_ab_söderfors_brandstation_nybyggnad",
+  "title": "Söderfors brandstation nybyggnad",
+  "buyer": "Tierpsbyggen AB",
+  "notice": "98504-2026",
+  "date": "2026-02-11",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/98504-2026",
+  "token": "söderfors"
+ },
+ {
+  "unit_id": "ab_tierps_kommunfastigheter_renovering_aspenskolans_omklädningsrum",
+  "title": "Renovering Aspenskolans omklädningsrum",
+  "buyer": "AB Tierps kommunfastigheter",
+  "notice": "104258-2026",
+  "date": "2026-02-13",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/104258-2026",
+  "token": "omklädningsrum"
+ },
+ {
+  "unit_id": "tierpsbyggen_ab_ny_deltidsbrandstation_i_skärplinge",
+  "title": "Ny deltidsbrandstation i Skärplinge",
+  "buyer": "Tierpsbyggen AB",
+  "notice": "111841-2026",
+  "date": "2026-02-17",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/111841-2026",
+  "token": "deltidsbrandstation"
+ },
+ {
+  "unit_id": "malung_sälens_kommun_partnering_för_byggnation_av_skola_malung_malung_sälens_kom",
+  "title": "Partnering för byggnation av skola - Malung, Malung-Sälens kommun",
+  "buyer": "Malung-Sälens kommun",
+  "notice": "119627-2026",
+  "date": "2026-02-19",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/119627-2026",
+  "token": "byggnation"
+ },
+ {
+  "unit_id": "jönköpings_kommun_nybyggnation_av_rosenlunds_äldreboende",
+  "title": "Nybyggnation av Rosenlunds äldreboende",
+  "buyer": "Jönköpings kommun",
+  "notice": "131285-2026",
+  "date": "2026-02-25",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/131285-2026",
+  "token": "nybyggnation"
+ },
+ {
+  "unit_id": "sandvikens_kommun_björkbacken_särskilt_boende_om_och_tillbyggnad",
+  "title": "Björkbacken Särskilt boende om- och tillbyggnad",
+  "buyer": "Sandvikens kommun",
+  "notice": "162343-2026",
+  "date": "2026-03-09",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/162343-2026",
+  "token": "björkbacken"
+ },
+ {
+  "unit_id": "inköpssamverkan_motala_vätternskolan_ekön_6",
+  "title": "Vätternskolan Ekön 6",
+  "buyer": "Inköpssamverkan Motala",
+  "notice": "162130-2026",
+  "date": "2026-03-09",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/162130-2026",
+  "token": "vätternskolan"
+ },
+ {
+  "unit_id": "grums_kommun_partnering_byggnation_aktivitetshall_och_idrottshallar_samt_renover",
+  "title": "Partnering byggnation aktivitetshall och idrottshallar samt renovering bibliotekshuset",
+  "buyer": "Grums kommun",
+  "notice": "165243-2026",
+  "date": "2026-03-10",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/165243-2026",
+  "token": "bibliotekshuset"
+ },
+ {
+  "unit_id": "ab_ängelholmslokaler_renovering_av_skörpagårdens_förskola_beställning_inkom_2511",
+  "title": "Renovering av Skörpagårdens förskola (beställning inkom 251126)",
+  "buyer": "AB Ängelholmslokaler",
+  "notice": "167146-2026",
+  "date": "2026-03-10",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/167146-2026",
+  "token": "skörpagårdens"
+ },
+ {
+  "unit_id": "eskilstuna_kommunfastigheter_aktiebolag_västra_folkskolan_vildrosen_eskilstuna_o",
+  "title": "Västra folkskolan & Vildrosen Eskilstuna. Om- och tillbyggnad",
+  "buyer": "Eskilstuna Kommunfastigheter Aktiebolag",
+  "notice": "172238-2026",
+  "date": "2026-03-12",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/172238-2026",
+  "token": "folkskolan"
+ },
+ {
+  "unit_id": "eskilstuna_kommunfastigheter_aktiebolag_kv_förmågan_2_björktorpsskolan_eskilstun",
+  "title": "Kv Förmågan 2, Björktorpsskolan Eskilstuna Partnering",
+  "buyer": "Eskilstuna Kommunfastigheter Aktiebolag",
+  "notice": "173378-2026",
+  "date": "2026-03-12",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/173378-2026",
+  "token": "björktorpsskolan"
+ },
+ {
+  "unit_id": "serviceförvaltningen_säker_förvaring_och_biblioteksmöbler",
+  "title": "Säker förvaring - och Biblioteksmöbler",
+  "buyer": "Serviceförvaltningen",
+  "notice": "180964-2026",
+  "date": "2026-03-16",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/180964-2026",
+  "token": "biblioteksmöbler"
+ },
+ {
+  "unit_id": "båstadhem_ab_grevie_43_3_nybyggnad_av_särskilt_boende_i_grevie",
+  "title": "GREVIE 43:3 Nybyggnad av Särskilt Boende i Grevie",
+  "buyer": "Båstadhem AB",
+  "notice": "194708-2026",
+  "date": "2026-03-20",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/194708-2026",
+  "token": "särskilt"
+ },
+ {
+  "unit_id": "svedala_exploaterings_aktiebolag_svedab_byte_av_oljepannor_till_värmepumpar_i_kl",
+  "title": "Byte av oljepannor till värmepumpar i Klågerupskolan",
+  "buyer": "Svedala Exploaterings Aktiebolag SVEDAB",
+  "notice": "213405-2026",
+  "date": "2026-03-27",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/213405-2026",
+  "token": "klågerupskolan"
+ },
+ {
+  "unit_id": "älvkarleby_kommun_hämta_lämna_rotskärsskolan",
+  "title": "Hämta-lämna Rotskärsskolan",
+  "buyer": "Älvkarleby kommun",
+  "notice": "211122-2026",
+  "date": "2026-03-27",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/211122-2026",
+  "token": "rotskärsskolan"
+ },
+ {
+  "unit_id": "ab_ängelholmslokaler_1_totalentreprenad_om_tillbyggnad_rönnegymnasiet",
+  "title": "1 Totalentreprenad om- tillbyggnad Rönnegymnasiet",
+  "buyer": "AB Ängelholmslokaler",
+  "notice": "215364-2026",
+  "date": "2026-03-30",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/215364-2026",
+  "token": "rönnegymnasiet"
+ },
+ {
+  "unit_id": "kumla_kommun_tallängens_skola_om_och_nybyggnation_totalentreprenad_partnering",
+  "title": "Tallängens Skola Om och nybyggnation Totalentreprenad Partnering",
+  "buyer": "Kumla kommun",
+  "notice": "228570-2026",
+  "date": "2026-04-02",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/228570-2026",
+  "token": "nybyggnation"
+ },
+ {
+  "unit_id": "uppsala_kommun_hyresvärdsupphandling_av_fristående_lss_gruppbostad",
+  "title": "Hyresvärdsupphandling av fristående LSS-gruppbostad",
+  "buyer": "Uppsala kommun",
+  "notice": "250845-2026",
+  "date": "2026-04-13",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/250845-2026",
+  "token": "hyresvärdsupphandling"
+ },
+ {
+  "unit_id": "norrköpings_kommun_om_tillbyggnad_grundskola_och_ny_utemiljö_värdshusgatan_4_6_e",
+  "title": "Om-/tillbyggnad grundskola och ny utemiljö, Värdshusgatan 4-6 - Elentreprenad",
+  "buyer": "Norrköpings kommun",
+  "notice": "254162-2026",
+  "date": "2026-04-14",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/254162-2026",
+  "token": "värdshusgatan"
+ },
+ {
+  "unit_id": "norrköpings_kommun_om_tillbyggnad_grundskola_och_ny_utemiljö_värdshusgatan_4_6_b",
+  "title": "Om-/tillbyggnad grundskola och ny utemiljö, Värdshusgatan 4-6 - Byggentreprenad",
+  "buyer": "Norrköpings kommun",
+  "notice": "253207-2026",
+  "date": "2026-04-14",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/253207-2026",
+  "token": "byggentreprenad"
+ },
+ {
+  "unit_id": "norrköpings_kommun_om_tillbyggnad_grundskola_och_ny_utemiljö_värdshusgatan_4_6_r",
+  "title": "Om-/tillbyggnad grundskola och ny utemiljö, Värdshusgatan 4-6 - Rörentreprenad",
+  "buyer": "Norrköpings kommun",
+  "notice": "253157-2026",
+  "date": "2026-04-14",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/253157-2026",
+  "token": "rörentreprenad"
+ },
+ {
+  "unit_id": "stadsfastighetsförvaltningen_gamla_tumlehedsvägen_anpassning_till_förskola_och_l",
+  "title": "Gamla Tumlehedsvägen, anpassning till förskola och Lillebyvägen 9, ny- och tillbyggnad förskola",
+  "buyer": "Stadsfastighetsförvaltningen",
+  "notice": "253098-2026",
+  "date": "2026-04-14",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/253098-2026",
+  "token": "tumlehedsvägen"
+ },
+ {
+  "unit_id": "lessebo_kommun_nybyggnation_vård_och_omsorgsboende_lessebo_vobol_lessebo_kommun",
+  "title": "Nybyggnation Vård- och Omsorgsboende Lessebo, VOBOL Lessebo kommun",
+  "buyer": "Lessebo kommun",
+  "notice": "259405-2026",
+  "date": "2026-04-16",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/259405-2026",
+  "token": "omsorgsboende"
+ },
+ {
+  "unit_id": "finspångs_kommun_nyproduktion_av_särskilt_boende",
+  "title": "Nyproduktion av särskilt boende",
+  "buyer": "Finspångs kommun",
+  "notice": "276231-2026",
+  "date": "2026-04-22",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/276231-2026",
+  "token": "nyproduktion"
+ },
+ {
+  "unit_id": "region_norrbotten_2025_regionens_nya_sjukhus_i_kiruna_rnsik_",
+  "title": "2025 Regionens Nya Sjukhus i Kiruna (RNSIK)",
+  "buyer": "Region Norrbotten",
+  "notice": "283601-2026",
+  "date": "2026-04-24",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/283601-2026",
+  "token": "regionens"
+ },
+ {
+  "unit_id": "helsingborgs_stad_ättekulla_förskola",
+  "title": "Ättekulla Förskola",
+  "buyer": "Helsingborgs stad",
+  "notice": "291882-2026",
+  "date": "2026-04-28",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/291882-2026",
+  "token": "ättekulla"
+ },
+ {
+  "unit_id": "stadsfastighetsförvaltningen_inhyrning_av_riksgymnasium_för_rörelsehindrade",
+  "title": "Inhyrning av Riksgymnasium för rörelsehindrade",
+  "buyer": "Stadsfastighetsförvaltningen",
+  "notice": "292287-2026",
+  "date": "2026-04-29",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/292287-2026",
+  "token": "rörelsehindrade"
+ },
+ {
+  "unit_id": "uppsala_kommun_skol_och_omsorgsfastigheter_ab_almunge_skolan_totalrenovering",
+  "title": "Almunge skolan - Totalrenovering",
+  "buyer": "Uppsala kommun skol- och omsorgsfastigheter AB",
+  "notice": "297798-2026",
+  "date": "2026-04-30",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/297798-2026",
+  "token": "totalrenovering"
+ },
+ {
+  "unit_id": "trafikverket_myndighet_pve001_för_utförande_av_väg_226_571_pålamalmsvägen_trafik",
+  "title": "PVE001 För utförande av väg 226/571 Pålamalmsvägen - trafikplats Högskolan, inom Botkyrka och Huddinge kommuner, Stockholms län",
+  "buyer": "Trafikverket Myndighet",
+  "notice": "304190-2026",
+  "date": "2026-05-04",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/304190-2026",
+  "token": "pålamalmsvägen"
+ },
+ {
+  "unit_id": "järfälla_kommun_fastebolskolan_om_och_tillbyggnad",
+  "title": "Fastebolskolan om- och tillbyggnad",
+  "buyer": "Järfälla kommun",
+  "notice": "307513-2026",
+  "date": "2026-05-05",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/307513-2026",
+  "token": "fastebolskolan"
+ },
+ {
+  "unit_id": "huddinge_samhällsfastigheter_ab_hörningsnässkolan",
+  "title": "Hörningsnässkolan",
+  "buyer": "Huddinge Samhällsfastigheter AB",
+  "notice": "306917-2026",
+  "date": "2026-05-05",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/306917-2026",
+  "token": "hörningsnässkolan"
+ },
+ {
+  "unit_id": "kirunabostäder_aktiebolag_nya_kiruna_centrum_nybyggnad_av_lss_boende_kvarter_11_",
+  "title": "Nya Kiruna Centrum. Nybyggnad av LSS-boende, Kvarter 11. Nybyggnad av Resurscenter, Kvarter 12",
+  "buyer": "Kirunabostäder Aktiebolag",
+  "notice": "311097-2026",
+  "date": "2026-05-06",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/311097-2026",
+  "token": "resurscenter"
+ },
+ {
+  "unit_id": "bollebygds_kommun_ny_skola_totalentreprenad",
+  "title": "Ny skola - Totalentreprenad",
+  "buyer": "Bollebygds kommun",
+  "notice": "315832-2026",
+  "date": "2026-05-08",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/315832-2026",
+  "token": null
+ },
+ {
+  "unit_id": "kristianstads_kommun_spängerskolan",
+  "title": "Spängerskolan",
+  "buyer": "Kristianstads kommun",
+  "notice": "319882-2026",
+  "date": "2026-05-11",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/319882-2026",
+  "token": "spängerskolan"
+ },
+ {
+  "unit_id": "uppsala_kommun_skol_och_omsorgsfastigheter_ab_renovering_pluggparadiset_storvret",
+  "title": "Renovering Pluggparadiset & Storvretaskolan",
+  "buyer": "Uppsala kommun skol- och omsorgsfastigheter AB",
+  "notice": "320590-2026",
+  "date": "2026-05-11",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/320590-2026",
+  "token": "storvretaskolan"
+ },
+ {
+  "unit_id": "hörby_kommun_nybyggnation_av_skola_och_skolmatsal",
+  "title": "Nybyggnation av skola och skolmatsal",
+  "buyer": "Hörby kommun",
+  "notice": "331340-2026",
+  "date": "2026-05-15",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/331340-2026",
+  "token": "nybyggnation"
+ },
+ {
+  "unit_id": "västra_götalandsregionen_vf_östra_sjukhuset_byggnad_4258_nytt_bup_hus",
+  "title": "VF- Östra sjukhuset, byggnad 4258. Nytt BUP-hus",
+  "buyer": "Västra Götalandsregionen",
+  "notice": "335797-2026",
+  "date": "2026-05-18",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/335797-2026",
+  "token": "sjukhuset"
+ },
+ {
+  "unit_id": "akademiska_hus_aktiebolag_ansökningsinbjudan_utförandeentreprenad_i_samverkan_om",
+  "title": "Ansökningsinbjudan - Utförandeentreprenad i Samverkan - Ombyggnation Södra Huset, Campus Frescati, Stockholm",
+  "buyer": "Akademiska Hus Aktiebolag",
+  "notice": "338556-2026",
+  "date": "2026-05-18",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/338556-2026",
+  "token": "ansökningsinbjudan"
+ },
+ {
+  "unit_id": "ludvika_kommun_fastigheter_ab_junibackens_skola_om_och_tillbyggnad",
+  "title": "Junibackens skola om- och tillbyggnad",
+  "buyer": "Ludvika kommun Fastigheter AB",
+  "notice": "343823-2026",
+  "date": "2026-05-20",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/343823-2026",
+  "token": "junibackens"
+ },
+ {
+  "unit_id": "uddevalla_kommun_kulturskolan",
+  "title": "Kulturskolan",
+  "buyer": "Uddevalla kommun",
+  "notice": "360331-2026",
+  "date": "2026-05-27",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/360331-2026",
+  "token": "kulturskolan"
+ },
+ {
+  "unit_id": "halmstads_kommun_entreprenad_åledsskolan_om_och_tillbyggnad",
+  "title": "Entreprenad: Åledsskolan, om- och tillbyggnad",
+  "buyer": "Halmstads kommun",
+  "notice": "359354-2026",
+  "date": "2026-05-27",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/359354-2026",
+  "token": "åledsskolan"
+ },
+ {
+  "unit_id": "kompas_konsult_ab_nybyggnation_lss_boende_och_hyresrätter_vara",
+  "title": "Nybyggnation - LSS boende och Hyresrätter -Vara",
+  "buyer": "Kompas Konsult AB",
+  "notice": "365009-2026",
+  "date": "2026-05-28",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/365009-2026",
+  "token": "nybyggnation"
+ },
+ {
+  "unit_id": "lysekils_kommun_strategisk_partnering_för_ny_om_eller_tillbyggnad_av_gullmarssko",
+  "title": "Strategisk partnering för ny-, om- eller tillbyggnad av Gullmarsskola mfl",
+  "buyer": "Lysekils kommun",
+  "notice": "373793-2026",
+  "date": "2026-06-01",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/373793-2026",
+  "token": "gullmarsskola"
+ },
+ {
+  "unit_id": "region_gävleborg_om_och_tillbyggnation_hus_1_och_2_västerbergs_folkhögskola",
+  "title": "Om- och tillbyggnation Hus 1 och 2 Västerbergs folkhögskola",
+  "buyer": "Region Gävleborg",
+  "notice": "385275-2026",
+  "date": "2026-06-04",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/385275-2026",
+  "token": "tillbyggnation"
+ },
+ {
+  "unit_id": "inköpssamverkan_motala_ombyggnation_hestra_förskola_till_lägenheter",
+  "title": "Ombyggnation Hestra förskola till lägenheter",
+  "buyer": "Inköpssamverkan Motala",
+  "notice": "390097-2026",
+  "date": "2026-06-08",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/390097-2026",
+  "token": "ombyggnation"
+ },
+ {
+  "unit_id": "serviceförvaltningen_sef__mölledalsskolan_ombyggnad_för_ny_skola_inklusive_nya_b",
+  "title": "Mölledalsskolan ombyggnad för ny skola inklusive nya byggnader",
+  "buyer": "Serviceförvaltningen (SEF)",
+  "notice": "394562-2026",
+  "date": "2026-06-09",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/394562-2026",
+  "token": "mölledalsskolan"
+ },
+ {
+  "unit_id": "region_jönköpings_län_kylmedelskylare_värnamo_sjukhus",
+  "title": "Kylmedelskylare Värnamo sjukhus",
+  "buyer": "Region Jönköpings län",
+  "notice": "393739-2026",
+  "date": "2026-06-09",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/393739-2026",
+  "token": "kylmedelskylare"
+ },
+ {
+  "unit_id": "osby_kommun_nytt_vård_och_omsorgsboende_osby_",
+  "title": "Nytt vård- och omsorgsboende (Osby)",
+  "buyer": "Osby kommun",
+  "notice": "398283-2026",
+  "date": "2026-06-10",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/398283-2026",
+  "token": "omsorgsboende"
+ },
+ {
+  "unit_id": "västra_götalandsregionen_vf_östra_sjukhuset_byggnad_4256_bk_plan_2_3_ombyggnad",
+  "title": "VF-Östra sjukhuset, Byggnad,4256, BK Plan 2–3 Ombyggnad",
+  "buyer": "Västra Götalandsregionen",
+  "notice": "399486-2026",
+  "date": "2026-06-11",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/399486-2026",
+  "token": "sjukhuset"
+ },
+ {
+  "unit_id": "locum_ab_samverkansentreprenad_ny_akutvårdsbyggnad_norrtälje_sjukhus",
+  "title": "Samverkansentreprenad Ny akutvårdsbyggnad Norrtälje sjukhus",
+  "buyer": "Locum AB",
+  "notice": "406958-2026",
+  "date": "2026-06-15",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/406958-2026",
+  "token": "samverkansentreprenad"
+ },
+ {
+  "unit_id": "eskilstuna_kommunfastigheter_aktiebolag_starens_förskola_eskilstuna_om_och_tillb",
+  "title": "Starens förskola, Eskilstuna. Om- och tillbyggnad",
+  "buyer": "Eskilstuna Kommunfastigheter Aktiebolag",
+  "notice": "413399-2026",
+  "date": "2026-06-16",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/413399-2026",
+  "token": "eskilstuna"
+ },
+ {
+  "unit_id": "eskilstuna_kommunfastigheter_aktiebolag_västra_folkskolan_vildrosen_eskilstuna_o",
+  "title": "Västra Folkskolan & Vildrosen, ESKILSTUNA Om- och tillbyggnad",
+  "buyer": "Eskilstuna Kommunfastigheter Aktiebolag",
+  "notice": "415329-2026",
+  "date": "2026-06-17",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/415329-2026",
+  "token": "folkskolan"
+ },
+ {
+  "unit_id": "eskilstuna_kommunfastigheter_aktiebolag_kv_talangen_1_och_2_eskilstuna_internati",
+  "title": "Kv. Talangen 1 och 2, ESKILSTUNA Internationella Engelska Skolan Om och tillbyggnad",
+  "buyer": "Eskilstuna Kommunfastigheter Aktiebolag",
+  "notice": "415943-2026",
+  "date": "2026-06-17",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/415943-2026",
+  "token": "internationella"
+ },
+ {
+  "unit_id": "hagfors_kommun_nybyggnation_kyrkhedens_skola",
+  "title": "Nybyggnation Kyrkhedens skola",
+  "buyer": "HAGFORS KOMMUN",
+  "notice": "417861-2026",
+  "date": "2026-06-18",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/417861-2026",
+  "token": "nybyggnation"
+ },
+ {
+  "unit_id": "luleå_kommun_ny_och_ombyggnation_av_stadsöskolan",
+  "title": "Ny- och ombyggnation av Stadsöskolan",
+  "buyer": "Luleå kommun",
+  "notice": "419514-2026",
+  "date": "2026-06-18",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/419514-2026",
+  "token": "ombyggnation"
+ },
+ {
+  "unit_id": "mölndals_stad_sörgårdsskolan_om_och_tillbyggnad",
+  "title": "Sörgårdsskolan om- och tillbyggnad",
+  "buyer": "Mölndals stad",
+  "notice": "438535-2026",
+  "date": "2026-06-25",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/438535-2026",
+  "token": "sörgårdsskolan"
+ },
+ {
+  "unit_id": "serviceförvaltningen_sef__nybyggnation_av_lss_boende_byskolan_1",
+  "title": "Nybyggnation av LSS-boende Byskolan 1",
+  "buyer": "Serviceförvaltningen (SEF)",
+  "notice": "435416-2026",
+  "date": "2026-06-25",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/435416-2026",
+  "token": "nybyggnation"
+ },
+ {
+  "unit_id": "hörby_kommun_om_och_nybyggnation_av_särskilt_boende",
+  "title": "Om - och nybyggnation av särskilt boende",
+  "buyer": "Hörby kommun",
+  "notice": "439976-2026",
+  "date": "2026-06-26",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/439976-2026",
+  "token": "nybyggnation"
+ },
+ {
+  "unit_id": "vimmerby_kommun_nybyggnad_av_vård_och_omsorgsboende",
+  "title": "Nybyggnad av vård- och omsorgsboende",
+  "buyer": "Vimmerby kommun",
+  "notice": "439048-2026",
+  "date": "2026-06-26",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/439048-2026",
+  "token": "omsorgsboende"
+ },
+ {
+  "unit_id": "region_gävleborg_ombyggnation_hus_10_hudiksvalls_sjukhus",
+  "title": "Ombyggnation Hus 10 Hudiksvalls sjukhus",
+  "buyer": "Region Gävleborg",
+  "notice": "442096-2026",
+  "date": "2026-06-29",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/442096-2026",
+  "token": "ombyggnation"
+ },
+ {
+  "unit_id": "mölndals_stad_upphandling_av_nytt_campus_i_mölndal_med_partnering_som_arbetsform",
+  "title": "Upphandling av nytt Campus i Mölndal med partnering som arbetsform",
+  "buyer": "Mölndals stad",
+  "notice": "448499-2026",
+  "date": "2026-06-30",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/448499-2026",
+  "token": "arbetsform"
+ },
+ {
+  "unit_id": "båstads_kommun_strandängsskolan_om_tillbyggnad_f_6",
+  "title": "Strandängsskolan om-tillbyggnad F-6",
+  "buyer": "Båstads Kommun",
+  "notice": "459452-2026",
+  "date": "2026-07-03",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/459452-2026",
+  "token": "strandängsskolan"
+ },
+ {
+  "unit_id": "skolfastigheter_i_stockholm_aktiebolag_sisab__lillholmsskolan_ombyggnad_hus_a",
+  "title": "Lillholmsskolan, Ombyggnad hus A",
+  "buyer": "Skolfastigheter i Stockholm Aktiebolag (SISAB)",
+  "notice": "463462-2026",
+  "date": "2026-07-06",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/463462-2026",
+  "token": "lillholmsskolan"
+ },
+ {
+  "unit_id": "region_västmanland_samverkansentreprenad_ny_till_och_ombyggnad_västmanlands_sjuk",
+  "title": "Samverkansentreprenad Ny- till- och ombyggnad Västmanlands sjukhus Köping",
+  "buyer": "Region Västmanland",
+  "notice": "465556-2026",
+  "date": "2026-07-07",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/465556-2026",
+  "token": "samverkansentreprenad"
+ },
+ {
+  "unit_id": "region_örebro_län_förhandlat_förfarande_varberga_vårdcentral",
+  "title": "Förhandlat förfarande - Varberga Vårdcentral",
+  "buyer": "Region Örebro Län",
+  "notice": "486367-2026",
+  "date": "2026-07-14",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/486367-2026",
+  "token": "förhandlat"
+ },
+ {
+  "unit_id": "hallstahammars_kommun_nibbleskolan_nybyggnation",
+  "title": "Nibbleskolan nybyggnation",
+  "buyer": "Hallstahammars kommun",
+  "notice": "553425-2026",
+  "date": "2026-08-10",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/553425-2026",
+  "token": "nibbleskolan"
+ },
+ {
+  "unit_id": "värnamo_kommun_rot_projekt_huvudbyggnad_a_finnvedens_gymnasium_med_partnering_so",
+  "title": "ROT-projekt Huvudbyggnad A, Finnvedens gymnasium med partnering som arbetsform, Värnamo kommun",
+  "buyer": "Värnamo kommun",
+  "notice": "570994-2026",
+  "date": "2026-08-18",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/570994-2026",
+  "token": "huvudbyggnad"
+ },
+ {
+  "unit_id": "region_kalmar_län_nybyggnad_centrallager_hus_52_länssjukhuset_i_kalmar",
+  "title": "NYBYGGNAD CENTRALLAGER HUS 52, LÄNSSJUKHUSET I KALMAR",
+  "buyer": "Region Kalmar Län",
+  "notice": "571450-2026",
+  "date": "2026-08-18",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/571450-2026",
+  "token": "länssjukhuset"
+ },
+ {
+  "unit_id": "västra_götalandsregionen_vf_östra_sjukhuset_byggnad_4256_ätc_ombyggnad",
+  "title": "VF-Östra Sjukhuset, Byggnad 4256, ÄTC Ombyggnad",
+  "buyer": "Västra Götalandsregionen",
+  "notice": "584252-2026",
+  "date": "2026-08-25",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/584252-2026",
+  "token": "sjukhuset"
+ },
+ {
+  "unit_id": "aktiebolaget_kristianstadsbyggen_ombyggnation_fjällbacka_vård_och_omsorgsboende",
+  "title": "Ombyggnation Fjällbacka, Vård- och omsorgsboende",
+  "buyer": "Aktiebolaget Kristianstadsbyggen",
+  "notice": "593146-2026",
+  "date": "2026-08-27",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/593146-2026",
+  "token": "omsorgsboende"
+ },
+ {
+  "unit_id": "eskilstuna_kommunfastigheter_aktiebolag_nejlikan_33_nybyggnation_förskola",
+  "title": "Nejlikan 33 - Nybyggnation förskola",
+  "buyer": "Eskilstuna Kommunfastigheter Aktiebolag",
+  "notice": "596023-2026",
+  "date": "2026-08-28",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/596023-2026",
+  "token": "nybyggnation"
+ },
+ {
+  "unit_id": "norrköpings_kommun_upphandling_av_hyresvärd_lss_gruppbostad_i_norrköpings_kommun",
+  "title": "Upphandling av hyresvärd- LSS Gruppbostad i Norrköpings kommun 2",
+  "buyer": "Norrköpings kommun",
+  "notice": "603560-2026",
+  "date": "2026-09-02",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/603560-2026",
+  "token": "gruppbostad"
+ },
+ {
+  "unit_id": "stadsfastighetsförvaltningen_nya_gårdstensskolan_f_6_nybyggnad",
+  "title": "Nya Gårdstensskolan F-6 Nybyggnad",
+  "buyer": "Stadsfastighetsförvaltningen",
+  "notice": "606592-2026",
+  "date": "2026-09-03",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/606592-2026",
+  "token": "gårdstensskolan"
+ },
+ {
+  "unit_id": "enköpings_kommun_ombyggnad_av_gröngarns_förskola",
+  "title": "Ombyggnad av Gröngarns förskola",
+  "buyer": "ENKÖPINGS KOMMUN",
+  "notice": "611822-2026",
+  "date": "2026-09-04",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/611822-2026",
+  "token": "gröngarns"
+ },
+ {
+  "unit_id": "hässleholms_kommun_furutorpskolan_nybyggnad_av_grundskola_åk_4_9",
+  "title": "Furutorpskolan nybyggnad av grundskola åk 4 - 9",
+  "buyer": "Hässleholms kommun",
+  "notice": "613120-2026",
+  "date": "2026-09-07",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/613120-2026",
+  "token": "furutorpskolan"
+ },
+ {
+  "unit_id": "lejonfastigheter_ab_hyresvärdsupphandling_av_särskilt_boende_för_barn_och_unga",
+  "title": "Hyresvärdsupphandling av särskilt boende för barn och unga",
+  "buyer": "Lejonfastigheter AB",
+  "notice": "616489-2026",
+  "date": "2026-09-08",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/616489-2026",
+  "token": "hyresvärdsupphandling"
+ },
+ {
+  "unit_id": "adda_inköpscentral_ab_lss_gruppbostad_2026",
+  "title": "LSS Gruppbostad 2026",
+  "buyer": "Adda Inköpscentral AB",
+  "notice": "641889-2026",
+  "date": "2026-09-17",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/641889-2026",
+  "token": "gruppbostad"
+ },
+ {
+  "unit_id": "hörby_kommun_nybyggnation_av_lss_boende",
+  "title": "Nybyggnation av LSS-boende",
+  "buyer": "Hörby kommun",
+  "notice": "643242-2026",
+  "date": "2026-09-18",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/643242-2026",
+  "token": "nybyggnation"
+ },
+ {
+  "unit_id": "locum_ab_löwenströmska_sjukhuset_by02_utförande_entreprenad_teknisk_upprustning_",
+  "title": "Löwenströmska sjukhuset BY02. Utförande entreprenad teknisk upprustning och anpassning 02",
+  "buyer": "Locum AB",
+  "notice": "654006-2026",
+  "date": "2026-09-23",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/654006-2026",
+  "token": "löwenströmska"
+ },
+ {
+  "unit_id": "locum_ab_samverkansentreprenad_kraftförsörjning_norrtälje_sjukhus",
+  "title": "Samverkansentreprenad kraftförsörjning Norrtälje sjukhus",
+  "buyer": "Locum AB",
+  "notice": "654492-2026",
+  "date": "2026-09-23",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/654492-2026",
+  "token": "samverkansentreprenad"
+ },
+ {
+  "unit_id": "stadsfastighetsförvaltningen_kålltorpsskolan_ny_och_reinvestering",
+  "title": "Kålltorpsskolan ny- och reinvestering",
+  "buyer": "Stadsfastighetsförvaltningen",
+  "notice": "655393-2026",
+  "date": "2026-09-23",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/655393-2026",
+  "token": "kålltorpsskolan"
+ },
+ {
+  "unit_id": "mölndals_stad_forsåker_grundskola_nybyggnation",
+  "title": "FORSÅKER GRUNDSKOLA - Nybyggnation",
+  "buyer": "Mölndals stad",
+  "notice": "659353-2026",
+  "date": "2026-09-24",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/659353-2026",
+  "token": "nybyggnation"
+ },
+ {
+  "unit_id": "uppsala_kommun_skol_och_omsorgsfastigheter_ab_gunstaskolan",
+  "title": "Gunstaskolan",
+  "buyer": "Uppsala kommun skol- och omsorgsfastigheter AB",
+  "notice": "662386-2026",
+  "date": "2026-09-25",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/662386-2026",
+  "token": "gunstaskolan"
+ },
+ {
+  "unit_id": "järfälla_kommun_lindens_vård_och_omsorgsboende",
+  "title": "Lindens vård- och omsorgsboende",
+  "buyer": "Järfälla Kommun",
+  "notice": "660711-2026",
+  "date": "2026-09-25",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/660711-2026",
+  "token": "omsorgsboende"
+ },
+ {
+  "unit_id": "helsingborgs_stad_björka_lss_barnboende",
+  "title": "Björka LSS barnboende",
+  "buyer": "Helsingborgs stad",
+  "notice": "671107-2026",
+  "date": "2026-09-30",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/671107-2026",
+  "token": "barnboende"
+ },
+ {
+  "unit_id": "uppsala_kommun_skol_och_omsorgsfastigheter_ab_björklingeskolan_renovering",
+  "title": "Björklingeskolan - Renovering",
+  "buyer": "Uppsala kommun skol- och omsorgsfastigheter AB",
+  "notice": "676657-2026",
+  "date": "2026-10-01",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/676657-2026",
+  "token": "björklingeskolan"
+ },
+ {
+  "unit_id": "umeå_kommun_nybyggnad_av_f_3_skola_och_6_avdelningsförskola_stöcke",
+  "title": "Nybyggnad av F-3 skola och 6 avdelningsförskola, Stöcke",
+  "buyer": "Umeå kommun",
+  "notice": "676287-2026",
+  "date": "2026-10-01",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/676287-2026",
+  "token": "avdelningsförskola"
+ },
+ {
+  "unit_id": "locum_ab_samverkansentreprenad_för_tillbyggnad_och_ombyggnad_av_i_huset_huddinge",
+  "title": "Samverkansentreprenad för tillbyggnad och ombyggnad av I-huset Huddinge Sjukhus",
+  "buyer": "Locum AB",
+  "notice": "682480-2026",
+  "date": "2026-10-05",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/682480-2026",
+  "token": "samverkansentreprenad"
+ },
+ {
+  "unit_id": "enköpings_kommun_vård_och_omsorgsboende",
+  "title": "Vård- och omsorgsboende",
+  "buyer": "ENKÖPINGS KOMMUN",
+  "notice": "704485-2026",
+  "date": "2026-10-13",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/704485-2026",
+  "token": "omsorgsboende"
+ },
+ {
+  "unit_id": "leksands_kommun_åkerö_skola_om_och_tillbyggnad_partnering",
+  "title": "Åkerö skola om- och tillbyggnad Partnering",
+  "buyer": "Leksands kommun",
+  "notice": "713617-2026",
+  "date": "2026-10-15",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/713617-2026",
+  "token": "åkerö"
+ },
+ {
+  "unit_id": "lerums_kommun_totalentreprenad_i_partnering_nytt_gymnasium",
+  "title": "Totalentreprenad i partnering - Nytt gymnasium",
+  "buyer": "Lerums kommun",
+  "notice": "717404-2026",
+  "date": "2026-10-16",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/717404-2026",
+  "token": "gymnasium"
+ },
+ {
+  "unit_id": "adda_inköpscentral_ab_förskole_och_skolbyggnader_2025_2",
+  "title": "Förskole- och skolbyggnader 2025-2",
+  "buyer": "Adda Inköpscentral AB",
+  "notice": "718263-2026",
+  "date": "2026-10-16",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/718263-2026",
+  "token": "skolbyggnader"
+ },
+ {
+  "unit_id": "stadsfastighetsförvaltningen_vättnedalsskolan_f_6_nybyggnad",
+  "title": "Vättnedalsskolan F-6 nybyggnad",
+  "buyer": "Stadsfastighetsförvaltningen",
+  "notice": "721490-2026",
+  "date": "2026-10-19",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/721490-2026",
+  "token": "vättnedalsskolan"
+ },
+ {
+  "unit_id": "länsgården_fastigheter_aktiebolag_kv_rosen_nora_nytt_vård_och_omsorgsboende",
+  "title": "Kv Rosen, Nora, Nytt vård- och omsorgsboende",
+  "buyer": "Länsgården Fastigheter Aktiebolag",
+  "notice": "731635-2026",
+  "date": "2026-10-22",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/731635-2026",
+  "token": "omsorgsboende"
+ },
+ {
+  "unit_id": "adda_inköpscentral_ab_lss_gruppbostad_2026_2",
+  "title": "LSS Gruppbostad 2026-2",
+  "buyer": "Adda Inköpscentral AB",
+  "notice": "738058-2026",
+  "date": "2026-10-26",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/738058-2026",
+  "token": "gruppbostad"
+ },
+ {
+  "unit_id": "danderyds_kommun_ombyggnation_stocksundsskolan",
+  "title": "Ombyggnation Stocksundsskolan",
+  "buyer": "Danderyds Kommun",
+  "notice": "738106-2026",
+  "date": "2026-10-26",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/738106-2026",
+  "token": "stocksundsskolan"
+ },
+ {
+  "unit_id": "tyresö_kommun_vård_och_omsorgsboende_strand_entreprenad",
+  "title": "Vård- och omsorgsboende Strand Entreprenad",
+  "buyer": "Tyresö kommun",
+  "notice": "749705-2026",
+  "date": "2026-10-29",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/749705-2026",
+  "token": "omsorgsboende"
+ },
+ {
+  "unit_id": "härnösands_kommunfastigheter_ab_särskilt_boende_för_äldre_i_härnösand",
+  "title": "Särskilt boende för äldre i Härnösand",
+  "buyer": "Härnösands Kommunfastigheter AB",
+  "notice": "765509-2026",
+  "date": "2026-11-04",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/765509-2026",
+  "token": "härnösand"
+ },
+ {
+  "unit_id": "region_kronoberg_arkitektuppdrag_för_ny_vårdbyggnad_hus_1n_och_utvecklingsplan_f",
+  "title": "Arkitektuppdrag för ny vårdbyggnad Hus 1N och utvecklingsplan för Ljungby sjukhusområde",
+  "buyer": "Region Kronoberg",
+  "notice": "772605-2026",
+  "date": "2026-11-06",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/772605-2026",
+  "token": "arkitektuppdrag"
+ },
+ {
+  "unit_id": "räddningstjänsten_mälardalen_upphandling_ny_brandstation_rtmd_köping_utförandeen",
+  "title": "Upphandling Ny Brandstation RTMD, Köping, Utförandeentreprenad i samverkan",
+  "buyer": "Räddningstjänsten Mälardalen",
+  "notice": "778107-2026",
+  "date": "2026-11-09",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/778107-2026",
+  "token": "köping"
+ },
+ {
+  "unit_id": "skolfastigheter_i_stockholm_aktiebolag_sisab__bromstensskolan_hus_b_c_rot_och_ve",
+  "title": "Bromstensskolan hus B & C, ROT och verksamhetsanpassning",
+  "buyer": "Skolfastigheter i Stockholm Aktiebolag (SISAB)",
+  "notice": "776573-2026",
+  "date": "2026-11-09",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/776573-2026",
+  "token": "verksamhetsanpassning"
+ },
+ {
+  "unit_id": "kungsbacka_kommun_nybyggnation_liljan_skola",
+  "title": "Nybyggnation Liljan skola",
+  "buyer": "Kungsbacka kommun",
+  "notice": "787516-2026",
+  "date": "2026-11-12",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/787516-2026",
+  "token": "nybyggnation"
+ },
+ {
+  "unit_id": "kungsbacka_kommun_åsa_ölmevalla_grundskola",
+  "title": "Åsa Ölmevalla grundskola",
+  "buyer": "Kungsbacka kommun",
+  "notice": "788669-2026",
+  "date": "2026-11-12",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/788669-2026",
+  "token": "grundskola"
+ },
+ {
+  "unit_id": "västra_götalandsregionen_västfastigheter_ny_reservkraft_på_norra_älvsborgs_länss",
+  "title": "Västfastigheter - Ny reservkraft på Norra Älvsborgs Länssjukhus (Byggnad)",
+  "buyer": "Västra Götalandsregionen",
+  "notice": "787284-2026",
+  "date": "2026-11-12",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/787284-2026",
+  "token": "västfastigheter"
+ },
+ {
+  "unit_id": "skolfastigheter_i_stockholm_aktiebolag_sisab__winquists_väg_24_ny_förskola",
+  "title": "Winquists väg 24, ny förskola",
+  "buyer": "Skolfastigheter i Stockholm Aktiebolag (SISAB)",
+  "notice": "795738-2026",
+  "date": "2026-11-16",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/795738-2026",
+  "token": "winquists"
+ },
+ {
+  "unit_id": "serviceförvaltningen_sef__hammars_park_förskola",
+  "title": "Hammars Park förskola",
+  "buyer": "Serviceförvaltningen (SEF)",
+  "notice": "796249-2026",
+  "date": "2026-11-16",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/796249-2026",
+  "token": "hammars"
+ },
+ {
+  "unit_id": "östersunds_kommun_renovering_av_östersunds_bibliotek",
+  "title": "Renovering av Östersunds bibliotek",
+  "buyer": "Östersunds kommun",
+  "notice": "797259-2026",
+  "date": "2026-11-17",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/797259-2026",
+  "token": "östersunds"
+ },
+ {
+  "unit_id": "region_norrbotten_nätstyr_sunderby_sjukhus",
+  "title": "Nätstyr Sunderby sjukhus",
+  "buyer": "Region Norrbotten",
+  "notice": "827527-2026",
+  "date": "2026-11-27",
+  "type": "can-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/827527-2026",
+  "token": "sunderby"
+ },
+ {
+  "unit_id": "örnsköldsviks_kommun_uppdrag_björnaskolan_och_björna_simhall",
+  "title": "Uppdrag - Björnaskolan och Björna simhall",
+  "buyer": "Örnsköldsviks kommun",
+  "notice": "827534-2026",
+  "date": "2026-11-27",
+  "type": "cn-standard",
+  "url": "https://ted.europa.eu/en/notice/-/detail/827534-2026",
+  "token": "björnaskolan"
+ }
+]
