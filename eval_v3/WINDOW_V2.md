@@ -22,3 +22,6 @@ Committed on 29 Nov 2026, before any of the calls it will be scored on exist.
   purchase date = the earliest notice of the procedure (an award for DPS orders).
 - Consequence: the forecast cards now lead with v2 and keep the frozen window in a trailing clause. The registry (and so the live page)
   still holds the frozen window; switching it moves every live window and light, so it is the team's call.
+
+## Promoted (29 Nov 2026, team decision)
+Window v2 is the registry's Finnish furniture window since 29 Nov 2026 (`schema/signal_types.yaml`, ST02 FI). The frozen −17..−8 window stays there as superseded with its results; frozen tests and case files keep the window they were made with (the checker warns, not fails).

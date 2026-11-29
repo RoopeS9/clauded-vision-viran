@@ -65,9 +65,9 @@ def icon(kind: str, cx: float, y: float, pick: str = "") -> str:
     if kind == "count":     # a ruler with a hatched band
         ticks = "".join(f'<path d="M{x+8+i*13} {y+70} v{8 if i % 3 else 14}" class="ln2"/>' for i in range(9))
         return (f'<path d="M{x+6} {y+70} h110" class="ln"/>{ticks}'
-                f'<rect x="{x+21}" y="{y+40}" width="52" height="24" fill="url(#hatch)" class="ln-draft"/>'
+                f'<rect x="{x+60}" y="{y+40}" width="52" height="24" fill="url(#hatch)" class="ln-draft"/>'
                 f'<path d="M{x+112} {y+30} v48" class="ln"/><text x="{x+112}" y="{y+24}" class="lbl" text-anchor="middle">opens</text>'
-                f'<text x="{x+47}" y="{y+34}" class="lbl draft" text-anchor="middle">−17 … −8 mo</text>'
+                f'<text x="{x+72}" y="{y+34}" class="lbl draft" text-anchor="middle">−12 … 0 mo</text>'
                 f'<text x="{x+60}" y="{y+100}" class="lbl" text-anchor="middle">months before opening</text>')
     if kind == "door":      # three doors: open call, club, inside the building contract
         def door(dx, lab, hi=False):

@@ -3,7 +3,7 @@
  "subtitle": "Six steps, walked through one real building: Noodi, Tampere University's new research building (as of 7 May 2024).",
  "aria": "Six steps from a building's first public trace to a traffic light, each with its rule, what it found for Noodi and why we chose it; a time line with the predicted window and the real call; five checks that keep the test honest.",
  "caption": "Read left to right. The big sentence is the idea; the small print is the rule the code runs, what it found for Noodi, and why we chose that rule. The time line below puts the same steps on the calendar.",
- "footnote": "Predictions for Noodi are made as of 7 May 2024 with evidence public by then. Noodi is a practice building (it also helped fit the Finnish window), so it illustrates the steps and is not proof. The route and coverage panels come from the frozen eval_v3 rules (668550b); the exam results from eval_v3/RESULTS.md.",
+ "footnote": "Predictions for Noodi are made as of 7 May 2024 with evidence public by then. Noodi is a practice building (it also helped fit the Finnish window), so it illustrates the steps and is not proof. The window is the registry's (window v2 since 29 Nov 2026); the route and coverage panels come from the frozen eval_v3 rules (668550b); the exam results from eval_v3/RESULTS.md.",
  "building": {
   "short": "Noodi",
   "name": "Noodi (SRV: Research Hub), Tampere University, Hervanta campus",
@@ -32,10 +32,10 @@
    "letter": "C",
    "verb": "Count back",
    "icon": "count",
-   "child": "New buildings buy their furniture about 8 to 17 months before they open. So we know roughly when they will shop.",
-   "rule": "Furniture window = completion − 17 to − 8 months (Finnish buyers, furniture CPV 39). Elsewhere: 0 to 9 months.",
-   "found": "31 Aug 2026 − 17 … − 8 months = 31 Mar – 31 Dec 2025. The lab-furniture call came on 21 Dec 2025: inside (and inside the later window too).",
-   "why": "A window, not a day. This first window passed a small locked test (3 of 4) but was too early on 50 later purchases (11 inside). The fix, \"the year before it opens\", was locked first and then caught 22 of 32 new purchases (the old one: 8).",
+   "child": "New buildings buy their furniture in the year before they open. So we know roughly when they will shop.",
+   "rule": "Furniture window = the year before opening: completion − 12 months to completion (Finnish buyers, furniture CPV 39). Elsewhere: 0 to 9 months.",
+   "found": "31 Aug 2026 − 12 months … completion = 31 Aug 2025 – 31 Aug 2026. The lab-furniture call came on 21 Dec 2025: inside.",
+   "why": "A window, not a day. Our first window (8 to 17 months before opening) passed a small locked test (3 of 4) but was too early on 50 later purchases (11 inside). The fix, \"the year before it opens\", was locked first, caught 22 of 32 new purchases (the old one: 8) and became the rule on 29 Nov.",
    "verdict": {
     "ok": true,
     "text": "Hit: call inside the window"
@@ -70,7 +70,7 @@
    "icon": "light",
    "child": "Green: talk to them now. Yellow: too early, we will remind you. Red: too late, the shopping is done.",
    "rule": "Green from 6 months before the window until it closes; yellow before that; red after. A DPS anyone may join stays green while it is open.",
-   "found": "7 May 2024: yellow (window 10.8 months away). Green from 30 Sep 2024, 447 days before the call.",
+   "found": "7 May 2024: yellow (window 15.8 months away). Green from 28 Feb 2025, 296 days before the call.",
    "why": "Getting the window right matters more than how early the light turns green; green 5 months early is fine (team decision, 28 Nov)."
   }
  ],
@@ -78,12 +78,12 @@
   "from": "2024-01-01",
   "to": "2027-06-30",
   "window": [
-   "2025-03-31",
-   "2025-12-31"
+   "2025-08-31",
+   "2026-08-31"
   ],
-  "window_label": "C  predicted furniture window, 31 Mar – 31 Dec 2025",
-  "green_from": "2024-09-30",
-  "green_label": "F  green from 30 Sep 2024",
+  "window_label": "C  predicted furniture window, 31 Aug 2025 – 31 Aug 2026",
+  "green_from": "2025-02-28",
+  "green_label": "F  green from 28 Feb 2025",
   "events": [
    {
     "date": "2024-05-07",
@@ -145,7 +145,7 @@
  ],
  "titleblock": {
   "project": "Clauded Vision: one building, six decisions",
-  "revision": "rules frozen 668550b (29 Nov 01:43)",
+  "revision": "rules frozen 668550b; window v2 in the registry since 29 Nov",
   "date": "29 Nov 2026",
   "sources": "Facts: SRV and Tampere University news (7 May 2024), Hilma notices 37017 and 61695; rules: eval_v3 (frozen), ST02 window; full list below the picture."
  },
@@ -181,8 +181,8 @@
    "url": "https://ted.europa.eu/en/notice/-/detail/352962-2023"
   },
   {
-   "text": "Finnish furniture window (−17 … −8 months) and the pre-registered round:",
-   "src": "cases/heldout/RESULTS.md, cases/heldout/r2/score.md"
+   "text": "Furniture window v2 (the year before opening), its locked test, and the superseded −17 … −8 window:",
+   "src": "eval_v3/WINDOW_V2.md, cases/heldout/RESULTS.md"
   },
   {
    "text": "Rules, split and protocol:",
