@@ -96,11 +96,11 @@ ST04:
 ST05:
   name: Contract runs out
   stage: contract_end
-  status: calibrated
+  status: hypothesis          # the frozen re-tender window test failed: 1 of 4 inside (eval_v3/RESULTS.md, row X1); "calibrated" until 29 Nov
   fires_when: An award gives contract_end, or contract_start + duration, and renewals are used up.
   sources: [procurement_notice, viran_dataset]
   follow_on: same CPV as the expiring contract
-  lag: { rule: "re-tender 3..12 months before contract_end", source: "5,545 lots with explicit end dates; timing to be backtested" }
+  lag: { rule: "re-tender 3..12 months before contract_end", source: "5,545 lots with explicit end dates. Frozen test on a buyer's own framework (eval_v3, 668550b): 1 of 4 inside, a fail (3 were never re-tendered); not calibrated" }
 
 ST06:
   name: Single-bid incumbent (modifier)

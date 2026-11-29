@@ -1,4 +1,4 @@
-# Candidate furniture window v2 (pre-registered for a future locked test; not in the registry)
+# Furniture window v2 (pre-registered, passed its locked test 22 of 32; in the registry since 29 Nov 2026)
 
 Committed on 29 Nov 2026, before any of the calls it will be scored on exist.
 
