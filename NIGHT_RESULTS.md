@@ -12,8 +12,9 @@ Every line: the plain sentence, n, frozen test or development number, where the 
 3. **The light was green in time.** In 6 of 8 dated cases the light was green before the call came. (computed afterwards, n = 8)
 4. **Some buyers leave no trace.** For 24 of 25 exam buildings no public record shows how the furniture was bought, so a
    supplier can't see it either; that's why we show who's already in the buyer's club and when the club ends. (frozen exam, n = 25)
-5. **The dates we start from are mostly right.** For 88 buildings we found the opening date in a public source; the date we had
-   (usually the builder's contract end) was within 3 months of it for 61 of them, and half a month off in the middle case. (data check, n = 88)
+5. **Money announces tenders too, in another country.** In March 2025 Poland's health ministry listed 102 hospital projects that got money.
+   Within a year and a half 39 of them had published tenders that print the grant's number, 719 in all, the first about four months after
+   the list; none had before it. (frozen test, n = 102; our 50% bar was not met)
 
 ## All results
 | # | Plain sentence | n | Frozen or development | Where the data lives | How it was checked |
@@ -33,7 +34,8 @@ Every line: the plain sentence, n, frozen test or development number, where the 
 | D1 | Population completion dates vs a publicly stated opening date: median +0.5 months, 61 of 88 within ±3 months; 11 buildings verifiably not finished yet | 88 (of 134) | data check | `eval_v3/completion_check.md`, `eval_v3/truth/collector/completion/` | evidence finder; every quote re-fetched and matched word for word, source names the building |
 | I1 | International (TED, 9 countries held out): **exam not run**: the power check failed. Old TED notices don't say which building a call is for (readable rule: ~4 expected exam calls vs 30 needed; loose matcher right 5 of 30), and at buyer level a hospital's equipment calls show no bump after its construction award | 1,928 awards, 18,419 calls | protocol frozen, exam not powered | `eval_intl/RESULTS.md`, `eval_intl/power.md` | hand checks of 30 and 22 matches; cache audit pass |
 | H1 | Finnish hospitals: medical-equipment calls that name the new hospital (Nova, Siltasairaala, Tyks T3, Joensuu J2): 97 calls; half (50) within 12 months either side of completion, median 2.7 months before it; the default 0–9-months-before window held 35 (36%), so the equipment window needs to be wider. Lapin keskussairaala: 15 named calls, no verified completion date | 4 hospitals, 97 calls | worked cases (development) | `cases/hospital_equipment_cases.md`, `.json` | completion quotes re-fetched and matched; a call counts only if its title or description names the building |
-| G1 | EU regional-fund grant → equipment tender cases: handled by the coach session (`sources/`, branch `claude/eager-rubin-rqejup`) | | | | |
+| G1 | Grants, traced back: EU tender notices print their grant's number. For 20 grant-funded tenders in 9 countries the grant was decided a median of 321 days before the call (middle half 160–459). Lead time only, and an upper bound: some pages stating the date were published later | 90 researched, 31 accepted by the rule, 20 clean after a hand check | development (acceptance rule fixed before the run) | `sources/results/money_traceback.md` | quote re-fetched and matched word for word; hand check of every accepted trace |
+| G2 | One funding list followed forward: Polish Ministry of Health, 10 Mar 2025. 39 of 102 funded hospital projects published an EU-level call printing their application number (38%, CI 29–48%: **fail** against a 50% line); of 155 unfunded, 1 (funded six weeks later). First call a median 127 days after the list (pass against 90); 719 calls; none before the list | 257 list rows, 1,504 TED calls | **frozen** (protocol and pass lines committed before linking, one run) | `sources/forward_money/RESULTS.md` | exact number match by code; the one unfunded hit checked in the 24 Apr 2025 list |
 
 ## Data quality: every dataset made tonight
 | Dataset | n | Every row traceable to | Checked how | Result of the check | Known error types |
@@ -45,6 +47,7 @@ Every line: the plain sentence, n, frozen test or development number, where the 
 | Evidence finder answers | 134 + 109 + 25 runs | URL + verbatim quote | quote re-fetched and matched word for word (verify.py's rule, both sides normalised) | verified answers agree 21 of 21 with agents | pages behind scripts or PDFs often can't be re-fetched (counted as unverified, not wrong) |
 | International anchors/outcomes (`eval_intl/`) | 1,928 awards, 18,419 calls | TED publication numbers | hand check of matches (30 strict, 22 readable); cache audit | strict matcher 5 of 30 right, readable 13 of 22 | old TED notices lack titles and descriptions through the API |
 | Hospital cases (`cases/hospital_equipment_cases.*`) | 5 hospitals, 112 calls | Hilma notice URLs; completion quote URL | completion quotes re-fetched and matched; a call counts only if it names the building | 4 of 5 completions verified | calls years later name the hospital only as a delivery address |
+| Club check (`eval_v3/coverage.py`, frozen) | per buyer | Hilma notice IDs of each framework/DPS | read against the notice text for Monetra EF-12969 | first-term end read correctly | **ignores option years**: Monetra's framework "ends 30 Nov 2026" but has two one-year options to 2028 |
 | Forecasts (`forecasts/`) | 5 | quote URL + snapshot + Hilma/TED queries | quote in saved page and live page; same-day search | 5 of 5 quotes found in both; none published yet | a club call-off is usually never published, so "not out yet" can't be proven for club orders |
 
 ## Scale, measured
@@ -69,7 +72,7 @@ Re-run the check before going on stage: `python -m forecasts.make_forecasts && p
    scorecard https://claude.ai/artifact/X7sWsEWCkK19wf9h9YQ9YS, proof page, pipeline demo, field guide (links in `HANDOFF.md`).
 2. **Pick a host** and deploy the live page (`live/README.md`; Docker image verified; set `LIVE_USER`, `LIVE_PASSWORD`,
    `ANTHROPIC_API_KEY`, `HILMA_API_KEY`, optional `PARALLEL_API_KEY`).
-3. **Merge** the coach session's `sources/` folder (branch `claude/eager-rubin-rqejup`) if wanted. **Submit** on the hub; merge `claude/relaxed-bell-y0v3nl` into `main` if wanted (freeze tags couldn't be pushed from the cloud
+3. `sources/` (the coach session's branch `claude/eager-rubin-rqejup`) is already merged into this branch. **Submit** on the hub; merge `claude/relaxed-bell-y0v3nl` into `main` if wanted (freeze tags couldn't be pushed from the cloud
    session; hashes are in `eval_v3/FREEZES.md`).
-4. **Numbers to say:** Noodi 9 named lab-equipment tenders (not 10); Noodi green 447 days before the call (not 18 months).
+4. **Numbers to say:** Noodi 9 named lab-equipment tenders (not 10); Noodi green 447 days before the call (not 18 months). Polish list: say "at least 4 in 10" (39 of 102), not "most". Grant trace-back: say "up to about 10 months earlier". Forecast windows: say the frozen one first; the later one (v2) is being tested (see `eval_v3/window_v2_test.json` when it lands).
    Check the single-bid share and call-to-contract days against Viran's own brief before quoting ours.
