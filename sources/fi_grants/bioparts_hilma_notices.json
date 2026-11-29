@@ -1,0 +1,83 @@
+[
+ {
+  "date": "2025-10-08",
+  "type": "ContractNotices",
+  "number": "2025-031597",
+  "id": "EF-31597",
+  "title": "Device measuring dynamic, electrophoretic and static light scattering (DLS, ELS, SLS) with sample automation",
+  "max_eur": "140 000",
+  "names_bioparts": true
+ },
+ {
+  "date": "2025-11-09",
+  "type": "ContractNotices",
+  "number": "2025-033624",
+  "id": "EF-33624",
+  "title": "A mass photometry system",
+  "max_eur": "260 000",
+  "names_bioparts": true
+ },
+ {
+  "date": "2026-02-05",
+  "type": "ContractNotices",
+  "number": "2026-040146",
+  "id": "EF-40146",
+  "title": "Device measuring dynamic, electrophoretic and static light scattering (DLS, ELS, SLS) with sample automation",
+  "max_eur": null,
+  "names_bioparts": true
+ },
+ {
+  "date": "2026-05-12",
+  "type": "ContractAwardNotices",
+  "number": "2026-048709",
+  "id": "EF-48709",
+  "title": "A mass photometry system",
+  "max_eur": "260 000",
+  "names_bioparts": true
+ },
+ {
+  "date": "2026-06-12",
+  "type": "ContractNotices",
+  "number": "2026-051532",
+  "id": "EF-51532",
+  "title": "Ultracentrifuge and rotors",
+  "max_eur": null,
+  "names_bioparts": true
+ },
+ {
+  "date": "2026-07-06",
+  "type": "ContractAwardNotices",
+  "number": "2026-053138",
+  "id": "EF-53138",
+  "title": "Ultracentrifuge and rotors",
+  "max_eur": null,
+  "names_bioparts": true
+ },
+ {
+  "date": "2026-07-08",
+  "type": "ContractNotices",
+  "number": "2026-053337",
+  "id": "EF-53337",
+  "title": "Ultracentrifuge and rotors",
+  "max_eur": null,
+  "names_bioparts": true
+ },
+ {
+  "date": "2026-08-27",
+  "type": "ContractNotices",
+  "number": "2026-055613",
+  "id": "EF-55613",
+  "title": "Microscale thermophoresis device",
+  "max_eur": null,
+  "names_bioparts": true
+ },
+ {
+  "date": "2026-11-09",
+  "type": "ContractAwardNotices",
+  "number": "2026-061576",
+  "id": "EF-61576",
+  "title": "Ultracentrifuge and rotors",
+  "max_eur": null,
+  "names_bioparts": true
+ }
+]

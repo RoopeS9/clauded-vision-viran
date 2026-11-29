@@ -1,0 +1,67 @@
+{
+ "project": "BioParts (EURA 2021 code A81573)",
+ "buyer": "Oulun yliopisto (University of Oulu), Biocenter Oulu",
+ "business_id": "0245895-5",
+ "fund": "ERDF (EAKR)",
+ "project_period": [
+  "2025-05-01",
+  "2027-12-31"
+ ],
+ "launch_news": {
+  "date": "2025-09-10",
+  "url": "https://ouluhealth.fi/biocenter-oulu-launched-a-bioparts-eakr-project/",
+  "quote": "The BioParts project started in May 2025 and will continue until the end of 2027."
+ },
+ "equipment_list": {
+  "url": "https://www.oulu.fi/fi/projektit/bioparts-biologisten-nanopartikkelien-karakterisoimisen-infrastruktuuri",
+  "read_on": "2026-11-29",
+  "page_date": "not stated on the page",
+  "quote": "Hankittavat laitteistot näytteen käsittelyyn (nanonestegromatografia, ultrasentrifugaatio ja vitrifikaatio), karakterisointiin (dynaaminen valonsironta, massafotometria ja mikrotermoforeesi) sekä mallintamiseen (GPU laskentaklusteri) integroidaan osaksi olemassa olevia Biocenter Oulun tutkimusinfrastruktuuripalveluita."
+ },
+ "happened": [
+  {
+   "first_call": "2025-10-08",
+   "title": "Device measuring dynamic, electrophoretic and static light scattering (DLS, ELS, SLS) with sample automation",
+   "days_after_launch_news": 28,
+   "hilma_notice": "2025-031597",
+   "max_eur": "140 000"
+  },
+  {
+   "first_call": "2025-11-09",
+   "title": "A mass photometry system",
+   "days_after_launch_news": 60,
+   "hilma_notice": "2025-033624",
+   "max_eur": "260 000"
+  },
+  {
+   "first_call": "2026-06-12",
+   "title": "Ultracentrifuge and rotors",
+   "days_after_launch_news": 275,
+   "hilma_notice": "2026-051532",
+   "max_eur": null
+  },
+  {
+   "first_call": "2026-08-27",
+   "title": "Microscale thermophoresis device",
+   "days_after_launch_news": 351,
+   "hilma_notice": "2026-055613",
+   "max_eur": null
+  }
+ ],
+ "not_out_yet": [
+  "nano liquid chromatography (nanonestegromatografia)",
+  "vitrification device (vitrifikaatio)",
+  "GPU computing cluster (GPU laskentaklusteri)"
+ ],
+ "check": {
+  "when": "2026-11-29 04:25–04:40 Helsinki",
+  "hilma": "full-text search within notices of business ID 0245895-5 published since 2025-05-01: 'BioParts OR A81573' -> 9 notices (4 purchases); 'chromatograph* OR kromatograf* OR nanoLC' -> 0 naming BioParts (one GC-MS call of 3 Mar 2026 belongs to another purchase); 'vitrif* OR plunge freez* OR cryo*' -> 0; 'GPU OR laskentaklust*' -> 0",
+  "ted": "calls by 'Oulun yliopisto' since 2025-05-01 in product divisions 38, 33, 42, 09, 24, 31, 51: mass photometry (10 Nov 2025) and microscale thermophoresis (27 Aug 2026) name BioParts; none for the three remaining items. Division 30/48 (computing) not searched on TED."
+ },
+ "forecast": {
+  "say": "three more calls by the University of Oulu naming BioParts: a nano liquid chromatography system, a vitrification device and a GPU computing cluster",
+  "by": "2027-12-31",
+  "rule": "a grant-funded investment project buys what its public equipment list names, before the project's end date; the calls name the project",
+  "scored": "right for each item if a Hilma or TED call by the University of Oulu that names BioParts or A81573 and is for that item is published by 31 Dec 2027"
+ }
+}
