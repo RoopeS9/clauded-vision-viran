@@ -7,3 +7,4 @@ data/
 analysis/money/.cache/
 .venv-live/
 eval_v3/.cache/
+eval_intl/.cache/
