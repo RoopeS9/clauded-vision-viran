@@ -1,6 +1,6 @@
 {
  "built": "2026-11-29",
- "revision": "6e87fa4",
+ "revision": "cbf86cd",
  "stats": {
   "cases": 90,
   "countries": 20,
@@ -41,7 +41,17 @@
   "cases_over_one_year": 58,
   "actionable": 69,
   "over_3y": 15,
-  "under_90": 6
+  "under_90": 6,
+  "quote_check": {
+   "date": "2026-11-29",
+   "ran": true,
+   "rows_with_quote": 93,
+   "checked": 91,
+   "found": 91,
+   "not_found": 0,
+   "not_checkable": 2,
+   "browser": 2
+  }
  },
  "rows": [
   {
@@ -61,7 +71,9 @@
    "event": "The builder announced the building and its completion date. The furniture call fell inside the window we predicted.",
    "source_file": "cases/noodi_summary.md",
    "days": 593,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "tampere-imaging",
@@ -80,7 +92,9 @@
    "event": "Research Council of Finland funding news. The tender does not name the grant; linked by content.",
    "source_file": "NIGHT_RESULTS.md (F1) and forecasts/money_finland/GRANTS.md",
    "days": 500,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "oulu-h2go",
@@ -99,7 +113,9 @@
    "event": "ERDF project page (undated, so the project start date is used). The tender says it is carried out as part of the H2Go Invest project.",
    "source_file": "sources/fi_grants/BIOPARTS.md (row H2Go Invest)",
    "days": 405,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "bioparts-2026-055613",
@@ -118,7 +134,9 @@
    "event": "BioParts (ERDF) equipment project, launch news.",
    "source_file": "sources/fi_grants/bioparts_card.json",
    "days": 351,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "bioparts-2026-051532",
@@ -137,7 +155,9 @@
    "event": "BioParts (ERDF) equipment project, launch news.",
    "source_file": "sources/fi_grants/bioparts_card.json",
    "days": 275,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "bioparts-2025-033624",
@@ -159,7 +179,9 @@
     "sources/fi_lab/scored.json"
    ],
    "days": 60,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "bioparts-2025-031597",
@@ -178,7 +200,9 @@
    "event": "BioParts (ERDF) equipment project, launch news.",
    "source_file": "sources/fi_grants/bioparts_card.json",
    "days": 28,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v009",
@@ -198,7 +222,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 1052,
-   "country_name": "Sweden"
+   "country_name": "Sweden",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m071",
@@ -217,7 +243,9 @@
    "event": "e-Sveučilišta",
    "source_file": "sources/results/money_scored.json",
    "days": 1032,
-   "country_name": "Croatia"
+   "country_name": "Croatia",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m022",
@@ -236,7 +264,9 @@
    "event": "State–Region Plan — Sustainable Mobility (MODE) — Acquisition of structural scientific equipment",
    "source_file": "sources/results/money_scored.json",
    "days": 1022,
-   "country_name": "France"
+   "country_name": "France",
+   "quote_found_today": true,
+   "quote_check_note": "found in a real browser set to Helsinki time and to UTC (linkcheck_browser.js). This page prints the date in the reader's own time zone: the rendering service runs on American time and got the day before, so its text did not match. First machine result: plain fetch 7 chars; rendered 3715 chars"
   },
   {
    "id": "v035",
@@ -256,7 +286,9 @@
    "industry": "lab_equipment",
    "source_file": "sources/results/visibility/scored.json",
    "days": 990,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v032",
@@ -276,7 +308,9 @@
    "industry": "lab_equipment",
    "source_file": "sources/results/visibility/scored.json",
    "days": 944,
-   "country_name": "Latvia"
+   "country_name": "Latvia",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f348898-2025",
@@ -295,7 +329,9 @@
    "event": "Funding was awarded for the University of Helsinki Flow Cytometry Unit project to replace old instruments with modern machines.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 898,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f289020-2025",
@@ -314,7 +350,9 @@
    "event": "FIRI funding was awarded to the University of Helsinki’s Flow Cytometry Unit for its research infrastructure.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 887,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m075",
@@ -333,7 +371,9 @@
    "event": "Integracja państwowego zasobu geodezyjnego i kartograficznego (Integracja Pzgik)",
    "source_file": "sources/results/money_scored.json",
    "days": 836,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v002",
@@ -353,7 +393,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 798,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f700207-2025",
@@ -372,7 +414,9 @@
    "event": "The University of Oulu’s State-of-the-art H2 infrastructure project included the TDS-MS equipment.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 783,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f671245-2025",
@@ -391,7 +435,9 @@
    "event": "The State-of-the-art H2 research infrastructure project began, with TDS-MS equipment included in its planned acquisitions.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 773,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v030",
@@ -411,7 +457,9 @@
    "industry": "lab_equipment",
    "source_file": "sources/results/visibility/scored.json",
    "days": 698,
-   "country_name": "Romania"
+   "country_name": "Romania",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v016",
@@ -431,7 +479,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 681,
-   "country_name": "Latvia"
+   "country_name": "Latvia",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m065",
@@ -450,7 +500,9 @@
    "event": "Śląskie Międzywydziałowe Laboratorium Technologii Lotniczych (Silesian Interdepartmental Laboratory of Aviation Technology)",
    "source_file": "sources/results/money_scored.json",
    "days": 658,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "found in a real browser set to Helsinki time and to UTC (linkcheck_browser.js). This page prints the date in the reader's own time zone: the rendering service runs on American time and got the day before, so its text did not match. First machine result: plain fetch 7 chars; rendered 6154 chars"
   },
   {
    "id": "m033",
@@ -469,7 +521,9 @@
    "event": "Increasing the railway freight and passenger capacity at Kalvebod to civilian and military dual use (Works)",
    "source_file": "sources/results/money_scored.json",
    "days": 657,
-   "country_name": "Denmark"
+   "country_name": "Denmark",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m024",
@@ -488,7 +542,9 @@
    "event": "Urban routes and games in the historic district and the Namur railway station district",
    "source_file": "sources/results/money_scored.json",
    "days": 652,
-   "country_name": "Belgium"
+   "country_name": "Belgium",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m021",
@@ -507,7 +563,9 @@
    "event": "Improve the quality and accessibility of healthcare services in Kupiškis District",
    "source_file": "sources/results/money_scored.json",
    "days": 641,
-   "country_name": "Lithuania"
+   "country_name": "Lithuania",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 7460 chars"
   },
   {
    "id": "f627486-2025",
@@ -526,7 +584,9 @@
    "event": "GeoInfra’s investment project included the purchase of analysers for Oulu Mining School.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 633,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v057",
@@ -546,7 +606,9 @@
    "industry": "lab_equipment",
    "source_file": "sources/results/visibility/scored.json",
    "days": 623,
-   "country_name": "Romania"
+   "country_name": "Romania",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m061",
@@ -565,7 +627,9 @@
    "event": "Coordinated Care in Primary Health Care (POZ)",
    "source_file": "sources/results/money_scored.json",
    "days": 577,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f734983-2026",
@@ -584,7 +648,9 @@
    "event": "CCEI funding for the Customs Laboratory project; the project schedule began.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 570,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 95201 chars"
   },
   {
    "id": "v020",
@@ -604,7 +670,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 563,
-   "country_name": "Croatia"
+   "country_name": "Croatia",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v008",
@@ -624,7 +692,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 555,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 27059 chars"
   },
   {
    "id": "m013",
@@ -643,7 +713,9 @@
    "event": "HEARTS: HEalthy Aging care Resources and pracTiceS (ROHU00105)",
    "source_file": "sources/results/money_scored.json",
    "days": 493,
-   "country_name": "Hungary"
+   "country_name": "Hungary",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 54489 chars"
   },
   {
    "id": "f330963-2026",
@@ -662,7 +734,9 @@
    "event": "The regional cooperation group endorsed funding for LAB’s Green Solvents Experimental Environment project.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 480,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m074",
@@ -681,7 +755,9 @@
    "event": "Digital Transformation Actions of the Municipality of Ilioupoli",
    "source_file": "sources/results/money_scored.json",
    "days": 459,
-   "country_name": "Greece"
+   "country_name": "Greece",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v091",
@@ -701,7 +777,9 @@
    "industry": "vehicles",
    "source_file": "sources/results/visibility/scored.json",
    "days": 457,
-   "country_name": "Ireland"
+   "country_name": "Ireland",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 51166 chars"
   },
   {
    "id": "v004",
@@ -721,7 +799,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 442,
-   "country_name": "Ireland"
+   "country_name": "Ireland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f168168-2025",
@@ -740,7 +820,9 @@
    "event": "ERDF-funded project to upgrade the University of Oulu’s live-cell analysis equipment",
    "source_file": "sources/fi_lab/scored.json",
    "days": 438,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m011",
@@ -759,7 +841,9 @@
    "event": "Esélyteremtés 2025",
    "source_file": "sources/results/money_scored.json",
    "days": 437,
-   "country_name": "Hungary"
+   "country_name": "Hungary",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f395532-2026",
@@ -778,7 +862,9 @@
    "event": "Finnish Customs’ CCEI2 funding application was approved; the project formally began.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 425,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 88049 chars"
   },
   {
    "id": "f140552-2025",
@@ -797,7 +883,9 @@
    "event": "The MR4GT project was scheduled to begin, with ERDF funding for the NMR spectrometer and probes.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 423,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f368773-2026",
@@ -816,7 +904,9 @@
    "event": "Finnish Customs’ CCEI-funded laboratory equipment project began, and procurement preparations started.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 423,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 95201 chars"
   },
   {
    "id": "v059",
@@ -836,7 +926,9 @@
    "industry": "lab_equipment",
    "source_file": "sources/results/visibility/scored.json",
    "days": 412,
-   "country_name": "Slovakia"
+   "country_name": "Slovakia",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 2904 chars"
   },
   {
    "id": "f169406-2025",
@@ -855,7 +947,9 @@
    "event": "UEF’s ERDF-funded battery laboratory investment project began.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 389,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f135171-2025",
@@ -874,7 +968,9 @@
    "event": "The battery-lab investment project began.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 372,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f395399-2025",
@@ -893,7 +989,9 @@
    "event": "The University of Eastern Finland received funding for a photonics investment project that includes acquiring an electron-beam writer.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 372,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f826363-2026",
@@ -912,7 +1010,9 @@
    "event": "Academy of Finland funding decision for the NOHEVA Forest Bioeconomy Research Infrastructure, including Xamk’s €895,719 share.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 372,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 2964 chars"
   },
   {
    "id": "v013",
@@ -932,7 +1032,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 369,
-   "country_name": "Latvia"
+   "country_name": "Latvia",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m038",
@@ -951,7 +1053,9 @@
    "event": "Construction, modernization and equipping of teaching facilities in connection with increasing admission limits for medical studies at the Medical University of Silesia in Katowice",
    "source_file": "sources/results/money_scored.json",
    "days": 367,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 5225 chars"
   },
   {
    "id": "m070",
@@ -970,7 +1074,9 @@
    "event": "Концепция за създаване на съвременен туристически продукт, базиран на културното наследство и природните дадености в региона",
    "source_file": "sources/results/money_scored.json",
    "days": 350,
-   "country_name": "Bulgaria"
+   "country_name": "Bulgaria",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v007",
@@ -990,7 +1096,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 339,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m080",
@@ -1009,7 +1117,9 @@
    "event": "Rozwój zrównoważonej mobilności miejskiej w Kielcach",
    "source_file": "sources/results/money_scored.json",
    "days": 336,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m060",
@@ -1028,7 +1138,9 @@
    "event": "Raising the level of cybersecurity, digitizing medical documentation, and developing e-services and artificial intelligence solutions at Katowice Oncology Center",
    "source_file": "sources/results/money_scored.json",
    "days": 306,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v055",
@@ -1048,7 +1160,9 @@
    "industry": "lab_equipment",
    "source_file": "sources/results/visibility/scored.json",
    "days": 306,
-   "country_name": "Romania"
+   "country_name": "Romania",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m072",
@@ -1067,7 +1181,9 @@
    "event": "B-BAND – Classification of young athletes by biological age (bio-banding) in the process of talent detection and selection",
    "source_file": "sources/results/money_scored.json",
    "days": 294,
-   "country_name": "Croatia"
+   "country_name": "Croatia",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f548119-2026",
@@ -1086,7 +1202,9 @@
    "event": "VTT’s Micronova cleanroom upgrade to support 200 mm wafers was partly funded by the EU PREVAIL project.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 276,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f145932-2025",
@@ -1105,7 +1223,9 @@
    "event": "The ELECTRA project began, establishing LUT’s electronics reliability research and testing centre; its future purchases included an environmental test chamber.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 267,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f830726-2025",
@@ -1124,7 +1244,9 @@
    "event": "CCEI-funded Finnish Customs Laboratory equipment project began.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 258,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 95201 chars"
   },
   {
    "id": "m076",
@@ -1143,7 +1265,9 @@
    "event": "Novostavba SMART základnej školy v záujme inkluzívneho vzdelávania v Plaveckom Štvrtku",
    "source_file": "sources/results/money_scored.json",
    "days": 252,
-   "country_name": "Slovakia"
+   "country_name": "Slovakia",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f229894-2025",
@@ -1162,7 +1286,9 @@
    "event": "The EU-co-funded VEkSI investment project for a demonstration field at Luke’s Ruukki research station began.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 251,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m031",
@@ -1181,7 +1307,9 @@
    "event": "Modernizacja i rozbudowa Regionalnego Zakładu Zagospodarowania Odpadów Sp. z o.o. w Ostrowie Wielkopolskim",
    "source_file": "sources/results/money_scored.json",
    "days": 250,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f788616-2025",
@@ -1200,7 +1328,9 @@
    "event": "Finnish Customs’ Customs Laboratory project received CCEI funding for laboratory equipment and started in April 2025.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 240,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 95201 chars"
   },
   {
    "id": "v023",
@@ -1220,7 +1350,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 220,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v019",
@@ -1240,7 +1372,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 200,
-   "country_name": "Romania"
+   "country_name": "Romania",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v038",
@@ -1260,7 +1394,9 @@
    "industry": "lab_equipment",
    "source_file": "sources/results/visibility/scored.json",
    "days": 200,
-   "country_name": "Slovenia"
+   "country_name": "Slovenia",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f409475-2025",
@@ -1279,7 +1415,9 @@
    "event": "OperaRI was added to Finland’s 2025–2028 research infrastructure roadmap; the funding decision for the Tampere University consortium partner followed.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 198,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v092",
@@ -1299,7 +1437,9 @@
    "industry": "vehicles",
    "source_file": "sources/results/visibility/scored.json",
    "days": 193,
-   "country_name": "Germany"
+   "country_name": "Germany",
+   "quote_found_today": null,
+   "quote_check_note": "TED page, not tried (answers machines with a bot challenge)"
   },
   {
    "id": "m089",
@@ -1318,7 +1458,9 @@
    "event": "Rekonstrukcija i dogradnja Osnovne škole don Mihovila Pavlinovića u Metkoviću",
    "source_file": "sources/results/money_scored.json",
    "days": 188,
-   "country_name": "Croatia"
+   "country_name": "Croatia",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m081",
@@ -1337,7 +1479,9 @@
    "event": "Integrated AI software development, process orchestration (BPM), municipal database integration and ACN-qualified cloud IaaS service. The regional grant act describes the proposal's purpose as using AI and/or process-orchestration systems to make use of local authorities' data; it does not give a separate formal project title.",
    "source_file": "sources/results/money_scored.json",
    "days": 160,
-   "country_name": "Italy"
+   "country_name": "Italy",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "pl-hospitals",
@@ -1713,7 +1857,9 @@
     }
    ],
    "tender_ref": null,
-   "tender_url": null
+   "tender_url": null,
+   "quote_found_today": null,
+   "quote_check_note": "no quote stored"
   },
   {
    "id": "m069",
@@ -1732,7 +1878,9 @@
    "event": "Development of alternative fuel infrastructure at airports in Poland",
    "source_file": "sources/results/money_scored.json",
    "days": 116,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m049",
@@ -1751,7 +1899,9 @@
    "event": "Zakup wyposażenia i aparatury medycznej dla jednostek szpitala działających w obszarze rozpoznania i leczenia chorób serca i naczyń krwionośnych",
    "source_file": "sources/results/money_scored.json",
    "days": 115,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f398801-2026",
@@ -1770,7 +1920,9 @@
    "event": "CCEI2 funding for Finnish Customs Laboratory fuel-analysis equipment, including an LSC.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 111,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 82055 chars"
   },
   {
    "id": "m064",
@@ -1789,7 +1941,9 @@
    "event": "Development of alternative fuel infrastructure at airports in Poland",
    "source_file": "sources/results/money_scored.json",
    "days": 100,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v005",
@@ -1809,7 +1963,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 4400,
-   "country_name": "Denmark"
+   "country_name": "Denmark",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v058",
@@ -1829,7 +1985,9 @@
    "industry": "lab_equipment",
    "source_file": "sources/results/visibility/scored.json",
    "days": 3177,
-   "country_name": "Norway"
+   "country_name": "Norway",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v068",
@@ -1849,7 +2007,9 @@
    "industry": "medical_equipment",
    "source_file": "sources/results/visibility/scored.json",
    "days": 2287,
-   "country_name": "Germany"
+   "country_name": "Germany",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v011",
@@ -1869,7 +2029,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 2079,
-   "country_name": "Ireland"
+   "country_name": "Ireland",
+   "quote_found_today": null,
+   "quote_check_note": "TED page, not tried (answers machines with a bot challenge)"
   },
   {
    "id": "v062",
@@ -1889,7 +2051,9 @@
    "industry": "medical_equipment",
    "source_file": "sources/results/visibility/scored.json",
    "days": 1828,
-   "country_name": "Slovenia"
+   "country_name": "Slovenia",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v027",
@@ -1909,7 +2073,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 1600,
-   "country_name": "Ireland"
+   "country_name": "Ireland",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 16021 chars"
   },
   {
    "id": "v001",
@@ -1929,7 +2095,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 1475,
-   "country_name": "Ireland"
+   "country_name": "Ireland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f719403-2026",
@@ -1948,7 +2116,9 @@
    "event": "LUT’s EU-funded HELIA project began.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 1462,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 9403 chars"
   },
   {
    "id": "f704825-2026",
@@ -1967,7 +2137,9 @@
    "event": "LUT’s EU-funded HELIA project began its project period.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 1456,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v094",
@@ -1987,7 +2159,9 @@
    "industry": "vehicles",
    "source_file": "sources/results/visibility/scored.json",
    "days": 1387,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 31031 chars"
   },
   {
    "id": "v026",
@@ -2007,7 +2181,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 1369,
-   "country_name": "Denmark"
+   "country_name": "Denmark",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "v012",
@@ -2027,7 +2203,9 @@
    "industry": "furniture",
    "source_file": "sources/results/visibility/scored.json",
    "days": 1349,
-   "country_name": "Norway"
+   "country_name": "Norway",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 7311 chars"
   },
   {
    "id": "v100",
@@ -2047,7 +2225,9 @@
    "industry": "vehicles",
    "source_file": "sources/results/visibility/scored.json",
    "days": 1265,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 35027 chars"
   },
   {
    "id": "m010",
@@ -2066,7 +2246,9 @@
    "event": "FAIRway Danube II (22-EU-TC-FAIRway Danube II; 101122575)",
    "source_file": "sources/results/money_scored.json",
    "days": 1187,
-   "country_name": "Hungary"
+   "country_name": "Hungary",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 13483 chars"
   },
   {
    "id": "v084",
@@ -2086,7 +2268,9 @@
    "industry": "medical_equipment",
    "source_file": "sources/results/visibility/scored.json",
    "days": 1133,
-   "country_name": "Estonia"
+   "country_name": "Estonia",
+   "quote_found_today": true,
+   "quote_check_note": "rendered 11456 chars"
   },
   {
    "id": "m041",
@@ -2105,7 +2289,9 @@
    "event": "Transformacja cyfrowa i ekspansja e-usług w Bielsku-Białej",
    "source_file": "sources/results/money_scored.json",
    "days": 81,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m056",
@@ -2124,7 +2310,9 @@
    "event": "Doposażenie Szpitala Uniwersyteckiego w Krakowie w specjalistyczny sprzęt medyczny, w tym diagnostyczny służący ambulatoryjnej opiece specjalistycznej (AOS) w celu poprawy dostępu do opieki zdrowotnej mieszkańcom Małopolski i województw ościennych",
    "source_file": "sources/results/money_scored.json",
    "days": 78,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "m034",
@@ -2143,7 +2331,9 @@
    "event": "Zrównoważona gospodarka wodna w Gminie Milanów",
    "source_file": "sources/results/money_scored.json",
    "days": 45,
-   "country_name": "Poland"
+   "country_name": "Poland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "f674904-2025",
@@ -2162,7 +2352,9 @@
    "event": "The University of Helsinki secured instrument funding for a 300 keV cryo-EM microscope and cryo-FIB/SEM upgrade.",
    "source_file": "sources/fi_lab/scored.json",
    "days": 6,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "bioparts-open-1",
@@ -2181,7 +2373,9 @@
    "event": "Still open: the project's public equipment list names it, no tender yet. Right end is the due date.",
    "source_file": "sources/fi_grants/bioparts_card.json",
    "days": 842,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "bioparts-open-2",
@@ -2200,7 +2394,9 @@
    "event": "Still open: the project's public equipment list names it, no tender yet. Right end is the due date.",
    "source_file": "sources/fi_grants/bioparts_card.json",
    "days": 842,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   },
   {
    "id": "bioparts-open-3",
@@ -2219,7 +2415,9 @@
    "event": "Still open: the project's public equipment list names it, no tender yet. Right end is the due date.",
    "source_file": "sources/fi_grants/bioparts_card.json",
    "days": 842,
-   "country_name": "Finland"
+   "country_name": "Finland",
+   "quote_found_today": true,
+   "quote_check_note": "plain fetch"
   }
  ],
  "sources": [

@@ -6,7 +6,10 @@ Writes demos/proof_wall/linkcheck.json: {row_id: {found, tier, note, opened, che
   found false       the page opened, the quote was not in the text we got
   found null        not checkable: page could not be opened, no quote stored, or a TED page (not tried)
 A rerun keeps rows that already have a true/false answer and only retries the ones that could not be opened.
-Tender links are not part of this check."""
+Tender links are not part of this check.
+Tier 3 (set by hand on 29 Nov 2026 for m022 and m065, two kohesio.ec.europa.eu pages): the page prints its start date in the
+reader's time zone, the rendering service reads it on American time and gets the day before. linkcheck_browser.js opens both
+pages in a real browser under Helsinki, UTC and New York time and prints the date line; under Helsinki and UTC it is the quote."""
 import json, os, sys, threading, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path

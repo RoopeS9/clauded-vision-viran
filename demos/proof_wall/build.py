@@ -182,7 +182,8 @@ stats["quote_check"] = dict(date="2026-11-29", ran=bool(lc), rows_with_quote=len
     checked=sum(1 for c in with_quote if c["quote_found_today"] is not None),
     found=sum(1 for c in with_quote if c["quote_found_today"] is True),
     not_found=sum(1 for c in with_quote if c["quote_found_today"] is False),
-    not_checkable=sum(1 for c in with_quote if c["quote_found_today"] is None))
+    not_checkable=sum(1 for c in with_quote if c["quote_found_today"] is None),
+    browser=sum(1 for c in with_quote if lc.get(c["id"], {}).get("tier") == 3))
 try: rev = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "--short", "HEAD"], text=True).strip()
 except Exception: rev = "unknown"
 data = dict(built="2026-11-29", revision=rev, stats=stats, rows=rows,

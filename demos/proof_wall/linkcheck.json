@@ -91,11 +91,11 @@
   "checked": "2026-11-29"
  },
  "m022": {
-  "found": false,
-  "tier": 0,
-  "note": "plain fetch 7 chars; rendered 3715 chars",
+  "found": true,
+  "tier": 3,
   "opened": true,
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "note": "found in a real browser set to Helsinki time and to UTC (linkcheck_browser.js). This page prints the date in the reader's own time zone: the rendering service runs on American time and got the day before, so its text did not match. First machine result: plain fetch 7 chars; rendered 3715 chars"
  },
  "v035": {
   "found": true,
@@ -161,11 +161,11 @@
   "checked": "2026-11-29"
  },
  "m065": {
-  "found": false,
-  "tier": 0,
-  "note": "plain fetch 7 chars; rendered 6154 chars",
+  "found": true,
+  "tier": 3,
   "opened": true,
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "note": "found in a real browser set to Helsinki time and to UTC (linkcheck_browser.js). This page prints the date in the reader's own time zone: the rendering service runs on American time and got the day before, so its text did not match. First machine result: plain fetch 7 chars; rendered 6154 chars"
  },
  "v030": {
   "found": true,
@@ -647,6 +647,13 @@
   "found": true,
   "tier": 1,
   "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "f719403-2026": {
+  "found": true,
+  "tier": 2,
+  "note": "rendered 9403 chars",
   "opened": true,
   "checked": "2026-11-29"
  }

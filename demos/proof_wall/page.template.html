@@ -168,7 +168,7 @@ var DATA = /*DATA*/null;
     'Also: ' + S.hospitals + ' Polish hospital projects (median ' + S.hospital_median + ' days) and ' + S.open_forecasts + ' forecasts still open.';
   document.getElementById('rev').textContent = DATA.revision;
   var Q = S.quote_check;
-  if (Q && Q.ran) document.getElementById('qc').textContent = 'Every quote was matched word for word against its page when the case was recorded. On 29 Nov 2026 a machine re-opened every signal page: the quote was found word for word on ' + Q.found + ' of ' + Q.rows_with_quote + '; on ' + Q.not_found + ' the page opened but the quote was not found (page changed or blocks machines); ' + Q.not_checkable + ' pages could not be opened or were not tried.';
+  if (Q && Q.ran) document.getElementById('qc').textContent = 'Every quote was matched word for word against its page when the case was recorded. On 29 Nov 2026 a machine re-opened the signal pages: the quote was found word for word on ' + Q.found + ' of ' + Q.rows_with_quote + (Q.not_found ? '; on ' + Q.not_found + ' the page opened but the quote was not found (page changed or blocks machines)' : '') + '; ' + Q.not_checkable + ' pages were not tried or could not be opened' + (Q.browser ? ' (' + Q.browser + ' of the found needed a real browser on European time, because the page prints its date in the reader\'s time zone)' : '') + '.';
   document.getElementById('srcs').innerHTML = DATA.sources.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('');
   // axis
   var y = '';
