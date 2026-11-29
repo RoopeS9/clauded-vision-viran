@@ -11,7 +11,8 @@
   ],
   "route_file": "cases/live/routes/route_v2_pirha_psykiatria.json",
   "industry": "furniture",
-  "coverage_terms_added": "2026-11-29"
+  "coverage_terms_added": "2026-11-29",
+  "window_v2_rebuilt": "2026-11-29"
  },
  "events": [
   {
@@ -111,12 +112,12 @@
   {
    "step": "predict",
    "status": "done",
-   "title": "Tender window 2026-10-31 to 2027-07-31",
-   "detail": "ST02: expected opening 2028-03-31 minus 8..17 months (FI window). Source says: \"services are scheduled to begin in early 2028\"",
+   "title": "Tender window 2027-03-31 to 2028-03-31",
+   "detail": "ST02: expected opening 2028-03-31 minus 0..12 months (FI window). Source says: \"services are scheduled to begin in early 2028\"",
    "data": {
     "signal": "ST02",
-    "earliest": "2026-10-31",
-    "latest": "2027-07-31"
+    "earliest": "2027-03-31",
+    "latest": "2028-03-31"
    },
    "sources": [
     {
@@ -139,7 +140,7 @@
    "step": "decide",
    "status": "done",
    "title": "Light: GREEN; route: OPEN",
-   "detail": "The window opened on 2026-10-31 and stays open until 2027-07-31. No call yet: act now, and check Hilma daily for the call.",
+   "detail": "Window opens in 4.0 months, inside this supplier's 6 month runway, and the stage (L4) is at least L3.",
    "data": {
     "light": "green",
     "route": "OPEN"
@@ -159,18 +160,18 @@
     "knowable_at": "2026-09-11",
     "evidence_url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
     "rule_trace": [
-     "ST02: expected opening 2028-03-31 minus 8..17 months (FI window)",
+     "ST02: expected opening 2028-03-31 minus 0..12 months (FI window)",
      "Anchor: services are scheduled to begin in early 2028"
     ]
    }
   ],
   "window": {
-   "earliest": "2026-10-31",
-   "latest": "2027-07-31",
-   "basis": "ST02: expected opening 2028-03-31 minus 8..17 months (FI window)"
+   "earliest": "2027-03-31",
+   "latest": "2028-03-31",
+   "basis": "ST02: expected opening 2028-03-31 minus 0..12 months (FI window)"
   },
   "light": "green",
-  "light_reason": "The window opened on 2026-10-31 and stays open until 2027-07-31. No call yet: act now, and check Hilma daily for the call.",
+  "light_reason": "Window opens in 4.0 months, inside this supplier's 6 month runway, and the stage (L4) is at least L3.",
   "buying_route": {
    "route": "OPEN",
    "evidence": [
@@ -331,7 +332,7 @@
     ]
    }
   },
-  "supplier_action": "Act now: contact Pirkanmaan hyvinvointialue about furniture for this building. The tender is expected 2026-10-31 to 2027-07-31. Own furniture calls before, latest 2024-02-01. The buyer runs its own furniture competitions: talk to it before the spec is written, then bid in the open call.",
+  "supplier_action": "Act now: contact Pirkanmaan hyvinvointialue about furniture for this building. The tender is expected 2027-03-31 to 2028-03-31. Own furniture calls before, latest 2024-02-01. The buyer runs its own furniture competitions: talk to it before the spec is written, then bid in the open call.",
   "quotes": [
    {
     "text": "Construction on the new child and adolescent psychiatry building at Tampere University Hospital (Tays) has reached ridge height, and services are scheduled to begin in early 2028, Tamperelainen reports.",

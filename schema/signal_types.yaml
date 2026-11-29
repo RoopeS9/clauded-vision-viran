@@ -56,11 +56,18 @@ ST02:
     by_country:                          # per-buyer-country, per-CPV-division override; verify.registry_window(entry, sign, country, cpv_division) picks it
       FI:
         cpv_divisions: ["39"]               # fitted on furniture calls only; other divisions (e.g. 38 lab equipment) keep the default
-        months_before_completion: [8, 17]    # window = completion - 17 months .. completion - 8 months
-        source: "Finnish round-2 window, frozen in 45c5385 before any round-2 case was collected: p10..p90 of 7 Finnish training points (-16.3..-8.5 months), rounded outward; fitted on round 1 + Noodi + Ikaalinen. Held-out round 2: timing 3/4 = 75% (pass, n tiny; 3/12 overall). Promote to calibrated at >= 20 visible dated calls (third round). cases/heldout/RESULTS.md, cases/heldout/r2/PROTOCOL.md"
+        months_before_completion: [0, 12]    # window v2 = the year before opening: completion - 12 months .. completion
+        since: "2026-11-29"
+        source: "Window v2, pre-registered in 3e7b35a (eval_v3/WINDOW_V2.md) after the 8..17 window caught only 11 of 50 later purchases; locked test pre-registered 7d06a3a, one run bf0cd9b: 22 of 32 new purchases inside (69%, CI 51-82%) vs 8 of 32 for 8..17. Promoted to the registry on 29 Nov 2026 by the team's decision. Still a hypothesis: promote to calibrated at >= 20 more dated calls scored forward (forecasts/ledger.py)."
+        superseded:                       # earlier windows; their frozen tests keep referring to them (verify C10 accepts them with a warning)
+          - months_before_completion: [8, 17]
+            until: "2026-11-29"
+            source: "Finnish round-2 window, frozen in 45c5385 before any round-2 case was collected: p10..p90 of 7 Finnish training points (-16.3..-8.5 months), rounded outward; fitted on round 1 + Noodi + Ikaalinen."
+            results: "Held-out round 2: timing 3 of 4 inside (pass, n tiny; cases/heldout/RESULTS.md). Later purchases: 11 of 50 inside (eval_v3/st02_window_check.md). Locked comparison with v2: 8 of 32 (eval_v3/window_v2_test.json)."
   history:
     - "Round 1 (rule 0..9 months, later -14..+3 dataset proxy; frozen 8991bca): FAILED on 17 Finnish buildings, 1/17 inside the window (random baseline 5%). The proxy came from a mostly German dataset; Finnish furniture calls came about a year before completion. cases/heldout/RESULTS.md"
     - "Round 2 (FI override -17..-8 months, frozen 45c5385): timing 3/4 inside the window, pass. Still a hypothesis."
+    - "Window v2 (FI furniture, completion -12..0 months): pre-registered 3e7b35a, locked test 7d06a3a/bf0cd9b: 22 of 32 inside vs 8 of 32 for -17..-8. Promoted to the registry 29 Nov 2026 (team decision); -17..-8 kept as superseded."
 
 ST03:
   name: Political decision with budget

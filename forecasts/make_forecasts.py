@@ -26,7 +26,14 @@ import verify as V  # noqa: E402
 import extract_evidence as ee  # noqa: E402
 
 TODAY = dt.date.today()
-LAG = (8, 17)          # registry ST02 lag.by_country.FI for furniture (frozen round 2)
+def _registry_lag():
+    """ST02's Finnish furniture window from the registry (verify.registry_window), and its superseded windows."""
+    import yaml
+    reg = yaml.safe_load(open(os.path.join(ROOT, "schema", "signal_types.yaml")))
+    return V.registry_window(reg["ST02"], -1, "FI", "39"), V.superseded_windows(reg["ST02"], -1, "FI", "39")
+
+
+LAG, SUPERSEDED = _registry_lag()   # (0, 12) since 29 Nov 2026 (window v2); earlier (8, 17)
 RUNWAY = 6             # supplier profile: green from 6 months before the window
 
 PROJECTS = [  # slug, case file (or replay cache), frozen route-v2 file, buyer business ID, building tokens for the same-day check
@@ -167,7 +174,9 @@ def main() -> int:
             "slug": slug, "project": c["project"]["name"], "buyer": c["buyer"]["name"], "business_ids": ids, "made_on": TODAY.isoformat(),
             "trace": comp, "all_quotes": qs,
             "tender": "Loose furniture (CPV 39) for this building", "supplier": "Furniture supplier (profile sup_demo_furniture_fi)",
-            "rule": f"ST02, Finnish furniture: window = completion − {LAG[1]} .. − {LAG[0]} months (frozen round 2, registry lag.by_country.FI)",
+            "rule": f"ST02, Finnish furniture: window = completion − {LAG[1]} .. − {LAG[0]} months (registry lag.by_country.FI)",
+            "superseded_windows": [[months_before(anchor, hi).isoformat(), months_before(anchor, lo).isoformat(), f"− {hi} .. − {lo} months"]
+                                   for lo, hi in SUPERSEDED],
             "arithmetic": f"completion {anchor} − {LAG[1]} months = {w0}; − {LAG[0]} months = {w1}; today {TODAY}: "
                           f"{'inside the window' if w0 <= TODAY <= w1 else ('window opens in ' + str((w0 - TODAY).days) + ' days' if TODAY < w0 else 'window closed')}",
             "window": [w0.isoformat(), w1.isoformat()], "light": light,

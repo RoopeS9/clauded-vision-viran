@@ -136,6 +136,18 @@ def registry_window(entry: dict, sign: int, country: str | None = None, cpv_divi
     return (int(m.group(1)), int(m.group(2))) if m else None
 
 
+def superseded_windows(entry: dict, sign: int, country: str | None = None, cpv_division: str | None = None) -> list[tuple]:
+    """Earlier frozen windows of the override that applies (lag.by_country.<CC>.superseded), newest first. A prediction made with one
+    of them is history, not an error: C10 warns instead of failing, and the frozen test keeps the window it was run with."""
+    if sign >= 0:
+        return []
+    lag = entry.get("lag") or {}
+    override = (lag.get("by_country") or {}).get(country or "")
+    if not (override and cpv_division is not None and str(cpv_division) in [str(x) for x in override.get("cpv_divisions", [])]):
+        return []
+    return [tuple(x["months_before_completion"]) for x in override.get("superseded") or [] if "months_before_completion" in x]
+
+
 # ---------- registry & profile checks ----------
 
 def check_registry(registry: dict) -> list[Finding]:
@@ -325,6 +337,9 @@ def verify_case(case: dict, ctx: Context) -> list[Finding]:
             frozen = registry_window(entry, sign, country, cpv)
             if frozen is None:
                 warn("C10", f"registry {st} has no numeric lag; window {lo}..{hi} can't be checked against it")
+            elif (lo, hi) != frozen and (lo, hi) in superseded_windows(entry, sign, country, cpv):
+                warn("C10", f"prediction {p['id']} uses {lo}..{hi} months, a superseded {st} window (now {frozen[0]}..{frozen[1]}); "
+                            "kept as history: its frozen test refers to the window it was made with")
             elif (lo, hi) != frozen:
                 fail("C10", f"prediction {p['id']} uses {lo}..{hi} months, but the registry's frozen {st} lag is {frozen[0]}..{frozen[1]}"
                                       + (f" (override for buyers in {country})" if frozen != registry_window(entry, sign) else ""))

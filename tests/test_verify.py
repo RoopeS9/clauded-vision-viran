@@ -450,7 +450,9 @@ def ika():
 
 def test_registry_window_picks_country_override(ctx):
     st02 = ctx.registry["ST02"]
-    assert verify.registry_window(st02, -1, "FI", "39") == (8, 17)
+    assert verify.registry_window(st02, -1, "FI", "39") == (0, 12)    # window v2, promoted 29 Nov 2026
+    assert verify.superseded_windows(st02, -1, "FI", "39") == [(8, 17)]
+    assert verify.superseded_windows(st02, -1, "FI", "38") == []
     assert verify.registry_window(st02, -1, "FI", "38") == (0, 9)     # fitted on furniture only
     assert verify.registry_window(st02, -1, "FI") == (0, 9)           # no CPV given: default
     assert verify.registry_window(st02, -1, "DE", "39") == (0, 9)
@@ -466,11 +468,22 @@ def test_st02_stays_hypothesis_and_records_round_one_failure(ctx):
     assert st02["lag"]["by_country"]["FI"]["source"]
 
 
-def test_fi_case_uses_8_to_17(ctx, ika):
+def test_fi_case_made_with_superseded_8_to_17_is_history_not_a_failure(ctx, ika):
     p = next(p for p in ika["predictions"] if p["id"] == "pre_ika_furniture")
     assert "minus 8..17 months" in p["window_basis"]
     assert (p["window"]["earliest"], p["window"]["latest"]) == ("2025-06-30", "2026-03-30")
-    assert not codes(verify.verify_case(ika, ctx))
+    found = verify.verify_case(ika, ctx)
+    assert not codes(found)                                               # no FAIL
+    assert any(f.level == "WARN" and f.code == "C10" and "superseded" in f.msg for f in found)
+
+
+def test_fi_case_with_window_v2_passes_c10(ctx, ika):
+    p = next(p for p in ika["predictions"] if p["id"] == "pre_ika_furniture")
+    p["window_basis"] = "ST02: expected completion (autumn 2026) minus 0..12 months"
+    p["window"] = {"earliest": "2025-11-30", "latest": "2026-11-30"}
+    found = [f for f in verify.verify_case(ika, ctx) if f.code == "C10"]
+    assert not [f for f in found if f.level == "FAIL"], found
+    assert not [f for f in found if "superseded" in f.msg]
 
 
 def test_de_case_still_uses_0_to_9(ctx, neu):
@@ -484,7 +497,7 @@ def test_fi_case_with_default_window_now_fails_c10(ctx, ika):
     p["window_basis"] = "ST02: expected completion (autumn 2026) minus 0..9 months"
     p["window"] = {"earliest": "2026-02-28", "latest": "2026-11-30"}
     fails = [f.msg for f in verify.verify_case(ika, ctx) if f.level == "FAIL" and f.code == "C10"]
-    assert fails and "8..17" in fails[0]
+    assert fails and "0..12" in fails[0]
 
 
 def test_de_case_with_fi_window_fails_c10(ctx, neu):

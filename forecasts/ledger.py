@@ -60,8 +60,8 @@ def build() -> int:
         m = re.search(r"completion (\d{4}-\d{2}-\d{2})", c["arithmetic"])
         comp = dt.date.fromisoformat(m.group(1))
         rows.append({"id": "fi_card_" + c["slug"], "family": "change", "country": "FI", "buyer": c["buyer"], "buyer_ids": c["business_ids"],
-                     "expects": "loose furniture (CPV 39) for " + c["project"], "window_from": (comp - dt.timedelta(days=365)).isoformat(),
-                     "window_to": comp.isoformat(), "rule": "window v2: the year before opening (locked test 22 of 32)",
+                     "expects": "loose furniture (CPV 39) for " + c["project"], "window_from": c["window"][0],   # the registry's window
+                     "window_to": c["window"][1], "rule": "window v2: the year before opening (locked test 22 of 32)",
                      "source_url": c["trace"]["url"], "quote": c["trace"]["quote"], "door": c["route_frozen_v3"],
                      "match": {"kind": "hilma_building", "ids": c["business_ids"], "tokens": tok.get(c["slug"], [])},
                      "made_in": "forecasts/forecasts_2026-11-29.json", "made_on": MADE})

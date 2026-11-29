@@ -13,7 +13,8 @@
   ],
   "route_file": "cases/live/routes/route_v2_kokkola_halkokari.json",
   "industry": "furniture",
-  "coverage_terms_added": "2026-11-29"
+  "coverage_terms_added": "2026-11-29",
+  "window_v2_rebuilt": "2026-11-29"
  },
  "events": [
   {
@@ -61,24 +62,6 @@
   {
    "step": "read",
    "status": "running",
-   "title": "Read: Halkokarin koulun ja päiväkodin rakennusurakka",
-   "detail": "Construction call for the Halkokari school and daycare, published 2026-06-11.",
-   "data": {
-    "facts": 0,
-    "milestones": 1
-   },
-   "sources": [
-    {
-     "url": "https://ted.europa.eu/en/notice/401493-2026/html",
-     "title": "Halkokarin koulun ja päiväkodin rakennusurakka",
-     "published_at": "2026-06-11",
-     "date_basis": "official_register"
-    }
-   ]
-  },
-  {
-   "step": "read",
-   "status": "running",
    "title": "Read: Lujatalo valittu Halkokarin koulu- ja päiväkotihankkeen toteuttajaksi",
    "detail": "Preparations are under way. The old buildings have been demolished and the actual construction work is due to start in September 2026. The building will be completed in spring 2028.",
    "data": {
@@ -91,6 +74,24 @@
      "title": "Lujatalo valittu Halkokarin koulu- ja päiväkotihankkeen toteuttajaksi",
      "published_at": "2026-08-27",
      "date_basis": "in_document"
+    }
+   ]
+  },
+  {
+   "step": "read",
+   "status": "running",
+   "title": "Read: Halkokarin koulun ja päiväkodin rakennusurakka",
+   "detail": "Construction call for the Halkokari school and daycare, published 2026-06-11.",
+   "data": {
+    "facts": 0,
+    "milestones": 1
+   },
+   "sources": [
+    {
+     "url": "https://ted.europa.eu/en/notice/401493-2026/html",
+     "title": "Halkokarin koulun ja päiväkodin rakennusurakka",
+     "published_at": "2026-06-11",
+     "date_basis": "official_register"
     }
    ]
   },
@@ -171,12 +172,12 @@
   {
    "step": "predict",
    "status": "done",
-   "title": "Tender window 2026-11-30 to 2027-08-30",
-   "detail": "ST02: expected completion 2028-04-30 minus 8..17 months (FI window). Source says: \"04/2028 Rakennustyöt valmistuvat\"",
+   "title": "Tender window 2027-04-30 to 2028-04-30",
+   "detail": "ST02: expected completion 2028-04-30 minus 0..12 months (FI window). Source says: \"04/2028 Rakennustyöt valmistuvat\"",
    "data": {
     "signal": "ST02",
-    "earliest": "2026-11-30",
-    "latest": "2027-08-30"
+    "earliest": "2027-04-30",
+    "latest": "2028-04-30"
    },
    "sources": [
     {
@@ -199,7 +200,7 @@
    "step": "decide",
    "status": "done",
    "title": "Light: GREEN; route: DPS",
-   "detail": "Window opens in 0.1 months, inside this supplier's 6 month runway, and the stage (L4) is at least L3.",
+   "detail": "Window opens in 5.0 months, inside this supplier's 6 month runway, and the stage (L4) is at least L3.",
    "data": {
     "light": "green",
     "route": "DPS"
@@ -219,18 +220,18 @@
     "knowable_at": "2026-11-13",
     "evidence_url": "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/kaupunkirakentaminen/halkokarin-koulu-ja-paivakoti-rakennusprojekti/",
     "rule_trace": [
-     "ST02: expected completion 2028-04-30 minus 8..17 months (FI window)",
+     "ST02: expected completion 2028-04-30 minus 0..12 months (FI window)",
      "Anchor: 04/2028 Rakennustyöt valmistuvat"
     ]
    }
   ],
   "window": {
-   "earliest": "2026-11-30",
-   "latest": "2027-08-30",
-   "basis": "ST02: expected completion 2028-04-30 minus 8..17 months (FI window)"
+   "earliest": "2027-04-30",
+   "latest": "2028-04-30",
+   "basis": "ST02: expected completion 2028-04-30 minus 0..12 months (FI window)"
   },
   "light": "green",
-  "light_reason": "Window opens in 0.1 months, inside this supplier's 6 month runway, and the stage (L4) is at least L3.",
+  "light_reason": "Window opens in 5.0 months, inside this supplier's 6 month runway, and the stage (L4) is at least L3.",
   "buying_route": {
    "route": "DPS",
    "evidence": [
@@ -400,7 +401,7 @@
     ]
    }
   },
-  "supplier_action": "Act now: contact Kokkolan kaupunki about furniture for this building. The tender is expected 2026-11-30 to 2027-08-30. Last furniture purchase 2023-05-05 went DPS: Kokkolan kaupunki - Luokka 1/2 Toimitilakalusteet 2021–2025 (DPS) - Kokkolan suo (DPS flag or '(DPS)' in title). The buyer bought furniture through a DPS before: join that DPS before the invitation (a mini-competition gives at least 10 days to bid).",
+  "supplier_action": "Act now: contact Kokkolan kaupunki about furniture for this building. The tender is expected 2027-04-30 to 2028-04-30. Last furniture purchase 2023-05-05 went DPS: Kokkolan kaupunki - Luokka 1/2 Toimitilakalusteet 2021–2025 (DPS) - Kokkolan suo (DPS flag or '(DPS)' in title). The buyer bought furniture through a DPS before: join that DPS before the invitation (a mini-competition gives at least 10 days to bid).",
   "quotes": [
    {
     "text": "notice_ref hilma:FI:51303_20260611 (= ted:FI:401493-2026), competition, CPV 45000000, Kokkolan kaupunki (0179377-8)",

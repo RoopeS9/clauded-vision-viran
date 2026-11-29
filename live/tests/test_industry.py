@@ -81,11 +81,13 @@ def test_furniture_cache_rebuilds_to_the_committed_numbers(path):
 
 
 def test_furniture_replay_numbers_are_the_recorded_ones():
-    """The numbers the page shows for the five furniture runs, pinned from the caches as committed before the industry parameter existed:
-    window, light, quotes verified / total, quotes shown, route."""
-    pinned = {"ikaalinen": ("2025-06-30", "2026-03-30", "green", 23, 23, 4, "UNCLEAR"), "kokkola": ("2026-11-30", "2027-08-30", "green", 15, 17, 5, "DPS"),
-              "mankala": ("2026-08-31", "2027-05-31", "green", 24, 24, 3, "UNCLEAR"), "noodi": ("2025-03-31", "2025-12-31", "yellow", 20, 20, 3, "FRAMEWORK"),
-              "pirha": ("2026-10-31", "2027-07-31", "green", 9, 9, 2, "OPEN")}
+    """The numbers the page shows for the five furniture runs: window, light, quotes verified / total, quotes shown, route.
+    Windows re-pinned on 29 Nov 2026 when window v2 (completion - 12..0 months) became the registry's FI furniture window; the earlier
+    pins (8..17: ikaalinen 2025-06-30..2026-03-30, kokkola 2026-11-30..2027-08-30, mankala 2026-08-31..2027-05-31, noodi 2025-03-31..
+    2025-12-31, pirha 2026-10-31..2027-07-31) are retired. Lights, quotes and routes did not move."""
+    pinned = {"ikaalinen": ("2025-11-30", "2026-11-30", "green", 23, 23, 4, "UNCLEAR"), "kokkola": ("2027-04-30", "2028-04-30", "green", 15, 17, 5, "DPS"),
+              "mankala": ("2027-01-31", "2028-01-31", "green", 24, 24, 3, "UNCLEAR"), "noodi": ("2025-08-31", "2026-08-31", "yellow", 20, 20, 3, "FRAMEWORK"),
+              "pirha": ("2027-03-31", "2028-03-31", "green", 9, 9, 2, "OPEN")}
     for cid, want in pinned.items():
         res = result_of(cid)
         got = (res["window"]["earliest"], res["window"]["latest"], res["light"], res["quote_check"]["verified"], res["quote_check"]["total"],
@@ -166,7 +168,7 @@ def rec(pub="2025-01-01", date="2026-06-30"):
 
 def test_window_rule_follows_the_industry_yaml():
     reg = pipeline.load_registry()
-    for iid, lag in (("furniture", (8, 17)), ("lab_equipment", (0, 9)), ("medical_equipment", (0, 9))):
+    for iid, lag in (("furniture", (0, 12)), ("lab_equipment", (0, 9)), ("medical_equipment", (0, 9))):
         cfg = ind.live_config(iid)
         w = pipeline.predict_window([rec()], dt.date(2025, 6, 1), reg, cfg["buyer_country"], cfg["predicted_cpv_division"],
                                     cfg["completion_signal"], cfg["construction_signal"])
@@ -190,7 +192,7 @@ def run_synthetic(industry, route=None, as_of=dt.date(2025, 9, 1), tmp=None):
 
 def test_industry_changes_window_text_and_profile_only(tmp_path):
     fur, lab = run_synthetic("furniture", tmp=str(tmp_path)), run_synthetic("lab_equipment", tmp=str(tmp_path))
-    assert fur["window"]["basis"].endswith("minus 8..17 months (FI window)")
+    assert fur["window"]["basis"].endswith("minus 0..12 months (FI window)")
     assert lab["window"]["basis"].endswith("minus 0..9 months")
     assert "furniture" in fur["supplier_action"] or fur["light"] != "green"
     assert fur["profile"] == "sup_demo_furniture_fi" and lab["profile"] == "sup_demo_lab_equipment_fi"

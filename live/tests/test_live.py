@@ -61,9 +61,12 @@ def test_ikaalinen_matches_case_file_window_and_hindsight():
     p = next(p for p in case["predictions"] if p["id"] == "pre_ika_furniture")
     res = client().get("/api/run", params={"project": "Valkean ruusun", "mode": "replay"}, headers=AUTH).text
     res = events(res)[-1][1]
-    assert (res["window"]["earliest"], res["window"]["latest"]) == (p["window"]["earliest"], p["window"]["latest"])
+    # the case file keeps the window it was made with (8..17, superseded on 29 Nov 2026); the page uses the registry's window v2
+    assert (p["window"]["earliest"], p["window"]["latest"]) == ("2025-06-30", "2026-03-30")
+    assert (res["window"]["earliest"], res["window"]["latest"]) == ("2025-11-30", "2026-11-30")
     assert res["light"] == p["triage"][1]["light"]
     assert res["hindsight"]["first_published_at"] == "2026-03-13"
+    assert res["window"]["earliest"] <= res["hindsight"]["first_published_at"] <= res["window"]["latest"]   # still inside
 
 
 def test_replay_unknown_project_is_an_error_event():
@@ -150,7 +153,7 @@ def test_pipeline_live_shape_with_mocked_io(tmp_path):
                                      finder=lambda p, b, u: (b, [{"url": ev["url"], "title": "Page", "published_at": None}]),
                                      reader=lambda s, p, b: rec, router=lambda b, a: route))
     res = out[-1]["result"]
-    assert res["window"] == {"earliest": "2025-06-30", "latest": "2026-03-30", "basis": res["window"]["basis"]}
+    assert res["window"] == {"earliest": "2025-11-30", "latest": "2026-11-30", "basis": res["window"]["basis"]}   # window v2 (0..12), registry since 29 Nov 2026
     assert res["light"] == "green" and res["buying_route"]["route"] == "OPEN"
     assert res["quote_check"] == {"verified": 3, "total": 4}      # excerpt, good fact, milestone ok; fabricated fact flagged
     done = [e["step"] for e in out if "step" in e and e["status"] == "done"]
@@ -199,7 +202,7 @@ def test_st02_window_is_the_registry_override_by_country():
     rec = {"evidence": {"id": "e", "published_at": "2025-01-01", "date_basis": "in_document", "url": "u", "title": "t"},
            "milestones": [{"stage": "expected_completion", "date": "2026-06-30", "quote": "q"}]}
     fi = pipeline.predict_window([rec], dt.date(2025, 6, 1), reg)
-    assert fi["lag"] == (8, 17) and fi["window"] == (dt.date(2025, 1, 30), dt.date(2025, 10, 30)) and "(FI window)" in fi["basis"]
+    assert fi["lag"] == (0, 12) and fi["window"] == (dt.date(2025, 6, 30), dt.date(2026, 6, 30)) and "(FI window)" in fi["basis"]
     de = pipeline.predict_window([rec], dt.date(2025, 6, 1), reg, country="DE")
     assert de["lag"] == (0, 9) and de["window"] == (dt.date(2025, 9, 30), dt.date(2026, 6, 30)) and "(DE window)" not in de["basis"]
 
@@ -208,5 +211,5 @@ def test_live_page_predicts_furniture_so_fi_window_only_for_cpv_39():
     reg = pipeline.load_registry()
     rec = {"evidence": {"id": "e", "published_at": "2025-01-01", "date_basis": "in_document", "url": "u", "title": "t"},
            "milestones": [{"stage": "expected_completion", "date": "2026-06-30", "quote": "q"}]}
-    assert pipeline.predict_window([rec], dt.date(2025, 6, 1), reg)["lag"] == (8, 17)
+    assert pipeline.predict_window([rec], dt.date(2025, 6, 1), reg)["lag"] == (0, 12)
     assert pipeline.predict_window([rec], dt.date(2025, 6, 1), reg, cpv_division="38")["lag"] == (0, 9)

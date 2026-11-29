@@ -8,7 +8,7 @@
    "0179377-8"
   ],
   "expects": "loose furniture (CPV 39) for Halkokarin koulu ja päiväkoti (new build)",
-  "window_from": "2027-05-01",
+  "window_from": "2027-04-30",
   "window_to": "2028-04-30",
   "rule": "window v2: the year before opening (locked test 22 of 32)",
   "source_url": "https://www.luja.fi/2026/08/27/lujatalo-valittu-halkokarin-koulu-ja-paivakotihankkeen-toteuttajaksi/",
@@ -35,7 +35,7 @@
    "3221308-6"
   ],
   "expects": "loose furniture (CPV 39) for Tays child and adolescent psychiatry building (Tampere University Hospital, Kauppi)",
-  "window_from": "2027-04-01",
+  "window_from": "2027-03-31",
   "window_to": "2028-03-31",
   "rule": "window v2: the year before opening (locked test 22 of 32)",
   "source_url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
