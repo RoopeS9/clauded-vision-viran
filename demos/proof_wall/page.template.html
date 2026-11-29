@@ -105,6 +105,7 @@ td.dt { white-space: nowrap; }
   <header>
     <h1>Every case we can prove: what was public, and when the tender came.</h1>
     <p class="summary" id="summary"></p>
+    <p style="max-width:90ch;margin:8px 0 0;font-size:15px;opacity:.8">The signal date is the page's own publication date on 41 rows. On the other 53 it is the grant decision or project start date that the page states.</p>
     <div class="legend" aria-label="Legend">
       <span><i class="dot green"></i>Green: the tender came after the public signal</span>
       <span><i class="dot yellow"></i>Yellow: forecast still open, due date at the right end</span>
@@ -250,7 +251,7 @@ var DATA = /*DATA*/null;
       if (show) n++;
     });
     document.getElementById('empty').hidden = n > 0;
-    document.getElementById('count').textContent = 'Showing ' + n + ' of ' + rows.length + ' rows';
+    document.getElementById('count').textContent = 'Showing ' + n + ' of ' + rows.length + ' rows (90 cases, the Polish list as one row, 3 open forecasts)';
   }
   fb.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;

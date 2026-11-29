@@ -275,8 +275,8 @@ change: every word of the quote, in order. Tier 2 only removes markup (link targ
 
 | Run | Pages reported | Verified with the plain fetcher | Verified after adding the rendering fetcher |
 |---|---|---|---|
-| Money trace-back (`money_traces.json`) | 83 | 32 | 46 |
-| Market visibility (`visibility/traces.json`) | 44 | 23 | 38 |
+| Money trace-back (`results/money_traces.json`) | 83 | 32 | 46 |
+| Market visibility (`results/visibility/traces.json`) | 44 | 23 | 38 |
 
 Every newly verified trace went through the same hand check; 13 of the 29 passed on the first reading (3 money, 10 visibility). Both tiers are stored
 per trace (`verified_tier`), so every number can be reported with the plain fetcher only. Use: `from sources.fetch2 import
