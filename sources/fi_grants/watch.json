@@ -1,6 +1,13 @@
 {
  "made_on": "2026-11-29",
  "method": "Hilma full-text phrase search for each project name and code, all buyers, notices published since 2024-01-01; each hit opened (external-read/v1/notice/{id}) and counted only if the name or code is in the notice text.",
+ "limits": "The search covers the notice text held in Hilma's index (title, description and the other indexed fields), not the tender documents attached to a call. A purchase below the publication threshold, a framework call-off, or a notice that does not print the project name is not seen.",
+ "control_search": {
+  "term": "BioParts",
+  "status": "ok",
+  "hits": 9,
+  "expected": "9 notices (see BIOPARTS.md)"
+ },
  "projects": [
   {
    "key": "eb-fi-tampere",
@@ -96,7 +103,7 @@
      "title": "TIETOPYYNTÖ / Sähkölaitteistojen määräaikaistarkastukset",
      "buyer": "Hämeenlinnan kaupunki",
      "note": "search hit for 'AMPEERI', but the project name is not in the indexed title or description (older-format notice, cannot be opened): another use of the word, not counted",
-     "url": "",
+     "notice_api_url": "",
      "terms_found_in_text": [],
      "notice_opened": false,
      "context": "",
@@ -147,7 +154,7 @@
      "title": "Procurement of Relocatable filling and Hydrogen Production (electrolyser) device with transportable hydrogen storage (H2Go Invest Project)",
      "buyer": "Oulun yliopisto",
      "note": "",
-     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/51165",
+     "notice_api_url": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/51165 (needs the Hilma API key)",
      "terms_found_in_text": [
       "H2Go Invest",
       "H2Go"
@@ -164,7 +171,7 @@
      "title": "Procurement of Relocatable filling and Hydrogen Production (electrolyser) device with transportable hydrogen storage (H2Go Invest Project)",
      "buyer": "Oulun yliopisto",
      "note": "award notice that says the buyer suspended this procedure; no contract",
-     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/54905",
+     "notice_api_url": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/54905 (needs the Hilma API key)",
      "terms_found_in_text": [
       "H2Go Invest",
       "H2Go"
@@ -181,7 +188,7 @@
      "title": "Procurement of Relocatable filling and Hydrogen Production (electrolyser) device with transportable hydrogen storage (H2Go Invest Project)",
      "buyer": "Oulun yliopisto",
      "note": "second call for the same device after the first was suspended",
-     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/55289",
+     "notice_api_url": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/55289 (needs the Hilma API key)",
      "terms_found_in_text": [
       "H2Go Invest",
       "H2Go"
@@ -238,12 +245,19 @@
      "status": "ok",
      "hits": 0,
      "hits_naming_the_term": 0
+    },
+    {
+     "term": "Syöpälaboratorio",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
     }
    ],
    "result": "nothing_published_yet",
    "notices": [],
    "hits_not_confirmed": [],
-   "note": ""
+   "note": "Two University of Eastern Finland calls have titles that fit the list (2024-151290 'An automated pipetting system', 26 Nov 2024; 2025-158829 'Identification, isolation, and enumeration of circulating tumor cells', 3 Jul 2025), but their indexed text does not name the project, so they are not counted."
   },
   {
    "key": "rikkova",
@@ -302,7 +316,7 @@
      "title": "Fysikaalistekniset tutkimukset",
      "buyer": "Keskusrikospoliisi",
      "note": "search hit for 'RIKKOVA', but the project name is not in the notice text: another use of the word, not counted",
-     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/12957",
+     "notice_api_url": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/12957 (needs the Hilma API key)",
      "terms_found_in_text": [],
      "notice_opened": true,
      "context": "",
@@ -316,7 +330,7 @@
      "title": "Tervolan hulevesiverkoston saneeraus",
      "buyer": "Tervolan kunta",
      "note": "search hit for 'RIKKOVA', but the project name is not in the notice text: another use of the word, not counted",
-     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/31257",
+     "notice_api_url": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/31257 (needs the Hilma API key)",
      "terms_found_in_text": [],
      "notice_opened": true,
      "context": "",
@@ -330,7 +344,7 @@
      "title": "Lahden kaupungin taitorakenteiden tarkastus- ja asiantuntijapalvelut 2026-2030",
      "buyer": "Lahden kaupunki",
      "note": "search hit for 'RIKKOVA', but the project name is not in the notice text: another use of the word, not counted",
-     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/31665",
+     "notice_api_url": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/31665 (needs the Hilma API key)",
      "terms_found_in_text": [],
      "notice_opened": true,
      "context": "",
@@ -344,7 +358,7 @@
      "title": "Lahden kaupungin taitorakenteiden tarkastus- ja asiantuntijapalvelut 2026-2030",
      "buyer": "Lahden kaupunki",
      "note": "search hit for 'RIKKOVA', but the project name is not in the notice text: another use of the word, not counted",
-     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/37347",
+     "notice_api_url": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/37347 (needs the Hilma API key)",
      "terms_found_in_text": [],
      "notice_opened": true,
      "context": "",
@@ -514,7 +528,7 @@
      "title": "",
      "buyer": "",
      "note": "search hit for 'MAGICS', but the project name is not in the notice text: another use of the word, not counted",
-     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/15832",
+     "notice_api_url": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/15832 (needs the Hilma API key)",
      "terms_found_in_text": [],
      "notice_opened": true,
      "context": "",
@@ -657,106 +671,12 @@
      "status": "ok",
      "hits": 0,
      "hits_naming_the_term": 0
-    },
-    {
-     "term": "keskisyvien energiakaivojen",
-     "kind": "name",
-     "status": "ok",
-     "hits": 5,
-     "hits_naming_the_term": 4
     }
    ],
-   "result": "tendered",
-   "notices": [
-    {
-     "hilma_id": "OLD-156359",
-     "notice_number": "2025-156359",
-     "published": "2025-04-11",
-     "type": "ContractNotices",
-     "title": "Keskisyvän (600 metriä) porareiän poraus Ouluun",
-     "buyer": "Geologian tutkimuskeskus",
-     "note": "",
-     "url": "",
-     "terms_found_in_text": [
-      "keskisyvien energiakaivojen"
-     ],
-     "notice_opened": false,
-     "context": "n rahastosta (Just Transition Fund, JTF). Hankkeen tavoitteena on tukea vihreää energiasiirtymää vauhdittamalla geotermisen energian hyödyntämistä, erityisesti keskisyvien energiakaivojen avulla sekä lieventää turvetuotannon aluetaloudellisia vaikutuksia hankemaakunnissa Pohjois-Pohjanmaalla, Keski-Pohjanmaalla ja Kymenlaaksossa.    Geoenergialo",
-     "days_after_page": -115
-    },
-    {
-     "hilma_id": "OLD-157184",
-     "notice_number": "2025-157184",
-     "published": "2025-05-09",
-     "type": "ContractNotices",
-     "title": "Keskisyvän (600 metriä) porareiän poraus Ouluun",
-     "buyer": "Geologian tutkimuskeskus",
-     "note": "",
-     "url": "",
-     "terms_found_in_text": [
-      "keskisyvien energiakaivojen"
-     ],
-     "notice_opened": false,
-     "context": "n rahastosta (Just Transition Fund, JTF). Hankkeen tavoitteena on tukea vihreää energiasiirtymää vauhdittamalla geotermisen energian hyödyntämistä, erityisesti keskisyvien energiakaivojen avulla sekä lieventää turvetuotannon aluetaloudellisia vaikutuksia hankemaakunnissa Pohjois-Pohjanmaalla, Keski-Pohjanmaalla ja Kymenlaaksossa.    Geoenergialo",
-     "days_after_page": -87
-    },
-    {
-     "hilma_id": "EF-46729",
-     "notice_number": "2026-046729",
-     "published": "2026-04-17",
-     "type": "ContractNotices",
-     "title": "Keskisyvän energiakaivon poraus Kokkolaan",
-     "buyer": "Geologian tutkimuskeskus",
-     "note": "",
-     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/46729",
-     "terms_found_in_text": [
-      "keskisyvien energiakaivojen"
-     ],
-     "notice_opened": true,
-     "context": "n rahastosta (Just Transition Fund, JTF). Hankkeen tavoitteena on tukea vihreää energiasiirtymää vauhdittamalla geotermisen energian hyödyntämistä, erityisesti keskisyvien energiakaivojen avulla sekä lieventää turvetuotannon aluetaloudellisia vaikutuksia hankemaakunnissa Pohjois-Pohjanmaalla, Keski-Pohjanmaalla ja Kymenlaaksossa. Geoenergialoikk",
-     "days_after_page": 256
-    },
-    {
-     "hilma_id": "EF-54723",
-     "notice_number": "2026-054723",
-     "published": "2026-08-13",
-     "type": "ContractAwardNotices",
-     "title": "Keskisyvän energiakaivon poraus Kokkolaan",
-     "buyer": "Geologian tutkimuskeskus",
-     "note": "",
-     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/54723",
-     "terms_found_in_text": [
-      "keskisyvien energiakaivojen"
-     ],
-     "notice_opened": true,
-     "context": "n rahastosta (Just Transition Fund, JTF). Hankkeen tavoitteena on tukea vihreää energiasiirtymää vauhdittamalla geotermisen energian hyödyntämistä, erityisesti keskisyvien energiakaivojen avulla sekä lieventää turvetuotannon aluetaloudellisia vaikutuksia hankemaakunnissa Pohjois-Pohjanmaalla, Keski-Pohjanmaalla ja Kymenlaaksossa. Geoenergialoikk",
-     "days_after_page": 374
-    }
-   ],
-   "hits_not_confirmed": [
-    {
-     "hilma_id": "OLD-150569",
-     "notice_number": "2024-150569",
-     "published": "2024-11-01",
-     "type": "ContractNotices",
-     "title": "Rakennusurakka keskisyvästä energiakaivosta Kymenlaaksoon",
-     "buyer": "Kaakkois-Suomen Ammattikorkeakoulu Oy",
-     "note": "search hit for 'keskisyvien energiakaivojen', but the project name is not in the indexed title or description (older-format notice, cannot be opened): another use of the word, not counted",
-     "url": "",
-     "terms_found_in_text": [],
-     "notice_opened": false,
-     "context": "",
-     "days_after_page": -276
-    }
-   ],
-   "note": "",
-   "first_notice": {
-    "hilma_id": "OLD-156359",
-    "published": "2025-04-11",
-    "type": "ContractNotices",
-    "days_after_page": -115
-   },
-   "tender_first_not_a_signal": true
+   "result": "nothing_published_yet",
+   "notices": [],
+   "hits_not_confirmed": [],
+   "note": "Weak check: this project has no short name or code, so a notice is unlikely to print it. The page plans the purchase for 2025."
   },
   {
    "key": "teknologia-kehittyy",
@@ -768,8 +688,8 @@
    "page_url": "https://kamk.fi/projektit/teknologia-kehittyy-investoinnit",
    "quote": "Hankkeessa otetaan käyttöön laitteistoja ja ratkaisuja, jotka tukevat nykyaikaista metallituotantoa, materiaalien tutkimusta, laadunvarmistusta, automaatiota ja kestävää valmistusta.",
    "page_date": "2025-05-21",
-   "page_date_kind": "decision date in candidates.json, not re-checked",
-   "page_date_note": "Project start 1 Sep 2025.",
+   "page_date_kind": "decision news date, printed on the news page",
+   "page_date_note": "Regional Council of Kainuu news of 21 May 2025 (decided 20 May 2025): https://kainuunliitto.fi/rahoitusta-terveydenhuollon-digitaalisten-palvelujen-dataa-hyodyntavien-liikuntapalvelujen-seka-puhtaan-siirtyman-ja-kiertotalouden-osaamisen-kehittamiseen-kainuun-maakunnan-yhteistyoryhma KAMK's part starts 1 Sep 2025; the KAMK project page prints no date of its own.",
    "project_start": "2025-09-01",
    "project_end": "2027-12-31",
    "searched_on": "2026-11-29",
@@ -788,6 +708,13 @@
      "status": "ok",
      "hits": 1,
      "hits_naming_the_term": 1
+    },
+    {
+     "term": "A81668",
+     "kind": "code",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
     },
     {
      "term": "R-02209",
@@ -814,7 +741,7 @@
      "title": "KAO Cobottihitsausaseman hankinta",
      "buyer": "Kajaanin kaupunki",
      "note": "buyer is the co-implementer KAO (City of Kajaani); the notice quotes the EURA application 405883 'Teknologia kehittyy investoinnit'",
-     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/31466",
+     "notice_api_url": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/31466 (needs the Hilma API key)",
      "terms_found_in_text": [
       "Teknologia kehittyy",
       "405883"
@@ -831,7 +758,7 @@
      "title": "PIENHANKINTA/Liikkeenvahvistuskamera kunnonvalvonnan opetukseen",
      "buyer": "Kajaanin Ammattikorkeakoulu Oy",
      "note": "small purchase by KAMK; says it is part of the ERDF investment project Teknologia kehittyy (A81669)",
-     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/34720",
+     "notice_api_url": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/34720 (needs the Hilma API key)",
      "terms_found_in_text": [
       "Teknologia kehittyy",
       "A81669"
@@ -848,7 +775,7 @@
      "title": "KAO Cobottihitsausaseman hankinta",
      "buyer": "Kajaanin kaupunki",
      "note": "award notice for the cobot welding station call",
-     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/39944",
+     "notice_api_url": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/39944 (needs the Hilma API key)",
      "terms_found_in_text": [
       "Teknologia kehittyy",
       "405883"
@@ -865,7 +792,7 @@
      "title": "Teknologia kehittyy – Metallialan investointihanke, Sisäinen kilpailutus (DPS)",
      "buyer": "Kajaanin kaupunki",
      "note": "advertising agency services for the project, not equipment",
-     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/46824",
+     "notice_api_url": "https://api.hankintailmoitukset.fi/avp-eforms/external-read/v1/notice/46824 (needs the Hilma API key)",
      "terms_found_in_text": [
       "Teknologia kehittyy"
      ],
@@ -883,14 +810,14 @@
      "title": "Tietopyyntö: Henkilöturvajärjestelmät sekä niihin liittyvät palvelut -hankinta, kutsu markkinavuoropuheluun",
      "buyer": "Helsingin kaupunki",
      "note": "search hit for 'Teknologia kehittyy', but the project name is not in the indexed title or description (older-format notice, cannot be opened): another use of the word, not counted",
-     "url": "",
+     "notice_api_url": "",
      "terms_found_in_text": [],
      "notice_opened": false,
      "context": "",
      "days_after_page": -82
     }
    ],
-   "note": "Joint project of KAMK and Kainuu Vocational College (KAO, part of the City of Kajaani); A81669 is KAMK's part, 405883 is the EURA application number printed in KAO's notice.",
+   "note": "Joint project of KAMK and Kainuu Vocational College (KAO, part of the City of Kajaani). A81669 is KAMK's part, A81668 is KAO's part, R-02209 the group, 405883 the EURA application number printed in KAO's notice.",
    "first_notice": {
     "hilma_id": "EF-31466",
     "published": "2025-10-07",

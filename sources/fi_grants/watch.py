@@ -218,7 +218,7 @@ def check(p: dict, cand: dict) -> dict:
         row = {"hilma_id": hid, "notice_number": h.get("noticeNumber"), "published": pub, "type": h.get("mainType"),
                "title": rec.get("title") or h.get("titleFi") or "", "buyer": h.get("organisationNameFi") or rec.get("buyer") or "",
                "note": NOTICE_NOTES.get(h.get("noticeNumber"), ""),
-               "url": f"https://www.hankintailmoitukset.fi/fi/public/procedure/notice/{re.sub(r'^\D+', '', hid)}" if hid.startswith("EF-") else "",
+               "notice_api_url": XML_URL.format(id=re.sub(r"^\D+", "", hid)) + " (needs the Hilma API key)" if hid.startswith("EF-") else "",
                "terms_found_in_text": rec["terms"], "notice_opened": rec["opened"], "context": rec["context"],
                "days_after_page": (dt.date.fromisoformat(pub) - page_date).days}
         if rec["terms"]:
@@ -306,6 +306,14 @@ def render(rows: list[dict]) -> str:
          + (f" For {len(first_tender)} the first notice came BEFORE the page date (tender first: not a signal)." if first_tender else ""),
          f"- **Open, a watch list for suppliers: {len(open_)} of {len(rows)}** have no Hilma notice naming them as of {fmt(TODAY.isoformat())}.",
          ]
+    if 0 < len(leads) < 5:
+        L.append(f"- Only {len(leads)} projects have a tender, so the median is no more than the midpoint of their lead times. It is not a rate.")
+    if tendered and not first_tender:
+        L.append("- No project had a tender before its page date (none is marked \"tender first: not a signal\").")
+    kb = [r for r in rows if r["key"].startswith("kiertobio")]
+    if len(kb) > 1:
+        L.append(f"- KiertoBIO is one project with {len(kb)} beneficiaries, each with its own code, and is counted as {len(kb)} rows. "
+                 f"Counted once, the list is {len(rows) - len(kb) + 1} projects: {len(tendered)} tendered, {len(open_) - len(kb) + 1} open.")
     if other:
         L.append(f"- **Not decided: {len(other)}** ({'; '.join(r['project'] + ': ' + r['result'].replace('_', ' ') for r in other)}).")
     L += ["", "| Project | Buyer | Page public on | What the page says it will buy | Tenders that name the project (date, days after the page date) |",
