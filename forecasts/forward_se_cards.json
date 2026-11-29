@@ -1,0 +1,1204 @@
+[
+ {
+  "unit_id": "borås_stad_bäckängsgymnasiet_campus_om_och_tillbyggnad",
+  "building": "Bäckängsgymnasiet campus (Campus Bäckäng)",
+  "kind": "school",
+  "buyer": "Borås Stad",
+  "notice": "356831-2025",
+  "completion": "2028-09-15",
+  "window_v2": [
+   "2027-09-15",
+   "2028-09-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Startar: oktober 2025 | Planeras att vara klart: september 2028",
+  "source_url": "https://www.boras.se/bobyggaochtrafik/byggprojektochsamhallsplanering/borasbygger/projekt/omochtillbyggnadavbackangsgymnasiet.5.2c696da0186d27a6508749b0.html",
+  "ted_check": {
+   "token": "bäckängsgymnasiet",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "uppsala_kommun_skolfastigheter_ab_gamla_uppsala_nya_skola",
+  "building": "Gamla Uppsala skola",
+  "kind": "school",
+  "buyer": "Uppsala Kommun Skolfastigheter AB",
+  "notice": "412320-2025",
+  "completion": "2028-08-15",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Skolstart i de nya lokalerna planeras ske lagom till inledningen av höstterminen 2028.",
+  "source_url": "https://skolfastigheter.uppsala.se/projekt-och-upphandling/aktuella-bygg-och-renoveringsprojekt/gamla-uppsala-skola",
+  "ted_check": {
+   "token": "uppsala",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "järfälla_kommun_berghem_ny_skola_och_idrottshall",
+  "building": "Berghemskolan",
+  "kind": "school",
+  "buyer": "Järfälla kommun",
+  "notice": "466421-2025",
+  "completion": "2028-08-15",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Invigning beräknas till hösten 2028.",
+  "source_url": "https://www.jarfalla.se/nyheter/nyheter/artiklar/nyunderhallsplanforforskolorochskolor20262032.5.6363a17c19e62f41dad560fc.html",
+  "ted_check": {
+   "token": "berghem",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "eskilstuna_kommunfastigheter_aktiebolag_räddningsstation_syd_partnering",
+  "building": "Räddningsstation Syd",
+  "kind": "rescue",
+  "buyer": "Eskilstuna Kommunfastigheter Aktiebolag",
+  "notice": "544856-2025",
+  "completion": "2028-01-15",
+  "window_v2": [
+   "2027-01-15",
+   "2028-01-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Räddningsstationen beräknas vara färdigbyggd i början av 2028.",
+  "source_url": "https://www.kfast.se/nyheter/spadtag-for-ny-raddningsstation/",
+  "ted_check": {
+   "token": null,
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast (name check not possible)",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "ljusdals_kommun_totalentreprenad_om_och_tillbyggnad_särskilt_boende_källbacka_lj",
+  "building": "Källbacka särskilt boende",
+  "kind": "care",
+  "buyer": "Ljusdals kommun",
+  "notice": "551506-2025",
+  "completion": "2027-01-15",
+  "window_v2": [
+   "2026-01-15",
+   "2027-01-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Ombyggnationen beräknas vara färdig i och tas i bruk i januari 2027.",
+  "source_url": "https://www.ljusdal.se/startsidenyheter/konstnarsokesforgestaltningsuppdragtillkallbackasarskiltboende.5.77f6b68119d7082481e122f.html",
+  "ted_check": {
+   "token": "källbacka",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "hebyfastigheter_ab_totalentreprenad_tallgårdens_äldreboende_östervåla",
+  "building": "Nya Tallgården (Tallgården)",
+  "kind": "care",
+  "buyer": "Hebyfastigheter AB",
+  "notice": "560035-2025",
+  "completion": "2028-04-15",
+  "window_v2": [
+   "2027-04-15",
+   "2028-04-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Det nya vårdboendet beräknas stå klart i april 2028.",
+  "source_url": "https://www.afgruppen.se/aktuellt/2025/11/hmb-bygger-nytt-vardboende-i-ostervala",
+  "ted_check": {
+   "token": "tallgårdens",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "tjörns_bostads_ab_nybyggnation_av_bleketskolan_efg_tjörn_rönnäng_1_476",
+  "building": "Bleketskolan — the new teaching-space building",
+  "kind": "school",
+  "buyer": "Tjörns Bostads AB",
+  "notice": "593278-2025",
+  "completion": "2027-01-15",
+  "window_v2": [
+   "2026-01-15",
+   "2027-01-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Entreprenaden håller tidplanen och inflyttningen av elever är beräknad till skolstarten i januari 2027.",
+  "source_url": "https://www.tjorn.se/webbplatser/tbab/ovrigt/aktuellt/2025-10-09-byggnationen-pa-bleketskolan-ar-i-full-gang",
+  "ted_check": {
+   "token": "nybyggnation",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "norrköpings_kommun_vilbergsskolan_nybyggnation_av_skola_samt_idrottshall",
+  "building": "Vilbergsskolan",
+  "kind": "school",
+  "buyer": "Norrköpings kommun",
+  "notice": "599601-2025",
+  "completion": "2028-08-15",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "När höstterminen 2028 drar igång börjar eleverna i den nya skolan.",
+  "source_url": "https://norrkoping.se/skola-och-forskola/grundskola/kommunala-grundskolor/vilbergsskolan",
+  "ted_check": {
+   "token": "vilbergsskolan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "telge_inköp_ab_ti_2025_1001_nybyggnation_förskola_igelsta",
+  "building": "Igelsta förskolor",
+  "kind": "preschool",
+  "buyer": "Telge Inköp AB",
+  "notice": "602549-2025",
+  "completion": "2027-12-15",
+  "window_v2": [
+   "2026-12-15",
+   "2027-12-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Byggnationen startar i Q1 2026 och planeras stå färdig i Q4 2027.",
+  "source_url": "https://www.byggmastarna.com/blank",
+  "ted_check": {
+   "token": "nybyggnation",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "västra_götalandsregionen_om_och_tillbyggnation_fristads_folkhögskola",
+  "building": "Fristads folkhögskola — the new Estethuset and renovations to existing school buildings",
+  "kind": "school",
+  "buyer": "Västra Götalandsregionen",
+  "notice": "627628-2025",
+  "completion": "2027-09-15",
+  "window_v2": [
+   "2026-09-15",
+   "2027-09-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "De nya och renoverade lokalerna planeras att tas i bruk efter sommaren 2027.",
+  "source_url": "https://fastighet.vgregion.se/nyheter/aktuellt/hallbarhet-och-aterbruk-i-fokus-nar-fristads-folkhogskola-utvecklas",
+  "ted_check": {
+   "token": "tillbyggnation",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "uppsala_kommun_skolfastigheter_ab_bälinge_nya_skola",
+  "building": "Bälinge nya skola",
+  "kind": "school",
+  "buyer": "Uppsala Kommun Skolfastigheter AB",
+  "notice": "654910-2025",
+  "completion": "2029-08-15",
+  "window_v2": [
+   "2028-08-15",
+   "2029-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Målsättningen är att kunna färdigställa den nya skolan och idrottshallen till höstterminens start 2029.",
+  "source_url": "https://skolfastigheter.uppsala.se/om-oss/aktuellt/klart-for-nasta-steg-i-bygget-av-balinge-nya-skola/",
+  "ted_check": {
+   "token": "bälinge",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "norrköpings_kommun_upphandling_av_hyresvärd_lss_gruppbostad_i_norrköpings_kommun",
+  "building": "LSS group home at Myrvägen 51, Svärtinge 8:1 (new build)",
+  "kind": "care",
+  "buyer": "Norrköpings kommun",
+  "notice": "677395-2025",
+  "completion": "2027-09-15",
+  "window_v2": [
+   "2026-09-15",
+   "2027-09-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Förutsättningarna för anbudet är att Norrköpings kommun tecknar ett 20-årigt hyravtal med preliminär start 2027-09-01.",
+  "source_url": "https://diariet.norrkoping.se/api/files/2229835/2229835_2_1.PDF?meeting=1917233",
+  "ted_check": {
+   "token": "gruppbostad",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "umeå_kommun_nybyggnad_umeå_östra_brandstation",
+  "building": "Umeå östra brandstation",
+  "kind": "rescue",
+  "buyer": "Umeå kommun",
+  "notice": "751252-2025",
+  "completion": "2027-12-15",
+  "window_v2": [
+   "2026-12-15",
+   "2027-12-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Umeå östra brandstation håller på att byggas på det nya området Tomtebo strand och beräknas stå klar i slutet av 2027.",
+  "source_url": "https://www.umea.se/omsorgochstod/tryggochsaker/raddningstjanst.4.5bc0956b1719ab0ae7f3f0.html",
+  "ted_check": {
+   "token": "östra",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "serviceförvaltningen_sef__ombyggnad_till_förskola_fastighet_kranen_7",
+  "building": "Kranens förskola (the former Motorhallen, property Kranen 7) — conversion/rebuild of an existing workshop hall into a preschool, with new-build elements.",
+  "kind": "preschool",
+  "buyer": "Serviceförvaltningen (SEF)",
+  "notice": "766762-2025",
+  "completion": "2028-01-15",
+  "window_v2": [
+   "2027-01-15",
+   "2028-01-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Planerat startdatum: Januari 2028",
+  "source_url": "https://malmo.se/Bo-och-leva/Utbildning-och-forskola/Forskola/Utveckling-av-forskolorna-i-Malmo/Nya-forskolor.html",
+  "ted_check": {
+   "token": "fastighet",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "göteborgs_stad_stadsfastighetsförvaltningen_lundenskolan_lokalanpassning",
+  "building": "Lundenskolan",
+  "kind": "school",
+  "buyer": "Göteborgs Stad, Stadsfastighetsförvaltningen",
+  "notice": "780849-2025",
+  "completion": "2029-04-15",
+  "window_v2": [
+   "2028-04-15",
+   "2029-04-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Hela projektet, inklusive skolgården, är klart i april 2029.",
+  "source_url": "https://goteborg.se/wps/portal?uri=gbglnk:202462713444206",
+  "ted_check": {
+   "token": "lokalanpassning",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "region_västmanland_nytt_akutsjukhus_västerås_etapp_2_byggnad_95",
+  "building": "Building 95",
+  "kind": "health",
+  "buyer": "Region Västmanland",
+  "notice": "792938-2025",
+  "completion": "2030-12-15",
+  "window_v2": [
+   "2029-12-15",
+   "2030-12-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Byggstarten planeras till juni 2027 och själva byggtiden beräknas till cirka tre och ett halvt år med inflyttning och första patienten vid årsskiftet 2030/2031.",
+  "source_url": "https://regionvastmanland.se/nyheter/ett-steg-narmare-moderna-lokaler-for-cancervard-och-diagnostik",
+  "ted_check": {
+   "token": "akutsjukhus",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "region_kalmar_län_partnering_om_och_tillbyggnad_av_hus_07_västerviks_sjukhus_",
+  "building": "Hus 07, Västerviks sjukhus",
+  "kind": "health",
+  "buyer": "Region Kalmar Län",
+  "notice": "808543-2025",
+  "completion": "2027-08-15",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Målsättningen är att förlossningen ska kunna flytta tillbaka till sina ordinarie lokaler i augusti 2027.",
+  "source_url": "https://www.regionkalmar.se/nyhetslista/den-27-maj-flyttar-forlossningen-pa-vasterviks-sjukhus",
+  "ted_check": {
+   "token": "västerviks",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "tranemo_kommun_nybyggnation_vård_och_omsorgsboende_solbacken",
+  "building": "Solbacken",
+  "kind": "care",
+  "buyer": "Tranemo kommun",
+  "notice": "807763-2025",
+  "completion": "2027-12-15",
+  "window_v2": [
+   "2026-12-15",
+   "2027-12-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Runt årsskiftet 2027/28 ska nya Solbacken med 36 lägenheter vara klart för inflyttning.",
+  "source_url": "https://tranemo.se/arkiv/nyheter/2026/2026-03-11-forsta-spadtaget-for-ett-nytt-vard--och-omsorgsboende-i-kommunen",
+  "ted_check": {
+   "token": "omsorgsboende",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "stadsfastighetsförvaltningen_smörslottsgatan_69_förskola_nybyggnad",
+  "building": "Smörslottsgatan 69 preschool (Förskola Smörslottsgatan)",
+  "kind": "preschool",
+  "buyer": "Stadsfastighetsförvaltningen",
+  "notice": "812034-2025",
+  "completion": "2027-11-15",
+  "window_v2": [
+   "2026-11-15",
+   "2027-11-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Vi börjar bygga under våren 2026 och enligt planen ska den vara klar senhösten 2027.",
+  "source_url": "https://goteborg.se/wps/portal/start/goteborg-vaxer/hitta-projekt/stadsomrade-centrum/kalltorp/forskola-smorslottsgatan-nybyggnad",
+  "ted_check": {
+   "token": "smörslottsgatan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "göteborgs_stad_stadsfastighetsförvaltningen_ryaskolan_f_6_ombyggnad_hus_a_och_öv",
+  "building": "Ryaskolan – main building (house A)",
+  "kind": "school",
+  "buyer": "Göteborgs Stad, Stadsfastighetsförvaltningen",
+  "notice": "815273-2025",
+  "completion": "2027-08-15",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Ombyggnaden av hus A och den övre skolgården kommer att vara klara till höstterminen 2027.",
+  "source_url": "https://goteborg.se/wps/portal/start/goteborg-vaxer/hitta-projekt/stadsomrade-hisingen/stadsutveckling-biskopsgarden/ryaskolan-om-och-tillbyggnad",
+  "ted_check": {
+   "token": "skolgården",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "östersunds_kommun_säbo_solliden_nybyggnad_särskilt_boende_karlslund_2_1_östersun",
+  "building": "SÄBO Solliden",
+  "kind": "care",
+  "buyer": "Östersunds kommun",
+  "notice": "826456-2025",
+  "completion": "2028-09-15",
+  "window_v2": [
+   "2027-09-15",
+   "2028-09-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Hösten 2028 planeras ett nybyggt boende öppna på Solliden, då kommer medborgare erbjudas lägenhet på det nya boendet och Björkbacka kommer att stängas.",
+  "source_url": "https://www.ostersund.se/omsorg-och-hjalp/aldre-och-andra-i-behov-av-stod/boende-for-aldre-och-andra-med-behov-av-stod/sarskilt-boende/bjorkbacka.html",
+  "ted_check": {
+   "token": "östersunds",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "borås_stad_trandaredskolan_ombyggnad",
+  "building": "Trandaredskolan",
+  "kind": "school",
+  "buyer": "Borås Stad",
+  "notice": "839025-2025",
+  "completion": "2028-06-30",
+  "window_v2": [
+   "2027-06-28",
+   "2028-06-30"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Arbetet planeras att starta sommaren 2026 och den nya skolan beräknas stå klar för inflyttning till höstterminen 2028.",
+  "source_url": "https://www.boras.se/bobyggaochtrafik/byggprojektochsamhallsplanering/borasbygger/projekt/nyochtillbyggnadavtrandaredskolan.5.1860f4441992cac121b5903d.html",
+  "ted_check": {
+   "token": "trandaredskolan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "luleå_kommun_tunaskolan_om_och_tillbyggnad_mjölkudden_3_36",
+  "building": "Tunaskolan (extension Hus F)",
+  "kind": "school",
+  "buyer": "Luleå kommun",
+  "notice": "852157-2025",
+  "completion": "2027-08-15",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Första spiken slogs in i maj i år och redan till höstterminen 2027 ska den nya delen vara redo att ta emot eleverna.",
+  "source_url": "https://vartlulea.se/arkiv/aktuellt/gammaltmoternyttpatunaskolan.5.28d89ebe1a1e4e9e569aed4.html",
+  "ted_check": {
+   "token": "tunaskolan",
+   "hits": [
+    {
+     "notice": "664136-2026",
+     "date": "2026-09-28",
+     "title": "Möbler till Tunaskolans nya lokaler"
+    }
+   ],
+   "error": null
+  },
+  "status": "already published",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "ab_edethus_gossagården_nybyggnad_av_skola",
+  "building": "Ekebergsskolan (Gossagårdens skola)",
+  "kind": "school",
+  "buyer": "AB EdetHus",
+  "notice": "18743-2026",
+  "completion": "2028-08-15",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Om allt går enligt plan beräknas skolan stå klar för inflyttning till höstterminen 2028.",
+  "source_url": "https://www.lillaedet.se/utbildning-och-barnomsorg/grundskola/ekebergsskolan-byggs-i-lodose",
+  "ted_check": {
+   "token": "gossagården",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "tierpsbyggen_ab_söderfors_brandstation_nybyggnad",
+  "building": "Söderfors Brandstation",
+  "kind": "rescue",
+  "buyer": "Tierpsbyggen AB",
+  "notice": "98504-2026",
+  "completion": "2027-06-15",
+  "window_v2": [
+   "2026-06-15",
+   "2027-06-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Slutbesiktning är planerad till första veckan i juni 2027.",
+  "source_url": "https://www.uppsala.se/contentassets/636f55d9329d47738bf87ae21a56d98b/protokoll-raddningsnamnden-2026-10-21.pdf",
+  "ted_check": {
+   "token": "söderfors",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "sandvikens_kommun_björkbacken_särskilt_boende_om_och_tillbyggnad",
+  "building": "Björkbacken",
+  "kind": "care",
+  "buyer": "Sandvikens kommun",
+  "notice": "162343-2026",
+  "completion": "2029-12-15",
+  "window_v2": [
+   "2028-12-15",
+   "2029-12-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Byggstarten är planerad till början av 2027 och arbetet pågår fram till slutet av 2029.",
+  "source_url": "https://sandviken.se/kommunochpolitik/nyheter/nyhetstart/nyttsarskiltboendemed135lagenheterbyggsisandviken.41573.html",
+  "ted_check": {
+   "token": "björkbacken",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "inköpssamverkan_motala_vätternskolan_ekön_6",
+  "building": "Nya Vätternskolan",
+  "kind": "school",
+  "buyer": "Inköpssamverkan Motala",
+  "notice": "162130-2026",
+  "completion": "2028-03-15",
+  "window_v2": [
+   "2027-03-15",
+   "2028-03-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Verksamheten beräknas flytta in i lokalerna i mars/april 2028.",
+  "source_url": "https://www.motala.se/stadsplanering-och-trafik/motala-vaxer/nya-vatternskolan-och-forskolan-ekon",
+  "ted_check": {
+   "token": "vätternskolan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "grums_kommun_partnering_byggnation_aktivitetshall_och_idrottshallar_samt_renover",
+  "building": "Grums Bibliotekshuset (renovation; planned return in April 2027). The procurement also includes an unnamed new combined activity and sports hall; the council's stated target was construction start in 2027, with a build time of about two years (around 2029).",
+  "kind": "library",
+  "buyer": "Grums kommun",
+  "notice": "165243-2026",
+  "completion": "2027-04-15",
+  "window_v2": [
+   "2026-04-15",
+   "2027-04-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Målet är att verksamheterna ska kunna flytta tillbaka under våren 2027.",
+  "source_url": "https://www.grums.se/nyheter/startsida/informationfrankommunledningen.12226.html",
+  "ted_check": {
+   "token": "bibliotekshuset",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "svedala_exploaterings_aktiebolag_svedab_byte_av_oljepannor_till_värmepumpar_i_kl",
+  "building": "Klågerupskolan",
+  "kind": "school",
+  "buyer": "Svedala Exploaterings Aktiebolag SVEDAB",
+  "notice": "213405-2026",
+  "completion": "2027-02-15",
+  "window_v2": [
+   "2026-02-15",
+   "2027-02-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Arbetet genomförs i etapper och beräknas vara klart i februari 2027.",
+  "source_url": "https://www.svedala.se/paverka/nyheter/2026/september/klagerupskolan-far-ett-rejalt-lyft",
+  "ted_check": {
+   "token": "klågerupskolan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "stadsfastighetsförvaltningen_gamla_tumlehedsvägen_anpassning_till_förskola_och_l",
+  "building": "Gamla Tumlehedsvägen 100–104 förskola and Lillebyvägen 9 förskola",
+  "kind": "preschool",
+  "buyer": "Stadsfastighetsförvaltningen",
+  "notice": "253098-2026",
+  "completion": "2028-09-15",
+  "window_v2": [
+   "2027-09-15",
+   "2028-09-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Vi börjar bygga under våren 2027 och planen är att vara klara under hösten 2028.",
+  "source_url": "https://goteborg.se/wps/portal?uri=gbglnk%3a2025829133916982",
+  "ted_check": {
+   "token": "tumlehedsvägen",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "region_norrbotten_2025_regionens_nya_sjukhus_i_kiruna_rnsik_",
+  "building": "New hospital for Region Norrbotten in Kiruna (RNSiK)",
+  "kind": "health",
+  "buyer": "Region Norrbotten",
+  "notice": "283601-2026",
+  "completion": "2031-01-15",
+  "window_v2": [
+   "2030-01-15",
+   "2031-01-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Planen är att inviga sjukhuset inom fem år och hittills har både förstudie, plan- och programarbete tagits fram i rekordfart.",
+  "source_url": "https://linkarkitektur.com/se/nyhet/link-arkitektur-vinner-kontrakt-region-norrbottens-nya-sjukhus-i-kiruna",
+  "ted_check": {
+   "token": "regionens",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helsingborgs_stad_ättekulla_förskola",
+  "building": "Ättekulla förskola — renovation",
+  "kind": "preschool",
+  "buyer": "Helsingborgs stad",
+  "notice": "291882-2026",
+  "completion": "2027-06-15",
+  "window_v2": [
+   "2026-06-15",
+   "2027-06-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Förskolan beräknas då stå redo för barn och personal under sommaren 2027.",
+  "source_url": "https://helsingborg.se/trafik-och-stadsplanering/trafik-och-byggprojekt/attekulla-forskola-vi-renoverar-forskolan-for-en-hallbar-miljo/",
+  "ted_check": {
+   "token": "ättekulla",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "järfälla_kommun_fastebolskolan_om_och_tillbyggnad",
+  "building": "Fastebolskolan",
+  "kind": "school",
+  "buyer": "Järfälla kommun",
+  "notice": "307513-2026",
+  "completion": "2027-09-15",
+  "window_v2": [
+   "2026-09-15",
+   "2027-09-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Fastebolskolan: Renovering av delar av skolan hösten 2026 - hösten 2027.",
+  "source_url": "https://www.jarfalla.se/nyheter/nyheter/artiklar/nyunderhallsplanforforskolorochskolor20262032.5.6363a17c19e62f41dad560fc.html",
+  "ted_check": {
+   "token": "fastebolskolan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "kristianstads_kommun_spängerskolan",
+  "building": "Spängerskolan — new construction, renovation and extension of the school",
+  "kind": "school",
+  "buyer": "Kristianstads kommun",
+  "notice": "319882-2026",
+  "completion": "2029-08-15",
+  "window_v2": [
+   "2028-08-15",
+   "2029-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Planerad färdigställning till skolstart 2029.",
+  "source_url": "https://www.kristianstad.se/omwebbplatsen/sok.6.html?query=sp%C3%A4ngerskolan+%C3%A5hus",
+  "ted_check": {
+   "token": "spängerskolan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "uppsala_kommun_skol_och_omsorgsfastigheter_ab_renovering_pluggparadiset_storvret",
+  "building": "Pluggparadiset and Storvretaskolan",
+  "kind": "school",
+  "buyer": "Uppsala kommun skol- och omsorgsfastigheter AB",
+  "notice": "320590-2026",
+  "completion": "2026-12-15",
+  "window_v2": [
+   "2025-12-15",
+   "2026-12-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Under veckorna 31-32 kommer det att resas byggställning inför kommande takbyte på skolan – ett arbete som påbörjas i höst och färdigställs till årsskiftet.",
+  "source_url": "https://skolfastigheter.uppsala.se/om-oss/aktuellt/full-aktivitet-i-sommar-vi-utvecklar-och-tar-hand-om-vara-skolor",
+  "ted_check": {
+   "token": "storvretaskolan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "västra_götalandsregionen_vf_östra_sjukhuset_byggnad_4258_nytt_bup_hus",
+  "building": "Östra sjukhuset, building 4258 — the new BUP house",
+  "kind": "health",
+  "buyer": "Västra Götalandsregionen",
+  "notice": "335797-2026",
+  "completion": "2028-06-15",
+  "window_v2": [
+   "2027-06-15",
+   "2028-06-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Östra sjukhusets nya vårdbyggnad för BUP beräknas stå klar 2028.",
+  "source_url": "https://entreprenaden.se/vastra-gotalandsregionen-investerar-i-nya-vardbyggnader-pa-ostra-sjukhuset-i-goteborg/",
+  "ted_check": {
+   "token": "sjukhuset",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "region_gävleborg_om_och_tillbyggnation_hus_1_och_2_västerbergs_folkhögskola",
+  "building": "Hus 1 och 2, Västerbergs folkhögskola",
+  "kind": "school",
+  "buyer": "Region Gävleborg",
+  "notice": "385275-2026",
+  "completion": "2028-09-15",
+  "window_v2": [
+   "2027-09-15",
+   "2028-09-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Projektet är emellertid igångsatt nu och målet är att arbetet ska vara klart Q3 2028.",
+  "source_url": "https://moten.lg.se/committees/regionstyrelse/mote-2026-11-05",
+  "ted_check": {
+   "token": "tillbyggnation",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "serviceförvaltningen_sef__mölledalsskolan_ombyggnad_för_ny_skola_inklusive_nya_b",
+  "building": "Mölledalsskolan — conversion and renovation of the existing hangar into a new school, with a new gymnasium and ancillary buildings",
+  "kind": "school",
+  "buyer": "Serviceförvaltningen (SEF)",
+  "notice": "394562-2026",
+  "completion": "2029-08-15",
+  "window_v2": [
+   "2028-08-15",
+   "2029-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Skolan, som ska rymma cirka 780 elever, planeras stå klar till höstterminen 2029 med en investeringskostnad på drygt 287 miljoner kronor.",
+  "source_url": "https://www.mynewsdesk.com/se/malmo/pressreleases/ny-grundskola-i-kirseberg-foer-att-moeta-framtidens-behov-3339332",
+  "ted_check": {
+   "token": "mölledalsskolan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "mölndals_stad_sörgårdsskolan_om_och_tillbyggnad",
+  "building": "Sörgårdsskolan — renovation of house D and a larger extension replacing house E.",
+  "kind": "school",
+  "buyer": "Mölndals stad",
+  "notice": "438535-2026",
+  "completion": "2028-06-15",
+  "window_v2": [
+   "2027-06-15",
+   "2028-06-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Arbetet planeras pågå fram till sommaren 2028.",
+  "source_url": "https://www.molndal.se/bygga-bo-och-miljo/samhallsutveckling/plan--och-byggprojekt/sorgardsskolan",
+  "ted_check": {
+   "token": "sörgårdsskolan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "båstads_kommun_strandängsskolan_om_tillbyggnad_f_6",
+  "building": "Strandängsskolan — buildings D–H (F–6)",
+  "kind": "school",
+  "buyer": "Båstads Kommun",
+  "notice": "459452-2026",
+  "completion": "2027-12-15",
+  "window_v2": [
+   "2026-12-15",
+   "2027-12-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Arbetet beräknas vara klart i december 2027.",
+  "source_url": "https://www.bastad.se/nyheter/nyheter/2026-10-13-nytt-fran-kommunstyrelsen---oktober-2026.html",
+  "ted_check": {
+   "token": "strandängsskolan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "skolfastigheter_i_stockholm_aktiebolag_sisab__lillholmsskolan_ombyggnad_hus_a",
+  "building": "Lillholmsskolan, House A — renovation/remodelling and extension of the school building, including a new ventilation plant room",
+  "kind": "school",
+  "buyer": "Skolfastigheter i Stockholm Aktiebolag (SISAB)",
+  "notice": "463462-2026",
+  "completion": "2027-10-15",
+  "window_v2": [
+   "2026-10-15",
+   "2027-10-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Hus A Produktion oktober 2026 - augusti 2027 Inflyttning oktober 2027",
+  "source_url": "https://kortfattat.nu/item/847-skarholmen-lillholmsskolan-byggs-lokaler?lang=sv",
+  "ted_check": {
+   "token": "lillholmsskolan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "region_örebro_län_förhandlat_förfarande_varberga_vårdcentral",
+  "building": "Varberga 10 Vårdbyggnad",
+  "kind": "health",
+  "buyer": "Region Örebro Län",
+  "notice": "486367-2026",
+  "completion": "2028-01-01",
+  "window_v2": [
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "1 jan 2028",
+  "source_url": "https://vunnet.se/kopare/region-orebro-lan",
+  "ted_check": {
+   "token": "förhandlat",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "hallstahammars_kommun_nibbleskolan_nybyggnation",
+  "building": "Nibbleskolan",
+  "kind": "school",
+  "buyer": "Hallstahammars kommun",
+  "notice": "553425-2026",
+  "completion": "2029-05-15",
+  "window_v2": [
+   "2028-05-15",
+   "2029-05-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Byggstart är planerad till våren 2027 och skolan beräknas stå färdig våren 2029.",
+  "source_url": "https://via.tt.se/pressmeddelande/4648978/hmb-bygger-nya-nibbleskolan-i-hallstahammar?lang=sv",
+  "ted_check": {
+   "token": "nibbleskolan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "värnamo_kommun_rot_projekt_huvudbyggnad_a_finnvedens_gymnasium_med_partnering_so",
+  "building": "Finnvedens gymnasium, A-huset (Huvudbyggnad A) — renovation, alteration and extension of the existing school, not a new building.",
+  "kind": "school",
+  "buyer": "Värnamo kommun",
+  "notice": "570994-2026",
+  "completion": "2029-06-15",
+  "window_v2": [
+   "2028-06-15",
+   "2029-06-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Projektet planeras för uppstart i Q1 2027 och med en slutdatum i Q2 2029.",
+  "source_url": "https://projektagenten.se/projekt/finnvedens-gymnasium-varnamo-om-tillbyggnad/",
+  "ted_check": {
+   "token": "huvudbyggnad",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "norrköpings_kommun_upphandling_av_hyresvärd_lss_gruppbostad_i_norrköpings_kommun",
+  "building": "LSS group home at Myrvägen 51, Svärtinge 8:1 (new build)",
+  "kind": "care",
+  "buyer": "Norrköpings kommun",
+  "notice": "603560-2026",
+  "completion": "2027-09-15",
+  "window_v2": [
+   "2026-09-15",
+   "2027-09-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Förutsättningarna för anbudet är att Norrköpings kommun tecknar ett 20-årigt hyravtal med preliminär start 2027-09-01.",
+  "source_url": "https://diariet.norrkoping.se/api/files/2229835/2229835_2_1.PDF?meeting=1917233",
+  "ted_check": {
+   "token": "gruppbostad",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "stadsfastighetsförvaltningen_kålltorpsskolan_ny_och_reinvestering",
+  "building": "Kålltorpsskolan",
+  "kind": "school",
+  "buyer": "Stadsfastighetsförvaltningen",
+  "notice": "655393-2026",
+  "completion": "2028-08-15",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "2028 flyttar vi in i nyrenoverade lokaler i egen flygel på Kålltorpsskolan.",
+  "source_url": "https://goteborg.se/wps/portal/enheter/kalltorpsskolan-resursskola/var-skola",
+  "ted_check": {
+   "token": "kålltorpsskolan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helsingborgs_stad_björka_lss_barnboende",
+  "building": "Björka LSS barnboende — a new-build LSS care home, with two ancillary buildings.",
+  "kind": "care",
+  "buyer": "Helsingborgs stad",
+  "notice": "671107-2026",
+  "completion": "2027-08-15",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "LSS-barnboende Björka, nybyggnad Aug 2027 60,0 40,0",
+  "source_url": "https://media.helsingborg.se/uploads/networks/1/2026/10/helsingborgs-stads-delarsrapport-augusti-2026.pdf",
+  "ted_check": {
+   "token": "barnboende",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "umeå_kommun_nybyggnad_av_f_3_skola_och_6_avdelningsförskola_stöcke",
+  "building": "Stöcke skola och förskola",
+  "kind": "school",
+  "buyer": "Umeå kommun",
+  "notice": "676287-2026",
+  "completion": "2029-08-15",
+  "window_v2": [
+   "2028-08-15",
+   "2029-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Den nya skolan och förskolan beräknas stå klara till höstterminen 2029 i stället för höstterminen 2028.",
+  "source_url": "https://www.umea.se/byggaboochmiljo/stadsplaneringochbyggande/projekt/forskolorochskolor/stockeskolaochforskola.4.63e7f8f819b43e23b49cf4ab.html",
+  "ted_check": {
+   "token": "avdelningsförskola",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "locum_ab_samverkansentreprenad_för_tillbyggnad_och_ombyggnad_av_i_huset_huddinge",
+  "building": "I-huset (Infektionshuset) at Huddinge Hospital; the procurement covers its extension and renovation.",
+  "kind": "health",
+  "buyer": "Locum AB",
+  "notice": "682480-2026",
+  "completion": "2031-01-15",
+  "window_v2": [
+   "2030-01-15",
+   "2031-01-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Den nya tillbyggnaden planeras vara färdig innan sommaren 2030, och hela projektet beräknas stå klart i början av 2031.",
+  "source_url": "https://socialdemokraternaistockholm.se/stockholm/nyheter/artiklar/2026-05-21-region-stockholm-pandemirustar-infektionshuset-i-huddinge",
+  "ted_check": {
+   "token": "samverkansentreprenad",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "skolfastigheter_i_stockholm_aktiebolag_sisab__winquists_väg_24_ny_förskola",
+  "building": "New preschool at Winquists väg 24, Bromstens Gård 1, kvarteret Tora",
+  "kind": "preschool",
+  "buyer": "Skolfastigheter i Stockholm Aktiebolag (SISAB)",
+  "notice": "795738-2026",
+  "completion": "2029-01-15",
+  "window_v2": [
+   "2028-01-15",
+   "2029-01-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Inflyttning beräknas ske vid årsskiftet 2028/2029 för att påbörja verksamheten vårterminen 2029.",
+  "source_url": "https://vaxer.stockholm/projekt/bromsten/etapp-1---bromstensstaden",
+  "ted_check": {
+   "token": "winquists",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "serviceförvaltningen_sef__hammars_park_förskola",
+  "building": "Hammars Park förskola",
+  "kind": "preschool",
+  "buyer": "Serviceförvaltningen (SEF)",
+  "notice": "796249-2026",
+  "completion": "2028-11-01",
+  "window_v2": [
+   "2027-11-01",
+   "2028-11-01"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Planerad byggstart 2027-02-15 och färdigställande 2028-11-01.",
+  "source_url": "https://www.hellotender.eu/sv/upphandlingar/hammars-park-forskola-796249-2026",
+  "ted_check": {
+   "token": "hammars",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "örnsköldsviks_kommun_uppdrag_björnaskolan_och_björna_simhall",
+  "building": "Björnaskolan and Björna simhall — school renovation and extension, plus swimming-hall renovation",
+  "kind": "school",
+  "buyer": "Örnsköldsviks kommun",
+  "notice": "827534-2026",
+  "completion": "2028-09-15",
+  "window_v2": [
+   "2027-09-15",
+   "2028-09-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Skolstart i de nybyggda lokalerna är planerad till hösten 2028.",
+  "source_url": "https://via.tt.se/pressmeddelande/4524848/media-halsas-valkomna-till-informationstraff-om-bjornaskolans-ombyggnation?lang=sv&publisherId=1010168",
+  "ted_check": {
+   "token": "björnaskolan",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ }
+]

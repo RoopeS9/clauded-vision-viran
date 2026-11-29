@@ -2,8 +2,8 @@
  "scored_on": "2026-11-29",
  "rule": "forecasts/ledger.py (docstring)",
  "tally": {
-  "open": 141,
-  "open (read by hand)": 23
+  "open": 191,
+  "open (read by hand)": 24
  },
  "rows": [
   {
@@ -572,6 +572,312 @@
   },
   {
    "id": "fi_open_windows_vantaan_kivimaen_koulu_2a35",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_borås_stad_bäckängsgymnasiet_campus_om_och_tillbyggnad",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_uppsala_kommun_skolfastigheter_ab_gamla_uppsala_nya_skola",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_järfälla_kommun_berghem_ny_skola_och_idrottshall",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_eskilstuna_kommunfastigheter_aktiebolag_räddningsstation_syd_partnering",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_ljusdals_kommun_totalentreprenad_om_och_tillbyggnad_särskilt_boende_källbacka_lj",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_hebyfastigheter_ab_totalentreprenad_tallgårdens_äldreboende_östervåla",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_tjörns_bostads_ab_nybyggnation_av_bleketskolan_efg_tjörn_rönnäng_1_476",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_norrköpings_kommun_vilbergsskolan_nybyggnation_av_skola_samt_idrottshall",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_telge_inköp_ab_ti_2025_1001_nybyggnation_förskola_igelsta",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_västra_götalandsregionen_om_och_tillbyggnation_fristads_folkhögskola",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_uppsala_kommun_skolfastigheter_ab_bälinge_nya_skola",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_norrköpings_kommun_upphandling_av_hyresvärd_lss_gruppbostad_i_norrköpings_kommun",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_umeå_kommun_nybyggnad_umeå_östra_brandstation",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_serviceförvaltningen_sef__ombyggnad_till_förskola_fastighet_kranen_7",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_göteborgs_stad_stadsfastighetsförvaltningen_lundenskolan_lokalanpassning",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_region_västmanland_nytt_akutsjukhus_västerås_etapp_2_byggnad_95",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_region_kalmar_län_partnering_om_och_tillbyggnad_av_hus_07_västerviks_sjukhus_",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_tranemo_kommun_nybyggnation_vård_och_omsorgsboende_solbacken",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_stadsfastighetsförvaltningen_smörslottsgatan_69_förskola_nybyggnad",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_göteborgs_stad_stadsfastighetsförvaltningen_ryaskolan_f_6_ombyggnad_hus_a_och_öv",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_östersunds_kommun_säbo_solliden_nybyggnad_särskilt_boende_karlslund_2_1_östersun",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_borås_stad_trandaredskolan_ombyggnad",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_ab_edethus_gossagården_nybyggnad_av_skola",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_tierpsbyggen_ab_söderfors_brandstation_nybyggnad",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_sandvikens_kommun_björkbacken_särskilt_boende_om_och_tillbyggnad",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_inköpssamverkan_motala_vätternskolan_ekön_6",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_grums_kommun_partnering_byggnation_aktivitetshall_och_idrottshallar_samt_renover",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_svedala_exploaterings_aktiebolag_svedab_byte_av_oljepannor_till_värmepumpar_i_kl",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_stadsfastighetsförvaltningen_gamla_tumlehedsvägen_anpassning_till_förskola_och_l",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_region_norrbotten_2025_regionens_nya_sjukhus_i_kiruna_rnsik_",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_helsingborgs_stad_ättekulla_förskola",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_järfälla_kommun_fastebolskolan_om_och_tillbyggnad",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_kristianstads_kommun_spängerskolan",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_uppsala_kommun_skol_och_omsorgsfastigheter_ab_renovering_pluggparadiset_storvret",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_västra_götalandsregionen_vf_östra_sjukhuset_byggnad_4258_nytt_bup_hus",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_region_gävleborg_om_och_tillbyggnation_hus_1_och_2_västerbergs_folkhögskola",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_serviceförvaltningen_sef__mölledalsskolan_ombyggnad_för_ny_skola_inklusive_nya_b",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_mölndals_stad_sörgårdsskolan_om_och_tillbyggnad",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_båstads_kommun_strandängsskolan_om_tillbyggnad_f_6",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_skolfastigheter_i_stockholm_aktiebolag_sisab__lillholmsskolan_ombyggnad_hus_a",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_region_örebro_län_förhandlat_förfarande_varberga_vårdcentral",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_hallstahammars_kommun_nibbleskolan_nybyggnation",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_värnamo_kommun_rot_projekt_huvudbyggnad_a_finnvedens_gymnasium_med_partnering_so",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_norrköpings_kommun_upphandling_av_hyresvärd_lss_gruppbostad_i_norrköpings_kommun",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_stadsfastighetsförvaltningen_kålltorpsskolan_ny_och_reinvestering",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_helsingborgs_stad_björka_lss_barnboende",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_umeå_kommun_nybyggnad_av_f_3_skola_och_6_avdelningsförskola_stöcke",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_locum_ab_samverkansentreprenad_för_tillbyggnad_och_ombyggnad_av_i_huset_huddinge",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_skolfastigheter_i_stockholm_aktiebolag_sisab__winquists_väg_24_ny_förskola",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_serviceförvaltningen_sef__hammars_park_förskola",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "se_örnsköldsviks_kommun_uppdrag_björnaskolan_och_björna_simhall",
    "verdict": "open",
    "match": null,
    "error": null

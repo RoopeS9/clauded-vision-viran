@@ -120,9 +120,18 @@ def build() -> int:
 
 
 def _ted(query: str, fields: list[str]) -> list[dict]:
-    req = urllib.request.Request(TED, data=json.dumps({"query": query, "fields": fields, "limit": 100}).encode(), method="POST",
-                                 headers={"Content-Type": "application/json"})
-    return json.loads(urllib.request.urlopen(req, timeout=120).read()).get("notices", [])
+    import time
+    import urllib.error
+    for attempt in range(6):                       # TED answers 429 under load: back off and retry
+        req = urllib.request.Request(TED, data=json.dumps({"query": query, "fields": fields, "limit": 100}).encode(), method="POST",
+                                     headers={"Content-Type": "application/json"})
+        try:
+            return json.loads(urllib.request.urlopen(req, timeout=120).read()).get("notices", [])
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 5:
+                raise
+            time.sleep(2 ** attempt * 3)
+    return []
 
 
 def find(row: dict) -> dict | None:
