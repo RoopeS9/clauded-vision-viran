@@ -81,15 +81,38 @@ def quote_checks(ev_files: list[str]) -> list[dict]:
     return out
 
 
+FURN_ANY = re.compile(r"kalust|huonekalu|möbler|möbel|inredning|furniture|furnishing", re.I)
+
+
+def other_language(ids: list[str], since: dt.date, seen: set) -> list[dict]:
+    """Hilma's index has no Finnish title for notices published only in Swedish or English, so the furniture title filter misses them
+    (found by the coach session on the BioParts calls). Read those notices' own titles from the eForms XML, in any language."""
+    from eval_v3 import pipeline as P
+    out = []
+    for bid in ids:
+        for n in P.buyer_notices(bid, TODAY.isoformat(), "furniture"):          # the buyer's CPV 39 notices
+            if n["id"] in seen or (n.get("titleFi") or "").strip() or (n.get("datePublished") or "")[:10] < since.isoformat():
+                continue
+            x = P.fetch_notice_xml(n["id"].split("-")[1]) if n["id"].startswith("EF-") else None
+            names = re.findall(r"<cac:ProcurementProject>.*?<cbc:Name languageID=\"\w+\">(.*?)</cbc:Name>", x or "", re.S)
+            descs = re.findall(r"<cac:ProcurementProject>.*?<cbc:Description languageID=\"\w+\">(.*?)</cbc:Description>", x or "", re.S)
+            title = (names or [""])[0]
+            if FURN_ANY.search(title) and not re.search(r"ulkokalust|outdoor|utemöbl", title, re.I):
+                out.append(dict(n, titleFi=title + " [title from the notice XML]", descriptionFi=" ".join(descs)[:2000]))
+                seen.add(n["id"])
+    return out
+
+
 def hilma_check(ids: list[str], since: dt.date, tokens: list[str]) -> dict:
     from eval_v3 import coverage as C
     from eval_v3 import pipeline as P
     notes = C.own_notices(ids, TODAY.isoformat(), "furniture") if ids else []
+    notes = notes + other_language(ids, since, {n["id"] for n in notes})
     recent = [n for n in notes if (n.get("datePublished") or "")[:10] >= since.isoformat()]
     hits = [{"date": n["datePublished"][:10], "type": n.get("mainType"), "title": (n.get("titleFi") or "")[:120], "url": P.notice_url(n),
              "names_project": any(t in ((n.get("titleFi") or "") + " " + (n.get("descriptionFi") or "")).lower() for t in tokens)}
             for n in recent]
-    return {"query": f"Hilma furniture notices (CPV 39 + furniture filter) by business IDs {ids}, published {since}..{TODAY}",
+    return {"query": f"Hilma furniture notices (CPV 39 + furniture filter, plus CPV 39 notices without a Finnish title read from their XML) by business IDs {ids}, published {since}..{TODAY}",
             "n": len(hits), "naming_project": [h for h in hits if h["names_project"]], "hits": hits}
 
 
