@@ -116,6 +116,19 @@
   status: tested
   evidence: "Forward test, rule fixed before the run (sources/forward_money/): 39 of 102 funded rows published a TED call naming their number (38%, floor), 1 of 155 unfunded; first call a median 127 days after the list; 719 calls. Hit-rate pass line (50%) failed, lead pass line (90 days) passed."
 
+- id: eu_ted_result_no_winner
+  country: EU
+  family: expiry                   # the old need is still open: closest to Expiry; a "Failure" family was tested and not admitted
+  source_type: procurement_notice
+  holds: "a result notice in which a lot closed with no winner, with the stated reason (no offers, all rejected, no funds)"
+  reach: "TED API v3, result notices with winner-selection-status = clos-nw"
+  date_field: publication-date
+  key: buyer identifier + 5-digit product code
+  cues: []
+  feeds: []
+  status: tested
+  evidence: "Rule fixed before the run (sources/failed_tender/): 868 of 1,282 came back within a year (68%), but so did 557 of 1,097 with a winner (51%): 1.33 times, pass line 1.5, FAILED. Median 43 days. Hand read of 8: 3 same purchase, 2 different, 3 cannot tell. Not used for forecasts."
+
 # ---------------------------------------------------------------- Finland (what the furniture work used; counts = evidence records in cases/)
 - id: fi_hilma
   country: FI

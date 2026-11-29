@@ -3,12 +3,12 @@
 Everything here is on branch `claude/eager-rubin-rqejup`. Numbers are from the night of 28–29 Nov 2026 and are **development
 numbers** unless a line says "rule fixed before the run".
 
-## In six lines
+## In seven lines
 
 1. **The framework holds on data.** Of 60 random tenders that state a reason, 52 name one of the four families (Money, Change,
    Expiry, Intent). Lab equipment is the Money industry (21% grant-funded); furniture and medical are led by Expiry.
 2. **A source is defined by walking back from finished tenders**, not by guessing: read the cause off the tender, find where it
-   was first public, admit the source only if a machine can reach it, date it and check its quotes. Fourteen sources are in the registry.
+   was first public, admit the source only if a machine can reach it, date it and check its quotes. Fifteen sources are in the registry.
 3. **A grant is a shopping list.** University of Oulu, BioParts: seven instruments listed, four tendered naming the grant, three
    registered as forecasts. Across Finland a grant page was public at least 90 days ahead for 24 of 263 lab-equipment calls.
 4. **The same thing shows in another country.** Poland: 39 of 102 funded hospital projects published tenders printing their grant
@@ -17,6 +17,8 @@ numbers** unless a line says "rule fixed before the run".
    word for word, showed the cause months earlier. Upper range about 40%.
 6. **Two tests did not have enough cases yet** (the grant number as a building's ID across the EU, and Croatian schools). They are
    reported as not powered; 64 Croatian school forecasts will score themselves.
+7. **A fifth reason was tested and not admitted.** "A tender that found no winner comes back": 68% did within a year, but so did
+   51% of tenders that found a winner (1.33 times; our line was 1.5). It stays out of the forecasts (`failed_tender/RESULTS.md`).
 
 Everything below gives the tables, the rules and the limits. Tests for the rules: `python -m pytest -q sources/tests`.
 
