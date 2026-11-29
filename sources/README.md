@@ -144,6 +144,11 @@ What this does and does not show:
 - 22 of 45 accepted traces failed the hand check: 8 had no date in the quote, 6 were programme-level dates (not the buyer's
   grant), 4 uncertain matches, 2 where the "source" was the tender itself, 1 duplicate, 1 where the grant came after the call.
   The rule alone is not enough; the hand check stays in the process until a stricter rule replaces it.
+- **Can a rule replace the hand check? Not yet** (`results/money_rule_v2_vs_hand.json`, tried after the runs). "Date in the quote,
+  source is not the tender, no duplicates" keeps 20 of the 23 good traces but also 9 the hand check set aside (69% right). Adding
+  "the quote names the buyer or the grant number" keeps 9 good and 2 bad and drops 14 good ones. What still needs a reader is one
+  question: is this the buyer's own grant, or the programme it belongs to? At a thousand clients that reader has to be a second
+  model call with its own test; tonight it was a person.
 - 37 of 83 found records could still not be matched word for word, even with the rendering fetcher. They are leads, not counted.
 - Poland is 11 of the 23.
 
