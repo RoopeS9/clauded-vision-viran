@@ -1,0 +1,19 @@
+{
+ "unit_id": "kuopion_saarikellon_paivakoti_d36e",
+ "split": "test",
+ "population_date": "2026-10-19",
+ "population_basis": "web: opening stated by the city",
+ "status": "COMPLETED",
+ "opened_on": "2026-10-19",
+ "raw": {
+  "quote": "Päiväkoti aloitti toimintansa 19.10.2026.",
+  "names_building": "yes",
+  "opened_on": "2026-10-19",
+  "source_url": "https://www.kuopio.fi/kuopionkaupunki/tilapalvelut/hankkeet-2/saarikellon-paivakodin-hanke",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.kuopio.fi/kuopionkaupunki/tilapalvelut/hankkeet-2/saarikellon-paivakodin-hanke/",
+ "run_id": "trun_eb6e96ee161b44cda0ab31eda04fdd5b",
+ "seconds": 41.5
+}

@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t4_vanha_vaasan_sairaala",
+ "split": "train",
+ "population_date": "2025-11-30",
+ "population_basis": "stated completion in held-out case evidence ()",
+ "status": "COMPLETED",
+ "opened_on": "2026-02",
+ "raw": {
+  "quote": "Hanke valmistui aikataulussa ja budjetissa loppuvuodesta 2025, ja tilat otettiin käyttöön helmikuussa 2026.",
+  "names_building": "yes",
+  "opened_on": "2026-02",
+  "source_url": "https://www.senaatti.fi/ajankohtaista/uutiset/vanhan-vaasan-sairaalan-uusi-oikeuspsykiatrinen-rakennus-valmistui-potilaspaikkojen-maara-kasvaa",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.senaatti.fi/ajankohtaista/uutiset/vanhan-vaasan-sairaalan-uusi-oikeuspsykiatrinen-rakennus-valmistui-potilas",
+ "run_id": "trun_eb6e96ee161b44cd853f97d6c0ef7692",
+ "seconds": 64.7
+}

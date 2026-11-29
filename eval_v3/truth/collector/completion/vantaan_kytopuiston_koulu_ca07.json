@@ -1,0 +1,19 @@
+{
+ "unit_id": "vantaan_kytopuiston_koulu_ca07",
+ "split": "train",
+ "population_date": "2025-06-12",
+ "population_basis": "eForms contract period: DurationMeasure from publication date (weak)",
+ "status": "COMPLETED",
+ "opened_on": "",
+ "raw": {
+  "quote": "Kytöpuiston koulun peruskorjaus ja laajennus on valmistunut, ja koulu on palannut omiin tiloihinsa keväällä.",
+  "names_building": "yes",
+  "opened_on": "",
+  "source_url": "https://www.vantaa.fi/fi/ajankohtaista/uutinen/vantaa-investoi-kouluihin-hyvat-tilat-oppilaille",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.vantaa.fi/fi/ajankohtaista/uutinen/vantaa-investoi-kouluihin-hyvat-tilat-oppilaille",
+ "run_id": "trun_eb6e96ee161b44cd8fb0520e9e68a2b5",
+ "seconds": 69.2
+}

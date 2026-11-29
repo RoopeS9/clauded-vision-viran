@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_konepajan_lukion_6239",
+ "split": "train",
+ "population_date": "2025-07-31",
+ "population_basis": "stated in eForms notice text (month precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Tilat valmistuivat kesän 2025 alussa.",
+  "names_building": "yes",
+  "opened_on": "2025-06",
+  "source_url": "https://www.ncc.fi/projektit/konepajan-lukio-ja-aikuislukio-helsinki",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://www.ncc.fi/projektit/konepajan-lukio-ja-aikuislukio-helsinki/",
+ "run_id": "trun_eb6e96ee161b44cdb776398c49f3b25f",
+ "seconds": 45.8
+}

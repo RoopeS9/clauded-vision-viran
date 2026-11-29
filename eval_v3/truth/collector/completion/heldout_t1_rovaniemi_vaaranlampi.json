@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t1_rovaniemi_vaaranlampi",
+ "split": "train",
+ "population_date": "2025-08-31",
+ "population_basis": "stated completion in held-out case evidence (month)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Koulu, iltapäiväkerhon tilat ja nuorisotila otetaan käyttöön keskiviikkona 6.8.",
+  "names_building": "yes",
+  "opened_on": "2025-08-06",
+  "source_url": "https://www.rovaniemi.fi/news/Kaksi-uutta-monitoimitaloa-avaa-ovensa-Rovaniemella--/34981/af22448a-9bf7-4bc6-a649-6d1c6cd64851",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://www.rovaniemi.fi/news/Kaksi-uutta-monitoimitaloa-avaa-ovensa-Rovaniemella--/34981/af22448a-9bf7-4bc6-a649-6d1c6c",
+ "run_id": "trun_eb6e96ee161b44cd80ef6a9d6907c046",
+ "seconds": 70.2
+}

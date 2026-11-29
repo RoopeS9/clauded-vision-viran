@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t1_pori_itaporin_paivakoti",
+ "split": "train",
+ "population_date": "2025-11-30",
+ "population_basis": "stated completion in held-out case evidence (month)",
+ "status": "COMPLETED",
+ "opened_on": "2026-01",
+ "raw": {
+  "quote": "Päiväkoti piha-alueineen valmistuu marraskuussa 2025 ja otetaan käyttöön tammikuussa 2026.",
+  "names_building": "yes",
+  "opened_on": "2026-01",
+  "source_url": "https://www.pori.fi/uutinen/etusivun-uutiset/ahlaisten-monitoimitalon-ja-ita-porin-paivakodin-rakennushankkeet-etenevat-aikataulussa/16/04/2025",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.pori.fi/uutinen/etusivun-uutiset/ahlaisten-monitoimitalon-ja-ita-porin-paivakodin-rakennushankkeet-etenevat-",
+ "run_id": "trun_eb6e96ee161b44cd8039a8f59a97450f",
+ "seconds": 75.1
+}

@@ -1,0 +1,19 @@
+{
+ "unit_id": "kuopion_riistaveden_yhtenaiskoulu_ad5d",
+ "split": "test",
+ "population_date": "2023-08-31",
+ "population_basis": "web: opening stated by the city",
+ "status": "COMPLETED",
+ "opened_on": "2023-08-10",
+ "raw": {
+  "quote": "Uusi kirjasto avataan Riistaveden monitoimijatalossa 10.8.2023 osoitteessa Koulutie 12.",
+  "names_building": "yes",
+  "opened_on": "2023-08-10",
+  "source_url": "https://www.kuopio.fi/2023/05/25/riistaveden-kirjasto-kiinni-26-6-9-8-23-muuton-takia/",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.kuopio.fi/2023/05/25/riistaveden-kirjasto-kiinni-26-6-9-8-23-muuton-takia/",
+ "run_id": "trun_eb6e96ee161b44cdb6e7c142b8203299",
+ "seconds": 68.6
+}

@@ -1,0 +1,19 @@
+{
+ "unit_id": "ruokolahden_hyvinvointiasema_41be",
+ "split": "test",
+ "population_date": "2026-09-02",
+ "population_basis": "eForms contract period: StartDate + DurationMeasure",
+ "status": "COMPLETED",
+ "opened_on": "2026-08-05",
+ "raw": {
+  "quote": "Ruokolahden hyvinvointiaseman vastaanottopalvelut avautuvat keskiviikkona 5.8.2026 uudessa kiinteistössä osoitteessa Rasilantie 61.",
+  "names_building": "yes",
+  "opened_on": "2026-08-05",
+  "source_url": "https://www.ekhva.fi/2026/07/ruokolahden-hyvinvointiaseman-vastaanotot-avautuvat-uusissa-tiloissa-5-8-lisaa-palveluita-kayttoon-elokuun-aikana",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.ekhva.fi/2026/07/ruokolahden-hyvinvointiaseman-vastaanotot-avautuvat-uusissa-tiloissa-5-8-lisaa-palveluita-k",
+ "run_id": "trun_eb6e96ee161b44cdbd848fe862b42cba",
+ "seconds": 74.2
+}

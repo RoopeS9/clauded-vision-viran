@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t2_liminga_koulukoti",
+ "split": "train",
+ "population_date": "2025-08-31",
+ "population_basis": "stated completion in held-out case evidence ()",
+ "status": "COMPLETED",
+ "opened_on": "2025-08",
+ "raw": {
+  "quote": "Limingan koulutuskeskuksen noin 3 000-neliöinen päärakennus on valmistunut aikataulun mukaisesti elokuun lopussa.",
+  "names_building": "yes",
+  "opened_on": "2025-08",
+  "source_url": "https://www.rantalakeus.fi/limingan-koulukodin-uusi-paarakennus-valmistui-ali/11760926",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.rantalakeus.fi/limingan-koulukodin-uusi-paarakennus-valmistui-ali/11760926",
+ "run_id": "trun_eb6e96ee161b44cd945c82ba8745bf21",
+ "seconds": 37.7
+}

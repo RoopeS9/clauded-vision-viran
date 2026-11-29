@@ -1,0 +1,19 @@
+{
+ "unit_id": "isonkyron_isonkyron_hoivaosaston_a744",
+ "split": "train",
+ "population_date": "2023-09-29",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Puolitoista vuotta kestänyt vaiheistettu investointihanke, Palvelukeskuksen hoivaosaston muutos tehostetun palveluasumisen yksiköksi, valmistui vuoden 2023 lopussa.",
+  "names_building": "yes",
+  "opened_on": "2023-12",
+  "source_url": "https://isokyro.fi/tiedostopankki/3720/Tilinpaatos-2023-khall-25.3.24_allekirjoitettu-ja-tarkastettu.pdf",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://isokyro.fi/tiedostopankki/3720/Tilinpaatos-2023-khall-25.3.24_allekirjoitettu-ja-tarkastettu.pdf",
+ "run_id": "trun_eb6e96ee161b44cda7375a13a78dcde2",
+ "seconds": 33.4
+}

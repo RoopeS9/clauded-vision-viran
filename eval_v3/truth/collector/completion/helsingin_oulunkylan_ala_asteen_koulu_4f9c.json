@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_oulunkylan_ala_asteen_koulu_4f9c",
+ "split": "train",
+ "population_date": "2024-05-31",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Kaupungin omistukseen valmistui vuonna 2025 kuusi uutta päiväkotia ja neljässä kaupungin päiväkodissa valmistui laaja perusparannus.",
+  "names_building": "yes",
+  "opened_on": "2025-08",
+  "source_url": "https://www.hel.fi/fi/uutiset/vuonna-2025-valmistui-kuusi-uutta-ja-nelja-peruskorjattua-paivakotia-ajatuksia-uuden-paivakodin",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetch failed: HTTPError: HTTP Error 403: Forbidden",
+ "run_id": "trun_eb6e96ee161b44cdb7b94b8ecc174ff5",
+ "seconds": 91.4
+}

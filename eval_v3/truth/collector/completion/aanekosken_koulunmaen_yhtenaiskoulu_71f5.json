@@ -1,0 +1,19 @@
+{
+ "unit_id": "aanekosken_koulunmaen_yhtenaiskoulu_71f5",
+ "split": "train",
+ "population_date": "2024-12-17",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2025-08",
+ "raw": {
+  "quote": "Uusi C-rakennus on valmistunut elokuussa 2025.",
+  "names_building": "yes",
+  "opened_on": "2025-08",
+  "source_url": "https://www.aanekoski.fi/kasvatus-ja-koulutus/perusopetus-ja-koulut/koulujen-esittely/koulunmaen-yhtenaiskoulu",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.aanekoski.fi/kasvatus-ja-koulutus/perusopetus-ja-koulut/koulujen-esittely/koulunmaen-yhtenaiskoulu",
+ "run_id": "trun_eb6e96ee161b44cd94db07a68118d97d",
+ "seconds": 79.2
+}

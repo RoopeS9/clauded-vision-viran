@@ -1,0 +1,19 @@
+{
+ "unit_id": "kuopion_pirtin_koulu_ca18",
+ "split": "test",
+ "population_date": "2026-08-12",
+ "population_basis": "web: opening/handover stated by the city",
+ "status": "COMPLETED",
+ "opened_on": "2026-08-12",
+ "raw": {
+  "quote": "Kuopion uusi Pirtin koulu aloittaa toimintansa lukuvuoden käynnistyessä 12.8.2026.",
+  "names_building": "yes",
+  "opened_on": "2026-08-12",
+  "source_url": "https://www.kuopio.fi/2026/08/11/uusi-pirtin-koulu-avaa-ovensa-oppilaille",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.kuopio.fi/2026/08/11/uusi-pirtin-koulu-avaa-ovensa-oppilaille/",
+ "run_id": "trun_eb6e96ee161b44cda47cf9aa29e3b368",
+ "seconds": 57.5
+}

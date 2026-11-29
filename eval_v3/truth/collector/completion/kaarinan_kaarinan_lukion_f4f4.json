@@ -1,0 +1,19 @@
+{
+ "unit_id": "kaarinan_kaarinan_lukion_f4f4",
+ "split": "test",
+ "population_date": "2026-08-25",
+ "population_basis": "eForms contract period: DurationMeasure from publication date (weak)",
+ "status": "NOT_YET",
+ "opened_on": "2027-08",
+ "raw": {
+  "quote": "Koulutyö korjatussa lukiorakennuksessa alkaa arviolta syyslukukaudella 2027.",
+  "names_building": "yes",
+  "opened_on": "2027-08",
+  "source_url": "https://kaarina.fi/fi/asuminen-ja-ymparisto/rakentaminen/kaupunki-rakentaa",
+  "status": "NOT_YET"
+ },
+ "verified": true,
+ "verify_note": "fetched https://kaarina.fi/fi/asuminen-ja-ymparisto/rakentaminen/uudisrakentaminen-ja-peruskorjauskohteet",
+ "run_id": "trun_eb6e96ee161b44cd9768f83bd15b9f6d",
+ "seconds": 60.5
+}

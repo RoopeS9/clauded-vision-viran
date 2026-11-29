@@ -1,0 +1,19 @@
+{
+ "unit_id": "vantaan_jokiniemen_yhtenaiskoulu_0ae5",
+ "split": "train",
+ "population_date": "2023-12-13",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Valkoisen talon rakennustyöt kestävät vuoden 2022 loppuun ja tilat otetaan koulukäyttöön tammikuussa 2023.",
+  "names_building": "yes",
+  "opened_on": "",
+  "source_url": "https://www.vantaa.fi/sites/default/files/document/Sis%C3%A4ilma_Jokiniemi_Nettiin%20Tiedote%20Jokiniemen%20koulu%2030.9.2021.pdf",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://www.vantaa.fi/sites/default/files/document/Sis%C3%A4ilma_Jokiniemi_Nettiin%20Tiedote%20Jokiniemen%20koulu%2030.9",
+ "run_id": "trun_eb6e96ee161b44cd9335dc0ac90c25b8",
+ "seconds": 129.9
+}

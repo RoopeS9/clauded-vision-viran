@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t3_siilinjarvi_ahmo",
+ "split": "train",
+ "population_date": "2025-12-31",
+ "population_basis": "stated completion in held-out case evidence (year (phase 1))",
+ "status": "COMPLETED",
+ "opened_on": "",
+ "raw": {
+  "quote": "Ahmon koulukeskus on otettu käyttöön 1. vaiheen osalta 2025 ja 2. vaihe valmistuu 2027.",
+  "names_building": "yes",
+  "opened_on": "",
+  "source_url": "https://www.sweco.fi/ajankohtaista/uutiset/palkitussa-ahmon-koulukeskuksen-rakentamisessa-hyodynnetaan-elinkaarimallia/",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.sweco.fi/ajankohtaista/uutiset/palkitussa-ahmon-koulukeskuksen-rakentamisessa-hyodynnetaan-elinkaarimallia/",
+ "run_id": "trun_eb6e96ee161b44cdb75cc335a246fa3f",
+ "seconds": 127.8
+}

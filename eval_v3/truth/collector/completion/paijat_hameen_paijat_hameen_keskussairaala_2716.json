@@ -1,0 +1,19 @@
+{
+ "unit_id": "paijat_hameen_paijat_hameen_keskussairaala_2716",
+ "split": "train",
+ "population_date": "2023-08-31",
+ "population_basis": "stated in eForms notice text (day precision)",
+ "status": "NOT_YET",
+ "opened_on": "",
+ "raw": {
+  "quote": "Rakennustyömaa käynnistyi keväällä 2024, ja rakennus valmistuu vaiheittain käyttöönotettavaksi kevättalvella 2029.",
+  "names_building": "yes",
+  "opened_on": "",
+  "source_url": "https://paijatha.fi/tiedote/sairaalarakennuksen-uusin-osa-saavutti-harjakorkeuden",
+  "status": "NOT_YET"
+ },
+ "verified": true,
+ "verify_note": "fetched https://paijatha.fi/tiedote/sairaalarakennuksen-uusin-osa-saavutti-harjakorkeuden/",
+ "run_id": "trun_eb6e96ee161b44cdbf17dfa44c6e345d",
+ "seconds": 92.7
+}

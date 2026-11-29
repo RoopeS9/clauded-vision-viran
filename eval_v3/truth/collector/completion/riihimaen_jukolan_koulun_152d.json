@@ -1,0 +1,19 @@
+{
+ "unit_id": "riihimaen_jukolan_koulun_152d",
+ "split": "train",
+ "population_date": "2025-05-30",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "1990",
+ "raw": {
+  "quote": "Jukola-talo (Palojoentie 2) on otettu käyttöön 1990 ja peruskorjattu 2005.",
+  "names_building": "yes",
+  "opened_on": "1990",
+  "source_url": "https://www.riihimaki.fi/opi-ja-kasvata/perusopetus/koulut/patastenmaen-koulu/",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.riihimaki.fi/opi-ja-kasvata/perusopetus/koulut/patastenmaen-koulu/",
+ "run_id": "trun_eb6e96ee161b44cd82b10c0732cc83f7",
+ "seconds": 86.5
+}

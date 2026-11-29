@@ -397,6 +397,60 @@ def string_buyer_df(rows):
     return {k: len(v) for k, v in seen.items()}
 
 
+# --- READABLE rule (the frozen matcher if the strict one fails the precision gate) ------------------------------------
+ADDRESS_RE = re.compile(
+    r"(?i:\b(?:str\.|straße|strasse|allee|gasse|rue|avenue|boulevard|bd|chemin|via|viale|piazza|largo|corso|calle|"
+    r"avda|avenida|rua|gatan|vägen|gata|vej|gade|veien|katu|ulica|ul\.|cesta|straat|laan|plein|street|road|lane|"
+    r"cedex|postbox|postboks|box)\b)|\b\d{4,5}\s+[A-ZÄÖÜÅ][a-zäöüåéèß]+|\b[A-Z]{1,2}-\d{3,5}\b|"
+    r"\b[^\W\d_]+(?:straße|strasse|gatan|vägen|vej|veien|katu)\b|\bg\.\s*\d")
+JUNK_WORDS = set("deems interested prequalification jaotamine filialo filialas filialai judetean judeţean judetului "
+                 "spitalul spitalului ligonines ligoninės klinikos klinikų orășenesc orasenesc integrado infantil "
+                 "materno integrada municipal municipale municipiul".split())
+CONTACT_RE = re.compile(r"^(?:Herr|Frau|Mr\.?|Mrs\.?|Ms\.?|Mme|M\.|Monsieur|Madame|Sig\.(?:ra)?|Sr\.|Sra\.|"
+                        r"Dott\.(?:ssa)?|Pan|Pani|Hr\.|Fr\.)\s")
+
+
+def sa(w):
+    return strip_accents(w).lower()
+
+
+GENERIC_SA = {sa(w) for w in GENERIC} | {sa(w) for w in JUNK_WORDS}
+
+
+def buyer_excluded(tok, buyer_sa):
+    """A token is one of the buyer's own words if it equals one, or one is a prefix (>= 6 letters) of the other
+    (inflected forms: Gesundheitszentrums / Gesundheitszentrum, Barmherzigen / Barmherzige)."""
+    k = sa(tok)
+    if k in buyer_sa:
+        return True
+    return len(k) >= 6 and any(len(b) >= 6 and (k.startswith(b) or b.startswith(k)) for b in buyer_sa)
+
+
+def is_address(s):
+    return bool(ADDRESS_RE.search(s))
+
+
+def title_strings(strings, project_only=True):
+    """Title-like strings: 2-30 words, not an address; for anchors also describing a building/project."""
+    out = [x for x in strings if 2 <= len(x.split()) <= 30 and not is_address(x) and not CONTACT_RE.match(x)]
+    return project_strings(out) if project_only else out
+
+
+def readable_tokens(strings, exclude_sa=frozenset()):
+    """Building/site tokens of title-like strings: >= 5 letters, capitalised in the text (a name), not generic,
+    clinical, junk, address or excluded (buyer name, city) -- compared without accents."""
+    caps = capitalised_words(strings)
+    out = []
+    for x in strings:
+        for w in tokens_of(x):
+            k = sa(w)
+            if w not in caps or k in GENERIC_SA or buyer_excluded(w, exclude_sa) or k in CLINICAL_SA \
+                    or k in (sa(t) for t in out):
+                continue
+            out.append(w)
+    return out
+
+
 def build_anchors(rows):
     label_map = learn_label_map(rows)
     sdf = string_buyer_df(rows)
@@ -431,6 +485,11 @@ def build_anchors(rows):
                 toks.append(ctok)
         c["tokens"] = toks
         c["city_token"] = cw and max(cw, key=len) or None
+        addr = {sa(w) for x in c["strings"] if is_address(x) for w in tokens_of(x)}
+        excl = frozenset({sa(w) for w in btok} | {sa(w) for w in cw} | addr | {sa(w) for w in common})
+        ts = title_strings(c["strings"])
+        c["title_strings"] = ts
+        c["title_tokens"] = readable_tokens(ts, excl)
     # dedupe: one unit per buyer + family + project (token overlap), keep the earliest award
     groups = collections.defaultdict(list)
     for c in cand:
@@ -469,6 +528,7 @@ def build_anchors(rows):
             "description": desc, "main_cpv": c["main_cpv"], "family": c["family"],
             "duration_months": None, "start": None, "end": None, "completion_estimate": None,
             "project_tokens": c["tokens"], "city_token": c["city_token"], "award_notices_in_unit": k,
+            "title_tokens": c["title_tokens"], "title_strings": [x[:200] for x in c["title_strings"][:15]],
         })
     stats = {"candidates_fetched": len(rows), "family_main_cpv": len(cand), "units": len(anchors),
              "common_tokens_dropped": len(common), "boilerplate_strings": len(boiler)}
@@ -492,28 +552,35 @@ def phrase_for(name):
     return " ".join(p.split())
 
 
-def fetch_buyer_calls(country, name, a, b):
-    """cn-standard notices of one practice buyer with any CPV in 331*/38*, a..b (yyyymmdd). Light fields."""
-    ted.guard_outcome_country(country)
+def _excl(freeze_commit):
+    return "" if freeze_commit else f" AND {ted.EXCLUDE_EXAM}"
+
+
+def fetch_buyer_calls(country, name, a, b, freeze_commit=None):
+    """cn-standard notices of one buyer with any CPV in 331*/38*, a..b (yyyymmdd). Light fields. Practice countries
+    only, unless run_exam.py passes the freeze commit."""
+    ted.guard_outcome_country(country, freeze_commit)
     ph = phrase_for(name)
     if len(ph) < 4:
         return []
     q = (f'buyer-name ~ "{ph}" AND buyer-country IN ({country}) AND classification-cpv IN ({OUTCOME_CPV}) '
-         f"AND notice-type IN (cn-standard) AND publication-date>={a} AND publication-date<={b} AND {ted.EXCLUDE_EXAM}")
-    rows, total = ted.search_all(q, LIGHT, meta={"purpose": "outcome", "country": country}, max_pages=8)
+         f"AND notice-type IN (cn-standard) AND publication-date>={a} AND publication-date<={b}{_excl(freeze_commit)}")
+    meta = {"purpose": "outcome", "country": country, "freeze_commit": freeze_commit}
+    rows, total = ted.search_all(q, LIGHT, meta=meta, max_pages=8, freeze_commit=freeze_commit)
     return rows
 
 
-def fetch_texts(country, pubs):
-    """Text fields for selected practice notices, in batches."""
-    ted.guard_outcome_country(country)
+def fetch_texts(country, pubs, freeze_commit=None):
+    """Text fields for selected notices, in batches (same guard as fetch_buyer_calls)."""
+    ted.guard_outcome_country(country, freeze_commit)
     out = {}
     pubs = sorted(set(pubs))
     for i in range(0, len(pubs), 50):
         chunk = pubs[i:i + 50]
         q = (f"publication-number IN ({' '.join(chunk)}) AND buyer-country IN ({country}) "
-             f"AND classification-cpv IN ({OUTCOME_CPV}) AND {ted.EXCLUDE_EXAM}")
-        rows, _ = ted.search_all(q, TEXT, meta={"purpose": "outcome", "country": country}, max_pages=2)
+             f"AND classification-cpv IN ({OUTCOME_CPV}){_excl(freeze_commit)}")
+        meta = {"purpose": "outcome", "country": country, "freeze_commit": freeze_commit}
+        rows, _ = ted.search_all(q, TEXT, meta=meta, max_pages=2, freeze_commit=freeze_commit)
         for r in rows:
             out[r["publication-number"]] = r
     return out
@@ -546,18 +613,22 @@ def step_anchors():
     return anchors
 
 
-def practice_buyers(anchors):
+def buyers_of(anchors, split="practice"):
     g = collections.defaultdict(list)
     for a in anchors:
-        if a["split"] == "practice":
+        if a["split"] == split:
             g[(a["country"], a["buyer_norm"])].append(a)
     return g
 
 
-def step_fetch_outcomes(anchors, workers=4):
-    """Pass 1 (light fields, one query per practice buyer) and pass 2 (text fields of the buyer's family calls)."""
+def practice_buyers(anchors):
+    return buyers_of(anchors, "practice")
+
+
+def step_fetch_outcomes(anchors, workers=4, split="practice", freeze_commit=None):
+    """Pass 1: light fields, one query per buyer of `split` (exam only with the freeze commit)."""
     from concurrent.futures import ThreadPoolExecutor
-    g = practice_buyers(anchors)
+    g = buyers_of(anchors, split)
     jobs = []
     for (country, bn), al in g.items():
         ds = [pdate(a["published"]) for a in al]
@@ -567,7 +638,9 @@ def step_fetch_outcomes(anchors, workers=4):
     res = {}
     def run(j):
         try:
-            return j, fetch_buyer_calls(j[0], j[1], j[2], j[3])
+            return j, fetch_buyer_calls(j[0], j[1], j[2], j[3], freeze_commit)
+        except ted.ExamCountryError:
+            raise
         except Exception as e:
             print("ERR", j[:2], str(e)[:120], flush=True)
             return j, []
@@ -579,6 +652,52 @@ def step_fetch_outcomes(anchors, workers=4):
             if done % 100 == 0:
                 print("pass1", done, len(jobs), ted.STATS, flush=True)
     return res
+
+
+CLINICAL = set("""
+dermatology dermatologie dermatologia oncology oncologie onkologie onkologi oncologia radiology radiologie radiologia
+radiologi röntgen rontgen cardiology cardiologie kardiologie kardiologi cardiologia neurology neurologie neurologi
+pathology pathologie patologie patologi patologia pediatric pediatrics pédiatrie pädiatrie pediatri pediatria
+paediatric surgery surgical chirurgie chirurgia kirurgi kirurgia emergency urgences notaufnahme akutmottagning
+akutmodtagelse intensive intensiv réanimation intensivstation sterile sterilgut sterilisation stérilisation
+sterilcentral sterilization decontamination imaging imagerie bildgebung endoscopy endoskopie endoscopie nuclear
+nuklearmedizin strahlentherapie radiotherapy radiothérapie strålbehandling stralebehandling gynecology gynäkologie
+gynécologie gynekologi obstetrics geburtshilfe obstétrique urology urologie urologi orthopedics orthopädie
+orthopédie ortopedi psychiatry psychiatrie psykiatri anaesthesia anesthesia anästhesie anesthésie anestesi
+laboratory labordiagnostik diagnostics diagnostik diagnostic diagnostique microbiology mikrobiologie microbiologie
+hematology hämatologie hématologie hematologi dialysis dialyse ophthalmology augenheilkunde ophtalmologie
+oftalmologi cardiac cardiaque herzzentrum maternity neonatal neonatology neonatologie newborn kinderklinik
+frauenklinik dental dentaire zahnmedizin clinical clinique klinische klinisk medical medizintechnik equipment
+geräte appareils apparatus utrustning udstyr utstyr laitteet apparatuur instruments instrumente
+somatic interested organised organized safeguard prequalification implementation assignment consists primarily deems
+stage first areas regulations scandinavian
+""".split())
+
+
+CLINICAL_SA = {strip_accents(w).lower() for w in CLINICAL}
+
+
+def buyer_place_tokens(n):
+    """Tokens of every buyer name, buyer city and title town of a notice, plus NUTS-style place labels (short lines
+    of the FT bag that occur in several language entries)."""
+    out = set()
+    for x in buyer_names(n):
+        out |= set(tokens_of(x))
+    for v in (n.get("buyer-city") or {}).values():
+        for x in (v if isinstance(v, list) else [v]):
+            out |= set(tokens_of(x or ""))
+    for ti in (n.get("notice-title") or {}).values():
+        head = (ti or "").split(": ", 1)[0]
+        if "-" in head:
+            out |= set(tokens_of(head.split("-", 1)[1]))
+    ft = ft_by_lang(n)
+    if len(ft) >= 2:
+        langs = sorted(ft)
+        a, b = set(ft[langs[0]].split("\n")), set(ft[langs[1]].split("\n"))
+        for line in a & b:
+            if 1 <= len(line.split()) <= 4 and not re.fullmatch(r"[A-Z_]+", line.strip()):
+                out |= set(tokens_of(line))
+    return out
 
 
 def lang_values(d):
@@ -606,12 +725,12 @@ def call_strings(text_row, drop):
     return clean_strings(text_row, drop), "ft"
 
 
-def step_outcomes(anchors, pass1, workers=4):
+def step_outcomes(anchors, pass1, workers=4, split="practice", freeze_commit=None, out_name="outcomes_practice.json"):
     from concurrent.futures import ThreadPoolExecutor
     anchor_rows = load_anchor_rows()
     all_rows = [r for rows in pass1.values() for r in rows]
     label_map = learn_label_map(all_rows + anchor_rows)
-    g = practice_buyers(anchors)
+    g = buyers_of(anchors, split)
     keep = collections.defaultdict(list)          # (country, buyer_norm) -> [(row, family, main)]
     stats = collections.Counter()
     for key, rows in pass1.items():
@@ -645,7 +764,7 @@ def step_outcomes(anchors, pass1, workers=4):
         by_country[country] += [r["publication-number"] for r, _, _ in lst]
     texts = {}
     with ThreadPoolExecutor(workers) as ex:
-        for res in ex.map(lambda c: fetch_texts(c, by_country[c]), sorted(by_country)):
+        for res in ex.map(lambda c: fetch_texts(c, by_country[c], freeze_commit), sorted(by_country)):
             texts.update(res)
     stats["texts"] = len(texts)
     # boilerplate strings: shared by >= 3 buyers over anchors + practice calls; and short strings repeated in one
@@ -668,6 +787,17 @@ def step_outcomes(anchors, pass1, workers=4):
                 continue
             strs, src = call_strings(t, boiler | rep)
             call_tok[r["publication-number"]] = (strs, src)
+    # call titles for the READABLE rule: eForms title fields, else title-like FT strings that are not addresses
+    call_titles = {}
+    for key, lst in keep.items():
+        for r, fam, mc in lst:
+            t = texts.get(r["publication-number"])
+            if t is None:
+                continue
+            tl = []
+            for k in ("title-proc", "title-lot"):
+                tl += [v for v in lang_values(t.get(k)) if v not in tl]
+            call_titles[r["publication-number"]] = tl or title_strings(call_tok[r["publication-number"]][0], False)
     cdf = collections.Counter()
     for strs, _ in call_tok.values():
         cdf.update(set(tokens_of(" ".join(strs))))
@@ -684,6 +814,7 @@ def step_outcomes(anchors, pass1, workers=4):
             for w in set(tokens_of(" ".join(call_tok.get(r["publication-number"], ([], ""))[0]))):
                 tok_buyers[w].add(key)
     multi_buyer = {w for w, bs in tok_buyers.items() if len(bs) >= MAX_TOKEN_BUYERS}
+    multi_buyer_sa = {sa(w) for w in multi_buyer}
     # tokens in > UBIQ_SHARE of one buyer's calls (>= 5 calls) name the buyer or its site, not a building project
     ubiq = {}
     for key, lst in keep.items():
@@ -692,14 +823,28 @@ def step_outcomes(anchors, pass1, workers=4):
             c = collections.Counter(w for d in docs for w in d)
             ubiq[key] = {w for w, k in c.items() if k > UBIQ_SHARE * len(docs)}
     common_calls |= multi_buyer
-    with open(os.path.join(OUT, "common_call_tokens.json"), "w") as f:
+    with open(os.path.join(OUT, f"common_call_tokens_{split}.json"), "w") as f:
         json.dump(sorted(common_calls), f, ensure_ascii=False)
+    # strict matcher: also drop the buyer's own names (every buyer name on its anchors and calls), its places (buyer
+    # city, TED title town, NUTS labels) and generic clinical / equipment words
+    own = collections.defaultdict(set)
+    rows_by_buyer = collections.defaultdict(list)
+    for n in anchor_rows:
+        rows_by_buyer[((n.get("buyer-country") or [""])[0], norm_buyer((buyer_names(n) or [""])[0]))].append(n)
+    for key, lst in keep.items():
+        rows_by_buyer[key] += [texts[r["publication-number"]] for r, _, _ in lst if r["publication-number"] in texts]
+    for key in keep:
+        for n in rows_by_buyer[key]:
+            own[key] |= buyer_place_tokens(n)
     out = []
     for key, lst in keep.items():
         for a in g[key]:
             ad = pdate(a["published"])
             lo, hi = outcome_window(ad)
             atoks = [t for t in a["project_tokens"] if t not in common_calls and t not in ubiq.get(key, ())]
+            stoks = [t for t in atoks if t not in own[key] and t not in CLINICAL and t != a.get("city_token")]
+            own_sa = {sa(w) for w in own[key]} | {sa(w) for w in ubiq.get(key, ())} | multi_buyer_sa
+            rtoks = [t for t in a.get("title_tokens", []) if not buyer_excluded(t, own_sa)]
             for r, fam, mc in lst:
                 if fam != a["family"]:
                     continue
@@ -710,6 +855,16 @@ def step_outcomes(anchors, pass1, workers=4):
                 text = " ".join(strs)
                 tok = match_tokens(atoks, text)
                 ctx = next((x for x in strs if tok and tok in tokens_of(x)), "") if tok else ""
+                stok = match_tokens(stoks, text)
+                rtitles = call_titles.get(r["publication-number"], [])
+                rtok, rctx = None, ""
+                for t in rtoks:
+                    hit = next((x for x in rtitles if sa(t) in {sa(w) for w in tokens_of(x)}), None)
+                    if hit:
+                        rtok, rctx = t, hit
+                        break
+                actx = next((x for x in a.get("title_strings", []) if rtok and rtok in tokens_of(x)), "") if rtok else ""
+                sctx = next((x for x in strs if stok in tokens_of(x)), "") if stok else ""
                 tl = lang_values((texts.get(r["publication-number"]) or {}).get("title-proc"))
                 title = tl[0] if tl else next((s for s in strs if 2 <= len(s.split()) <= 30), (strs or [""])[0])
                 out.append({"anchor_id": a["anchor_id"], "family": fam, "country": a["country"],
@@ -717,12 +872,17 @@ def step_outcomes(anchors, pass1, workers=4):
                             "main_cpv": mc, "title": title[:300], "ti": (r.get("notice-title") or {}).get("eng"),
                             "lag_months": months_between(ad, d), "named": tok is not None, "matched_token": tok,
                             "city_only": tok is not None and tok == a.get("city_token"), "text_source": src,
-                            "match_context": ctx[:240]})
+                            "match_context": ctx[:240], "named_strict": stok is not None,
+                            "matched_token_strict": stok, "match_context_strict": sctx[:240],
+                            "named_readable": rtok is not None, "matched_token_readable": rtok,
+                            "call_title_readable": rctx[:240], "anchor_title_readable": actx[:240]})
     out.sort(key=lambda x: (x["anchor_id"], x["published"]))
-    with open(os.path.join(OUT, "outcomes_practice.json"), "w") as f:
+    with open(os.path.join(OUT, out_name), "w") as f:
         json.dump(out, f, ensure_ascii=False, indent=0)
     stats["outcome_pairs"] = len(out)
     stats["named_pairs"] = sum(x["named"] for x in out)
+    stats["named_pairs_strict"] = sum(x["named_strict"] for x in out)
+    stats["named_pairs_readable"] = sum(x["named_readable"] for x in out)
     stats["common_call_tokens"] = len(common_calls)
     print("outcomes", dict(stats))
     return out, stats
@@ -738,85 +898,125 @@ def pct(xs, q):
     return round(xs[f] + (xs[c] - xs[f]) * (k - f), 1)
 
 
-def handcheck_sample(outcomes, k=30, seed=20261129):
-    named = [o for o in outcomes if o["named"]]
-    rnd = random.Random(seed)
-    return rnd.sample(named, min(k, len(named)))
+MATCHERS = [("loose", "named", "matched_token"), ("strict", "named_strict", "matched_token_strict"),
+            ("readable", "named_readable", "matched_token_readable")]
+FROZEN_MATCHER = "readable"   # strict failed the precision gate (see power.md); readable is the frozen rule
+FIRST_AUDIT = """cached requests: 1389 (search pages 1389, of which equipment queries 1262; xml 0)
+exam countries: AUT BEL BGR CZE ESP HUN MLT POL SVK
+construction-anchor responses holding an exam-country award notice with an additional 33*/38* CPV: 190 (anchor notices, not outcomes)
+FAIL: 1 equipment requests concern exam countries
+  56e4a5517b2650f044a87e88028c144531fd6f52.json:  response holds exam-country notices ['362440-2026', '363094-2026', '363988-2026']: buyer-name ~ "sihtasutus põhja eesti regionaalhaigla" AND buyer-country IN (EST) AND classification-cpv IN (33100000 38000000) AND notice-type IN (cn-standard) AND publication-date>=20190723 AND publication-date<=20261128
+exit code: 1"""
+
+
+def handcheck_sample(outcomes, k=30, seed=20261129, field="named"):
+    named = [o for o in outcomes if o.get(field)]
+    if len(named) <= k:
+        return named
+    return random.Random(seed).sample(named, k)
+
+
+def _fam_row(anchors, outcomes, fam, field):
+    pa = [a for a in anchors if a["split"] == "practice" and (fam == "all" or a["family"] == fam)]
+    ea = [a for a in anchors if a["split"] == "exam" and (fam == "all" or a["family"] == fam)]
+    ids = {a["anchor_id"] for a in pa}
+    oc = [o for o in outcomes if o["anchor_id"] in ids]
+    nm = [o for o in oc if o.get(field)]
+    rate = len(nm) / len(pa) if pa else 0
+    lags = [o["lag_months"] for o in nm]
+    return dict(pa=len(pa), with_named=len({o["anchor_id"] for o in nm}), named=len(nm), rate=rate, exam=len(ea),
+                exp=len(ea) * rate, med=pct(lags, .5), p10=pct(lags, .1), p90=pct(lags, .9), allcalls=len(oc),
+                with_any=len({o["anchor_id"] for o in oc}))
+
+
+def _hand_table(L, sample, byid, labels, tokf):
+    cell = lambda x: (x or "").replace("|", "/").replace("\n", " ")
+    L.append("| # | label | why | token | lag | anchor (country, buyer, TED, string with the token) | call (TED, string with the token) |")
+    L.append("|---|---|---|---|---|---|---|")
+    for i, s in enumerate(sample, 1):
+        a = byid[s["anchor_id"]]
+        lab, why = labels.get(f"{s['anchor_id']}|{s['publication_number']}", ["?", ""])
+        tok = s.get(tokf)
+        actx = s.get("anchor_title_readable") or next((x for x in a.get("title_strings", []) if tok and tok in tokens_of(x)), a["title"])
+        cctx = s.get("call_title_readable") if tokf.endswith("readable") else s.get("match_context_strict") or s.get("match_context")
+        L.append(f"| {i} | {lab} | {cell(why)} | {tok} | {s['lag_months']} | {a['country']}, {cell(a['buyer_name'])[:35]}, "
+                 f"{a['publication_number']}: {cell(actx)[:120]} | {s['publication_number']}: {cell(cctx)[:140]} |")
 
 
 def step_power(anchors, outcomes, audit_text="", hand=None, notes=""):
     L = []
     byid = {a["anchor_id"]: a for a in anchors}
+    hand = hand or {}
     L.append("# eval_intl power check (practice countries only)\n")
     L.append("Generated by `python -m eval_intl.build power`. Outcomes were fetched **only for practice countries**; "
              "for exam countries only construction award notices (anchors) were fetched.\n")
-    L.append("| family | practice anchors | with >=1 named call | named calls (anchor-call pairs) | named / anchor | "
-             "lag median (m) | lag p10 | lag p90 | all buyer calls | anchors with >=1 call | exam anchors | "
-             "expected exam named calls | clears >= 30 |")
-    L.append("|---|---|---|---|---|---|---|---|---|---|---|---|---|")
     summary = {}
-    for fam in ("health", "lab", "all"):
-        pa = [a for a in anchors if a["split"] == "practice" and (fam == "all" or a["family"] == fam)]
-        ea = [a for a in anchors if a["split"] == "exam" and (fam == "all" or a["family"] == fam)]
-        ids = {a["anchor_id"] for a in pa}
-        oc = [o for o in outcomes if o["anchor_id"] in ids]
-        nm = [o for o in oc if o["named"]]
-        with_named = len({o["anchor_id"] for o in nm})
-        with_any = len({o["anchor_id"] for o in oc})
-        rate = len(nm) / len(pa) if pa else 0
-        exp = len(ea) * rate
-        lags = [o["lag_months"] for o in nm]
-        summary[fam] = dict(pa=len(pa), with_named=with_named, named=len(nm), rate=rate, exam=len(ea), exp=exp,
-                            med=pct(lags, .5), p10=pct(lags, .1), p90=pct(lags, .9), allcalls=len(oc), with_any=with_any)
-        L.append(f"| {fam} | {len(pa)} | {with_named} ({with_named / max(1, len(pa)):.0%}) | {len(nm)} | {rate:.2f} | "
-                 f"{pct(lags, .5)} | {pct(lags, .1)} | {pct(lags, .9)} | {len(oc)} | {with_any} ({with_any / max(1, len(pa)):.0%}) | "
-                 f"{len(ea)} | {exp:.0f} | {'yes' if exp >= 30 else 'NO'} |")
-    L.append("\nLags are months from the anchor (award-notice publication) to the call's publication; the window is "
-             "anchor -12 .. +72 months (capped at 2026-11-28). **Lag from completion: not available** (see below).\n")
-    # named calls only via the city token, and without the city
-    nm_all = [o for o in outcomes if o["named"]]
-    city_only = sum(o["city_only"] for o in nm_all)
-    L.append(f"Named pairs matched only through the buyer-city token: {city_only} of {len(nm_all)}. "
-             f"Without the city token, named / anchor would be "
-             + ", ".join(f"{fam} {sum(1 for o in nm_all if not o['city_only'] and o['family'] == fam) / max(1, summary[fam]['pa']):.2f}"
-                         for fam in ("health", "lab")) + ".\n")
-    # temporal development check and country spread
-    L.append("Temporal check inside practice (named calls per anchor): " + "; ".join(
-        f"{fam} 2016-18 {_rate(anchors, outcomes, fam, '2016', '2018'):.2f} vs 2019-21 {_rate(anchors, outcomes, fam, '2019', '2021'):.2f}"
-        for fam in ("health", "lab")) + ".\n")
+    for name, field, tokf in MATCHERS:
+        summary[name] = {fam: _fam_row(anchors, outcomes, fam, field) for fam in ("health", "lab", "all")}
+    fz = summary[FROZEN_MATCHER]
+    verdict = "clears" if fz["health"]["exp"] >= 30 else "does NOT clear"
+    L.append(f"**Verdict:** with the frozen matcher (`{FROZEN_MATCHER}`) expected exam named calls are "
+             f"health {fz['health']['exp']:.1f}, lab {fz['lab']['exp']:.1f}, all {fz['all']['exp']:.1f}: the protocol's "
+             f">= 30 {verdict}. The loose matcher would clear it but fails on precision.\n")
+    L.append("| matcher | family | practice anchors | with >=1 named call | named calls (pairs) | named / anchor | "
+             "lag median (m) | lag p10 | lag p90 | exam anchors | expected exam named calls | clears >= 30 |")
+    L.append("|---|---|---|---|---|---|---|---|---|---|---|---|")
+    for name, _, _ in MATCHERS:
+        for fam in ("health", "lab", "all"):
+            r = summary[name][fam]
+            L.append(f"| {name} | {fam} | {r['pa']} | {r['with_named']} ({r['with_named'] / max(1, r['pa']):.0%}) | {r['named']} | "
+                     f"{r['rate']:.3f} | {r['med']} | {r['p10']} | {r['p90']} | {r['exam']} | {r['exp']:.1f} | "
+                     f"{'yes' if r['exp'] >= 30 else 'NO'} |")
+    r = summary["loose"]["all"]
+    L.append(f"\nBuyer-level calls (any family-CPV call of the same buyer, the plain secondary metric): {r['allcalls']} "
+             f"anchor-call pairs; {r['with_any']} of {r['pa']} practice anchors ({r['with_any'] / max(1, r['pa']):.0%}) have >= 1; "
+             f"expected exam pairs ~ {r['exam'] * r['allcalls'] / max(1, r['pa']):.0f}.\n")
+    L.append("Lags are months from the anchor (award-notice publication) to the call's publication; the window is "
+             "anchor -12 .. +72 months (capped at 2026-11-28). **Lag from completion: not available** (no anchor has a "
+             "duration; see notes).\n")
+    L.append("Matchers: **loose** = an anchor project token (proper name from the award notice's free text, corpus "
+             "filters) in the call text; **strict** = loose minus every buyer name/city/title-town/NUTS word of the "
+             "buyer's notices, tokens in > 20 % of the buyer's calls (buyers with >= 5 calls) and clinical/equipment/"
+             "filler words; **readable** = a building/site name (capitalised, not generic, not the buyer's own words "
+             "incl. inflections, not the city, not from an address or contact line) from the anchor's title-like strings "
+             "(2-30 words, describing a building/project) appears in the call's title (eForms title fields; for R2 calls "
+             "title-like strings of 2-30 words that are not addresses).\n")
+    L.append("Temporal check inside practice (readable named calls per anchor): " + "; ".join(
+        f"{fam} 2016-18 {_rate(anchors, outcomes, fam, '2016', '2018', 'named_readable'):.3f} vs 2019-21 "
+        f"{_rate(anchors, outcomes, fam, '2019', '2021', 'named_readable'):.3f}" for fam in ("health", "lab")) + ".\n")
     cc = collections.Counter(a["country"] for a in anchors if a["split"] == "practice")
-    cn = collections.Counter(byid[o["anchor_id"]]["country"] for o in nm_all)
-    L.append("Practice anchors / named pairs by country: " + ", ".join(f"{c} {cc[c]}/{cn[c]}" for c, _ in cc.most_common()) + ".\n")
+    cn = {name: collections.Counter(byid[o["anchor_id"]]["country"] for o in outcomes if o.get(f))
+          for name, f, _ in MATCHERS}
+    L.append("Practice anchors / named pairs (loose, strict, readable) by country: " + ", ".join(
+        f"{c} {cc[c]}/{cn['loose'][c]},{cn['strict'][c]},{cn['readable'][c]}" for c, _ in cc.most_common()) + ".\n")
     ec = collections.Counter(a["country"] for a in anchors if a["split"] == "exam")
     L.append("Exam anchors by country (anchors only, no outcomes fetched): " + ", ".join(f"{c} {k}" for c, k in ec.most_common()) + ".\n")
-    # hand check
-    sample = handcheck_sample(outcomes)
-    L.append("## Label precision: 30 random named matches, hand-checked\n")
-    if hand:
-        ok = sum(1 for s in sample if hand.get(f"{s['anchor_id']}|{s['publication_number']}") == "yes")
-        L.append(f"Really about the anchor's building: **{ok} / {len(sample)} = {ok / max(1, len(sample)):.0%}** "
-                 "(yes = the call is for the anchor's building/project; no = same buyer, other site or a generic match; "
-                 "judged from the call title/text and the anchor title/tokens only, without windows or predictions).\n")
-    L.append("| # | label | token | lag | anchor (country, buyer, title) | call (pub, title) |")
-    L.append("|---|---|---|---|---|---|")
-    for i, s in enumerate(sample, 1):
-        a = byid[s["anchor_id"]]
-        lab = (hand or {}).get(f"{s['anchor_id']}|{s['publication_number']}", "?")
-        cell = lambda x: (x or "").replace("|", "/").replace("\n", " ")[:110]
-        L.append(f"| {i} | {lab} | {s['matched_token']} | {s['lag_months']} | {a['country']}, {cell(a['buyer_name'])[:40]}, "
-                 f"{a['publication_number']}: {cell(a['title'])} | {s['publication_number']}: {cell(s['title'])} |")
+    # precision gate
+    L.append("## Precision gate (hand check before the freeze)\n")
+    for name, field, tokf in (("strict", "named_strict", "matched_token_strict"), ("readable", "named_readable", "matched_token_readable")):
+        sample = handcheck_sample(outcomes, field=field)
+        labels = hand.get(name, {})
+        c = collections.Counter(labels.get(f"{s['anchor_id']}|{s['publication_number']}", ["?"])[0] for s in sample)
+        L.append(f"### {name}: {c['yes']} yes / {c['no']} no / {c['unclear']} unclear of {len(sample)} "
+                 f"({'all pairs' if len(sample) < 30 else 'random sample, seed 20261129'}); "
+                 f"gate (yes >= 80 %): {'PASS' if c['yes'] >= 0.8 * max(1, len(sample)) else 'FAIL'}\n")
+        _hand_table(L, sample, byid, labels, tokf)
+        L.append("")
     if notes:
-        L.append("\n" + notes)
+        L.append(notes)
+    L.append("## Cache audit runs (`python -m eval_intl.audit_cache`)\n")
+    L.append("Run 1 (before the fix):\n\n```\n" + FIRST_AUDIT + "\n```\n")
     if audit_text:
-        L.append("\n## Cache audit (`python -m eval_intl.audit_cache`)\n\n```\n" + audit_text.strip() + "\n```\n")
+        L.append("Run 2 (after deleting that file, purging and re-fetching every equipment query with the exam "
+                 "exclusion, and dropping exam-country notices before caching):\n\n```\n" + audit_text.strip() + "\n```\n")
     with open(os.path.join(OUT, "power.md"), "w") as f:
         f.write("\n".join(L) + "\n")
     return summary
 
 
-def _rate(anchors, outcomes, fam, y0, y1):
+def _rate(anchors, outcomes, fam, y0, y1, field="named"):
     pa = {a["anchor_id"] for a in anchors if a["split"] == "practice" and a["family"] == fam and y0 <= a["published"][:4] <= y1}
-    return sum(1 for o in outcomes if o["named"] and o["anchor_id"] in pa) / max(1, len(pa))
+    return sum(1 for o in outcomes if o.get(field) and o["anchor_id"] in pa) / max(1, len(pa))
 
 
 def load_pass1(anchors):
@@ -858,19 +1058,24 @@ NOTES = """## How the data were built, and what breaks the design
 4. **Project tokens (deviations from the brief, needed because R2 text is a bag):** words >= 5 letters that occur
    capitalised (proper names) in project-describing strings (strings containing a building/health/research stem), minus
    the generic list, minus the buyer's own name tokens, minus tokens in > 1 % of anchor texts (texts, not titles: no
-   titles exist), plus the buyer's city unless it is part of the buyer's name. At match time an anchor token is
-   ignored if it is used by >= 3 distinct buyers (anchor corpus + practice calls), occurs in > 0.5 % of practice calls,
-   or occurs in > 20 % of the buyer's calls (>= 5 calls; buyer or site name). These frozen lists are
-   `common_call_tokens.json`; the rule, not the list, must be re-applied to exam calls.
-5. **Named matches are mostly place/site names, not building names** (Rigshospitalet, Forde, Sundsvall, ...): the
-   protocol counts place names as distinctive, but the hand check below shows how often such a match is really the
-   anchor's building.
+   titles exist), plus the buyer's city unless it is part of the buyer's name (loose matcher). At match time an anchor
+   token is ignored if it is used by >= 3 distinct buyers (anchor corpus + calls), occurs in > 0.5 % of calls, or in
+   > 20 % of the buyer's calls (>= 5 calls). Strict and readable add the exclusions in the matcher paragraph above.
+   These corpus rules are re-applied to the exam calls by the same code (`step_outcomes(split="exam")`).
+5. **Precision gate and recall.** Loose matches are mostly the buyer's own words, sites and addresses; strict still
+   matches mostly street addresses and site names (5/30 yes): it fails the gate, so the READABLE rule is frozen. It is
+   precise enough to read (13/22 yes, 3 unclear) but finds only 22 named pairs in 1 623 practice anchors, so the exam
+   would see about 4 named calls. Widening is allowed but does not rescue it: the period cannot start before
+   2016-11-29 (API) or end after 2021 (5-year follow-up); taking every award notice with a family CPV anywhere in its
+   CPV list (6 897 instead of 4 254 notices, +62 %) would give roughly 6-7 expected named calls. The root cause is the
+   missing notice XML (no real titles/descriptions for 2016-2023 notices); with XML titles the readable rule would
+   likely find many more pairs (see the eForms-era calls, where it works).
 6. **Text quality changes with calendar time.** Calls from late 2023 on are eForms with real title/description fields;
    earlier calls only have the FT bag. The named rate is higher for 2019-21 anchors than 2016-18 anchors, partly for
    this reason, and lags of named calls are pulled towards the eForms era.
-7. **Concentration.** Germany is ~73 % of practice anchors but gives few named calls; Norway, Denmark, Sweden and
-   Lithuania give most. Exam anchors are spread over ESP/POL/AUT/CZE/BEL; whether each has >= 5 named calls (pass
-   criterion 2) is uncertain.
+7. **Concentration.** Germany is ~73 % of practice anchors; named pairs come from few buyers (a single buyer can
+   give 3-13 pairs). Exam anchors are spread over ESP/POL/AUT/CZE/BEL; with ~4 expected named calls no exam country
+   could reach the >= 5 needed for pass criterion 2.
 8. **Exam co-buyer incident (fixed).** One practice-country query (an Estonian buyer) returned three 2026 joint notices
    that also list an exam-country buyer; the cache audit caught it. The file was deleted unread (only the three
    publication numbers were printed by the audit), every cached equipment query was purged and re-fetched with
@@ -895,7 +1100,7 @@ def main(argv):
         hp = os.path.join(OUT, "handcheck.json")
         hand = json.load(open(hp)) if os.path.exists(hp) else None
         s = step_power(anchors, outcomes, audit.stdout + audit.stderr + f"exit code: {audit.returncode}\n", hand, NOTES)
-        print(json.dumps(s))
+        print(json.dumps({k: {f: round(v[f]["exp"], 1) for f in v} for k, v in s.items()}))
         if audit.returncode:
             sys.exit("cache audit FAILED")
 

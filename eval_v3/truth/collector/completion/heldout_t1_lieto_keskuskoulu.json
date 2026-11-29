@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t1_lieto_keskuskoulu",
+ "split": "train",
+ "population_date": "2026-04-30",
+ "population_basis": "stated completion in held-out case evidence (season (spring))",
+ "status": "COMPLETED",
+ "opened_on": "2025-12",
+ "raw": {
+  "quote": "Rakennushanke valmistui kolme kuukautta etuajassa, ja rakennus luovutettiin tilaajalle jo joulukuussa 2025.",
+  "names_building": "yes",
+  "opened_on": "2025-12",
+  "source_url": "https://www.ncc.fi/projektit/liedon-keskuskoulu-lieto",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.ncc.fi/projektit/liedon-keskuskoulu-lieto/",
+ "run_id": "trun_eb6e96ee161b44cd932cb779972037aa",
+ "seconds": 40.8
+}

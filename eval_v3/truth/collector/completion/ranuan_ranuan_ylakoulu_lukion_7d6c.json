@@ -1,0 +1,19 @@
+{
+ "unit_id": "ranuan_ranuan_ylakoulu_lukion_7d6c",
+ "split": "train",
+ "population_date": "2024-10-31",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "COMPLETED",
+ "opened_on": "2024-10",
+ "raw": {
+  "quote": "Muutto uusiin tiloihin tapahtuu lokakuussa koululaisten syyslomaviikolla.",
+  "names_building": "yes",
+  "opened_on": "2024-10",
+  "source_url": "https://www.lapinkansa.fi/ranuan-uusi-koulu-valmistuu-noin-kuukauden-etuajas/11314664",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.lapinkansa.fi/ranuan-uusi-koulu-valmistuu-noin-kuukauden-etuajas/11314664",
+ "run_id": "trun_eb6e96ee161b44cdb46f26e0beba7b73",
+ "seconds": 76.1
+}

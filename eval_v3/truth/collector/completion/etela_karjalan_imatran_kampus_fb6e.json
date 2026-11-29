@@ -1,0 +1,19 @@
+{
+ "unit_id": "etela_karjalan_imatran_kampus_fb6e",
+ "split": "train",
+ "population_date": "2026-05-29",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Uudisrakennuksen luovutus tapahtuu keväällä 2026, ja elokuussa opetus alkaa uusissa tiloissa.",
+  "names_building": "yes",
+  "opened_on": "2026-08",
+  "source_url": "https://www.uutisvuoksi.fi/paikalliset/9717998",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://www.uutisvuoksi.fi/paikalliset/9717998",
+ "run_id": "trun_eb6e96ee161b44cda615636ffa6137e8",
+ "seconds": 115.4
+}

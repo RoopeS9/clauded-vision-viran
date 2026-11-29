@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t1_lempaala_saaksjarvi",
+ "split": "train",
+ "population_date": "2025-07-31",
+ "population_basis": "stated completion in held-out case evidence (season (summer))",
+ "status": "COMPLETED",
+ "opened_on": "2025-08-01",
+ "raw": {
+  "quote": "Sääksjärven koulukeskuksen laajennushanke on vastaanotettu kokonaisuudessaan 1.8.2025.",
+  "names_building": "yes",
+  "opened_on": "2025-08-01",
+  "source_url": "https://www.lempaala.fi/uutiset/saaksjarven-koulukeskus-uudistui-laajennus-ja-peruskorjaus-valmiina",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.lempaala.fi/uutiset/saaksjarven-koulukeskus-uudistui-laajennus-ja-peruskorjaus-valmiina/",
+ "run_id": "trun_eb6e96ee161b44cda38faafbb54d07f9",
+ "seconds": 90.9
+}

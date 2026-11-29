@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t2_oulu_saari",
+ "split": "train",
+ "population_date": "2025-11-30",
+ "population_basis": "stated completion in held-out case evidence ()",
+ "status": "COMPLETED",
+ "opened_on": "2025-11-24",
+ "raw": {
+  "quote": "Keskustakirjasto Saari avasi ovensa 24.11.2025.",
+  "names_building": "yes",
+  "opened_on": "2025-11-24",
+  "source_url": "https://www.ouka.fi/kohti-keskustakirjastoa",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.ouka.fi/kohti-keskustakirjastoa",
+ "run_id": "trun_eb6e96ee161b44cd88f1d815b6303e9f",
+ "seconds": 25.9
+}

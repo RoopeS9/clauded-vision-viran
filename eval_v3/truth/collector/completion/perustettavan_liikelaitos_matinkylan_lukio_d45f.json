@@ -1,0 +1,19 @@
+{
+ "unit_id": "perustettavan_liikelaitos_matinkylan_lukio_d45f",
+ "split": "train",
+ "population_date": "2023-12-31",
+ "population_basis": "stated in notice text (year precision)",
+ "status": "COMPLETED",
+ "opened_on": "2024-02-07",
+ "raw": {
+  "quote": "Opiskelu uudessa lukiorakennuksessa alkaa 7. helmikuuta.",
+  "names_building": "yes",
+  "opened_on": "2024-02-07",
+  "source_url": "https://www.espoo.fi/fi/uutiset/2024/02/matinkylan-lukion-rakennustyot-valmistuneet-uudet-tilat-900-lukiolaiselle",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.espoo.fi/fi/uutiset/2024/02/matinkylan-lukion-rakennustyot-valmistuneet-uudet-tilat-900-lukiolaiselle",
+ "run_id": "trun_eb6e96ee161b44cd81dc4133b4f409b0",
+ "seconds": 42.7
+}

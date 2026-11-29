@@ -1,0 +1,19 @@
+{
+ "unit_id": "sotkamon_sotkamon_lukion_c276",
+ "split": "train",
+ "population_date": "2025-10-31",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2025-01",
+ "raw": {
+  "quote": "Uusi upea lukio-kirjastorakennus otettiin käyttöön tammikuussa 2025.",
+  "names_building": "yes",
+  "opened_on": "2025-01",
+  "source_url": "https://www.sotkamonlukio.fi/",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.sotkamonlukio.fi/",
+ "run_id": "trun_eb6e96ee161b44cdbc69c9a0b5936e47",
+ "seconds": 47.2
+}

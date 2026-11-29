@@ -63,7 +63,7 @@ def main() -> int:
         json.dump(rec, open(os.path.join(out_dir, f"{u['unit_id']}.json"), "w"), ensure_ascii=False, indent=1)
         rows.append(rec)
     acc = [r for r in rows if r["status"] == "COMPLETED" and ym(r["opened_on"])]
-    diffs = sorted(((ym(r["opened_on"]) - dt.date.fromisoformat(r["population_date"])).days / 30.44, r) for r in acc)
+    diffs = sorted((((ym(r["opened_on"]) - dt.date.fromisoformat(r["population_date"])).days / 30.44, r) for r in acc), key=lambda t: t[0])
     d = [x for x, _ in diffs]
     basis = Counter()
     for x, r in diffs:

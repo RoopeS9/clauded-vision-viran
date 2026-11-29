@@ -1,0 +1,19 @@
+{
+ "unit_id": "varkauden_varkauden_pelastusasema_cd99",
+ "split": "test",
+ "population_date": "2024-09-30",
+ "population_basis": "web: planned completion in press release (month)",
+ "status": "COMPLETED",
+ "opened_on": "2024-10-10",
+ "raw": {
+  "quote": "Varkauden uusi pelastusasema on nyt valmistunut ja pelastuslaitos muuttaa uudelle asemalle torstaina 10.10.2024 klo 10:10 juhlallisesti.",
+  "names_building": "yes",
+  "opened_on": "2024-10-10",
+  "source_url": "https://varkaus.fi/fi/sivu/pelastuslaitos-muuttaa-uusiin-tiloihin-varkaudessa",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://varkaus.fi/fi/sivu/pelastuslaitos-muuttaa-uusiin-tiloihin-varkaudessa",
+ "run_id": "trun_eb6e96ee161b44cd9e5726d62065ab2c",
+ "seconds": 46.6
+}

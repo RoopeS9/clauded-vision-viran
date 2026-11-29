@@ -1,0 +1,19 @@
+{
+ "unit_id": "mantta_vilppulan_mantan_savosenmaenkoulun_809c",
+ "split": "train",
+ "population_date": "2024-08-08",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Työn tulee olla luovutettuna tilaajalle 8.8.2024 mennessä.",
+  "names_building": "yes",
+  "opened_on": "",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procurement/100343/notice/146719",
+  "status": "UNKNOWN"
+ },
+ "verified": false,
+ "verify_note": "fetch failed: HTTPError: HTTP Error 404: Not Found",
+ "run_id": "trun_eb6e96ee161b44cda41f62451b973cc4",
+ "seconds": 80.2
+}

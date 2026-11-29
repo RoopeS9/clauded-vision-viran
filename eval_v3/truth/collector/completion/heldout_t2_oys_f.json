@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t2_oys_f",
+ "split": "train",
+ "population_date": "2025-06-30",
+ "population_basis": "stated completion in held-out case evidence ()",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "OYS 2030 uudistamisohjelman F-rakennus on valmistunut ja Pohde on vastaanottanut F-rakennuksen työsuorituksen 3.10.2025, jolloin tilat luovutettiin tilaajan käyttöön.",
+  "names_building": "yes",
+  "opened_on": "2025-10-03",
+  "source_url": "https://pohde.cloudnc.fi/fi-FI/Toimielimet/Aluehallitus/Kokous_322026/Tulevaisuuden_sairaala_OYS2030_Callianss(6606)",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetch failed: TimeoutError: The read operation timed out",
+ "run_id": "trun_eb6e96ee161b44cdbd933d234e67fd17",
+ "seconds": 32.8
+}

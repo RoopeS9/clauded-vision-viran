@@ -1,0 +1,19 @@
+{
+ "unit_id": "haminan_pyhallon_koulun_999a",
+ "split": "train",
+ "population_date": "2025-12-31",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2025-12",
+ "raw": {
+  "quote": "Etelä-Kymenlaakson Veteraanien Perinnekuoro toi itsenäisyyspäivän alla juhlavuutta tilaisuuteen.",
+  "names_building": "yes",
+  "opened_on": "2025-12",
+  "source_url": "https://reimari.fi/2025/12/09/pyhallon-liikuntasalin-avajaisjuhla-kokosi-kylan-vaen",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://reimari.fi/2025/12/09/pyhallon-liikuntasalin-avajaisjuhla-kokosi-kylan-vaen/",
+ "run_id": "trun_eb6e96ee161b44cdadbd497d8798c263",
+ "seconds": 119.2
+}

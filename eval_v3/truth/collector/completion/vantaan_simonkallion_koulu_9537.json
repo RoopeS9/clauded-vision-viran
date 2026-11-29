@@ -1,0 +1,19 @@
+{
+ "unit_id": "vantaan_simonkallion_koulu_9537",
+ "split": "train",
+ "population_date": "2025-11-29",
+ "population_basis": "eForms contract period: DurationMeasure from publication date (weak)",
+ "status": "COMPLETED",
+ "opened_on": "2026-08",
+ "raw": {
+  "quote": "Yli 70-vuotiaan koulun uudistetut tilat otetaan käyttöön lukuvuoden alkaessa elokuussa 2026.",
+  "names_building": "yes",
+  "opened_on": "2026-08",
+  "source_url": "https://www.vantaa.fi/fi/ajankohtaista/uutinen/simonkallion-koulun-peruskorjaus-valmis",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.vantaa.fi/fi/ajankohtaista/uutinen/simonkallion-koulun-peruskorjaus-valmis",
+ "run_id": "trun_eb6e96ee161b44cda6bcf2f2736f0e57",
+ "seconds": 35.0
+}

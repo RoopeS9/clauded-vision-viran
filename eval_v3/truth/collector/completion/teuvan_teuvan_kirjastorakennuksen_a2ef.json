@@ -1,0 +1,19 @@
+{
+ "unit_id": "teuvan_teuvan_kirjastorakennuksen_a2ef",
+ "split": "train",
+ "population_date": "2026-07-31",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "NOT_YET",
+ "opened_on": "2026-11-30",
+ "raw": {
+  "quote": "Uusi kirjasto avautuu maanantaina 30.11.2026, klo 12.00",
+  "names_building": "yes",
+  "opened_on": "2026-11-30",
+  "source_url": "https://teuva.fi/teuvan-uusi-kirjasto",
+  "status": "NOT_YET"
+ },
+ "verified": true,
+ "verify_note": "fetched https://teuva.fi/teuvan-uusi-kirjasto/",
+ "run_id": "trun_eb6e96ee161b44cda2c07b013337f9bb",
+ "seconds": 84.5
+}

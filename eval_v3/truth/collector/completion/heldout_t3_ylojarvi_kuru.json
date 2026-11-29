@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t3_ylojarvi_kuru",
+ "split": "train",
+ "population_date": "2025-12-31",
+ "population_basis": "stated completion in held-out case evidence (period (end of year))",
+ "status": "COMPLETED",
+ "opened_on": "2026-01-07",
+ "raw": {
+  "quote": "Kurun uusi yhtenäiskoulu valmistui loppuvuodesta 2025, ja koulutyö uudessa rakennuksessa alkoi joululoman jälkeen 7.1.2026.",
+  "names_building": "yes",
+  "opened_on": "2026-01-07",
+  "source_url": "https://www.ylojarvi.fi/kurun-uutta-yhtenaiskoulua-juhlitaan-perjantaina-27-3-2026",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.ylojarvi.fi/kurun-uutta-yhtenaiskoulua-juhlitaan-perjantaina-27-3-2026/",
+ "run_id": "trun_eb6e96ee161b44cda691930be260aac9",
+ "seconds": 43.0
+}

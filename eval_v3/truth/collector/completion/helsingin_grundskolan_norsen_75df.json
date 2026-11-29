@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_grundskolan_norsen_75df",
+ "split": "train",
+ "population_date": "2026-03-07",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-06",
+ "raw": {
+  "quote": "Cygnaeus-enheten har flyttat tillbaka till Sjömansgatan",
+  "names_building": "yes",
+  "opened_on": "2026-06",
+  "source_url": "https://stplattaprod.blob.core.windows.net/kasvatuskoulutus76e5cprod/prokoll_grn_direktion_16.6.2026.pdf",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://stplattaprod.blob.core.windows.net/kasvatuskoulutus76e5cprod/prokoll_grn_direktion_16.6.2026.pdf",
+ "run_id": "trun_eb6e96ee161b44cd90e42233bf89820b",
+ "seconds": 157.4
+}

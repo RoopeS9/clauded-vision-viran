@@ -1,0 +1,19 @@
+{
+ "unit_id": "varsinais_suomen_paraisten_pelastusasema_553f",
+ "split": "train",
+ "population_date": "2025-12-31",
+ "population_basis": "stated in eForms notice text (year precision)",
+ "status": "NOT_YET",
+ "opened_on": "",
+ "raw": {
+  "quote": "Saaristotien varteen rakentuva uusi asemarakennus piha-alueineen valmistuu syksyllä 2027.",
+  "names_building": "yes",
+  "opened_on": "",
+  "source_url": "https://aurarakennus.fi/paraisten-uuden-pelastus-ja-ensihoitoaseman-rakennustyot-ovat-kaynnissa",
+  "status": "NOT_YET"
+ },
+ "verified": true,
+ "verify_note": "fetched https://aurarakennus.fi/paraisten-uuden-pelastus-ja-ensihoitoaseman-rakennustyot-ovat-kaynnissa",
+ "run_id": "trun_eb6e96ee161b44cdaba22f17c5e946ab",
+ "seconds": 65.2
+}

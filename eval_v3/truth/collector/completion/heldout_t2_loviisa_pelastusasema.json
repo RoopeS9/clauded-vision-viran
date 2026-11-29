@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t2_loviisa_pelastusasema",
+ "split": "train",
+ "population_date": "2025-09-30",
+ "population_basis": "stated completion in held-out case evidence ()",
+ "status": "COMPLETED",
+ "opened_on": "2025-08",
+ "raw": {
+  "quote": "Peruskivi muurattiin kesäkuussa 2024 ja asema luovutettiin käyttöön elokuun lopussa 2025.",
+  "names_building": "yes",
+  "opened_on": "2025-08",
+  "source_url": "https://itauusimaa.fi/2025/10/16/loviisan-pelastusasema-vihittiin-kayttoon",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://itauusimaa.fi/2025/10/16/loviisan-pelastusasema-vihittiin-kayttoon/",
+ "run_id": "trun_eb6e96ee161b44cdb32fcab2f10f3751",
+ "seconds": 32.7
+}

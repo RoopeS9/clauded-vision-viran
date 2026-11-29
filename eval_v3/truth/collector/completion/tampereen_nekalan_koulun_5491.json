@@ -1,0 +1,19 @@
+{
+ "unit_id": "tampereen_nekalan_koulun_5491",
+ "split": "train",
+ "population_date": "2025-11-28",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-03",
+ "raw": {
+  "quote": "Tilat avataan käyttöön maaliskuussa 2026.",
+  "names_building": "yes",
+  "opened_on": "2026-03",
+  "source_url": "https://tampereentilapalvelut.fi/hankkeet/nekalan-koulun-muutos-kulttuurin-tiloiksi",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://tampereentilapalvelut.fi/hankkeet/nekalan-koulun-muutos-kulttuurin-tiloiksi/",
+ "run_id": "trun_eb6e96ee161b44cdacc1bc79fd6a22f3",
+ "seconds": 47.6
+}

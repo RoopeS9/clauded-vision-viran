@@ -1,0 +1,19 @@
+{
+ "unit_id": "valkeakosken_valkeakosken_ammattiopiston_7618",
+ "split": "train",
+ "population_date": "2023-07-24",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "",
+ "raw": {
+  "quote": "Valkeakosken ammattiopisto Vaaon liikuntasalirakennus Toivola peruskorjattiin laajasti viime syksyn ja talven aikana.",
+  "names_building": "yes",
+  "opened_on": "",
+  "source_url": "https://www.valkeakoskensanomat.fi/uutiset/art-2000007930668.html",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.valkeakoskensanomat.fi/uutiset/art-2000007930668.html",
+ "run_id": "trun_eb6e96ee161b44cd8612e37f2562a0fb",
+ "seconds": 116.2
+}

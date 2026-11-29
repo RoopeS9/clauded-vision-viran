@@ -1,0 +1,19 @@
+{
+ "unit_id": "turun_sirkkalan_koulu_7f3a",
+ "split": "train",
+ "population_date": "2023-05-09",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2023-08",
+ "raw": {
+  "quote": "I augusti 2023 fick vi äntligen komma tillbaka till fräscha, ändamålsenliga och fina utrymmen på Sirkkalagatan.",
+  "names_building": "yes",
+  "opened_on": "2023-08",
+  "source_url": "https://blog.edu.turku.fi/sirkkalaskola/skolans-historik",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://blog.edu.turku.fi/sirkkalaskola/skolans-historik/",
+ "run_id": "trun_eb6e96ee161b44cd9b0a180afa23c91a",
+ "seconds": 47.5
+}

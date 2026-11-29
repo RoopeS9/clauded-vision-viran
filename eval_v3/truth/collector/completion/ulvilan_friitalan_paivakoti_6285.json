@@ -1,0 +1,19 @@
+{
+ "unit_id": "ulvilan_friitalan_paivakoti_6285",
+ "split": "train",
+ "population_date": "2026-08-03",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-08-01",
+ "raw": {
+  "quote": "Taikatuulen päiväkoti käyttöönottopäivä on 1.8.2026.",
+  "names_building": "yes",
+  "opened_on": "2026-08-01",
+  "source_url": "https://paatos.ulvila.fi/kokous/2026422-5.PDF",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://paatos.ulvila.fi/kokous/2026422-5.PDF",
+ "run_id": "trun_eb6e96ee161b44cdbe8a8e0c674e67ea",
+ "seconds": 45.7
+}

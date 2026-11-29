@@ -58,6 +58,11 @@ EXCLUDE_EXAM = "NOT buyer-country IN (" + " ".join(sorted(EXAM)) + ")"
 _NOT_COUNTRY = re.compile(r"\bNOT\s+buyer-country\s+IN\s*\([^)]*\)", re.I)
 
 
+def positive_countries(query):
+    """buyer-country restriction of a query, ignoring `NOT buyer-country IN (...)` exclusions."""
+    return query_countries(_NOT_COUNTRY.sub(" ", query))
+
+
 def check_equipment_query(query, freeze_commit=None):
     """Single choke point for equipment queries. Raises ExamCountryError if the query asks for CPV 33*/38* notices and is
     not restricted to practice countries, or does not exclude exam-country co-buyers (joint cross-border notices list
@@ -70,7 +75,7 @@ def check_equipment_query(query, freeze_commit=None):
         return
     if EXCLUDE_EXAM not in query:
         raise ExamCountryError("equipment query must exclude exam-country co-buyers: add ted.EXCLUDE_EXAM")
-    countries = query_countries(_NOT_COUNTRY.sub(" ", query))
+    countries = positive_countries(query)
     if not countries:
         raise ExamCountryError("equipment query without a buyer-country restriction could return exam-country outcomes")
     bad = sorted(set(countries) & EXAM)

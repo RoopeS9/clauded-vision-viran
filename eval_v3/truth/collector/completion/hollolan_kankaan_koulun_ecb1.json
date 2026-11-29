@@ -1,0 +1,19 @@
+{
+ "unit_id": "hollolan_kankaan_koulun_ecb1",
+ "split": "train",
+ "population_date": "2026-07-31",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-09-28",
+ "raw": {
+  "quote": "Viime vuoden elokuussa palaneen Kankaan koulun tilalle valmistuvassa uudessa koulurakennuksessa aloitetaan toiminta ensi maanantaina 28. syyskuuta.",
+  "names_building": "yes",
+  "opened_on": "2026-09-28",
+  "source_url": "https://www.ess.fi/paikalliset/9821327",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.ess.fi/paikalliset/9821327",
+ "run_id": "trun_eb6e96ee161b44cda296efd89433bc5b",
+ "seconds": 86.5
+}

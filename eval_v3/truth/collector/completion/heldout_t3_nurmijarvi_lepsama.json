@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t3_nurmijarvi_lepsama",
+ "split": "train",
+ "population_date": "2025-09-30",
+ "population_basis": "stated completion in held-out case evidence (month)",
+ "status": "COMPLETED",
+ "opened_on": "2025-10",
+ "raw": {
+  "quote": "Lepsämän päiväkodin ja Lepsämän koulun Lintumetsän toimipisteen toiminta siirtyi lokakuussa 2025 uuteen Kaikumetsä-nimiseen kiinteistöön.",
+  "names_building": "yes",
+  "opened_on": "2025-10",
+  "source_url": "https://www.nurmijarvi.fi/sivistyslautakunnan-paatokset-23-10-2025",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.nurmijarvi.fi/sivistyslautakunnan-paatokset-23-10-2025/",
+ "run_id": "trun_eb6e96ee161b44cd803a1216b75d865c",
+ "seconds": 58.3
+}

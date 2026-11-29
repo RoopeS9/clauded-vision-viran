@@ -1,0 +1,19 @@
+{
+ "unit_id": "vantaan_kelokuusen_paivakoti_88bb",
+ "split": "train",
+ "population_date": "2023-11-30",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2024-01-07",
+ "raw": {
+  "quote": "Vantaan kaupungin Kelokuusen päiväkodin rakennus on valmistunut joulukuussa 2023 ja päiväkotitoiminta on aloitettu 7.1.2024.",
+  "names_building": "yes",
+  "opened_on": "2024-01-07",
+  "source_url": "https://www.turvallisuustutkinta.fi/turvallisuustutkinnat/selvitykset/selvitys-lapsen-kuolemaan-johtanut-onnettomuus-paivakodissa-vantaalla-24-03-2026/",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.turvallisuustutkinta.fi/turvallisuustutkinnat/selvitykset/selvitys-lapsen-kuolemaan-johtanut-onnettomuus-pai",
+ "run_id": "trun_eb6e96ee161b44cd9543cd0086a0e287",
+ "seconds": 33.6
+}

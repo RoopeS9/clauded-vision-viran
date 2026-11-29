@@ -1,0 +1,215 @@
+{
+ "_how": "Labels by the builder, from the anchor's award-notice strings and the call's strings only (no windows, no predictions). yes = the call is for the anchor's building/project; no = same buyer but another site/project, an address, boilerplate or a generic word; unclear = cannot tell from the text.",
+ "strict": {
+  "A10982839e4|199145-2022": [
+   "unclear",
+   "anchor text is the buyer's generic self-description; call is the 4th construction phase at Hochwaldkrankenhaus (MRI)"
+  ],
+  "A9d6ad5d41f|487965-2018": [
+   "no",
+   "street address of the campus (Warener Strasse)"
+  ],
+  "Ac6dc05a278|318598-2017": [
+   "yes",
+   "both about the new rehabilitation clinic (Neubau Reha-Klinik)"
+  ],
+  "A69a3ef8430|639858-2021": [
+   "no",
+   "framework for four hospitals; Tourcoing only as a recipient"
+  ],
+  "A3a3a3c211e|487965-2018": [
+   "no",
+   "street address"
+  ],
+  "Af516d07d50|110477-2021": [
+   "unclear",
+   "new clinic location Jena-Lobeda; the anchor's building is not named in the call"
+  ],
+  "A10982839e4|70350-2023": [
+   "unclear",
+   "as no. 1 (angiography, 4th phase)"
+  ],
+  "A92ae7d96df|57033-2021": [
+   "yes",
+   "new proton and clinic building at the Radium Hospital"
+  ],
+  "A719c94be33|586999-2022": [
+   "no",
+   "hybrid ORs in Kalmar and Vastervik; anchor is a psychiatry new build"
+  ],
+  "Ac86c0f7e51|243486-2023": [
+   "no",
+   "national hearing-aid contract; anchor relocates the audiology department"
+  ],
+  "Adefc349dec|13443-2022": [
+   "no",
+   "street address"
+  ],
+  "Af516d07d50|124064-2022": [
+   "no",
+   "defibrillators for the Lobeda site; the new building A5 is explicitly excluded"
+  ],
+  "A3fae5e904f|338953-2021": [
+   "no",
+   "city name in the buyer's boilerplate"
+  ],
+  "Ac0d5d0138c|497687-2022": [
+   "yes",
+   "beds for the new psychiatric clinic"
+  ],
+  "A10982839e4|587074-2022": [
+   "no",
+   "buyer's boilerplate self-description"
+  ],
+  "A18e7d84275|38348-2021": [
+   "no",
+   "generic word (county hospital)"
+  ],
+  "Ab329017da8|246423-2021": [
+   "no",
+   "department address in Grugliasco"
+  ],
+  "A36e07ae10a|96368-2024": [
+   "no",
+   "street address"
+  ],
+  "A11570d0211|219002-2020": [
+   "no",
+   "dental framework naming GH Seclin Carvin"
+  ],
+  "A502e8d784c|198696-2018": [
+   "yes",
+   "BBR 2nd phase master plan, sterile-supply (ZSVA) equipment"
+  ],
+  "A89227722c2|58678-2020": [
+   "no",
+   "CT replacement at the Lichtenberg site, not the geriatrics new build"
+  ],
+  "Ab3c4ba9f12|673327-2021": [
+   "no",
+   "street address"
+  ],
+  "Ab3c4ba9f12|253913-2021": [
+   "no",
+   "street address"
+  ],
+  "A1a4f0321b7|573177-2019": [
+   "no",
+   "street name"
+  ],
+  "Ac0f48ae296|353145-2021": [
+   "no",
+   "site Pitie-Salpetriere, another project"
+  ],
+  "Afc0b72adeb|408609-2021": [
+   "no",
+   "a different research centre on Piazza Nizza"
+  ],
+  "Abd49cd3770|465888-2019": [
+   "unclear",
+   "care unit Rainha D. Leonor vs the anchor's care unit in the former military hospital"
+  ],
+  "A052ef761b2|96368-2024": [
+   "no",
+   "street address"
+  ],
+  "Ac6dc05a278|491659-2018": [
+   "yes",
+   "new rehabilitation clinic"
+  ],
+  "Ab3c4ba9f12|165955-2023": [
+   "no",
+   "street address"
+  ]
+ },
+ "readable": {
+  "A10982839e4|199145-2022": [
+   "no",
+   "buyer's boilerplate self-description (site list)"
+  ],
+  "A1767f6b599|527245-2025": [
+   "yes",
+   "1st phase Neukonzeption Duderstadt: angiography"
+  ],
+  "A1a90cedfb1|226315-2020": [
+   "yes",
+   "Nassforschung lab building: safety cabinets"
+  ],
+  "A1a90cedfb1|320786-2020": [
+   "yes",
+   "Nassforschung: lab equipment"
+  ],
+  "A1a90cedfb1|619861-2020": [
+   "yes",
+   "Nassforschung: animal cabinets"
+  ],
+  "A1f86e6ed9d|465260-2021": [
+   "unclear",
+   "same children's hospital (Louis Turcanu); call string is its address"
+  ],
+  "A31c989af88|483587-2023": [
+   "no",
+   "NMR magnet refresh on the Cronenbourg campus, not the Precy extension"
+  ],
+  "A428412ca20|233456-2019": [
+   "yes",
+   "Neubau Zentrum fuer angewandte Quantentechnologie: wet benches"
+  ],
+  "A428412ca20|270807-2019": [
+   "yes",
+   "Neubau Quantentechnologie: gas warning system"
+  ],
+  "A719c94be33|652328-2021": [
+   "no",
+   "skeletal lab replacement in Vastervik; anchor is the psychiatry new build"
+  ],
+  "A719c94be33|586999-2022": [
+   "no",
+   "hybrid ORs in Kalmar and Vastervik"
+  ],
+  "A84c1adeba6|36654-2018": [
+   "no",
+   "CT at Elblandklinikum Riesa (site-level)"
+  ],
+  "A9f28e1b953|612727-2023": [
+   "yes",
+   "project of the integrated emergency admission building (KBC Osijek)"
+  ],
+  "Aafe1200267|527245-2025": [
+   "yes",
+   "1st phase Neukonzeption Duderstadt: angiography"
+  ],
+  "Ac0d5d0138c|497687-2022": [
+   "yes",
+   "new psychiatric clinic: beds"
+  ],
+  "Acb3a29147d|396796-2023": [
+   "no",
+   "another acquisition on the Cirad Lavalette site"
+  ],
+  "Ad7d5531fb0|30827-2021": [
+   "yes",
+   "KIZBA 1 extension: equipment"
+  ],
+  "Ad7d5531fb0|296786-2022": [
+   "yes",
+   "KIZBA 1 extension: loose furniture"
+  ],
+  "Ae0014742cf|633960-2020": [
+   "yes",
+   "ByggHaugesund 2020 described in the call"
+  ],
+  "Af516d07d50|608477-2019": [
+   "yes",
+   "linear accelerators for the new A5 building at Lobeda"
+  ],
+  "Af516d07d50|124064-2022": [
+   "unclear",
+   "defibrillators for the Lobeda site"
+  ],
+  "Af516d07d50|253685-2022": [
+   "unclear",
+   "defibrillators for the Lobeda site"
+  ]
+ }
+}

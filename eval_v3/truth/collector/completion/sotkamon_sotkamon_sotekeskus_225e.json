@@ -1,0 +1,19 @@
+{
+ "unit_id": "sotkamon_sotkamon_sotekeskus_225e",
+ "split": "train",
+ "population_date": "2025-09-30",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2025-09-29",
+ "raw": {
+  "quote": "Sotkamon uusi hammashoitola avautuu maanantaina 29.9.2025.",
+  "names_building": "yes",
+  "opened_on": "2025-09-29",
+  "source_url": "https://yle.fi/a/74-20182092",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://yle.fi/a/74-20182092",
+ "run_id": "trun_eb6e96ee161b44cdb36ff5f44a479e44",
+ "seconds": 77.3
+}

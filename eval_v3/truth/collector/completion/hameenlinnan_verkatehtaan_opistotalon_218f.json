@@ -1,0 +1,19 @@
+{
+ "unit_id": "hameenlinnan_verkatehtaan_opistotalon_218f",
+ "split": "train",
+ "population_date": "2025-12-31",
+ "population_basis": "stated in eForms notice text (month precision)",
+ "status": "COMPLETED",
+ "opened_on": "2025-12-04",
+ "raw": {
+  "quote": "Verkatehtaan Opistotalon urakka saatiin luovutettua onnistuneesti ja aikataulussaan torstaina 4.12.2025.",
+  "names_building": "yes",
+  "opened_on": "2025-12-04",
+  "source_url": "https://ltr.fi/ajankohtaista/verkatehtaan-opistotalon-urakka-luovutettu-onnistuneesti",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://ltr.fi/ajankohtaista/verkatehtaan-opistotalon-urakka-luovutettu-onnistuneesti/",
+ "run_id": "trun_eb6e96ee161b44cd8dea098479576117",
+ "seconds": 29.6
+}

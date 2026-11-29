@@ -1,0 +1,19 @@
+{
+ "unit_id": "kempeleen_kempeleen_ketolanperan_moduulikoulu_f8bd",
+ "split": "train",
+ "population_date": "2024-08-02",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Ketolanperän moduulikoulu valmistui suunnitelmien mukaisesti elokuun aikana.",
+  "names_building": "yes",
+  "opened_on": "2024-08",
+  "source_url": "https://kempele.cloudnc.fi/download/noname/%7B4a807199-3f3c-4a08-af21-ee5b19b13f43%7D/540682",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://kempele.cloudnc.fi/download/noname/%7B4a807199-3f3c-4a08-af21-ee5b19b13f43%7D/540682",
+ "run_id": "trun_eb6e96ee161b44cda75f0e3badc911f1",
+ "seconds": 50.7
+}

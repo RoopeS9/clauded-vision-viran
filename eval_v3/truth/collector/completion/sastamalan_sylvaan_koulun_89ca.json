@@ -1,0 +1,19 @@
+{
+ "unit_id": "sastamalan_sylvaan_koulun_89ca",
+ "split": "test",
+ "population_date": "2026-08-07",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Joulukuun 2025 ja heinäkuun 2026 välisenä aikana on tarkoitus muuttaa A-rakennuksessa olevia kotitalouden, kuvataiteen ja tekstiilityön luokkatiloja perusopetuksen käyttöön.",
+  "names_building": "yes",
+  "opened_on": "2026-07",
+  "source_url": "https://www.tyrvaansanomat.fi/uutiset/art-2000011428035.html",
+  "status": "UNKNOWN"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.tyrvaansanomat.fi/uutiset/art-2000011428035.html",
+ "run_id": "trun_eb6e96ee161b44cd9887019a9194ed50",
+ "seconds": 112.0
+}

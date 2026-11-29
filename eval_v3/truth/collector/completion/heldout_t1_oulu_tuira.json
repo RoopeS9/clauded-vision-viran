@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t1_oulu_tuira",
+ "split": "train",
+ "population_date": "2025-08-31",
+ "population_basis": "stated completion in held-out case evidence (season (summer) / month (school start))",
+ "status": "COMPLETED",
+ "opened_on": "2025-06",
+ "raw": {
+  "quote": "Tuiran uusi monitoimitalo valmistui kesäkuussa 2025.",
+  "names_building": "yes",
+  "opened_on": "2025-06",
+  "source_url": "https://www.wsp.com/fi-fi/projects/tuiran-monitoimitalo",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.wsp.com/fi-fi/projects/tuiran-monitoimitalo",
+ "run_id": "trun_eb6e96ee161b44cdb8d4f27dd074a026",
+ "seconds": 44.3
+}

@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t3_kirkkonummi_gesterby",
+ "split": "train",
+ "population_date": "2025-12-31",
+ "population_basis": "stated completion in held-out case evidence (month)",
+ "status": "COMPLETED",
+ "opened_on": "2025-10",
+ "raw": {
+  "quote": "Rakennus otettiin käyttöön lokakuussa 2025.",
+  "names_building": "yes",
+  "opened_on": "2025-10",
+  "source_url": "https://kirkkonummi.fi/hankkeet-ja-suunnitelmat/sivistyksen-rakennushankkeet/gesterbyn-koulukeskus-gwp-hanke",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://kirkkonummi.fi/hankkeet-ja-suunnitelmat/sivistyksen-rakennushankkeet/gesterbyn-koulukeskus-gwp-hanke/",
+ "run_id": "trun_eb6e96ee161b44cd9051d864a9c94567",
+ "seconds": 46.5
+}

@@ -1,0 +1,19 @@
+{
+ "unit_id": "simon_maksniemen_vanhimman_koulun_1fa8",
+ "split": "train",
+ "population_date": "2023-12-31",
+ "population_basis": "stated in notice text (year precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Rakennukseen on laadittu vuonna 2022 peruskorjaus- ja julkisivukorjaussuunnitelmat, mutta suunniteltua peruskorjausta ei ole toteutettu.",
+  "names_building": "yes",
+  "opened_on": "",
+  "source_url": "https://kiertonet.fi/huutokaupat/maksniemen-vanha-hirsikoulu-n-280-m2-purettavaksi-ja-poisvietäväksi-simo-249429",
+  "status": "NOT_YET"
+ },
+ "verified": false,
+ "verify_note": "fetch failed: UnicodeEncodeError: 'ascii' codec can't encode character '\\xe4' in position 78: ordinal not in range(128)",
+ "run_id": "trun_eb6e96ee161b44cda95eff8d113a899b",
+ "seconds": 102.6
+}

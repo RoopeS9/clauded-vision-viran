@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t2_tampere_virastotalo",
+ "split": "train",
+ "population_date": "2026-06-30",
+ "population_basis": "stated completion in held-out case evidence ()",
+ "status": "COMPLETED",
+ "opened_on": "2026-06",
+ "raw": {
+  "quote": "Kaupungintalon peruskorjaus ja laajennus valmistuivat etuajassa marraskuun 2025 lopussa.",
+  "names_building": "yes",
+  "opened_on": "2026-06",
+  "source_url": "https://www.tampere.fi/ajankohtaista/2026/06/17/kaupungintalo-tarjoaa-tilaa-monenlaiseen-kayttoon",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.tampere.fi/ajankohtaista/2026/06/17/kaupungintalo-tarjoaa-tilaa-monenlaiseen-kayttoon",
+ "run_id": "trun_eb6e96ee161b44cdb11a83622e52740e",
+ "seconds": 70.7
+}

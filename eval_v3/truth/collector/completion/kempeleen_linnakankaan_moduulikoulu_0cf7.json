@@ -1,0 +1,19 @@
+{
+ "unit_id": "kempeleen_linnakankaan_moduulikoulu_0cf7",
+ "split": "train",
+ "population_date": "2023-10-20",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2023-10",
+ "raw": {
+  "quote": "Linnakankaan koulun moduulirakennus II on otettu käyttöön lokakuussa 2023.",
+  "names_building": "yes",
+  "opened_on": "2023-10",
+  "source_url": "https://kempele.fi/wp-content/uploads/2026/01/tilinpaatos_2024.pdf",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://kempele.fi/wp-content/uploads/2026/01/tilinpaatos_2024.pdf",
+ "run_id": "trun_eb6e96ee161b44cdbb3ae21ce6500056",
+ "seconds": 49.9
+}

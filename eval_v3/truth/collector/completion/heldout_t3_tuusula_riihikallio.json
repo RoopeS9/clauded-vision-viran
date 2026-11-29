@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t3_tuusula_riihikallio",
+ "split": "train",
+ "population_date": "2025-10-31",
+ "population_basis": "stated completion in held-out case evidence (season (autumn))",
+ "status": "COMPLETED",
+ "opened_on": "2025-08",
+ "raw": {
+  "quote": "Uudisrakennus valmistui keväällä 2025, ja koulutoiminta alkoi elokuussa 2025.",
+  "names_building": "yes",
+  "opened_on": "2025-08",
+  "source_url": "https://tuusula.fi/uudistuva-palveluverkko/riihikallion-koulu/",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://tuusula.fi/uudistuva-palveluverkko/riihikallion-koulu/",
+ "run_id": "trun_eb6e96ee161b44cdaaa42f735968afdd",
+ "seconds": 106.1
+}

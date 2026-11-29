@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t1_janakkala_tervakoski",
+ "split": "train",
+ "population_date": "2025-07-31",
+ "population_basis": "stated completion in held-out case evidence (season (summer))",
+ "status": "COMPLETED",
+ "opened_on": "2025-08-05",
+ "raw": {
+  "quote": "Tervakosken koulu ja monitoimikeskus 1. vaiheen eli Koulukeskus Valon KVR urakka on valmistunut ja kunta on ottanut vastaan YIT Rakennus Oy:n rakentaman koulurakennuksen 5.8.2025.",
+  "names_building": "yes",
+  "opened_on": "2025-08-05",
+  "source_url": "https://www.janakkala.fi/asuminen-ja-ymparisto/kunnan-kiinteistot-ja-rakentaminen/koulu-ja-monitoimikeskukset/tervakosken-koulu-ja-monitoimikeskus",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.janakkala.fi/asuminen-ja-ymparisto/kunnan-kiinteistot-ja-rakentaminen/koulu-ja-monitoimikeskukset/tervakoske",
+ "run_id": "trun_eb6e96ee161b44cda0d0e6ce5e879c68",
+ "seconds": 37.1
+}

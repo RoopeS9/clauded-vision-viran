@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_drumso_lagstadieskola_7b5c",
+ "split": "train",
+ "population_date": "2026-05-08",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-08-12",
+ "raw": {
+  "quote": "Det var high five-hälsningar med elever och några glädjetårar för rektor Charlotta Wallenius i Drumsö lågstadieskola när det nya läsåret inleddes på onsdagen.",
+  "names_building": "yes",
+  "opened_on": "2026-08-12",
+  "source_url": "https://www.hbl.fi/helsingfors/tre-byggnader-i-harmoni-nar-drumsoskola-oppnar-igen/",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.hbl.fi/helsingfors/tre-byggnader-i-harmoni-nar-drumsoskola-oppnar-igen/",
+ "run_id": "trun_eb6e96ee161b44cd9608df3beb2e058d",
+ "seconds": 57.3
+}

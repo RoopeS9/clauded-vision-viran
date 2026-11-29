@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_taivallahden_peruskoulun_a599",
+ "split": "train",
+ "population_date": "2024-10-31",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2025-01",
+ "raw": {
+  "quote": "Tammikuussa 2025 oppilaat ja henkilökunta pääsivät käynnistämään kevätlukukauden remontoidussa koulussa.",
+  "names_building": "yes",
+  "opened_on": "2025-01",
+  "source_url": "https://consti.fi/consti/ajankohtaista/uutiset/taivallahden-koulun-uusi-aikakausi",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://consti.fi/consti/ajankohtaista/uutiset/taivallahden-koulun-uusi-aikakausi",
+ "run_id": "trun_eb6e96ee161b44cd830666aded026c21",
+ "seconds": 56.5
+}

@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t4_uusikaupunki_kirjasto",
+ "split": "train",
+ "population_date": "2025-04-30",
+ "population_basis": "stated completion in held-out case evidence ()",
+ "status": "COMPLETED",
+ "opened_on": "2025-08-13",
+ "raw": {
+  "quote": "Uudenkaupungin remontoitu pääkirjasto avautuu asiakkaille keskiviikkona 13.8.2025 juhlallisin menoin.",
+  "names_building": "yes",
+  "opened_on": "2025-08-13",
+  "source_url": "https://uusikaupunki.fi/fi/uutiset/remontoitu-paakirjasto-avautuu-juhlavin-menoin-1382025",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://uusikaupunki.fi/fi/uutiset/remontoitu-paakirjasto-avautuu-juhlavin-menoin-1382025",
+ "run_id": "trun_eb6e96ee161b44cd8bafcd091005b65a",
+ "seconds": 34.5
+}

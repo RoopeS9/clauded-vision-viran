@@ -1,0 +1,19 @@
+{
+ "unit_id": "vaasan_isolahden_koulun_7384",
+ "split": "train",
+ "population_date": "2026-07-31",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-08-12",
+ "raw": {
+  "quote": "Uusi Pikkulahti-laajennusosa otettiin käyttöön 12.8.2026.",
+  "names_building": "yes",
+  "opened_on": "2026-08-12",
+  "source_url": "https://www.vaasa.fi/perusopetus/koulut/suomenkielinen-perusopetus/isolahden-koulu",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.vaasa.fi/perusopetus/koulut/suomenkielinen-perusopetus/isolahden-koulu/",
+ "run_id": "trun_eb6e96ee161b44cda342869220f9aea4",
+ "seconds": 43.7
+}

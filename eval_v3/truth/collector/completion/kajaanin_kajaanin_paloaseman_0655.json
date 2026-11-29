@@ -1,0 +1,19 @@
+{
+ "unit_id": "kajaanin_kajaanin_paloaseman_0655",
+ "split": "test",
+ "population_date": "2023-06-30",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "COMPLETED",
+ "opened_on": "2026-10",
+ "raw": {
+  "quote": "Rakennus vastaanotettiin lokakuun alussa ja parhaillaan on käynnissä tilojen kalustaminen ja varustelu sekä ulkoalueiden viimeistely.",
+  "names_building": "yes",
+  "opened_on": "2026-10",
+  "source_url": "https://kajaani.fi/tiedotteet/kajaanin-uusi-paloasema-ja-kaupungin-varikko-valmiina-kayttoon-kustannustehokkuutta-ja-laatua-palveluihin-tilojen-yhteiskaytolla",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://kajaani.fi/tiedotteet/kajaanin-uusi-paloasema-ja-kaupungin-varikko-valmiina-kayttoon-kustannustehokkuutta-ja-laa",
+ "run_id": "trun_eb6e96ee161b44cd982fa3462064a55e",
+ "seconds": 34.4
+}

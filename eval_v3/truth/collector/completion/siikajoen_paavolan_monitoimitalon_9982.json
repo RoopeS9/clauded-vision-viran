@@ -1,0 +1,19 @@
+{
+ "unit_id": "siikajoen_paavolan_monitoimitalon_9982",
+ "split": "test",
+ "population_date": "2024-08-31",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2023-08",
+ "raw": {
+  "quote": "Se otettiin käyttöön elokuussa 2023.",
+  "names_building": "yes",
+  "opened_on": "2023-08",
+  "source_url": "https://www.siikajoki.fi/sites/siikajoki.fi/files/2024-04/Portfoliohaku.pdf",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.siikajoki.fi/sites/siikajoki.fi/files/2024-04/Portfoliohaku.pdf",
+ "run_id": "trun_eb6e96ee161b44cd9de1ee3095e7c1f1",
+ "seconds": 24.5
+}

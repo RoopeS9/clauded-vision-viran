@@ -1,0 +1,19 @@
+{
+ "unit_id": "vantaan_karhunkierroksen_paivakoti_b734",
+ "split": "train",
+ "population_date": "2026-03-11",
+ "population_basis": "eForms contract period: DurationMeasure from publication date (weak)",
+ "status": "COMPLETED",
+ "opened_on": "2026-08",
+ "raw": {
+  "quote": "Karhunkierroksen päiväkoti on uusi elokuussa 2026 toimintansa aloittanut päiväkoti.",
+  "names_building": "yes",
+  "opened_on": "2026-08",
+  "source_url": "https://www.suomi.fi/palvelut/palvelupiste/karhunkierroksen-paivakoti-vantaan-kaupunki/7bd854b1-72a8-4432-9fc1-631dac37eeee",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.suomi.fi/palvelut/palvelupiste/karhunkierroksen-paivakoti-vantaan-kaupunki/7bd854b1-72a8-4432-9fc1-631dac37e",
+ "run_id": "trun_eb6e96ee161b44cdb0a19e4d2ac67ab5",
+ "seconds": 52.4
+}
