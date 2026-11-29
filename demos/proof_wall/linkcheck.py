@@ -22,7 +22,7 @@ from sources import fetch2  # noqa: E402
 import extract_evidence as ee  # noqa: E402
 
 # fresh pages only: do not reuse the older rendered-page cache in sources/
-fetch2.CACHE = os.environ.get("LINKCHECK_CACHE") or str(OUT / ".linkcheck_pages_" + TODAY)
+fetch2.CACHE = os.environ.get("LINKCHECK_CACHE") or str(OUT / (".linkcheck_pages_" + TODAY))
 
 # keep one row under about 60 seconds: 15 s plain fetch, 45 s rendering fetch
 _urlopen = urllib.request.urlopen

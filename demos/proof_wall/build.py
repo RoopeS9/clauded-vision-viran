@@ -87,12 +87,26 @@ manual = [
   event="Research Council of Finland funding news. The tender does not name the grant; linked by content.",
   source_file="NIGHT_RESULTS.md (F1) and forecasts/money_finland/GRANTS.md", expect_days=500),
  dict(id="oulu-h2go", family="money", status="hit", buyer="University of Oulu (H2Go Invest)", country="FI",
-  trace_date="2025-05-01", trace_kind="project start date", tender_date="2026-06-10",
+  trace_date="2025-10-28", trace_kind="page date (funding news)", tender_date="2026-06-10",
   title="Relocatable filling and hydrogen production (electrolyser) device with transportable hydrogen storage",
   tender_ref="hilma:2026-051165", tender_url=None, source_url="https://www.oulu.fi/en/projects/h2go-invest",
   quote="a mobile hydrogen refueling station will be acquired",
-  event="ERDF project page (undated, so the project start date is used). The tender says it is carried out as part of the H2Go Invest project.",
-  source_file="sources/fi_grants/BIOPARTS.md (row H2Go Invest)"),
+  event="The university's funding news of 28 Oct 2025 announced the project (oulu.fi/fi/uutiset); the project page, quoted here, says what will be bought. The tender says it is carried out as part of the H2Go Invest project. That first call was suspended on 16 Aug 2026 and re-published on 22 Aug 2026.",
+  source_file="sources/fi_grants/WATCH.md", expect_days=225),
+ dict(id="kajaani-cobot", family="money", status="hit", buyer="Kainuu Vocational College, City of Kajaani (Teknologia kehittyy)", country="FI",
+  trace_date="2025-05-21", trace_kind="page date (decision news)", tender_date="2025-10-07",
+  title="KAO Cobottihitsausaseman hankinta (cobot welding station)",
+  tender_ref="hilma:2025-031466", tender_url=None, source_url="https://kamk.fi/projektit/teknologia-kehittyy-investoinnit",
+  quote='Hankkeessa otetaan käyttöön laitteistoja ja ratkaisuja, jotka tukevat nykyaikaista metallituotantoa, materiaalien tutkimusta, laadunvarmistusta, automaatiota ja kestävää valmistusta.',
+  event="The Regional Council of Kainuu's news of 21 May 2025 announced the funding decision (kainuunliitto.fi); the project page, quoted here, says what will be bought. The tender quotes the project's application 405883 'Teknologia kehittyy investoinnit'.",
+  source_file="sources/fi_grants/WATCH.md", expect_days=139),
+ dict(id="kajaani-camera", family="money", status="hit", buyer="Kajaani University of Applied Sciences (Teknologia kehittyy)", country="FI",
+  trace_date="2025-05-21", trace_kind="page date (decision news)", tender_date="2025-11-23",
+  title="Motion amplification camera for teaching condition monitoring (small purchase)",
+  tender_ref="hilma:2025-034720", tender_url=None, source_url="https://kamk.fi/projektit/teknologia-kehittyy-investoinnit",
+  quote='Hankkeessa otetaan käyttöön laitteistoja ja ratkaisuja, jotka tukevat nykyaikaista metallituotantoa, materiaalien tutkimusta, laadunvarmistusta, automaatiota ja kestävää valmistusta.',
+  event="Same funding decision news of 21 May 2025. The tender says it is part of the ERDF investment project Teknologia kehittyy (A81669).",
+  source_file="sources/fi_grants/WATCH.md", expect_days=186),
 ]
 for m in manual:
     exp = m.pop("expect_days", None)
@@ -155,7 +169,7 @@ rows = hits + [hospitals]
 PIN = ["noodi", "tampere-imaging", "oulu-h2go"]
 def band(c):
     if c["id"] in PIN: return (0, PIN.index(c["id"]))
-    if c["id"].startswith("bioparts"): return (1, -c["days"])
+    if c["id"].startswith(("bioparts", "kajaani")): return (1, -c["days"])
     if 90 <= c["days"] <= 1095: return (2, -c["days"])
     return (3, -c["days"]) if c["days"] > 1095 else (4, -c["days"])
 rows.sort(key=band)

@@ -656,5 +656,19 @@
   "note": "rendered 9403 chars",
   "opened": true,
   "checked": "2026-11-29"
+ },
+ "kajaani-camera": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
+ },
+ "kajaani-cobot": {
+  "found": true,
+  "tier": 1,
+  "note": "plain fetch",
+  "opened": true,
+  "checked": "2026-11-29"
  }
 }

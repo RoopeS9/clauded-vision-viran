@@ -11,6 +11,7 @@ numbers** unless a line says "rule fixed before the run".
    was first public, admit the source only if a machine can reach it, date it and check its quotes. Fifteen sources are in the registry.
 3. **A grant is a shopping list.** University of Oulu, BioParts: seven instruments listed, four tendered naming the grant, three
    registered as forecasts. Across Finland, for 22 of 263 lab-equipment calls a public page gives a grant or project date at least 90 days before the tender (11 with the page's own date confirmed, 11 dated by the project's start).
+   Twelve more funded projects checked in the tender register's full text: 2 tendered naming the project, 10 open (`fi_grants/WATCH.md`).
 4. **The same thing shows in another country.** Poland: 39 of 102 funded hospital projects published tenders printing their grant
    number, the first a median 127 days after the list (our 50% bar was not met; the national portal adds one more).
 5. **About one tender in four can be seen coming**: for 31 of 120 random tenders a public page, found by a machine and checked
