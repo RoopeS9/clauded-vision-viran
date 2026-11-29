@@ -64,3 +64,7 @@ Monetra Oulu's joint loose-furniture framework "Irtokalusteiden hankinta" (Hilma
 ## Money, Poland (hospital equipment): no open forecast left
 
 From grant lists instead of buildings: the Polish health ministry's cardiology funding lists. The big projects added in the list updates have all tendered already (inside the rule's window); the small ones are invisible on TED. Details and the check: `forecasts/money_poland/RESULT.md`.
+
+## Money, Finland: lab equipment from grant pages
+
+From a grant's public equipment list instead of a building. **BioParts** (University of Oulu, ERDF): seven instruments listed, four tendered so far (each call names the project, 28 to 351 days after the launch news); three still to come by 31 Dec 2027 (nano liquid chromatography, a vitrification device, a GPU cluster). **AMPEERI** (University of Oulu, Research Council of Finland): an in situ electron microscope, a nanoscale 3D printer and thin-film fabrication devices, none tendered yet; due by 31 Dec 2028. Worked example: **Tampere Imaging Facility**'s grant (news 16 Apr 2025, rapid 3D imaging) → "Fast 3D live cell imaging microscope" call 29 Aug 2026, awarded to Carl Zeiss Oy for €452,900 (500 days; linked by content, the call doesn't name the grant). Cards and checks: `forecasts/money_finland/GRANTS.md`, `sources/fi_grants/BIOPARTS.md`.
