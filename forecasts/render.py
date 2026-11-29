@@ -145,6 +145,15 @@ def fmt(d):
     return dt.date.fromisoformat(d).strftime("%-d %b %Y")
 
 
+def other_club(c):
+    """The route rule and the club line can name different clubs of the same buyer; say so instead of leaving it to the reader."""
+    (o_, _k, t_), _h = club_parts(c["coverage"])
+    if t_ and c["route_frozen_v3"] == "FRAMEWORK_CALL_OFF" and t_ not in (c.get("route_v3_why") or ""):
+        return (f" The lines below name another club this buyer is in, {o_}'s \"{t_}\" (the club check lists the first one that names "
+                f"the buyer); either can be used for this building.")
+    return ""
+
+
 def see_for(c, door):
     (o_, _k, t_), _h = club_parts(c["coverage"])
     if door == "FRAMEWORK_CALL_OFF" and (term_of(o_, t_) or {}).get("status", "").startswith("re-tendering"):
@@ -194,7 +203,7 @@ def main():
                 f"(22 inside, against 8 for the earlier rule; `eval_v3/WINDOW_V2.md`). Our earlier rule ({c['rule']}) said "
                 f"{fmt(c['window'][0])} to {fmt(c['window'][1])}. Light today: **{light2(c)}** (green from 6 months before the window).",
                 f"- **Which door:** frozen route rule (v2): {ROUTE_WORDS.get(c['route_frozen_v2'], c['route_frozen_v2'])}; frozen v3: "
-                f"{ROUTE_WORDS.get(c['route_frozen_v3'], c['route_frozen_v3'])} ({c['route_v3_why']}).",
+                f"{ROUTE_WORDS.get(c['route_frozen_v3'], c['route_frozen_v3'])} ({c['route_v3_why']}).{other_club(c)}",
                 f"- **What you will see:** {see_for(c, door)}",
                 f"- **What a supplier does this week:** {this_week(c)}",
                 f"- **Who can sell:** {cov}",
