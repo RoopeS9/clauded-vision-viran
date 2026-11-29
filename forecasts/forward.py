@@ -18,6 +18,11 @@ Stage 3, cards (`... cards`): for tier A: window v2 = completion − 12 months .
   eval_v3/shopping_list.stems; no stem → "name check not possible", never a fallback to the buyer's name).
   Scoring later, as in forecasts/open_windows.py: right if the first furniture purchase naming the building is dated inside v2.
 
+Added after the rule above was committed (29 Nov, ~04:35; reported as its own tier, never merged into tier A's count):
+Stage 2b (`... reverify`): answers that failed the plain quote check, name the building and say NOT_YET with a future date are
+  re-checked with Hilma's eForms XML (Hilma notice pages) or the rendering fetch (sources/fetch2.py), same word-for-word rule.
+  Found -> tier A2. Stage 3 makes cards for A and A2 and labels each card's tier.
+
 Outputs: forecasts/forward_units.json, forecasts/forward_completion.json, forecasts/forward_cards.json, forecasts/FORWARD.md.
 """
 from __future__ import annotations
@@ -194,6 +199,29 @@ def verify() -> int:
     return 0
 
 
+def reverify() -> int:
+    from eval_v3.reverify_tier2 import check
+    comp = json.load(open(COMP))
+    units = {u["unit_id"]: u for u in json.load(open(UNITS))}
+    from collect.parallel_task import run_batch
+    res = run_batch([{"key": "fwd_" + uid, "input": question(units[uid])} for uid in [r["unit_id"] for r in comp]], SCHEMA,
+                    processor="base", workers=16, quote_field="quote", url_field="source_url", log=lambda s: None)  # from cache
+    n = 0
+    for r, x in zip(comp, res):
+        c = x.get("content") or {}
+        d = ym(c.get("opens_on"))
+        if (r["tier"] == "B" and not x.get("verified") and c.get("names_building") == "yes" and c.get("status") == "NOT_YET"
+                and d and d > TODAY and c.get("quote") and c.get("source_url")):
+            ok, tier, note = check(c["source_url"], c["quote"])
+            if ok:
+                r.update({"tier": "A2", "completion": d.isoformat(), "status": "NOT_YET", "opens_on": c.get("opens_on"), "quote": c["quote"],
+                          "source_url": c["source_url"], "verified_tier": tier})
+                n += 1
+    json.dump(comp, open(COMP, "w"), ensure_ascii=False, indent=1)
+    print("tier A2 added:", n, collections.Counter(r["tier"] for r in comp))
+    return 0
+
+
 def months_before(d: dt.date, m: int) -> dt.date:
     y, mo = divmod(d.month - 1 - m, 12)
     day = min(d.day, [31, 29 if (d.year + y) % 4 == 0 else 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][mo])
@@ -211,7 +239,7 @@ def cards() -> int:
     comp = json.load(open(COMP))
     out = []
     for r in comp:
-        if r["tier"] != "A":
+        if r["tier"] not in ("A", "A2"):
             continue
         u = units[r["unit_id"]]
         cd = dt.date.fromisoformat(r["completion"])
@@ -219,7 +247,7 @@ def cards() -> int:
         light = "red" if TODAY > w1 else "green" if TODAY >= months_before(w0, 6) else "yellow"
         card = {"unit_id": u["unit_id"], "building": u["name"], "type": u["building_type"], "buyer": u["buyer_names"][0],
                 "business_ids": u["owner_ids"] + u.get("user_ids", []), "completion": r["completion"], "quote": r["quote"], "source_url": r["source_url"],
-                "window_v2": [w0.isoformat(), w1.isoformat()], "light_v2": light, "made_on": TODAY.isoformat()}
+                "window_v2": [w0.isoformat(), w1.isoformat()], "light_v2": light, "made_on": TODAY.isoformat(), "tier": r["tier"]}
         try:
             p3 = R.predict_v3(dict(u, prediction_date=TODAY.isoformat()), TODAY.isoformat(), with_v2=False)
             cov = route_v3.summarize({"covered": p3["coverage"]["covered"], "systems": [dict(x, evidence_of_use=[{"type": t} for t in x["evidence_of_use"]])
@@ -257,19 +285,20 @@ def render(cards_: list[dict], comp: list[dict]) -> None:
              f"Made {f(TODAY.isoformat())} by `python -m forecasts.forward population|verify|cards`, no hand steps; rules in its docstring, "
              "committed before stages 2 and 3 ran.", "",
              f"- Buildings found in Hilma construction notices with completion after today: **{len(comp)}**.",
-             f"- Opening date confirmed by a public source (quote found word for word on the fetched page): **{tiers.get('A', 0)}** (tier A); "
+             f"- Opening date confirmed by a public source (quote found word for word on the fetched page): **{tiers.get('A', 0)}** (tier A, the "
+             f"pre-registered rule); found only with Hilma XML or the rendering fetch, added after the rule: {tiers.get('A2', 0)} (tier A2); "
              f"already finished by a source: {tiers.get('dropped: finished', 0)}; notice date only: {tiers.get('B', 0)} (tier B, no card).",
              f"- Of tier A: **{len(op)} open forecasts**, {sum(c['status'] == 'already published' for c in cards_)} already have a named furniture notice; "
              f"windows open now: {sum(c['window_v2'][0] <= TODAY.isoformat() for c in op)}; opening later: {sum(c['window_v2'][0] > TODAY.isoformat() for c in op)}.",
              f"- Doors (frozen v3): {dict(collections.Counter(c.get('route_v3') for c in op))}.", "",
-             "| Building | Type | Buyer | Opens (stated) | Window v2 | Light | Door | Status | Evidence |", "|---|---|---|---|---|---|---|---|---|"]
+             "| Building | Type | Buyer | Opens (stated) | Window v2 | Light | Door | Status | Tier | Evidence |", "|---|---|---|---|---|---|---|---|---|---|"]
     for c in sorted(cards_, key=lambda c: c["window_v2"][0]):
         lines.append(f"| {c['building']} | {c['type'].replace('_', ' ')} | {c['buyer']} | {f(c['completion'])} | {f(c['window_v2'][0])} – {f(c['window_v2'][1])} | "
-                     f"{c['light_v2']} | {c.get('route_v3')} | {c['status']} | \"{(c.get('quote') or '')[:120]}\" ([source]({c.get('source_url')})) |")
+                     f"{c['light_v2']} | {c.get('route_v3')} | {c['status']} | {c.get('tier')} | \"{(c.get('quote') or '')[:120]}\" ([source]({c.get('source_url')})) |")
     open(os.path.join(HERE, "FORWARD.md"), "w").write("\n".join(lines) + "\n")
     print("wrote forecasts/FORWARD.md")
 
 
 if __name__ == "__main__":
     stage = (sys.argv[1:] or ["population"])[0]
-    raise SystemExit({"population": population, "verify": verify, "cards": cards}[stage]())
+    raise SystemExit({"population": population, "verify": verify, "reverify": reverify, "cards": cards}[stage]())
