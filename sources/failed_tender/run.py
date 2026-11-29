@@ -155,11 +155,11 @@ def step_outcomes() -> None:
             for r in rs:
                 if r["cpv"][:2] in DIVS:
                     calls[r["pub"]] = r
-    # the full set (about 114,000 calls, 15 MB) is too big for git: keep only calls by a buyer that appears in the failed
-    # sample or in the pool of controls. Nothing else can ever match, so the score is unchanged.
+    # the full set (about 114,000 calls, 15 MB) is too big for git: keep only calls whose buyer + 5-digit code equals that of
+    # a notice in the failed sample or in the pool of controls. Nothing else can ever match, so the score is unchanged.
     pool = json.load(gzip.open(os.path.join(HERE, "controls_pool.json.gz"), "rt"))
-    keep_buyers = {r["buyers"][0] for r in sample} | {r["buyers"][0] for r in pool}
-    kept = [c for c in sorted(calls.values(), key=lambda r: pubnum(r["pub"])) if keep_buyers & set(c["buyers"])]
+    keys = {(r["buyers"][0], r["cpv"][:5]) for r in sample} | {(r["buyers"][0], r["cpv"][:5]) for r in pool}
+    kept = [c for c in sorted(calls.values(), key=lambda r: pubnum(r["pub"])) if any((b, c["cpv"][:5]) in keys for b in c["buyers"])]
     json.dump({"from": a.isoformat(), "to": b.isoformat(), "calls_fetched": len(calls), "calls": kept},
               gzip.open(os.path.join(HERE, "calls.json.gz"), "wt"), ensure_ascii=False)
     print("calls fetched", len(calls), "kept", len(kept), a, b)
@@ -255,6 +255,22 @@ def step_score() -> None:
         b = sum(1 for r in gc if r["control_next"])
         extra[label] = [len(g), a, len(gc), b]
         print(f"  {label}: {a}/{len(g)} = {pct(a, len(g))}; their controls {b}/{len(gc)} = {pct(b, len(gc))}")
+    for dv in DIVS:
+        g = [r for r in rows if r["unit"]["cpv"][:2] == dv]
+        gc = [r for r in g if r["control"]]
+        a, b = sum(1 for r in g if r["next"]), sum(1 for r in gc if r["control_next"])
+        extra["division " + dv] = [len(g), a, len(gc), b]
+        print(f"  product division {dv}: {a}/{len(g)} = {pct(a, len(g))}; their controls {b}/{len(gc)} = {pct(b, len(gc))}")
+    g = [r for r in rows if r["unit"]["cpv"][:2] != "33"]
+    gc = [r for r in g if r["control"]]
+    a, b = sum(1 for r in g if r["next"]), sum(1 for r in gc if r["control_next"])
+    extra["all divisions except 33"] = [len(g), a, len(gc), b]
+    print(f"  everything except division 33 (medical): {a}/{len(g)} = {pct(a, len(g))}; their controls {b}/{len(gc)} = {pct(b, len(gc))}")
+    for lo, hi in [(1, 30), (31, 90), (91, 180), (181, 365)]:
+        a = sum(1 for r in rows if r["next"] and lo <= r["days"] <= hi)
+        b = sum(1 for r in withc if r["control_next"] and lo <= (dt.date.fromisoformat(r["control_next"]["date"]) - dt.date.fromisoformat(r["control"]["date"])).days <= hi)
+        extra[f"first new tender in days {lo}-{hi}"] = [a, n, b, nc]
+        print(f"  first new tender in days {lo}-{hi}: failed {a}/{n} = {pct(a, n)}; control {b}/{nc} = {pct(b, nc)}")
     reasons = collections.defaultdict(lambda: [0, 0])
     for r in rows:
         for why in set(r["unit"]["reasons"]) or {"(none given)"}:

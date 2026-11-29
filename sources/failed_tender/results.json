@@ -21,7 +21,7 @@
   "2026-01-23"
  ],
  "calls_fetched": 114226,
- "calls_kept": 47765,
+ "calls_kept": 14741,
  "pass_30pct": true,
  "pass_1_5x": false,
  "by_country": {
@@ -110,6 +110,78 @@
    560,
    660,
    340
+  ],
+  "division 30": [
+   75,
+   44,
+   74,
+   26
+  ],
+  "division 32": [
+   24,
+   11,
+   24,
+   9
+  ],
+  "division 33": [
+   789,
+   618,
+   625,
+   406
+  ],
+  "division 34": [
+   168,
+   88,
+   166,
+   55
+  ],
+  "division 38": [
+   69,
+   42,
+   65,
+   23
+  ],
+  "division 39": [
+   117,
+   43,
+   108,
+   27
+  ],
+  "division 42": [
+   40,
+   22,
+   35,
+   11
+  ],
+  "all divisions except 33": [
+   493,
+   250,
+   472,
+   151
+  ],
+  "first new tender in days 1-30": [
+   362,
+   1282,
+   157,
+   1097
+  ],
+  "first new tender in days 31-90": [
+   254,
+   1282,
+   159,
+   1097
+  ],
+  "first new tender in days 91-180": [
+   136,
+   1282,
+   110,
+   1097
+  ],
+  "first new tender in days 181-365": [
+   116,
+   1282,
+   131,
+   1097
   ],
   "by_reason": {
    "all-rej": [
