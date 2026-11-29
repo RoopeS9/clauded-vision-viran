@@ -1,0 +1,706 @@
+{
+ "made_on": "2026-11-29",
+ "method": "Hilma full-text phrase search for each project name and code, all buyers, notices published since 2024-01-01; each hit opened (external-read/v1/notice/{id}) and counted only if the name or code is in the notice text.",
+ "projects": [
+  {
+   "key": "eb-fi-tampere",
+   "project": "Euro-BioImaging Finland (EB-Fi), Tampere Imaging Facility",
+   "project_name_in_candidates": "Euro-BioImaging Finland (EB-Fi): Research Infrastructure for Imaging Technologies in Biological and Biomedical Sciences",
+   "code": "367580",
+   "buyer": "Tampere University (Tampere Imaging Facility)",
+   "fund": "Research Council of Finland FIRI",
+   "page_url": "https://www.tuni.fi/en/news/record-funding-finnish-bioimaging-opens-new-opportunities",
+   "quote": "Tampere Imaging Facility will use the funding to acquire equipment that enables the rapid 3D imaging of biological and biomaterial samples.",
+   "page_date": "2025-03-27",
+   "page_date_kind": "decision or announcement date from candidates.json",
+   "page_date_note": "",
+   "project_start": "2025-01",
+   "project_end": "2028-12",
+   "searched_on": "2026-11-29",
+   "searched_from": "2024-01-01",
+   "searches": [
+    {
+     "term": "Euro-BioImaging Finland",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "EB-Fi",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "Euro-BioImaging",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "367580",
+     "kind": "code",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    }
+   ],
+   "result": "nothing_published_yet",
+   "notices": [],
+   "hits_not_confirmed": [],
+   "note": ""
+  },
+  {
+   "key": "ampeeri",
+   "project": "AMPEERI",
+   "project_name_in_candidates": "AMPEERI",
+   "code": "",
+   "buyer": "University of Oulu, Centre for Material Analysis",
+   "fund": "Research Council of Finland FIRI",
+   "page_url": "https://www.oulu.fi/en/news/research-council-finland-grants-funding-for-multidisciplinary-research-infrastructure-centre-for",
+   "quote": "The project will procure, install and start-up thin film fabrication devices, nanoscale 3D printer and in situ -electron microscope.",
+   "page_date": "2025-11-24",
+   "page_date_kind": "decision or announcement date from candidates.json",
+   "page_date_note": "",
+   "project_start": "2026-01",
+   "project_end": "2028-12",
+   "searched_on": "2026-11-29",
+   "searched_from": "2024-01-01",
+   "searches": [
+    {
+     "term": "AMPEERI",
+     "kind": "name",
+     "status": "ok",
+     "hits": 1,
+     "hits_naming_the_term": 0
+    }
+   ],
+   "result": "nothing_published_yet",
+   "notices": [],
+   "hits_not_confirmed": [
+    {
+     "hilma_id": "OLD-142293",
+     "notice_number": "2024-142293",
+     "published": "2024-02-13",
+     "type": "PriorInformationNotices",
+     "title": "TIETOPYYNTÖ / Sähkölaitteistojen määräaikaistarkastukset",
+     "buyer": "Hämeenlinnan kaupunki",
+     "url": "",
+     "terms_found_in_text": [],
+     "notice_opened": false,
+     "context": "",
+     "days_after_page": -650,
+     "note": "search hit for 'AMPEERI' but the notice could not be opened and the term is not in the indexed title or description: not counted"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "key": "h2go-invest",
+   "project": "H2Go Invest",
+   "project_name_in_candidates": "H2Go Invest",
+   "code": "Kohesio Q7437878",
+   "buyer": "University of Oulu",
+   "fund": "ERDF (EAKR)",
+   "page_url": "https://www.oulu.fi/en/projects/h2go-invest",
+   "quote": "In the H2Go Invest investment project, a mobile hydrogen refueling station will be acquired and the flexible distribution of hydrogen will be piloted in Northern Finland.",
+   "page_date": "2025-10-28",
+   "page_date_kind": "decision or announcement date from candidates.json",
+   "page_date_note": "",
+   "project_start": "2025-05-01",
+   "project_end": "2027-12-31",
+   "searched_on": "2026-11-29",
+   "searched_from": "2024-01-01",
+   "searches": [
+    {
+     "term": "H2Go Invest",
+     "kind": "name",
+     "status": "ok",
+     "hits": 3,
+     "hits_naming_the_term": 3
+    },
+    {
+     "term": "H2Go",
+     "kind": "name",
+     "status": "ok",
+     "hits": 3,
+     "hits_naming_the_term": 3
+    }
+   ],
+   "result": "tendered",
+   "notices": [
+    {
+     "hilma_id": "EF-51165",
+     "notice_number": "2026-051165",
+     "published": "2026-06-10",
+     "type": "ContractNotices",
+     "title": "Procurement of Relocatable filling and Hydrogen Production (electrolyser) device with transportable hydrogen storage (H2Go Invest Project)",
+     "buyer": "Oulun yliopisto",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/51165",
+     "terms_found_in_text": [
+      "H2Go Invest",
+      "H2Go"
+     ],
+     "notice_opened": true,
+     "context": "n ORG-0003 epo-sub-espd open false 611086 Procurement of Relocatable filling and Hydrogen Production (electrolyser) device with transportable hydrogen storage (H2Go Invest Project) This procurement is carried out as part of the H2Go Invest project, which aims to advance the hydrogen economy infrastructure in Northern Finland. The",
+     "days_after_page": 225
+    },
+    {
+     "hilma_id": "EF-54905",
+     "notice_number": "2026-054905",
+     "published": "2026-08-16",
+     "type": "ContractAwardNotices",
+     "title": "Procurement of Relocatable filling and Hydrogen Production (electrolyser) device with transportable hydrogen storage (H2Go Invest Project)",
+     "buyer": "Markkinaoikeus",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/54905",
+     "terms_found_in_text": [
+      "H2Go Invest",
+      "H2Go"
+     ],
+     "notice_opened": true,
+     "context": "9c-4238-a2f3-29e8d157b2aa-01 false 611086 Procurement of Relocatable filling and Hydrogen Production (electrolyser) device with transportable hydrogen storage (H2Go Invest Project) This procurement is carried out as part of the H2Go Invest project, which aims to advance the hydrogen economy infrastructure in Northern Finland. The",
+     "days_after_page": 292
+    },
+    {
+     "hilma_id": "EF-55289",
+     "notice_number": "2026-055289",
+     "published": "2026-08-22",
+     "type": "ContractNotices",
+     "title": "Procurement of Relocatable filling and Hydrogen Production (electrolyser) device with transportable hydrogen storage (H2Go Invest Project)",
+     "buyer": "Markkinaoikeus",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/55289",
+     "terms_found_in_text": [
+      "H2Go Invest",
+      "H2Go"
+     ],
+     "notice_opened": true,
+     "context": "po-procurement-document open false 624342 Procurement of Relocatable filling and Hydrogen Production (electrolyser) device with transportable hydrogen storage (H2Go Invest Project) This procurement is carried out as part of the H2Go Invest project, which aims to advance the hydrogen economy infrastructure in Northern Finland. The",
+     "days_after_page": 298
+    }
+   ],
+   "hits_not_confirmed": [],
+   "note": "",
+   "first_notice": {
+    "hilma_id": "EF-51165",
+    "published": "2026-06-10",
+    "type": "ContractNotices",
+    "days_after_page": 225
+   },
+   "tender_first_not_a_signal": false
+  },
+  {
+   "key": "syli",
+   "project": "Living Biobank, cancer laboratory SYLI (investment project)",
+   "project_name_in_candidates": "Living Biobank – Cancer Laboratory SYLI – Investment Project",
+   "code": "",
+   "buyer": "University of Eastern Finland",
+   "fund": "ERDF (EAKR)",
+   "page_url": "https://uefconnect.uef.fi/syli-investointihanke",
+   "quote": "Syöpälaboratoriolle hankitaan (investointihanke) soludiagnistiikkalaite syöpäsolujen eristämiseksi verenkierrosta, kuoppalevypipetointirobotti tehokkaampaan näytteenkäsittelyn automatisointiin sekä kudosnäytteen käsittelylaitteisto histologisten syöpäpotilasnäytteiden käsittelyyn.",
+   "page_date": "2024-11-19",
+   "page_date_kind": "decision or announcement date from candidates.json",
+   "page_date_note": "",
+   "project_start": "2025-01-01",
+   "project_end": "2027-06-30",
+   "searched_on": "2026-11-29",
+   "searched_from": "2024-01-01",
+   "searches": [
+    {
+     "term": "SYLI",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "Elävä biopankki",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "Living Biobank",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    }
+   ],
+   "result": "nothing_published_yet",
+   "notices": [],
+   "hits_not_confirmed": [],
+   "note": ""
+  },
+  {
+   "key": "rikkova",
+   "project": "RIKKOVA, destructive testing of batteries (investment project)",
+   "project_name_in_candidates": "RIKKOVA – Destructive Testing of Batteries (investment project)",
+   "code": "404255 (investment application; a later funding summary also lists 404306)",
+   "buyer": "Turku University of Applied Sciences",
+   "fund": "ERDF (EAKR)",
+   "page_url": "https://www.turkuamk.fi/projekti/akkujen-rikkova-testaus-rikkova-akkujen-rikkova-testaus-investointihanke-rikkova",
+   "quote": "Testausalustan hankintaan on erillinen investointihanke (Akkujen rikkova testaus (investointihanke) – RIKKOVA).",
+   "page_date": "2024-05-17",
+   "page_date_kind": "decision or announcement date from candidates.json",
+   "page_date_note": "",
+   "project_start": "2025-01-01",
+   "project_end": "2027-06-30",
+   "searched_on": "2026-11-29",
+   "searched_from": "2024-01-01",
+   "searches": [
+    {
+     "term": "RIKKOVA",
+     "kind": "name",
+     "status": "ok",
+     "hits": 4,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "Akkujen rikkova testaus",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "404255",
+     "kind": "code",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "404306",
+     "kind": "code",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    }
+   ],
+   "result": "nothing_published_yet",
+   "notices": [],
+   "hits_not_confirmed": [],
+   "note": ""
+  },
+  {
+   "key": "3dvetymoottorit",
+   "project": "3DVetymoottorit / 3DHydrogenEngines (investment project)",
+   "project_name_in_candidates": "3DHydrogenEngines – investment project",
+   "code": "404299",
+   "buyer": "Turku University of Applied Sciences",
+   "fund": "ERDF (EAKR)",
+   "page_url": "https://www.turkuamk.fi/projekti/3dvetymoottorit-hanke-ja-3dvetymoottorit-investointihanke",
+   "quote": "Hankintoina ovat mm. 3D tulostukseen liittyvät materiaalit ja laitteistot sekä vedyn polttoaineruiskutukseen, säätöön ja mittaamiseen liittyvät komponentit.",
+   "page_date": "2024-05-17",
+   "page_date_kind": "decision or announcement date from candidates.json",
+   "page_date_note": "",
+   "project_start": "2025-09-01",
+   "project_end": "2027-02-28",
+   "searched_on": "2026-11-29",
+   "searched_from": "2024-01-01",
+   "searches": [
+    {
+     "term": "3DVetymoottorit",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "3DHydrogenEngines",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "3D vetymoottorit",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "404299",
+     "kind": "code",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    }
+   ],
+   "result": "nothing_published_yet",
+   "notices": [],
+   "hits_not_confirmed": [],
+   "note": ""
+  },
+  {
+   "key": "ahti-sampo",
+   "project": "Ahti-Sampo (investment project)",
+   "project_name_in_candidates": "Ahti-Sampo – Valorization of Fish Products with Novel Food Technology (investment project)",
+   "code": "408371",
+   "buyer": "Turku University of Applied Sciences",
+   "fund": "ERDF (EAKR)",
+   "page_url": "https://varsinais-suomi.cloudnc.fi/fi-FI/Toimielimet/Hankerahoitusjaosto/Kokous_362026/Uudistuva_ja_osaava_Suomi_20212027_EUn_a(33413)",
+   "quote": "Investointihankkeessa hankittava 3D-tulostinlaitteisto räätälöidään ja optimoidaan elintarvikemassojen strukturointiin soveltuvaksi.",
+   "page_date": "2026-06-03",
+   "page_date_kind": "decision or announcement date from candidates.json",
+   "page_date_note": "",
+   "project_start": "2026-08-01",
+   "project_end": "2028-07-31",
+   "searched_on": "2026-11-29",
+   "searched_from": "2024-01-01",
+   "searches": [
+    {
+     "term": "Ahti-Sampo",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "408371",
+     "kind": "code",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    }
+   ],
+   "result": "nothing_published_yet",
+   "notices": [],
+   "hits_not_confirmed": [],
+   "note": ""
+  },
+  {
+   "key": "filamentloop",
+   "project": "FilamentLoop (investment project)",
+   "project_name_in_candidates": "FilamentLoop – Closed-Loop Polymer Flows in Additive Manufacturing (investment project)",
+   "code": "408353",
+   "buyer": "Turku University of Applied Sciences",
+   "fund": "ERDF (EAKR)",
+   "page_url": "https://varsinais-suomi.cloudnc.fi/fi-FI/Toimielimet/Hankerahoitusjaosto/Kokous_362026/Uudistuva_ja_osaava_Suomi_20212027_EUn_a(33413)",
+   "quote": "Hankkeessa investoidaan PA12-kierrätysjauheen tutkimuksessa tarvittaviin mittalaitteisiin, joiden avulla voidaan arvioida jauheen virtaavuutta ja muita SLS-tulostuksen kannalta olennaisia ominaisuuksia.",
+   "page_date": "2026-06-03",
+   "page_date_kind": "decision or announcement date from candidates.json",
+   "page_date_note": "",
+   "project_start": "2026-09-01",
+   "project_end": "2028-04-30",
+   "searched_on": "2026-11-29",
+   "searched_from": "2024-01-01",
+   "searches": [
+    {
+     "term": "FilamentLoop",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "408353",
+     "kind": "code",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    }
+   ],
+   "result": "nothing_published_yet",
+   "notices": [],
+   "hits_not_confirmed": [],
+   "note": ""
+  },
+  {
+   "key": "magics-aalto",
+   "project": "MAGICS (Aalto component)",
+   "project_name_in_candidates": "National Infrastructure for Human in the Digital World (MAGICS), Aalto component",
+   "code": "",
+   "buyer": "Aalto University (MAGICS consortium partner)",
+   "fund": "Research Council of Finland FIRI",
+   "page_url": "https://studios.aalto.fi/magics-enters-the-infrastructure-roadmap-of-the-research-council-of-finland",
+   "quote": "The new funding allows MAGICS to invest in advanced extended reality technologies, mobile labs, and multimodal measurement systems.",
+   "page_date": "2024-12-02",
+   "page_date_kind": "decision or announcement date from candidates.json",
+   "page_date_note": "",
+   "project_start": "2025-01",
+   "project_end": "2027-12",
+   "searched_on": "2026-11-29",
+   "searched_from": "2024-01-01",
+   "searches": [
+    {
+     "term": "MAGICS",
+     "kind": "name",
+     "status": "ok",
+     "hits": 1,
+     "hits_naming_the_term": 0
+    }
+   ],
+   "result": "nothing_published_yet",
+   "notices": [],
+   "hits_not_confirmed": [],
+   "note": ""
+  },
+  {
+   "key": "kiertobio-uef",
+   "project": "KiertoBIO investment project (UEF part)",
+   "project_name_in_candidates": "KiertoBIO RDI investment project",
+   "code": "A81920",
+   "buyer": "University of Eastern Finland",
+   "fund": "ERDF (EAKR)",
+   "page_url": "https://uefconnect.uef.fi/kiertobio_invest",
+   "quote": "Investointihanke mahdollistaa työpaketissa 1 uusien laitehankintojen toteuttamiseen ja hankintojen käyttöönottoon.",
+   "page_date": "2025-10-01",
+   "page_date_kind": "decision or announcement date from candidates.json (month only, 1st used)",
+   "page_date_note": "",
+   "project_start": "2025-11-01",
+   "project_end": "2028-01-31",
+   "searched_on": "2026-11-29",
+   "searched_from": "2024-01-01",
+   "searches": [
+    {
+     "term": "KiertoBIO",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "A81920",
+     "kind": "code",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    }
+   ],
+   "result": "nothing_published_yet",
+   "notices": [],
+   "hits_not_confirmed": [],
+   "note": ""
+  },
+  {
+   "key": "kiertobio-luke",
+   "project": "KiertoBIO investment project (Luke part)",
+   "project_name_in_candidates": "KiertoBIO RDI investment project",
+   "code": "A81921",
+   "buyer": "Natural Resources Institute Finland (Luke)",
+   "fund": "ERDF (EAKR)",
+   "page_url": "https://www.luke.fi/fi/projektit/kiertob-inv",
+   "quote": "Investointihanke mahdollistaa työpaketissa 1 uusien laitehankintojen toteuttamiseen ja hankintojen käyttöönottoon.",
+   "page_date": "2025-10-01",
+   "page_date_kind": "decision or announcement date from candidates.json (month only, 1st used)",
+   "page_date_note": "",
+   "project_start": "2025-11-01",
+   "project_end": "2028-01-31",
+   "searched_on": "2026-11-29",
+   "searched_from": "2024-01-01",
+   "searches": [
+    {
+     "term": "KiertoBIO",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "A81921",
+     "kind": "code",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    }
+   ],
+   "result": "nothing_published_yet",
+   "notices": [],
+   "hits_not_confirmed": [],
+   "note": ""
+  },
+  {
+   "key": "kiertobio-karelia",
+   "project": "KiertoBIO investment project (Karelia part)",
+   "project_name_in_candidates": "KiertoBIO RDI investment project",
+   "code": "A81922",
+   "buyer": "Karelia University of Applied Sciences",
+   "fund": "ERDF (EAKR)",
+   "page_url": "https://uefconnect.uef.fi/kiertobio_invest",
+   "quote": "Investointihanke mahdollistaa työpaketissa 1 uusien laitehankintojen toteuttamiseen ja hankintojen käyttöönottoon.",
+   "page_date": "2025-10-01",
+   "page_date_kind": "decision or announcement date from candidates.json (month only, 1st used)",
+   "page_date_note": "",
+   "project_start": "2025-11-01",
+   "project_end": "2028-01-31",
+   "searched_on": "2026-11-29",
+   "searched_from": "2024-01-01",
+   "searches": [
+    {
+     "term": "KiertoBIO",
+     "kind": "name",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    },
+    {
+     "term": "A81922",
+     "kind": "code",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    }
+   ],
+   "result": "nothing_published_yet",
+   "notices": [],
+   "hits_not_confirmed": [],
+   "note": ""
+  },
+  {
+   "key": "xamk-geoenergia",
+   "project": "Xamk: automation system around medium-depth energy wells",
+   "project_name_in_candidates": "Automation system adds functionality around medium-depth energy wells",
+   "code": "",
+   "buyer": "South-Eastern Finland University of Applied Sciences (Xamk)",
+   "fund": "Other — AKKE funding from the Regional Council of Kymenlaakso",
+   "page_url": "https://www.xamk.fi/hanke/geoenergian-hyodyntaminen",
+   "quote": "Automaatiojärjestelmän hankinta",
+   "page_date": "2025-02-01",
+   "page_date_kind": "project start date (month only, 1st used)",
+   "page_date_note": "",
+   "project_start": "2025-02",
+   "project_end": "2027-01",
+   "searched_on": "2026-11-29",
+   "searched_from": "2024-01-01",
+   "searches": [],
+   "result": "not_searched",
+   "notices": [],
+   "hits_not_confirmed": [],
+   "note": ""
+  },
+  {
+   "key": "teknologia-kehittyy",
+   "project": "Teknologia kehittyy – investoinnit (KAMK with KAO)",
+   "project_name_in_candidates": "Technology Develops – Investments",
+   "code": "A81669 (group project R-02209)",
+   "buyer": "Kajaani University of Applied Sciences (KAMK), as co-implementer with Kainuu Vocational College (KAO)",
+   "fund": "ERDF (EAKR)",
+   "page_url": "https://kamk.fi/projektit/teknologia-kehittyy-investoinnit",
+   "quote": "Hankkeessa otetaan käyttöön laitteistoja ja ratkaisuja, jotka tukevat nykyaikaista metallituotantoa, materiaalien tutkimusta, laadunvarmistusta, automaatiota ja kestävää valmistusta.",
+   "page_date": "2025-05-21",
+   "page_date_kind": "decision or announcement date from candidates.json",
+   "page_date_note": "",
+   "project_start": "2025-09-01",
+   "project_end": "2027-12-31",
+   "searched_on": "2026-11-29",
+   "searched_from": "2024-01-01",
+   "searches": [
+    {
+     "term": "Teknologia kehittyy",
+     "kind": "name",
+     "status": "ok",
+     "hits": 5,
+     "hits_naming_the_term": 5
+    },
+    {
+     "term": "A81669",
+     "kind": "code",
+     "status": "ok",
+     "hits": 1,
+     "hits_naming_the_term": 1
+    },
+    {
+     "term": "R-02209",
+     "kind": "code",
+     "status": "ok",
+     "hits": 0,
+     "hits_naming_the_term": 0
+    }
+   ],
+   "result": "tendered",
+   "notices": [
+    {
+     "hilma_id": "OLD-154384",
+     "notice_number": "2025-154384",
+     "published": "2025-02-28",
+     "type": "PriorInformationNotices",
+     "title": "Tietopyyntö: Henkilöturvajärjestelmät sekä niihin liittyvät palvelut -hankinta, kutsu markkinavuoropuheluun",
+     "buyer": "Helsingin kaupunki",
+     "url": "",
+     "terms_found_in_text": [
+      "Teknologia kehittyy"
+     ],
+     "notice_opened": false,
+     "context": "n tarkkuuteen. Järjestelmän avulla työntekijä tai asiakas voi tarvittaessa hälyttää paikalle apua kuten henkilökuntaa tai vartijan.   Henkilöturvajärjestelmien teknologia kehittyy koko ajan, ja siitä syystä hankittavia järjestelmiä on pystyttävä myös päivittämään ja laajentamaan teknisen kehityksen ja tarpeen mukaisesti. Hankinnan kohtee",
+     "days_after_page": -82
+    },
+    {
+     "hilma_id": "EF-31466",
+     "notice_number": "2025-031466",
+     "published": "2025-10-07",
+     "type": "ContractNotices",
+     "title": "KAO Cobottihitsausaseman hankinta",
+     "buyer": "Kajaanin kaupunki",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/31466",
+     "terms_found_in_text": [
+      "Teknologia kehittyy"
+     ],
+     "notice_opened": true,
+     "context": "truktuuri, joka yhdistää alan innovaatiot, Asiakirja luotu: 19.03.2025 13:56:31 EURA 2021 -järjestelmä Hakemusnumero: 405883 Hankehakemus 3 (30) Hankkeen nimi: Teknologia kehittyy investoinnit Dnro: EURA 2021/405883/09 02 01 01/2025/Kainuu 19.3.2025 koulutuksen ja käytännön työelämän tarpeet. Tämä varmistaa osaavan työvoiman saatavuuden",
+     "days_after_page": 139
+    },
+    {
+     "hilma_id": "EF-34720",
+     "notice_number": "2025-034720",
+     "published": "2025-11-23",
+     "type": "ContractNotices",
+     "title": "PIENHANKINTA/Liikkeenvahvistuskamera kunnonvalvonnan opetukseen",
+     "buyer": "Kajaanin Ammattikorkeakoulu Oy",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/34720",
+     "terms_found_in_text": [
+      "Teknologia kehittyy",
+      "A81669"
+     ],
+     "notice_opened": true,
+     "context": ", jotka täyttävät kaikki vähimmäisvaatimukset Käyttötarkoitus: ammattikorkeakoulun opetus ja TKI, sekä opiskelijaprojektit yritysympäristöissä. Hankinta on osa Teknologia kehittyy EAKR-rahoitteista investointihanketta (A81669). supplies Laitteistovaatimukset: 1. Liikkeenvahvistus kokonaistoimituksena (ei pelkkä suurnopeuskamera). Järjest",
+     "days_after_page": 186
+    },
+    {
+     "hilma_id": "EF-39944",
+     "notice_number": "2026-039944",
+     "published": "2026-02-03",
+     "type": "ContractAwardNotices",
+     "title": "KAO Cobottihitsausaseman hankinta",
+     "buyer": "Markkinaoikeus",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/39944",
+     "terms_found_in_text": [
+      "Teknologia kehittyy"
+     ],
+     "notice_opened": true,
+     "context": "truktuuri, joka yhdistää alan innovaatiot, Asiakirja luotu: 19.03.2025 13:56:31 EURA 2021 -järjestelmä Hakemusnumero: 405883 Hankehakemus 3 (30) Hankkeen nimi: Teknologia kehittyy investoinnit Dnro: EURA 2021/405883/09 02 01 01/2025/Kainuu 19.3.2025 koulutuksen ja käytännön työelämän tarpeet. Tämä varmistaa osaavan työvoiman saatavuuden",
+     "days_after_page": 258
+    },
+    {
+     "hilma_id": "EF-46824",
+     "notice_number": "2026-046824",
+     "published": "2026-04-20",
+     "type": "ContractAwardNotices",
+     "title": "Teknologia kehittyy – Metallialan investointihanke, Sisäinen kilpailutus (DPS)",
+     "buyer": "Markkinaoikeus",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/notice/46824",
+     "terms_found_in_text": [
+      "Teknologia kehittyy"
+     ],
+     "notice_opened": true,
+     "context": "2026-04-18+00:00 12:47:13+00:00 12100 RES-0001 selec-w TEN-0001 t-esubm 2 CON-0001 LOT-0000 TEN-0001 true 12000 no TPA-0001 LOT-0000 Teknologia kehittyy - Metallialan investointihankkeen mainostoimistopalvelut 4583255 CON-0001 2026-01-15Z 2025.154.1 / Teknologia kehittyy – Metallialan investointihanke Design In",
+     "days_after_page": 334
+    }
+   ],
+   "hits_not_confirmed": [],
+   "note": "",
+   "first_notice": {
+    "hilma_id": "OLD-154384",
+    "published": "2025-02-28",
+    "type": "PriorInformationNotices",
+    "days_after_page": -82
+   },
+   "tender_first_not_a_signal": true
+  }
+ ]
+}
