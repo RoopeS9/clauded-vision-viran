@@ -2,6 +2,8 @@
 
 Checked 29 Nov 2026, 08:30–09:00 UTC, against commit `470e10f` (the repository was still receiving commits during the check; `README.md`, `NIGHT_RESULTS.md` and `demos/results/index.html` were re-read at that commit). Read-only: counts recomputed from the JSON files with small Python scripts; public pages and notices opened where noted.
 
+**Applied after this report (29 Nov, same morning):** A1 is now 21 of 25 everywhere (a third building, Tervo, was found by the rendering fetch); A2: "hand check" is defined in README and NIGHT_RESULTS as a second reading by an AI session; A3: 8 of 12, script unrounded; A4: ledger de-duplicated to 251 (Finland 97); A5: "86 = 67 pre-registered + 19 added after the rule" in NIGHT_RESULTS and FORWARD.md; B1, B2, B4 to B8 corrected or given a dated note; label files for Sweden and Norway committed. The text below is the report as written.
+
 Verdicts: **CONFIRMED** = recomputed or re-read and it matches. **WRONG** = the evidence gives something else. **NOT CONFIRMED** = the evidence to check it is missing.
 
 ## A. Wrong, or contradicted inside the repository (fix or reword before 15:00)
