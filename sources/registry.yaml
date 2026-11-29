@@ -1,0 +1,179 @@
+# Source registry v0.1 (29 Nov 2026). One row = one place where a family's trace becomes public.
+# Fields are defined in sources/README.md, section 2. status: in_use (the pipeline reads it today), traced (found by walking
+# back from real tenders, with counts), candidate (defined, not yet measured).
+# A row is added by the process in README section 3, not by hand-picking: counts under `evidence` say how it got here.
+
+# ---------------------------------------------------------------- EU-wide (any EU/EEA country, one format)
+- id: eu_ted_construction_award
+  country: EU
+  family: change
+  source_type: procurement_notice
+  holds: award or call for a named building (CPV 45*)
+  reach: "TED API v3, POST https://api.ted.europa.eu/v3/notices/search, no key"
+  date_field: publication-date
+  key: buyer identifier + a distinctive word of the building's name
+  cues: []
+  feeds: [ST01]
+  status: in_use
+  evidence: "Finland: fit-out followed 50/86 within 36 months (schema/signal_types.yaml ST01). International hospital/lab test not powered, exam not run (eval_intl/)."
+
+- id: eu_ted_award_duration
+  country: EU
+  family: expiry
+  source_type: procurement_notice
+  holds: award notice with contract start, end and maximum renewals
+  reach: "TED API v3; in Viran's data: lots.contract_end, ted_fields.renewal_max"
+  date_field: publication-date (the clock runs from contract end)
+  key: buyer identifier + product code
+  cues: []
+  feeds: [ST05]
+  status: in_use
+  evidence: "Re-tender signal 11/38 vs 13% placebo (analysis/results/signal_lab_retender_contract_end.md); frozen window failed 1 of 4 (eval_v3/RESULTS.md)."
+
+- id: eu_ted_recurrence_flag
+  country: EU
+  family: expiry
+  source_type: procurement_notice
+  holds: "the buyer's own statement that the purchase recurs (eForms BT-94), or that a framework / DPS is being set up"
+  reach: "TED notice fields recurrence-lot, framework-agreement-lot, dps-usage-lot"
+  date_field: publication-date
+  key: buyer identifier + product code
+  cues: []
+  feeds: [ST05, ST09]
+  status: traced
+  evidence: "Mark present on 43% of furniture, 38% of medical, 17% of lab calls (sources/results/family_markers.md). Says the family applies, not when the old deal ends."
+
+- id: eu_ted_prior_information
+  country: EU
+  family: intent
+  source_type: procurement_notice
+  holds: prior information notice, market consultation, planned procurement
+  reach: "TED API v3 (notice-type pin-*); in Viran's data: notice_type = prior_info"
+  date_field: publication-date
+  key: procedure identifier
+  cues: []
+  feeds: [ST10]
+  status: candidate
+  evidence: "A plan notice 30+ days before the call on 0-3% of calls in a one-year dataset (sources/results/family_markers.md); earlier notices are cut off, so not measurable here."
+
+- id: eu_ted_eu_funds_fields
+  country: EU
+  family: money
+  source_type: procurement_notice
+  holds: "the tender's own statement that EU funds pay for it (BT-60) and the grant identifier (BT-5010)"
+  reach: "TED API v3 fields eu-fund-lot, eu-funds-financing-id-lot, eu-funds-programme-lot"
+  date_field: publication-date
+  key: grant identifier
+  cues: []
+  feeds: []
+  status: in_use
+  evidence: "Not a forward source (it is on the tender). It is the handle for walking back: 804 of 5,164 calls EU-funded, 205 name the grant (sources/results/money_traceback.md)."
+
+- id: eu_list_of_operations
+  country: EU
+  family: money
+  source_type: eu_funding_record
+  holds: "every funded operation: unique code, beneficiary, name, start date, expected completion, total cost, fund"
+  reach: "each managing authority's website, machine-readable by law; gathered in Kohesio (kohesio.ec.europa.eu, exports per country, EU Knowledge Graph query service)"
+  date_field: "operation start date; the list itself is updated at least every 4 months (Reg. (EU) 2021/1060 Art. 49(3))"
+  key: beneficiary name or ID = the later buyer; operation code = the grant identifier on the tender
+  cues: []
+  feeds: [ST04]
+  status: candidate
+  evidence: "Legal basis checked (EUR-Lex). In the trace-back, registers gave 5 of 31 accepted traces but only 1 of the 20 clean ones: register tables rarely survive a word-for-word quote check. Kohesio query service returned HTTP 403 from this environment. Not tested forward."
+
+- id: eu_beneficiary_project_page
+  country: EU
+  family: money
+  source_type: municipal_news
+  holds: "the buyer's own 'EU projects / funding' page announcing a signed grant agreement"
+  reach: "search question per buyer (Parallel Task API); no common URL pattern"
+  date_field: the signing or decision date stated in the text
+  key: buyer + grant identifier or project title
+  cues:
+    pl: [podpisano umowę o dofinansowanie, umowa o objęcie wsparciem]
+    hr: [potpisan je ugovor o dodjeli bespovratnih sredstava]
+    hu: [támogatási szerződés, a projekt fő jellemzői]
+    sk: [schválil, nenávratný finančný príspevok]
+    da: [aftale om EU-støtte]
+    fr: [octroyant une subvention]
+    de: [Zuwendungsbescheid]
+  feeds: [ST04]
+  status: traced
+  evidence: "15 of the 20 clean traces; median lead of the clean set 321 days, middle half 160-459 (sources/results/money_traceback.md). Reached by search, so cost is $0.01 per buyer per look."
+
+# ---------------------------------------------------------------- Finland (what the furniture work used; counts = evidence records in cases/)
+- id: fi_hilma
+  country: FI
+  family: [change, expiry, intent]
+  source_type: procurement_notice
+  holds: every Finnish notice incl. below-threshold; frameworks and DPSs with holders and end dates
+  reach: "POST https://api.hankintailmoitukset.fi/avp/eformnotices/docs/search (key, free); notice XML by id"
+  date_field: published date
+  key: business ID (Y-tunnus)
+  cues: []
+  feeds: [ST01, ST05, ST09, ST10]
+  status: in_use
+  evidence: "24 evidence records; route and club checks (buying_route.py, eval_v3/coverage.py)."
+
+- id: fi_contractor_news
+  country: FI
+  family: change
+  source_type: other          # the schema has no 'contractor_news' type yet; 20 records are filed as 'other'
+  holds: "the builder's release: 'chosen to build X, ready in summer 2026'"
+  reach: "search by project and buyer; srv.fi, peab.fi, ncc.fi, lujatalo.fi, lapti.fi"
+  date_field: release date
+  key: building name + buyer
+  cues:
+    fi: [valmistuu, käyttöönotto, valittu toteuttajaksi]
+  feeds: [ST02]
+  status: in_use
+  evidence: "Noodi (SRV, 7 May 2024) and Halkokari (Lujatalo, 27 Aug 2026) came from here."
+
+- id: fi_municipal_news
+  country: FI
+  family: change
+  source_type: municipal_news
+  holds: the buyer's own news on the project and its opening date
+  reach: "search by project; <municipality>.fi, tuni.fi"
+  date_field: news date
+  key: building name
+  cues:
+    fi: [valmistuu, otetaan käyttöön, avataan]
+  feeds: [ST02]
+  status: in_use
+  evidence: "20 evidence records."
+
+- id: fi_council_decisions
+  country: FI
+  family: [change, expiry]
+  source_type: council_minutes
+  holds: project decisions, purchase decisions, framework call-offs
+  reach: "per-municipality decision systems: *.cloudnc.fi, Dynasty / oncloudos, Tweb, paatokset.hel.fi"
+  date_field: decision date
+  key: building name; business ID is rarely present
+  cues:
+    fi: [hankesuunnitelma, irtokalusteet, minikilpailutus]
+  feeds: [ST02, ST09]
+  status: in_use
+  evidence: "2 evidence records; the evidence finder's main source for how furniture was bought (eval_v3/collect_truth.py)."
+
+- id: fi_local_news
+  country: FI
+  family: change
+  source_type: local_news
+  holds: reporting on the project and its timetable
+  reach: "search by project; yle.fi and local papers"
+  date_field: article date
+  key: building name
+  cues:
+    fi: [valmistuu, rakennustyöt alkavat]
+  feeds: [ST02]
+  status: in_use
+  evidence: "9 evidence records."
+
+# ---------------------------------------------------------------- To add a country
+# 1. Run sources/family_markers.py and sources/traceback_money.py on that country's TED calls: the EU-wide rows above already apply.
+# 2. For Change, run the trace-back on 30 tenders whose documents name a building: the accepted traces name the country's own
+#    news and decision systems. Add one row per source type that carried 3 or more clean traces.
+# 3. Add the national procurement portal for below-threshold notices (the fi_hilma row is the pattern).

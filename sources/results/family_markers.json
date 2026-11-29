@@ -1,0 +1,145 @@
+{
+ "unit": "TED calls for tenders in Viran's dataset (first notice per procedure)",
+ "divisions": {
+  "33": {
+   "n": 725,
+   "money": 52,
+   "money_named": 14,
+   "recur": 36,
+   "club": 261,
+   "expiry": 274,
+   "intent": 4,
+   "any": 327
+  },
+  "38": {
+   "n": 373,
+   "money": 77,
+   "money_named": 7,
+   "recur": 6,
+   "club": 63,
+   "expiry": 64,
+   "intent": 0,
+   "any": 140
+  },
+  "48": {
+   "n": 357,
+   "money": 33,
+   "money_named": 8,
+   "recur": 7,
+   "club": 53,
+   "expiry": 56,
+   "intent": 3,
+   "any": 89
+  },
+  "45": {
+   "n": 252,
+   "money": 32,
+   "money_named": 11,
+   "recur": 2,
+   "club": 30,
+   "expiry": 31,
+   "intent": 11,
+   "any": 68
+  },
+  "72": {
+   "n": 221,
+   "money": 23,
+   "money_named": 4,
+   "recur": 7,
+   "club": 58,
+   "expiry": 59,
+   "intent": 6,
+   "any": 80
+  },
+  "42": {
+   "n": 216,
+   "money": 29,
+   "money_named": 5,
+   "recur": 7,
+   "club": 55,
+   "expiry": 55,
+   "intent": 0,
+   "any": 82
+  },
+  "34": {
+   "n": 170,
+   "money": 31,
+   "money_named": 11,
+   "recur": 6,
+   "club": 48,
+   "expiry": 49,
+   "intent": 5,
+   "any": 80
+  },
+  "30": {
+   "n": 160,
+   "money": 45,
+   "money_named": 9,
+   "recur": 1,
+   "club": 48,
+   "expiry": 48,
+   "intent": 1,
+   "any": 93
+  },
+  "31": {
+   "n": 127,
+   "money": 30,
+   "money_named": 8,
+   "recur": 3,
+   "club": 30,
+   "expiry": 31,
+   "intent": 0,
+   "any": 61
+  },
+  "50": {
+   "n": 91,
+   "money": 2,
+   "money_named": 0,
+   "recur": 4,
+   "club": 16,
+   "expiry": 18,
+   "intent": 2,
+   "any": 20
+  },
+  "32": {
+   "n": 84,
+   "money": 17,
+   "money_named": 5,
+   "recur": 1,
+   "club": 24,
+   "expiry": 24,
+   "intent": 1,
+   "any": 40
+  },
+  "39": {
+   "n": 79,
+   "money": 4,
+   "money_named": 0,
+   "recur": 6,
+   "club": 33,
+   "expiry": 34,
+   "intent": 0,
+   "any": 37
+  },
+  "71": {
+   "n": 72,
+   "money": 10,
+   "money_named": 3,
+   "recur": 4,
+   "club": 26,
+   "expiry": 30,
+   "intent": 4,
+   "any": 41
+  },
+  "90": {
+   "n": 72,
+   "money": 4,
+   "money_named": 0,
+   "recur": 8,
+   "club": 21,
+   "expiry": 27,
+   "intent": 6,
+   "any": 31
+  }
+ }
+}

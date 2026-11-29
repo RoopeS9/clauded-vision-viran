@@ -1,0 +1,152 @@
+# Sources: where a tender's first trace is found, and how a new source gets defined
+
+Everything here is on branch `claude/eager-rubin-rqejup`. Numbers are from the night of 28–29 Nov 2026 and are **development
+numbers** unless a line says "rule fixed before the run".
+
+## 1. The framework: four reasons a public buyer buys
+
+![Framework](framework.jpg)
+
+A tender exists because one of four things happened earlier. Each has a trace that becomes public first, and a clock.
+
+| Family | In plain words | The trace that is public first | The clock | Mark it leaves on the finished tender |
+|---|---|---|---|---|
+| **Money** | Someone was given money to buy it | the grant decision (funding register, the buyer's own news) | grant date → spending deadline | the notice says "EU funds" and names the grant |
+| **Change** | Something new needs filling | the building decision, the construction award, the stated opening date | opening date − lag | the documents name the building |
+| **Expiry** | The old deal runs out | the earlier award notice with its duration | contract end − lag | the notice says "recurring", or sets up a framework or DPS |
+| **Intent** | The buyer says it will buy | a plan notice, a market consultation, a procurement plan | plan date + lag | an earlier notice of the same procedure |
+
+After the family comes one question per industry (the second row of the diagram): furniture asks **which door** (framework, DPS
+or open call); lab equipment asks **what is needed** (an instrument with its own tender, or supplies through a framework). The
+answer decides what the supplier does: join the club, partner, or prepare a bid. The families and the question are written per
+industry in `industries/*.yaml`; the clocks live in `schema/signal_types.yaml`.
+
+### Does the framework hold on real tenders? Two checks
+
+**Check A: marks on the notice** (`family_markers.py`, all TED calls in Viran's dataset, code only). A mark is a field the buyer
+fills in, so shares are floors.
+
+| Industry | Calls | Money: EU funds | Expiry: recurring or club | Intent: plan notice 30+ days before |
+|---|---|---|---|---|
+| Lab equipment | 373 | 77 (21%) | 64 (17%) | 0 |
+| Medical equipment | 725 | 52 (7%) | 274 (38%) | 4 (1%) |
+| Furniture | 79 | 4 (5%) | 34 (43%) | 0 |
+| IT hardware | 160 | 45 (28%) | 48 (30%) | 1 (1%) |
+| Vehicles | 170 | 31 (18%) | 49 (29%) | 5 (3%) |
+
+Full table: `results/family_markers.md`. Change has no field on a notice, so it is measured in check B.
+
+**Check B: a hand-read sample** (`cause_sample.py`; sampling and labels fixed in git before reading; 30 random calls per industry;
+four readers; every label needs a quote, and all 60 quotes were found word for word in the documents).
+
+| Industry | n | Money | Change | Expiry | Intent | Replacement | Other | No reason stated |
+|---|---|---|---|---|---|---|---|---|
+| Furniture | 30 | 5 | 5 | 11 | 0 | 1 | 1 | 7 |
+| Lab equipment | 30 | 7 | 3 | 1 | 0 | 1 | 1 | 18 |
+| Medical equipment | 30 | 1 | 2 | 6 | 1 | 1 | 0 | 20 |
+| Vehicles (no playbook: the "new context") | 30 | 4 | 3 | 4 | 0 | 2 | 3 | 15 |
+
+What the two checks say:
+- **The four families cover what tenders say about themselves.** Of 60 tenders that state a reason, 52 name one of the four, 3
+  say only that an old asset is being replaced, 5 say something else.
+- **The diagram's choices match the data in two places.** Lab equipment is the Money industry (21% EU-funded, 7 of 30 in the
+  sample). Medical and furniture are led by Expiry (38% and 43% recurring or club).
+- **One box to revisit.** The diagram marks Money "not used" for furniture. In the sample 5 of 30 furniture calls name a grant
+  or programme (5% carry the EU-funds mark). Small, but not zero.
+- **Replacement** (a worn-out asset) is a fifth, small cause: named in 5 of 120, twice next to a Change. It has no public trace we know of, so it stays outside.
+- **Half of all tenders give no reason** (60 of 120). Those can only be seen coming from outside the tender: this is what the
+  Change sources (building news) are for.
+- **Intent is nearly invisible here**: plan notices precede 0–3% of calls. The dataset covers one year, so earlier plan notices
+  are cut off; treat this as "not measurable in this dataset", not as "rare".
+- **Caveat on Expiry**: the mark says a club is being set up or the purchase recurs. None of the sampled tenders states which
+  earlier contract ran out. It shows the family applies, not when the old deal ends.
+
+## 2. What a source is
+
+A source is a place where one family's trace becomes public. It is defined by nine fields (`registry.yaml`):
+
+| Field | Meaning |
+|---|---|
+| `id`, `country`, `family` | which trace, where |
+| `source_type` | one of the types in `schema/signal.schema.json` |
+| `holds` | the record it carries (a grant row, an award notice, a news item) |
+| `reach` | how a machine gets it: API, bulk file, URL pattern, or search question |
+| `date_field` | which date says "this was public on day X" |
+| `key` | what links it to the later tender: buyer ID, grant number, building name |
+| `cues` | words that mark the trace, per language |
+| `feeds` | the signal types it can fire (`schema/signal_types.yaml`) |
+| `status`, `evidence` | candidate / traced / in use, with n, lead time and where the numbers live |
+
+## 3. How a source gets defined: ask finished tenders where they came from
+
+We do not guess where signals might be. We take tenders that already happened and walk backwards.
+
+| Step | What happens | Who does it | Check |
+|---|---|---|---|
+| 1. Take past tenders | calls for the industry and country, from TED or Viran's data | code | — |
+| 2. Read the cause off the tender | a mark on the notice (EU funds + grant number, recurring, framework), or the sentence in the documents that says why | code for marks; a language model for sentences | every sentence quoted word for word |
+| 3. Trace the cause back | one research question per cause: "where and when was this first public?" | Parallel Task API (`collect/parallel_task.py`), $0.01 per question | the quote is fetched and matched word for word |
+| 4. Admit the source | it enters the registry only if a machine can reach it, it carries a date, its quotes can be checked, and it came before the tender often enough | code + a hand check of the accepted traces | counts in `registry.yaml` |
+| 5. Test it forward | the source becomes a signal rule with a frozen window and a held-out test | the signal lab (`signal_lab.py`) | frozen rule, placebo, misses shown |
+
+For a new industry or country a person supplies the product codes and the country. Steps 1–4 then run without a person, apart
+from the hand check.
+
+## 4. The process run once: the Money family across Europe
+
+`traceback_money.py`, rule fixed in git (`109e525`) before the first run. Full results and case cards: `results/money_traceback.md`.
+
+**The finding that makes it automatic:** EU tender notices carry two fields the buyer fills in: "EU funds: yes/no" and the
+grant's identifier ([eForms BT-60 and BT-5010, TED developer docs](https://docs.ted.europa.eu/eforms/latest/schema/all-in-one.html)).
+So a tender names its own grant, and the grant has a date.
+
+| Step | Count |
+|---|---|
+| TED calls for tenders in Viran's dataset | 5,164 |
+| ... that say EU funds pay for it | 804 (16%) |
+| ... and name the grant | 205 |
+| Distinct grants researched | 90, in 12 countries |
+| A public record reported found | 83 |
+| **Accepted by the rule** (quote matched word for word, and a grant date) | **31** |
+| ... the grant came before the call | 30 of 31 |
+| **Clean after a hand check** (the buyer's own grant, date in the quote, source separate from the tender) | **20**, in 9 countries |
+
+**Lead time, clean set (n = 20): the grant was decided a median of 321 days (10.5 months) before the call; middle half 160 to
+459 days; shortest 78 days.** 18 of 20 gave at least 3 months, 14 of 20 at least 6.
+
+Where the grant was public: the buyer's own "EU projects" news page in 15 of 20, a government news page in 3, a funding register
+in 1, other in 1.
+
+What this does and does not show:
+- It shows **lead time**: when a tender is grant-funded, the grant was visible months earlier, in any of these countries, found
+  by the same question.
+- It does **not** show a hit rate. We started from tenders, so every grant here led to one. How many grants lead to a tender,
+  and in what window, needs the forward test (step 5).
+- The date is the **decision or signing date**. Some pages that state it were published later (an annual report, a council
+  minute). So 321 days is the most a watcher could have had; the true lead is the same or shorter.
+- 11 of 31 accepted traces failed the hand check: 4 were programme-level dates (not the buyer's grant), 2 had no date in the
+  quote, 2 uncertain matches, 1 duplicate, 1 where the "source" was the tender itself, 1 where the grant came after the call.
+  The rule alone is not enough; the hand check stays in the process until a stricter rule replaces it.
+- 51 of 83 found records could not be matched word for word (tables in PDFs, script-rendered registers). They are leads, not counted.
+- Poland is 11 of the 20.
+
+**The forward source this points to.** By EU law every managing authority must publish its list of funded operations, with a
+unique code, beneficiary, start date, expected completion date and total cost, in machine-readable form, updated at least every
+four months ([Regulation (EU) 2021/1060, Article 49(3)–(4)](https://eur-lex.europa.eu/eli/reg/2021/1060/oj/eng)).
+[Kohesio](https://kohesio.ec.europa.eu/en/faq) gathers these lists for 2014–2020 and 2021–2027. That gives beneficiary + money +
+deadline before any tender, for every EU country, in one format. It is in the registry as a candidate; it has not been tested
+forward, and the Kohesio query service refused requests from this environment (HTTP 403).
+
+## 5. Files
+
+| File | What |
+|---|---|
+| `registry.yaml` | the source rows: EU-wide and Finland |
+| `family_markers.py`, `results/family_markers.md` | check A |
+| `cause_sample.py`, `results/cause_sample/` | check B: labels, quotes, scored table |
+| `traceback_money.py`, `score_money.py`, `results/money_*.json|md` | the Money trace-back, hand check, case cards |
+
+```bash
+python -m sources.family_markers --dataset <dir with notices.parquet>
+python -m sources.traceback_money units --dataset <dir> && python -m sources.traceback_money collect && python -m sources.traceback_money score
+```
