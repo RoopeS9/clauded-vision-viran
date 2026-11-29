@@ -11,7 +11,7 @@ Predict public tenders before they are published, from the public traces a proje
 3. **The same shows in another country.** Poland's health ministry listed 102 funded hospital projects in March 2025; 39 then published tenders that print the grant's number, the first about four months after the list, none before it. (Our 50% bar was not met.)
 4. **About one tender in four can be seen coming.** For 31 of 120 random tenders a public page, found by a machine and checked word for word, showed the cause months earlier.
 5. **It runs on its own.** From construction notices alone the pipeline wrote 86 Finnish furniture forecasts with no person in the loop, and the same recipe was adapted to Sweden and Norway. All 255 forecasts sit in one ledger; a script marks each right or wrong as the tenders appear.
-6. **What did not hold, shown:** our first furniture window was too early (11 of 50); an international hospital test could not run; two grant-number tests had too few cases; for 24 of 25 test buildings no public record shows how the furniture was bought.
+6. **What did not hold, shown:** our first furniture window was too early (11 of 50); an international hospital test could not run; two grant-number tests had too few cases; for 24 of 25 test buildings no public record shows how the furniture was bought; and a replay of the system as it could have run a year ago (notice dates only) was confirmed right once, early twice and missed 17 times, mostly because those buildings never published a named furniture call ([`forecasts/REPLAY.md`](forecasts/REPLAY.md)).
 
 ## Where to look
 
