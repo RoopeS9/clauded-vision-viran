@@ -25,7 +25,7 @@ open by now; 1 was right, 2 came early, 17 saw no named furniture call at all, 1
   or unclear: Toijala (a different school), Hyllykallio (the call names "Päiväkoti Helmi"), Rudolf Steiner (a city-wide call).
 - **Most misses are buildings that published no named furniture call at all**, before or after the replay date (only 3 forecasts had one
   before it): club orders, furniture inside the building contract, or small direct purchases. This is the same "no public trace" the
-  exam found (24 of 25 buildings).
+  exam found (21 of 25 buildings).
 - **Some misses are wrong opening dates from the notices.** At least 3 "missed" buildings open later than their notice said: Kivimäki
   school (verified opening Jan 2027), Kalevanniemi campus (Dec 2026), Kauhajoki upper secondary (Sep 2027); their windows are not over.
   This is why the live forward list asks the evidence finder for a stated opening date and checks the quote (43 of 50 right by hand),
