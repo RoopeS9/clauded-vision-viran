@@ -99,6 +99,12 @@ Lesson: the window assumes a buyer's own framework will be re-tendered near its 
 (one-off calls read as frameworks, or a buyer that moved to a central system), and all 4 ends were assumed (publication + 4 years).
 A re-tender prediction needs a stated end date and evidence that the framework was actually used.
 
+## Exam B (pre-registered addendum, `PROTOCOL_B.md`, run after exam A with the same frozen rules)
+Because exam A couldn't test the route rule, exam B started from **published** furniture purchases by exam buyers (26 purchases,
+2023–2026; truth from the notice by the frozen labeller: DPS 17, OPEN 9). **v3 11/26 (42%), v2 14/26 (54%), always-OPEN 9/26 (35%).**
+v3's DPS precision 8/13 = 0.62 passes criterion (1) barely; framework call-offs not testable. v3 loses to v2 mainly because its
+"any call-off in 4 years" step called three Defence Forces open calls DPS. Details: `eval_v3/exam_b/RESULTS_B.md`.
+
 ## Reproduce
 `python -m eval_v3.score_test` (JSON with every number above, intervals included). The test run itself refuses to run again
 (`eval_v3/run_test.py`).

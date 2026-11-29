@@ -1,0 +1,685 @@
+{
+ "protocol": "eval_v3/PROTOCOL_B.md",
+ "started_utc": "2026-11-28T23:59:18+00:00",
+ "finished_utc": "2026-11-29T00:01:11+00:00",
+ "frozen": "668550b508db82731676ee79f5966e02bb3af13e",
+ "head": "5b299a1c0f4e92b4fe8c0224c0c6ab3d4c15ccbb",
+ "rule_files": [
+  "eval_v3/rules.py",
+  "eval_v3/coverage.py",
+  "eval_v3/retender_rules.py",
+  "eval_v3/pipeline.py",
+  "eval_v3/units.json",
+  "eval_v3/retender_units.json",
+  "eval_v3/split.json",
+  "industries/furniture.yaml",
+  "buying_route.py",
+  "route_test/route_predict.py",
+  "route_test/label_route.py"
+ ],
+ "population_log": {
+  "awards_cpv39": 750,
+  "central_body": 35,
+  "practice_buyer": 590,
+  "own_framework_setup": 3,
+  "not_furniture": 96
+ },
+ "n_units": 26,
+ "truth_counts": {
+  "DPS": 17,
+  "OPEN": 9
+ },
+ "n_scored": 26,
+ "accuracy_v3": {
+  "k": 11,
+  "n": 26,
+  "p": 0.42,
+  "ci95": [
+   0.26,
+   0.61
+  ]
+ },
+ "commitment_v3": {
+  "k": 16,
+  "n": 26,
+  "p": 0.62,
+  "ci95": [
+   0.43,
+   0.78
+  ]
+ },
+ "precision_v3": {
+  "DPS": {
+   "k": 8,
+   "n": 13,
+   "p": 0.62,
+   "ci95": [
+    0.36,
+    0.82
+   ]
+  },
+  "ERROR": {
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "ci95": [
+    0,
+    0.79
+   ]
+  },
+  "OPEN": {
+   "k": 3,
+   "n": 3,
+   "p": 1.0,
+   "ci95": [
+    0.44,
+    1
+   ]
+  },
+  "UNKNOWN": {
+   "k": 0,
+   "n": 9,
+   "p": 0.0,
+   "ci95": [
+    0,
+    0.3
+   ]
+  }
+ },
+ "accuracy_v2": {
+  "k": 14,
+  "n": 26,
+  "p": 0.54,
+  "ci95": [
+   0.35,
+   0.71
+  ]
+ },
+ "commitment_v2": {
+  "k": 16,
+  "n": 26,
+  "p": 0.62,
+  "ci95": [
+   0.43,
+   0.78
+  ]
+ },
+ "precision_v2": {
+  "DPS": {
+   "k": 8,
+   "n": 10,
+   "p": 0.8,
+   "ci95": [
+    0.49,
+    0.94
+   ]
+  },
+  "ERROR": {
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "ci95": [
+    0,
+    0.79
+   ]
+  },
+  "OPEN": {
+   "k": 6,
+   "n": 6,
+   "p": 1.0,
+   "ci95": [
+    0.61,
+    1.0
+   ]
+  },
+  "UNKNOWN": {
+   "k": 0,
+   "n": 9,
+   "p": 0.0,
+   "ci95": [
+    0,
+    0.3
+   ]
+  }
+ },
+ "accuracy_baseline": {
+  "k": 9,
+  "n": 26,
+  "p": 0.35,
+  "ci95": [
+   0.19,
+   0.54
+  ]
+ },
+ "commitment_baseline": {
+  "k": 26,
+  "n": 26,
+  "p": 1.0,
+  "ci95": [
+   0.87,
+   1
+  ]
+ },
+ "precision_baseline": {
+  "OPEN": {
+   "k": 9,
+   "n": 26,
+   "p": 0.35,
+   "ci95": [
+    0.19,
+    0.54
+   ]
+  }
+ },
+ "recall_v3": {
+  "OPEN": {
+   "k": 3,
+   "n": 9,
+   "p": 0.33,
+   "ci95": [
+    0.12,
+    0.65
+   ]
+  },
+  "DPS": {
+   "k": 8,
+   "n": 17,
+   "p": 0.47,
+   "ci95": [
+    0.26,
+    0.69
+   ]
+  },
+  "FRAMEWORK_CALL_OFF": {
+   "k": 0,
+   "n": 0,
+   "p": null,
+   "ci95": null
+  }
+ },
+ "pass_1": {
+  "DPS": true,
+  "FRAMEWORK_CALL_OFF": null
+ },
+ "coverage_vs_truth": {
+  "yes": {
+   "OPEN": 4,
+   "DPS": 2
+  },
+  "possible": {
+   "DPS": 14,
+   "OPEN": 5
+  },
+  "no": {}
+ },
+ "rows": [
+  {
+   "notice": "OLD-120093",
+   "url": "https://ted.europa.eu/en/notice/-/detail/103121-2023",
+   "published": "2023-02-15",
+   "as_of": "2022-02-15",
+   "buyer": "Poliisihallitus",
+   "buyer_id": "2288666-6",
+   "title": "Poliisihallitus - Luokka 1 - Toimitilakalusteet 2021–2025 (DPS) -  Toimitilakalusteiden hankinta",
+   "truth": "DPS",
+   "truth_basis": "DPS in title",
+   "building_class": "other",
+   "v3": "DPS",
+   "v3_rule": "past_calloff",
+   "v3_why": "past furniture call-off 2021-05-30 went DPS: Itä-Suomen poliisilaitos - Toimistokalusteet 2019-2025 (DPS)  -  Valvomotuolit (DPS in title)",
+   "v2": "DPS",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "OLD-121345",
+   "url": "https://ted.europa.eu/en/notice/-/detail/126305-2023",
+   "published": "2023-02-26",
+   "as_of": "2022-02-26",
+   "buyer": "Vaasan yliopisto",
+   "buyer_id": "0209599-8",
+   "title": "Vaasan yliopisto - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Focus-tilat",
+   "truth": "DPS",
+   "truth_basis": "DPS in title",
+   "building_class": "school",
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2022-02-26",
+   "v2": "UNKNOWN",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "OLD-121349",
+   "url": "https://ted.europa.eu/en/notice/-/detail/125787-2023",
+   "published": "2023-02-26",
+   "as_of": "2022-02-26",
+   "buyer": "Vaasan yliopisto",
+   "buyer_id": "0209599-8",
+   "title": "Vaasan yliopisto - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Kalusteet, Ankkuri-rakennus",
+   "truth": "DPS",
+   "truth_basis": "DPS in title",
+   "building_class": "school",
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2022-02-26",
+   "v2": "UNKNOWN",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "OLD-123330",
+   "url": "https://ted.europa.eu/en/notice/-/detail/171733-2023",
+   "published": "2023-03-19",
+   "as_of": "2022-03-19",
+   "buyer": "Siikajoen kunta",
+   "buyer_id": "2047359-3",
+   "title": "Paavolan monitoimitalon ensikertaisen kalustuksen hankinta",
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "building_class": "school",
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2022-03-19",
+   "v2": "UNKNOWN",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "OLD-125851",
+   "url": "https://ted.europa.eu/en/notice/-/detail/232451-2023",
+   "published": "2023-04-16",
+   "as_of": "2022-04-16",
+   "buyer": "Vaasan yliopisto",
+   "buyer_id": "0209599-8",
+   "title": "Vaasan yliopisto - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Irtokalusteet, Ankkuri-rakennus",
+   "truth": "DPS",
+   "truth_basis": "DPS in title",
+   "building_class": "school",
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2022-04-16",
+   "v2": "UNKNOWN",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "OLD-128905",
+   "url": "https://ted.europa.eu/en/notice/-/detail/303479-2023",
+   "published": "2023-05-19",
+   "as_of": "2022-05-19",
+   "buyer": "Aalto-korkeakoulusäätiö sr",
+   "buyer_id": "2228357-4",
+   "title": "Aalto-yliopiston vakioidut toimitilakalusteet",
+   "truth": "DPS",
+   "truth_basis": "linked parent 522253-2021 is a DPS (shared with 19 other buyers)",
+   "building_class": "school",
+   "v3": "DPS",
+   "v3_rule": "past_calloff",
+   "v3_why": "past furniture call-off 2020-05-10 went DPS: Aalto-yliopiston Toimistokalusteet, sisäinen kilpailutus (Hansel Toimistokaluste (DPS in title)",
+   "v2": "DPS",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "OLD-131415",
+   "url": "https://ted.europa.eu/en/notice/-/detail/378034-2023",
+   "published": "2023-06-21",
+   "as_of": "2022-06-21",
+   "buyer": "Tulli",
+   "buyer_id": "0245442-8",
+   "title": "Kittilän lentoaseman kalustehankinta",
+   "truth": "DPS",
+   "truth_basis": "linked parent 522253-2021 is a DPS (shared with 18 other buyers)",
+   "building_class": "other",
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2022-06-21",
+   "v2": "UNKNOWN",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "OLD-131421",
+   "url": "https://ted.europa.eu/en/notice/-/detail/377740-2023",
+   "published": "2023-06-21",
+   "as_of": "2022-06-21",
+   "buyer": "Tulli",
+   "buyer_id": "0245442-8",
+   "title": "Kalusteet Nuijamaa, Vaalimaa, Hamina, Vaasa, Joensuu",
+   "truth": "DPS",
+   "truth_basis": "linked parent 522253-2021 is a DPS (shared with 18 other buyers)",
+   "building_class": "other",
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2022-06-21",
+   "v2": "UNKNOWN",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "OLD-131423",
+   "url": "https://ted.europa.eu/en/notice/-/detail/377548-2023",
+   "published": "2023-06-21",
+   "as_of": "2022-06-21",
+   "buyer": "Tulli",
+   "buyer_id": "0245442-8",
+   "title": "Oulun kalusteet 2",
+   "truth": "DPS",
+   "truth_basis": "linked parent 522253-2021 is a DPS (shared with 18 other buyers)",
+   "building_class": "other",
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2022-06-21",
+   "v2": "UNKNOWN",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "EF-1506",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/1340/enotice/1506/",
+   "published": "2023-11-03",
+   "as_of": "2022-11-03",
+   "buyer": "Tulli",
+   "buyer_id": "0245442-8",
+   "title": "Tulli - Luokka 1: Toimitilakalusteet 2021–2025 (DPS)",
+   "truth": "DPS",
+   "truth_basis": "DPS flag",
+   "building_class": "other",
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2022-11-03",
+   "v2": "UNKNOWN",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "EF-6995",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/5536/enotice/6995/",
+   "published": "2024-03-15",
+   "as_of": "2023-03-16",
+   "buyer": "Vaasan yliopisto",
+   "buyer_id": "0209599-8",
+   "title": "Vaasan yliopisto- Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Tervahovin kalusteet",
+   "truth": "DPS",
+   "truth_basis": "DPS in title",
+   "building_class": "school",
+   "v3": "DPS",
+   "v3_rule": "past_calloff",
+   "v3_why": "past furniture call-off 2023-02-26 went DPS: Vaasan yliopisto - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Kalusteet, Ankk (DPS in title)",
+   "v2": "DPS",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "EF-7385",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/5838/enotice/7385/",
+   "published": "2024-03-24",
+   "as_of": "2023-03-25",
+   "buyer": "Raision Seudun Koulutuskuntayhtymä",
+   "buyer_id": "0204427-7",
+   "title": "Oppilaitoskalusteet Eeronkuja 4 vaihe 2, Raseko",
+   "truth": "DPS",
+   "truth_basis": "DPS flag",
+   "building_class": "school",
+   "v3": "UNKNOWN",
+   "v3_rule": "none",
+   "v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2023-03-25",
+   "v2": "UNKNOWN",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "EF-7438",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/5877/enotice/7438/",
+   "published": "2024-03-26",
+   "as_of": "2023-03-27",
+   "buyer": "Liikenteenohjausyhtiö Fintraffic Oy",
+   "buyer_id": "2942108-7",
+   "title": "Fintraffic - Toimitilakalusteet 2021–2025 (DPS) ",
+   "truth": "DPS",
+   "truth_basis": "DPS flag",
+   "building_class": "other",
+   "v3": "ERROR",
+   "v3_rule": null,
+   "v3_why": "HTTPError: HTTP Error 503: Service Unavailable",
+   "v2": "ERROR",
+   "baseline": "OPEN",
+   "covered": null
+  },
+  {
+   "notice": "EF-7893",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/3838/enotice/7893/",
+   "published": "2024-04-07",
+   "as_of": "2023-04-08",
+   "buyer": "Puolustusvoimien logistiikkalaitos",
+   "buyer_id": "0952029-9",
+   "title": "Sänkykalusteet",
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "building_class": "other",
+   "v3": "DPS",
+   "v3_rule": "past_calloff",
+   "v3_why": "past furniture call-off 2022-04-01 went DPS: Puolustusvoimat - Luokka 1, Toimitilakalusteet 2021–2025 (DPS)  (DPS in title)",
+   "v2": "OPEN",
+   "baseline": "OPEN",
+   "covered": "yes"
+  },
+  {
+   "notice": "EF-13826",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8207/enotice/13826/",
+   "published": "2024-09-10",
+   "as_of": "2023-09-11",
+   "buyer": "Puolustusvoimien logistiikkalaitos",
+   "buyer_id": "0952029-9",
+   "title": "Sänkykalusteet ja varustekaapit",
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "building_class": "other",
+   "v3": "DPS",
+   "v3_rule": "past_calloff",
+   "v3_why": "past furniture call-off 2022-04-01 went DPS: Puolustusvoimat - Luokka 1, Toimitilakalusteet 2021–2025 (DPS)  (DPS in title)",
+   "v2": "OPEN",
+   "baseline": "OPEN",
+   "covered": "yes"
+  },
+  {
+   "notice": "EF-14297",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10145/enotice/14297/",
+   "published": "2024-09-20",
+   "as_of": "2023-09-21",
+   "buyer": "Rikosseuraamuslaitos",
+   "buyer_id": "0312081-7",
+   "title": "Toimitilakalusteet 2021–2025 (DPS) - Vantaan ja Vaalan uudishankkeet",
+   "truth": "DPS",
+   "truth_basis": "DPS flag",
+   "building_class": "other",
+   "v3": "DPS",
+   "v3_rule": "past_calloff",
+   "v3_why": "past furniture call-off 2020-09-24 went DPS: Rikosseuraamuslaitos - Toimistokalusteet 2019-2025 (DPS)  -  Hämeenlinnan vankil (DPS in title)",
+   "v2": "DPS",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "EF-15452",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/10913/enotice/15452/",
+   "published": "2024-10-16",
+   "as_of": "2023-10-17",
+   "buyer": "Jyväskylän yliopisto",
+   "buyer_id": "0245894-7",
+   "title": "Luokka 1- Toimitilakalusteet 2021–2025 (DPS) - Jyväskylän yliopisto",
+   "truth": "DPS",
+   "truth_basis": "DPS flag",
+   "building_class": "school",
+   "v3": "DPS",
+   "v3_rule": "past_calloff",
+   "v3_why": "past furniture call-off 2021-04-22 went DPS: Jyväskylän yliopisto - Toimistokalusteet 2019-2025 (DPS)  -  Kirjastokalusteet/K (DPS in title)",
+   "v2": "DPS",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "EF-24786",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/14018/enotice/24786/",
+   "published": "2025-05-16",
+   "as_of": "2024-05-16",
+   "buyer": "Rikosseuraamuslaitos",
+   "buyer_id": "0312081-7",
+   "title": "Suurkeittiölaitteiden ja -kalusteiden sekä niiden asennuksen hankinta",
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "building_class": "other",
+   "v3": "DPS",
+   "v3_rule": "past_calloff",
+   "v3_why": "past furniture call-off 2020-09-24 went DPS: Rikosseuraamuslaitos - Toimistokalusteet 2019-2025 (DPS)  -  Hämeenlinnan vankil (DPS in title)",
+   "v2": "DPS",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "EF-27506",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/18421/enotice/27506/",
+   "published": "2025-07-13",
+   "as_of": "2024-07-13",
+   "buyer": "Rikosseuraamuslaitos",
+   "buyer_id": "0312081-7",
+   "title": "Toimitilakalusteet (DPS) - Oulun vankila",
+   "truth": "DPS",
+   "truth_basis": "DPS flag",
+   "building_class": "other",
+   "v3": "DPS",
+   "v3_rule": "past_calloff",
+   "v3_why": "past furniture call-off 2020-09-24 went DPS: Rikosseuraamuslaitos - Toimistokalusteet 2019-2025 (DPS)  -  Hämeenlinnan vankil (DPS in title)",
+   "v2": "DPS",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "EF-32647",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/17995/enotice/32647/",
+   "published": "2025-10-24",
+   "as_of": "2024-10-24",
+   "buyer": "Puolustusvoimien logistiikkalaitos",
+   "buyer_id": "0952029-9",
+   "title": "Sotilaskalusteet- Jälki-ilmoitus",
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "building_class": "other",
+   "v3": "DPS",
+   "v3_rule": "past_calloff",
+   "v3_why": "past furniture call-off 2022-04-01 went DPS: Puolustusvoimat - Luokka 1, Toimitilakalusteet 2021–2025 (DPS)  (DPS in title)",
+   "v2": "OPEN",
+   "baseline": "OPEN",
+   "covered": "yes"
+  },
+  {
+   "notice": "EF-36799",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/19877/enotice/36799/",
+   "published": "2025-12-18",
+   "as_of": "2024-12-18",
+   "buyer": "Kajaanin kaupunki",
+   "buyer_id": "0214958-9",
+   "title": "Lukion täydennyskalusteiden hankinta 2025 +(1)",
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "building_class": "school",
+   "v3": "DPS",
+   "v3_rule": "own_system",
+   "v3_why": "own active dps 'Koulukalusteet DPS Kajaanin kaupunki/Kainuun hankintarengas 2020-2024' (2020-01-01..2024-12-31)",
+   "v2": "DPS",
+   "baseline": "OPEN",
+   "covered": "yes"
+  },
+  {
+   "notice": "EF-37396",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/19949/enotice/37396/",
+   "published": "2026-01-04",
+   "as_of": "2025-01-04",
+   "buyer": "Kajaanin kaupunki",
+   "buyer_id": "0214958-9",
+   "title": "KAO opiskelija-asuntoloiden kalusteiden uusiminen 2025",
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "building_class": "other",
+   "v3": "OPEN",
+   "v3_rule": "own_calls",
+   "v3_why": "own furniture competitions before (4 calls, 0 own awards), latest 2022-12-19: Kajaanin kaupunki toimistokalusteiden hankinta 2023 - 2025 (1+1) ",
+   "v2": "OPEN",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "EF-46942",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/31318/enotice/46942/",
+   "published": "2026-04-21",
+   "as_of": "2025-04-21",
+   "buyer": "Vaasan yliopisto",
+   "buyer_id": "0209599-8",
+   "title": "Vaasan yliopisto - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Toimitilakalusteet Helsingin toimipisteeseen",
+   "truth": "DPS",
+   "truth_basis": "DPS in title",
+   "building_class": "school",
+   "v3": "DPS",
+   "v3_rule": "past_calloff",
+   "v3_why": "past furniture call-off 2024-03-15 went DPS: Vaasan yliopisto- Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Tervahovin kalus (DPS in title)",
+   "v2": "DPS",
+   "baseline": "OPEN",
+   "covered": "yes"
+  },
+  {
+   "notice": "EF-46945",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/31321/enotice/46945/",
+   "published": "2026-04-21",
+   "as_of": "2025-04-21",
+   "buyer": "Vaasan yliopisto",
+   "buyer_id": "0209599-8",
+   "title": "Vaasan yliopisto - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Fokus-tilat Helsingin toimipisteeseen",
+   "truth": "DPS",
+   "truth_basis": "DPS flag",
+   "building_class": "school",
+   "v3": "DPS",
+   "v3_rule": "past_calloff",
+   "v3_why": "past furniture call-off 2024-03-15 went DPS: Vaasan yliopisto- Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Tervahovin kalus (DPS in title)",
+   "v2": "DPS",
+   "baseline": "OPEN",
+   "covered": "yes"
+  },
+  {
+   "notice": "EF-52053",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/26976/enotice/52053/",
+   "published": "2026-06-22",
+   "as_of": "2025-06-22",
+   "buyer": "Someron kaupunki",
+   "buyer_id": "0153082-0",
+   "title": "Leivonpesä II päiväkodin ensikertainen kalustus",
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "building_class": "daycare",
+   "v3": "OPEN",
+   "v3_rule": "own_calls",
+   "v3_why": "own furniture competitions before (1 calls, 0 own awards), latest 2022-02-06: Joensuun koulun keittiön laite- ja kalustehankinnat",
+   "v2": "OPEN",
+   "baseline": "OPEN",
+   "covered": "possible"
+  },
+  {
+   "notice": "EF-56915",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/30974/enotice/56915/",
+   "published": "2026-09-13",
+   "as_of": "2025-09-13",
+   "buyer": "Satakunnan hyvinvointialue",
+   "buyer_id": "3221304-3",
+   "title": "Keskitetyn ruokahuollon keittiölaitteet - Laitteet ja kalusteet",
+   "truth": "OPEN",
+   "truth_basis": "own competition (procedure open)",
+   "building_class": "other",
+   "v3": "OPEN",
+   "v3_rule": "own_calls",
+   "v3_why": "own furniture competitions before (1 calls, 0 own awards), latest 2023-03-17: Rauman uuden paloaseman irtokalusteet",
+   "v2": "OPEN",
+   "baseline": "OPEN",
+   "covered": "possible"
+  }
+ ]
+}
