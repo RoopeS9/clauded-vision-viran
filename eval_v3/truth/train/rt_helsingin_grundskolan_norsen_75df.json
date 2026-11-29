@@ -1,23 +1,24 @@
 {
-  "unit_id": "helsingin_grundskolan_norsen_75df",
-  "label": "FRAMEWORK_CALL_OFF",
-  "value_eur": 87000,
-  "decided_on": "2026-03-17",
-  "evidence": [
-    {
-      "url": "https://paatokset.hel.fi/fi/asia/hel-2026-000526/9623bf4e-f3a1-4256-8a20-4c8c10fd6f9e",
-      "date": "2026-03-17",
-      "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Grundskolan Norsen, Cygnaeus-enhetenin ja förskolan oppilas- ja varhaiskasvatuskalusteet seuraavan, Kasvatuksen ja koulutuksen toimialan tekemän puitejärjestelyn sisäisenä kevennettynä kilpailutuksena: HEL 2025-010537",
-      "opened": false,
-      "source_type": "decision"
-    }
-  ],
-  "notes": "Decision HEL 2026-000526 §3 by hankintapäällikkö, total ~87 000 EUR (Lekolar 38 362 + Modeo 34 154 oppilaskalusteet; Woodi 13 749 + Lekolar 776). Deliveries 6/2026 (completion 7.3.2026). Search extract only.",
-  "user_ids_found": [
-    "0201256-6"
-  ],
-  "sources_tried": [
-    "Hilma via pipeline.buyer_notices by owner ID 0201256-6 (no building-named furniture notice; Helsinki call-offs are not in Hilma)",
-    "web search paatokset.hel.fi"
-  ]
+ "unit_id": "helsingin_grundskolan_norsen_75df",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": 87000,
+ "decided_on": "2026-03-17",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2026-000526/9623bf4e-f3a1-4256-8a20-4c8c10fd6f9e",
+   "date": "2026-03-17",
+   "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Grundskolan Norsen, Cygnaeus-enhetenin ja förskolan oppilas- ja varhaiskasvatuskalusteet seuraavan, Kasvatuksen ja koulutuksen toimialan tekemän puitejärjestelyn sisäisenä kevennettynä kilpailutuksena: HEL 2025-010537 / Kasvatuksen ja koulutuksen toimialan kohteille hankittavien irtokalusteiden puitejärjestely",
+   "opened": true,
+   "source_type": "decision"
+  }
+ ],
+ "notes": "Decision HEL 2026-000526 §3 by hankintapäällikkö, total ~87 000 EUR (Lekolar 38 362 + Modeo 34 154 oppilaskalusteet; Woodi 13 749 + Lekolar 776). Deliveries 6/2026 (completion 7.3.2026). Search extract only. | PASS2: Decision page fetched and read; names Grundskolan Norsen and the framework HEL 2025-010537 verbatim. Value ~87 000 EUR alv 0 confirmed.",
+ "user_ids_found": [
+  "0201256-6"
+ ],
+ "sources_tried": [
+  "Hilma via pipeline.buyer_notices by owner ID 0201256-6 (no building-named furniture notice; Helsinki call-offs are not in Hilma)",
+  "web search paatokset.hel.fi",
+  "web_fetch paatokset.hel.fi HEL 2026-000526"
+ ]
 }

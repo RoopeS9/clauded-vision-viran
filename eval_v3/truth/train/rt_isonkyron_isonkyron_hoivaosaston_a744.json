@@ -1,23 +1,24 @@
 {
-  "unit_id": "isonkyron_isonkyron_hoivaosaston_a744",
-  "label": "UNKNOWN",
-  "value_eur": null,
-  "decided_on": null,
-  "evidence": [
-    {
-      "url": "https://isokyro.fi/tiedostopankki/3720/Tilinpaatos-2023-khall-25.3.24_allekirjoitettu-ja-tarkastettu.pdf",
-      "date": "2024-04-30",
-      "quote": "Investoinneissa palvelukeskuksessa hoivaosaston II-vaiheen sisätilojen urakat vastaanotettiin loppuvuodesta ja tilat on nyt kokonaisuudessaan vuokrattu hyvinvointialueen käyttöön.",
-      "opened": false,
-      "source_type": "decision"
-    }
-  ],
-  "notes": "Route NOT found. The municipality built the care ward (palvelukeskus hoivaosasto phase II, received late 2023) and leased it to the wellbeing county (Etelä-Pohjanmaan hyvinvointialue; business ID not verified), so furniture may have been bought by the user (USER_BOUGHT) or by the municipality; no evidence either way. No CPV 39 notice by Isonkyrön kunta 0178131-2 in Hilma. Isonkyrö tilinpäätös 2023 investment table not read in detail.",
-  "user_ids_found": [
-    "0178131-2"
-  ],
-  "sources_tried": [
-    "Hilma by owner id (title scan: none)",
-    "web search isokyro.fi tilinpäätökset (extract)"
-  ]
+ "unit_id": "isonkyron_isonkyron_hoivaosaston_a744",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://isokyro.fi/tiedostopankki/3720/Tilinpaatos-2023-khall-25.3.24_allekirjoitettu-ja-tarkastettu.pdf",
+   "date": "2024-04-30",
+   "quote": "Investoinneissa palvelukeskuksessa hoivaosaston II-vaiheen sisätilojen urakat vastaanotettiin loppuvuodesta ja tilat on nyt kokonaisuudessaan vuokrattu hyvinvointialueen käyttöön.",
+   "opened": false,
+   "source_type": "decision"
+  }
+ ],
+ "notes": "Route NOT found. The municipality built the care ward (palvelukeskus hoivaosasto phase II, received late 2023) and leased it to the wellbeing county (Etelä-Pohjanmaan hyvinvointialue; business ID not verified), so furniture may have been bought by the user (USER_BOUGHT) or by the municipality; no evidence either way. No CPV 39 notice by Isonkyrön kunta 0178131-2 in Hilma. Isonkyrö tilinpäätös 2023 investment table not read in detail. | PASS2: Second search (hoivaosasto kalusteet, Etelä-Pohjanmaan hyvinvointialue): nothing new. UNKNOWN stays.",
+ "user_ids_found": [
+  "0178131-2"
+ ],
+ "sources_tried": [
+  "Hilma by owner id (title scan: none)",
+  "web search isokyro.fi tilinpäätökset (extract)",
+  "web_search Isonkyrö hoivaosasto kalusteet (no new hits)"
+ ]
 }

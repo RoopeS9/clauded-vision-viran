@@ -15,17 +15,35 @@
    "quote": "Suunnittelimme kalusteiden hankintoja koko henkilöstön voimin.",
    "opened": false,
    "source_type": "reference"
+  },
+  {
+   "url": "https://www.rantalakeus.fi/ensimmaisen-vaiheen-kalustukseen-280-000-euroa-kem/5197825",
+   "date": "2022-12-27",
+   "quote": "Ensimmäisen vaiheen kalustukseen 280 000 euroa – Kempeleen Kirkonkylätalon kalusteet hankitaan Isku Interior Oy:ltä",
+   "opened": true,
+   "source_type": "news",
+   "note": "headline opened; body paywalled"
+  },
+  {
+   "url": "https://www.rantalakeus.fi/ensimmaisen-vaiheen-kalustukseen-280-000-euroa-kem/5197825",
+   "date": "2022-12-27",
+   "quote": "Kunnanhallitus valitsi vuoden viimeisessä kokouksessaan Kirkonkylätalon ensimmäisen vaiheen kalusteiden hankinta.",
+   "opened": true,
+   "source_type": "news"
   }
  ],
- "notes": "inferred_label: none. Supplier reference (Isku) shows Isku furnished it, but not the procurement route. Kempele has no CPV 39 notices in Hilma by 0186002-9 (0 hits); hankintaohje 27.2.2023 says the municipality buys via Monetra/Hansel framework agreements where it is a party (possible FRAMEWORK_CALL_OFF, not evidenced). Building financed by property leasing (Kuntarahoitus), furniture not stated to be part of it.",
+ "notes": "inferred_label: none. Supplier reference (Isku) shows Isku furnished it, but not the procurement route. Kempele has no CPV 39 notices in Hilma by 0186002-9 (0 hits); hankintaohje 27.2.2023 says the municipality buys via Monetra/Hansel framework agreements where it is a party (possible FRAMEWORK_CALL_OFF, not evidenced). Building financed by property leasing (Kuntarahoitus), furniture not stated to be part of it. || pass2: Building-named evidence found but route not stated. Rantalakeus 27.12.2022: Kempele kunnanhallitus chose, at its last meeting of 2022, the first-phase furniture procurement of Kirkonkylätalo; headline: first-phase furnishing 280 000 EUR, furniture bought from Isku Interior Oy. Article body is behind a paywall, so whether this was an open/minicompetition, a framework call-off or direct award is unknown (value 280000 is from the headline, VAT status unknown). Kempele had no CPV 39 notice in Hilma, which fits a below-threshold or framework call-off but is not proof. Furnishing was still ongoing 22.2.2024 per Rantalakeus headline (second phase not found). The kunnanhallitus minutes of Dec 2022 on kempele.cloudnc.fi were not reachable (cloudnc listing only goes back to 2024 in the indexed page; guessed meeting URLs 404). inferred_label: none.",
  "sources_tried": [
   "Hilma by 0186002-9 (CPV 39: 0)",
   "web: Kirkonkylän monitoimitalo kalusteet",
   "isku.com reference",
   "kempele.fi hankintaohje",
-  "Kuntamonitori Kempele"
+  "Kuntamonitori Kempele",
+  "Rantalakeus article (opened, paywall)",
+  "kempele.cloudnc.fi kunnanhallitus listing (2024+ only)",
+  "web x3 Kempele kunnanhallitus kalusteet"
  ],
- "value_eur": null,
- "decided_on": null,
+ "value_eur": 280000,
+ "decided_on": "2022-12",
  "user_ids_found": []
 }

@@ -1,6 +1,6 @@
 {
  "unit_id": "uudenkaupungin_kalannin_koulun_fead",
- "label": "UNKNOWN",
+ "label": "NOT_YET",
  "value_eur": null,
  "decided_on": null,
  "evidence": [
@@ -10,14 +10,29 @@
    "quote": "Currently, primary education is organised in huts that were set up next to the secondary school in February 2022.",
    "opened": false,
    "source_type": "news"
+  },
+  {
+   "url": "https://kuntamonitori.fi/en/procurement/24527",
+   "date": "2026-09-23",
+   "quote": "Suurimmat investoinnit: Kalannin koulu 11,5 milj. euroa, Saarniston palvelukeskus 4,9 milj. euroa",
+   "opened": true,
+   "source_type": "decision"
+  },
+  {
+   "url": "https://www.uudenkaupunginsanomat.fi/2025/08/kalannin-alakoulu-jatkaa-parakeissa",
+   "date": "2025-08-07",
+   "quote": "on myös ajateltu, että väistötilojen käyttöä jatkettaisiin vuoteen 2029 ja koko Kalannin koulutilanne suunnitellaan uudelleen",
+   "opened": false,
+   "source_type": "news"
   }
  ],
- "notes": "No furniture notice or decision for Kalannin koulu found. Uusikaupunki's CPV 39 notices 2024-2025 are for Wintteri multi-activity house, the main library and Lokki Joonatan kitchen, not Kalanti. Construction notices for the unit are a temporary-building purchase and yard works; the 'completion 15.12.2025' (OLD-159372) is a gym roof notice. The unit is a renovation/hut-replacement project, so re-use of furniture is plausible but undocumented.",
+ "notes": "No furniture notice or decision for Kalannin koulu found. Uusikaupunki's CPV 39 notices 2024-2025 are for Wintteri multi-activity house, the main library and Lokki Joonatan kitchen, not Kalanti. Construction notices for the unit are a temporary-building purchase and yard works; the 'completion 15.12.2025' (OLD-159372) is a gym roof notice. The unit is a renovation/hut-replacement project, so re-use of furniture is plausible but undocumented. PASS2: Kalanti school project 'Kalannin koulun korjaus ja uudisrakennus' is only in the 2027-2029 investment plan (11.5 M EUR, technical board 29.9.2026), primary pupils still in huts; not built/furnished yet -> NOT_YET. The unit's 'completion 2025-12-15' was a gym roof notice (see first pass).",
  "user_ids_found": [
   "0144036-6"
  ],
  "sources_tried": [
   "Hilma by 0144036-6 (CPV 39*, koulu*)",
-  "web search uusikaupunki.fi, kuntamonitori"
+  "web search uusikaupunki.fi, kuntamonitori",
+  "pass2: opened kuntamonitori procurement/24527; web search Kalannin koulu uudisrakennus/kalusteet"
  ]
 }

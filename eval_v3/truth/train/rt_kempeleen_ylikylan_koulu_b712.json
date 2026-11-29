@@ -1,21 +1,29 @@
 {
-  "label": "UNKNOWN",
-  "evidence": [
-    {
-      "url": "https://kempele.fi/wp-content/uploads/2026/08/Tilinpaatos-2025.pdf",
-      "date": "2026-03-25",
-      "quote": "Ylikylän liikuntasali ja luokkatilat valmistuivat aikataulussa ja on otettu käyttöön.",
-      "opened": false,
-      "source_type": "decision"
-    }
-  ],
-  "notes": "Extension (kädentaitojen siipi ~490 m2, contractor Sorvoja 1 569 000 EUR) finished Oct 2025. Kempele has zero CPV 39 notices in Hilma since 2023; budget lines for furnishing not itemised for this wing. No furniture decision found. Likely small/direct but not evidenced.",
-  "sources_tried": [
-    "Hilma by 0186002-9 (zero CPV39 notices)",
-    "web search kempele.cloudnc.fi extracts"
-  ],
-  "value_eur": null,
-  "decided_on": null,
-  "user_ids_found": [],
-  "unit_id": "kempeleen_ylikylan_koulu_b712"
+ "label": "UNKNOWN",
+ "evidence": [
+  {
+   "url": "https://kempele.fi/wp-content/uploads/2026/08/Tilinpaatos-2025.pdf",
+   "date": "2026-03-25",
+   "quote": "Ylikylän liikuntasali ja luokkatilat valmistuivat aikataulussa ja on otettu käyttöön.",
+   "opened": false,
+   "source_type": "decision"
+  },
+  {
+   "url": "https://kempele.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_2362025/Ottooikeusasiat(22614)",
+   "date": "2025-06-23",
+   "quote": "Sivistysjohtaja § 145 Hankintapäätös, Ylikylän koulun irtokalusteiden hankinta, 545626, 16.06.2025",
+   "opened": true,
+   "source_type": "decision"
+  }
+ ],
+ "notes": "Extension (kädentaitojen siipi ~490 m2, contractor Sorvoja 1 569 000 EUR) finished Oct 2025. Kempele has zero CPV 39 notices in Hilma since 2023; budget lines for furnishing not itemised for this wing. No furniture decision found. Likely small/direct but not evidenced. | pass2: A decision titled 'Hankintapäätös, Ylikylän koulun irtokalusteiden hankinta' (Sivistysjohtaja §145, 16.6.2025, ref 545626) exists, timed before the Oct 2025 completion of the new wing, but only its title was seen; the decision body (route, scope: new craft wing vs school generally, supplier, value) was not retrievable. Kempele has no CPV39 Hilma notices, so likely below-threshold direct/own tender (inferred SMALL_DIRECT), not evidenced. Stays UNKNOWN.",
+ "sources_tried": [
+  "Hilma by 0186002-9 (zero CPV39 notices)",
+  "web search kempele.cloudnc.fi extracts",
+  "pass2: web search + web_fetch Kempele kunnanhallitus 23.6.2025 otto-oikeusasiat list (opened); Sivistysjohtaja viranhaltijat page (no link)"
+ ],
+ "value_eur": null,
+ "decided_on": null,
+ "user_ids_found": [],
+ "unit_id": "kempeleen_ylikylan_koulu_b712"
 }

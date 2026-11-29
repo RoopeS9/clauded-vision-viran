@@ -8,13 +8,23 @@
    "quote": "Kuparivuoren koulun oppilaat muuttavat Kalevanniemen kampuksen uusiin oppimistiloihin lokakuussa.",
    "opened": false,
    "source_type": "news"
+  },
+  {
+   "url": "https://www.sttinfo.fi/tiedote/72433753/naantalin-kuntatalous-pohjaa-koko-maan-talouden-kasvunakymiin?lang=fi&publisherId=20959202",
+   "date": "2026-10-22",
+   "quote": "Kalevanniemen oppimiskylät 0,67 milj. eur",
+   "opened": false,
+   "source_type": "news",
+   "note": "2027 investment line; hints furnishing/finishing is not complete; not route evidence"
   }
  ],
- "notes": "Campus phases opened Aug-Oct 2026, so furnishing is done or under way, but no furniture notice (Hilma by 0135457-2: 0 CPV 39) or decision found. Not NOT_YET since in use.",
+ "notes": "Campus phases opened Aug-Oct 2026, so furnishing is done or under way, but no furniture notice (Hilma by 0135457-2: 0 CPV 39) or decision found. Not NOT_YET since in use. || pass2: Still UNKNOWN, and furnishing is partly ongoing: Kalevanniemi is a multi-project campus (32 projects, 23.15 M EUR); crafts wing opened autumn 2025, classroom wings Aug-Oct 2026, sports hall handed over 27.8.2026, dining/ceramics finish end-2026, and the 2027 budget has a separate investment line Kalevanniemen oppimiskylät 0.67 M EUR. No furniture decision or notice naming Kalevanniemi found (Naantali official decisions on naantali.oncloudos.com: only an unrelated Taimon koulu furniture decision 12.11.2026 was listed; Naantali Hilma CPV 39 = 0).",
  "sources_tried": [
   "Hilma by 0135457-2 (CPV 39: 0)",
   "web: Kalevanniemen kampus kalusteet",
-  "STT/Yle/Aamuset news"
+  "STT/Yle/Aamuset news",
+  "pass2 web x3 Naantali Kalevanniemi kalusteet/Dynasty",
+  "naantali.oncloudos.com official_frames (opened)"
  ],
  "value_eur": null,
  "decided_on": null,

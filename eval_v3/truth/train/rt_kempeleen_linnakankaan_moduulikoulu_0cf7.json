@@ -17,14 +17,22 @@
    "quote": "Linnakankaan koulun moduulirakennus II on otettu käyttöön lokakuussa 2023.",
    "opened": false,
    "source_type": "reference"
+  },
+  {
+   "url": "https://kempele.cloudnc.fi/download/noname/%7Ba8276988-6ae0-4d19-8acf-4380b076d267%7D/518143",
+   "date": "2024-12-05",
+   "quote": "Päiväkotien kalusteet -55 000 ... Opetuksen kalusteet -45 000",
+   "opened": false,
+   "source_type": "decision"
   }
  ],
- "notes": "Route not found. KVR contract (Elementit-E Oy, Hilma OLD-117637) - whether furniture was inside the KVR price is not stated in anything seen. No furniture/kaluste notice by Kempeleen kunta 0186002-9 in Hilma 2022-2026. Kempele budgets separate 'ensikertainen kalustaminen' lines for other buildings (Ketolanperän moduulikoulu 130 000, Kirkonkylätalo 150 000 in 2024 budget), which hints at separate small purchases, but nothing found for Linnakangas II. Do not infer a label.",
+ "notes": "Route not found. KVR contract (Elementit-E Oy, Hilma OLD-117637) - whether furniture was inside the KVR price is not stated in anything seen. No furniture/kaluste notice by Kempeleen kunta 0186002-9 in Hilma 2022-2026. Kempele budgets separate 'ensikertainen kalustaminen' lines for other buildings (Ketolanperän moduulikoulu 130 000, Kirkonkylätalo 150 000 in 2024 budget), which hints at separate small purchases, but nothing found for Linnakangas II. Do not infer a label. PASS2: Only generic annual furniture budget lines in the 2024 depreciation table (no Linnakangas-specific line; 2024 line 'Ketolanperän moduulikoulun ensikertainen kalustaminen' is a different school). No furniture notice or decision naming Linnakangas module II found. Possibly furniture inside KVR or from school's budget; unverified.",
  "user_ids_found": [
   "0186002-9"
  ],
  "sources_tried": [
   "Hilma by 0186002-9 (kaluste*, CPV 39*)",
-  "web search kempele.cloudnc.fi, elementit.fi, tilinpäätös 2024"
+  "web search kempele.cloudnc.fi, elementit.fi, tilinpäätös 2024",
+  "pass2: web search Linnakankaan moduulikoulu kalusteet, Kempele cloudnc (nothing building-specific)"
  ]
 }

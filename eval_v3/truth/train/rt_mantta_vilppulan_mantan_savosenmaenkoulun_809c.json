@@ -1,23 +1,24 @@
 {
-  "unit_id": "mantta_vilppulan_mantan_savosenmaenkoulun_809c",
-  "label": "UNKNOWN",
-  "value_eur": null,
-  "decided_on": null,
-  "evidence": [
-    {
-      "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/100343/notice/146719",
-      "date": "2024-05-30",
-      "quote": "Mänttä-Vilppulan kaupungissa Mäntän Savosenmäenkoulun esikoululaisten liikennejärjestelyjen rakentaminen liitteenä olevien asiakirjojen mukaisesti. Työn tulee olla luovutettuna tilaajalle 8.8.2024 mennessä.",
-      "opened": true,
-      "source_type": "hilma"
-    }
-  ],
-  "notes": "not a building project (road works). Unit is probably not a furnished building. Its only construction notice (OLD-146719) is earthworks for pre-school drop-off traffic at Savosenmäki school, completion 8.8.2024; the school itself had only an IV renovation (OLD-140991, 2024-01) and no new building/furnishing project was found. Hilma by 0157867-2 (54 notices since 6/2022): no loose-furniture notice except library shelves (2026, not this school). Web search found nothing on Savosenmäki furniture. No label can be assigned; suggest dropping this unit from the furniture population (building identity error).",
-  "user_ids_found": [
-    "0157867-2 Mänttä-Vilppulan kaupunki (owner = user)"
-  ],
-  "sources_tried": [
-    "Hilma 0157867-2 all notices 2022-06..2026-11 (opened)",
-    "web search manttavilppula.fi, kmvlehti, pirha (opened:false)"
-  ]
+ "unit_id": "mantta_vilppulan_mantan_savosenmaenkoulun_809c",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/100343/notice/146719",
+   "date": "2024-05-30",
+   "quote": "Mänttä-Vilppulan kaupungissa Mäntän Savosenmäenkoulun esikoululaisten liikennejärjestelyjen rakentaminen liitteenä olevien asiakirjojen mukaisesti. Työn tulee olla luovutettuna tilaajalle 8.8.2024 mennessä.",
+   "opened": true,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "not a building project (road works). Unit is probably not a furnished building. Its only construction notice (OLD-146719) is earthworks for pre-school drop-off traffic at Savosenmäki school, completion 8.8.2024; the school itself had only an IV renovation (OLD-140991, 2024-01) and no new building/furnishing project was found. Hilma by 0157867-2 (54 notices since 6/2022): no loose-furniture notice except library shelves (2026, not this school). Web search found nothing on Savosenmäki furniture. No label can be assigned; suggest dropping this unit from the furniture population (building identity error). || pass2: Re-checked: no new building. Search results show Savosenmäen koulu as an existing school (grades 0-6, kotalaavu outdoor classroom 2026, school network study 2023 merging Koskela wooden school into Savosenmäki from Aug 2024) and the road/traffic works (Tehtaankatu route 2026); nothing indicates a new building or first furnishing. Recommend excluding the unit.",
+ "user_ids_found": [
+  "0157867-2 Mänttä-Vilppulan kaupunki (owner = user)"
+ ],
+ "sources_tried": [
+  "Hilma 0157867-2 all notices 2022-06..2026-11 (opened)",
+  "web search manttavilppula.fi, kmvlehti, pirha (opened:false)",
+  "pass2 web x2 Savosenmäen koulu uudisrakennus/kalusteet (no new building found)"
+ ]
 }

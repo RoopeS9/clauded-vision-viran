@@ -10,14 +10,29 @@
    "quote": "Simon kunta sulkee Maksniemen vanhan koulun 1.12.2022 alkaen. Kohteessa alkaa korjaussuunnitelman teko ja korjausrakentaminen",
    "opened": false,
    "source_type": "news"
+  },
+  {
+   "url": "https://kuntamonitori.fi/fi/hankinta/11965",
+   "date": "2026-05-11",
+   "quote": "Esittelijä ehdottaa, ettei korjaukselle nähdä tarvetta, koska rakennus on huonokuntoinen eikä peruskorjausta pidetä tarkoituksenmukaisena.",
+   "opened": true,
+   "source_type": "decision"
+  },
+  {
+   "url": "https://www.lapinkansa.fi/simo-purkaa-maksniemen-kaksi-vanhinta-koulurakennu/6295237",
+   "date": "2024-04-14",
+   "quote": "Simon kunta on päättänyt purkaa kaksi vanhinta Maksniemen koulurakennusta.",
+   "opened": false,
+   "source_type": "news"
   }
  ],
- "notes": "Maksniemi old school is a renovation (saneeraus); no furniture notice by Simon kunta 0193015-4 in Hilma 2022-2026 for it. The only Simo furniture notice (2025-021145 'Simon yhtenäiskoulu / irtokalusteet', open procedure) is for a different building (new Simo school at Sahatie 4, handover 31.10.2025) - not attributed. Renovated pieces normally reuse furniture; no evidence either way.",
+ "notes": "Maksniemi old school is a renovation (saneeraus); no furniture notice by Simon kunta 0193015-4 in Hilma 2022-2026 for it. The only Simo furniture notice (2025-021145 'Simon yhtenäiskoulu / irtokalusteet', open procedure) is for a different building (new Simo school at Sahatie 4, handover 31.10.2025) - not attributed. Renovated pieces normally reuse furniture; no evidence either way. PASS2: NOT A FURNISHING CASE: the old Maksniemi school buildings were closed 12/2022 and decided to be demolished (kunnanhallitus 3/2024); in 2026 the technical board proposes no repair and sale/demolition. No new furnished building. Treat unit as invalid for furniture truth (label UNKNOWN; not NOT_YET).",
  "user_ids_found": [
   "0193015-4"
  ],
  "sources_tried": [
   "Hilma by 0193015-4 (kaluste*, CPV 39*)",
-  "web search simo.fi"
+  "web search simo.fi",
+  "pass2: opened kuntamonitori 11965 (Simo technical board 28.4.2026), web search Maksniemen koulu kalusteet/peruskorjaus"
  ]
 }

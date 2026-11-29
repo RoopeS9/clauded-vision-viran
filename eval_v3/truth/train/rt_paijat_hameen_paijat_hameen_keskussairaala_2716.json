@@ -1,13 +1,31 @@
 {
  "unit_id": "paijat_hameen_paijat_hameen_keskussairaala_2716",
- "label": "UNKNOWN",
- "notes": "Hilma by 3221309-4 shows only three procurement-plan notices published 2026-11-18 (PLAN-1386 'Uuden palvelukodin irtaimisto ja kalustaminen', PLAN-1398 'ensikertainen kalustus', PLAN-1399 'ensikertainen kalustus 2'); target building not stated, so not attributed to the hospital (phase 8). No furniture award found.",
+ "label": "NOT_YET",
+ "notes": "Hilma by 3221309-4 shows only three procurement-plan notices published 2026-11-18 (PLAN-1386 'Uuden palvelukodin irtaimisto ja kalustaminen', PLAN-1398 'ensikertainen kalustus', PLAN-1399 'ensikertainen kalustus 2'); target building not stated, so not attributed to the hospital (phase 8). No furniture award found. || pass2: Reclassified UNKNOWN -> NOT_YET. The unit is Päijät-Hämeen keskussairaala rakennusvaihe 8 (RV8). The unit completion date 2023-08-31 is a tender-document date (luovutusvaiheen aikatauluohje), not completion: the wellbeing county states construction started spring 2024 and the premises will be taken into use early 2029 (phased; topping-out 8.10.2026). So first furnishing has not happened yet. The three PLAN notices of 18.11.2026 (ensikertainen kalustus) do not name RV8. Unit should arguably be dropped/dated 2029 in the eval.",
  "sources_tried": [
   "Hilma by 3221309-4 (CPV 39)",
-  "PLAN notices (no body text)"
+  "PLAN notices (no body text)",
+  "paijatha.fi Keskussairaala uudistuu (opened)",
+  "paijatha.fi tiedote 8.10.2026 (extract)",
+  "mercell PHHYKY list (plan notices only)"
  ],
  "value_eur": null,
  "decided_on": null,
- "evidence": [],
+ "evidence": [
+  {
+   "url": "https://paijatha.fi/tietoa-meista/uudistuvat-toimitilat/keskussairaala-uudistuu",
+   "date": "2026-11-27",
+   "quote": "Päijät-Hämeen keskussairaalan vaiheen kahdeksan (RV8) rakentaminen käynnistyi keväällä 2024 ja tilat otetaan käyttöön alkuvuodesta 2029.",
+   "opened": true,
+   "source_type": "news"
+  },
+  {
+   "url": "https://paijatha.fi/tiedote/sairaalarakennuksen-uusin-osa-saavutti-harjakorkeuden",
+   "date": "2026-10-08",
+   "quote": "Rakennustyömaa käynnistyi keväällä 2024, ja rakennus valmistuu vaiheittain käyttöönotettavaksi kevättalvella 2029.",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
  "user_ids_found": []
 }

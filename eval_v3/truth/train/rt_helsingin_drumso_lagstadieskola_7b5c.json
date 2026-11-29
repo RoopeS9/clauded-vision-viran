@@ -1,23 +1,31 @@
 {
-  "unit_id": "helsingin_drumso_lagstadieskola_7b5c",
-  "label": "FRAMEWORK_CALL_OFF",
-  "value_eur": 362000,
-  "decided_on": "2026-04-10",
-  "evidence": [
-    {
-      "url": "https://paatokset.hel.fi/fi/asia/hel-2026-000527/dfda3e0b-9d50-4aee-9a85-b865c0f5a5ca",
-      "date": "2026-04-10",
-      "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Drumsö lågstadieskolan ja förskolan irtokalusteet seuraavien, Kasvatuksen ja koulutuksen toimialan sekä Kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena: HEL 2025-010537 / Kasvatuksen ja koulutuksen toimialan kohteille hankittavien irtokalusteiden puitejärjestely H018-24/HEL 2024-002789 / Toimisto- ja julkitilakalusteet",
-      "opened": false,
-      "source_type": "decision"
-    }
-  ],
-  "notes": "Helsinki decision HEL 2026-000527 §29 (toimialajohtaja 10.4.2026): total about 362 000 EUR alv 0, suppliers Input, Lekolar-Printel, Martela, Modeo, Kuopion Woodi, Tevella, Isku. Search extract only (not fetched). Helsinki building 'completion' per unit 2026-05-08.",
-  "user_ids_found": [
-    "0201256-6"
-  ],
-  "sources_tried": [
-    "Hilma by owner id (framework notices EF-33394/EF-38819 exist)",
-    "web search paatokset.hel.fi (extract)"
-  ]
+ "unit_id": "helsingin_drumso_lagstadieskola_7b5c",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": 362000,
+ "decided_on": "2026-04-10",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2026-000527/dfda3e0b-9d50-4aee-9a85-b865c0f5a5ca",
+   "date": "2026-04-10",
+   "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Drumsö lågstadieskolan ja förskolan irtokalusteet seuraavien, Kasvatuksen ja koulutuksen toimialan sekä Kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena: HEL 2025-010537 / Kasvatuksen ja koulutuksen toimialan kohteille hankittavien irtokalusteiden puitejärjestely",
+   "opened": true,
+   "source_type": "decision"
+  },
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2026-000527/dfda3e0b-9d50-4aee-9a85-b865c0f5a5ca",
+   "date": "2026-04-10",
+   "quote": "Hankinnan kokonaisarvo on noin 362 000 euroa, alv 0 %. ... Toimitukset ovat 6/2026.",
+   "opened": true,
+   "source_type": "decision"
+  }
+ ],
+ "notes": "Helsinki decision HEL 2026-000527 §29 (toimialajohtaja 10.4.2026): total about 362 000 EUR alv 0, suppliers Input, Lekolar-Printel, Martela, Modeo, Kuopion Woodi, Tevella, Isku. Search extract only (not fetched). Helsinki building 'completion' per unit 2026-05-08. | PASS2: Opened decision page; building named, route confirmed; deliveries 6/2026.",
+ "user_ids_found": [
+  "0201256-6"
+ ],
+ "sources_tried": [
+  "Hilma by owner id (framework notices EF-33394/EF-38819 exist)",
+  "web search paatokset.hel.fi (extract)",
+  "web_fetch paatokset.hel.fi decision (opened)"
+ ]
 }

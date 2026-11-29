@@ -1,23 +1,24 @@
 {
-  "unit_id": "raision_kuloistenniityn_paivakoti_a8f1",
-  "label": "UNKNOWN",
-  "value_eur": null,
-  "decided_on": null,
-  "evidence": [
-    {
-      "url": "https://raisio.fi/sites/default/files/media/file/tilinpaatos-2025.pdf",
-      "date": "2026-05-25",
-      "quote": "Kuloistenniityn päiväkoti otettiin käyttöön 1.8.2025 ja kaikki ryhmät aloittivat toimintansa vuoden loppuun mennessä.",
-      "opened": false,
-      "source_type": "decision"
-    }
-  ],
-  "notes": "KVR contract Lapti, opened 1.8.2025. No furniture notice in Hilma by owner 0204428-5 (buyer_notices shows only a 2026 council-hall fixed-furniture notice) and none found via free text; no minutes/decisions surfaced by web search. Raisio's procurement guideline says existing framework agreements must be used (puitejärjestely) but names no furniture framework. Route unknown (possibly framework/Hansel call-off or below threshold).",
-  "user_ids_found": [
-    "0204428-5"
-  ],
-  "sources_tried": [
-    "Hilma by owner 0204428-5 + free text Kuloistenniityn/Hansel DPS titles",
-    "web search raisio.fi, aamuset.fi, lapti.fi"
-  ]
+ "unit_id": "raision_kuloistenniityn_paivakoti_a8f1",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://raisio.fi/sites/default/files/media/file/tilinpaatos-2025.pdf",
+   "date": "2026-05-25",
+   "quote": "Kuloistenniityn päiväkoti otettiin käyttöön 1.8.2025 ja kaikki ryhmät aloittivat toimintansa vuoden loppuun mennessä.",
+   "opened": false,
+   "source_type": "decision"
+  }
+ ],
+ "notes": "KVR contract Lapti, opened 1.8.2025. No furniture notice in Hilma by owner 0204428-5 (buyer_notices shows only a 2026 council-hall fixed-furniture notice) and none found via free text; no minutes/decisions surfaced by web search. Raisio's procurement guideline says existing framework agreements must be used (puitejärjestely) but names no furniture framework. Route unknown (possibly framework/Hansel call-off or below threshold). | PASS2: Nothing naming furniture route. Building opened 1.8.2025 (KVR by Lapti, Tilinpäätös 2025: 8 417 704 EUR project incl. possibly furnishing, no breakdown seen). Inside-construction-contract not supported by any text; stays UNKNOWN.",
+ "user_ids_found": [
+  "0204428-5"
+ ],
+ "sources_tried": [
+  "Hilma by owner 0204428-5 + free text Kuloistenniityn/Hansel DPS titles",
+  "web search raisio.fi, aamuset.fi, lapti.fi",
+  "web_search raisio.fi/aamuset/lapti/ts.fi/arco (construction and opening news only)"
+ ]
 }

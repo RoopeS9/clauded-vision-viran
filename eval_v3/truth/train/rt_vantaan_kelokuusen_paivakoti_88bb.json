@@ -1,30 +1,38 @@
 {
-  "unit_id": "vantaan_kelokuusen_paivakoti_88bb",
-  "label": "UNKNOWN",
-  "value_eur": null,
-  "decided_on": null,
-  "evidence": [
-    {
-      "url": "https://www.vantaa.fi/fi/ajankohtaista/uutinen/kelokuusen-paivakodissa-tapahtuneesta-onnettomuudesta-kaynnistynyt-poliisin-esitutkinta",
-      "date": "2026-03-25",
-      "quote": "Kelokuusen jättipäiväkoti valmistui Myyrmäkeen vasta muutama vuosi sitten.",
-      "opened": false,
-      "source_type": "news"
-    },
-    {
-      "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/36395/notice/46975",
-      "date": "2020-05-20",
-      "quote": "Hankinnan kohteena ovat päiväkoti-, toimisto-, julkitila-, koulu- ja hoivatilakalusteet Vantaan ja Kauniaisten kaupungin toimialoille",
-      "opened": false,
-      "source_type": "hilma"
-    }
-  ],
-  "notes": "No building-specific furniture notice or decision found. Opened January 2024 (Vantaa asukaslehti 4/2023: 'Kelokuusen päiväkoti Myyrmäessä ... otetaan käyttöön tammikuun alussa'). inferred_label: FRAMEWORK_CALL_OFF (Vantaa's 2020 furniture framework 'Irtokalusteiden hankinta Vantaan ja Kauniaisten kaupungeille', open procedure, one supplier per lot, est. 12 M EUR, was in force 2020-2024; the next framework EF-13036 is dated 2024-08, after opening). Not confirmed by any decision (Vantaa Tweb besluten.vantaa.fi not searched in depth).",
-  "user_ids_found": [
-    "0124610-9"
-  ],
-  "sources_tried": [
-    "Hilma by owner id (title scan)",
-    "web search (Kelokuusi, Vantaa framework)"
-  ]
+ "unit_id": "vantaan_kelokuusen_paivakoti_88bb",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.vantaa.fi/fi/ajankohtaista/uutinen/kelokuusen-paivakodissa-tapahtuneesta-onnettomuudesta-kaynnistynyt-poliisin-esitutkinta",
+   "date": "2026-03-25",
+   "quote": "Kelokuusen jättipäiväkoti valmistui Myyrmäkeen vasta muutama vuosi sitten.",
+   "opened": false,
+   "source_type": "news"
+  },
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/36395/notice/46975",
+   "date": "2020-05-20",
+   "quote": "Hankinnan kohteena ovat päiväkoti-, toimisto-, julkitila-, koulu- ja hoivatilakalusteet Vantaan ja Kauniaisten kaupungin toimialoille",
+   "opened": false,
+   "source_type": "hilma"
+  },
+  {
+   "url": "https://latvavaara.fi/kohteet/kelokuusen-paivakoti",
+   "date": "2023-05-17",
+   "quote": "Pääsuunnittelu Arkkitehtisuunnittelu Sisustussuunnittelu Irtokalustesuunnittelu",
+   "opened": false,
+   "source_type": "reference"
+  }
+ ],
+ "notes": "No building-specific furniture notice or decision found. Opened January 2024 (Vantaa asukaslehti 4/2023: 'Kelokuusen päiväkoti Myyrmäessä ... otetaan käyttöön tammikuun alussa'). inferred_label: FRAMEWORK_CALL_OFF (Vantaa's 2020 furniture framework 'Irtokalusteiden hankinta Vantaan ja Kauniaisten kaupungeille', open procedure, one supplier per lot, est. 12 M EUR, was in force 2020-2024; the next framework EF-13036 is dated 2024-08, after opening). Not confirmed by any decision (Vantaa Tweb besluten.vantaa.fi not searched in depth). | PASS2: Web search again: no first-furnishing decision found. Found only that architects Latva ja Vaara did irtokalustesuunnittelu (2023) and that Vantaa tendered replacement cabinet beds for Kelokuusi in 2026 (not first furnishing). Label stays UNKNOWN; inferred_label FRAMEWORK_CALL_OFF remains inference (2020 Vantaa/Kauniainen framework).",
+ "user_ids_found": [
+  "0124610-9"
+ ],
+ "sources_tried": [
+  "Hilma by owner id (title scan)",
+  "web search (Kelokuusi, Vantaa framework)",
+  "web_search Kelokuusi kalusteet (Hilma 2026-058533/062484 cabinet beds, latvavaara.fi)"
+ ]
 }

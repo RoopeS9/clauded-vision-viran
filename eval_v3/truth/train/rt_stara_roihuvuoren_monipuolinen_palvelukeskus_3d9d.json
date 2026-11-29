@@ -1,23 +1,24 @@
 {
-  "unit_id": "stara_roihuvuoren_monipuolinen_palvelukeskus_3d9d",
-  "label": "UNKNOWN",
-  "value_eur": null,
-  "decided_on": null,
-  "evidence": [
-    {
-      "url": "hilma:2024-145286",
-      "date": "2024-04-22",
-      "quote": "sen tavoitteellinen valmistumisaika kohde hyväksytysti lopputarkastettuna on lokakuussa 2024.",
-      "opened": true,
-      "source_type": "hilma"
-    }
-  ],
-  "notes": "Unit is a cooling-system installation (viilennysjärjestelmän rakentaminen, kokonaisurakka) in an existing service centre, not a new build or fit-out; no first-time loose furniture purchase expected or found. Helsinki social/health division furniture notices in the window (Sairaalakalusteet, Erityisasumisen kalusteet) are not building-specific. Web search for Roihuvuoren palvelukeskus kalusteet found nothing. Not a furnishing event; unit probably unsuitable as a furniture-route case.",
-  "user_ids_found": [
-    "0201256-6"
-  ],
-  "sources_tried": [
-    "Hilma by owner 0201256-6 (sosiaali- ja terveystoimiala notices checked)",
-    "web search paatokset.hel.fi / hel.fi"
-  ]
+ "unit_id": "stara_roihuvuoren_monipuolinen_palvelukeskus_3d9d",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "hilma:2024-145286",
+   "date": "2024-04-22",
+   "quote": "sen tavoitteellinen valmistumisaika kohde hyväksytysti lopputarkastettuna on lokakuussa 2024.",
+   "opened": true,
+   "source_type": "hilma"
+  }
+ ],
+ "notes": "Unit is a cooling-system installation (viilennysjärjestelmän rakentaminen, kokonaisurakka) in an existing service centre, not a new build or fit-out; no first-time loose furniture purchase expected or found. Helsinki social/health division furniture notices in the window (Sairaalakalusteet, Erityisasumisen kalusteet) are not building-specific. Web search for Roihuvuoren palvelukeskus kalusteet found nothing. Not a furnishing event; unit probably unsuitable as a furniture-route case. | PASS2: Nothing new. Unit is a 2024 cooling-system retrofit (kokonaisurakka) in an existing service centre reopened 2019; not a furnishing case. Recommend excluding from furniture-route evaluation.",
+ "user_ids_found": [
+  "0201256-6"
+ ],
+ "sources_tried": [
+  "Hilma by owner 0201256-6 (sosiaali- ja terveystoimiala notices checked)",
+  "web search paatokset.hel.fi / hel.fi",
+  "web_search hel.fi Roihuvuoren palvelukeskus (only service page, 2019 reopening after earlier renovation)"
+ ]
 }

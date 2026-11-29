@@ -1,15 +1,26 @@
 {
  "unit_id": "saarijarven_saarijarven_koulu_ded0",
  "label": "UNKNOWN",
- "notes": "No furniture notice in Hilma by 0176975-1 (0 CPV 39 hits). Phase 2 finished Dec 2022 and in use Jan 2023 (city site / lukio annual report), so first-furnishing happened ~2020-2023; no decision or reference found in two web searches. Building financed by Kuntarahoitus finance leasing (Pöytäkirja 12/2024) - covers the building financing, no evidence it includes furniture.",
+ "notes": "No furniture notice in Hilma by 0176975-1 (0 CPV 39 hits). Phase 2 finished Dec 2022 and in use Jan 2023 (city site / lukio annual report), so first-furnishing happened ~2020-2023; no decision or reference found in two web searches. Building financed by Kuntarahoitus finance leasing (Pöytäkirja 12/2024) - covers the building financing, no evidence it includes furniture. || pass2: Still UNKNOWN after 3 more queries (koulukeskus kalustehankinta / irtokalusteet tarjouskilpailu / supplier references). City page: phase 1 (upper school, lukio, cultural square, kitchen) in use Jan 2021, phase 2 completed Dec 2022 (Dynasty publication site julkaisu.saarijarvi.fi/saarijarvi10 exists but is not indexed for furniture decisions). The unit date 2024-12 is only the phase 3 yard works, so the furnishing event is 2020-2022.",
  "sources_tried": [
   "Hilma by 0176975-1 (0)",
   "web: Saarijärven koulu- ja kulttuurikeskus kalusteet",
   "saarijarvi.fi koulu- ja kulttuurikeskus page",
-  "lukio annual reports"
+  "lukio annual reports",
+  "pass2 web x3 Saarijärvi koulukeskus kalusteet/Isku/Martela",
+  "saarijarvi.fi koulu- ja kulttuurikeskus page"
  ],
  "value_eur": null,
  "decided_on": null,
- "evidence": [],
+ "evidence": [
+  {
+   "url": "https://saarijarvi.fi/kasvatus-ja-koulutus/koulu-ja-kulttuurikeskus",
+   "date": "2021-12-03",
+   "quote": "Toinen vaihe valmistui joulukuussa 2022.",
+   "opened": false,
+   "source_type": "reference",
+   "note": "timing only"
+  }
+ ],
  "user_ids_found": []
 }

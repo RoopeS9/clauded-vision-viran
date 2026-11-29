@@ -10,14 +10,29 @@
    "quote": "KVR-urakka, Imatran kampus (contract period end 2026-05-29)",
    "opened": false,
    "source_type": "hilma"
+  },
+  {
+   "url": "https://neulanen.fi/referenssit/imatran-kampus",
+   "date": "2026-06-30",
+   "quote": "Saimaan ammattiopiston Sampon Imatran kampukselle toteutettiin mittava uudistus, joka valmistui keväällä 2026.",
+   "opened": false,
+   "source_type": "reference"
+  },
+  {
+   "url": "https://www.uutisvuoksi.fi/paikalliset/9717998",
+   "date": "2026-08-20",
+   "quote": "Saimaan ammattiopiston Imatran kampuksella vietettiin uudistetun osan avajaisia.",
+   "opened": false,
+   "source_type": "news"
   }
  ],
- "notes": "No furniture notice by Etelä-Karjalan koulutuskuntayhtymä 1027740-9 in Hilma (kaluste*, CPV 39*, 2024-01..2026-11) and no web hit for Imatran kampus furniture. Edusampo states 'Hankinnoissa käytetään ensisijaisesti puitesopimustoimittajia' and cooperates with Lappeenranta procurement and Hansel (edusampo.fi), which hints at a call-off, but that is generic and not building-specific, so no label. Completion 2026-05-29 planned; actual furnishing not verified.",
+ "notes": "No furniture notice by Etelä-Karjalan koulutuskuntayhtymä 1027740-9 in Hilma (kaluste*, CPV 39*, 2024-01..2026-11) and no web hit for Imatran kampus furniture. Edusampo states 'Hankinnoissa käytetään ensisijaisesti puitesopimustoimittajia' and cooperates with Lappeenranta procurement and Hansel (edusampo.fi), which hints at a call-off, but that is generic and not building-specific, so no label. Completion 2026-05-29 planned; actual furnishing not verified. PASS2: Campus finished spring 2026, opened officially 20.8.2026 (search extracts). Still no furniture notice/decision naming the campus found; route unknown. Project is KVR (Sakela Rakennus); whether loose furniture was inside is not stated.",
  "user_ids_found": [
   "1027740-9"
  ],
  "sources_tried": [
   "Hilma by 1027740-9",
-  "web search edusampo.fi"
+  "web search edusampo.fi",
+  "pass2: web search Edusampo/Imatran kampus kalusteet (completion confirmed, no furniture route)"
  ]
 }

@@ -1,21 +1,22 @@
 {
-  "label": "UNKNOWN",
-  "evidence": [
-    {
-      "url": "https://yle.fi/a/74-20186461",
-      "date": "2025-10-06",
-      "quote": "Kainuun hyvinvointialueen Sotkamon kuntoutuskoti on päässyt muuttamaan uusiin tiloihin vastavalmistuneeseen sotekeskukseen.",
-      "opened": false,
-      "source_type": "news"
-    }
-  ],
-  "notes": "Owner Sotkamon kunta (0189766-5), users Kainuun hyvinvointialue; the municipality's Hilma furniture notices (2024-04-18) are for the lukio, not the sotekeskus. No sotekeskus furniture notice by the municipality; user (wellbeing county) ID not checked in Hilma (Kainuun hyvinvointialue ID unverified). Route not found.",
-  "sources_tried": [
-    "Hilma by 0189766-5",
-    "web search"
-  ],
-  "value_eur": null,
-  "decided_on": null,
-  "user_ids_found": [],
-  "unit_id": "sotkamon_sotkamon_sotekeskus_225e"
+ "label": "UNKNOWN",
+ "evidence": [
+  {
+   "url": "https://yle.fi/a/74-20186461",
+   "date": "2025-10-06",
+   "quote": "Kainuun hyvinvointialueen Sotkamon kuntoutuskoti on päässyt muuttamaan uusiin tiloihin vastavalmistuneeseen sotekeskukseen.",
+   "opened": false,
+   "source_type": "news"
+  }
+ ],
+ "notes": "Owner Sotkamon kunta (0189766-5), users Kainuun hyvinvointialue; the municipality's Hilma furniture notices (2024-04-18) are for the lukio, not the sotekeskus. No sotekeskus furniture notice by the municipality; user (wellbeing county) ID not checked in Hilma (Kainuun hyvinvointialue ID unverified). Route not found. | pass2: Building is owned by Sotkamo kunta (or its landlord) and leased to Kainuun hyvinvointialue (Yle 28.6.2024: 'Osa tiloista vuokrataan sosiaali- ja terveyspalveluiden tuottamiseen'); furnishing party unknown. No furniture procurement found. Possible LEASE_OR_LIFECYCLE or USER_BOUGHT but not evidenced.",
+ "sources_tried": [
+  "Hilma by 0189766-5",
+  "web search",
+  "pass2: web search Kainuun hyvinvointialue / Sotkamo sotekeskus kalusteet; hyvinvointialue.kainuu.fi news 29.9.2025"
+ ],
+ "value_eur": null,
+ "decided_on": null,
+ "user_ids_found": [],
+ "unit_id": "sotkamon_sotkamon_sotekeskus_225e"
 }

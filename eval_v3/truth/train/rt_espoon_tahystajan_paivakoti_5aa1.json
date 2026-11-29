@@ -10,11 +10,12 @@
    "source_type": "reference"
   }
  ],
- "notes": "inferred_label: none. Opened autumn 2024. Hilma by Espoo 0101263-6 shows no furniture notice 2023-01..2025-09 naming it (first 'Irtokalusteiden hankinta 2026' contract notice is 2025-10-16, a framework for Espoo+Kauniainen, est. 17.48 M EUR, too late for this building). Espoo's earlier route for first furnishing is unknown.",
+ "notes": "inferred_label: none. Opened autumn 2024. Hilma by Espoo 0101263-6 shows no furniture notice 2023-01..2025-09 naming it (first 'Irtokalusteiden hankinta 2026' contract notice is 2025-10-16, a framework for Espoo+Kauniainen, est. 17.48 M EUR, too late for this building). Espoo's earlier route for first furnishing is unknown. || pass2: Still UNKNOWN. Web searches (3 queries: Tähystäjän päiväkoti irtokalusteet/kalustus/minikilpailutus Hansel) returned only the espoo.fi building pages and news of opening 23.10.2024 (cost ~13 M EUR, 14 groups); no decision, notice or supplier reference naming its furniture. Espoo decisions are mostly Tweb/Dynasty officeholder decisions that are not indexed.",
  "sources_tried": [
   "Hilma by 0101263-6 (CPV 39)",
   "web: Tähystäjän päiväkoti kalusteet",
-  "Kuntamonitori Espoo irtokalusteet 2026"
+  "Kuntamonitori Espoo irtokalusteet 2026",
+  "pass2 web x3 (Tähystäjä kalusteet/Hansel/minikilpailutus; espoo.fi pages only)"
  ],
  "value_eur": null,
  "decided_on": null,

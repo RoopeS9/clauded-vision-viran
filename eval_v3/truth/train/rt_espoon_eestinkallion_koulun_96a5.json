@@ -1,12 +1,23 @@
 {
  "unit_id": "espoon_eestinkallion_koulun_96a5",
  "label": "UNKNOWN",
- "notes": "roof-only project, not a furnishing case. The unit's only construction notice is 'Eestinkallion koulun vesikatteiden uusiminen' (roof renewal, 2024), so no first furnishing is expected: not a furnishing case. No furniture notice naming Eestinkallio in Hilma by 0101263-6. Not researched further.",
+ "notes": "roof-only project, not a furnishing case. The unit's only construction notice is 'Eestinkallion koulun vesikatteiden uusiminen' (roof renewal, 2024), so no first furnishing is expected: not a furnishing case. No furniture notice naming Eestinkallio in Hilma by 0101263-6. Not researched further. || pass2: Confirmed not a furnishing case. Unit construction notice is the 2024 roof renewal (vesikatteiden uusiminen) of a school built 1989; a full renovation (peruskorjaus 4056 brm2, 11 M EUR) is only scheduled for 2027-2029 (needs assessment approved 28.10.2026), so no first furnishing exists for this unit. Label kept UNKNOWN; recommend excluding the unit from the furnishing evaluation.",
  "sources_tried": [
-  "Hilma by 0101263-6 (CPV 39 list, no match)"
+  "Hilma by 0101263-6 (CPV 39 list, no match)",
+  "Espoo Dynasty KOL 28.10.2026 §229 (opened)",
+  "espoo.fi school page"
  ],
  "value_eur": null,
  "decided_on": null,
- "evidence": [],
+ "evidence": [
+  {
+   "url": "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20261735-4&page=meetingitem",
+   "date": "2026-10-28",
+   "quote": "Valtuuston kesäkuussa hyväksymässä investointikehyksessä Eestinkallion koulun peruskorjaus on ajoitettu vuosille 2027–2029, ja hankkeelle on varattu 11 miljoonaa euroa.",
+   "opened": true,
+   "source_type": "decision",
+   "note": "shows no new-build/first furnishing; supports exclusion"
+  }
+ ],
  "user_ids_found": []
 }

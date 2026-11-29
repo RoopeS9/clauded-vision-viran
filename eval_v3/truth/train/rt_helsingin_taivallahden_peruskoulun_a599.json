@@ -1,23 +1,24 @@
 {
-  "unit_id": "helsingin_taivallahden_peruskoulun_a599",
-  "label": "FRAMEWORK_CALL_OFF",
-  "value_eur": 22875.84,
-  "decided_on": "2024-11-20",
-  "evidence": [
-    {
-      "url": "https://paatokset.hel.fi/fi/asia/hel-2024-015202",
-      "date": "2024-11-20",
-      "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Taivallahden peruskoulun irtokalusteiden Ryhmän 13 seuraavan, Helsingin kaupunginkanslian tekemän puitejärjestelyn sisäisenä kevennettynä kilpailutuksena: H029-21/HEL 2021-005362 / Oppilas- ja päiväkotikalusteet",
-      "opened": false,
-      "source_type": "decision"
-    }
-  ],
-  "notes": "Only group 13 (Isku Spaces, 22 875.84 EUR) found as decision HEL 2024-015202 §18; other groups' decisions not located, so total value is a lower bound. Curtains bought by separate decision 13.3.2025 §3 (title seen in decisions list). Same route (city framework mini-competition). Search extract only.",
-  "user_ids_found": [
-    "0201256-6"
-  ],
-  "sources_tried": [
-    "Hilma via pipeline.buyer_notices by owner ID 0201256-6 (no building-named furniture notice; Helsinki call-offs are not in Hilma)",
-    "web search paatokset.hel.fi (hankintapäällikkö decision list)"
-  ]
+ "unit_id": "helsingin_taivallahden_peruskoulun_a599",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": 22875.84,
+ "decided_on": "2024-11-20",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2024-015202",
+   "date": "2024-11-20",
+   "quote": "Kasvatuksen ja koulutuksen hankintapäällikkö päätti, että Taivallahden peruskoulun irtokalusteiden Ryhmä 13 hankitaan seuraavalta puitesopimustoimittajalta: Isku Spaces Oy Hankinnan kokonaisarvo on 22 875,84 euroa, alv 0 %.",
+   "opened": true,
+   "source_type": "decision"
+  }
+ ],
+ "notes": "Only group 13 (Isku Spaces, 22 875.84 EUR) found as decision HEL 2024-015202 §18; other groups' decisions not located, so total value is a lower bound. Curtains bought by separate decision 13.3.2025 §3 (title seen in decisions list). Same route (city framework mini-competition). Search extract only. | PASS2: Decision page fetched and read: minikilpailutus, Taivallahden peruskoulu, Ryhmä 13 from framework supplier Isku Spaces 22 875,84 EUR. The framework number sentence was not in the fetched excerpt (earlier search extract had H029-21/HEL 2021-005362), but title and text say minikilpailutus/puitesopimustoimittaja. Other groups still not located.",
+ "user_ids_found": [
+  "0201256-6"
+ ],
+ "sources_tried": [
+  "Hilma via pipeline.buyer_notices by owner ID 0201256-6 (no building-named furniture notice; Helsinki call-offs are not in Hilma)",
+  "web search paatokset.hel.fi (hankintapäällikkö decision list)",
+  "web_fetch paatokset.hel.fi HEL 2024-015202"
+ ]
 }

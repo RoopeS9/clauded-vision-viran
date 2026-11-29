@@ -1,28 +1,29 @@
 {
-  "label": "UNKNOWN",
-  "evidence": [
-    {
-      "url": "https://www.espoo.fi/fi/uutiset/2024/02/matinkylan-lukion-rakennustyot-valmistuneet-uudet-tilat-900-lukiolaiselle",
-      "date": "2024-02-07",
-      "quote": "Opiskelu uudessa lukiorakennuksessa alkaa 7. helmikuuta.",
-      "opened": false,
-      "source_type": "news"
-    },
-    {
-      "url": "https://visu.fi/referenssit/matinkylan-lukio",
-      "date": "2026-02-06",
-      "quote": "neljännen kerroksen luonnontiedeluokkien kalustus toteutettiin Visu Kaluste Oy:n OPPILab koulumalliston laboratoriokalusteilla.",
-      "opened": false,
-      "source_type": "reference"
-    }
-  ],
-  "notes": "Building opened 7.2.2024 (notice completion 2023-12-31). The owner ID 0101263-6 is the Espoo Tilapalvelut/construction buyer; Espoo's own 'Irtokalusteiden hankinta 2026' framework (awarded 2026-04-15) came after this building. No Matinkylä loose-furniture notice or decision found; only a supplier reference for lab furniture (route not stated). Espoo minutes not searched in depth.",
-  "sources_tried": [
-    "Hilma by 0101263-6 (CPV39 list)",
-    "web search"
-  ],
-  "value_eur": null,
-  "decided_on": null,
-  "user_ids_found": [],
-  "unit_id": "perustettavan_liikelaitos_matinkylan_lukio_d45f"
+ "label": "UNKNOWN",
+ "evidence": [
+  {
+   "url": "https://www.espoo.fi/fi/uutiset/2024/02/matinkylan-lukion-rakennustyot-valmistuneet-uudet-tilat-900-lukiolaiselle",
+   "date": "2024-02-07",
+   "quote": "Opiskelu uudessa lukiorakennuksessa alkaa 7. helmikuuta.",
+   "opened": false,
+   "source_type": "news"
+  },
+  {
+   "url": "https://visu.fi/referenssit/matinkylan-lukio",
+   "date": "2026-02-06",
+   "quote": "neljännen kerroksen luonnontiedeluokkien kalustus toteutettiin Visu Kaluste Oy:n OPPILab koulumalliston laboratoriokalusteilla.",
+   "opened": false,
+   "source_type": "reference"
+  }
+ ],
+ "notes": "Building opened 7.2.2024 (notice completion 2023-12-31). The owner ID 0101263-6 is the Espoo Tilapalvelut/construction buyer; Espoo's own 'Irtokalusteiden hankinta 2026' framework (awarded 2026-04-15) came after this building. No Matinkylä loose-furniture notice or decision found; only a supplier reference for lab furniture (route not stated). Espoo minutes not searched in depth. | pass2: Building is owned by Kiinteistö Oy Matinkylän lukio with Tilapalvelut as developer (SRV, projektinjohtourakka). No furniture procurement document found; only Visu lab furniture reference (route not stated).",
+ "sources_tried": [
+  "Hilma by 0101263-6 (CPV39 list)",
+  "web search",
+  "pass2: web search Matinkylän lukio kalusteet hankinta/kilpailutus/referenssi (espoo.fi, srv.fi, visu.fi)"
+ ],
+ "value_eur": null,
+ "decided_on": null,
+ "user_ids_found": [],
+ "unit_id": "perustettavan_liikelaitos_matinkylan_lukio_d45f"
 }

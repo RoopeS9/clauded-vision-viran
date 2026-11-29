@@ -1,30 +1,31 @@
 {
-  "unit_id": "vantaan_kytopuiston_koulu_ca07",
-  "label": "UNKNOWN",
-  "value_eur": null,
-  "decided_on": null,
-  "evidence": [
-    {
-      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8175/enotice/13036/",
-      "date": "2024-08-20",
-      "quote": "Irtokalusteiden hankinta Vantaan ja Kauniaisten kaupungeille (open procedure, framework agreement flag true)",
-      "opened": false,
-      "source_type": "hilma"
-    },
-    {
-      "url": "https://besluten.vantaa.fi/ktwebscr/fileshow?docid=3305627&doctype=3&version=1",
-      "date": "2026-01-30",
-      "quote": "Perusopetuksen suurimpina kohteina kalustettiin Kytöpuiston ja Kanniston koulut.",
-      "opened": false,
-      "source_type": "decision"
-    }
-  ],
-  "notes": "inferred_label: FRAMEWORK_CALL_OFF (Vantaa's city-wide irtokalusteet framework: 2020 open procedure 12 MEUR, 3 lots one supplier each, and a new open framework tender Hilma EF-13036 on 2024-08-20; furnishing of Kytöpuisto occurred in 2025 per KASO annual review). No decision, notice or invoice names the Kytöpuisto furniture purchase or route, so not labelled. Hilma has no Kytöpuisto furniture notice. Vantaa decisions are in Tweb (besluten.vantaa.fi), officeholder decisions not indexed.",
-  "user_ids_found": [
-    "0124610-9"
-  ],
-  "sources_tried": [
-    "Hilma by 0124610-9 and free-text Kytöpuisto",
-    "web search besluten.vantaa.fi, vantaa.fi"
-  ]
+ "unit_id": "vantaan_kytopuiston_koulu_ca07",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/8175/enotice/13036/",
+   "date": "2024-08-20",
+   "quote": "Irtokalusteiden hankinta Vantaan ja Kauniaisten kaupungeille (open procedure, framework agreement flag true)",
+   "opened": false,
+   "source_type": "hilma"
+  },
+  {
+   "url": "https://besluten.vantaa.fi/ktwebscr/fileshow?docid=3305627&doctype=3&version=1",
+   "date": "2026-01-30",
+   "quote": "Perusopetuksen suurimpina kohteina kalustettiin Kytöpuiston ja Kanniston koulut.",
+   "opened": false,
+   "source_type": "decision"
+  }
+ ],
+ "notes": "inferred_label: FRAMEWORK_CALL_OFF (Vantaa's city-wide irtokalusteet framework: 2020 open procedure 12 MEUR, 3 lots one supplier each, and a new open framework tender Hilma EF-13036 on 2024-08-20; furnishing of Kytöpuisto occurred in 2025 per KASO annual review). No decision, notice or invoice names the Kytöpuisto furniture purchase or route, so not labelled. Hilma has no Kytöpuisto furniture notice. Vantaa decisions are in Tweb (besluten.vantaa.fi), officeholder decisions not indexed. | PASS2: Nothing new naming Kytöpuisto furniture. Confirmed Vantaa city-wide irtokalusteet framework (Hilma 2020-046975, \"Irtokalusteiden hankinta Vantaan ja Kauniaisten kaupungeille\", 12 MEUR est., 3 lots, one supplier each; text reserves right to competition-tender Kielotie 13 separately). inferred_label FRAMEWORK_CALL_OFF, not asserted.",
+ "user_ids_found": [
+  "0124610-9"
+ ],
+ "sources_tried": [
+  "Hilma by 0124610-9 and free-text Kytöpuisto",
+  "web search besluten.vantaa.fi, vantaa.fi",
+  "web_search vantaa.fi, adapteo (temporary modular school only), Hilma 2020 framework notice"
+ ]
 }
