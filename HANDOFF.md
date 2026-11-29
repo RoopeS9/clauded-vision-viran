@@ -120,6 +120,7 @@ Live-page replays: Noodi (as of 7.5.2024), Ikaalinen, Mankala, Kokkola, Tays psy
 | `verify.py` + `VERIFY.md` | 21 checks (R01–R04, C01–C17): schema, no future evidence, frozen windows, honest outcomes, quotes in snapshot, dataset cross-check in local time |
 | `onboard_industry.py`, `industries/` | Playbooks: furniture, lab (reviewed); modular buildings, AV/IT, medical equipment (drafts); `ONBOARDING_DEMO.md` |
 | `schema/` | Case-file schema, signal registry (`signal_types.yaml`, ST01–ST11), supplier profiles, examples |
+| `forecasts/` | Pitch forecasts: `FORECASTS.md` (5 hand-picked cards, re-checked same day), `OPEN_WINDOWS.md` (automatic, population buildings not open yet), `FORWARD.md` (automatic forward list from all Hilma construction notices), `club_terms.py` (re-reads each club's own notice: term, options, winner status; `club_terms_audit.md`), `money_poland/` |
 | `demos/` | Artifact sources (`proof.html`, `pipeline-demo.html`, `field-guide.html`) and `teaser/` |
 
 ## Running it
