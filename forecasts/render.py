@@ -175,6 +175,7 @@ def main():
     TERMS = load_terms()
     path = sorted(glob.glob(os.path.join(HERE, "forecasts_*.json")))[-1]
     cards = json.load(open(path))
+    cards.sort(key=lambda c: c.get("slug") == "kokkola_halkokari")   # Halkokari, where a public notice is the expected event, goes last
     made = cards[0]["made_on"]
     out = [f"# Furniture calls we expect, not published yet (made {fmt(made)})", "",
            "Each card: what we saw (a verbatim quote, checked against the saved page and against the live page on the day), what we say "
