@@ -2,8 +2,8 @@
  "scored_on": "2026-11-29",
  "rule": "forecasts/ledger.py (docstring)",
  "tally": {
-  "open": 191,
-  "open (read by hand)": 24
+  "open": 228,
+  "open (read by hand)": 27
  },
  "rows": [
   {
@@ -763,12 +763,6 @@
    "error": null
   },
   {
-   "id": "se_järfälla_kommun_fastebolskolan_om_och_tillbyggnad",
-   "verdict": "open",
-   "match": null,
-   "error": null
-  },
-  {
    "id": "se_kristianstads_kommun_spängerskolan",
    "verdict": "open",
    "match": null,
@@ -835,12 +829,6 @@
    "error": null
   },
   {
-   "id": "se_norrköpings_kommun_upphandling_av_hyresvärd_lss_gruppbostad_i_norrköpings_kommun",
-   "verdict": "open",
-   "match": null,
-   "error": null
-  },
-  {
    "id": "se_stadsfastighetsförvaltningen_kålltorpsskolan_ny_och_reinvestering",
    "verdict": "open",
    "match": null,
@@ -878,6 +866,258 @@
   },
   {
    "id": "se_örnsköldsviks_kommun_uppdrag_björnaskolan_och_björna_simhall",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_helse_sør_øst_rhf_prequalification_contract_3011_plumbing_construction_j_new_rik",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_rakkestad_kommune_construction_of_a_new_nursing_home",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_færder_kommune_new_nursery_and_respite_care_home_for_children_and_youths_",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_helse_sør_øst_rhf_prequalification_contract_6302_agv_amr_nye_aker_og_nye_rikshos",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_helse_sør_øst_rhf_prequalification_contract_4011_electric_power_installations_bu",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_meråker_kommune_meråker_school_new_building",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_porsgrunn_kommune_mule_nursing_home_stage_ii_and_emergency_doctor_surgery",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_øvre_romerike_innkjøpssamarbeid_partnering_contract_project_skogmo_primary_and_l",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_elverum_kommune_el_25_10_extension_vestad_school",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_sykehusinnkjøp_hf_hire_or_purchase_of_an_ambulance_station_halden_location_østfo",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_balsfjord_kommune_turnkey_contractor_to_nordkjosbotn_school_1st_10th_years_",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_helse_sør_øst_rhf_contract_contract_7042_road_north_of_f2_and_q_site_limited_tim",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_stavanger_kommune_kvernevik_school_and_sports_facility",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_stange_kommune_turnkey_contract_for_renovation_alteration_and_expansion_of_romed",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_larvik_kommune_04170_renovation_gamle_mesterfjellet_school_22_5599_phase_1",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_øvre_romerike_innkjøpssamarbeid_new_fire_station_nes_municipality",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_trondheim_kommune_tonstad_school_invitation_to_competition_turnkey_contract_with",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_kinn_kommune_main_fire_station_florø_e1_ground_and_outside_house",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_stranda_kommune_procurement_of_a_partnering_contractor_stranda_nursing_home",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_herøy_kommune_turnkey_contract_herøy_nursery_school",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_hamar_kommune_turnkey_contract_greveløkka_school_expansion_prequalification",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_krødsherad_kommune_new_secondary_school_at_krøderen_turnkey_contract",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_lillestrøm_kommune_the_expansion_of_bingsfoss_secondary_school",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_oslo_kommune_v_oslobygg_kf_turnkey_contract_bryn_school",
+   "verdict": "open (read by hand)",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_sykehusinnkjøp_hf_new_notice_reconstruction_diakonhjemmet_sykehus_vinderen_bygg_",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_asplan_viak_as_hovedenhet__open_tender_contest_new_school_in_gryllefjord_turnkey",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_eigersund_kommune_prequalification_for_the_construction_of_langevann_health_cent",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_asker_kommune_the_ground_contract_sætre_primary_school_contract_signing",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_asker_kommune_new_sætre_primary_school_turnkey_contract",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_sørfold_kommune_new_health_centre_sørfold_municipality",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_statsbygg_2026_3024_1148703_ntnu_campus_collection_sub_project_1148711_p5_main_j",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_kinn_kommune_florø_primary_school_renovation_of_primary_schools_v1",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_fredrikstad_kommune_begby_school_partnering_contract_stage_1_prequalification",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_drammen_eiendom_kf_veivavangen_school_and_multi_purpose_hall_general_contract_fo",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_abakus_as_el_26_08_turnkey_contract_for_a_new_extension_at_vestad_school_",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_helse_sør_øst_rhf_contract_contract_5401_security_systems_new_rikshospitalet",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_kristiansand_kommune_tordenskjoldsgate_school_expansion_and_reconstruction",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_bergen_kommune_u2940_efu_10988_storetveit_school_procurement_of_a_turnkey_contra",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_statsbygg_2026_5388_1148703_ntnu_campussamling_sub_project_1148712_p6_humsam_k20",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_sola_kommune_29094_myklebust_nursery_school_turnkey_contract",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_kinn_kommune_florø_primary_school_renovation_of_primary_and_lower_acalythese_",
+   "verdict": "open",
+   "match": null,
+   "error": null
+  },
+  {
+   "id": "no_modum_kommune_turnkey_contract_new_vikersund_school",
    "verdict": "open",
    "match": null,
    "error": null

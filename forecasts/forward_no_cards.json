@@ -1,0 +1,1382 @@
+[
+ {
+  "unit_id": "helse_sør_øst_rhf_prequalification_contract_3011_plumbing_construction_j_new_rik",
+  "building": "Bygg J (Somatikkbygget) ved Nye Rikshospitalet",
+  "kind": "health",
+  "buyer": "Helse Sør-Øst RHF",
+  "notice": "372076-2025",
+  "completion": "2031-12-15",
+  "window_v2": [
+   "2030-12-15",
+   "2031-12-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Ferdigstillelse og ibruktakelse av nytt sykehus ultimo 2031",
+  "source_url": "https://www.helse-sorost.no/49e402/contentassets/99abcf49e6a24608a473b50b59c34ba5/2026.06.03_nrh-informasjonsmote-helipad_nett.pdf",
+  "ted_check": {
+   "token": "prequalification",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "rakkestad_kommune_construction_of_a_new_nursing_home",
+  "building": "New nursing home at Bergenhus (new-build)",
+  "kind": "care",
+  "buyer": "Rakkestad kommune",
+  "notice": "434559-2025",
+  "completion": "2028-12-15",
+  "window_v2": [
+   "2027-12-15",
+   "2028-12-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Slutten av 2028: Forventet ferdigstillelse",
+  "source_url": "https://www.rakkestad.kommune.no/nyhetsarkiv/nyheter-forside/2025-10-16-rakkestad-kommune-naermer-seg-spennende-milepael-nytt-sykehjem-pa-bergenhus-tar-form",
+  "ted_check": {
+   "token": null,
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast (name check not possible)",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "færder_kommune_new_nursery_and_respite_care_home_for_children_and_youths_",
+  "building": "Vestskogen nursery and respite-care home (Nye Vestskogen barnehage og avlastningsbolig)",
+  "kind": "preschool",
+  "buyer": "Færder kommune",
+  "notice": "499647-2025",
+  "completion": "2027-08-15",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Innflytting og åpning av barnehagen og avlastningsboligen er planlagt til barnehagestart i august 2027.",
+  "source_url": "https://norskbyggedata.no/no/project/ny-vestskogen-barnehage-og-avlastningsbolig-497697396",
+  "ted_check": {
+   "token": "children",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helse_sør_øst_rhf_prequalification_contract_6302_agv_amr_nye_aker_og_nye_rikshos",
+  "building": "Nye Aker sykehus and Nye Rikshospitalet",
+  "kind": "health",
+  "buyer": "Helse Sør-Øst RHF",
+  "notice": "515596-2025",
+  "completion": "2031-09-15",
+  "window_v2": [
+   "2030-09-15",
+   "2031-09-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "De største prosjektene i utbyggingen er Nye Aker sykehus og Nye Rikshospitalet, som etter planen skal stå ferdige i 2031.",
+  "source_url": "https://www.oslo-universitetssykehus.no/4aab7b/contentassets/06918b139790412397e9d721b47022bd/utviklingsplan-2040-revidert.pdf",
+  "ted_check": {
+   "token": "prequalification",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helse_sør_øst_rhf_prequalification_contract_4011_electric_power_installations_bu",
+  "building": "Building J (the somatic-care building) at New Rikshospitalet",
+  "kind": "health",
+  "buyer": "Helse Sør-Øst RHF",
+  "notice": "550174-2025",
+  "completion": "2031-09-15",
+  "window_v2": [
+   "2030-09-15",
+   "2031-09-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Tidsplanen viser derfor at sykehuset er klart for klinisk ibruktakelse i tredje kvartal 2031.",
+  "source_url": "https://www.helse-sorost.no/utviklingsplaner-og-store-utviklings-og-byggeprosjekter/stort-akuttsykehus-pa-aker-og-regionsykehus-pa-rikshospitalet/naboer-til-nye-rikshospitalet",
+  "ted_check": {
+   "token": "prequalification",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "meråker_kommune_meråker_school_new_building",
+  "building": "Nye Meråker skole",
+  "kind": "school",
+  "buyer": "Meråker kommune",
+  "notice": "566071-2025",
+  "completion": "2027-03-15",
+  "window_v2": [
+   "2026-03-15",
+   "2027-03-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Byggestart er satt til mars, og ett år senere skal bygget tas i bruk.",
+  "source_url": "https://www.merakerposten.no/kakefest-for-skoleavtale-na-er-det-klart-nar-det-blir-byggestart-for-nyskolen/s/5-133-143176",
+  "ted_check": {
+   "token": "meråker",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "porsgrunn_kommune_mule_nursing_home_stage_ii_and_emergency_doctor_surgery",
+  "building": "Mule sykehjem trinn II (Porsgrunn lokalmedisinske senter), including the joint emergency clinic",
+  "kind": "care",
+  "buyer": "Porsgrunn kommune",
+  "notice": "567924-2025",
+  "completion": "2028-01-15",
+  "window_v2": [
+   "2027-01-15",
+   "2028-01-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Det nye storsenteret skal etter planen stå innflyttingsklart ved årsskiftet 2027/2028, og Baugstø blir enhetsleder for de samlede institusjonsplassene der.",
+  "source_url": "https://www.ta.no/rigget-for-fremtiden-na-samles-helsekreftene-i-porsgrunn/s/80-50-19732",
+  "ted_check": {
+   "token": "emergency",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "øvre_romerike_innkjøpssamarbeid_partnering_contract_project_skogmo_primary_and_l",
+  "building": "Skogmo ungdomsskole",
+  "kind": "school",
+  "buyer": "Øvre Romerike Innkjøpssamarbeid",
+  "notice": "579143-2025",
+  "completion": "2029-08-15",
+  "window_v2": [
+   "2028-08-15",
+   "2029-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Prosjektet er planlagt ferdigstilt til skolestart i 2029.",
+  "source_url": "https://www.ullensaker.kommune.no/contentassets/2e9071b838a445258b792f9dadca0da4/forslag-til-budsjett-2027-og-okonomiplan-2027-2030.pdf",
+  "ted_check": {
+   "token": "partnering",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "elverum_kommune_el_25_10_extension_vestad_school",
+  "building": "Vestad skole",
+  "kind": "school",
+  "buyer": "Elverum kommune",
+  "notice": "590381-2025",
+  "completion": "2027-11-15",
+  "window_v2": [
+   "2026-11-15",
+   "2027-11-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Målet er å ha bygget ferdig høsten 2027.",
+  "source_url": "https://www.fremtidensbygg.no/soker-totalentreprenor-til-nytt-skolebygg-i-elverum",
+  "ted_check": {
+   "token": "vestad",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "sykehusinnkjøp_hf_hire_or_purchase_of_an_ambulance_station_halden_location_østfo",
+  "building": "New Halden Ambulance Station, Dyrendalsveien",
+  "kind": "rescue",
+  "buyer": "SYKEHUSINNKJØP HF",
+  "notice": "596820-2025",
+  "completion": "2029-03-15",
+  "window_v2": [
+   "2028-03-15",
+   "2029-03-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Ferdigstilles Q1 2029",
+  "source_url": "https://norskbyggedata.no/no/project/ny-ambulansestasjon-i-halden-dyrendalsveien-364614733",
+  "ted_check": {
+   "token": "prequalification",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "balsfjord_kommune_turnkey_contractor_to_nordkjosbotn_school_1st_10th_years_",
+  "building": "Nordkjosbotn School — reconstruction of fire-damaged sections, with parts of the existing school retained",
+  "kind": "school",
+  "buyer": "Balsfjord kommune",
+  "notice": "611680-2025",
+  "completion": "2028-05-15",
+  "window_v2": [
+   "2027-05-15",
+   "2028-05-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Byggearbeidene starter etter planen i midten av februar 2027, med ferdigstillelse i mai 2028.",
+  "source_url": "https://kommunikasjon.ntb.no/pressemelding/19139341/peab-skal-gjenoppbygge-nordkjosbotn-skole?lang=no",
+  "ted_check": {
+   "token": "nordkjosbotn",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helse_sør_øst_rhf_contract_contract_7042_road_north_of_f2_and_q_site_limited_tim",
+  "building": "Building F2 – technical utility plant (teknisk sentral F2), New Rikshospitalet",
+  "kind": "health",
+  "buyer": "Helse Sør-Øst RHF",
+  "notice": "636647-2025",
+  "completion": "2028-06-15",
+  "window_v2": [
+   "2027-06-15",
+   "2028-06-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Byggearbeidene starter i august 2026, og prosjektet er planlagt ferdigstilt i juni 2028.",
+  "source_url": "https://www.skanska.com/no/nb/om-oss/media/pressemelding/2026/skanska-har-signert-kontrakt-for-teknisk-sentral-ved-nye-rikshospitalet",
+  "ted_check": {
+   "token": "rikshospitalet",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "stavanger_kommune_kvernevik_school_and_sports_facility",
+  "building": "Nye Kvernevik skole",
+  "kind": "school",
+  "buyer": "Stavanger kommune",
+  "notice": "646342-2025",
+  "completion": "2028-08-15",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Skolen skal tas i bruk høsten 2028.",
+  "source_url": "https://www.stavanger.kommune.no/bolig-og-bygg/byggeprosjekter-ny/nye-kvernevik-skole",
+  "ted_check": {
+   "token": "kvernevik",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helse_sør_øst_rhf_prequalification_contract_3301_fire_extinguishing_new_rikshosp",
+  "building": "Buildings J, M, N and O at Nye Rikshospitalet",
+  "kind": "health",
+  "buyer": "Helse Sør-øst RHF",
+  "notice": "659739-2025",
+  "completion": "2031-09-15",
+  "window_v2": [
+   "2030-09-15",
+   "2031-09-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Tidsplanen viser derfor at sykehuset er klart for klinisk ibruktakelse i tredje kvartal 2031.",
+  "source_url": "https://www.helse-sorost.no/utviklingsplaner-og-store-utviklings-og-byggeprosjekter/stort-akuttsykehus-pa-aker-og-regionsykehus-pa-rikshospitalet/naboer-til-nye-rikshospitalet",
+  "ted_check": {
+   "token": "prequalification",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helse_sør_øst_rhf_prequalification_contract_3401_gas_and_pressurised_air_the_new",
+  "building": "Nye Rikshospitalet — buildings J, M, N, O, F2 and A1 (new-build components of the hospital expansion)",
+  "kind": "health",
+  "buyer": "Helse Sør-Øst RHF",
+  "notice": "663268-2025",
+  "completion": "2031-12-15",
+  "window_v2": [
+   "2030-12-15",
+   "2031-12-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Ferdigstillelse og ibruktakelse av nytt sykehus ultimo 2031",
+  "source_url": "https://www.helse-sorost.no/49e402/contentassets/99abcf49e6a24608a473b50b59c34ba5/2026.06.03_nrh-informasjonsmote-helipad_nett.pdf",
+  "ted_check": {
+   "token": "prequalification",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "stange_kommune_turnkey_contract_for_renovation_alteration_and_expansion_of_romed",
+  "building": "Nye Romedal skole—the former Romedal ungdomsskole, to be renovated and expanded as a primary school.",
+  "kind": "school",
+  "buyer": "Stange kommune",
+  "notice": "674147-2025",
+  "completion": "2027-08-15",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Nye Romedal skole vil stå ferdig og tas i bruk høsten 2027.",
+  "source_url": "https://www.stange.kommune.no/aktuelt-nyhetsarkiv/kommunedirektorens-forslag-til-okonomi-og-handlingsplan-2027-2030",
+  "ted_check": {
+   "token": "alteration",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "larvik_kommune_04170_renovation_gamle_mesterfjellet_school_22_5599_phase_1",
+  "building": "Gamle Mesterfjellet skole",
+  "kind": "school",
+  "buyer": "Larvik kommune",
+  "notice": "694139-2025",
+  "completion": "2027-10-15",
+  "window_v2": [
+   "2026-10-15",
+   "2027-10-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Bygget er klart for innflytting høsten 2027.",
+  "source_url": "https://www.larvik.kommune.no/kultur-idrett-og-frivillighet/aktuelt/snart-flytter-guro-inn-i-sitt-gamle-klasserom/",
+  "ted_check": {
+   "token": "mesterfjellet",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "øvre_romerike_innkjøpssamarbeid_new_fire_station_nes_municipality",
+  "building": "Nes brannstasjon (Kvernberget)",
+  "kind": "rescue",
+  "buyer": "Øvre Romerike Innkjøpssamarbeid",
+  "notice": "768520-2025",
+  "completion": "2028-03-15",
+  "window_v2": [
+   "2027-03-15",
+   "2028-03-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Målet er at den nye brannstasjonen skal stå ferdig og tas i bruk i løpet av første kvartal 2028,",
+  "source_url": "https://www.nes.kommune.no/aktuelt-nes/forste-spadetak-for-ny-brannstasjon-i-nes",
+  "ted_check": {
+   "token": null,
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast (name check not possible)",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "trondheim_kommune_tonstad_school_invitation_to_competition_turnkey_contract_with",
+  "building": "Tonstad skole",
+  "kind": "school",
+  "buyer": "Trondheim kommune",
+  "notice": "789700-2025",
+  "completion": "2029-08-15",
+  "window_v2": [
+   "2028-08-15",
+   "2029-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Byggestart er sommeren 2027 og gjenåpning skjer til skolestart i august 2029.",
+  "source_url": "https://www.trondheim.kommune.no/tema/skole/utviklingsarbeid-skole/skolestruktur-pa-tiller-omradet",
+  "ted_check": {
+   "token": "competition",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "kinn_kommune_main_fire_station_florø_e1_ground_and_outside_house",
+  "building": "Florø Main Fire Station (Hovudbrannstasjon i Florø), Kringleskjæret",
+  "kind": "rescue",
+  "buyer": "Kinn kommune",
+  "notice": "813521-2025",
+  "completion": "2027-05-15",
+  "window_v2": [
+   "2026-05-15",
+   "2027-05-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "I mai-juni er brannvesenet i Florø på plass i den nye stasjonen.",
+  "source_url": "https://www.firdaposten.no/ny-brannstasjon-til-113-millionar-narmar-seg-opning-vi-gler-oss-til-a-flytte-inn/s/80-16-22306",
+  "ted_check": {
+   "token": "outside",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helse_sør_øst_rhf_contract_contract_6301_plumbing_post_new_rikshospitalet",
+  "building": "Nye Rikshospitalet; the procurement covers its pneumatic-tube system connected to Livsvitenskapsbygget, with an option to connect to the existing Rikshospitalet.",
+  "kind": "health",
+  "buyer": "Helse Sør-Øst RHF",
+  "notice": "816225-2025",
+  "completion": "2031-09-15",
+  "window_v2": [
+   "2030-09-15",
+   "2031-09-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Tidsplanen viser derfor at sykehuset er klart for klinisk ibruktakelse i tredje kvartal 2031.",
+  "source_url": "https://www.helse-sorost.no/utviklingsplaner-og-store-utviklings-og-byggeprosjekter/stort-akuttsykehus-pa-aker-og-regionsykehus-pa-rikshospitalet/naboer-til-nye-rikshospitalet",
+  "ted_check": {
+   "token": "rikshospitalet",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "kinn_kommune_25_12022_main_fire_station_florø_e2_concrete_steel_and_hole_cover",
+  "building": "Florø Main Fire Station, at Kringleskjæret",
+  "kind": "rescue",
+  "buyer": "Kinn kommune",
+  "notice": "824985-2025",
+  "completion": "2027-05-15",
+  "window_v2": [
+   "2026-05-15",
+   "2027-05-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "I mai-juni er brannvesenet i Florø på plass i den nye stasjonen.",
+  "source_url": "https://www.firdaposten.no/ny-brannstasjon-til-113-millionar-narmar-seg-opning-vi-gler-oss-til-a-flytte-inn/s/80-16-22306",
+  "ted_check": {
+   "token": "concrete",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "kinn_kommune_main_fire_station_florø_e4_plumbing_installation",
+  "building": "Florø Main Fire Station (Hovudbrannstasjon Florø), at Kringleskjæret",
+  "kind": "rescue",
+  "buyer": "Kinn kommune",
+  "notice": "831355-2025",
+  "completion": "2027-05-15",
+  "window_v2": [
+   "2026-05-15",
+   "2027-05-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "I mai-juni er brannvesenet i Florø på plass i den nye stasjonen.",
+  "source_url": "https://www.firdaposten.no/ny-brannstasjon-til-113-millionar-narmar-seg-opning-vi-gler-oss-til-a-flytte-inn/s/80-16-22306",
+  "ted_check": {
+   "token": "installation",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "kinn_kommune_main_fire_station_florø_e3_structurally_architect_disciplines",
+  "building": "Florø Main Fire Station on Kringleskjæret (Hovudbrannstasjon i Florø)",
+  "kind": "rescue",
+  "buyer": "Kinn kommune",
+  "notice": "834490-2025",
+  "completion": "2027-05-15",
+  "window_v2": [
+   "2026-05-15",
+   "2027-05-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "I mai-juni er brannvesenet i Florø på plass i den nye stasjonen.",
+  "source_url": "https://www.firdaposten.no/ny-brannstasjon-til-113-millionar-narmar-seg-opning-vi-gler-oss-til-a-flytte-inn/s/80-16-22306",
+  "ted_check": {
+   "token": "structurally",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "kinn_kommune_main_fire_station_florø_e5_electro_and_automation",
+  "building": "Florø Main Fire Station (Kringleskjæret)",
+  "kind": "rescue",
+  "buyer": "Kinn kommune",
+  "notice": "836409-2025",
+  "completion": "2027-05-15",
+  "window_v2": [
+   "2026-05-15",
+   "2027-05-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "I mai-juni er brannvesenet i Florø på plass i den nye stasjonen.",
+  "source_url": "https://www.firdaposten.no/ny-brannstasjon-til-113-millionar-narmar-seg-opning-vi-gler-oss-til-a-flytte-inn/s/80-16-22306",
+  "ted_check": {
+   "token": "automation",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helse_sør_øst_rhf_prequalification_contract_7037_gaustadalleen_new_rikshospitale",
+  "building": "Nye Rikshospitalet",
+  "kind": "health",
+  "buyer": "Helse Sør-Øst RHF",
+  "notice": "839377-2025",
+  "completion": "2031-12-15",
+  "window_v2": [
+   "2030-12-15",
+   "2031-12-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Ferdigstillelse og ibruktakelse av nytt sykehus ultimo 2031",
+  "source_url": "https://www.helse-sorost.no/49e402/contentassets/99abcf49e6a24608a473b50b59c34ba5/2026.06.03_nrh-informasjonsmote-helipad_nett.pdf",
+  "ted_check": {
+   "token": "prequalification",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "stranda_kommune_procurement_of_a_partnering_contractor_stranda_nursing_home",
+  "building": "Stranda sykehjem",
+  "kind": "care",
+  "buyer": "Stranda kommune",
+  "notice": "850852-2025",
+  "completion": "2028-12-15",
+  "window_v2": [
+   "2027-12-15",
+   "2028-12-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Ferdigstillelse endret fra LATE 2028 OR EARLY 2029 til DESEMBER 2028",
+  "source_url": "https://norskbyggedata.no/no/project/tilbygg-og-pabygg-stranda-sykehjem-24-2102-754693110",
+  "ted_check": {
+   "token": "procurement",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "færder_kommune_contract_signing_turnkey_contract_new_nursery_school_and_respite_",
+  "building": "Nye Vestskogen barnehage and respite care home for children and young people",
+  "kind": "preschool",
+  "buyer": "Færder kommune",
+  "notice": "855316-2025",
+  "completion": "2027-08-15",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Innflytting og åpning av barnehagen og avlastningsboligen er planlagt til barnehagestart i august 2027.",
+  "source_url": "https://norskbyggedata.no/no/project/ny-vestskogen-barnehage-og-avlastningsbolig-497697396",
+  "ted_check": {
+   "token": "children",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helse_sør_øst_rhf_contract_2041_turnkey_contract_with_interaction_f2_nye_rikshos",
+  "building": "Building F2 – the technical central, an extension of the existing technical central",
+  "kind": "health",
+  "buyer": "Helse Sør-Øst RHF",
+  "notice": "24086-2026",
+  "completion": "2028-06-15",
+  "window_v2": [
+   "2027-06-15",
+   "2028-06-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Byggearbeidene starter i august 2026, og prosjektet er planlagt ferdigstilt i juni 2028.",
+  "source_url": "https://www.skanska.com/no/nb/om-oss/media/pressemelding/2026/skanska-har-signert-kontrakt-for-teknisk-sentral-ved-nye-rikshospitalet",
+  "ted_check": {
+   "token": "rikshospitalet",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "kinn_kommune_main_fire_station_florø_e2_concrete_steel_and_hole_cover",
+  "building": "Hovudbrannstasjon i Florø, at Kringleskjæret",
+  "kind": "rescue",
+  "buyer": "Kinn kommune",
+  "notice": "30597-2026",
+  "completion": "2027-05-15",
+  "window_v2": [
+   "2026-05-15",
+   "2027-05-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "I mai-juni er brannvesenet i Florø på plass i den nye stasjonen.",
+  "source_url": "https://www.firdaposten.no/ny-brannstasjon-til-113-millionar-narmar-seg-opning-vi-gler-oss-til-a-flytte-inn/s/80-16-22306",
+  "ted_check": {
+   "token": "concrete",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "herøy_kommune_turnkey_contract_herøy_nursery_school",
+  "building": "Herøy Nursery School (new-build)",
+  "kind": "preschool",
+  "buyer": "Herøy kommune",
+  "notice": "41172-2026",
+  "completion": "2027-10-01",
+  "window_v2": [
+   "2026-10-01",
+   "2027-10-01"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Det bygges ny barnehage som skal stå ferdig 1. oktober 2027.",
+  "source_url": "https://www.heroy-no.kommune.no/nyhetsarkiv/nyheter/2026-11-18-kommunedirektorens-forslag-til-arsbudsjett-2027-og-okonomiplan-2027-2030",
+  "ted_check": {
+   "token": "nursery",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "hamar_kommune_turnkey_contract_greveløkka_school_expansion_prequalification",
+  "building": "Greveløkka skole — an extension of the existing school, with new wings and refurbishment.",
+  "kind": "school",
+  "buyer": "Hamar kommune",
+  "notice": "108689-2026",
+  "completion": "2028-08-15",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Byggearbeidene starter sommeren 2026 og vil pågå frem til skolestart 2028.",
+  "source_url": "https://www.hamar.kommune.no/utviklingsomrader/grevelokka-skole-utvidelse-1",
+  "ted_check": {
+   "token": "prequalification",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "krødsherad_kommune_new_secondary_school_at_krøderen_turnkey_contract",
+  "building": "Krødsherad ungdomsskole (rehabilitation/rebuilding of the school building)",
+  "kind": "school",
+  "buyer": "Krødsherad kommune",
+  "notice": "187066-2026",
+  "completion": "2027-10-13",
+  "window_v2": [
+   "2026-10-13",
+   "2027-10-13"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Ifølge siste reviderte fremdriftsplan skal bygget overtas fra entreprenør ØMF den 13. oktober 2027.",
+  "source_url": "https://www.krodsherad.kommune.no/_f/p-1/i6c299fb9-f4af-4939-a0dd-dc50cb3ca248/krodsherad_kommunekontakt_0226_a4_web.pdf",
+  "ted_check": {
+   "token": "deren",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "lillestrøm_kommune_the_expansion_of_bingsfoss_secondary_school",
+  "building": "Bingsfoss ungdomsskole",
+  "kind": "school",
+  "buyer": "Lillestrøm Kommune",
+  "notice": "258447-2026",
+  "completion": "2027-08-15",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Byggingen startet i 2026 og skolen skal stå ferdig til skolestart 2027.",
+  "source_url": "https://www.lillestrom.kommune.no/aktuelt/nyhetsarkiv/2026/forslag-til-investeringer-i-2027",
+  "ted_check": {
+   "token": "expansion",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helse_sør_øst_rhf_contract_contract_4201_high_voltage_supply_internal_installati",
+  "building": "Nye Rikshospitalet (buildings F2, J2, J3, J4 and N2)",
+  "kind": "health",
+  "buyer": "Helse Sør-Øst RHF",
+  "notice": "292155-2026",
+  "completion": "2031-12-15",
+  "window_v2": [
+   "2030-12-15",
+   "2031-12-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Ferdigstillelse og ibruktakelse av nytt sykehus ultimo 2031",
+  "source_url": "https://www.helse-sorost.no/49e402/contentassets/99abcf49e6a24608a473b50b59c34ba5/2026.06.03_nrh-informasjonsmote-helipad_nett.pdf",
+  "ted_check": {
+   "token": "rikshospitalet",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "oslo_kommune_v_oslobygg_kf_turnkey_contract_bryn_school",
+  "building": "Bryn skole",
+  "kind": "school",
+  "buyer": "Oslo kommune v/ Oslobygg KF",
+  "notice": "305599-2026",
+  "completion": "2029-08-15",
+  "window_v2": [
+   "2028-08-15",
+   "2029-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Byggearbeidene på Bryn skole startet i september, og elevene skal etter planen flytte inn i nye og rehabiliterte lokaler til skolestart høsten 2029.",
+  "source_url": "https://www.vvsforum.no/nyheter/rorleggerhuset-lander-sin-storste-kontrakt-noensinne/442540",
+  "ted_check": {
+   "token": null,
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast (name check not possible)",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "sykehusinnkjøp_hf_new_notice_reconstruction_diakonhjemmet_sykehus_vinderen_bygg_",
+  "building": "Diakonhjemmet Sykehus, Vinderen, Bygg A (plan 1)",
+  "kind": "health",
+  "buyer": "SYKEHUSINNKJØP HF",
+  "notice": "309928-2026",
+  "completion": "2027-06-15",
+  "window_v2": [
+   "2026-06-15",
+   "2027-06-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Prosjektets fremdriftsplan tilsier at prosjektet ferdigstilles medio 2027.",
+  "source_url": "https://www.helse-sorost.no/4a966d/siteassets/documents/styret/styremoter/2026/1022/125-2026-tertialrapport-t2-2026-for-regionale-byggeprosjekter.pdf",
+  "ted_check": {
+   "token": "reconstruction",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "asplan_viak_as_hovedenhet__open_tender_contest_new_school_in_gryllefjord_turnkey",
+  "building": "Nye Gryllefjord skole",
+  "kind": "school",
+  "buyer": "Asplan Viak AS (Hovedenhet)",
+  "notice": "312785-2026",
+  "completion": "2028-05-15",
+  "window_v2": [
+   "2027-05-15",
+   "2028-05-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Ut fra dagens framdriftsplan skal skolen stå klar til bruk mai 2028.",
+  "source_url": "http://norskbyggebransje.no/nyheter/peab-bygger-nye-gryllefjord-skole",
+  "ted_check": {
+   "token": "gryllefjord",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "eigersund_kommune_prequalification_for_the_construction_of_langevann_health_cent",
+  "building": "Langevann helsesenter",
+  "kind": "care",
+  "buyer": "Eigersund Kommune",
+  "notice": "321373-2026",
+  "completion": "2029-01-15",
+  "window_v2": [
+   "2028-01-15",
+   "2029-01-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Planen er at ferdig bygg skal bli overlevert i januar 2029.",
+  "source_url": "https://www.eigersund.kommune.no/nyheter/2026-11-03-forste-spadestikk-for-langevann-helsesenter",
+  "ted_check": {
+   "token": "prequalification",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "asker_kommune_the_ground_contract_sætre_primary_school_contract_signing",
+  "building": "Nye Sætre barneskole",
+  "kind": "school",
+  "buyer": "Asker kommune",
+  "notice": "403545-2026",
+  "completion": "2028-08-15",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Skolen planlegges å stå ferdig til skolestart for 2028, og vil også ta imot elever fra Folkestad skole.",
+  "source_url": "https://www.asker.kommune.no/politikk/aktuelt/kort-fra-formannskapet-2.-juni",
+  "ted_check": {
+   "token": "primary",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "asker_kommune_new_sætre_primary_school_turnkey_contract",
+  "building": "Nye Sætre barneskole",
+  "kind": "school",
+  "buyer": "Asker kommune",
+  "notice": "418429-2026",
+  "completion": "2028-08-01",
+  "window_v2": [
+   "2027-08-01",
+   "2028-08-01"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "I pressemeldingen står det at både riving og grunnarbeider er i gang, mens Veidekkes byggearbeider er planlagt med oppstart i november og ferdigstillelse sommeren 2028.",
+  "source_url": "https://www.budstikka.no/disse-skal-bygge-den-nye-skolen/s/5-55-2315469",
+  "ted_check": {
+   "token": "primary",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "sørfold_kommune_new_health_centre_sørfold_municipality",
+  "building": "Sørfold helsehus",
+  "kind": "health",
+  "buyer": "Sørfold kommune",
+  "notice": "430099-2026",
+  "completion": "2028-09-15",
+  "window_v2": [
+   "2027-09-15",
+   "2028-09-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Sørfold kommune planlegger nytt helsehus med pleie, legekontor og omsorgsboliger, byggestart i oktober 2026 og ferdigstillelse i 2028.",
+  "source_url": "https://norskbyggedata.no/no/project/nytt-helsehus-i-sorfold-kommune-557504339",
+  "ted_check": {
+   "token": "rfold",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helse_sør_øst_rhf_contract_contract_3301_fire_extinguishing_new_rikshospitalet",
+  "building": "Buildings J, M, N and O at Nye Rikshospitalet: J (Somatic Building), M and N (Children’s and Youth Centre), and O (parking garage). This is new construction for a hospital project.",
+  "kind": "health",
+  "buyer": "Helse Sør-øst RHF",
+  "notice": "468103-2026",
+  "completion": "2031-09-15",
+  "window_v2": [
+   "2030-09-15",
+   "2031-09-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Tidsplanen viser derfor at sykehuset er klart for klinisk ibruktakelse i tredje kvartal 2031.",
+  "source_url": "https://www.helse-sorost.no/utviklingsplaner-og-store-utviklings-og-byggeprosjekter/stort-akuttsykehus-pa-aker-og-regionsykehus-pa-rikshospitalet/naboer-til-nye-rikshospitalet",
+  "ted_check": {
+   "token": "rikshospitalet",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "statsbygg_2026_3024_1148703_ntnu_campus_collection_sub_project_1148711_p5_main_j",
+  "building": "NTNU’s Main Building (Hovedbygningen), P5 Main Junction, including its new annex",
+  "kind": "other",
+  "buyer": "STATSBYGG",
+  "notice": "487221-2026",
+  "completion": "2030-12-15",
+  "window_v2": [
+   "2029-12-15",
+   "2030-12-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Konstruksjonen starter i 2028, og bygget skal være klart i slutten av 2030.",
+  "source_url": "https://www.underdusken.no/campus-campusprosjektet-campussamling/campussamling-kjenner-pa-bade-fordeler-og-ulemper/335717",
+  "ted_check": {
+   "token": "qualification",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "trondheim_kommune_ny_tonstad_school_invitation_to_competition_turnkey_contract_w",
+  "building": "Tonstad skole",
+  "kind": "school",
+  "buyer": "Trondheim kommune",
+  "notice": "551833-2026",
+  "completion": "2029-08-15",
+  "window_v2": [
+   "2028-08-15",
+   "2029-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Byggestart er sommeren 2027 og gjenåpning skjer til skolestart i august 2029.",
+  "source_url": "https://www.trondheim.kommune.no/tema/skole/utviklingsarbeid-skole/skolestruktur-pa-tiller-omradet",
+  "ted_check": {
+   "token": "competition",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helse_sør_øst_rhf_canteening_of_prequalification_contract_2215_helicopter_platfo",
+  "building": "Bygg J (Somatikkbygget)",
+  "kind": "health",
+  "buyer": "Helse Sør-Øst RHF",
+  "notice": "576612-2026",
+  "completion": "2031-12-15",
+  "window_v2": [
+   "2030-12-15",
+   "2031-12-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Ferdigstillelse og ibruktakelse av nytt sykehus ultimo 2031",
+  "source_url": "https://www.helse-sorost.no/49e402/contentassets/99abcf49e6a24608a473b50b59c34ba5/2026.06.03_nrh-informasjonsmote-helipad_nett.pdf",
+  "ted_check": {
+   "token": "prequalification",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "balsfjord_kommune_turnkey_contractor_for_nordkjosbotn_school_1st_10th_years_seco",
+  "building": "Nordkjosbotn skole",
+  "kind": "school",
+  "buyer": "Balsfjord kommune",
+  "notice": "579471-2026",
+  "completion": "2028-05-15",
+  "window_v2": [
+   "2027-05-15",
+   "2028-05-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Byggearbeidene starter etter planen i midten av februar 2027, med ferdigstillelse i mai 2028.",
+  "source_url": "https://kommunikasjon.ntb.no/pressemelding/19139341/peab-skal-gjenoppbygge-nordkjosbotn-skole?lang=no",
+  "ted_check": {
+   "token": "nordkjosbotn",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "balsfjord_kommune_turnkey_contractor_for_nordkjosbotn_school_1st_10th_years_seco",
+  "building": "Nordkjosbotn skole",
+  "kind": "school",
+  "buyer": "Balsfjord kommune",
+  "notice": "581150-2026",
+  "completion": "2028-05-15",
+  "window_v2": [
+   "2027-05-15",
+   "2028-05-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Byggearbeidene starter etter planen i midten av februar 2027, med ferdigstillelse i mai 2028.",
+  "source_url": "https://kommunikasjon.ntb.no/pressemelding/19139341/peab-skal-gjenoppbygge-nordkjosbotn-skole?lang=no",
+  "ted_check": {
+   "token": "nordkjosbotn",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helse_sør_øst_rhf_prequalification_contract_4102_medical_room_channels_the_new_r",
+  "building": "New Rikshospitalet — new hospital construction, with contract call-offs for buildings J, M, N and O.",
+  "kind": "health",
+  "buyer": "Helse Sør-Øst RHF",
+  "notice": "599179-2026",
+  "completion": "2031-09-15",
+  "window_v2": [
+   "2030-09-15",
+   "2031-09-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Tidsplanen viser derfor at sykehuset er klart for klinisk ibruktakelse i tredje kvartal 2031.",
+  "source_url": "https://www.helse-sorost.no/utviklingsplaner-og-store-utviklings-og-byggeprosjekter/stort-akuttsykehus-pa-aker-og-regionsykehus-pa-rikshospitalet/naboer-til-nye-rikshospitalet",
+  "ted_check": {
+   "token": "prequalification",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "kinn_kommune_florø_primary_school_renovation_of_primary_schools_v1",
+  "building": "Florø barneskole — specifically the small-school section (småskolen)",
+  "kind": "school",
+  "buyer": "Kinn kommune",
+  "notice": "609564-2026",
+  "completion": "2028-08-15",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Skulen skal vere klar til full drift frå og med skulestart 2028",
+  "source_url": "http://www.fjt.no/nyheter/n/rrA8k8/skal-bruke-200-millionar-paa-aa-oppgradere-skulen",
+  "ted_check": {
+   "token": "primary",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "fredrikstad_kommune_begby_school_partnering_contract_stage_1_prequalification",
+  "building": "Begby school with sports hall (4,165 m² new construction and 2,375 m² conversion/renovation)",
+  "kind": "school",
+  "buyer": "Fredrikstad kommune",
+  "notice": "613483-2026",
+  "completion": "2028-08-15",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Ferdigstilles innen bygget tas i bruk august 2028.",
+  "source_url": "https://www.fredrikstad.kommune.no/media/l5nmfs12/moeteinnkalling-sfu-18112026.pdf",
+  "ted_check": {
+   "token": "prequalification",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "drammen_eiendom_kf_veivavangen_school_and_multi_purpose_hall_general_contract_fo",
+  "building": "Veiavangen ungdomsskole",
+  "kind": "school",
+  "buyer": "Drammen Eiendom KF",
+  "notice": "670178-2026",
+  "completion": "2028-08-15",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Bygget tas i bruk ved skolestart 2028.",
+  "source_url": "https://www.drammen.kommune.no/om-kommunen/organisasjon-administrasjon/prosjekter/veiavangen-ungdomsskole---nybygg",
+  "ted_check": {
+   "token": "nedbergkollveien",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "abakus_as_el_26_08_turnkey_contract_for_a_new_extension_at_vestad_school_",
+  "building": "Vestad school (new extension)",
+  "kind": "school",
+  "buyer": "Abakus AS",
+  "notice": "694267-2026",
+  "completion": "2027-11-01",
+  "window_v2": [
+   "2026-11-01",
+   "2027-11-01"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Målet er å ha bygget ferdig høsten 2027.",
+  "source_url": "https://www.fremtidensbygg.no/soker-totalentreprenor-til-nytt-skolebygg-i-elverum/",
+  "ted_check": {
+   "token": "vestad",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "helse_sør_øst_rhf_contract_contract_5401_security_systems_new_rikshospitalet",
+  "building": "Nye Rikshospitalet: buildings J, M, N and O, and F2 (an extension to the technical center)",
+  "kind": "health",
+  "buyer": "Helse Sør-Øst RHF",
+  "notice": "745118-2026",
+  "completion": "2031-09-15",
+  "window_v2": [
+   "2030-09-15",
+   "2031-09-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Tidsplanen viser at sykehusene er klare for klinisk ibruktakelse Q3 2031.",
+  "source_url": "https://www.helse-sorost.no/utviklingsplaner-og-store-utviklings-og-byggeprosjekter/stort-akuttsykehus-pa-aker-og-regionsykehus-pa-rikshospitalet/framdrift-nye-aker-og-nye-rikshospitalet/",
+  "ted_check": {
+   "token": "rikshospitalet",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "kristiansand_kommune_tordenskjoldsgate_school_expansion_and_reconstruction",
+  "building": "Tordenskjolds gate skole (Todda)",
+  "kind": "school",
+  "buyer": "KRISTIANSAND KOMMUNE",
+  "notice": "768101-2026",
+  "completion": "2028-11-15",
+  "window_v2": [
+   "2027-11-15",
+   "2028-11-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Byggestart for en utvidelse og rehabilitering planlegges våren 2027, med ferdigstillelse november 2028.",
+  "source_url": "https://www.kristiansand.kommune.no/navigasjon/bolig-kart-og-eiendom/vi-bygger-kristiansand/nyheter/tordenskjoldsgate-skole---utvidelse",
+  "ted_check": {
+   "token": "tordenskjoldsgate",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "bergen_kommune_u2940_efu_10988_storetveit_school_procurement_of_a_turnkey_contra",
+  "building": "Storetveit ungdomsskole",
+  "kind": "school",
+  "buyer": "Bergen Kommune",
+  "notice": "777200-2026",
+  "completion": "2030-01-15",
+  "window_v2": [
+   "2029-01-15",
+   "2030-01-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Planlagt innflytting: 1. kvartal 2030",
+  "source_url": "https://www.bergen.kommune.no/hvaskjer/tema/vi-bygger-bergen/byggeprosjekter/skolebygg/byggeprosjekt-storetveit-skole",
+  "ted_check": {
+   "token": "procurement",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "statsbygg_2026_5388_1148703_ntnu_campussamling_sub_project_1148712_p6_humsam_k20",
+  "building": "Eva Sivertsen-bygget (P6)",
+  "kind": "other",
+  "buyer": "Statsbygg",
+  "notice": "786751-2026",
+  "completion": "2030-12-15",
+  "window_v2": [
+   "2029-12-15",
+   "2030-12-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Humsam skal flytte inn i nybygg på Gløshaugen i løpet av 2030.",
+  "source_url": "https://www.universitetsavisa.no/campusprosjektet-humsam-ntnu/far-ikke-plass-til-alle-ansatte-i-det-kommende-humsam-bygget/392839",
+  "ted_check": {
+   "token": "campussamling",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "sola_kommune_29094_myklebust_nursery_school_turnkey_contract",
+  "building": "Myklebust barnehage",
+  "kind": "preschool",
+  "buyer": "Sola kommune",
+  "notice": "793547-2026",
+  "completion": "2028-03-15",
+  "window_v2": [
+   "2027-03-15",
+   "2028-03-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Prosjektets byggeperiode starter 29. oktober 2026, og ferdigstillelse er planlagt innen 31. mars 2028.",
+  "source_url": "https://norskbyggedata.no/no/project/myklebust-barnehage-med-12-avdelinger-473484776",
+  "ted_check": {
+   "token": "myklebust",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "kinn_kommune_florø_primary_school_renovation_of_primary_and_lower_acalythese_",
+  "building": "Florø barneskole — the small-school section",
+  "kind": "school",
+  "buyer": "Kinn kommune",
+  "notice": "816490-2026",
+  "completion": "2027-08-15",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "door": "not known",
+  "quote": "Målet er at Florø barneskole skal stå ferdig til skolestart i 2027.",
+  "source_url": "https://norskbyggedata.no/no/project/ng-utvidelse-og-rehabilitering-av-floro-barneskole-899557186",
+  "ted_check": {
+   "token": "acalythese",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ },
+ {
+  "unit_id": "modum_kommune_turnkey_contract_new_vikersund_school",
+  "building": "Vikersund skole",
+  "kind": "school",
+  "buyer": "Modum kommune",
+  "notice": "827789-2026",
+  "completion": "2028-10-15",
+  "window_v2": [
+   "2027-10-15",
+   "2028-10-15"
+  ],
+  "light_v2": "yellow",
+  "door": "not known",
+  "quote": "Byggestart er satt til sommeren 2027 og skolen skal etter planen stå klar i løpet av høsten 2028.",
+  "source_url": "https://www.nrk.no/buskerud/nye-vikersund-skole-dyrere-enn-antatt-1.18058420",
+  "ted_check": {
+   "token": "vikersund",
+   "hits": [],
+   "error": null
+  },
+  "status": "open forecast",
+  "made_on": "2026-11-29"
+ }
+]

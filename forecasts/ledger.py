@@ -9,6 +9,7 @@ Sources (each row keeps a pointer to the file it came from):
   forward list      forecasts/forward_cards.json (open forecasts) and forecasts/open_windows_2026-11-29.json
   Swedish list      forecasts/forward_se_cards.json (open forecasts), if it exists
   Norwegian list    forecasts/forward_no_cards.json (open forecasts), if it exists (added 29 Nov ~05:30, before Norway's cards existed)
+                    For SE and NO, one row per (buyer, source page): TED lists several notices per building (added ~05:50, before any score).
   Finnish grants    sources/fi_grants/bioparts_card.json (3 instruments) and forecasts/money_finland/GRANTS.md (AMPEERI, 3 instruments)
   Croatian schools  sources/croatia_schools/results.json (64 projects; their window comes from 3 projects)
 
@@ -78,9 +79,12 @@ def build() -> int:
                          "quote": c.get("quote"), "door": c.get("route_v3"),
                          "match": {"kind": "hilma_building", "ids": c["business_ids"], "tokens": toks}, "made_in": path, "made_on": MADE})
     for path, cc in (("forecasts/forward_se_cards.json", "SE"), ("forecasts/forward_no_cards.json", "NO")):
+      seen = set()   # TED lists several notices per building (Norway: 60 cards, about 40 buildings): one row per buyer and source page
       for c in _load(path) or []:
-        if not c["status"].startswith("open forecast"):
+        k = (c["buyer"].lower(), (c.get("source_url") or "").split("?")[0])
+        if not c["status"].startswith("open forecast") or k in seen:
             continue
+        seen.add(k)
         rows.append({"id": cc.lower() + "_" + c["unit_id"], "family": "change", "country": cc, "buyer": c["buyer"], "buyer_ids": [],
                      "expects": "loose furniture (CPV 39) for " + c["building"], "window_from": c["window_v2"][0], "window_to": c["window_v2"][1],
                      "rule": "window v2, the Finnish rule; untested here", "source_url": c.get("source_url"), "quote": c.get("quote"),
