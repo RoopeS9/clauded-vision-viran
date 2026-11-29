@@ -36,6 +36,8 @@ def _call(method: str, url: str, body: dict | None = None, timeout: int = 700) -
             return r.status, json.loads(r.read().decode())
     except urllib.error.HTTPError as e:
         return e.code, e.read().decode()[:500]
+    except (urllib.error.URLError, OSError, TimeoutError) as e:  # connection reset, timeout: retried by run_one
+        return 0, f"{type(e).__name__}: {e}"[:300]
 
 
 def _key(processor: str, schema: dict, inp: str) -> str:
