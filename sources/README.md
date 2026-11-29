@@ -10,7 +10,7 @@ numbers** unless a line says "rule fixed before the run".
 2. **A source is defined by walking back from finished tenders**, not by guessing: read the cause off the tender, find where it
    was first public, admit the source only if a machine can reach it, date it and check its quotes. Fifteen sources are in the registry.
 3. **A grant is a shopping list.** University of Oulu, BioParts: seven instruments listed, four tendered naming the grant, three
-   registered as forecasts. Across Finland a grant page was public at least 90 days ahead for 24 of 263 lab-equipment calls.
+   registered as forecasts. Across Finland, for 24 of 263 lab-equipment calls a public page dates the grant or project at least 90 days before the tender.
 4. **The same thing shows in another country.** Poland: 39 of 102 funded hospital projects published tenders printing their grant
    number, the first a median 127 days after the list (our 50% bar was not met; the national portal adds one more).
 5. **About one tender in four can be seen coming**: for 31 of 120 random tenders a public page, found by a machine and checked
@@ -19,6 +19,8 @@ numbers** unless a line says "rule fixed before the run".
    reported as not powered; 64 Croatian school forecasts will score themselves.
 7. **A fifth reason was tested and not admitted.** "A tender that found no winner comes back": 68% did within a year, but so did
    51% of tenders that found a winner (1.33 times; our line was 1.5). It stays out of the forecasts (`failed_tender/RESULTS.md`).
+
+"Hand check", "read by hand" and "second reading" in this repository mean a second, row-by-row reading by an AI session, separate from the automated run, from each row's quote, event and link. No team member re-opened the pages.
 
 Everything below gives the tables, the rules and the limits. Tests for the rules: `python -m pytest -q sources/tests`.
 
@@ -215,9 +217,10 @@ project ends. A worked case and three forecasts, not a rate. The same search fou
 
 **From one case to a rate** (`fi_lab/`, same acceptance rule as section 5, development numbers). All 263 Finnish
 lab-equipment calls on TED from Jan 2025 to Nov 2026: 49 (19%) carry a Money mark (the EU-funds field, or a sentence naming the
-funder or project). For 25 of those 49 we found and checked a public page of the grant or project dated before the call, and
+funder or project). For 26 of those 49 we found and checked a public page of the grant or project dated before the call, and
 for **24 it was at least 90 days earlier** (9% of all Finnish lab calls, half of the grant-funded ones; median lead about 14
-months). The buyers are the Universities of Oulu, Helsinki and Eastern Finland, Tampere University, LUT, Customs, VTT, Luke and
+months). The dates are the ones the page or the search gives: at least 5 are project start dates on undated pages, and the
+pages were not re-opened to prove they were online that day. The 24 calls are 19 distinct purchases. The buyers are the Universities of Oulu, Helsinki and Eastern Finland, Tampere University, LUT, Customs, VTT, Luke and
 three universities of applied sciences. Several pages name the instrument outright ("ERDF funding will be used to purchase a
 400 MHz NMR spectrometer"; "TDS-MS -laitteisto"; Customs' annual report naming the scintillation counter it then tendered).
 Caveat: project pages are often undated, so for those the date is the project's start, not the day the page appeared.

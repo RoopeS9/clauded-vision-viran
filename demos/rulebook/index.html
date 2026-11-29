@@ -125,7 +125,7 @@ header { display: grid; gap: 16px; }
         <div class="row"><dt>When we see</dt><dd><p>A web page seems to give a reason for a prediction, such as "the building is ready in summer 2026".</p></dd></div>
         <div class="row"><dt>We say</dt><dd><p>We use the reason only if the quoted words are found on the saved page, in the same order, every word. If not, it is a lead, not evidence.</p></dd></div>
         <div class="row"><dt>Because</dt><dd><p>A quote we cannot find on the page may be something a model made up.</p></dd></div>
-        <div class="row tested"><dt>Tested</dt><dd><span class="lamp y"><i></i><span>Yellow: development numbers</span></span><p>On practice buildings the checked answers matched the human researchers 21 of 21 times. Adding a second page reader (it runs page scripts and reads PDF tables) gave 34 matches out of 37. A hand check of 50 random forecast cards found the opening quote right in 43. A checked quote can still back a wrong label (3 of 37).</p></dd></div>
+        <div class="row tested"><dt>Tested</dt><dd><span class="lamp y"><i></i><span>Yellow: development numbers</span></span><p>On practice buildings the checked answers matched the earlier research passes 21 of 21 times. Adding a second page reader (it runs page scripts and reads PDF tables) gave 34 matches out of 37. A second reading of 50 random forecast cards found the opening quote right in 43. A checked quote can still back a wrong label (3 of 37).</p></dd></div>
         <div class="row knob"><dt>To get fewer false alarms / fewer misses</dt><dd>
           <p><b>Fewer false alarms:</b> also require a year in the quote. A quote with no year caused wrong cards. Cost: some true dates are dropped.</p>
           <p><b>Fewer misses:</b> use the second page reader for pages that need scripts. Cost: slower, and markup is stripped from both sides before comparing.</p></dd></div>
@@ -139,10 +139,10 @@ header { display: grid; gap: 16px; }
         <div class="row"><dt>When we see</dt><dd><p>A finished tender, and a public page that was the first sign of why it was bought: a grant, a building, an old deal ending, a plan.</p></dd></div>
         <div class="row"><dt>We say</dt><dd><p>That kind of page joins the source list only if a machine can fetch it, it shows a date, its quotes pass rule 1, and it came before the tender often enough.</p></dd></div>
         <div class="row"><dt>Because</dt><dd><p>A source we cannot re-run or date cannot be traced by a judge.</p></dd></div>
-        <div class="row tested"><dt>Tested</dt><dd><span class="lamp y"><i></i><span>Yellow: development numbers</span></span><p>Walking back from 90 grant-funded tenders, 45 passed the rule and 27 stayed clean after a hand check. The grant was public a median 350 days before the call. A model standing in for the hand check agreed 83 of 114 times against a 90% bar: it failed, so people still do that step.</p></dd></div>
+        <div class="row tested"><dt>Tested</dt><dd><span class="lamp y"><i></i><span>Yellow: development numbers</span></span><p>Walking back from 90 grant-funded tenders, 45 passed the rule and 27 stayed clean after a second reading. The grant was public a median 350 days before the call. A cheaper model standing in for that second reading agreed 83 of 114 times against a 90% bar: it failed, so the second reading stays.</p></dd></div>
         <div class="row knob"><dt>To get fewer false alarms / fewer misses</dt><dd>
-          <p><b>Fewer false alarms:</b> keep the hand check on every accepted trace. Cost: it is the slow step and does not scale to 1,000 clients.</p>
-          <p><b>Fewer misses:</b> add the page reader that runs scripts. It lifted traced tenders from 18 to 27 of 120. Cost: more pages to check by hand.</p></dd></div>
+          <p><b>Fewer false alarms:</b> keep the second reading on every accepted trace. Cost: it is the slow step and does not scale to 1,000 clients.</p>
+          <p><b>Fewer misses:</b> add the page reader that runs scripts. It lifted traced tenders from 18 to 27 of 120. Cost: more pages to read a second time.</p></dd></div>
         <div class="row"><dt>Where it lives</dt><dd><p class="where">sources/README.md (section 3) · sources/registry.yaml · sources/results/money_traceback.md</p></dd></div>
       </dl>
     </article>
@@ -253,7 +253,7 @@ header { display: grid; gap: 16px; }
         <div class="row"><dt>Because</dt><dd><p>So nobody can pick the winners afterwards.</p></dd></div>
         <div class="row tested"><dt>Tested</dt><dd><span class="lamp y"><i></i><span>Yellow: not yet scored</span></span><p>255 forecasts written on 29 Nov (Finland 101, Sweden 49, Norway 42, Croatia 63). All open. Club orders with no public notice are marked "cannot be scored from notices", not as misses.</p></dd></div>
         <div class="row knob"><dt>To get fewer false alarms / fewer misses</dt><dd>
-          <p><b>Fewer false alarms:</b> publish only cards whose opening date is confirmed on a public page (right in 43 of 50 by hand). Cost: fewer forecasts. A filter for the other 7 failed its test.</p>
+          <p><b>Fewer false alarms:</b> publish only cards whose opening date is confirmed on a public page (right in 43 of 50 on a second reading). Cost: fewer forecasts. A filter for the other 7 failed its test.</p>
           <p><b>Fewer misses:</b> match notices by full-text search as well as building name. Cost: wrong matches; a person may reject one, never change the rule.</p></dd></div>
         <div class="row"><dt>Where it lives</dt><dd><p class="where">forecasts/ledger.py · forecasts/ledger.json · forecasts/FORWARD.md</p></dd></div>
       </dl>
