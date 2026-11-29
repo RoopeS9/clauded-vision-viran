@@ -112,7 +112,7 @@ Made 29 Nov 2026 by `python -m forecasts.forward population|verify|cards`, no ha
   information, one day inside v2; the call itself 10.3), Koivupuhto school 16.0 (outside v2, inside the earlier window), Hyllykallio
   daycare 19.4 (the call names "Päiväkoti Helmi"; whether that is this building is not checked), Lintuviita school 23.2 (outside both).
   Not a test (nothing was fixed for these before the run), but a reminder that some buyers shop more than a year ahead.
-- One card is already a pitch forecast: "Lastenpsykiatrian sairaalakoulun" is OYS's L-building (Pohde), card 3 in `FORECASTS.md`;
+- One card is already a pitch forecast: "Lastenpsykiatrian sairaalakoulun" is OYS's L-building (Pohde), the OYS card in `FORECASTS.md`;
   the forward list found it on its own, with a different source ("Uudisrakennus on tarkoitus ottaa käyttöön syksyllä 2027.").
 - **A filter for those misses, tested (not adopted):** fitted on the 30 above and committed before a second random sample of 20 was
   labelled (`forecasts/forward_filter.py`, labels in `forward_handcheck.json`). On the 20: right 19 of 20 without the filter, 18 of 19
