@@ -1,5 +1,8 @@
 # Handoff: Win before the tender drops (Viran challenge)
 
+> **Morning of 29 Nov:** numbers to lift and the actions only the team can take are in [`NIGHT_RESULTS.md`](NIGHT_RESULTS.md) (plain sentence, n, frozen vs development, source, check for every result).
+
+
 State on 28 Nov 2026, evening, Prompt Strategy Hackathon (`hackathon-05`). Submission is **strict: Sun 29 Nov, 15:00 Helsinki**, then a 5–10 min demo with Viran's judges.
 
 ## What we're building, in one line
