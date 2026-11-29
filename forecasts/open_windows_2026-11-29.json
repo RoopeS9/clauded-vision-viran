@@ -1,0 +1,1089 @@
+[
+ {
+  "unit_id": "helsingin_paivakoti_kannelmaki_5a86",
+  "building": "Päiväkoti kannelmäki",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "made_on": "2026-11-29",
+  "completion": "2027-05-15",
+  "quote": "Päiväkoti Kannelmäen perusparannus on arvioitu valmistuvan 5/2027.",
+  "source_url": "https://paatokset.hel.fi/fi/asia/hel-2026-013767",
+  "evidence_run": "trun_eb6e96ee161b44cda0bd6101858e2887",
+  "window_v2": [
+   "2026-05-15",
+   "2027-05-15"
+  ],
+  "light_v2": "green",
+  "excluded_used_for_v2": false,
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy.",
+  "clubs": [
+   {
+    "scope": "own",
+    "owner": "Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala",
+    "kind": "FRAMEWORK",
+    "title": "Erityisasumisen kalusteet",
+    "expires": "2028-05-31",
+    "holders": [
+     "Isku Spaces Oy",
+     "Modeo Oy",
+     "Junet Oy",
+     "Kuopion Woodi Oy"
+    ],
+    "used": [
+     "own",
+     "named",
+     "past_calloff"
+    ]
+   },
+   {
+    "scope": "own",
+    "owner": "Helsingin kaupunki",
+    "kind": "FRAMEWORK",
+    "title": "Toimisto- ja julkitilakalusteet",
+    "expires": "2028-09-18",
+    "holders": [],
+    "used": [
+     "own",
+     "named"
+    ]
+   },
+   {
+    "scope": "own",
+    "owner": "Helsingin kaupunki",
+    "kind": "FRAMEWORK",
+    "title": "Varastokalusteet",
+    "expires": "2028-11-28",
+    "holders": [],
+    "used": [
+     "own",
+     "named"
+    ]
+   },
+   {
+    "scope": "own",
+    "owner": "Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala",
+    "kind": "FRAMEWORK",
+    "title": "Sairaalakalusteet",
+    "expires": "2029-05-04",
+    "holders": [
+     "Medihealth Oy",
+     "Lojer Oy",
+     "Respecta Oy",
+     "Algol Trehab Oy"
+    ],
+    "used": [
+     "own",
+     "named",
+     "past_calloff"
+    ]
+   }
+  ],
+  "club_terms": {
+   "status": "awarded",
+   "quotes": [
+    "Sopimuskauden aikana Tilaaja kilpailuttaa hankinnat kevennetyllä kilpailutuksella (minikilpailutus) puitejärjestelyyn kyseiselle osa-alueelle valittujen toimittajien kesken, mikäli hankittavan kokonaisuuden arvioitu arvo on vähintään 60 000 euroa/osa-alue.",
+    "Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.",
+    "Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella."
+   ],
+   "source": "https://www.hankintailmoitukset.fi/fi/public/procedure/30386/enotice/52809/"
+  },
+  "tokens": [
+   "kannelmä"
+  ],
+  "same_day_check": {
+   "run_at_utc": "2026-11-29T02:17+00:00",
+   "hilma": {
+    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['0201256-6'], published 2025-05-15..2026-11-29",
+    "n": 6,
+    "naming_project": [],
+    "hits": [
+     {
+      "date": "2026-07-01",
+      "type": "ContractAwardNotices",
+      "title": "Erityisasumisen kalusteet",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/30386/enotice/52809/",
+      "names_project": false
+     },
+     {
+      "date": "2026-04-03",
+      "type": "ContractNotices",
+      "title": "Erityisasumisen kalusteet",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/30386/enotice/45552/",
+      "names_project": false
+     },
+     {
+      "date": "2026-01-23",
+      "type": "ContractAwardNotices",
+      "title": "Kasvatuksen ja koulutuksen toimialan kohteille hankittavien irtokalusteiden puitejärjestely",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/21164/enotice/38819/",
+      "names_project": false
+     },
+     {
+      "date": "2025-12-18",
+      "type": "ContractAwardNotices",
+      "title": "Laakson yhteissairaala - [Luokka 1] Toimitilakalusteet 2021–2025 (DPS) - Laakson sairaalan päärakennuksen toimisto- ja y",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/24571/enotice/36630/",
+      "names_project": false
+     },
+     {
+      "date": "2025-11-06",
+      "type": "ContractNotices",
+      "title": "Kasvatuksen ja koulutuksen toimialan kohteille hankittavien irtokalusteiden puitejärjestely",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/21164/enotice/33394/",
+      "names_project": false
+     },
+     {
+      "date": "2025-06-26",
+      "type": "ContractAwardNotices",
+      "title": "Sairaalakalusteet",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15195/enotice/26706/",
+      "names_project": false
+     }
+    ]
+   },
+   "ted": {
+    "query": "buyer-name ~ \"Helsingin kaupunki, kaupunkiympäristön toimiala\" AND classification-cpv IN (39000000) AND publication-date >= 20250515",
+    "n": 10,
+    "naming_project": [],
+    "hits": [
+     {
+      "pub": "593656-2025",
+      "date": "2025-09-11",
+      "type": "can-standard",
+      "title": "{\"hun\": \"Finnország – Kukák – KESKEYTYSILMOITUS: Kaupunkiympäristön toimialan yleisten alueiden tuhka-astioiden hankinta\", \"lav\": \"Somija – Atkritumu tvertnes –",
+      "buyers": [
+       "Helsingin kaupunki, kaupunkiympäristön toimiala"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "597999-2025",
+      "date": "2025-09-12",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Műpázsit – Tekonurmikenttien pinnoitteet, dynaaminen hankintajärjestelmä / The dynamic purchasing system for artificial turf coatings\", \"l",
+      "buyers": [
+       "Helsingin kaupunki, kaupunkiympäristön toimiala"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "812063-2025",
+      "date": "2025-12-08",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Kukák – Kaupunkiympäristön toimialan yleisten alueiden tuhka-astioiden hankinta\", \"lav\": \"Somija – Atkritumu tvertnes – Kaupunkiympäristön",
+      "buyers": [
+       "Helsingin kaupunki, kaupunkiympäristön toimiala"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "346146-2026",
+      "date": "2026-05-20",
+      "type": "can-standard",
+      "title": "{\"hun\": \"Finnország – Műpázsit – Sisäinen kilpailutus (DPS): Viikinkentän tekonurmipinnoite\", \"lav\": \"Somija – Mākslīgais mauriņš – Sisäinen kilpailutus (DPS): ",
+      "buyers": [
+       "Helsingin kaupunki, kaupunkiympäristön toimiala"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "351683-2026",
+      "date": "2026-05-22",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Kukák – Kaupunkiympäristön pakkaavat roska-astiat\", \"lav\": \"Somija – Atkritumu tvertnes – Kaupunkiympäristön pakkaavat roska-astiat\", \"swe",
+      "buyers": [
+       "Helsingin kaupunki, kaupunkiympäristön toimiala"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "406935-2026",
+      "date": "2026-06-15",
+      "type": "can-standard",
+      "title": "{\"hun\": \"Finnország – Kukák – KESKEYTYSILMOITUS: Kaupunkiympäristön pakkaavat roska-astiat\", \"lav\": \"Somija – Atkritumu tvertnes – KESKEYTYSILMOITUS: Kaupunkiym",
+      "buyers": [
+       "Helsingin kaupunki, kaupunkiympäristön toimiala"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "730466-2026",
+      "date": "2026-10-22",
+      "type": "pin-only",
+      "title": "{\"hun\": \"Finnország – Műpázsit – Markkinavuoropuhelukutsu, Tekonurmipinnoitteiden puitejärjestely 2027-2028\", \"lav\": \"Somija – Mākslīgais mauriņš – Markkinavuor",
+      "buyers": [
+       "Helsingin kaupunki, kaupunkiympäristön toimiala"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "735689-2026",
+      "date": "2026-10-23",
+      "type": "pin-only",
+      "title": "{\"hun\": \"Finnország – Műpázsit – Markkinavuoropuhelukutsu, Tekonurmipinnoitteiden puitejärjestely 2027-2028\", \"lav\": \"Somija – Mākslīgais mauriņš – Markkinavuor",
+      "buyers": [
+       "Helsingin kaupunki, kaupunkiympäristön toimiala"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "744201-2026",
+      "date": "2026-10-27",
+      "type": "pin-only",
+      "title": "{\"hun\": \"Finnország – Műpázsit – Markkinavuoropuhelukutsu, Tekonurmipinnoitteiden puitejärjestely 2027-2028\", \"lav\": \"Somija – Mākslīgais mauriņš – Markkinavuor",
+      "buyers": [
+       "Helsingin kaupunki, kaupunkiympäristön toimiala"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "771960-2026",
+      "date": "2026-11-06",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Hulladék- és szeméttároló konténerek és kukák – Puitejärjestely: Helsingin ulkotilan roska- ja tuhka-astiat\", \"lav\": \"Somija – Atkritumu k",
+      "buyers": [
+       "Helsingin kaupunki, kaupunkiympäristön toimiala",
+       "Helsingin kaupungin rakentamispalveluliikelaitos Stara",
+       "Helsingin kaupunki, kulttuuri ja vapaa-ajan toimiala"
+      ],
+      "names_project": false
+     }
+    ]
+   }
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "helsingin_paivakoti_tuuli_5812",
+  "building": "Päiväkoti tuuli",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "made_on": "2026-11-29",
+  "completion": "2027-01-15",
+  "quote": "Uusi päiväkoti Tuuli valmistuu Pikku Huopalahteen osoitteeseen Jasmiinikuja 3 tämän vuoden aikana ja siirrymme uuteen rakennukseen tammikuun 2027 alussa.",
+  "source_url": "https://www.hel.fi/fi/kasvatus-ja-koulutus/paivakoti-tuuli",
+  "evidence_run": "trun_eb6e96ee161b44cd996a5a8abcb43b95",
+  "window_v2": [
+   "2026-01-15",
+   "2027-01-15"
+  ],
+  "light_v2": "green",
+  "excluded_used_for_v2": true,
+  "status": "excluded (used to fit or test window v2)"
+ },
+ {
+  "unit_id": "jokilaaksojen_jokilaaksojen_koulutuskuntayhtyman_2e13",
+  "building": "Jokilaaksojen koulutuskuntayhtymän",
+  "type": "school",
+  "buyer": "Jokilaaksojen koulutuskuntayhtymä",
+  "business_ids": [
+   "0210010-1"
+  ],
+  "made_on": "2026-11-29",
+  "completion": "2026-12-15",
+  "quote": "Aikataulutavoite projektissa on saada uusi päärakennus valmiiksi vuoden 2026 loppuun mennessä.",
+  "source_url": "https://jedu.fi/jedun-kalajoen-yksikon-uusi-paarakennus-valmistuu-kovaa-vauhtia",
+  "evidence_run": "trun_eb6e96ee161b44cda81531edda2421d1",
+  "window_v2": [
+   "2025-12-15",
+   "2026-12-15"
+  ],
+  "light_v2": "green",
+  "excluded_used_for_v2": false,
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (3 calls, 0 own awards), latest 2026-11-18: JEDU Kalajoen uuden päärakennuksen ammattikeittiön keittiölaitteet ja -kalusteet",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "clubs": [
+   {
+    "scope": "central",
+    "owner": "Monetra Oulu Oy",
+    "kind": "FRAMEWORK",
+    "title": "Irtokalusteiden hankinta",
+    "expires": "2026-11-30",
+    "holders": [
+     "Tevella Oy",
+     "Kuopion Woodi Oy",
+     "Lekolar-Printel Oy",
+     "Isku Interior Oy",
+     "DUO Interior Oy",
+     "Modeo Oy",
+     "Martela Oyj",
+     "Framery oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Oppimistilojen kalusteet",
+    "expires": "2026-11-30",
+    "holders": [
+     "Isku Interior Oy",
+     "Martela Oyj",
+     "Lekolar-Printel Oy",
+     "Tevella Oy",
+     "Arvo Piiroinen Oy",
+     "Input interior Oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Lastenkalusteet",
+    "expires": "2026-12-31",
+    "holders": [
+     "Kuopion Woodi Oy",
+     "ABA Skol Oy",
+     "Tevella Oy",
+     "Lekolar-Printel Oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "hoivakalusteet",
+    "expires": "2026-12-31",
+    "holders": [
+     "Oiva ratkaisut Oy",
+     "Kuopion Woodi Oy",
+     "Junet Oy",
+     "kalustemyynti pekka ali-tolppa ky"
+    ],
+    "used": []
+   }
+  ],
+  "tokens": [
+   "jokila"
+  ],
+  "same_day_check": {
+   "run_at_utc": "2026-11-29T02:17+00:00",
+   "hilma": {
+    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['0210010-1'], published 2024-12-15..2026-11-29",
+    "n": 4,
+    "naming_project": [
+     {
+      "date": "2026-11-03",
+      "type": "PriorInformationNotices",
+      "title": "Tietopyyntö/markkinakartoitus Ammattikeittiölaitteiden ja -kalusteiden hankinta",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/39493/enotice/61075/",
+      "names_project": true
+     },
+     {
+      "date": "2026-02-27",
+      "type": "ContractNotices",
+      "title": "Jokilaaksojen koulutuskuntayhtymä, Ylivieskan kampuksen  Vierimaantie 7 kalusteet",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/28277/enotice/42422/",
+      "names_project": true
+     },
+     {
+      "date": "2026-01-12",
+      "type": "ContractNotices",
+      "title": "Jokilaaksojen koulutuskuntayhtymä, Ylivieskan kampuksen Vierimaantie 7 kalusteet",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/25306/enotice/37889/",
+      "names_project": true
+     }
+    ],
+    "hits": [
+     {
+      "date": "2026-11-18",
+      "type": "ContractNotices",
+      "title": "JEDU Kalajoen uuden päärakennuksen ammattikeittiön keittiölaitteet ja -kalusteet",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/40387/enotice/62330/",
+      "names_project": false
+     },
+     {
+      "date": "2026-11-03",
+      "type": "PriorInformationNotices",
+      "title": "Tietopyyntö/markkinakartoitus Ammattikeittiölaitteiden ja -kalusteiden hankinta",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/39493/enotice/61075/",
+      "names_project": true
+     },
+     {
+      "date": "2026-02-27",
+      "type": "ContractNotices",
+      "title": "Jokilaaksojen koulutuskuntayhtymä, Ylivieskan kampuksen  Vierimaantie 7 kalusteet",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/28277/enotice/42422/",
+      "names_project": true
+     },
+     {
+      "date": "2026-01-12",
+      "type": "ContractNotices",
+      "title": "Jokilaaksojen koulutuskuntayhtymä, Ylivieskan kampuksen Vierimaantie 7 kalusteet",
+      "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/25306/enotice/37889/",
+      "names_project": true
+     }
+    ]
+   },
+   "ted": {
+    "query": "buyer-name ~ \"Jokilaaksojen koulutuskuntayhtymä\" AND classification-cpv IN (39000000) AND publication-date >= 20241215",
+    "n": 1,
+    "naming_project": [],
+    "hits": [
+     {
+      "pub": "800700-2026",
+      "date": "2026-11-18",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Ipari konyhai berendezések – JEDU Kalajoen uuden päärakennuksen ammattikeittiön keittiölaitteet ja -kalusteet\", \"lav\": \"Somija – Rūpniecis",
+      "buyers": [
+       "Jokilaaksojen koulutuskuntayhtymä"
+      ],
+      "names_project": false
+     }
+    ]
+   }
+  },
+  "status": "already published",
+  "first_named_notice": {
+   "date": "2026-01-12",
+   "type": "ContractNotices",
+   "title": "Jokilaaksojen koulutuskuntayhtymä, Ylivieskan kampuksen Vierimaantie 7 kalusteet",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/25306/enotice/37889/",
+   "names_project": true,
+   "inside_v2": true
+  }
+ },
+ {
+  "unit_id": "kaarinan_kaarinan_lukion_f4f4",
+  "building": "Kaarinan lukion",
+  "type": "school",
+  "buyer": "Kaarinan kaupunki",
+  "business_ids": [
+   "0133226-9"
+  ],
+  "made_on": "2026-11-29",
+  "completion": "2027-08-15",
+  "quote": "Koulutyö korjatussa lukiorakennuksessa alkaa arviolta syyslukukaudella 2027.",
+  "source_url": "https://kaarina.fi/fi/asuminen-ja-ymparisto/rakentaminen/kaupunki-rakentaa",
+  "evidence_run": "trun_eb6e96ee161b44cd9768f83bd15b9f6d",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "excluded_used_for_v2": true,
+  "status": "excluded (used to fit or test window v2)"
+ },
+ {
+  "unit_id": "naantalin_kalevanniemen_kampus_ecbb",
+  "building": "Kalevanniemen kampus",
+  "type": "school",
+  "buyer": "Naantalin kaupunki",
+  "business_ids": [
+   "0135457-2"
+  ],
+  "made_on": "2026-11-29",
+  "completion": "2026-12-15",
+  "quote": "Rakennuskannan arvioidaan olevan valmiina ja käytössä 12/2026.",
+  "source_url": "https://www.naantali.fi/sites/default/files/media/file/Osavuosikatsaus%201-6_2026%20Naantalin%20kaupunki.pdf",
+  "evidence_run": "trun_eb6e96ee161b44cdaa35f7e64cd80ede",
+  "window_v2": [
+   "2025-12-15",
+   "2026-12-15"
+  ],
+  "light_v2": "green",
+  "excluded_used_for_v2": false,
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (4 calls, 0 own awards), latest 2023-01-31: Luonnonmaan perhetalon varhaiskasvatuksen kalusteet",
+  "coverage": "Covered by Naantalin kaupunki's framework \"Varhaiskasvatuksen kalusteet ja tekstiilit\", expires 2027-12-14; holders not published.",
+  "clubs": [
+   {
+    "scope": "own",
+    "owner": "Naantalin kaupunki",
+    "kind": "FRAMEWORK",
+    "title": "Varhaiskasvatuksen kalusteet ja tekstiilit",
+    "expires": "2027-12-14",
+    "holders": [],
+    "used": [
+     "own",
+     "named"
+    ]
+   },
+   {
+    "scope": "central",
+    "owner": "Monetra Oulu Oy",
+    "kind": "FRAMEWORK",
+    "title": "Irtokalusteiden hankinta",
+    "expires": "2026-11-30",
+    "holders": [
+     "Tevella Oy",
+     "Kuopion Woodi Oy",
+     "Lekolar-Printel Oy",
+     "Isku Interior Oy",
+     "DUO Interior Oy",
+     "Modeo Oy",
+     "Martela Oyj",
+     "Framery oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Oppimistilojen kalusteet",
+    "expires": "2026-11-30",
+    "holders": [
+     "Isku Interior Oy",
+     "Martela Oyj",
+     "Lekolar-Printel Oy",
+     "Tevella Oy",
+     "Arvo Piiroinen Oy",
+     "Input interior Oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Lastenkalusteet",
+    "expires": "2026-12-31",
+    "holders": [
+     "Kuopion Woodi Oy",
+     "ABA Skol Oy",
+     "Tevella Oy",
+     "Lekolar-Printel Oy"
+    ],
+    "used": []
+   }
+  ],
+  "club_terms": {
+   "status": "old notices only (no eForms XML)",
+   "quotes": [],
+   "source": null
+  },
+  "tokens": [
+   "kalevanniem"
+  ],
+  "same_day_check": {
+   "run_at_utc": "2026-11-29T02:17+00:00",
+   "hilma": {
+    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['0135457-2'], published 2024-12-15..2026-11-29",
+    "n": 0,
+    "naming_project": [],
+    "hits": []
+   },
+   "ted": {
+    "query": "buyer-name ~ \"Naantalin kaupunki\" AND classification-cpv IN (39000000) AND publication-date >= 20241215",
+    "n": 18,
+    "naming_project": [],
+    "hits": [
+     {
+      "pub": "783164-2024",
+      "date": "2024-12-20",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Bútorok (beleértve irodai bútorok), lakberendezési cikkek, háztartási berendezések (kivéve világítás) és tisztítótermékek – Kalusteiden ha",
+      "buyers": [
+       "Turun kaupunki",
+       "Nousiaisten kunta",
+       "Oripään kunta",
+       "Pöytyän kunta",
+       "Turun ammattikorkeakoulu Oy",
+       "Salon kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "35982-2025",
+      "date": "2025-01-17",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Bútorok (beleértve irodai bútorok), lakberendezési cikkek, háztartási berendezések (kivéve világítás) és tisztítótermékek – Kalusteiden ha",
+      "buyers": [
+       "Turun kaupunki",
+       "Nousiaisten kunta",
+       "Oripään kunta",
+       "Pöytyän kunta",
+       "Turun ammattikorkeakoulu Oy",
+       "Salon kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "195745-2025",
+      "date": "2025-03-26",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Bútorok (beleértve irodai bútorok), lakberendezési cikkek, háztartási berendezések (kivéve világítás) és tisztítótermékek – Varhaiskasvatu",
+      "buyers": [
+       "Turun kaupunki",
+       "Nousiaisten kunta",
+       "Oripään kunta",
+       "Pöytyän kunta",
+       "Salon kaupunki",
+       "Turun Taito-Kampus Oy"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "207288-2025",
+      "date": "2025-04-01",
+      "type": "can-standard",
+      "title": "{\"hun\": \"Finnország – Bútorok (beleértve irodai bútorok), lakberendezési cikkek, háztartási berendezések (kivéve világítás) és tisztítótermékek – Kalusteiden ha",
+      "buyers": [
+       "Turun kaupunki",
+       "Nousiaisten kunta",
+       "Oripään kunta",
+       "Pöytyän kunta",
+       "Turun ammattikorkeakoulu Oy",
+       "Salon kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "578579-2025",
+      "date": "2025-09-04",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Takarítási szolgáltatások – Vaihtomatto-, käsipyyhe- ja hygieniapalvelut\", \"lav\": \"Somija – Uzkopšanas pakalpojumi – Vaihtomatto-, käsipyy",
+      "buyers": [
+       "Numera Palvelut Oy",
+       "Auran kunta",
+       "Espoon kaupunki",
+       "Eurajoen kunta",
+       "Hamina-asunnot Oy",
+       "Haminan kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "683616-2025",
+      "date": "2025-10-17",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Irodai kellékek – Toimisto-, koulu- ja askartelutarvikkeet ja langat\", \"lav\": \"Somija – Biroja piederumi – Toimisto-, koulu- ja askartelut",
+      "buyers": [
+       "Turun kaupunki",
+       "Paimion kaupunki",
+       "Maskun kunta",
+       "Mynämäen kunta",
+       "Nousiaisten kunta",
+       "Raision kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "722437-2025",
+      "date": "2025-10-31",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Irodai kellékek – Toimisto-, koulu- ja askartelutarvikkeet ja langat\", \"lav\": \"Somija – Biroja piederumi – Toimisto-, koulu- ja askartelut",
+      "buyers": [
+       "Turun kaupunki",
+       "Paimion kaupunki",
+       "Maskun kunta",
+       "Mynämäen kunta",
+       "Nousiaisten kunta",
+       "Raision kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "755181-2025",
+      "date": "2025-11-14",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Irodai kellékek – Toimisto-, koulu- ja askartelutarvikkeet ja langat\", \"lav\": \"Somija – Biroja piederumi – Toimisto-, koulu- ja askartelut",
+      "buyers": [
+       "Turun kaupunki",
+       "Paimion kaupunki",
+       "Maskun kunta",
+       "Mynämäen kunta",
+       "Nousiaisten kunta",
+       "Raision kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "766306-2025",
+      "date": "2025-11-19",
+      "type": "can-standard",
+      "title": "{\"hun\": \"Finnország – Takarítási szolgáltatások – Vaihtomatto-, käsipyyhe- ja hygieniapalvelut\", \"lav\": \"Somija – Uzkopšanas pakalpojumi – Vaihtomatto-, käsipyy",
+      "buyers": [
+       "Numera Palvelut Oy",
+       "Auran kunta",
+       "Espoon kaupunki",
+       "Eurajoen kunta",
+       "Hamina-asunnot Oy",
+       "Haminan kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "180039-2026",
+      "date": "2026-03-16",
+      "type": "can-standard",
+      "title": "{\"hun\": \"Finnország – Irodai kellékek – Toimisto-, koulu- ja askartelutarvikkeet ja langat\", \"lav\": \"Somija – Biroja piederumi – Toimisto-, koulu- ja askartelut",
+      "buyers": [
+       "Turun kaupunki",
+       "Paimion kaupunki",
+       "Maskun kunta",
+       "Mynämäen kunta",
+       "Nousiaisten kunta",
+       "Raision kaupunki"
+      ],
+      "names_project": false
+     }
+    ]
+   }
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "suupohjan_kauhajoen_lukion_e2ba",
+  "building": "Kauhajoen lukion",
+  "type": "school",
+  "buyer": "Suupohjan koulutuskuntayhtymä",
+  "business_ids": [
+   "0973712-1"
+  ],
+  "made_on": "2026-11-29",
+  "completion": "2027-09-15",
+  "quote": "Tällä hetkellä eletään vielä työmaan keskellä, mutta jo syksyllä 2027 lukiolaiset pääsevät aloittamaan upeissa, uusissa tiloissa!",
+  "source_url": "https://www.facebook.com/vuoksi.fi/videos/t%C3%A4n%C3%A4%C3%A4n-oli-t%C3%A4ydellinen-syksyinen-p%C3%A4iv%C3%A4-tallentaa-droneotoksia-kauhajoen-kehittyv/2653073211857964/",
+  "evidence_run": "trun_eb6e96ee161b44cd936d81d16e624731",
+  "window_v2": [
+   "2026-09-15",
+   "2027-09-15"
+  ],
+  "light_v2": "green",
+  "excluded_used_for_v2": false,
+  "route_v3": "DPS",
+  "route_v3_why": "own active dps 'Kalustetarjouspyyntö Suupohjan koulutus- ja työllisyyskuntayhtymä maatalousoppil' (2025-06-13..2029-06-13)",
+  "coverage": "Covered by Suupohjan koulutuskuntayhtymä's dynamic purchasing system \"Kalustetarjouspyyntö Suupohjan koulutus- ja työllisyyskuntayhtymä maatalousoppil\", expires 2029-06-13; holders not published.",
+  "clubs": [
+   {
+    "scope": "own",
+    "owner": "Suupohjan koulutuskuntayhtymä",
+    "kind": "DPS",
+    "title": "Kalustetarjouspyyntö Suupohjan koulutus- ja työllisyyskuntayhtymä maatalousoppilaitos, päärakennus",
+    "expires": "2029-06-13",
+    "holders": [],
+    "used": [
+     "own"
+    ]
+   },
+   {
+    "scope": "central",
+    "owner": "Monetra Oulu Oy",
+    "kind": "FRAMEWORK",
+    "title": "Irtokalusteiden hankinta",
+    "expires": "2026-11-30",
+    "holders": [
+     "Tevella Oy",
+     "Kuopion Woodi Oy",
+     "Lekolar-Printel Oy",
+     "Isku Interior Oy",
+     "DUO Interior Oy",
+     "Modeo Oy",
+     "Martela Oyj",
+     "Framery oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Oppimistilojen kalusteet",
+    "expires": "2026-11-30",
+    "holders": [
+     "Isku Interior Oy",
+     "Martela Oyj",
+     "Lekolar-Printel Oy",
+     "Tevella Oy",
+     "Arvo Piiroinen Oy",
+     "Input interior Oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Lastenkalusteet",
+    "expires": "2026-12-31",
+    "holders": [
+     "Kuopion Woodi Oy",
+     "ABA Skol Oy",
+     "Tevella Oy",
+     "Lekolar-Printel Oy"
+    ],
+    "used": []
+   }
+  ],
+  "tokens": [
+   "kauhajo"
+  ],
+  "same_day_check": {
+   "run_at_utc": "2026-11-29T02:17+00:00",
+   "hilma": {
+    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['0973712-1'], published 2025-09-15..2026-11-29",
+    "n": 0,
+    "naming_project": [],
+    "hits": []
+   },
+   "ted": {
+    "query": "buyer-name ~ \"Suupohjan koulutuskuntayhtymä\" AND classification-cpv IN (39000000) AND publication-date >= 20250915",
+    "n": 0,
+    "naming_project": [],
+    "hits": []
+   }
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "teuvan_teuvan_kirjastorakennuksen_a2ef",
+  "building": "Teuvan kirjastorakennuksen",
+  "type": "library",
+  "buyer": "Teuvan kunta",
+  "business_ids": [
+   "0182734-1"
+  ],
+  "made_on": "2026-11-29",
+  "completion": "2026-11-30",
+  "quote": "Uusi kirjasto avautuu maanantaina 30.11.2026, klo 12.00",
+  "source_url": "https://teuva.fi/teuvan-uusi-kirjasto",
+  "evidence_run": "trun_eb6e96ee161b44cda2c07b013337f9bb",
+  "window_v2": [
+   "2025-11-30",
+   "2026-11-30"
+  ],
+  "light_v2": "green",
+  "excluded_used_for_v2": true,
+  "status": "excluded (used to fit or test window v2)"
+ },
+ {
+  "unit_id": "vantaan_kivimaen_koulu_2a35",
+  "building": "Kivimäen koulu",
+  "type": "school",
+  "buyer": "Vantaan kaupunki",
+  "business_ids": [
+   "0124610-9"
+  ],
+  "made_on": "2026-11-29",
+  "completion": "2027-01-15",
+  "quote": "Korjatut tilat on tarkoitus ottaa käyttöön vuoden 2027 alkaessa.",
+  "source_url": "https://www.vantaa.fi/fi/ajankohtaista/uutinen/vantaa-investoi-kouluihin-hyvat-tilat-oppilaille",
+  "evidence_run": "trun_eb6e96ee161b44cda21203bcdffe7767",
+  "window_v2": [
+   "2026-01-15",
+   "2027-01-15"
+  ],
+  "light_v2": "green",
+  "excluded_used_for_v2": false,
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (9 calls, 1 own awards), latest 2023-11-22: Vantaan kaupungin kirjastokalusteiden hankinta",
+  "coverage": "Covered by Vantaan kaupunki's framework \"Vantaan kaupungin kirjastokalusteiden hankinta\", expires 2027-04-14; holders F-inno Oy, Espoon Kaluste ja Rakennus Oy  Studiokaluste.",
+  "clubs": [
+   {
+    "scope": "own",
+    "owner": "Vantaan kaupunki",
+    "kind": "FRAMEWORK",
+    "title": "Vantaan kaupungin kirjastokalusteiden hankinta",
+    "expires": "2027-04-14",
+    "holders": [
+     "F-inno Oy",
+     "Espoon Kaluste ja Rakennus Oy  Studiokaluste"
+    ],
+    "used": [
+     "own",
+     "named",
+     "past_calloff"
+    ]
+   },
+   {
+    "scope": "own",
+    "owner": "Vantaan kaupunki",
+    "kind": "FRAMEWORK",
+    "title": "Irtokalusteiden hankinta Vantaan ja Kauniaisten kaupungeille",
+    "expires": "2028-08-20",
+    "holders": [],
+    "used": [
+     "own",
+     "named"
+    ]
+   },
+   {
+    "scope": "central",
+    "owner": "Monetra Oulu Oy",
+    "kind": "FRAMEWORK",
+    "title": "Irtokalusteiden hankinta",
+    "expires": "2026-11-30",
+    "holders": [
+     "Tevella Oy",
+     "Kuopion Woodi Oy",
+     "Lekolar-Printel Oy",
+     "Isku Interior Oy",
+     "DUO Interior Oy",
+     "Modeo Oy",
+     "Martela Oyj",
+     "Framery oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Oppimistilojen kalusteet",
+    "expires": "2026-11-30",
+    "holders": [
+     "Isku Interior Oy",
+     "Martela Oyj",
+     "Lekolar-Printel Oy",
+     "Tevella Oy",
+     "Arvo Piiroinen Oy",
+     "Input interior Oy"
+    ],
+    "used": []
+   }
+  ],
+  "club_terms": {
+   "status": "awarded",
+   "quotes": [
+    "Sopimuskausi on kaksi (2) vuotta, jonka jälkeen Tilaajalla on mahdollisuus kahteen (2) optiovuoteen, yksi (1) vuosi kerrallaan.",
+    "Hankintayksikkö ei sitoudu tarjouspyyntöasiakirjoissa esitettyihin euromääräisiin arvioihin tai tiettyihin hankintamääriin sopimuskaudella.",
+    "Tilaaja varaa oikeuden jatkaa sopimuskautta kahdella (2) yhden (1) vuoden mittaisella optiolla yksi vuosi kerrallaan."
+   ],
+   "source": "https://www.hankintailmoitukset.fi/fi/public/procedure/1899/enotice/2176/"
+  },
+  "tokens": [
+   "kivimä"
+  ],
+  "same_day_check": {
+   "run_at_utc": "2026-11-29T02:17+00:00",
+   "hilma": {
+    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['0124610-9'], published 2025-01-15..2026-11-29",
+    "n": 0,
+    "naming_project": [],
+    "hits": []
+   },
+   "ted": {
+    "query": "buyer-name ~ \"Vantaan kaupunki\" AND classification-cpv IN (39000000) AND publication-date >= 20250115",
+    "n": 20,
+    "naming_project": [],
+    "hits": [
+     {
+      "pub": "418760-2025",
+      "date": "2025-06-30",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Oktatási kellékek – Luonnontieteiden opetusvälineiden hankinta Vantaan ja Kauniaisten kaupungeille\", \"lav\": \"Somija – Mācību materiāli – L",
+      "buyers": [
+       "Vantaan kaupunki",
+       "Kauniaisten kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "584507-2025",
+      "date": "2025-09-08",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Oktatási kellékek – Luonnontieteiden opetusvälineiden hankinta Vantaan ja Kauniaisten kaupungeille\", \"lav\": \"Somija – Mācību materiāli – L",
+      "buyers": [
+       "Vantaan kaupunki",
+       "Kauniaisten kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "759843-2025",
+      "date": "2025-11-17",
+      "type": "can-standard",
+      "title": "{\"hun\": \"Finnország – Oktatási kellékek – Jälki-ilmoitus / Luonnontieteiden opetusvälineiden hankinta Vantaan ja Kauniaisten kaupungeille\", \"lav\": \"Somija – Māc",
+      "buyers": [
+       "Vantaan kaupunki",
+       "Kauniaisten kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "793929-2025",
+      "date": "2025-12-01",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Tisztító- és fényezőtermékek – Ateria- ja puhtauspalvelujen pesu- ja puhdistusaineet, siivousvälineet- ja muut tuotteet sekä kertakäyttötu",
+      "buyers": [
+       "Vantaan kaupunki",
+       "Vantaan Tilapalvelut Vantti Oy"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "867057-2025",
+      "date": "2025-12-30",
+      "type": "pmc",
+      "title": "{\"hun\": \"Finnország – Függönyök, drapériák, ágyfüggöny és sötétítőfüggöny – Tietopyyntö / Verhojen, verhotarvikkeiden ja sälekaihtimien hankinta\", \"lav\": \"Somij",
+      "buyers": [
+       "Vantaan kaupunki",
+       "Vantaan ja Keravan hyvinvointialue"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "870983-2025",
+      "date": "2025-12-31",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Tisztító- és fényezőtermékek – Ateria- ja puhtauspalvelujen pesu- ja puhdistusaineet, siivousvälineet- ja muut tuotteet sekä kertakäyttötu",
+      "buyers": [
+       "Vantaan kaupunki",
+       "Vantaan Tilapalvelut Vantti Oy"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "1159-2026",
+      "date": "2026-01-02",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Fedélzeti élelmezési berendezések – Suurtalouskeittiölaitteiden, tarjoilu- ja rst-kalusteiden, elintarvikevarastokalusteiden ja lämpökulje",
+      "buyers": [
+       "Vantaan kaupunki",
+       "Vantaan ja Keravan hyvinvointialue"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "114804-2026",
+      "date": "2026-02-18",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Tanítási berendezések – Opetusrobotiikan ja elektroniikkavälineiden hankinta\", \"lav\": \"Somija – Mācību aprīkojums – Opetusrobotiikan ja el",
+      "buyers": [
+       "Vantaan kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "130422-2026",
+      "date": "2026-02-24",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Függönyök, drapériák, ágyfüggöny és sötétítőfüggöny – Verhojen, verhotarvikkeiden ja sälekaihtimien hankinta\", \"lav\": \"Somija – Aizkari, p",
+      "buyers": [
+       "Vantaan kaupunki",
+       "Vantaan Tilapalvelut Vantti Oy",
+       "Vantaan ja Keravan hyvinvointialue"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "153532-2026",
+      "date": "2026-03-05",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Tisztító- és fényezőtermékek – Ateria- ja puhtauspalvelujen pesu- ja puhdistusaineet, siivousvälineet- ja muut tuotteet hankinta\", \"lav\": ",
+      "buyers": [
+       "Vantaan kaupunki",
+       "Vantaan Tilapalvelut Vantti Oy"
+      ],
+      "names_project": false
+     }
+    ]
+   }
+  },
+  "status": "open forecast"
+ }
+]

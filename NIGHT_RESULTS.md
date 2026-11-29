@@ -73,6 +73,7 @@ OYS L-building (Pohde), Valtari (Ii), Mankala (Järvenpää). Each: a completion
 the frozen window and its arithmetic, the frozen routes and the club check, and a same-day Hilma + TED search showing no call yet.
 Each card leads with window v2 (the year before opening; passed its locked test 22 of 32) and keeps the earlier frozen window in one clause; both are scored when the calls arrive.
 Each card also quotes its clubs' own notices (term, option years, award status; `forecasts/club_terms.py`). That check corrected one card: **Mankala's door, Numera's "Irtokalusteet", has no holders yet** (first call closed with no winner on 7 Oct; the re-run's bids were due 9 Nov, award not out), so its card now says: watch for Numera's award notice, and keep Järvenpää on tender watch.
+**Automatic forecasts, no hand steps** (`forecasts/OPEN_WINDOWS.md`, rule committed before the run, 6340202): population buildings not open yet with a verified opening date: 8 candidates, 3 left out (used to fit window v2), **4 open forecasts by the rule, 5 by hand** (the rule's one "already published" match was another building; the real one has a kitchen call from 18 Nov, inside v2). All windows are open now, so these resolve within months.
 Re-run the check before going on stage: `python -m forecasts.make_forecasts && python -m forecasts.club_terms && python -m forecasts.render`.
 
 ## Actions only the team can take
