@@ -1,0 +1,2701 @@
+[
+ {
+  "unit_id": "etela_karjalan_ruokolahden_paloasema_e8b4",
+  "building": "Ruokolahden paloasema",
+  "type": "rescue_station",
+  "buyer": "Etelä-Karjalan hyvinvointialue",
+  "business_ids": [
+   "3221313-1"
+  ],
+  "completion": "2026-12-15",
+  "quote": "Ruokolahden paloasema valmistuu tämän vuoden loppuun mennessä",
+  "source_url": "https://www.uutisvuoksi.fi/paikalliset/9580611",
+  "window_v2": [
+   "2025-12-15",
+   "2026-12-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja yleistilakalusteet' (2022-12-15..2026-12-15)",
+  "coverage": "Covered by Etelä-Karjalan hyvinvointialue's framework \"Toimisto- ja yleistilakalusteet\", expires 2026-12-15; holders Martela-Keskus Offimar OY, Isku Interior Oy, Vepsäläinen Oy.",
+  "same_day": {
+   "tokens": [
+    "ruokolahd"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "tuusulan_koululammen_puistoalueen_3f4c",
+  "building": "Koululammen puistoalueen",
+  "type": "school",
+  "buyer": "Tuusulan kunta",
+  "business_ids": [
+   "0131661-3"
+  ],
+  "completion": "2026-12-11",
+  "quote": "Sopimuskausi 3.8.2026–11.12.2026",
+  "source_url": "https://urakkahaku.fi/ilmoitus/ef-48866/koululammen-puistoalueen-perusparannus/",
+  "window_v2": [
+   "2025-12-11",
+   "2026-12-11"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "DPS",
+  "route_v3_why": "past furniture call-off 2026-08-05 went DPS: Tuusulan kunta - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Tuusulan  museo-  (DPS flag)",
+  "coverage": "Covered by Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\", expires 2027-12-14; holders not published.",
+  "same_day": {
+   "tokens": [
+    "puistoalue"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "kirkkonummen_kirkkonummen_yhteiskampus_3b0e",
+  "building": "Kirkkonummen yhteiskampus",
+  "type": "school",
+  "buyer": "Kirkkonummen kunta",
+  "business_ids": [
+   "0203107-0"
+  ],
+  "completion": "2027-01-06",
+  "quote": "Pitkään ei enää tarvitse odottaa, kertoo vt. toimitilajohtaja Hanne Nylund, sillä Sivistyksen talo Lyyran työmaalla ollaan jo loppusuoralla ja valmistaudutaan rakennuksen käyttöönottoon loppiaisena 2027.",
+  "source_url": "https://kirkkonummi.fi/kirkkonummen-vanhan-paakirjastorakennuksen-ikoninen-kello-koristaa-nyt-sivistyksen-talo-lyyran-julkisivua",
+  "window_v2": [
+   "2026-01-06",
+   "2027-01-06"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteet' by Numera Palvelut Oy (until 2030-12-27), evidence: named (buyer 0203107-0 is a contracting party in the eForms XML of EF-57147)",
+  "coverage": "Covered by Numera Palvelut Oy's framework \"Irtokalusteet\", expires 2030-12-27; holders not published. But \"Irtokalusteet\" has no holders yet: its call ended with no winner and the new call has no award (Hilma, as of 2026-11-29).",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "helsingin_vuoniityn_peruskoulun_58ba",
+  "building": "Vuoniityn peruskoulun",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2027-04-15",
+  "quote": "Haasteista huolimatta hankkeen noin 16,3 miljoonan euron budjettiarviossa on pysytty, ja valmista pitäisi olla huhtikuussa 2027.",
+  "source_url": "https://vuosaarilehti.fi/2026/09/30/heteniityntien-koulurakennukseen-tulee-hissi-ja-esikoulu-opetus-kaynnistynee-elokuussa-2027/",
+  "window_v2": [
+   "2026-04-15",
+   "2027-04-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "vuoniit"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "kouvolan_kaunisnurmen_paivakoti_1c09",
+  "building": "Kaunisnurmen päiväkoti",
+  "type": "daycare",
+  "buyer": "Kouvolan kaupunki",
+  "business_ids": [
+   "0161075-9"
+  ],
+  "completion": "2027-01-15",
+  "quote": "Tammikuussa avautuva päiväkoti kokoaa kymmenen lapsiryhmää valoisaan ja kodinomaiseen rakennukseen, jossa on tilaa kaikille.",
+  "source_url": "https://www.kouvola.fi/ajankohtaiset/kaunisnurmen-uusi-paivakoti-etenee-kohti-valmistumista",
+  "window_v2": [
+   "2026-01-15",
+   "2027-01-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (9 calls, 3 own awards), latest 2026-11-08: Keskuskeittiön keittiölaitteet ja kalusteet",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "kaunisnurm"
+   ],
+   "named_furniture_notices": [
+    {
+     "date": "2026-08-27",
+     "title": "Kaunisnurmen päiväkodin irtokalustehankinta",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/36096/enotice/55694/"
+    }
+   ]
+  },
+  "status": "already published"
+ },
+ {
+  "unit_id": "savukosken_kirjaston_savukoski_8df4",
+  "building": "Kirjaston savukoski",
+  "type": "library",
+  "buyer": "Savukosken kunta",
+  "business_ids": [
+   "0210704-7"
+  ],
+  "completion": "2026-12-31",
+  "quote": "LVI-töiden tulee olla kokonaisuudessaan valmiina viimeistään 31.12.2026.",
+  "source_url": "https://www.savukoski.fi/wp-content/uploads/2026/09/kirjasto-tarjouspyynto-lvi-tyot.pdf",
+  "window_v2": [
+   "2025-12-31",
+   "2026-12-31"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (1 calls, 0 own awards), latest 2020-06-04: Korvatunturin koulun ja Savukosken lukion irtokalusteet",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "pohjois_pohjanmaan_kuusamon_pelastusasema_d757",
+  "building": "Kuusamon pelastusasema",
+  "type": "rescue_station",
+  "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+  "business_ids": [
+   "3221326-2"
+  ],
+  "completion": "2027-01-15",
+  "quote": "Pelastajat ja ensihoitajat pääsevät yhä muuttamaan alkuvuodesta 2027.",
+  "source_url": "https://www.koillissanomat.fi/kuusamon-uuden-paloaseman-tyomaalla-sulatellaan-ed/13372920",
+  "window_v2": [
+   "2026-01-15",
+   "2027-01-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteiden hankinta' by Monetra Oulu Oy (until 2026-11-30), evidence: named (buyer 3221326-2 is a contracting party in the eForms XML of EF-12969)",
+  "coverage": "Covered by Monetra Oulu Oy's framework \"Irtokalusteiden hankinta\", expires 2026-11-30; holders Tevella Oy, Kuopion Woodi Oy, Lekolar-Printel Oy, Isku Interior Oy and 6 more. Its notice allows extension beyond that date: \"Sopimusta on oikeus jatkaa kahdelle erilliselle yhden (1) vuoden mittaiselle optiokaudelle ajalle 1.12.2026 - 30.11.2027 sekä 1.12.2027 - 30.11.2028.\"",
+  "same_day": {
+   "tokens": [
+    "kuusam"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "kokkolan_kokkolan_suomalaisen_lukion_5956",
+  "building": "Kokkolan suomalaisen lukion",
+  "type": "school",
+  "buyer": "Kokkolan kaupunki",
+  "business_ids": [
+   "0179377-8"
+  ],
+  "completion": "2027-06-15",
+  "quote": "Lukiorakennuksen remontti jatkuu ensi kesään, jolloin työn alle otetaan hallintotilat.",
+  "source_url": "https://yle.fi/a/74-20242768",
+  "window_v2": [
+   "2026-06-15",
+   "2027-06-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "DPS",
+  "route_v3_why": "past furniture call-off 2023-05-05 went DPS: Kokkolan kaupunki - Luokka 1/2 Toimitilakalusteet 2021–2025 (DPS) - Kokkolan suo (DPS in title)",
+  "coverage": "Covered by Hansel Oy's dynamic purchasing system \"Toimitilakalusteet 2021–2025 (DPS)\", expires 2027-12-31; holders Input interior Oy, Modeo Oy, Vepsäläinen Oy, Martela Oyj and 2 more.",
+  "same_day": {
+   "tokens": [
+    "suomalais"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "kotkan_karhulan_koulukeskus_e4de",
+  "building": "Karhulan koulukeskus",
+  "type": "school",
+  "buyer": "Kotkan kaupunki",
+  "business_ids": [
+   "0160225-7"
+  ],
+  "completion": "2027-08-15",
+  "quote": "Koko hanke ulkopuolisine töineen valmistuu kesäkuussa 2027 ja koulukeskus aloittaa toimintansa uusissa tiloissa elokuussa 2027.",
+  "source_url": "https://www.kotka.fi/2026/09/karhulan-koulukeskus-hankkeessa-harjannostajaiset/",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteet' by Numera Palvelut Oy (until 2030-12-27), evidence: named (buyer 0160225-7 is a contracting party in the eForms XML of EF-57147)",
+  "coverage": "Covered by Numera Palvelut Oy's framework \"Irtokalusteet\", expires 2030-12-27; holders not published. But \"Irtokalusteet\" has no holders yet: its call ended with no winner and the new call has no award (Hilma, as of 2026-11-29).",
+  "same_day": {
+   "tokens": [
+    "karhul"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "jokilaaksojen_jokilaaksojen_koulutuskuntayhtyma_ae65",
+  "building": "Jokilaaksojen koulutuskuntayhtymä",
+  "type": "school",
+  "buyer": "Jokilaaksojen koulutuskuntayhtymä",
+  "business_ids": [
+   "0210010-1"
+  ],
+  "completion": "2026-12-15",
+  "quote": "Aikataulutavoite projektissa on saada uusi päärakennus valmiiksi vuoden 2026 loppuun mennessä.",
+  "source_url": "https://jedu.fi/jedun-kalajoen-yksikon-uusi-paarakennus-valmistuu-kovaa-vauhtia",
+  "window_v2": [
+   "2025-12-15",
+   "2026-12-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (3 calls, 0 own awards), latest 2026-11-18: JEDU Kalajoen uuden päärakennuksen ammattikeittiön keittiölaitteet ja -kalusteet",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "lahden_ahtialan_terveysasema_77ab",
+  "building": "Ahtialan terveysasema",
+  "type": "hospital_health",
+  "buyer": "Lahden kaupunki",
+  "business_ids": [
+   "0149669-3"
+  ],
+  "completion": "2027-01-15",
+  "quote": "Tilojen muutostyöt aloitetaan kesäkuussa 2026 ja ne valmistuvat vuodenvaihteessa 2026–2027.",
+  "source_url": "https://www.lahti.fi/uutiset/herrasmannin-paivakoti-siirtyy-ahtialan-entisen-terveysaseman-tiloihin-vuoden-2027-alusta/",
+  "window_v2": [
+   "2026-01-15",
+   "2027-01-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (8 calls, 2 own awards), latest 2026-10-27: Näyttelyrakenteet ja kalusteet, Lahden visuaalisten taiteiden museo Malva",
+  "coverage": "Covered by Lahden kaupunki's framework \"Lahden kaupungin irtokalusteiden puitesopimus 02/2024- 02/2026 (2028)\", expires 2028-12-31; holders Isku Interior Oy, Tevella Oy, OffiStore Oy, ABA Skol Oy and 5 more. Its notice allows extension beyond that date: \"Sopimuskausi on määräaikainen kaksi vuotta ja sitä voidaan jatkaa kahden vuoden optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "ahtial"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "turun_turun_yliopiston_4a62",
+  "building": "Turun yliopiston",
+  "type": "school",
+  "buyer": "Turun yliopisto",
+  "business_ids": [
+   "0245896-3"
+  ],
+  "completion": "2028-09-15",
+  "quote": "Remontin on tarkoitus käynnistyä elokuussa 2026 ja valmistua syyskuussa 2028.",
+  "source_url": "https://sites.utu.fi/kasvitieteellinen-puutarha/kasvitieteellisen-puutarhan-remontti/",
+  "window_v2": [
+   "2027-09-15",
+   "2028-09-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (1 calls, 0 own awards), latest 2019-08-19: Toimistokalusteiden hankinta",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "jyvaskylan_jyvaskylan_yliopiston_fb5b",
+  "building": "Jyväskylän yliopiston",
+  "type": "school",
+  "buyer": "Jyväskylän yliopisto",
+  "business_ids": [
+   "0245894-7"
+  ],
+  "completion": "2027-03-15",
+  "quote": "Tilamuutosten töiden tulee olla valmiit viimeistään 31.3.2027.",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37284/enotice/57185",
+  "window_v2": [
+   "2026-03-15",
+   "2027-03-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "DPS",
+  "route_v3_why": "past furniture call-off 2024-10-16 went DPS: Luokka 1- Toimitilakalusteet 2021–2025 (DPS) - Jyväskylän yliopisto (DPS flag)",
+  "coverage": "Covered by Hansel Oy's dynamic purchasing system \"Toimitilakalusteet 2021–2025 (DPS)\", expires 2027-12-31; holders Input interior Oy, Modeo Oy, Vepsäläinen Oy, Martela Oyj and 2 more.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "kokkolan_kiviniityn_paivakoti_21da",
+  "building": "Kiviniityn päiväkoti",
+  "type": "daycare",
+  "buyer": "Kokkolan kaupunki",
+  "business_ids": [
+   "0179377-8"
+  ],
+  "completion": "2027-07-15",
+  "quote": "07/2027 Rakennus valmistuu",
+  "source_url": "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/kaupunkirakentaminen/kiviniityn-paivakoti-rakennusprojekti",
+  "window_v2": [
+   "2026-07-15",
+   "2027-07-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "DPS",
+  "route_v3_why": "past furniture call-off 2023-05-05 went DPS: Kokkolan kaupunki - Luokka 1/2 Toimitilakalusteet 2021–2025 (DPS) - Kokkolan suo (DPS in title)",
+  "coverage": "Covered by Hansel Oy's dynamic purchasing system \"Toimitilakalusteet 2021–2025 (DPS)\", expires 2027-12-31; holders Input interior Oy, Modeo Oy, Vepsäläinen Oy, Martela Oyj and 2 more.",
+  "same_day": {
+   "tokens": [
+    "kiviniit"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "pohjois_karjalan_ylamyllyn_pelastusasema_f711",
+  "building": "Ylämyllyn pelastusasema",
+  "type": "rescue_station",
+  "buyer": "Pohjois-Karjalan hyvinvointialue",
+  "business_ids": [
+   "3221317-4"
+  ],
+  "completion": "2027-04-15",
+  "quote": "Sopimus Rakennustyö Apr 2027 asti",
+  "source_url": "https://app.cobrief.com/procurements/rakennusurakka-paaurakka-ylamyllyn-pelastusasem-2026-11-06-1679526",
+  "window_v2": [
+   "2026-04-15",
+   "2027-04-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteet, puitejärjestely' by Sansia Oy (until 2028-04-14), evidence: named (buyer 3221317-4 is a contracting party in the eForms XML of EF-8266)",
+  "coverage": "Covered by Sansia Oy's framework \"Irtokalusteet, puitejärjestely\", expires 2028-04-14; holders Martela Oyj, Modeo Oy, Jyväskylän OfficeRoom Oy, Tavara Trading TTR Oy and 8 more.",
+  "same_day": {
+   "tokens": [
+    "ylämyll"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "vantaan_ita_hakkilan_koulu_eed3",
+  "building": "Itä-hakkilan koulu",
+  "type": "school",
+  "buyer": "Vantaan kaupunki",
+  "business_ids": [
+   "0124610-9"
+  ],
+  "completion": "2028-01-15",
+  "quote": "Korjausten jälkeen koulu pääsee takaisin uudistettuihin tiloihinsa vuoden 2028 alussa.",
+  "source_url": "https://www.vantaa.fi/fi/ajankohtaista/uutinen/vantaa-investoi-kouluihin-hyvat-tilat-oppilaille",
+  "window_v2": [
+   "2027-01-15",
+   "2028-01-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (9 calls, 1 own awards), latest 2023-11-22: Vantaan kaupungin kirjastokalusteiden hankinta",
+  "coverage": "Covered by Vantaan kaupunki's framework \"Vantaan kaupungin kirjastokalusteiden hankinta\", expires 2027-04-14; holders F-inno Oy, Espoon Kaluste ja Rakennus Oy  Studiokaluste. Its notice allows extension beyond that date: \"Sopimuskausi on kaksi (2) vuotta, jonka jälkeen Tilaajalla on mahdollisuus kahteen (2) optiovuoteen, yksi (1) vuosi kerrallaan.\"",
+  "same_day": {
+   "tokens": [
+    "hakkil"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "satakunnan_satakunnan_koulutuskuntayhtyman_70c0",
+  "building": "Satakunnan koulutuskuntayhtymän",
+  "type": "school",
+  "buyer": "Satakunnan koulutuskuntayhtymä",
+  "business_ids": [
+   "0203929-1"
+  ],
+  "completion": "2027-04-15",
+  "quote": "Rakennus luovutetaan tilaajalle alustavan aikataulun perusteella, maalis/huhtikuussa 2027.",
+  "source_url": "https://www.hankintailmoitukset.fi/en/public/procedure/40267/enotice/62116",
+  "window_v2": [
+   "2026-04-15",
+   "2027-04-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "UNKNOWN",
+  "route_v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2026-11-29",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "merijarven_koivupuhdon_koulun_357f",
+  "building": "Koivupuhdon koulun",
+  "type": "school",
+  "buyer": "Merijärven kunta",
+  "business_ids": [
+   "0186588-2"
+  ],
+  "completion": "2027-08-01",
+  "quote": "Koulu valmistuu 1.4.2027 ja otetaan käyttöön 1.8.2027.",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/44016",
+  "window_v2": [
+   "2026-08-01",
+   "2027-08-01"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (2 calls, 1 own awards), latest 2026-08-07: Koivupuhdon koulun irtokalustehankinta, Merijärvi",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "koivupuhd"
+   ],
+   "named_furniture_notices": [
+    {
+     "date": "2026-08-07",
+     "title": "Koivupuhdon koulun irtokalustehankinta, Merijärvi",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/54328/"
+    },
+    {
+     "date": "2026-04-02",
+     "title": "Koivupuhdon koulun irtokalustehankinta, Merijärvi",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/45389/"
+    }
+   ]
+  },
+  "status": "already published"
+ },
+ {
+  "unit_id": "pielaveden_pielaveden_kouluhankkeen_e856",
+  "building": "Pielaveden kouluhankkeen",
+  "type": "school",
+  "buyer": "Pielaveden kunta",
+  "business_ids": [
+   "0172446-5"
+  ],
+  "completion": "2027-05-15",
+  "quote": "Rakennusurakka alkoi elokuussa 2025 ja hanke valmistuu toukokuun 2027 loppuun mennessä.",
+  "source_url": "https://pielavesi.fi/opinportin-uudisrakennuksen-ja-peruskorjauksen-rakennusurakka",
+  "window_v2": [
+   "2026-05-15",
+   "2027-05-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (1 calls, 0 own awards), latest 2026-10-11: Opinportin keittiölaite- ja kalustehankinta",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "helsingin_kannelmaen_peruskoulu_3069",
+  "building": "Kannelmäen peruskoulu",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2027-08-01",
+  "quote": "Uusi 5-9 luokkien koulurakennus 1.8.2027",
+  "source_url": "https://stplattaprod.blob.core.windows.net/kasvatuskoulutus76e5cprod/koulun_esittely_18112026_003.pdf",
+  "window_v2": [
+   "2026-08-01",
+   "2027-08-01"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "kannelmä"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "tuusulan_lahelanorsi_koulu_kunnallistekniikan_dfb2",
+  "building": "Lahelanorsi-koulu kunnallistekniikan",
+  "type": "school",
+  "buyer": "Tuusulan kunta",
+  "business_ids": [
+   "0131661-3"
+  ],
+  "completion": "2029-08-15",
+  "quote": "Rakentaminen on tarkoitus käynnistää alkukeväästä 2027. Rakennustyöt valmistuvat loppukesästä 2029 ja koulun toiminnan on tarkoitus alkaa elokuussa 2029.",
+  "source_url": "https://www.yitgroup.com/fi/news-repository/sijoittajauutiset/yit-toteuttaa-lahelan-koulun-paivakodin-ja-nuorisotilan-elinkaarimallilla-tuusulaan-arvo-yitlle-70-miljoonaa-euroa",
+  "window_v2": [
+   "2028-08-15",
+   "2029-08-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "DPS",
+  "route_v3_why": "past furniture call-off 2026-08-05 went DPS: Tuusulan kunta - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Tuusulan  museo-  (DPS flag)",
+  "coverage": "Covered by Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\", expires 2027-12-14; holders not published.",
+  "same_day": {
+   "tokens": [
+    "lahelanorsi-kou",
+    "kunnallistekniik",
+    "lahelanor"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "vantaan_matarin_leppakorven_paivakotien_ea23",
+  "building": "Matarin leppäkorven päiväkotien",
+  "type": "daycare",
+  "buyer": "Vantaan kaupunki",
+  "business_ids": [
+   "0124610-9"
+  ],
+  "completion": "2027-08-15",
+  "quote": "Nykyisen rakennuksen purku aloitetaan tammikuussa 2026 ja uusi päiväkoti otetaan käyttöön elokuussa 2027.",
+  "source_url": "https://paatokset.vantaa.fi/ktwebscr/fileshow?doctype=3&docid=3191766",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (9 calls, 1 own awards), latest 2023-11-22: Vantaan kaupungin kirjastokalusteiden hankinta",
+  "coverage": "Covered by Vantaan kaupunki's framework \"Vantaan kaupungin kirjastokalusteiden hankinta\", expires 2027-04-14; holders F-inno Oy, Espoon Kaluste ja Rakennus Oy  Studiokaluste. Its notice allows extension beyond that date: \"Sopimuskausi on kaksi (2) vuotta, jonka jälkeen Tilaajalla on mahdollisuus kahteen (2) optiovuoteen, yksi (1) vuosi kerrallaan.\"",
+  "same_day": {
+   "tokens": [
+    "matar",
+    "leppäkorv"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "porvoon_borga_gymnasiums_df19",
+  "building": "Borgå gymnasiums",
+  "type": "school",
+  "buyer": "Porvoon kaupunki",
+  "business_ids": [
+   "1061512-1"
+  ],
+  "completion": "2027-06-15",
+  "quote": "Den nya salen kommer att stå klar sommaren 2027 och därefter färdigställs gårdsområdena.",
+  "source_url": "https://www.porvoo.fi/sv/boende-och-miljo/stadens-lokaler/bygg-och-reparationsprojekt",
+  "window_v2": [
+   "2026-06-15",
+   "2027-06-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (2 calls, 0 own awards), latest 2026-08-12: Gammelbackan kirjastokalusteet 2026",
+  "coverage": "Covered by Numera Palvelut Oy's framework \"Leikkikenttävälineet, puisto- ja ulkoliikuntakalusteet ja välineet sekä vuositar\", expires 2030-04-10; holders Kompan Suomi Oy, Finture Oy, Lappset Group Oy, LeikkiSet Oy and 7 more.",
+  "same_day": {
+   "tokens": [
+    "borgå",
+    "gymnasiu"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "vetelin_vetelin_koulukeskuksen_dacb",
+  "building": "Vetelin koulukeskuksen",
+  "type": "school",
+  "buyer": "Vetelin kunta",
+  "business_ids": [
+   "0184278-7"
+  ],
+  "completion": "2027-09-15",
+  "quote": "Remontin valmistumisaikataulu on syksy 2027.",
+  "source_url": "https://dynastyjulkaisu.kase.fi/D10_Veteli/kokous/2026243-5.PDF",
+  "window_v2": [
+   "2026-09-15",
+   "2027-09-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (2 calls, 0 own awards), latest 2026-02-17: Vetelin koulukeskuksen julkisten tilojen kalustus",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "kruunupyyn_teerijarven_esikoulun_2d6b",
+  "building": "Teerijärven esikoulun",
+  "type": "daycare",
+  "buyer": "Kruunupyyn kunta",
+  "business_ids": [
+   "0180065-9"
+  ],
+  "completion": "2026-12-15",
+  "quote": "Går allt enligt planerna är den nya skolan inflyttnings­klar redan till jul.",
+  "source_url": "https://yle.fi/a/7-10094598",
+  "window_v2": [
+   "2025-12-15",
+   "2026-12-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (1 calls, 0 own awards), latest 2020-04-06: Nedervetil skolas inventarieupphandling/Alavetelin koulun irtaimisto- ja huoneka",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "teerijärv",
+    "esikoul"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "vantaan_silva_paivakoti_7f7c",
+  "building": "Silva päiväkoti",
+  "type": "daycare",
+  "buyer": "Vantaan kaupunki",
+  "business_ids": [
+   "0124610-9"
+  ],
+  "completion": "2027-08-15",
+  "quote": "Päiväkoti valmistuu loppukesästä 2027.",
+  "source_url": "https://www.vantaa.fi/fi/ajankohtaista/uutinen/paivakoti-silvan-rakennustyomaalla-puunkaatoa",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (9 calls, 1 own awards), latest 2023-11-22: Vantaan kaupungin kirjastokalusteiden hankinta",
+  "coverage": "Covered by Vantaan kaupunki's framework \"Vantaan kaupungin kirjastokalusteiden hankinta\", expires 2027-04-14; holders F-inno Oy, Espoon Kaluste ja Rakennus Oy  Studiokaluste. Its notice allows extension beyond that date: \"Sopimuskausi on kaksi (2) vuotta, jonka jälkeen Tilaajalla on mahdollisuus kahteen (2) optiovuoteen, yksi (1) vuosi kerrallaan.\"",
+  "same_day": {
+   "tokens": [
+    "silva"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "helsingin_medialukion_8907",
+  "building": "Medialukion",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2027-01-15",
+  "quote": "Rakennus otetaan asteittain käyttöön, ja vuoden 2027 alussa Medialukiossa päästään ruokailemaan tähän uuteen rakennukseen.",
+  "source_url": "https://www.hel.fi/fi/kasvatus-ja-koulutus/helsingin-medialukio/medialukion-ajankohtaiset/toolosta-tapulikaupunkiin-uusi-rakennus-harjakorkeudessa",
+  "window_v2": [
+   "2026-01-15",
+   "2027-01-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "medialuki"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "vimpelin_vimpelin_kunnan_koulun_0b09",
+  "building": "Vimpelin kunnan koulun",
+  "type": "school",
+  "buyer": "Vimpelin kunta",
+  "business_ids": [
+   "0184318-1"
+  ],
+  "completion": "2027-07-30",
+  "quote": "Tavoitteena on, että koulu ja päiväkoti ovat valmiita viimeistään 30.07.2027.",
+  "source_url": "https://cdn.hankintailmoitukset.fi/public-attachments/dfbb8bdb-49a9-4557-19fc-08de9df30738",
+  "window_v2": [
+   "2026-07-30",
+   "2027-07-30"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "UNKNOWN",
+  "route_v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2026-11-29",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "helsingin_zacharias_topeliusskolan_f175",
+  "building": "Zacharias topeliusskolan",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2027-07-15",
+  "quote": "Construction is expected to be completed in July 2027, and the school should start operating in the renovated premises in autumn 2027.",
+  "source_url": "https://www.hel.fi/en/news/zacharias-topeliusskolan-school-building-renovation-has-started",
+  "window_v2": [
+   "2026-07-15",
+   "2027-07-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "zachari",
+    "topeliusskol"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "akaan_toijalan_8_ryhmainen_paivakoti_5882",
+  "building": "Toijalan 8-ryhmäinen päiväkoti",
+  "type": "daycare",
+  "buyer": "Akaan kaupunki",
+  "business_ids": [
+   "2050864-5"
+  ],
+  "completion": "2027-07-15",
+  "quote": "Urakka käsittää päiväkodin uudisrakennuksen suunnittelun ja rakentamisen Akaantie-osoitteeseen, ja sen on määrä valmistua heinäkuussa 2027.",
+  "source_url": "https://app.cobrief.com/procurements/toijalan-uusi-8-ryhmainen-paivakoti-kvr-urakka-2026-07-08-388966",
+  "window_v2": [
+   "2026-07-15",
+   "2027-07-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (4 calls, 0 own awards), latest 2025-12-19: Toijalan alakoulun peruskalustus, kattohintainen kalusteurakka",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "toijal",
+    "ryhmäin"
+   ],
+   "named_furniture_notices": [
+    {
+     "date": "2025-12-19",
+     "title": "Toijalan alakoulun peruskalustus, kattohintainen kalusteurakka",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/24648/enotice/36764/"
+    }
+   ]
+  },
+  "status": "already published"
+ },
+ {
+  "unit_id": "salon_armfeltin_alakoulun_f438",
+  "building": "Armfeltin alakoulun",
+  "type": "school",
+  "buyer": "Salon kaupunki",
+  "business_ids": [
+   "0139533-1"
+  ],
+  "completion": "2027-07-15",
+  "quote": "Saneeraus toteutetaan kahdessa vaiheessa kesälomakausina 2026 ja 2027.",
+  "source_url": "https://app.cobrief.com/procurements/armfeltin-alakoulun-pesutilojen-ja-pohjaviemareide-2026-04-28-468296",
+  "window_v2": [
+   "2026-07-15",
+   "2027-07-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "DPS",
+  "route_v3_why": "past furniture call-off 2025-07-29 went DPS: Salon kaupunki - Päiväkoti- ja koulutilakalusteet 2021–2025 (DPS) - Päiväkotien  (DPS flag)",
+  "coverage": "Covered by Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\", expires 2027-12-14; holders not published.",
+  "same_day": {
+   "tokens": [
+    "armfelt"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "helsingin_malmin_sairaalan_fb8a",
+  "building": "Malmin sairaalan",
+  "type": "hospital_health",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2027-06-15",
+  "quote": "Rakentamisen ennakoitu valmistumisaika on kahdeksan kuukautta, jonka kuluessa kaikkien töiden tulee olla valmiina ja hyväksytysti vastaanotettuna sekä viranomaisten vaatimat tarkastukset hyväksytysti pidettynä kesäkuun 2027 loppuun mennessä.",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37327/enotice/58924",
+  "window_v2": [
+   "2026-06-15",
+   "2027-06-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "malmi"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "ylojarven_siltatien_koulu_3d05",
+  "building": "Siltatien koulu",
+  "type": "school",
+  "buyer": "Ylöjärven kaupunki",
+  "business_ids": [
+   "0158221-7"
+  ],
+  "completion": "2027-06-15",
+  "quote": "Kolmas rakennusvaihe on käynnissä ja sen on tarkoitus valmistua kesäkuussa 2027.",
+  "source_url": "https://www.ylojarvi.fi/siltatien-yhtenaiskoulu/",
+  "window_v2": [
+   "2026-06-15",
+   "2027-06-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "joint framework 'Kalusteet' by Kuntien Hankintapalvelut KuHa Oy (until 2029-05-16), evidence: named (the notice text names Ylöjärven kaupu)",
+  "coverage": "Covered by Kuntien Hankintapalvelut KuHa Oy's framework \"Kalusteet\", expires 2029-05-16; holders Input interior Oy, Isku Spaces Oy, Kinnarps Oy, Kuopion Woodi Oy and 4 more. Its notice allows extension beyond that date: \"24 kuukauden optiokausi\"",
+  "same_day": {
+   "tokens": [
+    "siltati"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "vantaan_viertolan_koulun_40f6",
+  "building": "Viertolan koulun",
+  "type": "school",
+  "buyer": "Vantaan kaupunki",
+  "business_ids": [
+   "0124610-9"
+  ],
+  "completion": "2027-12-15",
+  "quote": "Rakennustyöt alkavat kesällä ja valmistuvat vuoden 2027 lopulla.",
+  "source_url": "https://www.vantaa.fi/fi/ajankohtaista/uutinen/viertolan-koulussa-alkaa-peruskorjaus-ja-laajennus-kesalla",
+  "window_v2": [
+   "2026-12-15",
+   "2027-12-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (9 calls, 1 own awards), latest 2023-11-22: Vantaan kaupungin kirjastokalusteiden hankinta",
+  "coverage": "Covered by Vantaan kaupunki's framework \"Vantaan kaupungin kirjastokalusteiden hankinta\", expires 2027-04-14; holders F-inno Oy, Espoon Kaluste ja Rakennus Oy  Studiokaluste. Its notice allows extension beyond that date: \"Sopimuskausi on kaksi (2) vuotta, jonka jälkeen Tilaajalla on mahdollisuus kahteen (2) optiovuoteen, yksi (1) vuosi kerrallaan.\"",
+  "same_day": {
+   "tokens": [
+    "viertol"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "helsingin_pohjois_pasilan_koulu_d223",
+  "building": "Pohjois-pasilan koulu",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2027-08-15",
+  "quote": "Tavoitteena on, että Pohjois-Pasilan koulu ja päiväkoti voidaan luovuttaa kalustettavaksi toukokuussa 2027 ja ottaa käyttöön elokuussa 2027.",
+  "source_url": "https://ted.europa.eu/fi/notice/-/detail/302669-2026",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "pasil"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "kouvolan_marjoniemen_yhtenaiskoulun_18eb",
+  "building": "Marjoniemen yhtenäiskoulun",
+  "type": "school",
+  "buyer": "Kouvolan kaupunki",
+  "business_ids": [
+   "0161075-9"
+  ],
+  "completion": "2028-08-15",
+  "quote": "Uudet tilat on tavoitteena ottaa käyttöön syyslukukaudelle 2028.",
+  "source_url": "https://www.kouvola.fi/ajankohtaiset/marjoniemen-yhtenaiskoulun-rakentaminen-etenee-kouvolan-keskustassa",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (9 calls, 3 own awards), latest 2026-11-08: Keskuskeittiön keittiölaitteet ja kalusteet",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "marjoniem"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "iin_valtarin_koulu_ee77",
+  "building": "Valtarin koulu",
+  "type": "school",
+  "buyer": "Iin kunta",
+  "business_ids": [
+   "2054621-1"
+  ],
+  "completion": "2027-10-15",
+  "quote": "Suunnitelman mukaan koulu valmistuu lokakuussa 2027.",
+  "source_url": "https://www.rantapohja.fi/ii/valtarin-koulun-rakentaminen-alkaa-koulutyo-jatkuu-normaalisti-rakennustyomaan-vieressa/",
+  "window_v2": [
+   "2026-10-15",
+   "2027-10-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteiden hankinta' by Monetra Oulu Oy (until 2026-11-30), evidence: named (buyer 2054621-1 is a contracting party in the eForms XML of EF-12969)",
+  "coverage": "Covered by Monetra Oulu Oy's framework \"Irtokalusteiden hankinta\", expires 2026-11-30; holders Tevella Oy, Kuopion Woodi Oy, Lekolar-Printel Oy, Isku Interior Oy and 6 more. Its notice allows extension beyond that date: \"Sopimusta on oikeus jatkaa kahdelle erilliselle yhden (1) vuoden mittaiselle optiokaudelle ajalle 1.12.2026 - 30.11.2027 sekä 1.12.2027 - 30.11.2028.\"",
+  "same_day": {
+   "tokens": [
+    "valtar"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "mustasaaren_mustasaaren_koulukeskuksen_e47b",
+  "building": "Mustasaaren koulukeskuksen",
+  "type": "school",
+  "buyer": "Mustasaaren kunta",
+  "business_ids": [
+   "0181101-6"
+  ],
+  "completion": "2027-08-15",
+  "quote": "När läsåret 2027 börjar får eleverna ta i bruk de uppdaterade utrymmena.",
+  "source_url": "https://yle.fi/a/7-10106865",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "UNKNOWN",
+  "route_v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2026-11-29",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "senaatti_kiinteistot_niuvaniemen_sairaalan_1c01",
+  "building": "- -niuvaniemen sairaalan",
+  "type": "hospital_health",
+  "buyer": "Senaatti-kiinteistöt",
+  "business_ids": [
+   "1503388-4"
+  ],
+  "completion": "2027-08-15",
+  "quote": "Sopimuskausi 1.8.2026–31.8.2027",
+  "source_url": "https://urakkahaku.fi/ilmoitus/ef-49549/niuvanniemen-sairaalan-uuden-tekstiili-ja-keskusvarastohankkeen-sahkourakka/",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "DPS",
+  "route_v3_why": "past furniture call-off 2024-11-22 went DPS: Senaatti-kiinteistöt - Toimitilakalusteet 2021–2025 (DPS) - Sopimuskauden hankin (DPS flag)",
+  "coverage": "Covered by Hansel Oy's dynamic purchasing system \"Toimitilakalusteet 2021–2025 (DPS)\", expires 2027-12-31; holders Input interior Oy, Modeo Oy, Vepsäläinen Oy, Martela Oyj and 2 more.",
+  "same_day": {
+   "tokens": [
+    "niuvaniem"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "helsingin_katajanokan_ala_asteen_lastenpaivakoti_6dea",
+  "building": "Katajanokan ala-asteen lastenpäiväkoti",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2028-12-15",
+  "quote": "Korjaushanke valmistuu loppuvuodesta 2028.",
+  "source_url": "https://www.ncc.fi/tietoa-nccsta/media/lehdistotiedotteet/pressrelease/2026/cb76a124e8c086aa/",
+  "window_v2": [
+   "2027-12-15",
+   "2028-12-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "katajanok",
+    "ala-aste",
+    "astee"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "seinajoen_alakylan_koulun_bf8f",
+  "building": "Alakylän koulun",
+  "type": "school",
+  "buyer": "Seinäjoen kaupunki",
+  "business_ids": [
+   "1928736-3"
+  ],
+  "completion": "2027-09-15",
+  "quote": "Alakylän koulua peruskorjataan ja uudisrakennetaan vuosien 2026-2027 aikana, siten että valmistuminen pitäisi olla syyskuun 2027 lopussa.",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/39822/enotice/61411",
+  "window_v2": [
+   "2026-09-15",
+   "2027-09-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (19 calls, 4 own awards), latest 2026-11-06: 26068 Alakylän koulun irtokalusteet",
+  "coverage": "Covered by Seinäjoen kaupunki's framework \"Oppikalusteet, 25071\", expires 2029-08-28; holders Isku Spaces Oy, Oy HM Profiili Ab, Martela Oyj.",
+  "same_day": {
+   "tokens": [
+    "alakyl"
+   ],
+   "named_furniture_notices": [
+    {
+     "date": "2026-11-06",
+     "title": "26068 Alakylän koulun irtokalusteet",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/39822/enotice/61411/"
+    },
+    {
+     "date": "2026-09-16",
+     "title": "TIETOPYYNTÖ: Alakylän koulun irtokalusteet 26086",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37322/enotice/57241/"
+    }
+   ]
+  },
+  "status": "already published"
+ },
+ {
+  "unit_id": "posion_posion_osaamiskampuksen_alakoulu_f559",
+  "building": "Posion osaamiskampuksen alakoulu",
+  "type": "school",
+  "buyer": "Posion kunta",
+  "business_ids": [
+   "0191908-6"
+  ],
+  "completion": "2027-10-01",
+  "quote": "Uuden koulurakennuksen osalta asetettiin lisäaikaa kaksi kuukautta ja tarkoitus on, että rakentaminen sijoittuu lisäajan myötä 1.6.2026-1.10.2027 väliselle ajalle.",
+  "source_url": "https://www.posio.fi/rakentamisen-suunnittelu/",
+  "window_v2": [
+   "2026-10-01",
+   "2027-10-01"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "UNKNOWN",
+  "route_v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2026-11-29",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "osaamiskampuks"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "seinajoen_lintuviidan_koulun_e86f",
+  "building": "Lintuviidan koulun",
+  "type": "school",
+  "buyer": "Seinäjoen kaupunki",
+  "business_ids": [
+   "1928736-3"
+  ],
+  "completion": "2027-09-15",
+  "quote": "Liikuntasali on poissa käytöstä tammikuusta 2027 alkaen siihen saakka, että koko koulun sisätilojen remontti valmistuu (alustava aikataulu syyskuun loppu 2027).",
+  "source_url": "https://www.seinajoki.fi/wp-content/uploads/2026/09/lintuviidan-koulun-lukuvuositiedote-2026-2027.pdf",
+  "window_v2": [
+   "2026-09-15",
+   "2027-09-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (19 calls, 4 own awards), latest 2026-11-06: 26068 Alakylän koulun irtokalusteet",
+  "coverage": "Covered by Seinäjoen kaupunki's framework \"Oppikalusteet, 25071\", expires 2029-08-28; holders Isku Spaces Oy, Oy HM Profiili Ab, Martela Oyj.",
+  "same_day": {
+   "tokens": [
+    "lintuviid"
+   ],
+   "named_furniture_notices": [
+    {
+     "date": "2026-07-01",
+     "title": "JÄLKI-ILMOITUS: Lintuviidan koulun irtokalusteet, 25113",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/22841/enotice/52794/"
+    },
+    {
+     "date": "2025-12-07",
+     "title": "Lintuviidan koulun irtokalusteet, 25113",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/22841/enotice/35710/"
+    },
+    {
+     "date": "2025-10-10",
+     "title": "TIETOPYYNTÖ: Lintuviidan koulun irtokalusteet, 25113",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/21019/enotice/31730/"
+    }
+   ]
+  },
+  "status": "already published"
+ },
+ {
+  "unit_id": "helsingin_ala_aste_mansas_lagstadieskola_8850",
+  "building": "Ala-aste månsas lågstadieskola",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2027-10-15",
+  "quote": "Rakennustyöt on tarkoitus aloittaa elokuussa 2025 ja saada valmiiksi lokakuun 2027 loppuun mennessä.",
+  "source_url": "https://kuntamonitori.fi/fi/hankintatulos/helsinki-jalki-ilmoitus-maunulan-ala-aste-ja-mansas-lagstadieskola-ef-27962",
+  "window_v2": [
+   "2026-10-15",
+   "2027-10-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "ala-as",
+    "månsa",
+    "lågstadiesko"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "helsingin_pihkapuiston_ala_aste_paivakoti_7f89",
+  "building": "Pihkapuiston ala-aste päiväkoti",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2027-08-15",
+  "quote": "Rakennustyöt käynnistyvät huhtikuussa 2026, ja kokonaisuuden on määrä valmistua elokuussa 2027.",
+  "source_url": "https://www.varte.fi/varte/ajankohtaista/varte-rakennuttaa-ala-asteen-ja-p%C3%A4iv%C3%A4kodin-helsingin-kaupungille",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "pihkapuist",
+    "ala-as"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "pohjois_pohjanmaan_lastenpsykiatrian_sairaalakoulu_e904",
+  "building": "Lastenpsykiatrian sairaalakoulun",
+  "type": "hospital_health",
+  "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
+  "business_ids": [
+   "3221326-2"
+  ],
+  "completion": "2027-10-15",
+  "quote": "Uudisrakennus on tarkoitus ottaa käyttöön syksyllä 2027.",
+  "source_url": "https://www.ncc.fi/projektit/l-rakennus-oulu/",
+  "window_v2": [
+   "2026-10-15",
+   "2027-10-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteiden hankinta' by Monetra Oulu Oy (until 2026-11-30), evidence: named (buyer 3221326-2 is a contracting party in the eForms XML of EF-12969)",
+  "coverage": "Covered by Monetra Oulu Oy's framework \"Irtokalusteiden hankinta\", expires 2026-11-30; holders Tevella Oy, Kuopion Woodi Oy, Lekolar-Printel Oy, Isku Interior Oy and 6 more. Its notice allows extension beyond that date: \"Sopimusta on oikeus jatkaa kahdelle erilliselle yhden (1) vuoden mittaiselle optiokaudelle ajalle 1.12.2026 - 30.11.2027 sekä 1.12.2027 - 30.11.2028.\"",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "helsingin_paivakoti_paivapirtti_bd37",
+  "building": "Päiväkoti päiväpirtti",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2027-07-15",
+  "quote": "Valmistuu 7/2027",
+  "source_url": "https://jalon.fi/yhteystiedot/tyomaat/",
+  "window_v2": [
+   "2026-07-15",
+   "2027-07-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "päiväpirt"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "parkanon_parkanon_paivakoti_1b6a",
+  "building": "Parkanon päiväkoti",
+  "type": "daycare",
+  "buyer": "Parkanon kaupunki",
+  "business_ids": [
+   "0136311-0"
+  ],
+  "completion": "2027-11-15",
+  "quote": "Uusi Pienten lasten koulu ja päiväkoti valmistuu marraskuussa 2027.",
+  "source_url": "https://www.instagram.com/p/DdKGPYKNrju/",
+  "window_v2": [
+   "2026-11-15",
+   "2027-11-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (2 calls, 0 own awards), latest 2019-02-21: Koulukampuksen irtokalusteet",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "etela_karjalan_imatran_paloaseman_d287",
+  "building": "Imatran paloaseman",
+  "type": "rescue_station",
+  "buyer": "Etelä-Karjalan hyvinvointialue",
+  "business_ids": [
+   "3221313-1"
+  ],
+  "completion": "2027-12-15",
+  "quote": "Arvioitu valmistumisaika Imatran uudelle asemalle on vuoden 2027 loppupuolella.",
+  "source_url": "https://www.uutisvuoksi.fi/paikalliset/9580611",
+  "window_v2": [
+   "2026-12-15",
+   "2027-12-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja yleistilakalusteet' (2022-12-15..2026-12-15)",
+  "coverage": "Covered by Etelä-Karjalan hyvinvointialue's framework \"Toimisto- ja yleistilakalusteet\", expires 2026-12-15; holders Martela-Keskus Offimar OY, Isku Interior Oy, Vepsäläinen Oy.",
+  "same_day": {
+   "tokens": [
+    "imatr"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "huittisten_sallilan_koulu_86f8",
+  "building": "Sallilan koulu-",
+  "type": "school",
+  "buyer": "Huittisten kaupunki, tekniset palvelut",
+  "business_ids": [
+   "0203762-4"
+  ],
+  "completion": "2027-11-26",
+  "quote": "Tilojen on oltava paikalleen asennettuna, nollavirheluovutettuna, loppusiivottuna ja rakennusvalvonnan lopputarkastettuna tilaajan kalustusta varten viimeistään 26.11.2027.",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/39720/enotice/61247",
+  "window_v2": [
+   "2026-11-26",
+   "2027-11-26"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteet' by Numera Palvelut Oy (until 2030-12-27), evidence: named (buyer 0203762-4 is a contracting party in the eForms XML of EF-57147)",
+  "coverage": "Covered by Numera Palvelut Oy's framework \"Irtokalusteet\", expires 2030-12-27; holders not published. But \"Irtokalusteet\" has no holders yet: its call ended with no winner and the new call has no award (Hilma, as of 2026-11-29).",
+  "same_day": {
+   "tokens": [
+    "sallil"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "evijarven_evijarven_ylakoulu_d59e",
+  "building": "Evijärven yläkoulu-",
+  "type": "school",
+  "buyer": "Evijärven kunta",
+  "business_ids": [
+   "0177804-1"
+  ],
+  "completion": "2028-01-15",
+  "quote": "Urakoitsija on toistaiseksi pysynyt rakentamisaikataulussa ja tavoitteena on edelleen, että tammikuussa 2028 opetus ja kirjastopalvelut aloittavat toimintansa uudessa rakennuksessa, kirjoittaa sivistysjohtaja Leila Qvist-Pettersson kunnan blogissa.",
+  "source_url": "https://www.jarviseudunsanomat.fi/arkisto/2026/11/11/koulurakentaminen-vauhdissa-evijarvella",
+  "window_v2": [
+   "2027-01-15",
+   "2028-01-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "UNKNOWN",
+  "route_v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2026-11-29",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "jarvenpaan_mankalan_koulun_c03b",
+  "building": "Mankalan koulun",
+  "type": "school",
+  "buyer": "Järvenpään kaupunki",
+  "business_ids": [
+   "0126541-4"
+  ],
+  "completion": "2028-01-15",
+  "quote": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028.",
+  "source_url": "https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke",
+  "window_v2": [
+   "2027-01-15",
+   "2028-01-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteet' by Numera Palvelut Oy (until 2030-12-27), evidence: named (buyer 0126541-4 is a contracting party in the eForms XML of EF-57147)",
+  "coverage": "Covered by Numera Palvelut Oy's framework \"Irtokalusteet\", expires 2030-12-27; holders not published. But \"Irtokalusteet\" has no holders yet: its call ended with no winner and the new call has no award (Hilma, as of 2026-11-29).",
+  "same_day": {
+   "tokens": [
+    "mankal"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "helsingin_pukinmaenkaaren_peruskoulun_606d",
+  "building": "Pukinmäenkaaren peruskoulun",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2029-06-15",
+  "quote": "Toiminnan on tarkoitus alkaa 6/2029.",
+  "source_url": "https://paatokset.hel.fi/fi/asia/hel-2025-008563/e1d6fd1d-8d88-475c-9b3b-d42c9cb48d9b",
+  "window_v2": [
+   "2028-06-15",
+   "2029-06-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "pukinmäenkaar"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "varsinais_suomen_jakarlan_pelastusasema_303d",
+  "building": "Jäkärlän pelastusasema",
+  "type": "rescue_station",
+  "buyer": "Varsinais-Suomen hyvinvointialue",
+  "business_ids": [
+   "3221065-1"
+  ],
+  "completion": "2027-12-15",
+  "quote": "Sopimus Rakennustyö Dec 2027 asti",
+  "source_url": "https://app.cobrief.com/procurements/jakarlan-pelastusasema-kokonaisurakka-2026-08-13-1572220",
+  "window_v2": [
+   "2026-12-15",
+   "2027-12-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (4 calls, 1 own awards), latest 2025-11-12: TP23/25EU Kalusteet",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "jäkärl"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "helsingin_vartiokylan_ala_aste_paivakoti_0912",
+  "building": "Vartiokylän ala-aste päiväkoti",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2028-01-15",
+  "quote": "Hankkeen arvioitu kesto on kaksi vuotta, jolloin koulu ja päiväkoti pääsisivät aloittamaan kevätlukukauden 2028 uusissa tiloissa.",
+  "source_url": "https://www.hel.fi/fi/uutiset/vartiokylan-yhtenaisen-peruskoulun-ja-paivakodin-uudisrakennuksen-rakentaminen-alkaa-joulukuussa",
+  "window_v2": [
+   "2027-01-15",
+   "2028-01-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "vartiokyl",
+    "ala-as"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "lempaalan_hakkarin_koulun_5550",
+  "building": "Hakkarin koulun",
+  "type": "school",
+  "buyer": "Lempäälän kunta",
+  "business_ids": [
+   "0150783-1"
+  ],
+  "completion": "2027-12-15",
+  "quote": "Peruskorjauksen on tarkoitus valmistua jouluksi 2027.",
+  "source_url": "https://peda.net/lempaala/esi-ja-perusopetus/peruskoulut/hakkari",
+  "window_v2": [
+   "2026-12-15",
+   "2027-12-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "UNKNOWN",
+  "route_v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2026-11-29",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "hakkar"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "helsingin_siltamaen_suutarilan_monitoimitalojen_30b4",
+  "building": "Siltamäen suutarilan monitoimitalojen",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2030-01-15",
+  "quote": "Kohteessa on tarkoitus käynnistää perusopetus viimeistään vuoden 2030 alussa.",
+  "source_url": "https://tarjouspalvelu.fi/UX/TP/SiirryTarjouspyyntoon?tpId=616360",
+  "window_v2": [
+   "2029-01-15",
+   "2030-01-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "siltamä",
+    "suutaril"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "kainuun_kainuun_keskussairaalan_b272",
+  "building": "Kainuun keskussairaalan",
+  "type": "hospital_health",
+  "buyer": "Kainuun hyvinvointialue",
+  "business_ids": [
+   "3221331-8"
+  ],
+  "completion": "2027-12-15",
+  "quote": "Uuden ravintokeskuksen on määrä valmistua vuoden 2027 loppuun mennessä.",
+  "source_url": "https://www.kainuunsanomat.fi/artikkeli/uuden-ravintokeskuksen-tyomaa-muuttaa-liikennetta-kainuun-keskussairaalan-alueella",
+  "window_v2": [
+   "2026-12-15",
+   "2027-12-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteiden hankinta' by Monetra Oulu Oy (until 2026-11-30), evidence: named (buyer 3221331-8 is a contracting party in the eForms XML of EF-12969)",
+  "coverage": "Covered by Monetra Oulu Oy's framework \"Irtokalusteiden hankinta\", expires 2026-11-30; holders Tevella Oy, Kuopion Woodi Oy, Lekolar-Printel Oy, Isku Interior Oy and 6 more. Its notice allows extension beyond that date: \"Sopimusta on oikeus jatkaa kahdelle erilliselle yhden (1) vuoden mittaiselle optiokaudelle ajalle 1.12.2026 - 30.11.2027 sekä 1.12.2027 - 30.11.2028.\"",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "liedon_ilmaristen_koulun_9a06",
+  "building": "Ilmaristen koulun",
+  "type": "school",
+  "buyer": "Liedon kaupunki",
+  "business_ids": [
+   "0134698-6"
+  ],
+  "completion": "2027-12-15",
+  "quote": "Rakennustyöt alkavat vuoden 2026 aikana ja uudet tilat otetaan käyttöön viimeistään joulukuussa 2027.",
+  "source_url": "https://www.lieto.fi/lieto-investoi-lasten-arkeen-ilmaristen-paivakodin-ja-koulun-laajennus-kaynnistyy",
+  "window_v2": [
+   "2026-12-15",
+   "2027-12-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (2 calls, 1 own awards), latest 2025-08-08: Taatilan yhtenäiskoulun yläkoulun ensikertainen kalustus",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "ilmarist"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "nurmeksen_paivakoti_nurmes_9445",
+  "building": "Päiväkoti nurmes",
+  "type": "daycare",
+  "buyer": "Nurmeksen kaupunki",
+  "business_ids": [
+   "0207669-0"
+  ],
+  "completion": "2027-12-15",
+  "quote": "2027 — Peltotien päiväkodin arvioitu valmistuminen vuoden loppuun mennessä",
+  "source_url": "https://kuntamonitori.fi/fi/hankinta/26173",
+  "window_v2": [
+   "2026-12-15",
+   "2027-12-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "UNKNOWN",
+  "route_v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2026-11-29",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "nokian_nokianvirran_kouluhanke_8e2c",
+  "building": "Nokianvirran kouluhanke",
+  "type": "school",
+  "buyer": "Nokian kaupunki",
+  "business_ids": [
+   "0205717-4"
+  ],
+  "completion": "2028-01-15",
+  "quote": "Uuden Nokianvirran koulun on määrä valmistua alkuvuodesta 2028.",
+  "source_url": "https://www.nokianuutiset.fi/uutiset/art-2000012282448.html",
+  "window_v2": [
+   "2027-01-15",
+   "2028-01-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (1 calls, 0 own awards), latest 2019-09-20: Nokian kirjasto- ja kulttuuritalon kirjahyllyt ja muut erikoiskirjastokalusteet",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "kuhmon_kuhmon_terveysaseman_c425",
+  "building": "Kuhmon terveysaseman",
+  "type": "hospital_health",
+  "buyer": "Kuhmon kaupunki",
+  "business_ids": [
+   "0186204-0"
+  ],
+  "completion": "2028-01-15",
+  "quote": "Uuden terveysaseman arvioidaan olevan luovutettavissa Kainuun hyvinvointialueelle tammikuun 2028 loppuun mennessä.",
+  "source_url": "https://www.kuhmolainen.fi/artikkeli/kuhmolainen-seuraa-terveysaseman-valmistumista-videoin",
+  "window_v2": [
+   "2027-01-15",
+   "2028-01-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "UNKNOWN",
+  "route_v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2026-11-29",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "lapin_rovaniemen_pelastusasema_8f1a",
+  "building": "Rovaniemen pelastusasema",
+  "type": "rescue_station",
+  "buyer": "Lapin hyvinvointialue",
+  "business_ids": [
+   "3221332-6"
+  ],
+  "completion": "2028-02-15",
+  "quote": "Pelastusasemaurakan on määrä valmistua helmikuussa 2028.",
+  "source_url": "https://parma.fi/rovaniemen-uuden-pelastusaseman-betonielementit-consolis-parmalta/",
+  "window_v2": [
+   "2027-02-15",
+   "2028-02-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "UNKNOWN",
+  "route_v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2026-11-29",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "rovaniem"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "kangasalan_kirkkoharjun_koulun_0539",
+  "building": "Kirkkoharjun koulun",
+  "type": "school",
+  "buyer": "Kangasalan kaupunki",
+  "business_ids": [
+   "1923299-5"
+  ],
+  "completion": "2028-09-15",
+  "quote": "Rakennushankkeen on määrä valmistua syksyllä 2028.",
+  "source_url": "https://www.kangasala.fi/tiedotteet/kirkkoharjun-koulun-peruskorjaushanke-etenee/",
+  "window_v2": [
+   "2027-09-15",
+   "2028-09-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "UNKNOWN",
+  "route_v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2026-11-29",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "kirkkoharj"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "seinajoen_hyllykallion_paivakoti_6859",
+  "building": "Hyllykallion päiväkoti",
+  "type": "daycare",
+  "buyer": "Seinäjoen kaupunki",
+  "business_ids": [
+   "1928736-3"
+  ],
+  "completion": "2028-04-15",
+  "quote": "Vanhasta talosta peruskorjataan vuonna 2007 valmistunut osa, joka valmistuu päiväkotikäyttöön huhtikuussa 2028.",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/35160/enotice/56136",
+  "window_v2": [
+   "2027-04-15",
+   "2028-04-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (19 calls, 4 own awards), latest 2026-11-06: 26068 Alakylän koulun irtokalusteet",
+  "coverage": "Covered by Seinäjoen kaupunki's framework \"Oppikalusteet, 25071\", expires 2029-08-28; holders Isku Spaces Oy, Oy HM Profiili Ab, Martela Oyj.",
+  "same_day": {
+   "tokens": [
+    "hyllykalli"
+   ],
+   "named_furniture_notices": [
+    {
+     "date": "2026-09-03",
+     "title": "26023 Päiväkoti Helmen irtokalusteiden hankinta",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/35160/enotice/56136/"
+    }
+   ]
+  },
+  "status": "already published"
+ },
+ {
+  "unit_id": "oulun_oulun_yliopiston_780c",
+  "building": "Oulun yliopiston",
+  "type": "school",
+  "buyer": "Oulun yliopisto",
+  "business_ids": [
+   "0245895-5"
+  ],
+  "completion": "2028-08-15",
+  "quote": "Rakentaminen tontilla on käynnistynyt ja koulutyön uusissa tiloissa on määrä alkaa elokuussa 2028.",
+  "source_url": "https://www.sttinfo.fi/tiedote/72271480/rave-rakennus-toteuttaa-oulun-normaalikoulun-urakan?lang=fi",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Kalusteet Oulun yliopisto ja Oulun Ammattikorkeakoulu Oy' (2025-05-30..2029-09-30)",
+  "coverage": "Covered by Oulun yliopisto's framework \"Kalusteet Oulun yliopisto ja Oulun Ammattikorkeakoulu Oy\", expires 2029-09-30; holders Modeo Oy, OffiStore Oy, Vepsäläinen Oy, Martela Oyj and 1 more.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "kiuruveden_kiuruveden_yhtenaiskoulun_8c66",
+  "building": "Kiuruveden yhtenäiskoulun",
+  "type": "school",
+  "buyer": "Kiuruveden kaupunki",
+  "business_ids": [
+   "0170843-0"
+  ],
+  "completion": "2028-05-15",
+  "quote": "Valmis: Toukokuu 2028",
+  "source_url": "https://www.rpt.fi/blog/uusi-yhten%C3%A4iskoulu-kiuruvedelle",
+  "window_v2": [
+   "2027-05-15",
+   "2028-05-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteet, puitejärjestely' by Sansia Oy (until 2028-04-14), evidence: named (buyer 0170843-0 is a contracting party in the eForms XML of EF-8266)",
+  "coverage": "Covered by Sansia Oy's framework \"Irtokalusteet, puitejärjestely\", expires 2028-04-14; holders Martela Oyj, Modeo Oy, Jyväskylän OfficeRoom Oy, Tavara Trading TTR Oy and 8 more.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "kannuksen_kannuksen_paivakoti_ffe1",
+  "building": "Kannuksen päiväkoti",
+  "type": "daycare",
+  "buyer": "Kannuksen kaupunki",
+  "business_ids": [
+   "0178455-6"
+  ],
+  "completion": "2028-05-31",
+  "quote": "Urakan suunniteltu toteutus alkaa 15.3.2027 ja päättyy 31.5.2028, jolloin työt tulee saattaa valmiiksi.",
+  "source_url": "https://www.hellotender.eu/fi/tarjouskilpailut/kannuksen-uusi-paivakoti-ilmanvaihtourakka-825630-2026",
+  "window_v2": [
+   "2027-05-31",
+   "2028-05-31"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (2 calls, 0 own awards), latest 2024-02-22: Raasakan koulun uudisrakennus, irtokalustehankinnat",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "jyvaskylan_kauramaen_paivakotikoulu_5c81",
+  "building": "Kauramäen päiväkotikoulu",
+  "type": "daycare",
+  "buyer": "Jyväskylän kaupunki",
+  "business_ids": [
+   "0174666-4"
+  ],
+  "completion": "2028-08-15",
+  "quote": "Tavoitteena on, että toiminta uusissa tiloissa voisi alkaa elokuussa 2028.",
+  "source_url": "https://www.jyvaskyla.fi/uutinen/2026-08-24_kaupunginvaltuusto-paatti-2482026-resurssiviisausohjelmasta-kauramaen-paivakotikoulusta-seka",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "DPS",
+  "route_v3_why": "past furniture call-off 2026-09-11 went DPS: SIVI - Päiväkotikalusteet Keskustan päiväkoti (DPS) (DPS flag)",
+  "coverage": "Covered by Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\", expires 2027-12-14; holders not published.",
+  "same_day": {
+   "tokens": [
+    "kauramä"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "kokkolan_halkokarin_koulun_c8a2",
+  "building": "Halkokarin koulun",
+  "type": "school",
+  "buyer": "Kokkolan kaupunki",
+  "business_ids": [
+   "0179377-8"
+  ],
+  "completion": "2028-04-15",
+  "quote": "04/2028 Rakennustyöt valmistuvat",
+  "source_url": "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/kaupunkirakentaminen/halkokarin-koulu-ja-paivakoti-rakennusprojekti",
+  "window_v2": [
+   "2027-04-15",
+   "2028-04-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "DPS",
+  "route_v3_why": "past furniture call-off 2023-05-05 went DPS: Kokkolan kaupunki - Luokka 1/2 Toimitilakalusteet 2021–2025 (DPS) - Kokkolan suo (DPS in title)",
+  "coverage": "Covered by Hansel Oy's dynamic purchasing system \"Toimitilakalusteet 2021–2025 (DPS)\", expires 2027-12-31; holders Input interior Oy, Modeo Oy, Vepsäläinen Oy, Martela Oyj and 2 more.",
+  "same_day": {
+   "tokens": [
+    "halkokar"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "helsingin_kontulan_paivakoti_048c",
+  "building": "Kontulan päiväkoti",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2028-05-15",
+  "quote": "Työ on suunniteltu aloitettavaksi 10-11/2026 ja valmistuvaksi 5/2028.",
+  "source_url": "https://paatokset.hel.fi/fi/asia/hel-2026-010551/7ced4536-9029-cf31-a503-a09ef8600000",
+  "window_v2": [
+   "2027-05-15",
+   "2028-05-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "kontul"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "helsingin_koskelan_ala_aste_paivakoti_75d8",
+  "building": "Koskelan ala-aste päiväkoti",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2028-06-15",
+  "quote": "Rakentamisvaihe käynnistyy kesällä 2026, ja kohde valmistuu kesällä 2028.",
+  "source_url": "https://consti.fi/consti/ajankohtaista/uutiset/consti-toteuttaa-koskelan-ala-asteen-ja-paivakodin-perusparannus-ja-laajennushankkeen",
+  "window_v2": [
+   "2027-06-15",
+   "2028-06-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "koskel",
+    "ala-as"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "suonenjoen_suonenjoen_paivakoti_de18",
+  "building": "Suonenjoen päiväkoti",
+  "type": "daycare",
+  "buyer": "Suonenjoen kaupunki",
+  "business_ids": [
+   "0208061-4"
+  ],
+  "completion": "2028-08-15",
+  "quote": "käyttöönotto päiväkodin toiminta alkaa elokuussa 2028",
+  "source_url": "https://www.suonenjoki.info/djulkaisu/kokous/2026506-3-21878.PDF",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteet, puitejärjestely' by Sansia Oy (until 2028-04-14), evidence: named (buyer 0208061-4 is a contracting party in the eForms XML of EF-8266)",
+  "coverage": "Covered by Sansia Oy's framework \"Irtokalusteet, puitejärjestely\", expires 2028-04-14; holders Martela Oyj, Modeo Oy, Jyväskylän OfficeRoom Oy, Tavara Trading TTR Oy and 8 more.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "helsingin_paivakoti_myllytupa_57f3",
+  "building": "Päiväkoti myllytupa",
+  "type": "daycare",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2028-06-15",
+  "quote": "Rakentamisen ennakoitu valmistumisaika on neljätoista kuukautta, päättyen kesäkuussa 2028.",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/40395/enotice/62343",
+  "window_v2": [
+   "2027-06-15",
+   "2028-06-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "myllytu"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "tampereen_hatanpaan_koulun_12a4",
+  "building": "Hatanpään koulun",
+  "type": "school",
+  "buyer": "Tampereen Tilapalvelut Oy",
+  "business_ids": [
+   "2863261-6",
+   "0211675-2"
+  ],
+  "completion": "2028-09-15",
+  "quote": "Päivitetyn arvion mukaan rakennustyöt valmistuvat syyskuussa 2028.",
+  "source_url": "https://tampere.cloudnc.fi/fi-FI/Toimielimet/Kaupunginhallitus/Kokous_9112026/Hatanpaan_koulun_perusparannus_hankkeen_(529912)",
+  "window_v2": [
+   "2027-09-15",
+   "2028-09-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Oppimistilojen kalusteet' by Tuomi Logistiikka Oy (until 2026-11-30), evidence: named (buyer 0211675-2 is a contracting party in the eForms XML of EF-13996)",
+  "coverage": "Covered by Tuomi Logistiikka Oy's framework \"Oppimistilojen kalusteet\", expires 2026-11-30; holders Isku Interior Oy, Martela Oyj, Lekolar-Printel Oy, Tevella Oy and 2 more. Its notice allows extension beyond that date: \"Varsinaisen sopimuskauden jälkeen sopimusta voidaan jatkaa kahdella (2) yhden vuoden (12 kk) optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "hatanpä"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "raision_myllypellon_koulu_cad3",
+  "building": "Myllypellon koulu",
+  "type": "school",
+  "buyer": "Raision kaupunki",
+  "business_ids": [
+   "0204428-5"
+  ],
+  "completion": "2028-08-15",
+  "quote": "Kouluun avautuu 5–9. luokkien opetustilojen lisäksi Mylly-Antin koulun toimintatilat sekä kirjasto- ja nuorisotilat elokuussa 2028.",
+  "source_url": "https://raisio.fi/fi/uutiset/myllypellon-koulun-rakentaminen-alkaa",
+  "window_v2": [
+   "2027-08-15",
+   "2028-08-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "UNKNOWN",
+  "route_v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2026-11-29",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "myllypell"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "helsingin_hermanninrannan_koulu_638f",
+  "building": "Hermanninrannan koulu",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2029-09-15",
+  "quote": "Rakentaminen alkaa loppuvuonna 2026, ja tilat on tavoitteena ottaa käyttöön syksyllä 2029.",
+  "source_url": "https://www.hel.fi/fi/uutiset/tallainen-uusi-koulu-rakennetaan-hermanninrantaan",
+  "window_v2": [
+   "2028-09-15",
+   "2029-09-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "hermanninrann"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "pohjois_savon_ikaantyneiden_palvelut_9a95",
+  "building": "Ikääntyneiden palvelut",
+  "type": "care_home",
+  "buyer": "Pohjois-Savon hyvinvointialue",
+  "business_ids": [
+   "3221316-6"
+  ],
+  "completion": "2027-03-15",
+  "quote": "Suonenjoella käyttöön otetun Mansikkarinteen lisäksi palveluverkko vahvistuu jo maaliskuussa, kun uusi asumisyksikkö Puijonnokka avataan Kuopion Julkulaan.",
+  "source_url": "https://pshyvinvointialue.fi/fi/w/ik%C3%A4%C3%A4ntyneiden-asumisyksikk%C3%B6-mansikkarinne-avautuu-suonenjoella-72-asiakaspaikkaa-ja-poikkeuksellisen-pieni-hiilijalanj%C3%A4lki",
+  "window_v2": [
+   "2026-03-15",
+   "2027-03-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteet, puitejärjestely' by Sansia Oy (until 2028-04-14), evidence: named (buyer 3221316-6 is a contracting party in the eForms XML of EF-8266)",
+  "coverage": "Covered by Sansia Oy's framework \"Irtokalusteet, puitejärjestely\", expires 2028-04-14; holders Martela Oyj, Modeo Oy, Jyväskylän OfficeRoom Oy, Tavara Trading TTR Oy and 8 more.",
+  "same_day": {
+   "tokens": [
+    "ikääntyneid"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "tampereen_kanjonin_koulu_6d1d",
+  "building": "Kanjonin koulu",
+  "type": "school",
+  "buyer": "Tampereen Tilapalvelut Oy",
+  "business_ids": [
+   "2863261-6",
+   "0211675-2"
+  ],
+  "completion": "2029-01-15",
+  "quote": "Tilat varustellaan loppuvuoden 2028 aikana ja otetaan käyttöön tammikuussa 2029.",
+  "source_url": "https://www.tampere.fi/ajankohtaista/2026/11/23/kanjonin-uuden-koulun-ja-paivakodin-rakentaminen-alkaa-kevaalla",
+  "window_v2": [
+   "2028-01-15",
+   "2029-01-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Oppimistilojen kalusteet' by Tuomi Logistiikka Oy (until 2026-11-30), evidence: named (buyer 0211675-2 is a contracting party in the eForms XML of EF-13996)",
+  "coverage": "Covered by Tuomi Logistiikka Oy's framework \"Oppimistilojen kalusteet\", expires 2026-11-30; holders Isku Interior Oy, Martela Oyj, Lekolar-Printel Oy, Tevella Oy and 2 more. Its notice allows extension beyond that date: \"Varsinaisen sopimuskauden jälkeen sopimusta voidaan jatkaa kahdella (2) yhden vuoden (12 kk) optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "kanjon"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "helsingin_katajanokan_ala_asteen_koulun_530e",
+  "building": "Katajanokan ala-asteen koulun",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2028-11-15",
+  "quote": "Korjaushanke valmistuu loppuvuodesta 2028.",
+  "source_url": "https://www.ncc.fi/tietoa-nccsta/media/lehdistotiedotteet/pressrelease/2026/cb76a124e8c086aa",
+  "window_v2": [
+   "2027-11-15",
+   "2028-11-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "katajanok",
+    "ala-aste",
+    "astee"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "tuusulan_hyrylan_sote_keskus_fab6",
+  "building": "Hyrylän sote-keskus",
+  "type": "hospital_health",
+  "buyer": "Tuusulan kunta",
+  "business_ids": [
+   "0131661-3"
+  ],
+  "completion": "2029-05-15",
+  "quote": "Sote-keskuksen vastaanotto 12/2028 Ensimmäinen asiakas 5/2029",
+  "source_url": "https://tuusula.oncloudos.com/kokous/FFDCE3C1X37F4X48D8XBF02XD4DCBCCE8BC3-3-251491.PDF",
+  "window_v2": [
+   "2028-05-15",
+   "2029-05-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "DPS",
+  "route_v3_why": "past furniture call-off 2026-08-05 went DPS: Tuusulan kunta - Luokka 1 Toimitilakalusteet 2021–2025 (DPS) - Tuusulan  museo-  (DPS flag)",
+  "coverage": "Covered by Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\", expires 2027-12-14; holders not published.",
+  "same_day": {
+   "tokens": [
+    "hyryl"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "sodankylan_sodankylan_kunnanviraston_kirjaston_33b8",
+  "building": "Sodankylän kunnanviraston kirjaston",
+  "type": "library",
+  "buyer": "Sodankylän kunta",
+  "business_ids": [
+   "0193169-1"
+  ],
+  "completion": "2027-09-15",
+  "quote": "Tämänhetkisen aikataulun mukaan kirjasto muuttaa takaisin tuttuihin, peruskorjattuihin tiloihinsa viimeistään syksyllä 2027.",
+  "source_url": "https://www.sodankyla.fi/ajankohtaista/kunnanviraston-ja-kirjaston-perusparannuksen-rakennusurakka-kilpailutetaan-uudelleen-2",
+  "window_v2": [
+   "2026-09-15",
+   "2027-09-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (7 calls, 0 own awards), latest 2022-01-15: Sodankylän monitoimikeskus - Irtokalusteet Koulu",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "lapin_kemijarven_pelastusasema_52af",
+  "building": "Kemijärven pelastusasema",
+  "type": "rescue_station",
+  "buyer": "Lapin hyvinvointialue",
+  "business_ids": [
+   "3221332-6"
+  ],
+  "completion": "2028-12-31",
+  "quote": "Työmaan on määrä alkaa 1.5.2027, ja urakan suunniteltu päättymispäivä on 31.12.2028.",
+  "source_url": "https://www.hellotender.eu/fi/tarjouskilpailut/rakennusurakka-lapin-hyvinvointialue-kemijarven-724919-2026",
+  "window_v2": [
+   "2027-12-31",
+   "2028-12-31"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "UNKNOWN",
+  "route_v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2026-11-29",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "kemijärv"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "vtk_aviapoliksen_lukion_fcf5",
+  "building": "Aviapoliksen lukion",
+  "type": "school",
+  "buyer": "VTK Kiinteistöt Oy",
+  "business_ids": [
+   "0517745-4"
+  ],
+  "completion": "2027-01-15",
+  "quote": "Rakennus otetaan käyttöön alkuvuodesta 2027.",
+  "source_url": "https://aviapoliksenlukio.vantaa.fi/fi",
+  "window_v2": [
+   "2026-01-15",
+   "2027-01-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "UNKNOWN",
+  "route_v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2026-11-29",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "aviapoliks"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "varsinais_suomen_paraisten_asumispalveluyksikko_707c",
+  "building": "Paraisten asumispalveluyksikkö",
+  "type": "care_home",
+  "buyer": "Varsinais-Suomen hyvinvointialue",
+  "business_ids": [
+   "3221065-1"
+  ],
+  "completion": "2029-02-28",
+  "quote": "Start date : 16/02/2027 Duration end date : 28/02/2029",
+  "source_url": "https://ted.europa.eu/en/notice/-/detail/709644-2026",
+  "window_v2": [
+   "2028-02-28",
+   "2029-02-28"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (4 calls, 1 own awards), latest 2025-11-12: TP23/25EU Kalusteet",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "paraist"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "helsingin_pitajanmaen_peruskoulun_dbc1",
+  "building": "Pitäjänmäen peruskoulun",
+  "type": "school",
+  "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+  "business_ids": [
+   "0201256-6"
+  ],
+  "completion": "2029-02-15",
+  "quote": "Rakennustyöt käynnistyvät välittömästi, ja niiden on määrä valmistua helmikuussa 2029.",
+  "source_url": "https://consti.fi/consti/ajankohtaista/uutiset/consti-jatkaa-pitajanmaen-peruskoulun-paivakodin-nuorisotalon-jakirjaston-hankkeen-toteutusvaiheeseen",
+  "window_v2": [
+   "2028-02-15",
+   "2029-02-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "own active framework 'Toimisto- ja julkitilakalusteet' (2024-09-18..2028-09-18)",
+  "coverage": "Covered by Helsingin kaupungin sosiaali-, terveys- ja pelastustoimiala's framework \"Erityisasumisen kalusteet\", expires 2028-05-31; holders Isku Spaces Oy, Modeo Oy, Junet Oy, Kuopion Woodi Oy. Its notice allows extension beyond that date: \"Perussopimuskauden jälkeen on mahdollista tilaajan niin päättäessä jatkaa sopimusta enintään kahden vuoden mittaisella optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "pitäjänmä"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "tampereen_aleksanterin_koulun_1f6f",
+  "building": "Aleksanterin koulun",
+  "type": "school",
+  "buyer": "Tampereen Tilapalvelut Oy",
+  "business_ids": [
+   "2863261-6",
+   "0211675-2"
+  ],
+  "completion": "2027-08-15",
+  "quote": "Aleksanterin koulutalon kolmen koulurakennuksen perusparannus odotetaan valmistuvan elokuussa 2027.",
+  "source_url": "https://www.tampere.fi/ajankohtaista/2026/08/13/ahvenisjarven-uusi-koulutalo-otettiin-kayttoon-elokuussa",
+  "window_v2": [
+   "2026-08-15",
+   "2027-08-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Oppimistilojen kalusteet' by Tuomi Logistiikka Oy (until 2026-11-30), evidence: named (buyer 0211675-2 is a contracting party in the eForms XML of EF-13996)",
+  "coverage": "Covered by Tuomi Logistiikka Oy's framework \"Oppimistilojen kalusteet\", expires 2026-11-30; holders Isku Interior Oy, Martela Oyj, Lekolar-Printel Oy, Tevella Oy and 2 more. Its notice allows extension beyond that date: \"Varsinaisen sopimuskauden jälkeen sopimusta voidaan jatkaa kahdella (2) yhden vuoden (12 kk) optiokaudella.\"",
+  "same_day": {
+   "tokens": [
+    "aleksanter"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "siilinjarven_suininlahden_koulu_b750",
+  "building": "Suininlahden koulu",
+  "type": "school",
+  "buyer": "Siilinjärven kunta",
+  "business_ids": [
+   "0172718-0"
+  ],
+  "completion": "2029-02-15",
+  "quote": "• Käyttöönottovaihe vk 49/2028–vk 5/2029",
+  "source_url": "https://cdn.hankintailmoitukset.fi/public-attachments/2f729b69-e9f0-4ebe-2ba1-08dec6fb1182",
+  "window_v2": [
+   "2028-02-15",
+   "2029-02-15"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteet, puitejärjestely' by Sansia Oy (until 2028-04-14), evidence: named (buyer 0172718-0 is a contracting party in the eForms XML of EF-8266)",
+  "coverage": "Covered by Sansia Oy's framework \"Irtokalusteet, puitejärjestely\", expires 2028-04-14; holders Martela Oyj, Modeo Oy, Jyväskylän OfficeRoom Oy, Tavara Trading TTR Oy and 8 more.",
+  "same_day": {
+   "tokens": [
+    "suininlahd"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "pornaisten_pornaisten_yhtenaiskoulun_930f",
+  "building": "Pornaisten yhtenäiskoulun",
+  "type": "school",
+  "buyer": "Pornaisten kunta",
+  "business_ids": [
+   "0130095-3"
+  ],
+  "completion": "2029-08-01",
+  "quote": "Päättymispäivä : 01/08/2029",
+  "source_url": "https://ted.europa.eu/fi/notice/-/detail/331841-2026",
+  "window_v2": [
+   "2028-08-01",
+   "2029-08-01"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "UNKNOWN",
+  "route_v3_why": "no own system, call-off, used/named joint or central system, own call or construction-notice reason by 1 IDs by 2026-11-29",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [],
+   "note": "name check not possible (no distinctive name stem)"
+  },
+  "status": "open forecast (name check not possible)"
+ },
+ {
+  "unit_id": "haapajarven_jukolan_paivakoti_85f2",
+  "building": "Jukolan päiväkoti",
+  "type": "daycare",
+  "buyer": "Haapajärven kaupunki",
+  "business_ids": [
+   "0209756-3"
+  ],
+  "completion": "2027-07-31",
+  "quote": "Kohteen tulee olla valmis 31.7.2027 mennessä.",
+  "source_url": "https://cdn.hankintailmoitukset.fi/public-attachments/4ea15e85-cf58-430b-cdd8-08df212335cf",
+  "window_v2": [
+   "2026-07-31",
+   "2027-07-31"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "OPEN",
+  "route_v3_why": "own furniture competitions before (1 calls, 0 own awards), latest 2024-06-20: K.J. Ståhlbergin koulun IRTOKALUSTEHANKINTA",
+  "coverage": "Possible: Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\" (expires 2027-12-14) and 10 other frameworks or DPS could be used, but there is no sign this buyer has used one.",
+  "same_day": {
+   "tokens": [
+    "jukol"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "sipoon_soderkulla_skola_61ff",
+  "building": "Söderkulla skola",
+  "type": "school",
+  "buyer": "Sipoon kunta",
+  "business_ids": [
+   "0203533-8"
+  ],
+  "completion": "2027-10-15",
+  "quote": "Tavoitteena on, että rakennustyöt valmistuvat lokakuun 2027 loppuun mennessä.",
+  "source_url": "https://www.sipoo.fi/fi/uutiset/soderkulla-skolan-rakennustyot-etenevat-aikataulussa/",
+  "window_v2": [
+   "2026-10-15",
+   "2027-10-15"
+  ],
+  "light_v2": "green",
+  "made_on": "2026-11-29",
+  "tier": "A",
+  "route_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteet' by Numera Palvelut Oy (until 2030-12-27), evidence: named (buyer 0203533-8 is a contracting party in the eForms XML of EF-57147)",
+  "coverage": "Covered by Numera Palvelut Oy's framework \"Leikkikenttävälineet, puisto- ja ulkoliikuntakalusteet ja välineet sekä vuositar\", expires 2030-04-10; holders Kompan Suomi Oy, Finture Oy, Lappset Group Oy, LeikkiSet Oy and 7 more.",
+  "same_day": {
+   "tokens": [
+    "söderkul",
+    "skola"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ },
+ {
+  "unit_id": "salon_tupurin_koulun_4e79",
+  "building": "Tupurin koulun",
+  "type": "school",
+  "buyer": "Salon kaupunki",
+  "business_ids": [
+   "0139533-1"
+  ],
+  "completion": "2029-12-03",
+  "quote": "Kokonaisurakka julkisivu- vesikatto- ja pihatöineen valmis ja vastaanotettu 3.12.2029.",
+  "source_url": "https://www.hankintailmoitukset.fi/en/public/procedure/38714/enotice/60583",
+  "window_v2": [
+   "2028-12-03",
+   "2029-12-03"
+  ],
+  "light_v2": "yellow",
+  "made_on": "2026-11-29",
+  "tier": "A2",
+  "route_v3": "DPS",
+  "route_v3_why": "past furniture call-off 2025-07-29 went DPS: Salon kaupunki - Päiväkoti- ja koulutilakalusteet 2021–2025 (DPS) - Päiväkotien  (DPS flag)",
+  "coverage": "Covered by Hansel Oy's dynamic purchasing system \"Päiväkoti- ja koulukalusteet 2021–2025 (DPS)\", expires 2027-12-14; holders not published.",
+  "same_day": {
+   "tokens": [
+    "tupur"
+   ],
+   "named_furniture_notices": []
+  },
+  "status": "open forecast"
+ }
+]
