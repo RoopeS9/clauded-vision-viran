@@ -115,8 +115,8 @@ got no offers, and the same thing is asked for again 2 to 3 months later.
 - Buyers are matched by exact name after cleaning; a buyer who writes its name differently the
   second time is missed. A tender that came back below the EU threshold is not on the portal and
   counts as "did not come back".
-- 73 units are not independent: one buyer with several failed notices in the sample appears
-  several times (1,282 units, but fewer distinct buyers).
+- The units are not independent: the 1,282 units come from 818 distinct buyers, and 191 buyers
+  appear more than once (several failed notices or product codes in the three weeks).
 - The reading of the examples used the API's fields, not the published pages.
 
 ## Looked at after the result — NOT part of the test, not a pass
