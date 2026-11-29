@@ -4,6 +4,9 @@ import glob
 import re
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROUTE_WORDS = {"DPS": "a call-off under a DPS (a club anyone can join)", "FRAMEWORK_CALL_OFF": "an order inside a framework club",
@@ -26,6 +29,47 @@ SEE = {"DPS": "a call-off notice inside the DPS, in Hilma (Kokkola's 2023 furnit
        "OPEN": "an open call in Hilma."}
 MONETRA_NOTE = (" Its first term ends 30 Nov 2026, but the notice allows two one-year options to 30 Nov 2028 (\"Sopimusta on oikeus jatkaa "
                 "kahdelle erilliselle yhden (1) vuoden mittaiselle optiokaudelle ajalle 1.12.2026 - 30.11.2027 sekä 1.12.2027 - 30.11.2028.\", Hilma EF-12969).")
+
+
+def load_terms():
+    ps = sorted(glob.glob(os.path.join(HERE, "club_terms_*.json")))
+    return {(r["owner"].lower(), r["title"].lower()): r for r in json.load(open(ps[-1]))} if ps else {}
+
+
+TERMS = {}
+
+
+def term_of(owner, title):
+    return TERMS.get(((owner or "").lower(), (title or "").lower()))
+
+
+def term_quotes(r, k=2):
+    if not r or not r["term_quotes"]:
+        return [], None
+    q = r["term_quotes"][-1]
+    qs = [x for x in dict.fromkeys(q["quotes"]) if not re.search(r"arvo|€", x)][:k]
+    return qs, q
+
+
+def term_line(owner, title):
+    r = term_of(owner, title)
+    qs, q = term_quotes(r)
+    if r and r["status"].startswith("re-tendering"):
+        qs = [x for x in dict.fromkeys(q["quotes"]) if re.search(r"määräaikainen|Tavoitteena", x)] if q else []
+        nw = r["no_winner"][-1] if r["no_winner"] else None
+        oc = r["open_calls"][-1] if r["open_calls"] else None
+        return (f"{owner} \"{title}\" has **no holders yet**: its first call ended with no winner"
+                + (f" (award notice {nw['notice']}, {fmt(nw['date'])}: winner status \"clos-nw\", closed with no winner chosen)" if nw else "")
+                + (f"; it was called again the same day ([{oc['notice']}]({oc['url']})), bids were due {fmt(oc['bids_due'])}" if oc else "")
+                + (", " + " ".join(f'\"{x}\"' for x in qs) if qs else "") + ". No award notice yet on " + fmt(r["checked_on"]) + ".")
+    if qs:
+        return f"{owner} \"{title}\": " + " ".join(f'\"{x}\"' for x in qs) + f" ([{q['notice']}]({q['url']}))."
+    return None
+
+
+def has_option(owner, title):
+    qs, _ = term_quotes(term_of(owner, title), k=5)
+    return any(re.search(r"optio|jatkaa", x, re.I) for x in qs)
 
 
 def v2(c):
@@ -55,10 +99,21 @@ def this_week(c):
                      "\"Päiväkoti- ja koulukalusteet 2021–2025\", which Kivistö and Lepsämä bought through; it runs until 14 Dec 2027 "
                      "(\"Yhteishankinnan voimassaoloaika 15.12.2021 - 14.12.2027\", hansel.fi, opened 29 Nov): join it as well.")
         return base
+    rt = term_of(owner, title)
+    if door == "FRAMEWORK_CALL_OFF" and owner and rt and rt["status"].startswith("re-tendering"):
+        oc = rt["open_calls"][-1] if rt["open_calls"] else None
+        return (f"{owner}'s \"{title}\" has no holders yet (its first call ended with no winner; the new call"
+                + (f" closed for bids on {fmt(oc['bids_due'])}" if oc and oc.get("bids_due") else "")
+                + (" and aims to start in December 2026, as quoted under Club terms). " if any("joulukuussa 2026" in x for x in sum((t["quotes"] for t in rt["term_quotes"]), [])) else "). ")
+                + f"Watch Hilma for its award notice, which names the holders; if you bid, you may be in it; if not, approach the winners as a "
+                f"partner once named. Also put {c['buyer']} on your tender watch from {a}: if the club is not in force in time, the city has to buy on its own.")
     if door == "FRAMEWORK_CALL_OFF" and owner:
         extra = (" Ask Monetra whether it will use its option years (the first term ends 30 Nov 2026)." if "Monetra" in owner else "")
         exp = re.search(r"expires (\d{4}-\d{2}-\d{2})", c["coverage"] or "")
-        if exp and not extra and dt.date.fromisoformat(exp.group(1)) < v2(c)[0]:
+        if exp and not extra and dt.date.fromisoformat(exp.group(1)) < v2(c)[0] and has_option(owner, title):
+            extra = (f" Its first term ends {fmt(exp.group(1))}, before the window opens, but the notice allows extension (quoted under Club terms): "
+                     f"ask {owner} whether it will extend.")
+        elif exp and not extra and dt.date.fromisoformat(exp.group(1)) < v2(c)[0]:
             extra = (f" This framework's current term ends {fmt(exp.group(1))}, before the window opens: watch for its renewal or "
                      f"successor call and be ready to bid in it.")
         who = (f"If you hold {owner}'s framework \"{title}\", tell {c['buyer']} now that you can deliver for this building. If you don't, "
@@ -90,7 +145,25 @@ def fmt(d):
     return dt.date.fromisoformat(d).strftime("%-d %b %Y")
 
 
+def see_for(c, door):
+    (o_, _k, t_), _h = club_parts(c["coverage"])
+    if door == "FRAMEWORK_CALL_OFF" and (term_of(o_, t_) or {}).get("status", "").startswith("re-tendering"):
+        return (f"first {o_}'s award notice in Hilma, which names the holders; then the order decision in {c['buyer']}'s minutes. "
+                f"If the club is not in force in time, {c['buyer']}'s own open call in Hilma.")
+    return SEE.get(door, "unclear.")
+
+
+def clubs_for(c):
+    from forecasts.club_terms import clubs_of
+    kinds = {(k["owner"], k["title"]): k for k in c.get("clubs") or []}
+    (o_, _k, t_), _h = club_parts(c["coverage"])
+    keep = lambda o, t: (o, t) not in kinds or kinds[(o, t)].get("used") or (o, t) == (o_, t_)
+    return [(o, t) for o, t in clubs_of(c) if (kinds.get((o, t)) or {}).get("kind", "FRAMEWORK") == "FRAMEWORK" and keep(o, t)]
+
+
 def main():
+    global TERMS
+    TERMS = load_terms()
     path = sorted(glob.glob(os.path.join(HERE, "forecasts_*.json")))[-1]
     cards = json.load(open(path))
     made = cards[0]["made_on"]
@@ -106,6 +179,10 @@ def main():
         ted_n = s["ted"].get("n")
         door = c["route_frozen_v3"]
         cov = c["coverage"] + (MONETRA_NOTE if "Monetra" in (c["coverage"] or "") else "")
+        (o_, _k, t_), _h = club_parts(c["coverage"])
+        if (term_of(o_, t_) or {}).get("status", "").startswith("re-tendering"):
+            cov += (" The frozen club check counted this framework from its call notice; the club has no award yet (see Club terms), so no one "
+                    "can sell through it today.")
         out += [f"## {i}. {c['project']} ({c['buyer']})",
                 f"- **In one line:** {c['buyer']} is building {c['project']}; it opens around {month_year(c)}. We expect its furniture to be "
                 f"bought in the year before it opens, between {v2(c)[0].strftime('%-d %b %Y')} and {v2(c)[1].strftime('%-d %b %Y')} (the window {opens(c)}), through {DOOR_PLAIN.get(door, door)}. "
@@ -118,18 +195,23 @@ def main():
                 f"{fmt(c['window'][0])} to {fmt(c['window'][1])}. Light today: **{light2(c)}** (green from 6 months before the window).",
                 f"- **Which door:** frozen route rule (v2): {ROUTE_WORDS.get(c['route_frozen_v2'], c['route_frozen_v2'])}; frozen v3: "
                 f"{ROUTE_WORDS.get(c['route_frozen_v3'], c['route_frozen_v3'])} ({c['route_v3_why']}).",
-                f"- **What you will see:** {SEE.get(door, 'unclear.')}",
+                f"- **What you will see:** {see_for(c, door)}",
                 f"- **What a supplier does this week:** {this_week(c)}",
                 f"- **Who can sell:** {cov}",
+                *( [f"- **Club terms (read today from each club's own notice, `forecasts/club_terms.py`):** " + " ".join(tl)] if (tl := [x for x in (term_line(o, t) for o, t in clubs_for(c)) if x]) else []),
                 f"- **Not out yet:** checked {s['run_at_utc']} UTC. Hilma: {s['hilma']['n']} furniture notices by {', '.join(c['business_ids'])} "
                 f"since {s['hilma']['query'].split('published ')[-1]}; TED: {ted_n} CPV 39 notices with the buyer's name since then, "
                 f"none naming the building. Already published: **{'YES, drop this card' if s['already_published'] else 'no'}**.",
                 ""]
-    out += ["## Flag: a club at the end of its first term",
+    out += ["## Flag: clubs at the end of their first term, and one with no holders",
             "Monetra Oulu's joint loose-furniture framework \"Irtokalusteiden hankinta\" (Hilma EF-12969; Pohjois-Pohjanmaan hyvinvointialue and Iin kunta "
             "are named parties) ends its first term on **30 Nov 2026** and may be extended by two one-year options to 30 Nov 2028. On 29 Nov no new "
             "furniture call by Monetra is in TED or Hilma, so an extension is likely; if not, a new call. Cards 3 and 4 assume the club continues. "
-            "Our club check read only the first term (a known limit, now listed in NIGHT_RESULTS).", ""]
+            "Tuomi's \"Oppimistilojen kalusteet\" (first term to 30 Nov 2026) and \"Lastenkalusteet\" (to 31 Dec 2026) each allow two one-year options; "
+            "Tuomi's \"hoivakalusteet\" (to 31 Dec 2026) and \"Toimistokalusteet\" (to 4 Sep 2027) allow an open-ended option. "
+            "Numera's \"Irtokalusteet\", the door on card 5, has no holders yet: the first call closed with no winner and the re-run's award is not out. "
+            "The frozen club check read one end date per club and counted a call as a club before any award (known limits, listed in NIGHT_RESULTS); "
+            "`forecasts/club_terms.py` re-reads each club's own notice and the cards quote it.", ""]
     mp = os.path.join(HERE, "money_poland", "RESULT.md")
     if os.path.exists(mp):
         out += ["## Money, Poland (hospital equipment): no open forecast left", "",
