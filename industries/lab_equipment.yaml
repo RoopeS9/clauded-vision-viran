@@ -23,7 +23,7 @@ positions:
         why: Research-infrastructure grants and EU funding name the equipment before any tender exists.
         signals: [ST04, ST03]
         clocks:
-          - { signal: ST04, anchor: funding_secured, window_months: [3, 18], status: hypothesis, source: "playbook hypothesis; the registry's ST04 lag is 'bounded by programme deadline'. Measured since (development): Finnish lab calls a median 423 days after a grant page (sources/fi_lab/RESULTS.md); Polish hospital lists, first call a median 127 days after the list (sources/forward_money/). Not frozen" }
+          - { signal: ST04, anchor: funding_secured, window_months: [3, 18], status: hypothesis, source: "playbook hypothesis; the registry's ST04 lag is 'bounded by programme deadline'. Measured since (development): Finnish lab calls a median 380 days after a grant or project date, 22 of 263 calls (sources/fi_lab/RESULTS.md); Polish hospital lists, first call a median 127 days after the list (sources/forward_money/). Not frozen" }
       - family: change
         used: true
         why: A new or renovated lab building needs instruments and lab furniture.
