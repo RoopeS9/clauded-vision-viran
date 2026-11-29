@@ -165,8 +165,9 @@ def step_score() -> None:
         extra = json.load(open(ph))
         L += [f"- Matching those calls' buyers to funded rows by name (80% of the buyer's name words in the row, `posthoc_name_match.json`) adds {len(extra)} rows: "
               f"**{len(hit) + len(extra)} of {len(F)} ({100 * (len(hit) + len(extra)) / len(F):.0f}%)**. Still under the 50% line."]
-    L += ["- The one unfunded row with calls (KPOD.07.02-IP.10-0248/24) was on the 'negative on formal criteria' list of 10 March; its calls start later, "
-          "consistent with the list updates of 24 April and 4 June 2025. Not checked against those lists row by row.",
+    L += ["- The one unfunded row with calls (KPOD.07.02-IP.10-0248/24, Zgorzelec hospital) was on the 'negative on formal criteria' list of "
+          "10 March and is on the **funded** list of 24 April 2025 (level SOLO II, after re-assessment; checked in that PDF). Its first call "
+          "came on 6 October 2025. So no row that stayed unfunded produced a call.",
           "- The other 113 application numbers on these calls end in /25: later calls for proposals in the same programme (cardiology), outside this test.", ""]
     open(os.path.join(HERE, "RESULTS.md"), "w").write("\n".join(L) + "\n")
     print("\n".join(L))

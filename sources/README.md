@@ -151,8 +151,8 @@ projects funded, 155 not. Every row has an application number, and the tenders p
 - Why 38% is a floor: purchases under the EU threshold are not on TED, and 179 calls mention the programme without the number.
 
 In plain words: the day the list came out, a supplier could know 102 hospitals with money to spend. At least 4 in 10 then
-published tenders we can tie to the grant, starting about four months later, and almost none of the hospitals that were turned
-down did.
+published tenders we can tie to the grant, starting about four months later. The one turned-down hospital that also did was
+funded six weeks later, on the list update of 24 April 2025.
 
 **The forward source this points to.** By EU law every managing authority must publish its list of funded operations, with a
 unique code, beneficiary, start date, expected completion date and total cost, in machine-readable form, updated at least every
