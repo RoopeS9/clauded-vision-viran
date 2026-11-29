@@ -1,0 +1,62 @@
+{
+ "unit_id": "kuopion_saarikellon_paivakoti_d36e",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf985b608c82ad80c4b); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 83.7,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.kuopio.fi/kuopionkaupunki/tilapalvelut/hankkeet-2/saarikellon-paivakodin-hanke",
+     "https://www.kuopio.fi/app/uploads/2026/02/sansia-voimassa-olevat-hankinnat-kuopion-kaupunki10022026.pdf"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.kuopio.fi/kuopionkaupunki/tilapalvelut/hankkeet-2/saarikellon-paivakodin-hanke"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.kuopio.fi/kuopionkaupunki/tilapalvelut/hankkeet-2/saarikellon-paivakodin-hanke",
+     "https://www.kuopio.fi/app/uploads/2026/02/sansia-voimassa-olevat-hankinnat-kuopion-kaupunki10022026.pdf"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.kuopio.fi/kuopionkaupunki/tilapalvelut/hankkeet-2/saarikellon-paivakodin-hanke",
+     "https://www.kuopio.fi/app/uploads/2026/02/sansia-voimassa-olevat-hankinnat-kuopion-kaupunki10022026.pdf"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.kuopio.fi/kuopionkaupunki/tilapalvelut/hankkeet-2/saarikellon-paivakodin-hanke",
+     "https://www.kuopio.fi/app/uploads/2026/02/sansia-voimassa-olevat-hankinnat-kuopion-kaupunki10022026.pdf"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.kuopio.fi/kuopionkaupunki/tilapalvelut/hankkeet-2/saarikellon-paivakodin-hanke",
+     "https://www.kuopio.fi/app/uploads/2026/02/sansia-voimassa-olevat-hankinnat-kuopion-kaupunki10022026.pdf"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "unit_id": "sastamalan_pehulan_monipalvelukeskus_19c5",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": "Approximately €175,000 (VAT 0%)",
+ "decided_on": "2025-04-23",
+ "evidence": [
+  {
+   "url": "https://sastamalad10.oncloudos.com/cgi/DREQUEST.PHP?id=2025662-8&page=meetingitem",
+   "date": "2025-04-23",
+   "quote": "Tuomi Logistiikka Oy pyysi Sastamalan kaupungin toimeksiannosta tarjouksia Pehulan monipalvelukeskuksen irtokalusteiden hankinnasta minikilpailutuksena.",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf999268b063a8c224e); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://sastamalad10.oncloudos.com/cgi/DREQUEST.PHP?id=2025662-8&page=meetingitem",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": true,
+  "seconds": 52.9,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://sastamalad10.oncloudos.com/cgi/DREQUEST.PHP?id=2025662-8&page=meetingitem"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://sastamalad10.oncloudos.com/cgi/DREQUEST.PHP?id=2025662-8&page=meetingitem"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://sastamalad10.oncloudos.com/cgi/DREQUEST.PHP?id=2025662-8&page=meetingitem"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://sastamalad10.oncloudos.com/cgi/DREQUEST.PHP?id=2025662-8&page=meetingitem"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://sastamalad10.oncloudos.com/cgi/DREQUEST.PHP?id=2025662-8&page=meetingitem"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://sastamalad10.oncloudos.com/cgi/DREQUEST.PHP?id=2025662-8&page=meetingitem"
+    ]
+   }
+  ]
+ }
+}

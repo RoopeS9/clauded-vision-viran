@@ -1,0 +1,65 @@
+{
+ "unit_id": "siikajoen_paavolan_monitoimitalon_9982",
+ "label": "OPEN",
+ "value_eur": "220000",
+ "decided_on": "2023-03-01",
+ "evidence": [
+  {
+   "url": "https://fi.openprocurements.com/tender/2022-paavolan-monitoimitalon-ensikertaisen-kalustuksen-hankinta/",
+   "date": "2023-03-01",
+   "quote": "Menettelyn tyyppi: Avoin menettely",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9ab2a83b030645e17); raw answer OPEN, names_building yes; quote check: fetched https://fi.openprocurements.com/tender/2022-paavolan-monitoimitalon-ensikertaisen-kalustuksen-hankinta/",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": true,
+  "seconds": 89.1,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2022-paavolan-monitoimitalon-ensikertaisen-kalustuksen-hankinta/"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2022-paavolan-monitoimitalon-ensikertaisen-kalustuksen-hankinta/"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2022-paavolan-monitoimitalon-ensikertaisen-kalustuksen-hankinta/"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2022-paavolan-monitoimitalon-ensikertaisen-kalustuksen-hankinta/"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://hankintakalenteri.fi/Hankintapaatos/Hankintapaatos/144479"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2022-paavolan-monitoimitalon-ensikertaisen-kalustuksen-hankinta/"
+    ]
+   }
+  ]
+ }
+}

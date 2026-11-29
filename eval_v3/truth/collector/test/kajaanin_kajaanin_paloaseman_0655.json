@@ -1,0 +1,62 @@
+{
+ "unit_id": "kajaanin_kajaanin_paloaseman_0655",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9831367cc3a9c9cc3); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 99.1,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://kajaani.fi/tiedotteet/kajaanin-uusi-paloasema-ja-kaupungin-varikko-valmiina-kayttoon-kustannustehokkuutta-ja-laatua-palveluihin-tilojen-yhteiskaytolla",
+     "https://kajaani.cloudnc.fi/download/noname/%7B001bf12f-afda-4179-92f0-a69260e9cd4c%7D/66029"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://kajaani.fi/tiedotteet/kajaanin-uusi-paloasema-ja-kaupungin-varikko-valmiina-kayttoon-kustannustehokkuutta-ja-laatua-palveluihin-tilojen-yhteiskaytolla"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://kajaani.fi/tiedotteet/kajaanin-uusi-paloasema-ja-kaupungin-varikko-valmiina-kayttoon-kustannustehokkuutta-ja-laatua-palveluihin-tilojen-yhteiskaytolla",
+     "https://kajaani.cloudnc.fi/download/noname/%7B001bf12f-afda-4179-92f0-a69260e9cd4c%7D/66029"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://kajaani.fi/tiedotteet/kajaanin-uusi-paloasema-ja-kaupungin-varikko-valmiina-kayttoon-kustannustehokkuutta-ja-laatua-palveluihin-tilojen-yhteiskaytolla",
+     "https://kajaani.cloudnc.fi/download/noname/%7B001bf12f-afda-4179-92f0-a69260e9cd4c%7D/66029"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://kajaani.fi/tiedotteet/kajaanin-uusi-paloasema-ja-kaupungin-varikko-valmiina-kayttoon-kustannustehokkuutta-ja-laatua-palveluihin-tilojen-yhteiskaytolla",
+     "https://kajaani.cloudnc.fi/download/noname/%7B001bf12f-afda-4179-92f0-a69260e9cd4c%7D/66029"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://kajaani.fi/tiedotteet/kajaanin-uusi-paloasema-ja-kaupungin-varikko-valmiina-kayttoon-kustannustehokkuutta-ja-laatua-palveluihin-tilojen-yhteiskaytolla",
+     "https://kajaani.cloudnc.fi/download/noname/%7B001bf12f-afda-4179-92f0-a69260e9cd4c%7D/66029"
+    ]
+   }
+  ]
+ }
+}

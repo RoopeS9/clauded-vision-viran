@@ -1,0 +1,57 @@
+{
+ "unit_id": "narpes_pjelax_skola_f4dc",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a45e94129fd587de); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 62.8,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/e62103a0-e30f-4371-aad6-08db31a6ad4c"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/e62103a0-e30f-4371-aad6-08db31a6ad4c"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/e62103a0-e30f-4371-aad6-08db31a6ad4c"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/e62103a0-e30f-4371-aad6-08db31a6ad4c"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/e62103a0-e30f-4371-aad6-08db31a6ad4c"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/e62103a0-e30f-4371-aad6-08db31a6ad4c"
+    ]
+   }
+  ]
+ }
+}

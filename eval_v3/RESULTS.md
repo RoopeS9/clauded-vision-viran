@@ -105,6 +105,27 @@ Because exam A couldn't test the route rule, exam B started from **published** f
 v3's DPS precision 8/13 = 0.62 passes criterion (1) barely; framework call-offs not testable. v3 loses to v2 mainly because its
 "any call-off in 4 years" step called three Defence Forces open calls DPS. Details: `eval_v3/exam_b/RESULTS_B.md`.
 
+## Exam A re-scored with collector truths (rule committed before the collector ran on test, `2785d9b`)
+A batch collector (`collect/parallel_task.py`, Parallel Task API, one structured question per building, every quote re-checked word
+for word against the fetched page) was validated on the 109 practice buildings first: where the agents had found a route, its raw
+answers agreed 41 of 44 times and its **verified** answers 14 of 14; it added 6 verified labels the agents missed; the whole run took
+about 10 minutes (`eval_v3/truth/collector/train/`). Run blind on the 25 exam buildings, it added **2 verified truths**:
+- **Pehula (Sastamala): framework call-off** (Sastamala minutes: "Tuomi Logistiikka Oy pyysi Sastamalan kaupungin toimeksiannosta
+  tarjouksia Pehulan monipalvelukeskuksen irtokalusteiden hankinnasta minikilpailutuksen…"). v3 said OPEN: **miss**; its coverage
+  check said **covered: yes**: right.
+- **Paavola (Siikajoki): open call**, v3 right, **but leaked**: the purchase (published 19 Mar 2023) came before the unit's prediction
+  date (31 Aug 2023, from a late completion estimate), and v3's evidence is that purchase itself. The automatic leak check missed it
+  (the truth cites a different site for the same tender), so it was flagged by hand and is scored both ways.
+
+| | with Paavola (n = 3) | without the leak (n = 2) |
+|---|---|---|
+| v3 | 2/3 | **1/2** |
+| v2 | 2/3 | 1/2 |
+| always-OPEN | 2/3 | 1/2 |
+
+Conclusion unchanged: the furniture exam can't separate the rules (n = 2). Lessons for the next design: truth must be visible by
+construction, and a unit whose purchase precedes its prediction date must be dropped, not predicted (both built into `eval_intl`).
+
 ## Reproduce
 `python -m eval_v3.score_test` (JSON with every number above, intervals included). The test run itself refuses to run again
 (`eval_v3/run_test.py`).

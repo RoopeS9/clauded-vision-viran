@@ -1,0 +1,62 @@
+{
+ "unit_id": "varkauden_varkauden_pelastusasema_cd99",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99271d5dd5e988d00); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 96.6,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://hankintakalenteri.fi/Hankintapaatos/Dokumentti/138088",
+     "https://www.mercell.com/fi-fi/hankinta/185914705/varkauden-pelastusasema-uudisrakennuksen-rakentaminen-kokonaisurakka-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://hankintakalenteri.fi/Hankintapaatos/Dokumentti/138088",
+     "https://www.mercell.com/fi-fi/hankinta/185914705/varkauden-pelastusasema-uudisrakennuksen-rakentaminen-kokonaisurakka-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://hankintakalenteri.fi/Hankintapaatos/Dokumentti/138088",
+     "https://www.mercell.com/fi-fi/hankinta/185914705/varkauden-pelastusasema-uudisrakennuksen-rakentaminen-kokonaisurakka-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://hankintakalenteri.fi/Hankintapaatos/Dokumentti/138088",
+     "https://www.mercell.com/fi-fi/hankinta/185914705/varkauden-pelastusasema-uudisrakennuksen-rakentaminen-kokonaisurakka-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://hankintakalenteri.fi/Hankintapaatos/Dokumentti/138088"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://hankintakalenteri.fi/Hankintapaatos/Dokumentti/138088",
+     "https://www.mercell.com/fi-fi/hankinta/185914705/varkauden-pelastusasema-uudisrakennuksen-rakentaminen-kokonaisurakka-hankinta.aspx"
+    ]
+   }
+  ]
+ }
+}

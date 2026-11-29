@@ -1,0 +1,57 @@
+{
+ "unit_id": "etela_karjalan_hyvinvointialueen_joutsenon_paloase_0af3",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99d5f7d3ec1a67760); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 76.7,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2024-etela-karjalan-hyvinvointialueen-joutsenon-paloaseman-kokonaisurakka/"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2024-etela-karjalan-hyvinvointialueen-joutsenon-paloaseman-kokonaisurakka/"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2024-etela-karjalan-hyvinvointialueen-joutsenon-paloaseman-kokonaisurakka/"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2024-etela-karjalan-hyvinvointialueen-joutsenon-paloaseman-kokonaisurakka/"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2024-etela-karjalan-hyvinvointialueen-joutsenon-paloaseman-kokonaisurakka/"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2024-etela-karjalan-hyvinvointialueen-joutsenon-paloaseman-kokonaisurakka/"
+    ]
+   }
+  ]
+ }
+}

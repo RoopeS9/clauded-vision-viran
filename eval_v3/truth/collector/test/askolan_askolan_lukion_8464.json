@@ -1,0 +1,57 @@
+{
+ "unit_id": "askolan_askolan_lukion_8464",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9887902b068b63c60); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 101.5,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/96881/notice/143601"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/96881/notice/143601"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/96881/notice/143601"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/96881/notice/143601"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/96881/notice/143601"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/96881/notice/143601"
+    ]
+   }
+  ]
+ }
+}

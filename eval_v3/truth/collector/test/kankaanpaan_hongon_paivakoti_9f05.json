@@ -1,0 +1,57 @@
+{
+ "unit_id": "kankaanpaan_hongon_paivakoti_9f05",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9aa62f53421780ab9); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 131.2,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/102923/notice/149983/details"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/102923/notice/149983/details"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/102923/notice/149983/details"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/102923/notice/149983/details"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/102923/notice/149983/details"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/102923/notice/149983/details"
+    ]
+   }
+  ]
+ }
+}

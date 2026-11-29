@@ -1,0 +1,57 @@
+{
+ "unit_id": "etela_savon_kuunsilta_palvelutalo_juva_b555",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b8a38f6ff5d86bf8); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 76.7,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://etelasavonha.fi/2023/12/29/eloisan-yhteisollisen-asumispalvelun-yksikon-kuunsillan-rakennustyot-alkavat-juvalla-vaikutuksia-lahialueen-toimintoihin/"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "low",
+    "urls": [
+     "https://etelasavonha.fi/2023/12/29/eloisan-yhteisollisen-asumispalvelun-yksikon-kuunsillan-rakennustyot-alkavat-juvalla-vaikutuksia-lahialueen-toimintoihin/"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://etelasavonha.fi/2023/12/29/eloisan-yhteisollisen-asumispalvelun-yksikon-kuunsillan-rakennustyot-alkavat-juvalla-vaikutuksia-lahialueen-toimintoihin/"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://etelasavonha.fi/2023/12/29/eloisan-yhteisollisen-asumispalvelun-yksikon-kuunsillan-rakennustyot-alkavat-juvalla-vaikutuksia-lahialueen-toimintoihin/"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://etelasavonha.fi/2023/12/29/eloisan-yhteisollisen-asumispalvelun-yksikon-kuunsillan-rakennustyot-alkavat-juvalla-vaikutuksia-lahialueen-toimintoihin/"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://etelasavonha.fi/2023/12/29/eloisan-yhteisollisen-asumispalvelun-yksikon-kuunsillan-rakennustyot-alkavat-juvalla-vaikutuksia-lahialueen-toimintoihin/"
+    ]
+   }
+  ]
+ }
+}

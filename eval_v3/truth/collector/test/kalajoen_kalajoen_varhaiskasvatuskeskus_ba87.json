@@ -1,0 +1,66 @@
+{
+ "unit_id": "kalajoen_kalajoen_varhaiskasvatuskeskus_ba87",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": "2025-02-12",
+ "evidence": [
+  {
+   "url": "https://www4.kalajoki.fi/djulkaisu/kokous/2025514-1.PDF",
+   "date": "2025-02-12",
+   "quote": "Irtokalustehankinta ei sisälly rakennusurakkaan, vaan se on erillishankinta.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99c039a3ccfac3b8b); raw answer USER_BOUGHT, names_building yes; quote check: fetch failed: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+ "collector": {
+  "raw_label": "USER_BOUGHT",
+  "verified": false,
+  "seconds": 201.1,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://www4.kalajoki.fi/djulkaisu/kokous/2025514-1.PDF"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www4.kalajoki.fi/djulkaisu/kokous/2025514-1.PDF"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www4.kalajoki.fi/djulkaisu/cgi/DREQUEST.PHP?id=2025514-1&page=meetingitem",
+     "https://www4.kalajoki.fi/djulkaisu/kokous/2025514-1.PDF"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://www4.kalajoki.fi/djulkaisu/kokous/2025514-1.PDF"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www4.kalajoki.fi/djulkaisu/cgi/DREQUEST.PHP?id=2025514-1&page=meetingitem"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www4.kalajoki.fi/djulkaisu/kokous/2025514-1.PDF"
+    ]
+   }
+  ]
+ }
+}

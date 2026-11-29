@@ -1,0 +1,57 @@
+{
+ "unit_id": "sipoon_sipoon_pelastusasema_fd4c",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a0cf977ef3342e4a); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 76.4,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2023614-6"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2023614-6"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2023614-6"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2023614-6"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2023614-6"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2023614-6"
+    ]
+   }
+  ]
+ }
+}

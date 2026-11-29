@@ -1,0 +1,65 @@
+{
+ "unit_id": "tervon_tervon_yhtenaiskoulu_cf56",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": "2025-05-07",
+ "evidence": [
+  {
+   "url": "https://www.mercell.com/en/tender/256284594/yhtenaiskoulun-ja-kirjaston-irtokalusteet-tervon-kunta-tender.aspx",
+   "date": "2025-05-07",
+   "quote": "Procedure Open procedure",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99a2f0bcdc62b8888); raw answer OPEN, names_building yes; quote check: fetched https://www.mercell.com/en/tender/256284594/yhtenaiskoulun-ja-kirjaston-irtokalusteet-tervon-kunta-tender.aspx",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 80.4,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/en/tender/256284594/yhtenaiskoulun-ja-kirjaston-irtokalusteet-tervon-kunta-tender.aspx"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/en/tender/256284594/yhtenaiskoulun-ja-kirjaston-irtokalusteet-tervon-kunta-tender.aspx"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/en/tender/256284594/yhtenaiskoulun-ja-kirjaston-irtokalusteet-tervon-kunta-tender.aspx"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/en/tender/256284594/yhtenaiskoulun-ja-kirjaston-irtokalusteet-tervon-kunta-tender.aspx"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/en/tender/256284594/yhtenaiskoulun-ja-kirjaston-irtokalusteet-tervon-kunta-tender.aspx"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/en/tender/256284594/yhtenaiskoulun-ja-kirjaston-irtokalusteet-tervon-kunta-tender.aspx"
+    ]
+   }
+  ]
+ }
+}

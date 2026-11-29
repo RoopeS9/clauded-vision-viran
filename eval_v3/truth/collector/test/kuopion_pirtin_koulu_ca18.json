@@ -1,0 +1,61 @@
+{
+ "unit_id": "kuopion_pirtin_koulu_ca18",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a71a942a4bc1c64d); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 78.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://kuopio.oncloudos.com/cgi/DREQUEST.PHP?id=2024272-5&page=meetingitem",
+     "https://www.viranhaltija.fi/haku?q=Pirtin%20koulu"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://kuopio.oncloudos.com/cgi/DREQUEST.PHP?id=2024272-5&page=meetingitem",
+     "https://www.viranhaltija.fi/haku?q=Pirtin%20koulu"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://kuopio.oncloudos.com/cgi/DREQUEST.PHP?id=2024272-5&page=meetingitem",
+     "https://www.viranhaltija.fi/haku?q=Pirtin%20koulu"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://kuopio.oncloudos.com/cgi/DREQUEST.PHP?id=2024272-5&page=meetingitem",
+     "https://www.viranhaltija.fi/haku?q=Pirtin%20koulu"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://www.viranhaltija.fi/haku?q=Pirtin%20koulu"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.viranhaltija.fi/haku?q=Pirtin%20koulu"
+    ]
+   }
+  ]
+ }
+}

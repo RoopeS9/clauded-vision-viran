@@ -1,0 +1,63 @@
+{
+ "unit_id": "jyvaskylan_jy_09407_normaalikoulun_42ff",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99661463657428740); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 122.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://www.atl.fi/kv-atl/1144-02-03-01-00-2024-jy-09407-normaalikoulun-ylakoulu-terveydenhuollon-ja-opiskelijahuollon-tilamuutokset-kokonaisurakka/",
+     "https://app.cobrief.com/procurements/luokka-1-toimitilakalusteet-2021-2025-dps-jyv-2024-10-15-449530"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.atl.fi/kv-atl/1144-02-03-01-00-2024-jy-09407-normaalikoulun-ylakoulu-terveydenhuollon-ja-opiskelijahuollon-tilamuutokset-kokonaisurakka/",
+     "https://app.cobrief.com/procurements/luokka-1-toimitilakalusteet-2021-2025-dps-jyv-2024-10-15-449530"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://www.atl.fi/kv-atl/1144-02-03-01-00-2024-jy-09407-normaalikoulun-ylakoulu-terveydenhuollon-ja-opiskelijahuollon-tilamuutokset-kokonaisurakka/",
+     "https://app.cobrief.com/procurements/luokka-1-toimitilakalusteet-2021-2025-dps-jyv-2024-10-15-449530"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://www.atl.fi/kv-atl/1144-02-03-01-00-2024-jy-09407-normaalikoulun-ylakoulu-terveydenhuollon-ja-opiskelijahuollon-tilamuutokset-kokonaisurakka/",
+     "https://app.cobrief.com/procurements/luokka-1-toimitilakalusteet-2021-2025-dps-jyv-2024-10-15-449530"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://app.cobrief.com/procurements/luokka-1-toimitilakalusteet-2021-2025-dps-jyv-2024-10-15-449530",
+     "https://www.atl.fi/kv-atl/1144-02-03-01-00-2024-jy-09407-normaalikoulun-ylakoulu-terveydenhuollon-ja-opiskelijahuollon-tilamuutokset-kokonaisurakka/"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://app.cobrief.com/procurements/luokka-1-toimitilakalusteet-2021-2025-dps-jyv-2024-10-15-449530",
+     "https://www.atl.fi/kv-atl/1144-02-03-01-00-2024-jy-09407-normaalikoulun-ylakoulu-terveydenhuollon-ja-opiskelijahuollon-tilamuutokset-kokonaisurakka/"
+    ]
+   }
+  ]
+ }
+}

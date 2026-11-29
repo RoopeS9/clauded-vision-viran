@@ -1,0 +1,58 @@
+{
+ "unit_id": "kotkan_karhulan_paivakoti_e59b",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b2148fb6ef0e4a6d); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 126.6,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://tarjouspalvelu.fi/Paatokset/AvaaTiedosto?g=7b00008b-6dbd-4aad-a17f-c0d220c7daf8"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "low",
+    "urls": [
+     "https://tarjouspalvelu.fi/Paatokset/AvaaTiedosto?g=7b00008b-6dbd-4aad-a17f-c0d220c7daf8"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://tarjouspalvelu.fi/Paatokset/AvaaTiedosto?g=7b00008b-6dbd-4aad-a17f-c0d220c7daf8",
+     "https://www.kotka.fi/2025/04/uuden-paivakodin-nimeksi-tulee-william-ruthin-paivakoti"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://tarjouspalvelu.fi/Paatokset/AvaaTiedosto?g=7b00008b-6dbd-4aad-a17f-c0d220c7daf8"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://tarjouspalvelu.fi/Paatokset/AvaaTiedosto?g=7b00008b-6dbd-4aad-a17f-c0d220c7daf8"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.kotka.fi/2025/03/karhulan-paivakodin-hinta-nousi"
+    ]
+   }
+  ]
+ }
+}

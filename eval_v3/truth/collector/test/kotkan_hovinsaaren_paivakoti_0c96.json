@@ -1,0 +1,57 @@
+{
+ "unit_id": "kotkan_hovinsaaren_paivakoti_0c96",
+ "label": "UNKNOWN",
+ "value_eur": "200000",
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99fb697de225610ea); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 66.1,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://halli-arkisto.kotka.fi/Kasvatuksen_ja_koulutuksen_lautakunta/kasvatuksen_ja_koulutuksen_lautakunta_8_2024.pdf"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://halli-arkisto.kotka.fi/Kasvatuksen_ja_koulutuksen_lautakunta/kasvatuksen_ja_koulutuksen_lautakunta_8_2024.pdf"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://halli-arkisto.kotka.fi/Kasvatuksen_ja_koulutuksen_lautakunta/kasvatuksen_ja_koulutuksen_lautakunta_8_2024.pdf"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://halli-arkisto.kotka.fi/Kasvatuksen_ja_koulutuksen_lautakunta/kasvatuksen_ja_koulutuksen_lautakunta_8_2024.pdf"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://halli-arkisto.kotka.fi/Kasvatuksen_ja_koulutuksen_lautakunta/kasvatuksen_ja_koulutuksen_lautakunta_8_2024.pdf"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://halli-arkisto.kotka.fi/Kasvatuksen_ja_koulutuksen_lautakunta/kasvatuksen_ja_koulutuksen_lautakunta_8_2024.pdf"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "unit_id": "sastamalan_sylvaan_koulun_89ca",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9ba9acf9ef36bb766); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 132.4,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://sastamala.fi/wp-content/uploads/2026/03/tilinpaatos-2025-esittelydiat.pdf"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://sastamala.fi/wp-content/uploads/2026/03/tilinpaatos-2025-esittelydiat.pdf"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://sastamala.fi/wp-content/uploads/2026/03/tilinpaatos-2025-esittelydiat.pdf"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://sastamala.fi/wp-content/uploads/2026/03/tilinpaatos-2025-esittelydiat.pdf"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://sastamala.fi/wp-content/uploads/2026/03/tilinpaatos-2025-esittelydiat.pdf"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://sastamala.fi/wp-content/uploads/2026/03/tilinpaatos-2025-esittelydiat.pdf"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "unit_id": "kuopion_riistaveden_yhtenaiskoulu_ad5d",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98771ec2606e72639); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 82.1,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/12234700-d6b6-4674-9f25-08d8ed2be3fd"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/12234700-d6b6-4674-9f25-08d8ed2be3fd"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/12234700-d6b6-4674-9f25-08d8ed2be3fd"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/12234700-d6b6-4674-9f25-08d8ed2be3fd"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/12234700-d6b6-4674-9f25-08d8ed2be3fd"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/12234700-d6b6-4674-9f25-08d8ed2be3fd"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "unit_id": "kalajoen_kalajoen_terveyskeskus_33bc",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99fb7c2fbd97dd7ff); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 96.4,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/67950/notice/96970"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/67950/notice/96970"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/67950/notice/96970"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/67950/notice/96970"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/67950/notice/96970"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/67950/notice/96970"
+    ]
+   }
+  ]
+ }
+}

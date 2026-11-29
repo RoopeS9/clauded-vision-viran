@@ -1,0 +1,62 @@
+{
+ "unit_id": "siikajoen_makelanrinteen_tehostetun_palveluasumisy_f7d8",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99b5877135c4777d5); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 59.8,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://tarjouspalvelu.fi/Paatokset/AvaaTiedosto/?g=d9b4da6c-d097-4052-b1bf-729996e13d10",
+     "https://hankintakalenteri.fi/Hankintapaatos/Dokumentti/127245"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://tarjouspalvelu.fi/Paatokset/AvaaTiedosto/?g=d9b4da6c-d097-4052-b1bf-729996e13d10"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://tarjouspalvelu.fi/Paatokset/AvaaTiedosto/?g=d9b4da6c-d097-4052-b1bf-729996e13d10",
+     "https://hankintakalenteri.fi/Hankintapaatos/Dokumentti/127245"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://tarjouspalvelu.fi/Paatokset/AvaaTiedosto/?g=d9b4da6c-d097-4052-b1bf-729996e13d10",
+     "https://hankintakalenteri.fi/Hankintapaatos/Dokumentti/127245"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://tarjouspalvelu.fi/Paatokset/AvaaTiedosto/?g=d9b4da6c-d097-4052-b1bf-729996e13d10",
+     "https://hankintakalenteri.fi/Hankintapaatos/Dokumentti/127245"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://tarjouspalvelu.fi/Paatokset/AvaaTiedosto/?g=d9b4da6c-d097-4052-b1bf-729996e13d10",
+     "https://hankintakalenteri.fi/Hankintapaatos/Dokumentti/127245"
+    ]
+   }
+  ]
+ }
+}

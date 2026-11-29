@@ -1,0 +1,57 @@
+{
+ "unit_id": "mynamaen_laurin_koulu_40bf",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a97bd148a2890956); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 96.5,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/39636/notice/61302/overview"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/39636/notice/61302/overview"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/39636/notice/61302/overview"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/39636/notice/61302/overview"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/39636/notice/61302/overview"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/39636/notice/61302/overview"
+    ]
+   }
+  ]
+ }
+}
