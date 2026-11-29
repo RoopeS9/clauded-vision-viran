@@ -2,6 +2,7 @@
 
 > **Morning of 29 Nov:** numbers to lift and the actions only the team can take are in [`NIGHT_RESULTS.md`](NIGHT_RESULTS.md) (plain sentence, n, frozen vs development, source, check for every result).
 > The whole chain, step by step (who does what, sources, schema, checks, cost, what changes for a new context): [`PIPELINE.md`](PIPELINE.md). Forecasts for the pitch (not published yet, same-day checked): [`forecasts/FORECASTS.md`](forecasts/FORECASTS.md).
+> Added after 04:00: the forward lists ([`forecasts/FORWARD.md`](forecasts/FORWARD.md) Finland, 86 open forecasts; [`forecasts/FORWARD_SE.md`](forecasts/FORWARD_SE.md) Sweden, 51), one ledger of all 215 forecasts that scores itself (`python -m forecasts.ledger score`), club terms re-read from each club's own notice (`forecasts/club_terms.py`), Finnish grant cards ([`forecasts/money_finland/GRANTS.md`](forecasts/money_finland/GRANTS.md)), and re-verified finder answers ([`eval_v3/reverify_tier2.md`](eval_v3/reverify_tier2.md)).
 
 
 State on 28 Nov 2026, evening, Prompt Strategy Hackathon (`hackathon-05`). Submission is **strict: Sun 29 Nov, 15:00 Helsinki**, then a 5–10 min demo with Viran's judges.
@@ -46,8 +47,8 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | Diagnosis: two misses (Inkeroinen timing, Vanha Vaasa route) | https://claude.ai/artifact/NCTzj5pRDmZYXzqZ4REVRH (source: `demos/diagnosis/misses.html`) |
 | **One-picture explainer** (six steps on Noodi, rule + evidence + why, exam result) | https://claude.ai/artifact/Gnm3o96uZzbGXwgmZKRwjc (source: `demos/explainer/`, PNG `demos/explainer/explainer.png`) |
 | Test scorecard (every test, incl. the eval_v3 night run) | https://claude.ai/artifact/X7sWsEWCkK19wf9h9YQ9YS (source: `demos/diagnosis/test-scorecard.html`) |
+| **The Forward List** (every public building under construction in Finland: furniture window on a time line, door, funnel, hand check, the 215-forecast ledger) | https://claude.ai/artifact/Y4VYjunuPS1Bcj1dGU3pC2 (source: `demos/forward/`) |
 
-- **The Forward List** (dashboard: every public building under construction, its furniture window on a time line, door, table): https://claude.ai/artifact/Y4VYjunuPS1Bcj1dGU3pC2
 
 ## Pitch (5–10 min)
 
