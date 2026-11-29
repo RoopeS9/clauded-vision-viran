@@ -21,6 +21,10 @@ Predict public tenders before they are published, from the public traces a proje
 | [`forecasts/FORECASTS.md`](forecasts/FORECASTS.md) | forecast cards: what we saw, what we say, the rule and its arithmetic, and the same-day check that nothing is published yet |
 | [`forecasts/ledger.json`](forecasts/ledger.json) | all open forecasts; `python -m forecasts.ledger score` scores them |
 | [`sources/README.md`](sources/README.md) | the four reasons a buyer buys, checked on data; how a new source gets defined; the grant tests |
+| [`demos/results/`](demos/results/) | eight one-page result sheets with a traffic light each: how it works, the worked case, the tested window, grants, Poland, how much of the market is visible, the forecast ledger, what failed |
+| [`demos/proof_wall/`](demos/proof_wall/) | 90 dated cases in 20 countries on one page: the day the signal was public, the day the tender came, the quote and both links |
+| [`demos/rulebook/`](demos/rulebook/) | every rule as one card: when we see, we say, because, how it tested, the knob to tune, the file it lives in |
+| [`demos/supplier/`](demos/supplier/), [`demos/explainer_grant/`](demos/explainer_grant/) | what a supplier does when a light turns green (two worked examples); one grant traced step by step |
 | [`PIPELINE.md`](PIPELINE.md) | one row per step: who does it (model or code), sources, schema, check, cost, what changes for a new industry or country |
 | [`HANDOFF.md`](HANDOFF.md), [`SIGNAL_LAB.md`](SIGNAL_LAB.md), [`VERIFY.md`](VERIFY.md) | decisions and verified numbers; how a signal idea is backtested; the 21 checks |
 
