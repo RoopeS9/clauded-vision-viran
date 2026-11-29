@@ -85,6 +85,20 @@
       aggregators, a heating and plumbing deadline, and a sentence without a year. A filter for them failed its own test and was not used.</p>
   </section>
 
+  <section class="fl-section" id="ledger-section">
+    <h2>Every forecast in one ledger</h2>
+    <p>Today we wrote down <b data-draw="ledger-total" data-source="ledgertotal" data-field="forecasts" data-row="0">—</b> forecasts in Finland,
+      Sweden and Croatia. A script marks each one right, early, late or missed as the tenders appear; until then they are open.</p>
+    <div class="fl-tablewrap" style="max-height:none">
+      <table class="fl-table" data-source="ledger" data-row-key="key">
+        <thead><tr><th data-field="country">Country</th><th data-field="family">What is forecast</th><th data-field="forecasts">Forecasts</th><th data-field="status">Status today</th></tr></thead>
+        <tbody data-draw="ledger"></tbody>
+      </table>
+    </div>
+    <p class="fl-muted">Sweden's come from the same run on TED notices (opening date right in 19 of 20 read by hand); the window rule there is
+      Finland's and not yet tested in Sweden. Croatia's come from grant numbers printed on school construction calls; their window rests on 3 projects.</p>
+  </section>
+
   <section class="fl-section" id="table-section">
     <h2>All buildings</h2>
     <div class="fl-tablewrap">
@@ -246,6 +260,22 @@
       else q.textContent = r.quote;
       tr.append(cell(r.building), cell(r.type), cell(r.buyer), cell(nice(parse(r.opens)), 'fl-date'), cell(nice(parse(r.window_start)), 'fl-date'),
                 light, cell(r.door), cell(r.status), q);
+      return tr;
+    }));
+  });
+  dash.calc('ledgertotal', {
+    title: 'Forecasts in the ledger',
+    description: 'All forecasts written down on 29 Nov 2026, summed over countries and kinds.',
+    inputs: ['ledger'],
+    fn: (ledger) => [{ forecasts: d3.sum(ledger, (r) => +r.forecasts) }]
+  });
+  drawNumber('ledger-total', 'ledgertotal', 'forecasts');
+  dash.draw('ledger', (tb) => {
+    const s = dash.data('ledger');
+    if (s.status !== 'ok') { tb.replaceChildren(); return; }
+    tb.replaceChildren(...s.data.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.key);
+      for (const v of [r.country, r.family, d3.format(',')(+r.forecasts), r.status]) { const td = document.createElement('td'); td.textContent = v; tr.append(td); }
       return tr;
     }));
   });
