@@ -3,7 +3,7 @@
 Every line: the plain sentence, n, frozen test or development number, where the data lives, how it was checked.
 "Frozen" = the rule was committed in git before the answers were looked at, and run once. "Development" = rules were tuned on it.
 
-## The five sentences (top layer, words a child can read)
+## The six sentences (top layer, words a child can read)
 1. **A building tells you its shopping date.** Noodi's builder said on 7 May 2024 it would be ready in summer 2026; we said the
    furniture would be bought between 31 Mar and 31 Dec 2025; the call came on 21 Dec 2025, 593 days after we could know. (1 case)
 2. **We fixed the shopping window, then tested the fix.** Our first window (8 to 17 months before opening) was too early: only 11 of 50
@@ -16,6 +16,9 @@ Every line: the plain sentence, n, frozen test or development number, where the 
 5. **Money announces tenders too, in another country.** In March 2025 Poland's health ministry listed 102 hospital projects that got money.
    Within a year and a half 39 of them had published tenders that print the grant's number, 719 in all, the first about four months after
    the list; none had before it. (frozen test, n = 102; our 50% bar was not met)
+6. **It runs on its own.** From every construction notice in Finland's procurement register, the system found 133 public buildings
+   still being built, confirmed 70 opening dates on public pages, and wrote 86 furniture forecasts with a date window and a buying route,
+   with no person in the loop. A hand check found the opening date right in 24 of 30. (forecasts, rules committed first; scored as calls arrive)
 
 ## All results
 | # | Plain sentence | n | Frozen or development | Where the data lives | How it was checked |
