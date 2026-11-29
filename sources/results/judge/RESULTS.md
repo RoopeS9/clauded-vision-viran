@@ -17,6 +17,11 @@ Pass lines fixed before the run (`sources/judge.py`). The judge did not see the 
 - On the one question it was asked (is this the buyer's own cause?), 97 traces: both keep 73; judge keeps what the reader set aside 14; judge sets aside what the reader kept 3; both set aside 7.
 - The reader's set-asides here were mostly 'could not tell from the quote alone' or 'looks like a programme, not the buyer's project'. The judge opened the page and gives a specific reason each time (for example a register naming the buyer as beneficiary). Who is right needs a third, careful reading of those traces; until then the hand check stays, and the judge is not adopted.
 
+## A blind third reading of the identity disagreements
+
+A third reader (another model, with neither earlier label, opening every page) read the 17 identity disagreements mixed with 8 controls where reader and judge had agreed. Controls: 8 of 8 matched. Disagreements: the third reader sided with **the judge in 12**, with the first hand reading in 3, and could not tell in 2.
+So on the question 'is this the buyer's own cause', the judge was right more often than the quick hand reading, which had set aside traces it could not settle from the quote alone. The hand labels were revised where judge and third reader agreed against them (11 traces; first labels kept in each handcheck file). What this supports: dates, duplicates and 'the source is the tender itself' are checked by code; the identity question can go to a model judge. What it does not yet do: pass a test fixed in advance. The judge failed the one set tonight, against labels that turned out to be the weaker side.
+
 
 ## Disagreements (for re-reading)
 

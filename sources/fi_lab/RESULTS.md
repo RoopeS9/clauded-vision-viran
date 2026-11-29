@@ -6,13 +6,13 @@ Population: every Finnish call on TED with main product code 38*, 1 Jan 2025 to 
 |---|---|
 | Finnish lab-equipment calls on TED | 263 |
 | ... with a Money mark (EU-funds field, or the text states a funder or funded project) | 49 (19%) |
-| ... a public page of the grant or project found and its quote verified (hand-checked) | 25 |
+| ... a public page of the grant or project found and its quote verified (hand-checked) | 26 |
 | ... dated at least 90 days before the call | **24** (9% of all calls, 49% of the grant-funded ones) |
 
-- Lead of the verified traces (n = 25): median 423 days, range 61 to 1462.
-- Where the grant was public: other: 15, beneficiary_news: 6, national_funding_register: 3, council_minutes: 1.
+- Lead of the verified traces (n = 26): median 406 days, range 6 to 1462.
+- Where the grant was public: other: 16, beneficiary_news: 6, national_funding_register: 3, council_minutes: 1.
 - Not accepted by the rule: not found: 14, quote not verified: 4.
-- Set aside in the hand check: uncertain_match: 4, date_not_supported: 2.
+- Set aside in the hand check: uncertain_match: 3, date_not_supported: 2.
 
 ## The verified traces
 
@@ -29,6 +29,7 @@ Population: every Finnish call on TED with main product code 38*, 1 Jan 2025 to 
 - **Oulun yliopisto**: 2024-01-01 GeoInfra’s investment project included the purchase of analysers for Oulu Mining School. → call 2025-09-25 "Micro-XRF Analyser" (TED 627486-2025), **633 days**. "Investointihanke sisältää analysaattorien hankinnan perustuen kilpailusäännösten mukaiseen hankintaproseduuriin." [other](https://www.oulu.fi/fi/projektit/geoinfra-omsn-geokemian-ja-mineralogian-tutkimusinfrastruktuurin-vahvistaminen)
 - **Oulun yliopisto**: 2023-09-01 The State-of-the-art H2 research infrastructure project began, with TDS-MS equipment included in its planned a → call 2025-10-13 "Thermal Desorption Mass Spectrometry Setup" (TED 671245-2025), **773 days**. "TDS-MS -laitteisto
 Laitteisto kiinteistä aineista vapautuvien kaasujen analysointiin." [other](https://www.oulu.fi/fi/projektit/state-art-h2-tutkimusinfrastruktuuri)
+- **University of Helsinki**: 2025-10-08 The University of Helsinki secured instrument funding for a 300 keV cryo-EM microscope and cryo-FIB/SEM upgrad → call 2025-10-14 "Cryogenic electron microscopy system with 300 kV transmission cryo-ele" (TED 674904-2025), **6 days**. "We have been highly successful in securing instrument funding in 2025 from the Research Council of Finland." [other](https://www.timeshighereducation.com/unijobs/listing/399738/cryo-electron-microscope-core-facility-engineer-specialist-structural-biology-)
 - **Oulun yliopisto**: 2023-09-01 The University of Oulu’s State-of-the-art H2 infrastructure project included the TDS-MS equipment. → call 2025-10-23 "Thermal Desorption Mass Spectrometry Setup" (TED 700207-2025), **783 days**. "TDS-MS -laitteisto Laitteisto kiinteistä aineista vapautuvien kaasujen analysointiin." [other](https://www.oulu.fi/fi/projektit/state-art-h2-tutkimusinfrastruktuuri)
 - **Oulun yliopisto**: 2025-09-10 The BioParts project started. → call 2025-11-10 "A mass photometry system" (TED 741767-2025), **61 days**. "University of Oulu Biocenter Oulu’s research infrastructure services related to biomolecules: structural biology, protein analysis and biocomputing, have launched a BioParts project funded b" [beneficiary_news](https://ouluhealth.fi/biocenter-oulu-launched-a-bioparts-eakr-project)
 - **Finnish Customs**: 2025-04-01 Finnish Customs’ Customs Laboratory project received CCEI funding for laboratory equipment and started in Apri → call 2025-11-27 "FTIR Microscope" (TED 788616-2025), **240 days**. "The Customs Laboratory has received funding for 38 laboratory equipment from the second round of the CCEI funding programme." [other](https://tulli.fi/en/about-us/international-funding)

@@ -54,7 +54,7 @@
   "source_type": "procurement_notice",
   "source_url": "https://www.etenders.gov.ie/epps/notices/viewPublishedContractNotice.do?resourceId=9826&documentId=5549179&noticeType=38&extId=02def391-4ec5-4498-975f-a33d0fa657fc&lang=en&noticeId=5462912&isNational=true",
   "quote": "Unitherm is the selected tenderer for the provision of air to heat systems for Radharc na Greinne Housing scheme",
-  "hand_check": "uncertain_match"
+  "hand_check": "ok"
  },
  {
   "unit_id": "v005",
@@ -73,7 +73,7 @@
   "source_type": "other",
   "source_url": "https://ing.dk/artikel/broendby-faar-landets-foerste-bloedgjorte-vand",
   "quote": "Efter et forsøg i et testanlæg er Hofor nu klar til at udvide Brøndby­vester Vandværk med en såkaldt pelletreaktor.",
-  "hand_check": "programme_level"
+  "hand_check": "ok"
  },
  {
   "unit_id": "v007",
@@ -301,7 +301,7 @@
   "source_type": "procurement_notice",
   "source_url": "https://ted.europa.eu/udl?uri=TED:NOTICE:478715-2026:PDF:EN:HTML",
   "quote": "478715-2026 - Planning Ireland – Medical equipments, pharmaceuticals and personal care products – PIN for Healthcare Clinical Simulation and Integrated Assessment including equipment (People) and Healthcare Clinical Assessment for Veterinary Care and equipment OJ S 131/2026 10/07/2026 Prior information notice or a periodic indicative notice used only for information Supplies",
-  "hand_check": "ok"
+  "hand_check": "the_tender_itself"
  },
  {
   "unit_id": "v025",
@@ -377,7 +377,7 @@
   "source_type": "beneficiary_news",
   "source_url": "https://apavil.ro/?p=7171",
   "quote": "rețele distribuție (extindere) – 0,160 km;",
-  "hand_check": "uncertain_match"
+  "hand_check": "ok"
  },
  {
   "unit_id": "v032",
@@ -605,7 +605,7 @@
   "source_type": "procurement_notice",
   "source_url": "https://www.etenders.gov.ie/epps/cft/downloadNoticeForAdvSearch.do?resourceId=5847304",
   "quote": "Description : Framework for the Supply, Delivery, Installation and Commissioning of Industrial Equipment for DDLETB Training Centre Apprentice Courses",
-  "hand_check": "uncertain_match"
+  "hand_check": "ok"
  },
  {
   "unit_id": "v092",

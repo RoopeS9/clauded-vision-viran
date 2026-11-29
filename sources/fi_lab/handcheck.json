@@ -29,9 +29,13 @@
   "f826363-2026": "ok",
   "f161500-2025": "uncertain_match",
   "f596386-2025": "uncertain_match",
-  "f674904-2025": "uncertain_match",
+  "f674904-2025": "ok",
   "f274661-2026": "uncertain_match",
   "f593251-2026": "date_not_supported",
   "f827374-2026": "date_not_supported"
- }
+ },
+ "first_reading": {
+  "f674904-2025": "uncertain_match"
+ },
+ "third_pass": "05:30, 29 Nov: labels revised where a model judge and a blind third reader both disagreed with the first reading (sources/results/judge/); the first labels are kept under 'first_reading'"
 }

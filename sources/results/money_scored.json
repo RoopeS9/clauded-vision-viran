@@ -158,7 +158,7 @@
   "programme": "ERDF — Auvergne-Rhône-Alpes and Rhône-Saône/Massif Central Programme 2021–2027",
   "project_title": "State–Region Plan — Sustainable Mobility (MODE) — Acquisition of structural scientific equipment",
   "date_in_quote": true,
-  "hand_check": "uncertain_match"
+  "hand_check": "ok"
  },
  {
   "unit_id": "m024",
@@ -319,7 +319,7 @@
   "programme": "European Regional Development Fund (ERDF), European Funds for Lubelskie 2021–2027",
   "project_title": "Zrównoważona gospodarka wodna w Gminie Milanów",
   "date_in_quote": true,
-  "hand_check": "uncertain_match"
+  "hand_check": "ok"
  },
  {
   "unit_id": "m038",
@@ -618,7 +618,7 @@
   "programme": "European Funds for Social Development (FERS) 2021–2027, co-financed by the European Social Fund Plus (ESF+); Action 04.15",
   "project_title": "Coordinated Care in Primary Health Care (POZ)",
   "date_in_quote": true,
-  "hand_check": "programme_level"
+  "hand_check": "ok"
  },
  {
   "unit_id": "m064",
@@ -664,7 +664,7 @@
   "programme": "European Regional Development Fund (ERDF), European Funds for Silesia 2021–2027",
   "project_title": "Śląskie Międzywydziałowe Laboratorium Technologii Lotniczych (Silesian Interdepartmental Laboratory of Aviation Technology)",
   "date_in_quote": true,
-  "hand_check": "uncertain_match"
+  "hand_check": "ok"
  },
  {
   "unit_id": "m067",
@@ -779,7 +779,7 @@
   "programme": "National Recovery and Resilience Plan 2021–2026 (NPOO)",
   "project_title": "B-BAND – Classification of young athletes by biological age (bio-banding) in the process of talent detection and selection",
   "date_in_quote": true,
-  "hand_check": "uncertain_match"
+  "hand_check": "ok"
  },
  {
   "unit_id": "m074",
@@ -871,7 +871,7 @@
   "programme": "European Funds for Infrastructure, Climate and Environment (FEnIKS) 2021–2027, Priority VI Health; co-funded by the European Regional Development Fund (ERDF)",
   "project_title": "Wsparcie infrastrukturalne Centrów Zdrowia Psychicznego dla dorosłych oraz ośrodków / zespołów środowiskowej opieki psychologicznej i psychoterapeutycznej (I poziom referencyjny)",
   "date_in_quote": true,
-  "hand_check": "ok"
+  "hand_check": "programme_level"
  },
  {
   "unit_id": "m078",

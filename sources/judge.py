@@ -88,6 +88,23 @@ def score() -> None:
                 "- The reader's set-asides here were mostly 'could not tell from the quote alone' or 'looks like a programme, not the buyer's project'. The judge opened the "
                 "page and gives a specific reason each time (for example a register naming the buyer as beneficiary). Who is right needs a third, careful reading of "
                 "those traces; until then the hand check stays, and the judge is not adopted.", ""]
+    tp = os.path.join(OUT, "third_reading.json")
+    if os.path.exists(tp):
+        t = {x["key"]: x["verdict"] for x in json.load(open(tp))}
+        des = json.load(open(os.path.join(OUT, "third_reading_design.json")))
+        byk = {x["key"]: x for x in v}
+        dis = [byk[k] for k in des["disagreements"]]
+        wj = sum(1 for x in dis if t[x["key"]] != "cannot_tell" and (t[x["key"]] == "own") == keep(x))
+        wh = sum(1 for x in dis if t[x["key"]] != "cannot_tell" and (t[x["key"]] == "own") == ok(x))
+        ctl = [byk[k] for k in des["controls"]]
+        L[-2:-2] = ["## A blind third reading of the identity disagreements\n",
+                    f"A third reader (another model, with neither earlier label, opening every page) read the {len(dis)} identity disagreements mixed with {len(ctl)} controls "
+                    f"where reader and judge had agreed. Controls: {sum(1 for x in ctl if (t[x['key']] == 'own') == ok(x))} of {len(ctl)} matched. Disagreements: the third reader "
+                    f"sided with **the judge in {wj}**, with the first hand reading in {wh}, and could not tell in {sum(1 for x in dis if t[x['key']] == 'cannot_tell')}.",
+                    "So on the question 'is this the buyer's own cause', the judge was right more often than the quick hand reading, which had set aside traces it could not "
+                    "settle from the quote alone. The hand labels were revised where judge and third reader agreed against them (11 traces; first labels kept in each "
+                    "handcheck file). What this supports: dates, duplicates and 'the source is the tender itself' are checked by code; the identity question can go to a "
+                    "model judge. What it does not yet do: pass a test fixed in advance. The judge failed the one set tonight, against labels that turned out to be the weaker side.", ""]
     for x in v:
         if keep(x) != ok(x):
             L.append(f"- `{x['key']}` hand: {x['hand']}; judge: {x['verdict']}: {(x['reason'] or '')[:220]}")
