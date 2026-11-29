@@ -42,8 +42,10 @@ PROJECTS = [
     {"key": "ampeeri", "candidate_index": 3, "short": "AMPEERI", "names": ["AMPEERI"], "codes": []},
     {"key": "h2go-invest", "candidate_index": 4, "short": "H2Go Invest", "names": ["H2Go Invest", "H2Go"], "codes": []},
     {"key": "syli", "candidate_index": 5, "short": "Living Biobank, cancer laboratory SYLI (investment project)",
-     "names": ["SYLI", "Elävä biopankki", "Living Biobank"], "codes": [],
-     "confirm": {"SYLI": r"\bSYLI\b", "__case__": True}},
+     "names": ["SYLI", "Elävä biopankki", "Living Biobank", "Syöpälaboratorio"], "codes": [],
+     "confirm": {"SYLI": r"\bSYLI\b", "__case__": True},
+     "note": "Two University of Eastern Finland calls have titles that fit the list (2024-151290 'An automated pipetting system', 26 Nov 2024; "
+             "2025-158829 'Identification, isolation, and enumeration of circulating tumor cells', 3 Jul 2025), but their indexed text does not name the project, so they are not counted."},
     {"key": "rikkova", "candidate_index": 7, "short": "RIKKOVA, destructive testing of batteries (investment project)",
      "names": ["RIKKOVA", "Akkujen rikkova testaus"], "codes": ["404255", "404306"],
      # 'rikkova' is also an ordinary word (destructive), so the short name counts only in capitals
@@ -63,12 +65,15 @@ PROJECTS = [
     {"key": "kiertobio-karelia", "candidate_index": 18, "short": "KiertoBIO investment project (Karelia part)",
      "names": ["KiertoBIO"], "codes": ["A81922"]},
     {"key": "xamk-geoenergia", "candidate_index": 20, "short": "Xamk: automation system around medium-depth energy wells",
-     "names": ["Automaatiojärjestelmällä moniuloitteisuutta keskisyvien energiakaivojen ympärille", "keskisyvien energiakaivojen"], "codes": []},
+     # only the full project name is searched: 'keskisyvien energiakaivojen' (medium-depth energy wells) alone is an
+     # ordinary phrase and hits the Geological Survey's drilling calls for another project (Geoenergialoikka)
+     "names": ["Automaatiojärjestelmällä moniuloitteisuutta keskisyvien energiakaivojen ympärille"], "codes": [],
+     "note": "Weak check: this project has no short name or code, so a notice is unlikely to print it. The page plans the purchase for 2025."},
     {"key": "teknologia-kehittyy", "candidate_index": 21, "short": "Teknologia kehittyy – investoinnit (KAMK with KAO)",
-     "names": ["Teknologia kehittyy"], "codes": ["A81669", "R-02209", "405883"],
+     "names": ["Teknologia kehittyy"], "codes": ["A81669", "A81668", "R-02209", "405883"],
      # 'teknologia kehittyy' is also an ordinary phrase (technology develops), so it counts only with a capital T
      "confirm": {"Teknologia kehittyy": r"\bTeknologia kehittyy\b", "__case__": True},
-     "note": "Joint project of KAMK and Kainuu Vocational College (KAO, part of the City of Kajaani); A81669 is KAMK's part, 405883 is the EURA application number printed in KAO's notice."},
+     "note": "Joint project of KAMK and Kainuu Vocational College (KAO, part of the City of Kajaani). A81669 is KAMK's part, A81668 is KAO's part, R-02209 the group, 405883 the EURA application number printed in KAO's notice."},
 ]
 
 # Page dates, read on 29 Nov 2026. "kind" says what the date is. Where a page prints no date of its own, the date is
@@ -94,8 +99,9 @@ PAGE_DATES: dict[str, dict] = {
     "kiertobio-karelia": {"page_date": "2025-10-29", "page_date_kind": "page publish date from page metadata (UEF page, shared)"},
     "xamk-geoenergia": {"page_date": "2025-08-04", "page_date_kind": "page publish date from page metadata",
                         "page_date_note": "Project period 1 Feb 2025 to 31 Jan 2027; AKKE funding, no EURA code."},
-    "teknologia-kehittyy": {"page_date": "2025-05-21", "page_date_kind": "decision date in candidates.json, not re-checked",
-                            "page_date_note": "Project start 1 Sep 2025."},
+    "teknologia-kehittyy": {"page_date": "2025-05-21", "page_date_kind": "decision news date, printed on the news page",
+                            "page_date_note": "Regional Council of Kainuu news of 21 May 2025 (decided 20 May 2025): https://kainuunliitto.fi/rahoitusta-terveydenhuollon-digitaalisten-palvelujen-dataa-hyodyntavien-liikuntapalvelujen-seka-puhtaan-siirtyman-ja-kiertotalouden-osaamisen-kehittamiseen-kainuun-maakunnan-yhteistyoryhma "
+                                              "KAMK's part starts 1 Sep 2025; the KAMK project page prints no date of its own."},
 }
 
 
@@ -357,9 +363,15 @@ def main() -> None:
                 p["page_date"], p["page_date_kind"] = d, kind + (" (month only, 1st used)" if len(c.get("decision_date") or c.get("start_date")) == 7 else "")
             print(p["key"], file=sys.stderr, flush=True)
             rows.append(check(p, c))
+        try:  # control: a name we know is in Hilma, to show the search itself works
+            control = {"term": "BioParts", "status": "ok", "hits": len(hilma_search("BioParts")), "expected": "9 notices (see BIOPARTS.md)"}
+        except Exception as e:  # noqa: BLE001
+            control = {"term": "BioParts", "status": "search failed", "error": str(e)[:120]}
         json.dump({"made_on": TODAY.isoformat(), "method": "Hilma full-text phrase search for each project name and code, all buyers, notices published since "
                    + SINCE + "; each hit opened (external-read/v1/notice/{id}) and counted only if the name or code is in the notice text.",
-                   "projects": rows}, open(out_path, "w"), ensure_ascii=False, indent=1)
+                   "limits": "The search covers the notice text held in Hilma's index (title, description and the other indexed fields), not the tender documents attached to a call. "
+                             "A purchase below the publication threshold, a framework call-off, or a notice that does not print the project name is not seen.",
+                   "control_search": control, "projects": rows}, open(out_path, "w"), ensure_ascii=False, indent=1)
     open(os.path.join(HERE, "WATCH.md"), "w").write(render(rows))
     for r in rows:
         print(r["key"], r["result"], [(n["notice_number"], n["published"], n["days_after_page"]) for n in r["notices"]])

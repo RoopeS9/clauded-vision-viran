@@ -43,3 +43,18 @@ Laitteisto kiinteistä aineista vapautuvien kaasujen analysointiin." [other](htt
 - **Lappeenrannan-Lahden teknillinen yliopisto LUT**: 2022-10-18 LUT’s EU-funded HELIA project began. → call 2026-10-19 "Circulating Fluidised Bed (CFB) reactor and Heat Recovery Steam Genera" (TED 719403-2026), **1462 days**. "The HELIA project develops advanced hydrogen production technology by retrofitting existing fossil fuel-fired circulating fluidized bed with a carbon-free oxidation process in an EU RFC-fund" [other](http://www.lut.fi/en/projects/helia-sustainable-hydrogen-production-metal-steam-redox-cycles-circulating-fluidized-bed)
 - **Tulli**: 2025-04-01 CCEI funding for the Customs Laboratory project; the project schedule began. → call 2026-10-23 "GC-MSMS" (TED 734983-2026), **570 days**. "The Customs Laboratory has received funding for 38 laboratory equipment from the second round of the CCEI funding programme." [other](https://tulli.fi/en/about-us/international-funding)
 - **Kaakkois-Suomen Ammattikorkeakoulu Oy**: 2025-11-20 Academy of Finland funding decision for the NOHEVA Forest Bioeconomy Research Infrastructure, including Xamk’s → call 2026-11-27 "Stripping test equipment" (TED 826363-2026), **372 days**. "Lasse Pulkkinen [South-Eastern Finland University of Applied Sciences](https://research.fi/en/results/organization/10118) 895 719 €" [national_funding_register](https://research.fi/en/results/funding/86333)
+
+## Date check, 29 Nov 2026
+
+The page dates above were reported by the search and had not been confirmed. Each of the 24 pages was re-opened and its own date looked for, in the text and in the page's metadata (`date_check.json`, one entry per trace with what was found). The headline table above is left as it was.
+
+| What the page shows | Of the 24 |
+|---|---|
+| The stated date (confirmed) | 9 |
+| A different date, still 90 days or more before the call | 2 |
+| A different date, less than 90 days before the call | 2 |
+| Only the project's start (10) or the funding decision (1); the page's own date is unknown | 11 |
+| No date at all | 0 |
+| Page not reachable | 0 |
+
+Of the 24, the page's own date was confirmed for 9; for 11 the only date is the project's start (in one of them the funding decision); 0 could not be dated at all. The other 4: for 2 Finnish Customs yearbooks a slightly later date was found that is still 90 days ahead (one by only 99 days); and for 2 calls, both resting on the same LUT project page (HELIA, TED 704825-2026 and 719403-2026), the page went online on 12 Oct 2026 according to LUT's own feed, 1 and 7 days before the calls, not in 2022 as reported. On this check 22 of the 24 stand, and 11 of those 22 rest on an event date, not on a date of the page.
