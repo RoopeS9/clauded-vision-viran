@@ -1017,33 +1017,6 @@
   "made_on": "2026-11-29"
  },
  {
-  "id": "fi_forward_iin_valtarin_koulu_ee77",
-  "family": "change",
-  "country": "FI",
-  "buyer": "Iin kunta",
-  "buyer_ids": [
-   "2054621-1"
-  ],
-  "expects": "loose furniture (CPV 39) for Valtarin koulu",
-  "window_from": "2026-10-15",
-  "window_to": "2027-10-15",
-  "rule": "window v2: the year before opening (locked test 22 of 32)",
-  "source_url": "https://www.rantapohja.fi/ii/valtarin-koulun-rakentaminen-alkaa-koulutyo-jatkuu-normaalisti-rakennustyomaan-vieressa/",
-  "quote": "Suunnitelman mukaan koulu valmistuu lokakuussa 2027.",
-  "door": "FRAMEWORK_CALL_OFF",
-  "match": {
-   "kind": "hilma_building",
-   "ids": [
-    "2054621-1"
-   ],
-   "tokens": [
-    "valtar"
-   ]
-  },
-  "made_in": "forecasts/forward_cards.json",
-  "made_on": "2026-11-29"
- },
- {
   "id": "fi_forward_mustasaaren_mustasaaren_koulukeskuksen_e47b",
   "family": "change",
   "country": "FI",
@@ -1209,31 +1182,6 @@
   "made_on": "2026-11-29"
  },
  {
-  "id": "fi_forward_pohjois_pohjanmaan_lastenpsykiatrian_sairaalakoulu_e904",
-  "family": "change",
-  "country": "FI",
-  "buyer": "Pohjois-Pohjanmaan hyvinvointialue",
-  "buyer_ids": [
-   "3221326-2"
-  ],
-  "expects": "loose furniture (CPV 39) for Lastenpsykiatrian sairaalakoulun",
-  "window_from": "2026-10-15",
-  "window_to": "2027-10-15",
-  "rule": "window v2: the year before opening (locked test 22 of 32)",
-  "source_url": "https://www.ncc.fi/projektit/l-rakennus-oulu/",
-  "quote": "Uudisrakennus on tarkoitus ottaa käyttöön syksyllä 2027.",
-  "door": "FRAMEWORK_CALL_OFF",
-  "match": {
-   "kind": "hilma_building",
-   "ids": [
-    "3221326-2"
-   ],
-   "tokens": []
-  },
-  "made_in": "forecasts/forward_cards.json",
-  "made_on": "2026-11-29"
- },
- {
   "id": "fi_forward_helsingin_paivakoti_paivapirtti_bd37",
   "family": "change",
   "country": "FI",
@@ -1360,33 +1308,6 @@
     "0177804-1"
    ],
    "tokens": []
-  },
-  "made_in": "forecasts/forward_cards.json",
-  "made_on": "2026-11-29"
- },
- {
-  "id": "fi_forward_jarvenpaan_mankalan_koulun_c03b",
-  "family": "change",
-  "country": "FI",
-  "buyer": "Järvenpään kaupunki",
-  "buyer_ids": [
-   "0126541-4"
-  ],
-  "expects": "loose furniture (CPV 39) for Mankalan koulun",
-  "window_from": "2027-01-15",
-  "window_to": "2028-01-15",
-  "rule": "window v2: the year before opening (locked test 22 of 32)",
-  "source_url": "https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke",
-  "quote": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028.",
-  "door": "FRAMEWORK_CALL_OFF",
-  "match": {
-   "kind": "hilma_building",
-   "ids": [
-    "0126541-4"
-   ],
-   "tokens": [
-    "mankal"
-   ]
   },
   "made_in": "forecasts/forward_cards.json",
   "made_on": "2026-11-29"
@@ -1806,33 +1727,6 @@
    ],
    "tokens": [
     "kauramä"
-   ]
-  },
-  "made_in": "forecasts/forward_cards.json",
-  "made_on": "2026-11-29"
- },
- {
-  "id": "fi_forward_kokkolan_halkokarin_koulun_c8a2",
-  "family": "change",
-  "country": "FI",
-  "buyer": "Kokkolan kaupunki",
-  "buyer_ids": [
-   "0179377-8"
-  ],
-  "expects": "loose furniture (CPV 39) for Halkokarin koulun",
-  "window_from": "2027-04-15",
-  "window_to": "2028-04-15",
-  "rule": "window v2: the year before opening (locked test 22 of 32)",
-  "source_url": "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/kaupunkirakentaminen/halkokarin-koulu-ja-paivakoti-rakennusprojekti",
-  "quote": "04/2028 Rakennustyöt valmistuvat",
-  "door": "DPS",
-  "match": {
-   "kind": "hilma_building",
-   "ids": [
-    "0179377-8"
-   ],
-   "tokens": [
-    "halkokar"
    ]
   },
   "made_in": "forecasts/forward_cards.json",

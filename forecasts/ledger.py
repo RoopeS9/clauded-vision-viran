@@ -66,6 +66,16 @@ def build() -> int:
                      "match": {"kind": "hilma_building", "ids": c["business_ids"], "tokens": tok.get(c["slug"], [])},
                      "made_in": "forecasts/forecasts_2026-11-29.json", "made_on": MADE})
     units = {u["unit_id"]: u for u in (_load("forecasts/forward_units.json") or []) + (_load("eval_v3/units.json") or [])}
+    cards = [r for r in rows if r["id"].startswith("fi_card_")]
+
+    def same_as_a_card(buyer_ids, building, toks):
+        """A forward-list building that is also a hand card (same buyer, a card token in its name): keep the card row only."""
+        for c in cards:
+            if set(buyer_ids) & set(c["buyer_ids"]):
+                text = (building + " " + " ".join(toks)).lower()
+                if any(t.lower() in text for t in c["match"]["tokens"]) or any(t in c["expects"].lower() for t in toks):
+                    return True
+        return False
     for path, key in (("forecasts/forward_cards.json", "forward"), ("forecasts/open_windows_2026-11-29.json", "open_windows")):
         for c in _load(path) or []:
             if not str(c.get("status", "")).startswith("open forecast"):
@@ -73,6 +83,8 @@ def build() -> int:
             u = units.get(c["unit_id"], {})
             excl = [w.lower() for w in re.findall(r"[a-zåäöA-ZÅÄÖ]{5,}", " ".join([u.get("municipality") or ""] + list(u.get("buyer_names") or [])))]
             toks = stems([u.get("name") or c["building"]] + list(u.get("aliases") or []), excl)
+            if same_as_a_card(c["business_ids"], c["building"], toks):
+                continue   # 4 buildings are both a hand card and a forward-list card (red-team check, 29 Nov): one row each
             rows.append({"id": f"fi_{key}_{c['unit_id']}", "family": "change", "country": "FI", "buyer": c["buyer"], "buyer_ids": c["business_ids"],
                          "expects": "loose furniture (CPV 39) for " + c["building"], "window_from": c["window_v2"][0], "window_to": c["window_v2"][1],
                          "rule": "window v2: the year before opening (locked test 22 of 32)", "source_url": c.get("source_url"),
