@@ -249,7 +249,7 @@ check.
 - **Upper range: 37% to 43%.** A page was reported for 44 of the 52; 52 of 120 tenders state a traceable cause at all.
 - **The rest (57%) give no reason in their own documents.** They can only be seen from outside, by watching buildings, grants
   and contract ends without knowing which tender they will produce.
-- Set aside: 2 uncertain matches, 4 where the "earlier page" was the tender's own plan notice or a failed first round of the
+- Set aside: 3 uncertain matches, 4 where the "earlier page" was the tender's own plan notice or a failed first round of the
   same tender. That last kind is a signal of its own (a tender closed without a winner comes back), but a supplier who
   saw the first round had already seen the tender, so it is not counted.
 - One of the 31 is Ikaalinen's school furniture call, which the random sample drew by chance; it is also one of the Finnish cases.
