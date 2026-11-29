@@ -54,16 +54,23 @@ def query_countries(query):
     return found or None
 
 
+EXCLUDE_EXAM = "NOT buyer-country IN (" + " ".join(sorted(EXAM)) + ")"
+_NOT_COUNTRY = re.compile(r"\bNOT\s+buyer-country\s+IN\s*\([^)]*\)", re.I)
+
+
 def check_equipment_query(query, freeze_commit=None):
     """Single choke point for equipment queries. Raises ExamCountryError if the query asks for CPV 33*/38* notices and is
-    not restricted to practice countries, unless an explicit freeze commit (a 40-hex git hash) is passed."""
+    not restricted to practice countries, or does not exclude exam-country co-buyers (joint cross-border notices list
+    several buyer countries), unless an explicit freeze commit (a 40-hex git hash) is passed."""
     if not equipment_cpvs(query):
         return
     if freeze_commit is not None:
         if not re.fullmatch(r"[0-9a-f]{40}", str(freeze_commit)):
             raise ExamCountryError("freeze_commit must be a full git commit hash")
         return
-    countries = query_countries(query)
+    if EXCLUDE_EXAM not in query:
+        raise ExamCountryError("equipment query must exclude exam-country co-buyers: add ted.EXCLUDE_EXAM")
+    countries = query_countries(_NOT_COUNTRY.sub(" ", query))
     if not countries:
         raise ExamCountryError("equipment query without a buyer-country restriction could return exam-country outcomes")
     bad = sorted(set(countries) & EXAM)
@@ -136,6 +143,11 @@ def search(query, fields, limit=250, page=1, meta=None, freeze_commit=None):
         with open(path) as f:
             return json.load(f)["response"]
     resp = json.loads(_http(API, json.dumps(body).encode()))
+    if equipment_cpvs(query) and freeze_commit is None:
+        # belt and braces: never keep an exam-country notice from an equipment query (not even on disk)
+        kept = [n for n in resp.get("notices", []) if not (set(n.get("buyer-country") or []) & EXAM)]
+        meta = dict(meta or {}, dropped_exam_notices=len(resp.get("notices", [])) - len(kept))
+        resp["notices"] = kept
     os.makedirs(os.path.dirname(path), exist_ok=True)
     tmp = path + ".tmp"
     with open(tmp, "w") as f:
