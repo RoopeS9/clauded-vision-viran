@@ -1,0 +1,517 @@
+{
+ "population": 263,
+ "units": [
+  {
+   "unit_id": "f39841-2025",
+   "pub": "39841-2025",
+   "published": "2025-01-20",
+   "buyer": "University of Helsinki",
+   "title": "Thermal Ionisation Mass Spectrometer",
+   "eu_flag": true,
+   "funding_sentence": "The FINTIMS consortium (Research Council of Finland, University of Helsinki, Geological Survey of Finland, Finnish Food Authority, Natural Resources Institute Finland) seeks to purchase a Thermal Ionisation Mass Spectrometer (TIMS) specifically equipped with low-noise collectors.",
+   "fid": null
+  },
+  {
+   "unit_id": "f105069-2025",
+   "pub": "105069-2025",
+   "published": "2025-02-17",
+   "buyer": "Ab Yrkeshögskolan vid Ã…bo Akademi/Yrkeshögskolan Novia (testijärjestelmä)",
+   "title": "Laboratory-scale biogas test reactors",
+   "eu_flag": true,
+   "funding_sentence": "This investment is co-funded by the European Union under grant number J11163 and as such has to comply with applicable regulations and restrictions.",
+   "fid": [
+    "Grant number J11163"
+   ]
+  },
+  {
+   "unit_id": "f135171-2025",
+   "pub": "135171-2025",
+   "published": "2025-02-28",
+   "buyer": "Itä-Suomen yliopisto",
+   "title": "Procurement of devices for a new battery lab",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": [
+    "European Regional Development Fund (ERDF)"
+   ]
+  },
+  {
+   "unit_id": "f140552-2025",
+   "pub": "140552-2025",
+   "published": "2025-03-04",
+   "buyer": "Oulun yliopisto",
+   "title": "400 MHz NMR spectrometer console with 5 mm and 10 mm broadband probes",
+   "eu_flag": true,
+   "funding_sentence": "The procurement is funded by the Council of Oulu Region, European Regional Development Funding (Magnetic resonance research environment for advancing green transition project).",
+   "fid": null
+  },
+  {
+   "unit_id": "f145932-2025",
+   "pub": "145932-2025",
+   "published": "2025-03-05",
+   "buyer": "Lappeenrannan-Lahden teknillinen yliopisto LUT",
+   "title": "Mixed flowing gas test chamber for power electronics reliability research",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f161500-2025",
+   "pub": "161500-2025",
+   "published": "2025-03-12",
+   "buyer": "Geologian tutkimuskeskus",
+   "title": "Particle size analyser",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f168168-2025",
+   "pub": "168168-2025",
+   "published": "2025-03-14",
+   "buyer": "Oulun yliopisto",
+   "title": "Live-cell imaging and analysis system",
+   "eu_flag": true,
+   "funding_sentence": "The procurement is funded by the Council of Oulu Region, European Structural Funds - European Regional Development Fund (ERDF).",
+   "fid": null
+  },
+  {
+   "unit_id": "f169406-2025",
+   "pub": "169406-2025",
+   "published": "2025-03-17",
+   "buyer": "Itä-Suomen yliopisto",
+   "title": "Procurement of devices for a new battery lab",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": [
+    "European Regional Development Fund (ERDF)"
+   ]
+  },
+  {
+   "unit_id": "f220463-2025",
+   "pub": "220463-2025",
+   "published": "2025-04-07",
+   "buyer": "Åbo Akademi",
+   "title": "Laboratoriotarvikkeiden ja kemikaalien puitejärjestely 2025",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f229894-2025",
+   "pub": "229894-2025",
+   "published": "2025-04-09",
+   "buyer": "Luonnonvarakeskus",
+   "title": "Automated Soil Gas Flux Chambers, Low Vegetation",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f283903-2025",
+   "pub": "283903-2025",
+   "published": "2025-05-02",
+   "buyer": "Åbo Akademi",
+   "title": "Laboratoriotarvikkeiden ja kemikaalien puitejärjestely 2025",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f289020-2025",
+   "pub": "289020-2025",
+   "published": "2025-05-06",
+   "buyer": "University of Helsinki",
+   "title": "Spectral analyzing flow cytometer",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f348898-2025",
+   "pub": "348898-2025",
+   "published": "2025-05-30",
+   "buyer": "University of Helsinki",
+   "title": "Spectral analyzing flow cytometer",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f395399-2025",
+   "pub": "395399-2025",
+   "published": "2025-06-18",
+   "buyer": "Itä-Suomen yliopisto",
+   "title": "Electron Beam Writer",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": [
+    "A81069"
+   ]
+  },
+  {
+   "unit_id": "f398707-2025",
+   "pub": "398707-2025",
+   "published": "2025-06-19",
+   "buyer": "Tulli Tuomioistuinlaitos",
+   "title": "Osallistumispyyntö - Läpivalaisulaitteistot (pienet läpivalaisulaitteet) matkatavaroiden, postipakettien ja kuljetusyksiköiden tarkastuksiin",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f409475-2025",
+   "pub": "409475-2025",
+   "published": "2025-06-25",
+   "buyer": "Tampere University Foundation sr",
+   "title": "Detectors (EBSD, EDS) for FE-SEM microscope",
+   "eu_flag": false,
+   "funding_sentence": "The existing Tescan Clara FE-SEM and the newly acquired EBSD and EDS detectors will be part of Operando Research Infrastructure (OperaRI) funded by Research Council of Finland's Finnish Reserach Infrastructure (FIRI) roadmap funding.",
+   "fid": null
+  },
+  {
+   "unit_id": "f419780-2025",
+   "pub": "419780-2025",
+   "published": "2025-06-30",
+   "buyer": "Tulli",
+   "title": "IMS-Teknologiaan perustuvien CBRNE - havainnointilaitteiden hankinta",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": [
+    "DEC0001336"
+   ]
+  },
+  {
+   "unit_id": "f596386-2025",
+   "pub": "596386-2025",
+   "published": "2025-09-12",
+   "buyer": "Savonia-ammattikorkeakoulu oy",
+   "title": "Carbon Dioxide Capture Unit",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": [
+    "J10387"
+   ]
+  },
+  {
+   "unit_id": "f627486-2025",
+   "pub": "627486-2025",
+   "published": "2025-09-25",
+   "buyer": "Oulun yliopisto",
+   "title": "Micro-XRF Analyser",
+   "eu_flag": true,
+   "funding_sentence": "The procurement is co-funded by the Council of Oulu Region (European Regional Development Fund, ERDF), GeoInfra project.",
+   "fid": null
+  },
+  {
+   "unit_id": "f671245-2025",
+   "pub": "671245-2025",
+   "published": "2025-10-13",
+   "buyer": "Oulun yliopisto",
+   "title": "Thermal Desorption Mass Spectrometry Setup",
+   "eu_flag": true,
+   "funding_sentence": "The procurement is funded by the Council of Oulu Region, European Regional Development Fund, ERDF (State-of-the art H2 project).",
+   "fid": null
+  },
+  {
+   "unit_id": "f674904-2025",
+   "pub": "674904-2025",
+   "published": "2025-10-14",
+   "buyer": "University of Helsinki",
+   "title": "Cryogenic electron microscopy system with 300 kV transmission cryo-electron microscope and cryogenic focused ion beam scanning electron micr",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f697042-2025",
+   "pub": "697042-2025",
+   "published": "2025-10-22",
+   "buyer": "University of Helsinki",
+   "title": "High-vacuum chamber for thin-film synthesis",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f697754-2025",
+   "pub": "697754-2025",
+   "published": "2025-10-22",
+   "buyer": "University of Helsinki",
+   "title": "High-vacuum chamber for thin-film synthesis",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f700207-2025",
+   "pub": "700207-2025",
+   "published": "2025-10-23",
+   "buyer": "Oulun yliopisto",
+   "title": "Thermal Desorption Mass Spectrometry Setup",
+   "eu_flag": true,
+   "funding_sentence": "The procurement is funded by the Council of Oulu Region, European Regional Development Fund, ERDF (State-of-the art H2 project).",
+   "fid": null
+  },
+  {
+   "unit_id": "f741767-2025",
+   "pub": "741767-2025",
+   "published": "2025-11-10",
+   "buyer": "Oulun yliopisto",
+   "title": "A mass photometry system",
+   "eu_flag": true,
+   "funding_sentence": "The procurement is partially funded by the European Regional Development Funds (ERDF), BioParts project (A81573).",
+   "fid": null
+  },
+  {
+   "unit_id": "f788616-2025",
+   "pub": "788616-2025",
+   "published": "2025-11-27",
+   "buyer": "Finnish Customs",
+   "title": "FTIR Microscope",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f790175-2025",
+   "pub": "790175-2025",
+   "published": "2025-11-28",
+   "buyer": "Geologian tutkimuskeskus",
+   "title": "Femtosecond laser ablation system for geological applications",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f803344-2025",
+   "pub": "803344-2025",
+   "published": "2025-12-03",
+   "buyer": "Finnish Customs",
+   "title": "FTIR Microscope",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f830726-2025",
+   "pub": "830726-2025",
+   "published": "2025-12-15",
+   "buyer": "Finnish Customs",
+   "title": "FTIR Microscope",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f120077-2026",
+   "pub": "120077-2026",
+   "published": "2026-02-19",
+   "buyer": "University of Turku Åbo Akademi",
+   "title": "Zebrafish/small fresh water multirack systems",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f190387-2026",
+   "pub": "190387-2026",
+   "published": "2026-03-19",
+   "buyer": "University of Turku Åbo Akademi",
+   "title": "Zebrafish/small fresh water multirack systems",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f274661-2026",
+   "pub": "274661-2026",
+   "published": "2026-04-22",
+   "buyer": "Tampereen korkeakoulusäätiö sr",
+   "title": "Laboratoriotason kylmälaitteiden hankinta uuteen Noodi-rakennukseen",
+   "eu_flag": false,
+   "funding_sentence": "Tiedekunnat ovat saaneet yliopiston hankintaohjelmasta hankintaan 351 000 euron rahoituksen, jonka puitteissa hankinta tehdään.",
+   "fid": null
+  },
+  {
+   "unit_id": "f330963-2026",
+   "pub": "330963-2026",
+   "published": "2026-05-15",
+   "buyer": "Lab-ammattikorkeakoulu Oy",
+   "title": "Deep Eutectic Solvent test environment System",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f368773-2026",
+   "pub": "368773-2026",
+   "published": "2026-05-29",
+   "buyer": "Finnish Customs",
+   "title": "UHPLC MSMS",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f372952-2026",
+   "pub": "372952-2026",
+   "published": "2026-06-01",
+   "buyer": "Finnish Customs",
+   "title": "UHPLC MSMS",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f373248-2026",
+   "pub": "373248-2026",
+   "published": "2026-06-01",
+   "buyer": "Pohjois-Karjalan hankintatoimi Karelia Ammattikorkeakoulu Oy",
+   "title": "Olosuhdetestihuone, Karelia Ammattikorkeakoulu Oy",
+   "eu_flag": true,
+   "funding_sentence": "Hanketta rahoitetaan Euroopan aluekehitysrahastosta (EAKR).",
+   "fid": [
+    "KiertoBIO-TKI"
+   ]
+  },
+  {
+   "unit_id": "f395532-2026",
+   "pub": "395532-2026",
+   "published": "2026-06-10",
+   "buyer": "Tulli",
+   "title": "Rikkianalysaattorin hankinta Tullilaboratorioon",
+   "eu_flag": true,
+   "funding_sentence": "Hankinta rahoitetaan CCEI -rahoituksella (Customs Control Equipment Instrument).",
+   "fid": null
+  },
+  {
+   "unit_id": "f398801-2026",
+   "pub": "398801-2026",
+   "published": "2026-06-10",
+   "buyer": "Tulli",
+   "title": "LSC-laitteen (tuikelaskuri) hankinta Tullilaboratorioon",
+   "eu_flag": true,
+   "funding_sentence": "Hankinta rahoitetaan CCEI -rahoituksella (Customs Control Equipment Instrument).",
+   "fid": null
+  },
+  {
+   "unit_id": "f445115-2026",
+   "pub": "445115-2026",
+   "published": "2026-06-29",
+   "buyer": "Pohjois-Karjalan hankintatoimi Karelia Ammattikorkeakoulu Oy",
+   "title": "Olosuhdetestihuone, Karelia Ammattikorkeakoulu Oy (uudelleenkilpailutus)",
+   "eu_flag": true,
+   "funding_sentence": "Hanketta rahoitetaan Euroopan aluekehitysrahastosta (EAKR).",
+   "fid": [
+    "KiertoBIO-TKI"
+   ]
+  },
+  {
+   "unit_id": "f548119-2026",
+   "pub": "548119-2026",
+   "published": "2026-08-07",
+   "buyer": "VTT Technical Research Centre of Finland Ltd",
+   "title": "Edge-Handling Sputtering Cluster Tool",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f593251-2026",
+   "pub": "593251-2026",
+   "published": "2026-08-27",
+   "buyer": "Oulun yliopisto",
+   "title": "Microscale thermophoresis device",
+   "eu_flag": true,
+   "funding_sentence": "The procurement is partially funded by the European Regional Development Funds (ERDF), BioParts project (A81573).",
+   "fid": null
+  },
+  {
+   "unit_id": "f649335-2026",
+   "pub": "649335-2026",
+   "published": "2026-09-21",
+   "buyer": "Pohjois-Karjalan hankintatoimi Karelia Ammattikorkeakoulu Oy",
+   "title": "Olosuhdetestihuone, Karelia Ammattikorkeakoulu Oy",
+   "eu_flag": true,
+   "funding_sentence": "Hanketta rahoitetaan Euroopan aluekehitysrahastosta (EAKR).",
+   "fid": [
+    "KiertoBIO-TKI"
+   ]
+  },
+  {
+   "unit_id": "f704825-2026",
+   "pub": "704825-2026",
+   "published": "2026-10-13",
+   "buyer": "Lappeenrannan-Lahden teknillinen yliopisto LUT",
+   "title": "Circulating Fluidised Bed (CFB) reactor and Heat Recovery Steam Generator (HRSG) pilot plant",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f717455-2026",
+   "pub": "717455-2026",
+   "published": "2026-10-16",
+   "buyer": "Aalto University Foundation sr",
+   "title": "Cryogenic probe station and measurement system",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f719403-2026",
+   "pub": "719403-2026",
+   "published": "2026-10-19",
+   "buyer": "Lappeenrannan-Lahden teknillinen yliopisto LUT",
+   "title": "Circulating Fluidised Bed (CFB) reactor and Heat Recovery Steam Generator (HRSG) pilot plant",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": null
+  },
+  {
+   "unit_id": "f734983-2026",
+   "pub": "734983-2026",
+   "published": "2026-10-23",
+   "buyer": "Tulli",
+   "title": "GC-MSMS",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": [
+    "CCEI"
+   ]
+  },
+  {
+   "unit_id": "f807537-2026",
+   "pub": "807537-2026",
+   "published": "2026-11-20",
+   "buyer": "Oulun yliopisto",
+   "title": "Inductively Coupled Plasma Reactive Ion Etching (ICP-RIE) System",
+   "eu_flag": false,
+   "funding_sentence": "This procurement is funded partly by Research Council of Finland.",
+   "fid": null
+  },
+  {
+   "unit_id": "f826363-2026",
+   "pub": "826363-2026",
+   "published": "2026-11-27",
+   "buyer": "Kaakkois-Suomen Ammattikorkeakoulu Oy",
+   "title": "Stripping test equipment",
+   "eu_flag": false,
+   "funding_sentence": "South-Eastern Finland University of Applied Sciences (Xamk) is purchasing a Stripping test equipment as part of the “Xamk - LUKE NOHEVA Forest Bioeconomy RI\" project funded by the Academy of Finland during 1.",
+   "fid": null
+  },
+  {
+   "unit_id": "f827374-2026",
+   "pub": "827374-2026",
+   "published": "2026-11-27",
+   "buyer": "Tulli",
+   "title": "GC-MSMS",
+   "eu_flag": true,
+   "funding_sentence": "",
+   "fid": [
+    "CCEI"
+   ]
+  }
+ ]
+}
