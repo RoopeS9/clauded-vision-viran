@@ -45,8 +45,14 @@ def this_week(c):
     (owner, kind, title), holders = club_parts(c["coverage"])
     a = v2(c)[0].strftime("%-d %b %Y")
     if door == "DPS" and owner:
-        return (f"join {owner}'s DPS \"{title}\" now if you are not in it (a DPS takes new suppliers at any time), then watch Hilma for "
+        base = (f"join {owner}'s DPS \"{title}\" now if you are not in it (a DPS takes new suppliers at any time), then watch Hilma for "
                 f"{c['buyer']}'s call-off from {a}; have references for this kind of building ready.")
+        if "Hansel" in owner and "Toimitilakalusteet" in title:
+            base += (" Hansel's page gives this DPS until 11 Nov 2027 (\"Yhteishankinnan voimassaoloaika 12.11.2021 - 11.11.2027\"; our club check "
+                     "read 31 Dec 2027 from the notice), and its successor, Toimitilakalusteet 2027, should open on 3 May 2027 (\"Tavoitteenamme on, "
+                     "että yhteishankinta on asiakkaidemme hyödynnettävissä 3.5.2027.\", hansel.fi, both pages opened 29 Nov): join the new DPS too, "
+                     "since the window starts the same week.")
+        return base
     if door == "FRAMEWORK_CALL_OFF" and owner:
         extra = (" Ask Monetra whether it will use its option years (the first term ends 30 Nov 2026)." if "Monetra" in owner else "")
         exp = re.search(r"expires (\d{4}-\d{2}-\d{2})", c["coverage"] or "")
