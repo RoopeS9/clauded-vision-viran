@@ -1,0 +1,259 @@
+[
+ {
+  "owner": "KL-Kuntahankinnat Oy",
+  "title": "KLKH159 Kalusteet",
+  "kind": "FRAMEWORK",
+  "status": "call only",
+  "notices": 0,
+  "term_quote": false,
+  "option": false,
+  "open_ended": false,
+  "quotes": [],
+  "source": null
+ },
+ {
+  "owner": "Sansia Oy",
+  "title": "Kalusteet - puitejärjestely",
+  "kind": "FRAMEWORK",
+  "status": "old notices only (no eForms XML)",
+  "notices": 2,
+  "term_quote": false,
+  "option": false,
+  "open_ended": false,
+  "quotes": [],
+  "source": null
+ },
+ {
+  "owner": "Sarastia Oy",
+  "title": "Irtokalusteet",
+  "kind": "FRAMEWORK",
+  "status": "call only",
+  "notices": 0,
+  "term_quote": false,
+  "option": false,
+  "open_ended": false,
+  "quotes": [],
+  "source": null
+ },
+ {
+  "owner": "Tuomi Logistiikka Oy",
+  "title": "Oppimistilojen kalusteiden hankinta",
+  "kind": "FRAMEWORK",
+  "status": "old notices only (no eForms XML)",
+  "notices": 3,
+  "term_quote": false,
+  "option": false,
+  "open_ended": false,
+  "quotes": [],
+  "source": null
+ },
+ {
+  "owner": "Monetra Oulu Oy",
+  "title": "Irtokalusteet",
+  "kind": "FRAMEWORK",
+  "status": "call only",
+  "notices": 0,
+  "term_quote": false,
+  "option": false,
+  "open_ended": false,
+  "quotes": [],
+  "source": null
+ },
+ {
+  "owner": "Kajaanin kaupunki",
+  "title": "Koulukalusteet DPS Kajaanin kaupunki/Kainuun hankintarengas 2020-2024",
+  "kind": "DPS",
+  "status": "old notices only (no eForms XML)",
+  "notices": 1,
+  "term_quote": false,
+  "option": false,
+  "open_ended": false,
+  "quotes": [],
+  "source": null
+ },
+ {
+  "owner": "Tuomi Logistiikka Oy",
+  "title": "Toimistokalusteiden hankinta",
+  "kind": "FRAMEWORK",
+  "status": "old notices only (no eForms XML)",
+  "notices": 3,
+  "term_quote": false,
+  "option": false,
+  "open_ended": false,
+  "quotes": [],
+  "source": null
+ },
+ {
+  "owner": "Hansel Oy",
+  "title": "Toimitilakalusteet 2021–2025 (DPS)",
+  "kind": "DPS",
+  "status": "awarded",
+  "notices": 4,
+  "term_quote": true,
+  "option": true,
+  "open_ended": false,
+  "quotes": [
+   "SOPIMUSKAUSI Kilpailutus koskee sopimuskautta.",
+   "Toimeksiannoista sovitaan sopimuskauden aikana."
+  ],
+  "source": "https://www.hankintailmoitukset.fi/fi/public/procedure/10474/enotice/59499/"
+ },
+ {
+  "owner": "Etelä-Karjalan hyvinvointialue",
+  "title": "Toimisto- ja yleistilakalusteet",
+  "kind": "FRAMEWORK",
+  "status": "old notices only (no eForms XML)",
+  "notices": 4,
+  "term_quote": false,
+  "option": false,
+  "open_ended": false,
+  "quotes": [],
+  "source": null
+ },
+ {
+  "owner": "Sansia Oy",
+  "title": "Irtokalusteet, puitejärjestely",
+  "kind": "FRAMEWORK",
+  "status": "awarded",
+  "notices": 2,
+  "term_quote": true,
+  "option": false,
+  "open_ended": false,
+  "quotes": [
+   "Sopimuskauden aikainen toiminta"
+  ],
+  "source": "https://www.hankintailmoitukset.fi/fi/public/procedure/6412/enotice/12066/"
+ },
+ {
+  "owner": "Tuomi Logistiikka Oy",
+  "title": "Lastenkalusteet",
+  "kind": "FRAMEWORK",
+  "status": "awarded",
+  "notices": 5,
+  "term_quote": true,
+  "option": true,
+  "open_ended": false,
+  "quotes": [
+   "Sopimuskausi on 1.1.2025-31.12.2026.",
+   "Varsinaisen sopimuskauden jälkeen sopimusta voidaan jatkaa kahdella (2) yhden vuoden (12 kk) optiokaudella."
+  ],
+  "source": "https://www.hankintailmoitukset.fi/fi/public/procedure/11275/enotice/21963/"
+ },
+ {
+  "owner": "Monetra Oulu Oy",
+  "title": "Irtokalusteiden hankinta",
+  "kind": "FRAMEWORK",
+  "status": "awarded",
+  "notices": 2,
+  "term_quote": true,
+  "option": true,
+  "open_ended": false,
+  "quotes": [
+   "Sopimusta on oikeus jatkaa kahdelle erilliselle yhden (1) vuoden mittaiselle optiokaudelle ajalle 1.12.2026 - 30.11.2027 sekä 1.12.2027 - 30.11.2028.",
+   "Optiovuoden käytöstä ilmoitetaan Yhteishankintayksikön toimesta viimeistään kolme (3) kuukautta ennen kulloinkin voimassa olevan sopimuskauden päättymistä."
+  ],
+  "source": "https://www.hankintailmoitukset.fi/fi/public/procedure/8843/enotice/15758/"
+ },
+ {
+  "owner": "Tuomi Logistiikka Oy",
+  "title": "Oppimistilojen kalusteet",
+  "kind": "FRAMEWORK",
+  "status": "awarded",
+  "notices": 2,
+  "term_quote": true,
+  "option": true,
+  "open_ended": false,
+  "quotes": [
+   "Sopimuskausi on 2.12.2024 - 30.11.2026.",
+   "Varsinaisen sopimuskauden jälkeen sopimusta voidaan jatkaa kahdella (2) yhden vuoden (12 kk) optiokaudella."
+  ],
+  "source": "https://www.hankintailmoitukset.fi/fi/public/procedure/9944/enotice/18163/"
+ },
+ {
+  "owner": "Hansel Oy",
+  "title": "Päiväkoti- ja koulukalusteet 2021–2025 (DPS)",
+  "kind": "DPS",
+  "status": "call only",
+  "notices": 3,
+  "term_quote": true,
+  "option": false,
+  "open_ended": false,
+  "quotes": [
+   "Ehdokkaalla tulee olla sopimuskauden alkaessa ja koko sopimuskauden ajan toiminnan vastuuvakuutus, jonka vakuutussumman tulee olla vähintään 1 000 000 euroa.",
+   "Laadunvarmistustoimenpiteet ja toimitusketjun hallinta- tai seurantajärjestelmä ovat auditoitavissa sopimuskauden aikana."
+  ],
+  "source": "https://www.hankintailmoitukset.fi/fi/public/procedure/10551/enotice/14909/"
+ },
+ {
+  "owner": "Sansia Oy",
+  "title": "Irtokalusteet, AEL-Amiedu Oy (Taitotalo)",
+  "kind": "FRAMEWORK",
+  "status": "awarded",
+  "notices": 2,
+  "term_quote": true,
+  "option": false,
+  "open_ended": false,
+  "quotes": [
+   "Sisältää irtokalusteet ja erikseen tilattavia töitä tämän tarjouspyynnön ja sen liitteiden mukaan Hankinnan ennakoitu arvo 280 000 € alv 0 % Puitejärjestelyn enimmäisarvo 280 000 € alv 0 % sopimuskaudelle. 4. vuoden puitejärjestely.",
+   "Sisältää irtokalusteet ja erikseen tilattavia töitä tämän tarjouspyynnön ja sen liitteiden mukaan Hankinnan ennakoitu arvo 280 000 € alv 0 % Puitejärjestelyn enimmäisarvo 280 000 € alv 0 % sopimuskaudelle. 4. vuoden puitejärjestely."
+  ],
+  "source": "https://www.hankintailmoitukset.fi/fi/public/procedure/18339/enotice/27392/"
+ },
+ {
+  "owner": "Tuomi Logistiikka Oy",
+  "title": "hoivakalusteet",
+  "kind": "FRAMEWORK",
+  "status": "awarded",
+  "notices": 3,
+  "term_quote": true,
+  "option": true,
+  "open_ended": true,
+  "quotes": [
+   "Sopimuskausi on 1.1.2026-31.12.2026.",
+   "Varsinaisen sopimuskauden jälkeen sopimusta voidaan jatkaa toistaiseksi voimassa olevalla optiokaudella."
+  ],
+  "source": "https://www.hankintailmoitukset.fi/fi/public/procedure/21001/enotice/47909/"
+ },
+ {
+  "owner": "Tuomi Logistiikka Oy",
+  "title": "Toimistokalusteet",
+  "kind": "FRAMEWORK",
+  "status": "awarded",
+  "notices": 2,
+  "term_quote": true,
+  "option": true,
+  "open_ended": true,
+  "quotes": [
+   "Varsinainen sopimuskausi on yksi (1) vuosi, 5.9.2026-4.9.2027.",
+   "Varsinaisen sopimuskauden jälkeen sopimusta voidaan jatkaa toistaiseksi voimassa olevalla optiokaudella."
+  ],
+  "source": "https://www.hankintailmoitukset.fi/fi/public/procedure/31826/enotice/56490/"
+ },
+ {
+  "owner": "Numera Palvelut Oy",
+  "title": "Irtokalusteet",
+  "kind": "FRAMEWORK",
+  "status": "re-tendering: no holders yet",
+  "notices": 3,
+  "term_quote": true,
+  "option": false,
+  "open_ended": false,
+  "quotes": [
+   "Sopimuskausi on määräaikainen neljä (4) vuotta.",
+   "Sopimuskausi alkaa aikaisintaan hankintapäätöksen saatua lainvoiman tai markkinaoikeuden annettua sopimukselle täytäntöönpanoluvan."
+  ],
+  "source": "https://www.hankintailmoitukset.fi/fi/public/procedure/38276/enotice/58823/"
+ },
+ {
+  "owner": "Tampereen korkeakoulusäätiö sr",
+  "title": "Toimistokalusteiden puitejärjestely",
+  "kind": "FRAMEWORK",
+  "status": "old notices only (no eForms XML)",
+  "notices": 2,
+  "term_quote": false,
+  "option": false,
+  "open_ended": false,
+  "quotes": [],
+  "source": null
+ }
+]

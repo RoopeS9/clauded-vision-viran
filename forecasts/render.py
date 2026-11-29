@@ -32,7 +32,7 @@ MONETRA_NOTE = (" Its first term ends 30 Nov 2026, but the notice allows two one
 
 
 def load_terms():
-    ps = sorted(glob.glob(os.path.join(HERE, "club_terms_*.json")))
+    ps = sorted(glob.glob(os.path.join(HERE, "club_terms_2*.json")))
     return {(r["owner"].lower(), r["title"].lower()): r for r in json.load(open(ps[-1]))} if ps else {}
 
 
