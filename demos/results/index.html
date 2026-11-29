@@ -265,16 +265,16 @@ svg text.st { fill: var(--stop); }
 
 <section class="sheet" id="ledger">
   <div class="head">
-    <h2>It runs on its own: 255 forecasts, four countries.</h2>
+    <h2>It runs on its own: 251 forecasts, four countries.</h2>
     <div class="verdict-box"><div class="light" aria-hidden="true"><i class="r"></i><i class="y on"></i><i class="g"></i></div>
-      <div><div class="verdict v-wait">Yellow: not scored yet</div><div class="why">255 forecasts are written down. None has been scored.</div></div></div>
+      <div><div class="verdict v-wait">Yellow: not scored yet</div><div class="why">251 forecasts are written down. None has been scored.</div></div></div>
   </div>
   <div class="body">
     <div class="bars" id="fig-l"></div>
     <div class="legend"><span><i class="sw-dr"></i>forecasts written down, tender not yet seen</span></div>
   </div>
   <div class="foot">
-    <p class="small"><b>All 255 forecasts are written in one ledger today.</b> A script marks each right or wrong when the tender appears. In Finland the pipeline went from construction notices to 86 furniture forecasts with no person in the loop; a second reading of 50 found the opening-date quote right in 43. Sweden and Norway use Finland's timing rule, which fitted 8 of 12 past cases there. A replay of the cheapest version from a year ago is on sheet 7.</p>
+    <p class="small"><b>All 251 forecasts are written in one ledger today.</b> A script marks each right or wrong when the tender appears. In Finland the pipeline went from construction notices to 86 furniture forecasts with no person in the loop; a second reading of 50 found the opening-date quote right in 43. Sweden and Norway use Finland's timing rule, which fitted 8 of 12 past cases there. A replay of the cheapest version from a year ago is on sheet 7.</p>
     <div class="tb"><div><small>Sheet</small><b>6 Scale</b></div><div><small>Source</small><b>NIGHT_RESULTS.md</b></div><div><small>Date</small><b>29 Nov 2026</b></div></div>
   </div>
 </section>
@@ -378,7 +378,7 @@ svg text.st { fill: var(--stop); }
 
   // ledger bars: forecasts written down, not yet scored
   (function(){
-    var rows=[["Finland",101],["Croatia",63],["Sweden",49],["Norway",42]],max=101,box=document.getElementById("fig-l");
+    var rows=[["Finland",97],["Croatia",63],["Sweden",49],["Norway",42]],max=97,box=document.getElementById("fig-l");
     rows.forEach(function(r){var n=document.createElement("div");n.textContent=r[0];var b=document.createElement("div");var bar=document.createElement("div");bar.className="bar";bar.style.width=(r[1]/max*100)+"%";bar.title=r[1]+" forecasts in "+r[0];b.appendChild(bar);var v=document.createElement("div");v.className="count";v.textContent=r[1];box.appendChild(n);box.appendChild(b);box.appendChild(v)});
   })();
 })();
