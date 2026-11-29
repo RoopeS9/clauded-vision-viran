@@ -17,11 +17,13 @@ the Swedish and Norwegian forward lists use, is "the year before the building op
 | Nye Fillan skole (Hitra) | NO | 9 Apr 2025 | 23 Feb 2026 | 10.5 | inside | first school day in the new building |
 | Lindesnes omsorgssenter og helsesenter | NO | 10 Apr 2025 | Dec 2027 | 32.2 | earlier | **uncertain**: the quote dates the health house; the care centre beside it may open earlier |
 | Ny sikkerhetspsykiatri, Ila | NO | 30 Apr 2025 | 18 Oct 2026 | 17.6 | earlier | moved in 18 Oct 2026 |
-| Vitensenteret, Kristiansand | NO | 19 Jun 2025 | 20 Jun 2026 | 12.0 | inside (edge) | opens to the public 20 Jun 2026 |
+| Vitensenteret, Kristiansand | NO | 19 Jun 2025 | 20 Jun 2026 | 12.02 | earlier (by one day) | opens to the public 20 Jun 2026 |
 | Kvaløysletta ungdomsskole (Tromsø) | NO | 3 Nov 2025 | 17 Aug 2026 | 9.4 | inside | opened 17 Aug 2026 |
 | Jevnaker ungdomsskole | NO | 21 Apr 2026 | Jan 2027 (planned) | 8.8 | inside | opening still ahead; date is a plan |
 
-- **By the rule: 9 of 12 inside the year before opening, 3 earlier, none after.** Without the three uncertain cases: 7 of 9.
+- **By the rule: 8 of 12 inside the year before opening, 4 earlier, none after.** Without the three uncertain cases: 6 of 9.
+  Months are unrounded, as in the Finnish locked test; a first version rounded to one decimal, put Vitensenteret (366 days, 12.02 months)
+  inside and said 9 of 12 (corrected 29 Nov after a red-team check).
 - Finland's locked test gave 22 of 32 (69%); these cases point the same way. They are few, hand-picked by TED's title wording, and
   not pre-registered against the rule, so the Swedish and Norwegian forecasts stay labelled "Finland's rule, untested here".
 

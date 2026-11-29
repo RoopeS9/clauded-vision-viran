@@ -1,0 +1,145 @@
+{
+ "_about": "Second, row-by-row reading by an AI session (Claude) of a random sample of 20 cards (seed 29), on 29 Nov 2026: 'right' if the quote states when this building opens or is completed. Labels written down after the reading (the prose in FORWARD_SE.md / FORWARD_NO.md was first). Wrong: Florø fire station, quote without a year (3 cards)",
+ "labels": [
+  {
+   "position": 1,
+   "unit_id": "helse_sør_øst_rhf_prequalification_contract_6302_agv_amr_nye_aker_og_nye_rikshos",
+   "building": "Nye Aker sykehus and Nye Rikshospitalet",
+   "quote": "De største prosjektene i utbyggingen er Nye Aker sykehus og Nye Rikshospitalet, som etter planen skal stå ferdige i 2031.",
+   "label": "right"
+  },
+  {
+   "position": 2,
+   "unit_id": "balsfjord_kommune_turnkey_contractor_for_nordkjosbotn_school_1st_10th_years_seco",
+   "building": "Nordkjosbotn skole",
+   "quote": "Byggearbeidene starter etter planen i midten av februar 2027, med ferdigstillelse i mai 2028.",
+   "label": "right"
+  },
+  {
+   "position": 3,
+   "unit_id": "asker_kommune_new_sætre_primary_school_turnkey_contract",
+   "building": "Nye Sætre barneskole",
+   "quote": "I pressemeldingen står det at både riving og grunnarbeider er i gang, mens Veidekkes byggearbeider er planlagt med oppstart i november og ferdigstillelse sommeren 2028.",
+   "label": "right"
+  },
+  {
+   "position": 4,
+   "unit_id": "helse_sør_øst_rhf_contract_contract_7042_road_north_of_f2_and_q_site_limited_tim",
+   "building": "Building F2 – technical utility plant (teknisk sentral F2), New Rikshospitalet",
+   "quote": "Byggearbeidene starter i august 2026, og prosjektet er planlagt ferdigstilt i juni 2028.",
+   "label": "right"
+  },
+  {
+   "position": 5,
+   "unit_id": "helse_sør_øst_rhf_prequalification_contract_3011_plumbing_construction_j_new_rik",
+   "building": "Bygg J (Somatikkbygget) ved Nye Rikshospitalet",
+   "quote": "Ferdigstillelse og ibruktakelse av nytt sykehus ultimo 2031",
+   "label": "right"
+  },
+  {
+   "position": 6,
+   "unit_id": "kinn_kommune_main_fire_station_florø_e1_ground_and_outside_house",
+   "building": "Florø Main Fire Station (Hovudbrannstasjon i Florø), Kringleskjæret",
+   "quote": "I mai-juni er brannvesenet i Florø på plass i den nye stasjonen.",
+   "label": "wrong"
+  },
+  {
+   "position": 7,
+   "unit_id": "drammen_eiendom_kf_veivavangen_school_and_multi_purpose_hall_general_contract_fo",
+   "building": "Veiavangen ungdomsskole",
+   "quote": "Bygget tas i bruk ved skolestart 2028.",
+   "label": "right"
+  },
+  {
+   "position": 8,
+   "unit_id": "kinn_kommune_main_fire_station_florø_e3_structurally_architect_disciplines",
+   "building": "Florø Main Fire Station on Kringleskjæret (Hovudbrannstasjon i Florø)",
+   "quote": "I mai-juni er brannvesenet i Florø på plass i den nye stasjonen.",
+   "label": "wrong"
+  },
+  {
+   "position": 9,
+   "unit_id": "stange_kommune_turnkey_contract_for_renovation_alteration_and_expansion_of_romed",
+   "building": "Nye Romedal skole—the former Romedal ungdomsskole, to be renovated and expanded as a primary school.",
+   "quote": "Nye Romedal skole vil stå ferdig og tas i bruk høsten 2027.",
+   "label": "right"
+  },
+  {
+   "position": 10,
+   "unit_id": "lillestrøm_kommune_the_expansion_of_bingsfoss_secondary_school",
+   "building": "Bingsfoss ungdomsskole",
+   "quote": "Byggingen startet i 2026 og skolen skal stå ferdig til skolestart 2027.",
+   "label": "right"
+  },
+  {
+   "position": 11,
+   "unit_id": "kinn_kommune_florø_primary_school_renovation_of_primary_and_lower_acalythese_",
+   "building": "Florø barneskole — the small-school section",
+   "quote": "Målet er at Florø barneskole skal stå ferdig til skolestart i 2027.",
+   "label": "right"
+  },
+  {
+   "position": 12,
+   "unit_id": "balsfjord_kommune_turnkey_contractor_for_nordkjosbotn_school_1st_10th_years_seco",
+   "building": "Nordkjosbotn skole",
+   "quote": "Byggearbeidene starter etter planen i midten av februar 2027, med ferdigstillelse i mai 2028.",
+   "label": "right"
+  },
+  {
+   "position": 13,
+   "unit_id": "asker_kommune_the_ground_contract_sætre_primary_school_contract_signing",
+   "building": "Nye Sætre barneskole",
+   "quote": "Skolen planlegges å stå ferdig til skolestart for 2028, og vil også ta imot elever fra Folkestad skole.",
+   "label": "right"
+  },
+  {
+   "position": 14,
+   "unit_id": "statsbygg_2026_3024_1148703_ntnu_campus_collection_sub_project_1148711_p5_main_j",
+   "building": "NTNU’s Main Building (Hovedbygningen), P5 Main Junction, including its new annex",
+   "quote": "Konstruksjonen starter i 2028, og bygget skal være klart i slutten av 2030.",
+   "label": "right"
+  },
+  {
+   "position": 15,
+   "unit_id": "modum_kommune_turnkey_contract_new_vikersund_school",
+   "building": "Vikersund skole",
+   "quote": "Byggestart er satt til sommeren 2027 og skolen skal etter planen stå klar i løpet av høsten 2028.",
+   "label": "right"
+  },
+  {
+   "position": 16,
+   "unit_id": "helse_sør_øst_rhf_contract_contract_6301_plumbing_post_new_rikshospitalet",
+   "building": "Nye Rikshospitalet; the procurement covers its pneumatic-tube system connected to Livsvitenskapsbygget, with an option to connect to the existing Rikshospitalet.",
+   "quote": "Tidsplanen viser derfor at sykehuset er klart for klinisk ibruktakelse i tredje kvartal 2031.",
+   "label": "right"
+  },
+  {
+   "position": 17,
+   "unit_id": "øvre_romerike_innkjøpssamarbeid_partnering_contract_project_skogmo_primary_and_l",
+   "building": "Skogmo ungdomsskole",
+   "quote": "Prosjektet er planlagt ferdigstilt til skolestart i 2029.",
+   "label": "right"
+  },
+  {
+   "position": 18,
+   "unit_id": "kinn_kommune_main_fire_station_florø_e5_electro_and_automation",
+   "building": "Florø Main Fire Station (Kringleskjæret)",
+   "quote": "I mai-juni er brannvesenet i Florø på plass i den nye stasjonen.",
+   "label": "wrong"
+  },
+  {
+   "position": 19,
+   "unit_id": "elverum_kommune_el_25_10_extension_vestad_school",
+   "building": "Vestad skole",
+   "quote": "Målet er å ha bygget ferdig høsten 2027.",
+   "label": "right"
+  },
+  {
+   "position": 20,
+   "unit_id": "sykehusinnkjøp_hf_hire_or_purchase_of_an_ambulance_station_halden_location_østfo",
+   "building": "New Halden Ambulance Station, Dyrendalsveien",
+   "quote": "Ferdigstilles Q1 2029",
+   "label": "right"
+  }
+ ]
+}

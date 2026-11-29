@@ -1,5 +1,8 @@
 # Noodi: dated timeline (lead case)
 
+> Updated 29 Nov 2026: this file predates the promotion of window v2 (the year before opening) into the registry; windows and lights here use the superseded −17..−8 window. With window v2 Noodi's window is 31 Aug 2025 – 31 Aug 2026, the call (21 Dec 2025) is still inside, and green starts 28 Feb 2025, 296 days before the call (447 here is retired). Current: `forecasts/FORECASTS.md` and `NIGHT_RESULTS.md`.
+
+
 Project: Noodi (SRV working title "Research Hub"), Tampere University, Hervanta campus. Buyer: Tampereen korkeakoulusäätiö sr.
 Case file: `cases/noodi_research_hub.json` (split `worked_example`, passes `verify.py` incl. the dataset cross-check).
 Predictions are made as of **7 May 2024**. Windows come from the frozen registry: ST02 and ST01 (construction + 13..29 months). ST02 has two rules here: for furniture (CPV 39) at a Finnish buyer the round-2 window, completion minus 17..8 months; for lab equipment (CPV 38) the default, completion minus 0..9 months, because the Finnish window was fitted on furniture calls only. Nothing after 7 May 2024 is used to make them.

@@ -80,10 +80,10 @@ def main() -> int:
     for (c, buyer, b, d, pub, t), r in zip(BUILDINGS, res):
         x = r.get("content") or {}
         op = ym(x.get("opened_on")) if (r.get("verified") and x.get("names_building") == "yes" and x.get("status") in ("COMPLETED", "NOT_YET")) else None
-        mb = round((op - dt.date.fromisoformat(d)).days / 30.44, 1) if op else None
+        mb = (op - dt.date.fromisoformat(d)).days / 30.44 if op else None   # unrounded, as in the Finnish locked test
         rows.append({"country": c, "buyer": buyer, "building": b, "first_call": d, "ted": pub, "call_title": t, "opened_on": x.get("opened_on"),
                      "status": x.get("status"), "quote": x.get("quote"), "source_url": x.get("source_url"), "verified": r.get("verified"),
-                     "counted": op is not None, "months_before_opening": mb,
+                     "counted": op is not None, "months_before_opening": None if mb is None else round(mb, 2),
                      "where": None if mb is None else "inside the year before" if 0 <= mb <= 12 else "earlier" if mb > 12 else "after opening"})
     json.dump(rows, open(OUT, "w"), ensure_ascii=False, indent=1)
     from collections import Counter

@@ -68,7 +68,7 @@ Made 29 Nov 2026 by `python -m forecasts.forward_no population|verify|cards`; ru
 | Bygg J (Somatikkbygget) | health | Helse Sør-Øst RHF | 15 Dec 2031 | 15 Dec 2030 – 15 Dec 2031 | yellow | open forecast | "Ferdigstillelse og ibruktakelse av nytt sykehus ultimo 2031" ([source](https://www.helse-sorost.no/49e402/contentassets/99abcf49e6a24608a473b50b59c34ba5/2026.06.03_nrh-informasjonsmote-helipad_nett.pdf)) |
 
 ## Read by hand after the run (29 Nov)
-- **Is the opening quote right?** A random sample of 20 cards (seed 29): **17 of 20**. All three misses are the same building, Florø
+- **Is the opening quote right?** A random sample of 20 cards (seed 29; labels: `forward_no_handcheck.json`): **17 of 20**. All three misses are the same building, Florø
   fire station, whose quote has no year ("I mai-juni er brannvesenet i Florø på plass i den nye stasjonen.").
 - **Duplicates:** Norwegian buyers publish several TED notices per building (lots, phases, trades), so the 60 cards cover about 40
   buildings (42 distinct buyer and source pages). The ledger keeps one row per buyer and source page: 42. Next fix: merge units after
@@ -78,4 +78,4 @@ Made 29 Nov 2026 by `python -m forecasts.forward_no population|verify|cards`; ru
 - **What did not transfer:** the club check, buyer IDs, and below-threshold calls (Doffin, Norway's national portal). Window rule: Finland's.
 - **Effort:** the Swedish file copied and edited in about 15 minutes (country code, building words in English and Norwegian), 2,978
   TED notices, about 25 minutes of finder time.
-- **Does the window hold here?** Worked cases, not a test: of 12 past Swedish and Norwegian furniture calls naming one building, 9 came in the year before opening, 3 earlier, none after (`forecasts/NORDIC_WINDOW_CASES.md`).
+- **Does the window hold here?** Worked cases, not a test: of 12 past Swedish and Norwegian furniture calls naming one building, 8 came in the year before opening, 4 earlier, none after (`forecasts/NORDIC_WINDOW_CASES.md`).
