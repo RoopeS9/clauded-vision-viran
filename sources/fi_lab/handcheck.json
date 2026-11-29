@@ -24,8 +24,8 @@
   "f398801-2026": "ok",
   "f330963-2026": "ok",
   "f548119-2026": "ok",
-  "f704825-2026": "ok",
-  "f719403-2026": "ok",
+  "f704825-2026": "date_wrong",
+  "f719403-2026": "date_wrong",
   "f826363-2026": "ok",
   "f161500-2025": "uncertain_match",
   "f596386-2025": "uncertain_match",
@@ -37,5 +37,6 @@
  "first_reading": {
   "f674904-2025": "uncertain_match"
  },
- "third_pass": "05:30, 29 Nov: labels revised where a model judge and a blind third reader both disagreed with the first reading (sources/results/judge/); the first labels are kept under 'first_reading'"
+ "third_pass": "05:30, 29 Nov: labels revised where a model judge and a blind third reader both disagreed with the first reading (sources/results/judge/); the first labels are kept under 'first_reading'",
+ "date_check_29_nov": "Two labels changed from ok to date_wrong after the pages were re-opened (sources/fi_lab/date_check.json): the HELIA project page went online 12 Oct 2026, not 2022."
 }

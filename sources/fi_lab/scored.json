@@ -18,14 +18,15 @@
   "buyer": "Oulun yliopisto",
   "title": "400 MHz NMR spectrometer console with 5 mm and 10 mm broadband probes",
   "published": "2025-03-04",
-  "trace_date": "2024-01-06",
-  "lead_days": 423,
+  "trace_date": "2024-06-01",
+  "lead_days": 276,
   "event": "The MR4GT project was scheduled to begin, with ERDF funding for the NMR spectrometer and probes.",
   "source_type": "other",
   "source_url": "https://www.oulu.fi/en/projects/magnetic-resonance-for-green-transitition",
   "quote": "ERDF funding will be used to purchase a 400 MHz NMR spectrometer suitable for advanced chemical analysis and 5 and 10 mm BBO probes.",
   "funding_sentence": "The procurement is funded by the Council of Oulu Region, European Regional Development Funding (Magnetic resonance research environment for advancing green transition project).",
-  "hand_check": "ok"
+  "hand_check": "ok",
+  "date_check_note": "Date check 29 Nov 2026: project start is 1 Jun 2024 (day and month were swapped); lead corrected from 423 to 276."
  },
  {
   "unit_id": "f145932-2025",
@@ -326,14 +327,15 @@
   "buyer": "Tulli",
   "title": "LSC-laitteen (tuikelaskuri) hankinta Tullilaboratorioon",
   "published": "2026-06-10",
-  "trace_date": "2026-02-19",
-  "lead_days": 111,
+  "trace_date": "2026-03-03",
+  "lead_days": 99,
   "event": "CCEI2 funding for Finnish Customs Laboratory fuel-analysis equipment, including an LSC.",
   "source_type": "beneficiary_news",
   "source_url": "https://tulli.fi/documents/162752825/198275545/Tullin%20valvonnan%20vuosijulkaisu%202025.pdf/147dae7f-a98e-3218-321b-743c97cf5535",
   "quote": "Yhdessä CCEI2-rahoituksella hankittavan LSC- laitteen kanssa nykyiset polttoaineiden tutkimusmenetel- mät muodostavat hyvin kattavan kokonaisuuden Tullin ja sen sidosryhmien tarpeisiin.",
   "funding_sentence": "Hankinta rahoitetaan CCEI -rahoituksella (Customs Control Equipment Instrument).",
-  "hand_check": "ok"
+  "hand_check": "ok",
+  "date_check_note": "Date check 29 Nov 2026: the publisher's press release dates the yearbook 3 Mar 2026; lead corrected from 111 to 99."
  },
  {
   "unit_id": "f548119-2026",
@@ -375,7 +377,8 @@
   "source_url": "https://www.lut.fi/en/projects/helia-sustainable-hydrogen-production-metal-steam-redox-cycles-circulating-fluidized-bed",
   "quote": "The HELIA project develops advanced hydrogen production technology by retrofitting existing fossil fuel-fired circulating fluidized bed with a carbon-free oxidation process in an EU RFC-funded project.",
   "funding_sentence": "",
-  "hand_check": "ok"
+  "hand_check": "date_wrong",
+  "date_check_note": "Date check 29 Nov 2026: the project page went online 12 Oct 2026 (publisher's RSS feed), days before the call; the stated 2022-10-18 is not on the page. Not counted."
  },
  {
   "unit_id": "f719403-2026",
@@ -389,7 +392,8 @@
   "source_url": "http://www.lut.fi/en/projects/helia-sustainable-hydrogen-production-metal-steam-redox-cycles-circulating-fluidized-bed",
   "quote": "The HELIA project develops advanced hydrogen production technology by retrofitting existing fossil fuel-fired circulating fluidized bed with a carbon-free oxidation process in an EU RFC-funded project.",
   "funding_sentence": "",
-  "hand_check": "ok"
+  "hand_check": "date_wrong",
+  "date_check_note": "Date check 29 Nov 2026: the project page went online 12 Oct 2026 (publisher's RSS feed), days before the call; the stated 2022-10-18 is not on the page. Not counted."
  },
  {
   "unit_id": "f734983-2026",

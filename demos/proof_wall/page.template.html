@@ -105,7 +105,7 @@ td.dt { white-space: nowrap; }
   <header>
     <h1>Every case we can prove: what was public, and when the tender came.</h1>
     <p class="summary" id="summary"></p>
-    <p style="max-width:90ch;margin:8px 0 0;font-size:15px;opacity:.8">The signal date is the page's own publication date on 41 rows. On the other 53 it is the grant decision or project start date that the page states.</p>
+    <p style="max-width:90ch;margin:8px 0 0;font-size:15px;opacity:.8" id="datenote"></p>
     <div class="legend" aria-label="Legend">
       <span><i class="dot green"></i>Green: the tender came after the public signal</span>
       <span><i class="dot yellow"></i>Yellow: forecast still open, due date at the right end</span>
@@ -168,6 +168,8 @@ var DATA = /*DATA*/null;
     '<b>' + S.cases + '</b> cases in <b>' + S.countries + '</b> countries. The tender came a median of <b>' + num(S.median_days) + ' days</b> after the signal was public (range ' + S.min_days + ' to ' + num(S.max_days) + ' days). <b>' + S.actionable + '</b> came between 3 months and 3 years later, the range a supplier can act on; ' + S.over_3y + ' took longer and ' + S.under_90 + ' came sooner. ' +
     'Also: ' + S.hospitals + ' Polish hospital projects (median ' + S.hospital_median + ' days) and ' + S.open_forecasts + ' forecasts still open.';
   document.getElementById('rev').textContent = DATA.revision;
+  (function(){ var pub=0, oth=0; DATA.rows.forEach(function(r){ if(/page date|launch news|list date/.test(r.trace_kind||'')) pub++; else oth++; });
+    document.getElementById('datenote').textContent = "The signal date is the page's own publication date on " + pub + " rows. On the other " + oth + " it is the grant decision or project start date that the page states."; })();
   var Q = S.quote_check;
   if (Q && Q.ran) document.getElementById('qc').textContent = 'Every quote was matched word for word against its page when the case was recorded. On 29 Nov 2026 a machine re-opened the signal pages: the quote was found word for word on ' + Q.found + ' of ' + Q.rows_with_quote + (Q.not_found ? '; on ' + Q.not_found + ' the page opened but the quote was not found (page changed or blocks machines)' : '') + '; ' + Q.not_checkable + ' pages were not tried or could not be opened' + (Q.browser ? ' (' + Q.browser + ' of the found needed a real browser on European time, because the page prints its date in the reader\'s time zone)' : '') + '.';
   document.getElementById('srcs').innerHTML = DATA.sources.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('');
@@ -251,7 +253,7 @@ var DATA = /*DATA*/null;
       if (show) n++;
     });
     document.getElementById('empty').hidden = n > 0;
-    document.getElementById('count').textContent = 'Showing ' + n + ' of ' + rows.length + ' rows (90 cases, the Polish list as one row, 3 open forecasts)';
+    document.getElementById('count').textContent = 'Showing ' + n + ' of ' + rows.length + ' rows (' + S.cases + ' cases, the Polish list as one row, 3 open forecasts)';
   }
   fb.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;

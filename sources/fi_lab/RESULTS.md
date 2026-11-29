@@ -2,6 +2,8 @@
 
 Population: every Finnish call on TED with main product code 38*, 1 Jan 2025 to 28 Nov 2026. Acceptance rule as in `sources/visibility.py`. Development numbers.
 
+**Corrected 29 Nov after the date check at the end of this file: 22 calls, not 24, are dated at least 90 days before the call** (two calls rested on a project page that went online one day before the tender; two leads were corrected: 423 to 276 days and 111 to 99). Of the 22, the page's own date is confirmed for 11; the other 11 are dated by the project's start. `scored.json` and `handcheck.json` carry the corrections; the table below is the first count.
+
 | Step | Calls |
 |---|---|
 | Finnish lab-equipment calls on TED | 263 |

@@ -10,7 +10,7 @@ numbers** unless a line says "rule fixed before the run".
 2. **A source is defined by walking back from finished tenders**, not by guessing: read the cause off the tender, find where it
    was first public, admit the source only if a machine can reach it, date it and check its quotes. Fifteen sources are in the registry.
 3. **A grant is a shopping list.** University of Oulu, BioParts: seven instruments listed, four tendered naming the grant, three
-   registered as forecasts. Across Finland, for 24 of 263 lab-equipment calls a public page dates the grant or project at least 90 days before the tender.
+   registered as forecasts. Across Finland, for 22 of 263 lab-equipment calls a public page gives a grant or project date at least 90 days before the tender (11 with the page's own date confirmed, 11 dated by the project's start).
 4. **The same thing shows in another country.** Poland: 39 of 102 funded hospital projects published tenders printing their grant
    number, the first a median 127 days after the list (our 50% bar was not met; the national portal adds one more).
 5. **About one tender in four can be seen coming**: for 31 of 120 random tenders a public page, found by a machine and checked
@@ -217,10 +217,12 @@ project ends. A worked case and three forecasts, not a rate. The same search fou
 
 **From one case to a rate** (`fi_lab/`, same acceptance rule as section 5, development numbers). All 263 Finnish
 lab-equipment calls on TED from Jan 2025 to Nov 2026: 49 (19%) carry a Money mark (the EU-funds field, or a sentence naming the
-funder or project). For 26 of those 49 we found and checked a public page of the grant or project dated before the call, and
-for **24 it was at least 90 days earlier** (9% of all Finnish lab calls, half of the grant-funded ones; median lead about 14
-months). The dates are the ones the page or the search gives: at least 5 are project start dates on undated pages, and the
-pages were not re-opened to prove they were online that day. The 24 calls are 19 distinct purchases. The buyers are the Universities of Oulu, Helsinki and Eastern Finland, Tampere University, LUT, Customs, VTT, Luke and
+funder or project). For 24 of those 49 we found and checked a public page of the grant or project dated before the call, and
+for **22 it was at least 90 days earlier** (8% of all Finnish lab calls; median lead about 12
+months). A date check on 29 Nov re-opened every page (`fi_lab/date_check.json`): it removed two calls whose project page turned out
+to be one day older than the tender (first count: 24), confirmed the page's own date for 11 of the 22, and found that the other
+11 are dated only by the project's start. The dates are the ones the page or the search gives: at least 5 are project start dates on undated pages, and the
+pages were not re-opened to prove they were online that day. The 22 calls are 18 distinct purchases. The buyers are the Universities of Oulu, Helsinki and Eastern Finland, Tampere University, LUT, Customs, VTT, Luke and
 three universities of applied sciences. Several pages name the instrument outright ("ERDF funding will be used to purchase a
 400 MHz NMR spectrometer"; "TDS-MS -laitteisto"; Customs' annual report naming the scintillation counter it then tendered).
 Caveat: project pages are often undated, so for those the date is the project's start, not the day the page appeared.

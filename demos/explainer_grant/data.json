@@ -124,7 +124,7 @@
   "revision": "revision 58440a0",
   "date": "29 Nov 2026"
  },
- "smallprint": "One case read by hand, plus three forecasts. Across Finland: 24 of 263 lab-equipment tenders could be seen this way at least 90 days ahead.",
+ "smallprint": "One case read by hand, plus three forecasts. Across Finland: for 22 of 263 lab-equipment tenders a public page gives the grant or project date at least 90 days ahead.",
  "sources": [
   {
    "text": "Launch news, 10 Sep 2025:",
@@ -141,7 +141,7 @@
    "src": "sources/fi_grants/BIOPARTS.md"
   },
   {
-   "text": "Rate across Finland (24 of 263):",
+   "text": "Rate across Finland (22 of 263):",
    "src": "sources/fi_lab/RESULTS.md"
   }
  ],
