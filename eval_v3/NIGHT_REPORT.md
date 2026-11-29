@@ -13,6 +13,24 @@ furniture purchases by exam buyers gave **v3 11/26, v2 14/26, always-OPEN 9/26**
 re-tender window **failed** (1 of 4). The live page now shows who can sell
 ("covered by X, expires Y; holders A, B") from the frozen coverage check, and one picture explains the whole system on one building.
 
+## After 02:00: streamlining the research, and a fairer test
+- **Research passes finished.** The second passes cut by the usage limit ran on all 43 remaining practice buildings (5 agents,
+  ~2 min each): every Helsinki/Tampere framework call-off label is now backed by an opened decision; Konepaja became a framework
+  call-off (decision HEL 2024-003084); Kalanti, Päijät-Häme RV8 became "not yet"; Simo, Eestinkallio, Mänttä and Roihuvuori are
+  flagged as non-furnishing units.
+- **A batch collector replaces most of that agent work** (`collect/parallel_task.py`, Parallel Task API, one structured question per
+  unit, every quote re-checked word for word against the fetched page). On the 109 practice buildings it took **~10 minutes**; where
+  the agents had a route, its raw answers agreed **41 of 44** and its verified answers **14 of 14**, and it found 6 verified labels the
+  agents missed. Run blind on the exam it added 2 truths; the furniture exam re-scored both ways is still too thin (v3 1/2 without a
+  flagged leak). See `eval_v3/RESULTS.md`.
+- **Live page:** optional **Parallel Search finder** next to Claude's search (`PARALLEL_API_KEY`), concurrent, date-filtered to the
+  prediction date; on the replays it found 5 of 12 saved evidence pages plus other relevant ones (Yle, Aamulehti, minutes, contractor
+  releases), so it complements Claude's search.
+- **A fairer test, international (in progress, `eval_intl/`):** hospital and lab equipment, both ends from **TED**, so the truth is
+  visible by construction; **whole countries held out** (AUT BEL BGR CZE HUN MLT POL SVK ESP); a **power check before the freeze**;
+  exam outcomes can't be fetched before the freeze (code guard + cache audit). First power check: hospitals clear the bar (58
+  expected exam named calls), labs don't (10); the name matcher is being made stricter before anything is frozen.
+
 ## Done / not done
 | Priority | Item | Status | Where |
 |---|---|---|---|
