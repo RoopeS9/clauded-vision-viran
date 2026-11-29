@@ -65,9 +65,10 @@ def quote_checks(ev_files: list[str]) -> list[dict]:
         snap_text = ""
         snap = meta.get("snapshot") or meta.get("snapshot_path")
         if snap and os.path.exists(os.path.join(ROOT, snap)):
-            snap_text = open(os.path.join(ROOT, snap), encoding="utf-8", errors="replace").read()
+            snap_text = V._canon(open(os.path.join(ROOT, snap), encoding="utf-8", errors="replace").read())
         try:
             _, live_text = ee.fetch(meta["url"])
+            live_text = V._canon(live_text)
         except Exception as ex:  # noqa: BLE001
             live_text, live_err = "", f"{type(ex).__name__}"
         else:
