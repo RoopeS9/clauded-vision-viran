@@ -46,12 +46,16 @@ def _url(n: dict) -> str:
     return P.notice_url(n)
 
 
-def club_terms(owner: str, title: str, since_years: int = 7) -> dict:
-    since = (dt.date.today() - dt.timedelta(days=365 * since_years)).isoformat()
+def club_terms(owner: str, title: str, since_years: int = 7, as_of: str | None = None) -> dict:
+    """as_of (YYYY-MM-DD): use only notices published on or before that day (replays must not see later notices)."""
+    end = as_of or dt.date.today().isoformat()
+    since = (dt.date.fromisoformat(end) - dt.timedelta(days=365 * since_years)).isoformat()
     v = br.search({"search": f"\"{title}\"", "searchFields": "titleFi", "select": SEL, "top": 100,
-                   "filter": f"datePublished ge {since}T00:00:00Z", "orderby": "datePublished desc"})
+                   "filter": f"datePublished ge {since}T00:00:00Z and datePublished le {end}T23:59:59Z", "orderby": "datePublished desc"})
     o5 = owner.lower()[:5]
-    ns = [n for n in v if (n.get("organisationNameFi") or "").lower().startswith(o5) and title.lower() in (n.get("titleFi") or "").lower()]
+    # the index sometimes ignores date filters: re-check the date in code
+    ns = [n for n in v if (n.get("organisationNameFi") or "").lower().startswith(o5) and title.lower() in (n.get("titleFi") or "").lower()
+          and since <= (n.get("datePublished") or "")[:10] <= end]
     ns.sort(key=lambda n: n["datePublished"])
     rows, term_quotes, no_winner, last_winner_date = [], [], [], None
     for n in ns:
@@ -81,7 +85,7 @@ def club_terms(owner: str, title: str, since_years: int = 7) -> dict:
         status = "awarded"
     else:
         status = "call only"
-    return {"owner": owner, "title": title, "checked_on": dt.date.today().isoformat(), "notices": rows,
+    return {"owner": owner, "title": title, "checked_on": end, "notices": rows,
             "term_quotes": term_quotes[-1:] if term_quotes else [], "no_winner": no_winner, "open_calls": open_calls, "status": status}
 
 

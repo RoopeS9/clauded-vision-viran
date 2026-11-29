@@ -66,6 +66,29 @@ def summarize(cov: dict) -> dict:
     return {"covered": cov.get("covered"), "summary": summary, "systems": keep}
 
 
+def add_terms(summary: dict, as_of: dt.date) -> dict:
+    """Re-read the named framework's own notices (forecasts/club_terms.py, notices up to as_of only): add its term and option sentences
+    to that system and one plain sentence to the summary. The frozen club check reads one end date and counts a call as a club."""
+    systems = summary.get("systems") or []
+    # only the club the summary names: with "yes" that is the first system kept (summarize() puts it first)
+    s = systems[0] if systems and summary.get("covered") == "yes" else None
+    if not s or s.get("kind") != "FRAMEWORK":
+        return summary
+    from forecasts.club_terms import club_terms
+    r = club_terms(s["owner"], s["title"], as_of=as_of.isoformat())
+    qs = [x for x in dict.fromkeys(sum((q["quotes"] for q in r["term_quotes"]), [])) if not re.search(r"arvo|€", x)][:2]
+    src = r["term_quotes"][-1]["url"] if r["term_quotes"] else None
+    s["terms"] = {"status": r["status"], "quotes": qs, "source": src, "as_of": r["checked_on"]}
+    if r["status"].startswith(("re-tendering", "closed")):
+        add = (f" But \"{s['title'][:60]}\" has no holders yet: its call ended with no winner"
+               + (" and the new call has no award" if r["status"].startswith("re-tendering") else "") + f" (Hilma, as of {r['checked_on']}).")
+    elif any(re.search(r"optio|jatkaa", x, re.I) for x in qs):
+        add = f" Its notice allows extension beyond that date: \"{next(x for x in qs if re.search(r'optio|jatkaa', x, re.I))}\""
+    else:
+        return summary
+    return dict(summary, summary=summary["summary"] + add)
+
+
 def retender_for(cov: dict, buyer_id: str) -> dict | None:
     from eval_v3 import retender_rules as RT
     own = [s for s in (cov.get("systems") or []) if s.get("scope") == "own" and s.get("end")]
@@ -94,7 +117,12 @@ def add_fields(route: dict, project: str, as_of: dt.date, industry: str = "furni
                 "user_ids": list(route.get("user_ids") or []), "buyer_names": [route.get("buyer") or ""],
                 "construction_notices": [], "prediction_date": as_of.isoformat()}
         cov = C.coverage_check(unit, as_of.isoformat(), "furniture")
-        out = dict(route, coverage=summarize(cov))
+        summ = summarize(cov)
+        try:
+            summ = add_terms(summ, as_of)
+        except Exception as exc:  # noqa: BLE001 - keep the frozen summary without the term sentence
+            summ = dict(summ, terms_note=f"term check failed: {type(exc).__name__}"[:120])
+        out = dict(route, coverage=summ)
         rt = retender_for(cov, route["business_id"])
         if rt:
             out["retender"] = rt

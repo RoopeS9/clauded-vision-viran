@@ -12,7 +12,8 @@
    "cases/evidence/ev_live_kokkola_halkokari_page.json"
   ],
   "route_file": "cases/live/routes/route_v2_kokkola_halkokari.json",
-  "industry": "furniture"
+  "industry": "furniture",
+  "coverage_terms_added": "2026-11-29"
  },
  "events": [
   {

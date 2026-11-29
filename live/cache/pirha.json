@@ -10,7 +10,8 @@
    "cases/evidence/ev_live_pirha_psykiatria.json"
   ],
   "route_file": "cases/live/routes/route_v2_pirha_psykiatria.json",
-  "industry": "furniture"
+  "industry": "furniture",
+  "coverage_terms_added": "2026-11-29"
  },
  "events": [
   {
@@ -248,7 +249,7 @@
    "as_of": "2026-11-28",
    "coverage": {
     "covered": "yes",
-    "summary": "Covered by Tuomi Logistiikka Oy's framework \"Lastenkalusteet\", expires 2026-12-31; holders Kuopion Woodi Oy, ABA Skol Oy, Tevella Oy, Lekolar-Printel Oy.",
+    "summary": "Covered by Tuomi Logistiikka Oy's framework \"Lastenkalusteet\", expires 2026-12-31; holders Kuopion Woodi Oy, ABA Skol Oy, Tevella Oy, Lekolar-Printel Oy. Its notice allows extension beyond that date: \"Varsinaisen sopimuskauden jälkeen sopimusta voidaan jatkaa kahdella (2) yhden vuoden (12 kk) optiokaudella.\"",
     "systems": [
      {
       "scope": "central",
@@ -264,7 +265,16 @@
       ],
       "used": [
        "named"
-      ]
+      ],
+      "terms": {
+       "status": "awarded",
+       "quotes": [
+        "Sopimuskausi on 1.1.2025-31.12.2026.",
+        "Varsinaisen sopimuskauden jälkeen sopimusta voidaan jatkaa kahdella (2) yhden vuoden (12 kk) optiokaudella."
+       ],
+       "source": "https://www.hankintailmoitukset.fi/fi/public/procedure/11275/enotice/21963/",
+       "as_of": "2026-11-28"
+      }
      },
      {
       "scope": "central",

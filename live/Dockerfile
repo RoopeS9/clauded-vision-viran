@@ -10,6 +10,7 @@ COPY schema ./schema
 COPY industries ./industries
 # coverage check + re-tender window on the live page: the frozen eval_v3 rules and the Hilma retry/cache helper
 COPY eval_v3/__init__.py eval_v3/pipeline.py eval_v3/coverage.py eval_v3/rules.py eval_v3/retender_rules.py ./eval_v3/
+COPY forecasts/__init__.py forecasts/club_terms.py ./forecasts/
 COPY route_test/hilma_cache.py ./route_test/
 COPY live ./live
 RUN useradd --system --uid 10001 app && mkdir -p /data /app/route_test/.cache /app/eval_v3/.cache \
