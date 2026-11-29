@@ -1,0 +1,1095 @@
+[
+ {
+  "slug": "kokkola_halkokari",
+  "project": "Halkokarin koulu ja päiväkoti (new build)",
+  "buyer": "Kokkolan kaupunki",
+  "business_ids": [
+   "0179377-8"
+  ],
+  "made_on": "2026-11-29",
+  "trace": {
+   "evidence": "ev_live_kokkola_halkokari",
+   "url": "https://www.luja.fi/2026/08/27/lujatalo-valittu-halkokarin-koulu-ja-paivakotihankkeen-toteuttajaksi/",
+   "published_at": "2026-08-27",
+   "stage": "expected_completion",
+   "date": "2028-04-30",
+   "quote": "Valmistuminen: 04/2028",
+   "in_snapshot": true,
+   "in_page_today": true,
+   "fetch_error": null
+  },
+  "all_quotes": [
+   {
+    "evidence": "ev_live_kokkola_halkokari",
+    "url": "https://www.luja.fi/2026/08/27/lujatalo-valittu-halkokarin-koulu-ja-paivakotihankkeen-toteuttajaksi/",
+    "published_at": "2026-08-27",
+    "stage": "groundbreaking",
+    "date": "2026-09-01",
+    "quote": "varsinaisten rakennustöiden on tarkoitus alkaa syyskuussa 2026",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   },
+   {
+    "evidence": "ev_live_kokkola_halkokari",
+    "url": "https://www.luja.fi/2026/08/27/lujatalo-valittu-halkokarin-koulu-ja-paivakotihankkeen-toteuttajaksi/",
+    "published_at": "2026-08-27",
+    "stage": "expected_completion",
+    "date": "2028-04-30",
+    "quote": "Valmistuminen: 04/2028",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   },
+   {
+    "evidence": "ev_live_kokkola_halkokari_page",
+    "url": "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/kaupunkirakentaminen/halkokarin-koulu-ja-paivakoti-rakennusprojekti/",
+    "published_at": "2026-11-13",
+    "stage": "groundbreaking",
+    "date": "2026-10-15",
+    "quote": "Halkokarin koulun ja päiväkodin perustustyöt on aloitettu 15.10.",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   },
+   {
+    "evidence": "ev_live_kokkola_halkokari_page",
+    "url": "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/kaupunkirakentaminen/halkokarin-koulu-ja-paivakoti-rakennusprojekti/",
+    "published_at": "2026-11-13",
+    "stage": "expected_completion",
+    "date": "2028-04-30",
+    "quote": "04/2028 Rakennustyöt valmistuvat",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   },
+   {
+    "evidence": "ev_live_kokkola_halkokari_call",
+    "url": "https://ted.europa.eu/en/notice/401493-2026/html",
+    "published_at": "2026-06-11",
+    "stage": "construction_call",
+    "date": "2026-06-11",
+    "quote": "notice_ref hilma:FI:51303_20260611",
+    "in_snapshot": false,
+    "in_page_today": false,
+    "fetch_error": null
+   }
+  ],
+  "tender": "Loose furniture (CPV 39) for this building",
+  "supplier": "Furniture supplier (profile sup_demo_furniture_fi)",
+  "rule": "ST02, Finnish furniture: window = completion − 17 .. − 8 months (frozen round 2, registry lag.by_country.FI)",
+  "arithmetic": "completion 2028-04-30 − 17 months = 2026-11-30; − 8 months = 2027-08-30; today 2026-11-29: window opens in 1 days",
+  "window": [
+   "2026-11-30",
+   "2027-08-30"
+  ],
+  "light": "green",
+  "route_frozen_v2": "DPS",
+  "route_frozen_v3": "DPS",
+  "route_v3_why": "past furniture call-off 2023-05-05 went DPS: Kokkolan kaupunki - Luokka 1/2 Toimitilakalusteet 2021–2025 (DPS) - Kokkolan suo (DPS in title)",
+  "coverage": "Covered by Hansel Oy's dynamic purchasing system \"Toimitilakalusteet 2021–2025 (DPS)\", expires 2027-12-31; holders Input interior Oy, Modeo Oy, Vepsäläinen Oy, Martela Oyj and 2 more.",
+  "clubs": [
+   {
+    "scope": "central",
+    "owner": "Hansel Oy",
+    "kind": "DPS",
+    "title": "Toimitilakalusteet 2021–2025 (DPS)",
+    "expires": "2027-12-31",
+    "holders": [
+     "Input interior Oy",
+     "Modeo Oy",
+     "Vepsäläinen Oy",
+     "Martela Oyj",
+     "Octacell Oy",
+     "Isku Spaces Oy"
+    ],
+    "used": [
+     "past_calloff"
+    ]
+   },
+   {
+    "scope": "central",
+    "owner": "Monetra Oulu Oy",
+    "kind": "FRAMEWORK",
+    "title": "Irtokalusteiden hankinta",
+    "expires": "2026-11-30",
+    "holders": [
+     "Tevella Oy",
+     "Kuopion Woodi Oy",
+     "Lekolar-Printel Oy",
+     "Isku Interior Oy",
+     "DUO Interior Oy",
+     "Modeo Oy",
+     "Martela Oyj",
+     "Framery oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Oppimistilojen kalusteet",
+    "expires": "2026-11-30",
+    "holders": [
+     "Isku Interior Oy",
+     "Martela Oyj",
+     "Lekolar-Printel Oy",
+     "Tevella Oy",
+     "Arvo Piiroinen Oy",
+     "Input interior Oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Lastenkalusteet",
+    "expires": "2026-12-31",
+    "holders": [
+     "Kuopion Woodi Oy",
+     "ABA Skol Oy",
+     "Tevella Oy",
+     "Lekolar-Printel Oy"
+    ],
+    "used": []
+   }
+  ],
+  "same_day_check": {
+   "run_at_utc": "2026-11-29T01:04+00:00",
+   "hilma": {
+    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['0179377-8'], published 2025-11-30..2026-11-29",
+    "n": 0,
+    "naming_project": [],
+    "hits": []
+   },
+   "ted": {
+    "query": "buyer-name ~ \"Kokkolan kaupunki\" AND classification-cpv IN (39000000) AND publication-date >= 20251130",
+    "n": 2,
+    "naming_project": [],
+    "hits": [
+     {
+      "pub": "654060-2026",
+      "date": "2026-09-23",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Különféle tisztítógépek – Siivouskoneet ja tekstiilienkäsittelylaitteet\", \"lav\": \"Somija – Dažādas uzkopšanas iekārtas – Siivouskoneet ja ",
+      "buyers": [
+       "Numera Palvelut Oy",
+       "Akaan kapunki",
+       "Espoon kaupunki",
+       "Harjavallan kaupunki",
+       "Hattulan kunta",
+       "Hyria Koulutus Oy"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "719936-2026",
+      "date": "2026-10-19",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Különféle tisztítógépek – Siivouskoneet ja tekstiilienkäsittelylaitteet\", \"lav\": \"Somija – Dažādas uzkopšanas iekārtas – Siivouskoneet ja ",
+      "buyers": [
+       "Numera Palvelut Oy",
+       "Akaan kapunki",
+       "Espoon kaupunki",
+       "Harjavallan kaupunki",
+       "Hattulan kunta",
+       "Hyria Koulutus Oy"
+      ],
+      "names_project": false
+     }
+    ]
+   },
+   "already_published": false
+  },
+  "supplier_action": "Now: join Hansel's school-furniture DPS (and the office-furniture DPS Kokkola used before) so you are invited to the mini-competition; a DPS call-off gives at least 10 days to bid. The window opens 30 Nov 2026 and runs to 30 Aug 2027. Also put Kokkola education services and Lujatalo's site manager on the account list in case the city runs an open call instead."
+ },
+ {
+  "slug": "pirha_psykiatria",
+  "project": "Tays child and adolescent psychiatry building (Tampere University Hospital, Kauppi)",
+  "buyer": "Pirkanmaan hyvinvointialue",
+  "business_ids": [
+   "3221308-6"
+  ],
+  "made_on": "2026-11-29",
+  "trace": {
+   "evidence": "ev_live_pirha_psykiatria",
+   "url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
+   "published_at": "2026-09-11",
+   "stage": "opening",
+   "date": "2028-03-31",
+   "quote": "services are scheduled to begin in early 2028",
+   "in_snapshot": true,
+   "in_page_today": true,
+   "fetch_error": null
+  },
+  "all_quotes": [
+   {
+    "evidence": "ev_live_pirha_psykiatria",
+    "url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
+    "published_at": "2026-09-11",
+    "stage": "groundbreaking",
+    "date": "2025-01-31",
+    "quote": "Work began in January 2025 after a residential building on the plot was demolished.",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   },
+   {
+    "evidence": "ev_live_pirha_psykiatria",
+    "url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
+    "published_at": "2026-09-11",
+    "stage": "topping_out",
+    "date": "2026-09-11",
+    "quote": "Construction on the new child and adolescent psychiatry building at Tampere University Hospital (Tays) has reached ridge height",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   },
+   {
+    "evidence": "ev_live_pirha_psykiatria",
+    "url": "https://tamperetoday.fi/news/tays-child-and-adolescent-psychiatry-building-tops-out-set-to-open-in-early-2028",
+    "published_at": "2026-09-11",
+    "stage": "opening",
+    "date": "2028-03-31",
+    "quote": "services are scheduled to begin in early 2028",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   }
+  ],
+  "tender": "Loose furniture (CPV 39) for this building",
+  "supplier": "Furniture supplier (profile sup_demo_furniture_fi)",
+  "rule": "ST02, Finnish furniture: window = completion − 17 .. − 8 months (frozen round 2, registry lag.by_country.FI)",
+  "arithmetic": "completion 2028-03-31 − 17 months = 2026-10-31; − 8 months = 2027-07-31; today 2026-11-29: inside the window",
+  "window": [
+   "2026-10-31",
+   "2027-07-31"
+  ],
+  "light": "green",
+  "route_frozen_v2": "OPEN",
+  "route_frozen_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Toimistokalusteet' by Tuomi Logistiikka Oy (until 2027-09-04), evidence: named (buyer 3221308-6 is a contracting party in the eForms XML of EF-48920)",
+  "coverage": "Covered by Tuomi Logistiikka Oy's framework \"Lastenkalusteet\", expires 2026-12-31; holders Kuopion Woodi Oy, ABA Skol Oy, Tevella Oy, Lekolar-Printel Oy.",
+  "clubs": [
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Lastenkalusteet",
+    "expires": "2026-12-31",
+    "holders": [
+     "Kuopion Woodi Oy",
+     "ABA Skol Oy",
+     "Tevella Oy",
+     "Lekolar-Printel Oy"
+    ],
+    "used": [
+     "named"
+    ]
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "hoivakalusteet",
+    "expires": "2026-12-31",
+    "holders": [
+     "Oiva ratkaisut Oy",
+     "Kuopion Woodi Oy",
+     "Junet Oy",
+     "kalustemyynti pekka ali-tolppa ky"
+    ],
+    "used": [
+     "named"
+    ]
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Toimistokalusteet",
+    "expires": "2027-09-04",
+    "holders": [
+     "Martela Oyj",
+     "Input interior Oy",
+     "Isku Spaces Oy",
+     "Kinnarps Oy",
+     "Modeo Oy",
+     "OffiStore Oy"
+    ],
+    "used": [
+     "named"
+    ]
+   },
+   {
+    "scope": "central",
+    "owner": "Monetra Oulu Oy",
+    "kind": "FRAMEWORK",
+    "title": "Irtokalusteiden hankinta",
+    "expires": "2026-11-30",
+    "holders": [
+     "Tevella Oy",
+     "Kuopion Woodi Oy",
+     "Lekolar-Printel Oy",
+     "Isku Interior Oy",
+     "DUO Interior Oy",
+     "Modeo Oy",
+     "Martela Oyj",
+     "Framery oy"
+    ],
+    "used": []
+   }
+  ],
+  "same_day_check": {
+   "run_at_utc": "2026-11-29T01:04+00:00",
+   "hilma": {
+    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['3221308-6'], published 2025-10-31..2026-11-29",
+    "n": 0,
+    "naming_project": [],
+    "hits": []
+   },
+   "ted": {
+    "query": "buyer-name ~ \"Pirkanmaan hyvinvointialue\" AND classification-cpv IN (39000000) AND publication-date >= 20251031",
+    "n": 8,
+    "naming_project": [],
+    "hits": [
+     {
+      "pub": "96501-2026",
+      "date": "2026-02-10",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Beszerelési szolgáltatások (kivéve szoftverek) – Sisäilmanpuhdistimet (vuokrattavat)\", \"lav\": \"Somija – Uzstādīšanas pakalpojumi (izņemot ",
+      "buyers": [
+       "Pirkanmaan hyvinvointialue"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "294112-2026",
+      "date": "2026-04-29",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Irodabútor – Toimistokalusteet\", \"lav\": \"Somija – Biroju mēbeles – Toimistokalusteet\", \"swe\": \"Finland – Kontorsmöbler – Toimistokalusteet",
+      "buyers": [
+       "Tuomi Logistiikka Oy",
+       "Tampereen kaupunki",
+       "Pälkäneen kunta",
+       "Pirkanmaan Voimia Oy",
+       "Tammenlehväkeskus Oy",
+       "Pirkan Opiskelija-asunnot Oy"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "301703-2026",
+      "date": "2026-05-04",
+      "type": "can-standard",
+      "title": "{\"hun\": \"Finnország – Bútorok (beleértve irodai bútorok), lakberendezési cikkek, háztartási berendezések (kivéve világítás) és tisztítótermékek – Hoivakalusteet",
+      "buyers": [
+       "Tuomi Logistiikka Oy",
+       "Pirkanmaan hyvinvointialue",
+       "Kanta-Hämeen hyvinvointialue",
+       "Etelä-Pohjanmaan hyvinvointialue",
+       "Tammenlehväkeskus Oy"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "329285-2026",
+      "date": "2026-05-13",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Irodabútor – Toimistokalusteet\", \"lav\": \"Somija – Biroju mēbeles – Toimistokalusteet\", \"swe\": \"Finland – Kontorsmöbler – Toimistokalusteet",
+      "buyers": [
+       "Tuomi Logistiikka Oy",
+       "Tampereen kaupunki",
+       "Pälkäneen kunta",
+       "Pirkanmaan Voimia Oy",
+       "Tammenlehväkeskus Oy",
+       "Pirkan Opiskelija-asunnot Oy"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "341418-2026",
+      "date": "2026-05-19",
+      "type": "can-standard",
+      "title": "{\"hun\": \"Finnország – Beszerelési szolgáltatások (kivéve szoftverek) – Sisäilmanpuhdistimet (vuokrattavat)\", \"lav\": \"Somija – Uzstādīšanas pakalpojumi (izņemot ",
+      "buyers": [
+       "Pirkanmaan hyvinvointialue"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "618952-2026",
+      "date": "2026-09-08",
+      "type": "can-standard",
+      "title": "{\"hun\": \"Finnország – Irodabútor – Toimistokalusteet\", \"lav\": \"Somija – Biroju mēbeles – Toimistokalusteet\", \"swe\": \"Finland – Kontorsmöbler – Toimistokalusteet",
+      "buyers": [
+       "Tuomi Logistiikka Oy",
+       "Tampereen kaupunki",
+       "Pälkäneen kunta",
+       "Pirkanmaan Voimia Oy",
+       "Tammenlehväkeskus Oy",
+       "Pirkan Opiskelija-asunnot Oy"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "684446-2026",
+      "date": "2026-10-05",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Függönyök, drapériák, ágyfüggöny és sötétítőfüggöny – Ikkunoiden verho- ja pimennystuotteet sekä liukuovet\", \"lav\": \"Somija – Aizkari, pri",
+      "buyers": [
+       "Tuomi Logistiikka Oy",
+       "Tampereen Tilapalvelut Oy",
+       "Tampereen Vuokratalosäätiö sr",
+       "Tampereen kaupunki",
+       "Pirkanmaan hyvinvointialue",
+       "Kanta-Hämeen hyvinvointialue"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "811363-2026",
+      "date": "2026-11-23",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Háztartási készülékek – Kodinkoneet\", \"lav\": \"Somija – Mājsaimniecības tehnika – Kodinkoneet\", \"swe\": \"Finland – Hushållsapparater – Kodin",
+      "buyers": [
+       "Tuomi Logistiikka Oy",
+       "Pirkanmaan hyvinvointialue",
+       "Tampereen Vuokra-Asunnot Oy",
+       "Pirkanmaan Voimia Oy",
+       "Etelä-Pohjanmaan hyvinvointialue",
+       "Tampereen kaupunki"
+      ],
+      "names_project": false
+     }
+    ]
+   },
+   "already_published": false
+  },
+  "supplier_action": "Now: the window has been open since 31 Oct 2026 and runs to 31 Jul 2027. Hand to Viran and ask Pirha when ward and outpatient furniture will be tendered. Source is secondary (a news site quoting a local paper): look for a Pirha or SRV primary statement before outreach."
+ },
+ {
+  "slug": "pohde_l_talo",
+  "project": "OYS L-rakennus: child psychiatry and hospital school (Oulu University Hospital campus)",
+  "buyer": "Pohjois-Pohjanmaan hyvinvointialue (Pohde)",
+  "business_ids": [
+   "3221326-2"
+  ],
+  "made_on": "2026-11-29",
+  "trace": {
+   "evidence": "ev_live_pohde_l_talo",
+   "url": "https://www.ncc.fi/tietoa-nccsta/media/lehdistotiedotteet/pressrelease/a0a6d6df084d2311/ncc-rakentaa-l-rakennuksen-lastenpsykiatrialle-ja-sairaalakoululle-ouluun/",
+   "published_at": "2026-06-16",
+   "stage": "opening",
+   "date": "2027-11-30",
+   "quote": "Uudisrakennus on tarkoitus ottaa käyttöön syksyllä 2027.",
+   "in_snapshot": true,
+   "in_page_today": true,
+   "fetch_error": null
+  },
+  "all_quotes": [
+   {
+    "evidence": "ev_live_pohde_l_talo",
+    "url": "https://www.ncc.fi/tietoa-nccsta/media/lehdistotiedotteet/pressrelease/a0a6d6df084d2311/ncc-rakentaa-l-rakennuksen-lastenpsykiatrialle-ja-sairaalakoululle-ouluun/",
+    "published_at": "2026-06-16",
+    "stage": "construction_award",
+    "date": "2026-06-16",
+    "quote": "Hanke kirjataan NCC Building Nordicsin vuoden 2026 toisen kvartaalin tilauskantaan",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   },
+   {
+    "evidence": "ev_live_pohde_l_talo",
+    "url": "https://www.ncc.fi/tietoa-nccsta/media/lehdistotiedotteet/pressrelease/a0a6d6df084d2311/ncc-rakentaa-l-rakennuksen-lastenpsykiatrialle-ja-sairaalakoululle-ouluun/",
+    "published_at": "2026-06-16",
+    "stage": "opening",
+    "date": "2027-11-30",
+    "quote": "Uudisrakennus on tarkoitus ottaa käyttöön syksyllä 2027.",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   }
+  ],
+  "tender": "Loose furniture (CPV 39) for this building",
+  "supplier": "Furniture supplier (profile sup_demo_furniture_fi)",
+  "rule": "ST02, Finnish furniture: window = completion − 17 .. − 8 months (frozen round 2, registry lag.by_country.FI)",
+  "arithmetic": "completion 2027-11-30 − 17 months = 2026-06-30; − 8 months = 2027-03-30; today 2026-11-29: inside the window",
+  "window": [
+   "2026-06-30",
+   "2027-03-30"
+  ],
+  "light": "green",
+  "route_frozen_v2": "OPEN",
+  "route_frozen_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteiden hankinta' by Monetra Oulu Oy (until 2026-11-30), evidence: named (buyer 3221326-2 is a contracting party in the eForms XML of EF-12969)",
+  "coverage": "Covered by Monetra Oulu Oy's framework \"Irtokalusteiden hankinta\", expires 2026-11-30; holders Tevella Oy, Kuopion Woodi Oy, Lekolar-Printel Oy, Isku Interior Oy and 6 more.",
+  "clubs": [
+   {
+    "scope": "central",
+    "owner": "Monetra Oulu Oy",
+    "kind": "FRAMEWORK",
+    "title": "Irtokalusteiden hankinta",
+    "expires": "2026-11-30",
+    "holders": [
+     "Tevella Oy",
+     "Kuopion Woodi Oy",
+     "Lekolar-Printel Oy",
+     "Isku Interior Oy",
+     "DUO Interior Oy",
+     "Modeo Oy",
+     "Martela Oyj",
+     "Framery oy"
+    ],
+    "used": [
+     "named"
+    ]
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Oppimistilojen kalusteet",
+    "expires": "2026-11-30",
+    "holders": [
+     "Isku Interior Oy",
+     "Martela Oyj",
+     "Lekolar-Printel Oy",
+     "Tevella Oy",
+     "Arvo Piiroinen Oy",
+     "Input interior Oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Lastenkalusteet",
+    "expires": "2026-12-31",
+    "holders": [
+     "Kuopion Woodi Oy",
+     "ABA Skol Oy",
+     "Tevella Oy",
+     "Lekolar-Printel Oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "hoivakalusteet",
+    "expires": "2026-12-31",
+    "holders": [
+     "Oiva ratkaisut Oy",
+     "Kuopion Woodi Oy",
+     "Junet Oy",
+     "kalustemyynti pekka ali-tolppa ky"
+    ],
+    "used": []
+   }
+  ],
+  "same_day_check": {
+   "run_at_utc": "2026-11-29T01:04+00:00",
+   "hilma": {
+    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['3221326-2'], published 2025-06-30..2026-11-29",
+    "n": 0,
+    "naming_project": [],
+    "hits": []
+   },
+   "ted": {
+    "query": "buyer-name ~ \"Pohjois-Pohjanmaan hyvinvointialue (Pohde)\" AND classification-cpv IN (39000000) AND publication-date >= 20250630",
+    "n": 0,
+    "naming_project": [],
+    "hits": []
+   },
+   "already_published": false
+  },
+  "supplier_action": "Ask Pohde (OYS 2030 programme) whether L-building furniture goes through the Monetra framework or an open call, same day. Not a holder: partner with a Monetra holder now and watch the framework's re-tender (period ends about Aug 2028). Holder: act now, the window has been open since 30 Jun 2026 and closes 30 Mar 2027."
+ },
+ {
+  "slug": "ii_valtari",
+  "project": "Valtarin yläkoulu (new lower-secondary school), Ii",
+  "buyer": "Iin kunta",
+  "business_ids": [
+   "2054621-1"
+  ],
+  "made_on": "2026-11-29",
+  "trace": {
+   "evidence": "ev_live_ii_valtari",
+   "url": "https://www.ii.fi/ajankohtaista/valtarin-ylakoulun-rakentaminen-kaynnistyy-helmikuussa-2026",
+   "published_at": "2026-07-16",
+   "stage": "expected_completion",
+   "date": "2027-08-31",
+   "quote": "koulu valmistuu syyslukukaudelle 2027",
+   "in_snapshot": true,
+   "in_page_today": true,
+   "fetch_error": null
+  },
+  "all_quotes": [
+   {
+    "evidence": "ev_live_ii_valtari",
+    "url": "https://www.ii.fi/ajankohtaista/valtarin-ylakoulun-rakentaminen-kaynnistyy-helmikuussa-2026",
+    "published_at": "2026-07-16",
+    "stage": "construction_award",
+    "date": "2026-01-31",
+    "quote": "Skanska ja Iin kunta ovat allekirjoittaneet urakkasopimuksen Valtarin uuden yläkoulun rakentamisesta.",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   },
+   {
+    "evidence": "ev_live_ii_valtari",
+    "url": "https://www.ii.fi/ajankohtaista/valtarin-ylakoulun-rakentaminen-kaynnistyy-helmikuussa-2026",
+    "published_at": "2026-07-16",
+    "stage": "expected_completion",
+    "date": "2027-08-31",
+    "quote": "koulu valmistuu syyslukukaudelle 2027",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   }
+  ],
+  "tender": "Loose furniture (CPV 39) for this building",
+  "supplier": "Furniture supplier (profile sup_demo_furniture_fi)",
+  "rule": "ST02, Finnish furniture: window = completion − 17 .. − 8 months (frozen round 2, registry lag.by_country.FI)",
+  "arithmetic": "completion 2027-08-31 − 17 months = 2026-03-31; − 8 months = 2026-12-31; today 2026-11-29: inside the window",
+  "window": [
+   "2026-03-31",
+   "2026-12-31"
+  ],
+  "light": "green",
+  "route_frozen_v2": "OPEN",
+  "route_frozen_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteiden hankinta' by Monetra Oulu Oy (until 2026-11-30), evidence: named (buyer 2054621-1 is a contracting party in the eForms XML of EF-12969)",
+  "coverage": "Covered by Monetra Oulu Oy's framework \"Irtokalusteiden hankinta\", expires 2026-11-30; holders Tevella Oy, Kuopion Woodi Oy, Lekolar-Printel Oy, Isku Interior Oy and 6 more.",
+  "clubs": [
+   {
+    "scope": "central",
+    "owner": "Monetra Oulu Oy",
+    "kind": "FRAMEWORK",
+    "title": "Irtokalusteiden hankinta",
+    "expires": "2026-11-30",
+    "holders": [
+     "Tevella Oy",
+     "Kuopion Woodi Oy",
+     "Lekolar-Printel Oy",
+     "Isku Interior Oy",
+     "DUO Interior Oy",
+     "Modeo Oy",
+     "Martela Oyj",
+     "Framery oy"
+    ],
+    "used": [
+     "named"
+    ]
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Oppimistilojen kalusteet",
+    "expires": "2026-11-30",
+    "holders": [
+     "Isku Interior Oy",
+     "Martela Oyj",
+     "Lekolar-Printel Oy",
+     "Tevella Oy",
+     "Arvo Piiroinen Oy",
+     "Input interior Oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Lastenkalusteet",
+    "expires": "2026-12-31",
+    "holders": [
+     "Kuopion Woodi Oy",
+     "ABA Skol Oy",
+     "Tevella Oy",
+     "Lekolar-Printel Oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "hoivakalusteet",
+    "expires": "2026-12-31",
+    "holders": [
+     "Oiva ratkaisut Oy",
+     "Kuopion Woodi Oy",
+     "Junet Oy",
+     "kalustemyynti pekka ali-tolppa ky"
+    ],
+    "used": []
+   }
+  ],
+  "same_day_check": {
+   "run_at_utc": "2026-11-29T01:04+00:00",
+   "hilma": {
+    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['2054621-1'], published 2025-03-31..2026-11-29",
+    "n": 0,
+    "naming_project": [],
+    "hits": []
+   },
+   "ted": {
+    "query": "buyer-name ~ \"Iin kunta\" AND classification-cpv IN (39000000) AND publication-date >= 20250331",
+    "n": 7,
+    "naming_project": [],
+    "hits": [
+     {
+      "pub": "592970-2025",
+      "date": "2025-09-11",
+      "type": "pmc",
+      "title": "{\"hun\": \"Finnország – Textiláruk – Kutsu markkinavuoropuheluun: Käsityötarvikkeet, verhot, sisustus- ja vuodetekstiilit\", \"lav\": \"Somija – Tekstilpreces – Kutsu",
+      "buyers": [
+       "Monetra Oulu Oy",
+       "Kempeleen kunta",
+       "Oulun kaupunki",
+       "Lumijoen kunta",
+       "Iin kunta",
+       "Pudasjärven kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "140697-2026",
+      "date": "2026-02-27",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Textiláruk – Käsityötarvikkeet, verhot, sisustus- ja vuodetekstiilit\", \"lav\": \"Somija – Tekstilpreces – Käsityötarvikkeet, verhot, sisustu",
+      "buyers": [
+       "Monetra Oulu Oy",
+       "Kempeleen kunta",
+       "Oulun kaupunki",
+       "Lumijoen kunta",
+       "Iin kunta",
+       "Pudasjärven kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "209888-2026",
+      "date": "2026-03-26",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Textiláruk – Käsityötarvikkeet, verhot, sisustus- ja vuodetekstiilit\", \"lav\": \"Somija – Tekstilpreces – Käsityötarvikkeet, verhot, sisustu",
+      "buyers": [
+       "Monetra Oulu Oy",
+       "Kempeleen kunta",
+       "Oulun kaupunki",
+       "Lumijoen kunta",
+       "Iin kunta",
+       "Pudasjärven kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "264724-2026",
+      "date": "2026-04-17",
+      "type": "can-standard",
+      "title": "{\"hun\": \"Finnország – Textiláruk – KESKEYTYSILMOITUS: Käsityötarvikkeet, verhot, sisustus- ja vuodetekstiilit\", \"lav\": \"Somija – Tekstilpreces – KESKEYTYSILMOIT",
+      "buyers": [
+       "Monetra Oulu Oy",
+       "Kempeleen kunta",
+       "Oulun kaupunki",
+       "Lumijoen kunta",
+       "Iin kunta",
+       "Pudasjärven kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "434530-2026",
+      "date": "2026-06-25",
+      "type": "can-standard",
+      "title": "{\"hun\": \"Finnország – Textiláruk – JÄLKI-ILMOITUS: Käsityötarvikkeet, verhot, sisustus- ja vuodetekstiilit\", \"lav\": \"Somija – Tekstilpreces – JÄLKI-ILMOITUS: Kä",
+      "buyers": [
+       "Monetra Oulu Oy",
+       "Kempeleen kunta",
+       "Oulun kaupunki",
+       "Lumijoen kunta",
+       "Iin kunta",
+       "Pudasjärven kaupunki"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "800065-2026",
+      "date": "2026-11-17",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Konyhai felszerelés, háztartási cikkek és élelmezési kellékek – Talous- ja pakkaustarvikkeet\", \"lav\": \"Somija – Virtuves aprīkojums, mājas",
+      "buyers": [
+       "Monetra Oulu Oy",
+       "Kempeleen kunta",
+       "Limingan kunta",
+       "Oulun kaupunki",
+       "Kuusamon kaupunki",
+       "Hailuodon kunta"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "800199-2026",
+      "date": "2026-11-18",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Konyhai felszerelés, háztartási cikkek és élelmezési kellékek – Talous- ja pakkaustarvikkeet\", \"lav\": \"Somija – Virtuves aprīkojums, mājas",
+      "buyers": [
+       "Monetra Oulu Oy",
+       "Kempeleen kunta",
+       "Limingan kunta",
+       "Oulun kaupunki",
+       "Kuusamon kaupunki",
+       "Hailuodon kunta"
+      ],
+      "names_project": false
+     }
+    ]
+   },
+   "already_published": false
+  },
+  "supplier_action": "Ask Ii's technical director (yhdyskuntajohtaja) whether Valtari furniture is a Monetra call-off. Outsider: partner with a Monetra furniture holder now; the Finnish window closes 31 Dec 2026 and the school opens Aug 2027, so any call-off is imminent. Watch Hilma for a mini-competition."
+ },
+ {
+  "slug": "jarvenpaa_mankala",
+  "project": "Mankalan koulun peruskorjaus",
+  "buyer": "Järvenpään kaupunki",
+  "business_ids": [
+   "0126541-4"
+  ],
+  "made_on": "2026-11-29",
+  "trace": {
+   "evidence": "ev_jar_award_news",
+   "url": "https://www.jarvenpaa.fi/a/kaupunginhallitus-paatti-erityisopetustilan-toteuttamisesta-mankalan-koulun-peruskorjauksessa",
+   "published_at": "2026-07-28",
+   "stage": "expected_completion",
+   "date": "2028-01-31",
+   "quote": "Rakennustöiden tavoitteena on edetä siten, että koulutoiminta peruskorjatuissa tiloissa voi alkaa vuoden 2028 alussa.",
+   "in_snapshot": true,
+   "in_page_today": true,
+   "fetch_error": null
+  },
+  "all_quotes": [
+   {
+    "evidence": "ev_jar_award_news",
+    "url": "https://www.jarvenpaa.fi/a/kaupunginhallitus-paatti-erityisopetustilan-toteuttamisesta-mankalan-koulun-peruskorjauksessa",
+    "published_at": "2026-07-28",
+    "stage": "political_decision",
+    "date": "2026-07-27",
+    "quote": "Järvenpään kaupunginhallitus käsitteli kokouksessaan 27.7.2026 Mankalan koulun peruskorjaushankkeen urakkakilpailutusta.",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   },
+   {
+    "evidence": "ev_jar_award_news",
+    "url": "https://www.jarvenpaa.fi/a/kaupunginhallitus-paatti-erityisopetustilan-toteuttamisesta-mankalan-koulun-peruskorjauksessa",
+    "published_at": "2026-07-28",
+    "stage": "expected_completion",
+    "date": "2028-01-31",
+    "quote": "Rakennustöiden tavoitteena on edetä siten, että koulutoiminta peruskorjatuissa tiloissa voi alkaa vuoden 2028 alussa.",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   },
+   {
+    "evidence": "ev_jar_project_page",
+    "url": "https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke",
+    "published_at": "2026-11-28",
+    "stage": "political_decision",
+    "date": "2025-05-19",
+    "quote": "Kaupunginhallitus on kuitenkin päättänyt esittää kaupunginvaltuustolle (Kaupunginhallitus, § 149, 19.05.2025), että se päättää aikaistaa Mankalan toisen vaiheen toteutuksen tehtäväksi samanaikaisesti 1. vaiheen kanssa ja hyväksyy uuden hankebudjetin 9,95 miljoonaa euroa.",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   },
+   {
+    "evidence": "ev_jar_project_page",
+    "url": "https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke",
+    "published_at": "2026-11-28",
+    "stage": "construction_award",
+    "date": "2026-07-27",
+    "quote": "Järvenpään kaupunginhallitus käsitteli kokouksessaan 27.7.2026 Mankalan koulun peruskorjaushankkeen urakkakilpailutusta.",
+    "in_snapshot": true,
+    "in_page_today": true,
+    "fetch_error": null
+   },
+   {
+    "evidence": "ev_jar_project_page",
+    "url": "https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke",
+    "published_at": "2026-11-28",
+    "stage": "groundbreaking",
+    "date": "2026-06-30",
+    "quote": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028.",
+    "in_snapshot": false,
+    "in_page_today": false,
+    "fetch_error": null
+   },
+   {
+    "evidence": "ev_jar_project_page",
+    "url": "https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke",
+    "published_at": "2026-11-28",
+    "stage": "expected_completion",
+    "date": "2027-12-31",
+    "quote": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028.",
+    "in_snapshot": false,
+    "in_page_today": false,
+    "fetch_error": null
+   },
+   {
+    "evidence": "ev_jar_project_page",
+    "url": "https://www.jarvenpaa.fi/asuminen-ja-ymparisto/hankkeet/kouluhankkeet/mankalan-kouluhanke",
+    "published_at": "2026-11-28",
+    "stage": "opening",
+    "date": "2028-01-31",
+    "quote": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028.",
+    "in_snapshot": false,
+    "in_page_today": false,
+    "fetch_error": null
+   }
+  ],
+  "tender": "Loose furniture (CPV 39) for this building",
+  "supplier": "Furniture supplier (profile sup_demo_furniture_fi)",
+  "rule": "ST02, Finnish furniture: window = completion − 17 .. − 8 months (frozen round 2, registry lag.by_country.FI)",
+  "arithmetic": "completion 2028-01-31 − 17 months = 2026-08-31; − 8 months = 2027-05-31; today 2026-11-29: inside the window",
+  "window": [
+   "2026-08-31",
+   "2027-05-31"
+  ],
+  "light": "green",
+  "route_frozen_v2": "UNCLEAR",
+  "route_frozen_v3": "FRAMEWORK_CALL_OFF",
+  "route_v3_why": "central framework 'Irtokalusteet' by Numera Palvelut Oy (until 2030-12-27), evidence: named (buyer 0126541-4 is a contracting party in the eForms XML of EF-57147)",
+  "coverage": "Covered by Numera Palvelut Oy's framework \"Irtokalusteet\", expires 2030-12-27; holders not published.",
+  "clubs": [
+   {
+    "scope": "central",
+    "owner": "Numera Palvelut Oy",
+    "kind": "FRAMEWORK",
+    "title": "Irtokalusteet",
+    "expires": "2030-12-27",
+    "holders": [],
+    "used": [
+     "named"
+    ]
+   },
+   {
+    "scope": "central",
+    "owner": "Monetra Oulu Oy",
+    "kind": "FRAMEWORK",
+    "title": "Irtokalusteiden hankinta",
+    "expires": "2026-11-30",
+    "holders": [
+     "Tevella Oy",
+     "Kuopion Woodi Oy",
+     "Lekolar-Printel Oy",
+     "Isku Interior Oy",
+     "DUO Interior Oy",
+     "Modeo Oy",
+     "Martela Oyj",
+     "Framery oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Oppimistilojen kalusteet",
+    "expires": "2026-11-30",
+    "holders": [
+     "Isku Interior Oy",
+     "Martela Oyj",
+     "Lekolar-Printel Oy",
+     "Tevella Oy",
+     "Arvo Piiroinen Oy",
+     "Input interior Oy"
+    ],
+    "used": []
+   },
+   {
+    "scope": "central",
+    "owner": "Tuomi Logistiikka Oy",
+    "kind": "FRAMEWORK",
+    "title": "Lastenkalusteet",
+    "expires": "2026-12-31",
+    "holders": [
+     "Kuopion Woodi Oy",
+     "ABA Skol Oy",
+     "Tevella Oy",
+     "Lekolar-Printel Oy"
+    ],
+    "used": []
+   }
+  ],
+  "same_day_check": {
+   "run_at_utc": "2026-11-29T01:04+00:00",
+   "hilma": {
+    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['0126541-4'], published 2025-08-31..2026-11-29",
+    "n": 0,
+    "naming_project": [],
+    "hits": []
+   },
+   "ted": {
+    "query": "buyer-name ~ \"Järvenpään kaupunki\" AND classification-cpv IN (39000000) AND publication-date >= 20250831",
+    "n": 3,
+    "naming_project": [],
+    "hits": [
+     {
+      "pub": "639425-2026",
+      "date": "2026-09-16",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Bútorok – Irtokalusteet\", \"lav\": \"Somija – Mēbeles – Irtokalusteet\", \"swe\": \"Finland – Möbler – Irtokalusteet\", \"gle\": \"An Fhionlainn – Fu",
+      "buyers": [
+       "Numera Palvelut Oy",
+       "Espoon seudun koulutuskuntayhtymä Omnia",
+       "Harjavallan kaupunki",
+       "Hattulan kunta",
+       "Helsingin seurakuntayhtymä",
+       "Hollolan kunta"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "689344-2026",
+      "date": "2026-10-07",
+      "type": "cn-standard",
+      "title": "{\"hun\": \"Finnország – Bútorok – Irtokalusteet\", \"lav\": \"Somija – Mēbeles – Irtokalusteet\", \"swe\": \"Finland – Möbler – Irtokalusteet\", \"gle\": \"An Fhionlainn – Fu",
+      "buyers": [
+       "Numera Palvelut Oy",
+       "Espoon seudun koulutuskuntayhtymä Omnia",
+       "Harjavallan kaupunki",
+       "Hattulan kunta",
+       "Helsingin seurakuntayhtymä",
+       "Hollolan kunta"
+      ],
+      "names_project": false
+     },
+     {
+      "pub": "691837-2026",
+      "date": "2026-10-07",
+      "type": "can-standard",
+      "title": "{\"hun\": \"Finnország – Bútorok – Irtokalusteet\", \"lav\": \"Somija – Mēbeles – Irtokalusteet\", \"swe\": \"Finland – Möbler – Irtokalusteet\", \"gle\": \"An Fhionlainn – Fu",
+      "buyers": [
+       "Numera Palvelut Oy",
+       "Espoon seudun koulutuskuntayhtymä Omnia",
+       "Harjavallan kaupunki",
+       "Hattulan kunta",
+       "Helsingin seurakuntayhtymä",
+       "Hollolan kunta"
+      ],
+      "names_project": false
+     }
+    ]
+   },
+   "already_published": false
+  },
+  "supplier_action": null
+ }
+]
