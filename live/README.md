@@ -12,6 +12,7 @@ is used when a dated completion/opening is found, else ST01 (construction + 13..
 |---|---|---|
 | `LIVE_USER`, `LIVE_PASSWORD` | always | Basic auth; the app refuses to start without them |
 | `ANTHROPIC_API_KEY`, `HILMA_API_KEY` | live mode only | Claude web search + extraction (`claude-opus-5-5`), Hilma. Without them the UI offers replay only and says why |
+| `PARALLEL_API_KEY` | optional | Adds a Parallel Search finder next to Claude's web search (both run at once; picks interleaved; every source still goes through the same read and quote check). Unset: Claude's search only |
 | `LIVE_DATA_DIR` | no | where live runs save page snapshots (default `live/data`; `/data` in Docker) |
 | `SSE_HEARTBEAT` | no | seconds between keep-alive comments in live streams (default 15) |
 | `REPLAY_SPEED` | no | multiplier for replay delays (default 1, `0` = instant) |

@@ -74,11 +74,76 @@ def claude_find(client, project: str, buyer: str, today: dt.date, model: str = F
     return found_buyer, picked[:MAX_SOURCES]
 
 
-def make_finder(client, today: dt.date, product: str = "furniture"):
+PARALLEL_URL = "https://api.parallel.ai/v1beta/search"
+
+
+def parallel_enabled() -> bool:
+    """The Parallel finder runs only when PARALLEL_API_KEY is set (in a cloud session the proxy injects the real key; set the
+    variable to a placeholder there)."""
+    return bool(os.environ.get("PARALLEL_API_KEY"))
+
+
+def parallel_queries(project: str, buyer: str, product: str = "furniture") -> list[str]:
+    q = [project, f"{project} valmistuu", f"{project} completion"]
+    if buyer:
+        q.append(f"{buyer} {project}")
+    return q
+
+
+def parallel_find(project: str, buyer: str, today: dt.date, product: str = "furniture", post=None, n: int = 8) -> list[dict]:
+    """Parallel Search API: several queries in one call. Keeps only pages published on or before `today` (or undated), so a
+    replay as of a past date can't see later pages. Returns [{url, title, published_at, found_by}]."""
+    body = {"objective": (f"Public web pages about the public building project '{project}' (buyer: {buyer or 'unknown'}) that say when "
+                          f"it will be finished, so its {product} tender can be predicted: the buyer's decisions and project pages, the "
+                          "main contractor's press release, local news."),
+            "search_queries": parallel_queries(project, buyer, product), "max_results": n, "max_chars_per_result": 500}
+    if post is None:
+        import urllib.request
+        def post(url, payload):
+            req = urllib.request.Request(url, data=json.dumps(payload).encode(), method="POST",
+                                         headers={"Content-Type": "application/json", "x-api-key": os.environ.get("PARALLEL_API_KEY", "")})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.loads(r.read().decode())
+    out = []
+    for r in (post(PARALLEL_URL, body) or {}).get("results") or []:
+        d = (r.get("publish_date") or "")[:10] or None
+        if r.get("url") and (not d or d <= today.isoformat()):
+            out.append({"url": r["url"], "title": r.get("title") or "", "published_at": d, "found_by": "parallel"})
+    return out
+
+
+def merge_sources(first: list[dict], second: list[dict], k: int) -> list[dict]:
+    """Interleave two finders' picks (first, second, first, ...), drop repeats, keep k."""
+    out, seen = [], set()
+    for i in range(max(len(first), len(second))):
+        for lst in (first, second):
+            if i < len(lst) and lst[i]["url"] not in seen:
+                seen.add(lst[i]["url"]); out.append(lst[i])
+    return out[:k]
+
+
+def make_finder(client, today: dt.date, product: str = "furniture", use_parallel: bool | None = None, parallel=None):
+    """Claude web search, plus the Parallel finder when it is enabled; both run at the same time and their picks are interleaved.
+    Every source still goes through the same read and quote check, so a second finder adds sources, never unchecked claims."""
+    use_parallel = parallel_enabled() if use_parallel is None else use_parallel
+    parallel = parallel or parallel_find
+
     def finder(project, buyer, url):
         if url:
             return buyer, [{"url": url, "title": url, "published_at": None}]
-        return claude_find(client, project, buyer, today, product=product)
+        if not use_parallel:
+            return claude_find(client, project, buyer, today, product=product)
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            fc = pool.submit(claude_find, client, project, buyer, today, product=product)
+            fp = pool.submit(parallel, project, buyer, today, product)
+            found_buyer, c_src = fc.result()
+            try:
+                p_src = fp.result()
+            except Exception:  # noqa: BLE001 - Parallel is optional; Claude's sources still run
+                p_src = []
+        c_src = [dict(s, found_by=s.get("found_by", "claude")) for s in c_src]
+        return found_buyer, merge_sources(c_src, p_src, MAX_SOURCES)
     return finder
 
 
