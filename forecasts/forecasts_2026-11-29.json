@@ -157,9 +157,9 @@
    }
   ],
   "same_day_check": {
-   "run_at_utc": "2026-11-29T01:04+00:00",
+   "run_at_utc": "2026-11-29T04:45+00:00",
    "hilma": {
-    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['0179377-8'], published 2025-11-30..2026-11-29",
+    "query": "Hilma furniture notices (CPV 39 + furniture filter, plus CPV 39 notices without a Finnish title read from their XML) by business IDs ['0179377-8'], published 2025-11-30..2026-11-29",
     "n": 0,
     "naming_project": [],
     "hits": []
@@ -343,9 +343,9 @@
    }
   ],
   "same_day_check": {
-   "run_at_utc": "2026-11-29T01:04+00:00",
+   "run_at_utc": "2026-11-29T04:45+00:00",
    "hilma": {
-    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['3221308-6'], published 2025-10-31..2026-11-29",
+    "query": "Hilma furniture notices (CPV 39 + furniture filter, plus CPV 39 notices without a Finnish title read from their XML) by business IDs ['3221308-6'], published 2025-10-31..2026-11-29",
     "n": 0,
     "naming_project": [],
     "hits": []
@@ -593,9 +593,9 @@
    }
   ],
   "same_day_check": {
-   "run_at_utc": "2026-11-29T01:04+00:00",
+   "run_at_utc": "2026-11-29T04:45+00:00",
    "hilma": {
-    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['3221326-2'], published 2025-06-30..2026-11-29",
+    "query": "Hilma furniture notices (CPV 39 + furniture filter, plus CPV 39 notices without a Finnish title read from their XML) by business IDs ['3221326-2'], published 2025-06-30..2026-11-29",
     "n": 0,
     "naming_project": [],
     "hits": []
@@ -733,9 +733,9 @@
    }
   ],
   "same_day_check": {
-   "run_at_utc": "2026-11-29T01:04+00:00",
+   "run_at_utc": "2026-11-29T04:45+00:00",
    "hilma": {
-    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['2054621-1'], published 2025-03-31..2026-11-29",
+    "query": "Hilma furniture notices (CPV 39 + furniture filter, plus CPV 39 notices without a Finnish title read from their XML) by business IDs ['2054621-1'], published 2025-03-31..2026-11-29",
     "n": 0,
     "naming_project": [],
     "hits": []
@@ -927,8 +927,8 @@
     "stage": "groundbreaking",
     "date": "2026-06-30",
     "quote": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028.",
-    "in_snapshot": false,
-    "in_page_today": false,
+    "in_snapshot": true,
+    "in_page_today": true,
     "fetch_error": null
    },
    {
@@ -938,8 +938,8 @@
     "stage": "expected_completion",
     "date": "2027-12-31",
     "quote": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028.",
-    "in_snapshot": false,
-    "in_page_today": false,
+    "in_snapshot": true,
+    "in_page_today": true,
     "fetch_error": null
    },
    {
@@ -949,8 +949,8 @@
     "stage": "opening",
     "date": "2028-01-31",
     "quote": "Koko peruskorjausurakka ajoittuu 6/2026–12/2027 väliselle ajalle ja käyttöönotto tapahtuu 1/2028.",
-    "in_snapshot": false,
-    "in_page_today": false,
+    "in_snapshot": true,
+    "in_page_today": true,
     "fetch_error": null
    }
   ],
@@ -1029,9 +1029,9 @@
    }
   ],
   "same_day_check": {
-   "run_at_utc": "2026-11-29T01:04+00:00",
+   "run_at_utc": "2026-11-29T04:45+00:00",
    "hilma": {
-    "query": "Hilma furniture notices (CPV 39 + furniture filter) by business IDs ['0126541-4'], published 2025-08-31..2026-11-29",
+    "query": "Hilma furniture notices (CPV 39 + furniture filter, plus CPV 39 notices without a Finnish title read from their XML) by business IDs ['0126541-4'], published 2025-08-31..2026-11-29",
     "n": 0,
     "naming_project": [],
     "hits": []
