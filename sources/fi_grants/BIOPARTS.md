@@ -26,7 +26,7 @@ Made on 29 Nov 2026 by the process in `sources/README.md` (section 3). Every quo
 
 - The diagram's Money box for lab equipment works as drawn: the grant comes first, the list of instruments is public, and each tender prints the grant's name. The link from list to tender is exact, with no name guessing.
 - The public list alone is not enough to say "not out yet": two of the four published calls are too small for TED and have no Finnish title in Hilma's index. A TED-only or title-only check would have wrongly forecast them. The check must search Hilma's full text for the project's name.
-- One case, read by hand. It is a worked example and three registered forecasts. For the rate across all Finnish lab-equipment calls see `sources/fi_lab/RESULTS.md` (a grant was visible at least 90 days ahead for 24 of 263).
+- One case, read by hand. It is a worked example and three registered forecasts. For the rate across all Finnish lab-equipment calls see `sources/fi_lab/RESULTS.md` (a public page gives a grant or project date at least 90 days ahead for 22 of 263).
 
 ## Two more grants, checked the same way
 
