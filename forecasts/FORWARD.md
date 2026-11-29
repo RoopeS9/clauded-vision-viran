@@ -114,3 +114,7 @@ Made 29 Nov 2026 by `python -m forecasts.forward population|verify|cards`, no ha
   Not a test (nothing was fixed for these before the run), but a reminder that some buyers shop more than a year ahead.
 - One card is already a pitch forecast: "Lastenpsykiatrian sairaalakoulun" is OYS's L-building (Pohde), card 3 in `FORECASTS.md`;
   the forward list found it on its own, with a different source ("Uudisrakennus on tarkoitus ottaa käyttöön syksyllä 2027.").
+- **A filter for those misses, tested (not adopted):** fitted on the 30 above and committed before a second random sample of 20 was
+  labelled (`forecasts/forward_filter.py`, labels in `forward_handcheck.json`). On the 20: right 19 of 20 without the filter, 18 of 19
+  with it (it dropped Myllytupa, whose duration sentence does end in a month, and kept Kannus, whose date is a ventilation contract's
+  end). So the list stays unfiltered. **Both samples together: 43 of 50 opening quotes right (86%).**

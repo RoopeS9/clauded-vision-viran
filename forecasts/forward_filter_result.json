@@ -1,0 +1,29 @@
+{
+ "development": {
+  "n": 30,
+  "right_before": 24,
+  "kept": 25,
+  "right_after": 24,
+  "right_dropped": [],
+  "wrong_kept": [
+   "Teerijärven esikoulun"
+  ]
+ },
+ "test": {
+  "n": 20,
+  "right_before": 19,
+  "kept": 19,
+  "right_after": 18,
+  "right_dropped": [
+   "Päiväkoti myllytupa"
+  ],
+  "wrong_kept": [
+   "Kannuksen päiväkoti"
+  ]
+ },
+ "whole_list": {
+  "cards": 92,
+  "kept": 86,
+  "open_forecasts_kept": 80
+ }
+}
