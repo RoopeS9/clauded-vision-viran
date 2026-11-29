@@ -142,7 +142,8 @@ def build() -> int:
              "owner_ids": sorted({POP.norm_id(n["organisationNationalRegistrationNumber"]) for n in g}), "user_ids": [],
              "buyer_names": sorted({n["organisationNameFi"] for n in g}), "primary_buyer_id": pb,
              "construction_notices": [{"id": n["id"], "date": n["datePublished"][:10], "title": n["titleFi"]} for n in g],
-             "completion": {"date": pick["date"], "basis": pick["basis"], "notice": pick["notice"]}}
+             "completion": {"date": pick["date"], "basis": pick["basis"], "notice": pick["notice"]},
+             "prediction_date": AS_OF.isoformat(), "source": "hilma_construction_notices"}
         units.append(u)
     units, merged = POP.merge_same_site(units)
     units = POP.attach_users(units)
