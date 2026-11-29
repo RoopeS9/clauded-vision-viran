@@ -43,12 +43,18 @@ Every line: the plain sentence, n, frozen test or development number, where the 
 | Hand steps | a 30-pair precision check per matcher; reading the flagged quotes the checker can't verify (≈ 2 in 3 for Finnish municipal sites behind scripts or PDFs) |
 | What breaks at 1,000 clients | Hilma rate limits (429; retry + disk cache in place); TED API paging limits; account usage limits on agents (hit once tonight); quote check on script-rendered pages; Parallel run cost ($10 per 1,000 buildings per question) |
 
+## Forecasts for the pitch (not published yet)
+`forecasts/FORECASTS.md` (committed 29 Nov 03:05 Helsinki, `2a4879f`): Halkokari (Kokkola), Tays child psychiatry (Pirkanmaa),
+OYS L-building (Pohde), Valtari (Ii), Mankala (Järvenpää). Each: a completion quote found in the saved page and on the live page that day,
+the frozen window and its arithmetic, the frozen routes and the club check, and a same-day Hilma + TED search showing no call yet.
+Re-run the check before going on stage: `python -m forecasts.make_forecasts && python -m forecasts.render`.
+
 ## Actions only the team can take
 1. **Share** the artifact links from their Share menu (they are private): explainer https://claude.ai/artifact/Gnm3o96uZzbGXwgmZKRwjc,
    scorecard https://claude.ai/artifact/X7sWsEWCkK19wf9h9YQ9YS, proof page, pipeline demo, field guide (links in `HANDOFF.md`).
 2. **Pick a host** and deploy the live page (`live/README.md`; Docker image verified; set `LIVE_USER`, `LIVE_PASSWORD`,
    `ANTHROPIC_API_KEY`, `HILMA_API_KEY`, optional `PARALLEL_API_KEY`).
-3. **Submit** on the hub; merge `claude/relaxed-bell-y0v3nl` into `main` if wanted (freeze tags couldn't be pushed from the cloud
+3. **Merge** the coach session's `sources/` folder (branch `claude/eager-rubin-rqejup`) if wanted. **Submit** on the hub; merge `claude/relaxed-bell-y0v3nl` into `main` if wanted (freeze tags couldn't be pushed from the cloud
    session; hashes are in `eval_v3/FREEZES.md`).
 4. **Numbers to say:** Noodi 9 named lab-equipment tenders (not 10); Noodi green 447 days before the call (not 18 months).
    Check the single-bid share and call-to-contract days against Viran's own brief before quoting ours.
