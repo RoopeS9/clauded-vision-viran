@@ -1,0 +1,60 @@
+{
+ "unit_id": "heldout_t1_oulu_tuira",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98d7eb591ae306df7); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 93.2,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/83182/notice/120949/overview",
+     "https://www.ouka.fi/uutiset/tuiran-monitoimitalon-urakoitsija-valittu-arvioitu-valmistuminen-vuoden-2025-kesakuussa"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/83182/notice/120949/overview"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/83182/notice/120949/overview",
+     "https://www.ouka.fi/uutiset/tuiran-monitoimitalon-urakoitsija-valittu-arvioitu-valmistuminen-vuoden-2025-kesakuussa"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/83182/notice/120949/overview",
+     "https://www.ouka.fi/uutiset/tuiran-monitoimitalon-urakoitsija-valittu-arvioitu-valmistuminen-vuoden-2025-kesakuussa"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.ouka.fi/uutiset/tuiran-monitoimitalon-urakoitsija-valittu-arvioitu-valmistuminen-vuoden-2025-kesakuussa"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.ouka.fi/uutiset/tuiran-monitoimitalon-urakoitsija-valittu-arvioitu-valmistuminen-vuoden-2025-kesakuussa"
+    ]
+   }
+  ]
+ }
+}

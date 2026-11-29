@@ -1,0 +1,58 @@
+{
+ "unit_id": "heldout_t1_ylojarvi_valo",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99ed2618a5c16638a); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 52.4,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://tampereentilapalvelut.fi/hankkeet/koulutuskeskus-valo-laajennus"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www.ylojarvi.fi/ylojarven-lukion-laajennusosa-lisavalo-vihittiin-kayttoon"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://tampereentilapalvelut.fi/hankkeet/koulutuskeskus-valo-laajennus",
+     "https://www.ylojarvi.fi/ylojarven-lukion-laajennusosa-lisavalo-vihittiin-kayttoon"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://tampereentilapalvelut.fi/hankkeet/koulutuskeskus-valo-laajennus"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://tampereentilapalvelut.fi/hankkeet/koulutuskeskus-valo-laajennus"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://tampereentilapalvelut.fi/hankkeet/koulutuskeskus-valo-laajennus"
+    ]
+   }
+  ]
+ }
+}

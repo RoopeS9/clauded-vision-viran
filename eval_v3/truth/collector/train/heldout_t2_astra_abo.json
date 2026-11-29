@@ -1,0 +1,62 @@
+{
+ "unit_id": "heldout_t2_astra_abo",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9ade2afe7c7d6b566); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 104.0,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://www.abo.fi/nyheter/karkafeerna-vann-upphandlingen-for-studentbespisningen-i-astra",
+     "https://hartela.fi/fi/referenssit/astra-kampus"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "low",
+    "urls": [
+     "https://www.abo.fi/nyheter/karkafeerna-vann-upphandlingen-for-studentbespisningen-i-astra"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://www.abo.fi/nyheter/karkafeerna-vann-upphandlingen-for-studentbespisningen-i-astra",
+     "https://hartela.fi/fi/referenssit/astra-kampus"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://www.abo.fi/nyheter/karkafeerna-vann-upphandlingen-for-studentbespisningen-i-astra",
+     "https://hartela.fi/fi/referenssit/astra-kampus"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://www.abo.fi/nyheter/karkafeerna-vann-upphandlingen-for-studentbespisningen-i-astra",
+     "https://hartela.fi/fi/referenssit/astra-kampus"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.abo.fi/nyheter/karkafeerna-vann-upphandlingen-for-studentbespisningen-i-astra",
+     "https://hartela.fi/fi/referenssit/astra-kampus"
+    ]
+   }
+  ]
+ }
+}

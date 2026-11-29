@@ -1,0 +1,57 @@
+{
+ "unit_id": "isonkyron_isonkyron_hoivaosaston_a744",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b1fcc3244b5c6a90); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 80.0,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://isokyro.fi/tiedostopankki/3608/tilinpaatos_isonkyron_kunta_2022_.pdf"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://isokyro.fi/tiedostopankki/3608/tilinpaatos_isonkyron_kunta_2022_.pdf"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://isokyro.fi/tiedostopankki/3608/tilinpaatos_isonkyron_kunta_2022_.pdf"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://isokyro.fi/tiedostopankki/3608/tilinpaatos_isonkyron_kunta_2022_.pdf"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://isokyro.fi/tiedostopankki/3608/tilinpaatos_isonkyron_kunta_2022_.pdf"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://isokyro.fi/tiedostopankki/3608/tilinpaatos_isonkyron_kunta_2022_.pdf"
+    ]
+   }
+  ]
+ }
+}

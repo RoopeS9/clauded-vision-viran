@@ -1,0 +1,66 @@
+{
+ "unit_id": "jyvaskylan_kiviston_paivakoti_23a3",
+ "label": "UNKNOWN",
+ "value_eur": "240,000",
+ "decided_on": "2025-12-18",
+ "evidence": [
+  {
+   "url": "https://app.cobrief.com/procurements/sivi-paivakotikalusteet-kiviston-paivakoti-dps-2026-02-03-361692",
+   "date": "2025-12-18",
+   "quote": "Sopimus perustuu Hansel Oy:n Päiväkoti- ja koulukalusteet 2021–2025 (DPS) dynaamiseen hankintajärjestelmään.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9aa3efc29216ab88e); raw answer DPS, names_building yes; quote check: fetched https://app.cobrief.com/procurements/sivi-paivakotikalusteet-kiviston-paivakoti-dps-2026-02-03-361692",
+ "collector": {
+  "raw_label": "DPS",
+  "verified": false,
+  "seconds": 69.2,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://app.cobrief.com/procurements/sivi-paivakotikalusteet-kiviston-paivakoti-dps-2026-02-03-361692"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/26655/enotice/39997/results/lot/LOT-0000"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://app.cobrief.com/procurements/sivi-paivakotikalusteet-kiviston-paivakoti-dps-2026-02-03-361692",
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/26655/enotice/39997/results/lot/LOT-0000"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://app.cobrief.com/procurements/sivi-paivakotikalusteet-kiviston-paivakoti-dps-2026-02-03-361692"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/26655/enotice/39997/results/contract/CON-0001"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/26655/enotice/39997/results/lot/LOT-0000/contract/CON-0001/tender/TEN-0002"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "unit_id": "sotkamon_sotkamon_sotekeskus_225e",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9aae57ec7c8036cc7); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 42.7,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/105305/notice/152991/overview"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/105305/notice/152991/overview"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/105305/notice/152991/overview"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/105305/notice/152991/overview"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/105305/notice/152991/overview"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/105305/notice/152991/overview"
+    ]
+   }
+  ]
+ }
+}

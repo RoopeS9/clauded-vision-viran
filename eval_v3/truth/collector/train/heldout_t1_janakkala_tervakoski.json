@@ -1,0 +1,62 @@
+{
+ "unit_id": "heldout_t1_janakkala_tervakoski",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98de7b5a23e06c427); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 106.1,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://kuntamonitori.fi/en/procurement-result/janakkala-tervakosken-koulu-ja-monitoimikeskus-vaihe-1-ef-18190",
+     "https://www.janakkala.fi/asuminen-ja-ymparisto/kunnan-kiinteistot-ja-rakentaminen/koulu-ja-monitoimikeskukset/tervakosken-koulu-ja-monitoimikeskus"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.janakkala.fi/asuminen-ja-ymparisto/kunnan-kiinteistot-ja-rakentaminen/koulu-ja-monitoimikeskukset/tervakosken-koulu-ja-monitoimikeskus",
+     "https://kuntamonitori.fi/en/procurement-result/janakkala-tervakosken-koulu-ja-monitoimikeskus-vaihe-1-ef-18190"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://kuntamonitori.fi/en/procurement-result/janakkala-tervakosken-koulu-ja-monitoimikeskus-vaihe-1-ef-18190",
+     "https://www.janakkala.fi/asuminen-ja-ymparisto/kunnan-kiinteistot-ja-rakentaminen/koulu-ja-monitoimikeskukset/tervakosken-koulu-ja-monitoimikeskus"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://kuntamonitori.fi/en/procurement-result/janakkala-tervakosken-koulu-ja-monitoimikeskus-vaihe-1-ef-18190",
+     "https://www.janakkala.fi/asuminen-ja-ymparisto/kunnan-kiinteistot-ja-rakentaminen/koulu-ja-monitoimikeskukset/tervakosken-koulu-ja-monitoimikeskus"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://kuntamonitori.fi/en/procurement-result/janakkala-tervakosken-koulu-ja-monitoimikeskus-vaihe-1-ef-18190",
+     "https://www.janakkala.fi/asuminen-ja-ymparisto/kunnan-kiinteistot-ja-rakentaminen/koulu-ja-monitoimikeskukset/tervakosken-koulu-ja-monitoimikeskus"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://kuntamonitori.fi/en/procurement-result/janakkala-tervakosken-koulu-ja-monitoimikeskus-vaihe-1-ef-18190"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "unit_id": "mikkelin_etelainen_aluekoulu_20d0",
+ "label": "UNKNOWN",
+ "value_eur": "850000 (maximum price for furnishings and related interior, VAT 0%; separate loose-furniture budget allocation: 900000)",
+ "decided_on": "2023-08-31",
+ "evidence": [
+  {
+   "url": "https://mikkeli.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_opetuslautakunta/Kokous_3182023/Saimaanportin_yhtenaiskoulun_kalustamine(61618)",
+   "date": "2023-08-31",
+   "quote": "Hankintamenettely oli avoin EU-hankinta.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98e5e19483d6c3546); raw answer OPEN, names_building yes; quote check: fetched https://mikkeli.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_opetuslautakunta/Kokous_3182023/Saimaanportin_yhtenaiskoulun_ka",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 93.9,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://mikkeli.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_opetuslautakunta/Kokous_3182023/Saimaanportin_yhtenaiskoulun_kalustamine(61618)"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://mikkeli.fi/tietoja-mikkelista/hankkeet-ja-projektit/saimaanportin-yhtenaiskoulu",
+     "https://mikkeli.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_opetuslautakunta/Kokous_3182023/Saimaanportin_yhtenaiskoulun_kalustamine(61618)"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://mikkeli.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_opetuslautakunta/Kokous_3182023/Saimaanportin_yhtenaiskoulun_kalustamine(61618)"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://mikkeli.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_opetuslautakunta/Kokous_3182023/Saimaanportin_yhtenaiskoulun_kalustamine(61618)"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://mikkeli.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_opetuslautakunta/Kokous_3182023/Saimaanportin_yhtenaiskoulun_kalustamine(61618)"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://mikkeli.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_opetuslautakunta/Kokous_3182023/Saimaanportin_yhtenaiskoulun_kalustamine(61618)"
+    ]
+   }
+  ]
+ }
+}

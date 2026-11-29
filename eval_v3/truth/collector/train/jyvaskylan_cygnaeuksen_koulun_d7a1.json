@@ -1,0 +1,63 @@
+{
+ "unit_id": "jyvaskylan_cygnaeuksen_koulun_d7a1",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b0639cc2e41025af); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 59.0,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://www.ksml.fi/paikalliset/8323190",
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.ksml.fi/paikalliset/8323190",
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://www.ksml.fi/paikalliset/8323190",
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://www.ksml.fi/paikalliset/8323190",
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://www.ksml.fi/paikalliset/8323190",
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.ksml.fi/paikalliset/8323190",
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569"
+    ]
+   }
+  ]
+ }
+}

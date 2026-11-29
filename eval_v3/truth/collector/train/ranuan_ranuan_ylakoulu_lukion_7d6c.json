@@ -1,0 +1,66 @@
+{
+ "unit_id": "ranuan_ranuan_ylakoulu_lukion_7d6c",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": "2024-05-22",
+ "evidence": [
+  {
+   "url": "https://paatoksetd10.ranua.fi/kokous/20241109-5.PDF",
+   "date": "2024-05-22",
+   "quote": "Ranuan kunta on kilpailuttanut uuden Ranuan yläkoulu-lukion irtokalusteiden toimituksen ja asennuksen.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9911b8302745dbf09); raw answer OPEN, names_building yes; quote check: fetch failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1035)>",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 115.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://paatoksetd10.ranua.fi/kokous/20241109-5.PDF"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://paatoksetd10.ranua.fi/kokous/20241109-5.PDF"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/100142/notice/146471/details"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://paatoksetd10.ranua.fi/kokous/20241109-5.PDF"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/100142/notice/146471/details"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/100142/notice/146471/details",
+     "https://paatoksetd10.ranua.fi/kokous/20241109-5.PDF"
+    ]
+   }
+  ]
+ }
+}

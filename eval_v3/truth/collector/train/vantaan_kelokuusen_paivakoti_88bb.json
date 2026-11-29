@@ -1,0 +1,65 @@
+{
+ "unit_id": "vantaan_kelokuusen_paivakoti_88bb",
+ "label": "INSIDE_CONSTRUCTION_CONTRACT",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://yle.fi/a/74-20222792?origin=rss",
+   "date": null,
+   "quote": "Se puolestaan kilpailutti päiväkodin kalusteet ja päätyi Sisuwoodiin, joka toimitti myös kaikki muut kiinteät kalusteet.",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9932b0d266b770a8e); raw answer INSIDE_CONSTRUCTION_CONTRACT, names_building yes; quote check: fetched https://yle.fi/a/74-20222792?origin=rss",
+ "collector": {
+  "raw_label": "INSIDE_CONSTRUCTION_CONTRACT",
+  "verified": true,
+  "seconds": 162.9,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://yle.fi/a/74-20222792?origin=rss"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://yle.fi/a/74-20222792?origin=rss"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://yle.fi/a/74-20222792?origin=rss"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://yle.fi/a/74-20222792?origin=rss"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://yle.fi/a/74-20222792?origin=rss"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://yle.fi/a/74-20222792?origin=rss"
+    ]
+   }
+  ]
+ }
+}

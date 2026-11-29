@@ -1,0 +1,57 @@
+{
+ "unit_id": "heldout_t4_karhula_paloasema",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf996695ef25b27183a); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 47.4,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procedure/845/enotice/917"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procedure/845/enotice/917"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procedure/845/enotice/917"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procedure/845/enotice/917"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procedure/845/enotice/917"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procedure/845/enotice/917"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "unit_id": "heldout_t2_oulu_saari",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a0f2608a1f588974); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 79.0,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://jkmm.fi/work/oulu-library/",
+     "https://www.monetra.fi/oulu/hankinta/irtokalusteet/"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://jkmm.fi/fi/work/oulun-paakirjasto/"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://jkmm.fi/work/oulu-library/",
+     "https://www.monetra.fi/oulu/hankinta/irtokalusteet/"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://jkmm.fi/work/oulu-library/",
+     "https://www.monetra.fi/oulu/hankinta/irtokalusteet/"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://jkmm.fi/work/oulu-library/",
+     "https://www.monetra.fi/oulu/hankinta/irtokalusteet/"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://jkmm.fi/work/oulu-library/",
+     "https://www.monetra.fi/oulu/hankinta/irtokalusteet/"
+    ]
+   }
+  ]
+ }
+}

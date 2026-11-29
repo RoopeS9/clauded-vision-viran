@@ -1,0 +1,65 @@
+{
+ "unit_id": "tampereen_kissanmaan_koulun_c5aa",
+ "label": "UNKNOWN",
+ "value_eur": "Approximately €370,400 (VAT 0%)",
+ "decided_on": "2025-10-03",
+ "evidence": [
+  {
+   "url": "https://tampere.cloudnc.fi/fi-FI/content/459838/20539",
+   "date": "2025-10-03",
+   "quote": "Tuomi Logistiikka Oy pyysi Tampereen kaupungin perusopetuksen palveluryhmän toimeksiannosta tarjouksia Kissanmaan koulun oppimistilojen kalusteista minikilpailutuksena.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b7f7de9fac14791a); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://tampere.cloudnc.fi/fi-FI/Viranhaltijat/Perusopetusjohtaja/Kissanmaan_koulun_oppimistilojen_kaluste(459838)",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": false,
+  "seconds": 48.1,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/459838/20539"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/459838/20539"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/459838/20539"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/459838/20539"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/459838/20539"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/459838/20539"
+    ]
+   }
+  ]
+ }
+}

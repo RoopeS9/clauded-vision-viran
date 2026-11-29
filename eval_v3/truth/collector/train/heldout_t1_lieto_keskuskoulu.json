@@ -1,0 +1,65 @@
+{
+ "unit_id": "heldout_t1_lieto_keskuskoulu",
+ "label": "UNKNOWN",
+ "value_eur": "530000",
+ "decided_on": "2025-04-11",
+ "evidence": [
+  {
+   "url": "https://ted.europa.eu/fi/notice/-/detail/237252-2025",
+   "date": "2025-04-11",
+   "quote": "Menettelyn tyyppi : Avoin",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a30aec29690937a7); raw answer OPEN, names_building yes; quote check: fetched https://ted.europa.eu/fi/notice/-/detail/237252-2025",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 58.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://ted.europa.eu/fi/notice/-/detail/237252-2025"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://ted.europa.eu/fi/notice/-/detail/237252-2025"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://ted.europa.eu/fi/notice/-/detail/237252-2025"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://ted.europa.eu/fi/notice/-/detail/237252-2025"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://ted.europa.eu/fi/notice/-/detail/237252-2025"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://nutcracker-business.com/nl/org/239036-lekolar-printel-oy"
+    ]
+   }
+  ]
+ }
+}

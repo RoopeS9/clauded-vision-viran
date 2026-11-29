@@ -1,0 +1,57 @@
+{
+ "unit_id": "espoon_eestinkallion_koulun_96a5",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b9984d483b7e10ad); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 92.4,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20261735-4&page=meetingitem"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "low",
+    "urls": [
+     "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20261735-4&page=meetingitem"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20261735-4&page=meetingitem"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20261735-4&page=meetingitem"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20261735-4&page=meetingitem"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20261735-4&page=meetingitem"
+    ]
+   }
+  ]
+ }
+}

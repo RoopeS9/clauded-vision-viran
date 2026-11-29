@@ -1,0 +1,66 @@
+{
+ "unit_id": "jyvaskylan_keskustan_paivakotikoulu_8484",
+ "label": "UNKNOWN",
+ "value_eur": "310000 (estimated total, VAT 0%)",
+ "decided_on": "2026-05-20",
+ "evidence": [
+  {
+   "url": "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569",
+   "date": "2026-05-20",
+   "quote": "Kilpailutus toteutettiin Hansel Oy:n Päiväkoti- ja koulukalusteiden 2021–2025 dynaamisessa hankintajärjestelmässä (DPS) julkaistuna sisäisenä kilpailutuksena.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98dd70736f9ea5bc9); raw answer DPS, names_building yes; quote check: fetched https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569",
+ "collector": {
+  "raw_label": "DPS",
+  "verified": false,
+  "seconds": 43.5,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569",
+     "http://www.jyvaskyla.fi/varhaiskasvatus/varhaiskasvatuksen-ja-perusopetuksen-palveluverkko"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "unit_id": "heldout_t4_ahtari_kampus",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": "2025-03-20",
+ "evidence": [
+  {
+   "url": "https://www.mercell.com/de-de/tender/252674078/irtokalusteiden-hankinta-ahtarin-kampus-tuomarniemi-tender.aspx",
+   "date": "2025-03-20",
+   "quote": "Offenes Verfahren",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a85c7725a5dc9f62); raw answer OPEN, names_building yes; quote check: fetched https://www.mercell.com/de-de/tender/252674078/irtokalusteiden-hankinta-ahtarin-kampus-tuomarniemi-tender.aspx",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 114.1,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/de-de/tender/252674078/irtokalusteiden-hankinta-ahtarin-kampus-tuomarniemi-tender.aspx"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://tenderimpulse.com/government-tenders/finland/finland-furniture-incl-office-furniture-furnishings-domestic-appliances-excl-lig-7382776"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/de-de/tender/252674078/irtokalusteiden-hankinta-ahtarin-kampus-tuomarniemi-tender.aspx",
+     "https://tenderimpulse.com/government-tenders/finland/finland-furniture-incl-office-furniture-furnishings-domestic-appliances-excl-lig-7382776"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/de-de/tender/252674078/irtokalusteiden-hankinta-ahtarin-kampus-tuomarniemi-tender.aspx"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.tendery.ai/en/app/notices/8a1df2e9-b3ed-4cca-86e0-08d8e296c357/"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://tenderimpulse.com/government-tenders/finland/finland-furniture-incl-office-furniture-furnishings-domestic-appliances-excl-lig-7382776"
+    ]
+   }
+  ]
+ }
+}

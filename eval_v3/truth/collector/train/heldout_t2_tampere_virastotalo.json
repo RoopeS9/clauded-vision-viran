@@ -1,0 +1,65 @@
+{
+ "unit_id": "heldout_t2_tampere_virastotalo",
+ "label": "UNKNOWN",
+ "value_eur": "2,190,531.13 (approximately, excluding VAT)",
+ "decided_on": "2025-10-09",
+ "evidence": [
+  {
+   "url": "https://tampere.cloudnc.fi/fi-FI/content/460751/13017",
+   "date": "2025-10-09",
+   "quote": "Kyseessä on hankintalain 32 §:n mukainen avoin menettely.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99fb7b13cc837a0fd); raw answer OPEN, names_building yes; quote check: fetched https://tampere.cloudnc.fi/fi-FI/Viranhaltijat/Konsernijohtaja/Tampereen_kaupungintalon_kalusteiden_han(460751)",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 30.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/460751/13017"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/16633/enotice/24636"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/460751/13017"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/460751/13017"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/460751/13017"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/460751/13017"
+    ]
+   }
+  ]
+ }
+}

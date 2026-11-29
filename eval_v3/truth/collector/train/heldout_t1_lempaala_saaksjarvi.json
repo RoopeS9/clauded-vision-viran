@@ -1,0 +1,57 @@
+{
+ "unit_id": "heldout_t1_lempaala_saaksjarvi",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": "2024-11-28",
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98d9ab2bcaa3fda8a); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 84.6,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://lempaala10.oncloudos.com/cgi/DREQUEST.PHP?id=2024397-4&page=meetingitem"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://lempaala10.oncloudos.com/cgi/DREQUEST.PHP?id=2024397-4&page=meetingitem"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://lempaala10.oncloudos.com/cgi/DREQUEST.PHP?id=2024397-4&page=meetingitem"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://lempaala10.oncloudos.com/cgi/DREQUEST.PHP?id=2024397-4&page=meetingitem"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://lempaala10.oncloudos.com/cgi/DREQUEST.PHP?id=2024397-4&page=meetingitem"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://lempaala10.oncloudos.com/cgi/DREQUEST.PHP?id=2024397-4&page=meetingitem"
+    ]
+   }
+  ]
+ }
+}

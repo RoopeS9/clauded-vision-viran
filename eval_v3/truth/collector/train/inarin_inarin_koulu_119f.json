@@ -1,0 +1,65 @@
+{
+ "unit_id": "inarin_inarin_koulu_119f",
+ "label": "UNKNOWN",
+ "value_eur": "300000 EUR (estimated, excluding VAT)",
+ "decided_on": "2024-03-15",
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/4492/enotice/7024/",
+   "date": "2024-03-15",
+   "quote": "Inarin kunta kilpailuttaa ranskalaisella eli käännetyllä menettelyllä ensikertaishankinnan.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98bda6347a779cfa3); raw answer OPEN, names_building yes; quote check: fetch failed: HTTPError: HTTP Error 404: Not Found",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 93.7,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/4492/enotice/7024/"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/4492/enotice/7024/"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/4492/enotice/7024/"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/4492/enotice/7024/"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/4492/enotice/7024/"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/4492/enotice/7024/"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "unit_id": "turun_sirkkalan_koulu_7f3a",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9aaa29e8dd9023f9f); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 74.9,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://www.ecophon.com/fi/articles/inspiration/sirkkala-school",
+     "https://peab.fi/projektit/sirkkalan-koulu"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.ecophon.com/fi/articles/inspiration/sirkkala-school"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://www.ecophon.com/fi/articles/inspiration/sirkkala-school",
+     "https://peab.fi/projektit/sirkkalan-koulu"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://www.ecophon.com/fi/articles/inspiration/sirkkala-school",
+     "https://peab.fi/projektit/sirkkalan-koulu"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://www.ecophon.com/fi/articles/inspiration/sirkkala-school",
+     "https://peab.fi/projektit/sirkkalan-koulu"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.ecophon.com/fi/articles/inspiration/sirkkala-school",
+     "https://peab.fi/projektit/sirkkalan-koulu"
+    ]
+   }
+  ]
+ }
+}

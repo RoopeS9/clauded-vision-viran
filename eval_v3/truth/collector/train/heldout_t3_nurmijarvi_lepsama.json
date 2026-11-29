@@ -1,0 +1,67 @@
+{
+ "unit_id": "heldout_t3_nurmijarvi_lepsama",
+ "label": "DPS",
+ "value_eur": "300,000 EUR",
+ "decided_on": "2026-03-19",
+ "evidence": [
+  {
+   "url": "https://kuntamonitori.fi/fi/hankintatulos/nurmijarvi-nurmijarven-kunta-paivakoti-ja-koulutilakalusteet-ef-44077",
+   "date": "2026-03-19",
+   "quote": "Hankinta toteutetaan Hansel Oy:n dynaamiseen hankintajärjestelmään (DPS) perustuvana rajoitettuna menettelynä, jossa tarjouspyyntö on julkaistu maaliskuussa 2026 ja tarjoukset on jätettävä syyskuuhun 2026 mennessä.",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b7f61b4a88367cc3); raw answer DPS, names_building yes; quote check: fetched https://kuntamonitori.fi/fi/hankintatulos/nurmijarvi-nurmijarven-kunta-paivakoti-ja-koulutilakalusteet-ef-44077",
+ "collector": {
+  "raw_label": "DPS",
+  "verified": true,
+  "seconds": 53.2,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://kuntamonitori.fi/fi/hankintatulos/nurmijarvi-nurmijarven-kunta-paivakoti-ja-koulutilakalusteet-ef-44077"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://kuntamonitori.fi/fi/hankintatulos/nurmijarvi-nurmijarven-kunta-paivakoti-ja-koulutilakalusteet-ef-44077",
+     "https://parmaco.fi/referenssi/kaikumetsan-koulu-ja-paivakoti"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://kuntamonitori.fi/fi/hankintatulos/nurmijarvi-nurmijarven-kunta-paivakoti-ja-koulutilakalusteet-ef-44077",
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/29378/enotice/44077"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://kuntamonitori.fi/fi/hankintatulos/nurmijarvi-nurmijarven-kunta-paivakoti-ja-koulutilakalusteet-ef-44077"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/29378/enotice/44077"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://kuntamonitori.fi/fi/hankintatulos/nurmijarvi-nurmijarven-kunta-paivakoti-ja-koulutilakalusteet-ef-44077"
+    ]
+   }
+  ]
+ }
+}

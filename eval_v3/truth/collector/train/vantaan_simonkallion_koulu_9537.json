@@ -1,0 +1,63 @@
+{
+ "unit_id": "vantaan_simonkallion_koulu_9537",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b2cd1d2ddb8c3a88); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 116.9,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/101088/notice/147635",
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/simonkallion-koulun-peruskorjaus-valmis"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/101088/notice/147635",
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/simonkallion-koulun-peruskorjaus-valmis"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/101088/notice/147635",
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/simonkallion-koulun-peruskorjaus-valmis"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/101088/notice/147635",
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/simonkallion-koulun-peruskorjaus-valmis"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/101088/notice/147635",
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/simonkallion-koulun-peruskorjaus-valmis"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/101088/notice/147635",
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/simonkallion-koulun-peruskorjaus-valmis"
+    ]
+   }
+  ]
+ }
+}

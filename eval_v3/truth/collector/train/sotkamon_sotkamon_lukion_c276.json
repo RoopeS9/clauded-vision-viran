@@ -1,0 +1,66 @@
+{
+ "unit_id": "sotkamon_sotkamon_lukion_c276",
+ "label": "UNKNOWN",
+ "value_eur": "Estimated values excluding VAT: €200,000 for package 2 (office spaces) and €250,000 for package 3 (classrooms); these are package estimates, not a stated total or award value.",
+ "decided_on": "2024-04-18",
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6543/enotice/8489",
+   "date": "2024-04-18",
+   "quote": "Avoin menettely",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a01a963d2eb2eaa6); raw answer OPEN, names_building yes; quote check: fetch failed: HTTPError: HTTP Error 404: Not Found",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 55.9,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/6543/enotice/8489/details"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/6543/enotice/8489/details"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/6543/enotice/8489/details"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/6543/enotice/8489/details"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/6543/enotice/8489/details"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/6542/enotice/8488",
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/6543/enotice/8489"
+    ]
+   }
+  ]
+ }
+}

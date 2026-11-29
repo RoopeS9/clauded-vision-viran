@@ -1,0 +1,65 @@
+{
+ "unit_id": "helsingin_paivakoti_tunturi_b34c",
+ "label": "UNKNOWN",
+ "value_eur": "135000 (VAT 0%)",
+ "decided_on": "2024-09-19",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2024-007764",
+   "date": "2024-09-19",
+   "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti päiväkoti Tunturin irtokalusteet seuraavien, Helsingin kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena: H066-20/HEL 2020-012513 /Toimisto- ja julkitilakalusteet ja/tai H029-21/ HEL 2021-005362 /Oppilas- ja päiväkotikalusteet",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99541b42828434643); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://paatokset.hel.fi/fi/asia/hel-2024-007764",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": false,
+  "seconds": 46.0,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-007764"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-007764"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-007764"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-007764"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/en/case/hel-2024-007764?decision=8e72ab7e-8aaf-4c4f-b506-4d2f99641808"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-007764"
+    ]
+   }
+  ]
+ }
+}

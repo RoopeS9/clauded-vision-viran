@@ -1,0 +1,66 @@
+{
+ "unit_id": "kurikan_kaupungin_jyran_paivakoti_426a",
+ "label": "UNKNOWN",
+ "value_eur": "200000 (estimated, excluding VAT)",
+ "decided_on": "2025-11-05",
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/22289/enotice/33460",
+   "date": "2025-11-05",
+   "quote": "Kalustehankinnat ja kalustesuunnittelu toteutetaan käänteisenä kilpailutuksena.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9985b4b973526736f); raw answer OPEN, names_building yes; quote check: fetch failed: HTTPError: HTTP Error 404: Not Found",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 69.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/22289/enotice/33460"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/22289/enotice/33460",
+     "https://kurikka.fi/kurikan-uudessa-kettukallion-paivakodissa-toteutuivat-lasten-perheiden-ja-henkiloston-toiveet"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/22289/enotice/33460"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/22289/enotice/33460"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/22289/enotice/33460"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/22289/enotice/33460"
+    ]
+   }
+  ]
+ }
+}

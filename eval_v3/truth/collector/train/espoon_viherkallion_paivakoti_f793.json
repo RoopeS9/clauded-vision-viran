@@ -1,0 +1,57 @@
+{
+ "unit_id": "espoon_viherkallion_paivakoti_f793",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": "2024-03-06",
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98b702bb99a2b0c0d); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 86.4,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20241110-18&page=meetingitem"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20241110-18&page=meetingitem"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20241110-18&page=meetingitem"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20241110-18&page=meetingitem"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20241110-18&page=meetingitem"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20241110-18&page=meetingitem"
+    ]
+   }
+  ]
+ }
+}

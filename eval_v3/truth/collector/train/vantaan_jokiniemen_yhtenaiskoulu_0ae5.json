@@ -1,0 +1,62 @@
+{
+ "unit_id": "vantaan_jokiniemen_yhtenaiskoulu_0ae5",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a2c750a7fa7713ca); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 40.0,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://modeo.fi/kohteet/jokiniemen-koulu/",
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/oppilaat-paattivat-kalusteista-osallistuvan-budjetoinnin-avulla"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://modeo.fi/kohteet/jokiniemen-koulu/",
+     "https://www.vantaa.fi/fi/palveluhakemisto/toimipiste/jokiniemen-koulu"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://modeo.fi/kohteet/jokiniemen-koulu/",
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/oppilaat-paattivat-kalusteista-osallistuvan-budjetoinnin-avulla"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://modeo.fi/kohteet/jokiniemen-koulu/"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://modeo.fi/kohteet/jokiniemen-koulu/",
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/oppilaat-paattivat-kalusteista-osallistuvan-budjetoinnin-avulla"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://modeo.fi/kohteet/jokiniemen-koulu/",
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/oppilaat-paattivat-kalusteista-osallistuvan-budjetoinnin-avulla"
+    ]
+   }
+  ]
+ }
+}

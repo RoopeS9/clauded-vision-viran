@@ -1,0 +1,57 @@
+{
+ "unit_id": "heldout_t3_ylojarvi_kuru",
+ "label": "UNKNOWN",
+ "value_eur": "100000",
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98b838041d0786990); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 124.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://ylojarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025737-15&page=meetingitem"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://ylojarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025737-15&page=meetingitem"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://ylojarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025737-15&page=meetingitem"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://ylojarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025737-15&page=meetingitem"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://ylojarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025737-15&page=meetingitem"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://ylojarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025737-15&page=meetingitem"
+    ]
+   }
+  ]
+ }
+}

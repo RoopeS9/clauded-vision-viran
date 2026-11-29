@@ -1,0 +1,67 @@
+{
+ "unit_id": "heldout_t1_pori_itaporin_paivakoti",
+ "label": "UNKNOWN",
+ "value_eur": "Stated ceilings: €205,000 for the main first furnishing and €35,000 for office furniture (€240,000 combined ceilings; actual award total not stated).",
+ "decided_on": "2025-08-21",
+ "evidence": [
+  {
+   "url": "https://pori.cloudnc.fi/download/noname/%7B543640ba-ebe6-49f2-83e2-25678fd3c92c%7D/2287982",
+   "date": "2025-08-21",
+   "quote": "Kilpailutus käytiin Sarastian puitesopimuksen sopimustoimittajien kesken rajoitettuna menettelynä.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf982aae23ddb9ad537); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://pori.cloudnc.fi/download/noname/%7B543640ba-ebe6-49f2-83e2-25678fd3c92c%7D/2287982",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": false,
+  "seconds": 52.0,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://pori.cloudnc.fi/download/noname/%7B543640ba-ebe6-49f2-83e2-25678fd3c92c%7D/2287982"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://pori.cloudnc.fi/download/noname/%7B543640ba-ebe6-49f2-83e2-25678fd3c92c%7D/2287982"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://pori.cloudnc.fi/download/noname/%7B543640ba-ebe6-49f2-83e2-25678fd3c92c%7D/2287982",
+     "https://pori.cloudnc.fi/download/noname/%7B073ae3ff-777f-4f3c-9c84-de65ab11d401%7D/2291084"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://pori.cloudnc.fi/download/noname/%7B543640ba-ebe6-49f2-83e2-25678fd3c92c%7D/2287982"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://pori.cloudnc.fi/download/noname/%7B543640ba-ebe6-49f2-83e2-25678fd3c92c%7D/2287982",
+     "https://pori.cloudnc.fi/download/noname/%7B073ae3ff-777f-4f3c-9c84-de65ab11d401%7D/2291084"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://pori.cloudnc.fi/download/noname/%7B543640ba-ebe6-49f2-83e2-25678fd3c92c%7D/2287982"
+    ]
+   }
+  ]
+ }
+}

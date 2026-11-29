@@ -1,0 +1,57 @@
+{
+ "unit_id": "riihimaen_jukolan_koulun_152d",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf988d801bd8e1a0a71); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 97.8,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://www.riihimaki.fi/tiedotteet/jukolan-monitoimitalolla-siirrytty-uusiutuvaan-energiaan-vaestonsuoja-valmistumassa-kesan-alussa"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "low",
+    "urls": [
+     "https://www.riihimaki.fi/opi-ja-kasvata/perusopetus/koulut/patastenmaen-koulu/"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://www.riihimaki.fi/tiedotteet/jukolan-monitoimitalolla-siirrytty-uusiutuvaan-energiaan-vaestonsuoja-valmistumassa-kesan-alussa"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://www.riihimaki.fi/tiedotteet/jukolan-monitoimitalolla-siirrytty-uusiutuvaan-energiaan-vaestonsuoja-valmistumassa-kesan-alussa"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://www.riihimaki.fi/tiedotteet/jukolan-monitoimitalolla-siirrytty-uusiutuvaan-energiaan-vaestonsuoja-valmistumassa-kesan-alussa"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.riihimaki.fi/tiedotteet/jukolan-monitoimitalolla-siirrytty-uusiutuvaan-energiaan-vaestonsuoja-valmistumassa-kesan-alussa"
+    ]
+   }
+  ]
+ }
+}

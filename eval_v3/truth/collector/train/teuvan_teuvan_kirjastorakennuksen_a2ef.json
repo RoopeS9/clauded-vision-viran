@@ -1,0 +1,66 @@
+{
+ "unit_id": "teuvan_teuvan_kirjastorakennuksen_a2ef",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": "2026-03-24",
+ "evidence": [
+  {
+   "url": "https://cdn.hankintailmoitukset.fi/public-attachments/c66b7d85-66b3-4346-cf9b-08de88dee100",
+   "date": "2026-03-24",
+   "quote": "Kyseessä on kansallisen kynnysarvon ylittävä tavarahankinta, joka toteutetaan avoimella menettelyllä.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b94b44f6cfeae775); raw answer OPEN, names_building yes; quote check: fetched https://cdn.hankintailmoitukset.fi/public-attachments/c66b7d85-66b3-4346-cf9b-08de88dee100",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 170.8,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/c66b7d85-66b3-4346-cf9b-08de88dee100"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/c66b7d85-66b3-4346-cf9b-08de88dee100"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/c66b7d85-66b3-4346-cf9b-08de88dee100",
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/26034/enotice/40961/"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/c66b7d85-66b3-4346-cf9b-08de88dee100"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/c66b7d85-66b3-4346-cf9b-08de88dee100"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://kuntamonitori.fi/fi/hankinta/14756"
+    ]
+   }
+  ]
+ }
+}

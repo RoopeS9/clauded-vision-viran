@@ -1,0 +1,65 @@
+{
+ "unit_id": "aanekosken_koulunmaen_yhtenaiskoulu_71f5",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://web28.aanekoski.fi/dynasty10/kokous/2024499-7.PDF",
+   "date": null,
+   "quote": "Äänekosken kaupunki on kyseisen puitejärjestelyn sisällä kilpailuttanut rakenteilla olevaan Koulunmäen yhtenäiskoulun C-osaan huonekalutyyppiset irtokalusteet puitesopimuksen oppilas- ja koulukalusteiden toimittajien kesken.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a6bf94d4f330ccc8); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetch failed: HTTPError: HTTP Error 404: Not Found",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": false,
+  "seconds": 109.5,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://web28.aanekoski.fi/dynasty10/kokous/2024499-7.PDF"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://web28.aanekoski.fi/dynasty10/kokous/2024499-7.PDF"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://web28.aanekoski.fi/dynasty10/kokous/2024499-7.PDF"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://web28.aanekoski.fi/dynasty10/kokous/2024499-7.PDF"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://web28.aanekoski.fi/dynasty10/kokous/2024499-7.PDF"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://web28.aanekoski.fi/dynasty10/kokous/2024499-7.PDF"
+    ]
+   }
+  ]
+ }
+}

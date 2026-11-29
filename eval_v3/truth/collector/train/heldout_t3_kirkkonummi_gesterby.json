@@ -1,0 +1,65 @@
+{
+ "unit_id": "heldout_t3_kirkkonummi_gesterby",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": "1,200,000",
+ "decided_on": "2025-04-02",
+ "evidence": [
+  {
+   "url": "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?id=20252011-5&page=meetingitem",
+   "date": "2025-04-02",
+   "quote": "Genomförande av första inredningen av Gesterby skolcentrum (Wigge) förutsätter bl.a. konkurrensutsättning av möbler med förenklat konkurrensförfarande mellan de leverantörer som valts till Sarastia Oy:s ramavtal som gäller möbelleverans.",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf984897be5f66ee737); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?id=20252011-5&page=meetingitem",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": true,
+  "seconds": 53.5,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?id=20252011-5&page=meetingitem"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?id=20252011-5&page=meetingitem"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?id=20252011-5&page=meetingitem"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?id=20252011-5&page=meetingitem"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?id=20252011-5&page=meetingitem"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://kirkkonummi.oncloudos.com/cgi/DREQUEST.PHP?id=20252011-5&page=meetingitem"
+    ]
+   }
+  ]
+ }
+}

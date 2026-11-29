@@ -1,0 +1,65 @@
+{
+ "unit_id": "heldout_t3_siilinjarvi_ahmo",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": "170000 (tender maximum; not an awarded value)",
+ "decided_on": "2025-05-20",
+ "evidence": [
+  {
+   "url": "https://siilinjarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025417-5&page=meetingitem",
+   "date": "2025-05-20",
+   "quote": "Päätöksen mukaan Ahmon koulukeskuksen ja Siilinlahden koulun irtokalusteet hankitaan Sansia Oy:n puitejärjestelyn 7794/Irtokalusteet kautta.",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a34d00ff9c592bb7); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://siilinjarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025417-5&page=meetingitem",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": true,
+  "seconds": 65.8,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://siilinjarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025417-5&page=meetingitem"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://siilinjarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025417-5&page=meetingitem"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://siilinjarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025417-5&page=meetingitem"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://siilinjarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025417-5&page=meetingitem"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://siilinjarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025417-5&page=meetingitem"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://siilinjarvi10.oncloudos.com/cgi/DREQUEST.PHP?id=2025417-5&page=meetingitem"
+    ]
+   }
+  ]
+ }
+}

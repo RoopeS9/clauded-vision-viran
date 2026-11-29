@@ -1,0 +1,65 @@
+{
+ "unit_id": "kempeleen_kirkonkylan_monitoimitalo_9a4d",
+ "label": "USER_BOUGHT",
+ "value_eur": "280000",
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.rantalakeus.fi/ensimmaisen-vaiheen-kalustukseen-280-000-euroa-kem/5197825",
+   "date": null,
+   "quote": "Kunnanhallitus valitsi vuoden viimeisessä kokouksessaan Kirkonkylätalon ensimmäisen vaiheen kalusteiden hankinta.",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98504342bc16fd274); raw answer USER_BOUGHT, names_building yes; quote check: fetched https://www.rantalakeus.fi/ensimmaisen-vaiheen-kalustukseen-280-000-euroa-kem/5197825",
+ "collector": {
+  "raw_label": "USER_BOUGHT",
+  "verified": true,
+  "seconds": 102.7,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.rantalakeus.fi/ensimmaisen-vaiheen-kalustukseen-280-000-euroa-kem/5197825"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.rantalakeus.fi/ensimmaisen-vaiheen-kalustukseen-280-000-euroa-kem/5197825"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.rantalakeus.fi/ensimmaisen-vaiheen-kalustukseen-280-000-euroa-kem/5197825"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.rantalakeus.fi/ensimmaisen-vaiheen-kalustukseen-280-000-euroa-kem/5197825"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.rantalakeus.fi/ensimmaisen-vaiheen-kalustukseen-280-000-euroa-kem/5197825"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.rantalakeus.fi/ensimmaisen-vaiheen-kalustukseen-280-000-euroa-kem/5197825"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "unit_id": "ulvilan_friitalan_paivakoti_6285",
+ "label": "UNKNOWN",
+ "value_eur": "150000 (budgeted)",
+ "decided_on": "2026-03-26",
+ "evidence": [
+  {
+   "url": "https://paatos.ulvila.fi/kokous/2026397-7.PDF",
+   "date": "2026-03-26",
+   "quote": "Kalustamisen tarjouskilpailu toteutettiin yhteistyössä Porin hankintapalvelujen kanssa minikilpailutuksena Sarastia Oy:n kilpailuttaman irtokalusteiden puitejärjestelyn sisällä varhaiskasvatuksen kalusteet -sopimustoimittajien kesken: Isku Spaces Oy, Kuopion Woodi Oy, Lekolar-Printel Oy, Martela Oyj, Tevella Oy.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9ab4993340c8eab2a); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://paatos.ulvila.fi/kokous/2026397-7.PDF",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": false,
+  "seconds": 56.0,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://paatos.ulvila.fi/kokous/2026397-7.PDF"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://paatos.ulvila.fi/kokous/2026397-7.PDF"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://paatos.ulvila.fi/kokous/2026397-7.PDF"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://paatos.ulvila.fi/kokous/2026397-7.PDF"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://paatos.ulvila.fi/kokous/2026397-7.PDF"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://paatos.ulvila.fi/kokous/2026397-7.PDF"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "unit_id": "siilinjarven_siilinkosken_paivakoti_d9ab",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a1e1ca53e5aa78f6); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 129.8,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://www.mercell.com/sv-se/upphandling/193824449/siilinkosken-paivakoti-kvr-urakka-upphandling.aspx"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www.suomi.fi/palvelut/palvelupiste/siilinkosken-paivakoti-siilinjarven-kunta/1a7d2d9a-7a64-4e7f-8a3f-1dbf9fc5edfb"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://www.mercell.com/sv-se/upphandling/193824449/siilinkosken-paivakoti-kvr-urakka-upphandling.aspx"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://www.mercell.com/sv-se/upphandling/193824449/siilinkosken-paivakoti-kvr-urakka-upphandling.aspx"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://www.mercell.com/sv-se/upphandling/193824449/siilinkosken-paivakoti-kvr-urakka-upphandling.aspx"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.mercell.com/sv-se/upphandling/193824449/siilinkosken-paivakoti-kvr-urakka-upphandling.aspx"
+    ]
+   }
+  ]
+ }
+}

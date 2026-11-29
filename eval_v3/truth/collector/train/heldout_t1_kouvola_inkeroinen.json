@@ -1,0 +1,65 @@
+{
+ "unit_id": "heldout_t1_kouvola_inkeroinen",
+ "label": "UNKNOWN",
+ "value_eur": "800000 (total budget)",
+ "decided_on": "2024-11-07",
+ "evidence": [
+  {
+   "url": "https://www.mercell.com/fi-fi/hankinta/231087915/inkeroisten-monitoimitalon-irtokalusteet-ja-kalustesuunnittelu-hankinta.aspx",
+   "date": "2024-11-07",
+   "quote": "Kouvolan kaupunki pyytää tarjouksia Inkeroisten monitoimitalon (Yhteiskouluntie 6, Inkeroinen) uudisrakennuksen irtokalusteista sekä kalustesuunnittelusta tämän tarjouspyynnön ja sen liitteiden mukaisesti.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98ce7abb2b906a2c1); raw answer OPEN, names_building yes; quote check: fetched https://www.mercell.com/fi-fi/hankinta/231087915/inkeroisten-monitoimitalon-irtokalusteet-ja-kalustesuunnittelu-hankinta",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 81.4,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/fi-fi/hankinta/231087915/inkeroisten-monitoimitalon-irtokalusteet-ja-kalustesuunnittelu-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/fi-fi/hankinta/231087915/inkeroisten-monitoimitalon-irtokalusteet-ja-kalustesuunnittelu-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/fi-fi/hankinta/231087915/inkeroisten-monitoimitalon-irtokalusteet-ja-kalustesuunnittelu-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/fi-fi/hankinta/231087915/inkeroisten-monitoimitalon-irtokalusteet-ja-kalustesuunnittelu-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/fi-fi/hankinta/231087915/inkeroisten-monitoimitalon-irtokalusteet-ja-kalustesuunnittelu-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.mercell.com/fi-fi/hankinta/231087915/inkeroisten-monitoimitalon-irtokalusteet-ja-kalustesuunnittelu-hankinta.aspx"
+    ]
+   }
+  ]
+ }
+}

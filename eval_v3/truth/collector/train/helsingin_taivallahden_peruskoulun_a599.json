@@ -1,0 +1,66 @@
+{
+ "unit_id": "helsingin_taivallahden_peruskoulun_a599",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": "Approximately €723,000 for the main award; a separate Group 13 decision records €22,875.84.",
+ "decided_on": "2024-09-10",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2024-009711/bcd2f211-2c3c-4f13-9ff1-08c04f9460ff",
+   "date": "2024-09-10",
+   "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Taivallahden peruskoulun ja esiopetuksen irtokalusteet seuraavien, Helsingin kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena:",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99ebbaced4ecf0612); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://paatokset.hel.fi/fi/asia/hel-2024-009711/bcd2f211-2c3c-4f13-9ff1-08c04f9460ff",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": true,
+  "seconds": 74.0,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-009711/bcd2f211-2c3c-4f13-9ff1-08c04f9460ff"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-009711/bcd2f211-2c3c-4f13-9ff1-08c04f9460ff"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-009711/bcd2f211-2c3c-4f13-9ff1-08c04f9460ff"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-009711/bcd2f211-2c3c-4f13-9ff1-08c04f9460ff"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-009711/bcd2f211-2c3c-4f13-9ff1-08c04f9460ff"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-009711/bcd2f211-2c3c-4f13-9ff1-08c04f9460ff",
+     "https://paatokset.hel.fi/fi/asia/hel-2024-015202"
+    ]
+   }
+  ]
+ }
+}

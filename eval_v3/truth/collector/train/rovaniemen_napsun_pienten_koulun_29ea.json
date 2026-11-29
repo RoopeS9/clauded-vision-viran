@@ -1,0 +1,65 @@
+{
+ "unit_id": "rovaniemen_napsun_pienten_koulun_29ea",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/sv/public/procedure/7606/enotice/10059",
+   "date": null,
+   "quote": "Tarjouspyyntö perustui Hansel Oy:n Päiväkoti- ja koulukalusteet 2021–2025 (DPS) dynaamiseen hankintajärjestelmään (jäljempänä \"DPS\").",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a83cfe56f05f3d22); raw answer DPS, names_building yes; quote check: fetch failed: HTTPError: HTTP Error 404: Not Found",
+ "collector": {
+  "raw_label": "DPS",
+  "verified": false,
+  "seconds": 75.0,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/sv/public/procedure/7606/enotice/10059"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/sv/public/procedure/7606/enotice/10059"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/sv/public/procedure/7606/enotice/10059"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/sv/public/procedure/7606/enotice/10059"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/sv/public/procedure/7606/enotice/10059"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/sv/public/procedure/7606/enotice/10059"
+    ]
+   }
+  ]
+ }
+}

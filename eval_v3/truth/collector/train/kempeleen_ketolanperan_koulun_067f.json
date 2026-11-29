@@ -1,0 +1,60 @@
+{
+ "unit_id": "kempeleen_ketolanperan_koulun_067f",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b8ca257f4e7232cf); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 57.4,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/download/noname/%7Bc1308947-943e-4213-9f8e-2a821eb3950b%7D/559928",
+     "https://www.hankintailmoitukset.fi/en/public/procurement/104562/notice/152038/details"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://kempele.cloudnc.fi/download/noname/%7Bc1308947-943e-4213-9f8e-2a821eb3950b%7D/559928"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/download/noname/%7Bc1308947-943e-4213-9f8e-2a821eb3950b%7D/559928",
+     "https://www.hankintailmoitukset.fi/en/public/procurement/104562/notice/152038/details"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/download/noname/%7Bc1308947-943e-4213-9f8e-2a821eb3950b%7D/559928",
+     "https://www.hankintailmoitukset.fi/en/public/procurement/104562/notice/152038/details"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/download/noname/%7Bc1308947-943e-4213-9f8e-2a821eb3950b%7D/559928"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/download/noname/%7Bc1308947-943e-4213-9f8e-2a821eb3950b%7D/559928"
+    ]
+   }
+  ]
+ }
+}

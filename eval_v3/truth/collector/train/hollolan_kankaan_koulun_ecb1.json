@@ -1,0 +1,65 @@
+{
+ "unit_id": "hollolan_kankaan_koulun_ecb1",
+ "label": "UNKNOWN",
+ "value_eur": "200000 (maximum; VAT 0%)",
+ "decided_on": "2026-03-30",
+ "evidence": [
+  {
+   "url": "https://hollola.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_3032026/Kankaan_koulun_kalustekilpailutus_ja_han(35917)",
+   "date": "2026-03-30",
+   "quote": "Kilpailutus perustuu Päiväkoti- ja koulukalusteet 2021–2027 (DPS) -dynaamisen hankintajärjestelmän sisäiseen tarjouskilpailuun.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98598034c5fe334b8); raw answer DPS, names_building yes; quote check: fetched https://hollola.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_3032026/Kankaan_koulun_kalustekilpailutus_ja_han(3591",
+ "collector": {
+  "raw_label": "DPS",
+  "verified": false,
+  "seconds": 67.8,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://hollola.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_3032026/Kankaan_koulun_kalustekilpailutus_ja_han(35917)"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://hollola.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_3032026/Kankaan_koulun_kalustekilpailutus_ja_han(35917)"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://hollola.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_3032026/Kankaan_koulun_kalustekilpailutus_ja_han(35917)"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://hollola.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_3032026/Kankaan_koulun_kalustekilpailutus_ja_han(35917)"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://hollola.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_3032026/Kankaan_koulun_kalustekilpailutus_ja_han(35917)"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://hollola.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_3032026/Kankaan_koulun_kalustekilpailutus_ja_han(35917)"
+    ]
+   }
+  ]
+ }
+}

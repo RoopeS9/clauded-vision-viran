@@ -1,0 +1,58 @@
+{
+ "unit_id": "vaasan_isolahden_koulun_7384",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a2e3cd330be70364); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 99.6,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://peab.fi/peab/media/tiedotteet/2025/lokakuu/peab-rakentaa-isolahden-koulun-laajennusosan-vaasan-kaupungille"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.vaasa.fi/ajankohtaista/isolahden-koulu-sai-kauan-kaivatun-uudisrakennuksen/"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://peab.fi/peab/media/tiedotteet/2025/lokakuu/peab-rakentaa-isolahden-koulun-laajennusosan-vaasan-kaupungille",
+     "https://www.vaasa.fi/ajankohtaista/isolahden-koulu-sai-kauan-kaivatun-uudisrakennuksen/"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://peab.fi/peab/media/tiedotteet/2025/lokakuu/peab-rakentaa-isolahden-koulun-laajennusosan-vaasan-kaupungille"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://peab.fi/peab/media/tiedotteet/2025/lokakuu/peab-rakentaa-isolahden-koulun-laajennusosan-vaasan-kaupungille"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://peab.fi/peab/media/tiedotteet/2025/lokakuu/peab-rakentaa-isolahden-koulun-laajennusosan-vaasan-kaupungille"
+    ]
+   }
+  ]
+ }
+}

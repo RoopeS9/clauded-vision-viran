@@ -1,0 +1,62 @@
+{
+ "unit_id": "vantaan_kivimaen_koulu_2a35",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9af8955b74085df6a); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 64.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/kivimaen-koulun-peruskorjaus-alkaa-kesalla",
+     "https://www.mercell.com/fi-fi/hankinta/249584072/kivimaen-koulu-perusparannus-v2-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/kivimaen-koulun-peruskorjaus-alkaa-kesalla"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/kivimaen-koulun-peruskorjaus-alkaa-kesalla",
+     "https://www.mercell.com/fi-fi/hankinta/249584072/kivimaen-koulu-perusparannus-v2-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/kivimaen-koulun-peruskorjaus-alkaa-kesalla",
+     "https://www.mercell.com/fi-fi/hankinta/249584072/kivimaen-koulu-perusparannus-v2-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/kivimaen-koulun-peruskorjaus-alkaa-kesalla",
+     "https://www.mercell.com/fi-fi/hankinta/249584072/kivimaen-koulu-perusparannus-v2-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.vantaa.fi/fi/ajankohtaista/uutinen/kivimaen-koulun-peruskorjaus-alkaa-kesalla",
+     "https://www.mercell.com/fi-fi/hankinta/249584072/kivimaen-koulu-perusparannus-v2-hankinta.aspx"
+    ]
+   }
+  ]
+ }
+}

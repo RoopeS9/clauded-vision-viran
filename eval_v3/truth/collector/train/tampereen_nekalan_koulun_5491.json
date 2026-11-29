@@ -1,0 +1,66 @@
+{
+ "unit_id": "tampereen_nekalan_koulun_5491",
+ "label": "UNKNOWN",
+ "value_eur": "31051",
+ "decided_on": "2025-10-20",
+ "evidence": [
+  {
+   "url": "https://tampere.cloudnc.fi/fi-FI/Viranhaltijat/Kirjastopalvelujohtaja/Hyllykalusteiden_pienhankinta_Nekalan_ki(466170)",
+   "date": "2025-10-20",
+   "quote": "Nekalan lähikirjastoon hankitaan esityksen mukaisesti pienhankintana F-Inno Oy:n (Y-tunnus 1871421-2 ) tarjoamat hyllykalusteet.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9abe6e83448e77b11); raw answer SMALL_DIRECT, names_building yes; quote check: fetched https://tampere.cloudnc.fi/fi-FI/Viranhaltijat/Kirjastopalvelujohtaja/Hyllykalusteiden_pienhankinta_Nekalan_ki(466170)",
+ "collector": {
+  "raw_label": "SMALL_DIRECT",
+  "verified": false,
+  "seconds": 56.8,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/Viranhaltijat/Kirjastopalvelujohtaja/Hyllykalusteiden_pienhankinta_Nekalan_ki(466170)"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/Viranhaltijat/Kirjastopalvelujohtaja/Hyllykalusteiden_pienhankinta_Nekalan_ki(466170)",
+     "https://www.tampere.fi/kulttuuri-ja-museot/kulttuurikeskukset/nekalan-kulttuurikeskus"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/Viranhaltijat/Kirjastopalvelujohtaja/Hyllykalusteiden_pienhankinta_Nekalan_ki(466170)"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/Viranhaltijat/Kirjastopalvelujohtaja/Hyllykalusteiden_pienhankinta_Nekalan_ki(466170)"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/download/noname/%7B56aac773-5605-4285-931f-d37fa8c067fa%7D/10051707"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/Viranhaltijat/Kirjastopalvelujohtaja/Hyllykalusteiden_pienhankinta_Nekalan_ki(466170)"
+    ]
+   }
+  ]
+ }
+}

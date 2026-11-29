@@ -1,0 +1,66 @@
+{
+ "unit_id": "loviisan_loviisan_paivakoti_cf00",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": null,
+ "decided_on": "2025-09-24",
+ "evidence": [
+  {
+   "url": "https://loviisa.oncloudos.com/fi/kokous/20251166-5-63288.PDF",
+   "date": "2025-09-24",
+   "quote": "Puitesopimus, jonka perusteella kevennetty kilpailutus tehdään:",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98de1540cbcaed217); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://loviisa.oncloudos.com/fi/kokous/20251166-5-63288.PDF",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": true,
+  "seconds": 145.9,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://loviisa.oncloudos.com/fi/kokous/20251166-5-63288.PDF"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://loviisa.oncloudos.com/fi/kokous/20251166-5-63288.PDF"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://loviisa.oncloudos.com/fi/kokous/20251166-5-63288.PDF"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://loviisa.oncloudos.com/fi/kokous/20251166-5-63288.PDF"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?id=20251166-5&page=meetingitem"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?id=20251166-5&page=meetingitem",
+     "https://loviisa.oncloudos.com/fi/kokous/20251166-5-63288.PDF"
+    ]
+   }
+  ]
+ }
+}

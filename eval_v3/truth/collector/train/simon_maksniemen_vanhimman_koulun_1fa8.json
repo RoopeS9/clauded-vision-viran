@@ -1,0 +1,62 @@
+{
+ "unit_id": "simon_maksniemen_vanhimman_koulun_1fa8",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98ede2a2ca7b439ab); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 70.6,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://kiertonet.fi/liitteet/238466/Maksniemi_Rakennustapaselostus.pdf",
+     "https://kiertonet.fi/liitteet/238466/Maksniemen%20vanha%20koulu%20myynti-ilmoitus.pdf"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://kiertonet.fi/liitteet/238466/Maksniemi_Rakennustapaselostus.pdf"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://kiertonet.fi/liitteet/238466/Maksniemi_Rakennustapaselostus.pdf",
+     "https://kiertonet.fi/liitteet/238466/Maksniemen%20vanha%20koulu%20myynti-ilmoitus.pdf"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://kiertonet.fi/liitteet/238466/Maksniemi_Rakennustapaselostus.pdf",
+     "https://kiertonet.fi/liitteet/238466/Maksniemen%20vanha%20koulu%20myynti-ilmoitus.pdf"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://kiertonet.fi/liitteet/238466/Maksniemi_Rakennustapaselostus.pdf",
+     "https://kiertonet.fi/liitteet/238466/Maksniemen%20vanha%20koulu%20myynti-ilmoitus.pdf"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://kiertonet.fi/liitteet/238466/Maksniemi_Rakennustapaselostus.pdf",
+     "https://kiertonet.fi/liitteet/238466/Maksniemen%20vanha%20koulu%20myynti-ilmoitus.pdf"
+    ]
+   }
+  ]
+ }
+}

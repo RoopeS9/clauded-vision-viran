@@ -1,0 +1,57 @@
+{
+ "unit_id": "vantaan_karhunkierroksen_paivakoti_b734",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9822426def1159ea8); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 64.6,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://www.mercell.com/fi-fi/hankinta/246661541/karhunkierroksen-paivakoti-paa-rakennusurakka-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "low",
+    "urls": [
+     "https://www.mercell.com/fi-fi/hankinta/246661541/karhunkierroksen-paivakoti-paa-rakennusurakka-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://www.mercell.com/fi-fi/hankinta/246661541/karhunkierroksen-paivakoti-paa-rakennusurakka-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://www.mercell.com/fi-fi/hankinta/246661541/karhunkierroksen-paivakoti-paa-rakennusurakka-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://www.mercell.com/fi-fi/hankinta/246661541/karhunkierroksen-paivakoti-paa-rakennusurakka-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.mercell.com/fi-fi/hankinta/246661541/karhunkierroksen-paivakoti-paa-rakennusurakka-hankinta.aspx"
+    ]
+   }
+  ]
+ }
+}

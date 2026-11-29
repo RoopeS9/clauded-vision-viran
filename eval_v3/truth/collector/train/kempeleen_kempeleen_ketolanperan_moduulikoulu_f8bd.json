@@ -1,0 +1,59 @@
+{
+ "unit_id": "kempeleen_kempeleen_ketolanperan_moduulikoulu_f8bd",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9afec200618952a81); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 118.4,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/download/noname/%7Bd9d550f9-374f-46e6-94ba-6d6d449141d6%7D/587774",
+     "https://kempele.cloudnc.fi/download/noname/%7Bc1308947-943e-4213-9f8e-2a821eb3950b%7D/559928"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/download/noname/%7Bd9d550f9-374f-46e6-94ba-6d6d449141d6%7D/587774"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/download/noname/%7Bd9d550f9-374f-46e6-94ba-6d6d449141d6%7D/587774",
+     "https://kempele.cloudnc.fi/download/noname/%7Bc1308947-943e-4213-9f8e-2a821eb3950b%7D/559928"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/download/noname/%7Bd9d550f9-374f-46e6-94ba-6d6d449141d6%7D/587774"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/download/noname/%7Bd9d550f9-374f-46e6-94ba-6d6d449141d6%7D/587774"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/download/noname/%7Bd9d550f9-374f-46e6-94ba-6d6d449141d6%7D/587774"
+    ]
+   }
+  ]
+ }
+}

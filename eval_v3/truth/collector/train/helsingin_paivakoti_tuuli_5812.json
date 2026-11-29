@@ -1,0 +1,65 @@
+{
+ "unit_id": "helsingin_paivakoti_tuuli_5812",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": "noin 175 000 (alv 0 %)",
+ "decided_on": "2026-05-22",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2026-005345/26a80e5d-e693-c7fc-8762-9e4f9cc00000",
+   "date": "2026-05-22",
+   "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti päiväkoti Tuulin irtokalusteet seuraavien, Helsingin kaupunginkanslian sekä Kasvatuksen ja koulutuksen toimialan tekemien puitejärjestelyn sisäisten kevennettyjen kilpailutusten:",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a1dffe733931d1cb); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://paatokset.hel.fi/fi/asia/hel-2026-005345/26a80e5d-e693-c7fc-8762-9e4f9cc00000",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": true,
+  "seconds": 47.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-005345/26a80e5d-e693-c7fc-8762-9e4f9cc00000"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-005345/26a80e5d-e693-c7fc-8762-9e4f9cc00000"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-005345/26a80e5d-e693-c7fc-8762-9e4f9cc00000"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-005345/26a80e5d-e693-c7fc-8762-9e4f9cc00000"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-005345/26a80e5d-e693-c7fc-8762-9e4f9cc00000"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-005345/26a80e5d-e693-c7fc-8762-9e4f9cc00000"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "unit_id": "helsingin_grundskolan_norsen_75df",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": "About €87,000 excluding VAT",
+ "decided_on": "2026-03-17",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2026-000526",
+   "date": "2026-03-17",
+   "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Grundskolan Norsen, Cygnaeus-enhetenin ja förskolan oppilas- ja varhaiskasvatuskalusteet seuraavan, Kasvatuksen ja koulutuksen toimialan tekemän puitejärjestelyn sisäisenä kevennettynä kilpailutuksena:",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b2108e05ab7c84a8); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://paatokset.hel.fi/fi/asia/hel-2026-000526",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": true,
+  "seconds": 69.5,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-000526"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-000526"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-000526"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-000526"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-000526"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-000526"
+    ]
+   }
+  ]
+ }
+}

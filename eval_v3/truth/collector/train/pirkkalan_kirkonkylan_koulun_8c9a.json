@@ -1,0 +1,57 @@
+{
+ "unit_id": "pirkkalan_kirkonkylan_koulun_8c9a",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9ba4c643ade5c55c1); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 111.9,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.monena.fi/fi/referenssit/kirkonkylan-koulu"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.monena.fi/fi/referenssit/kirkonkylan-koulu"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.monena.fi/fi/referenssit/kirkonkylan-koulu"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.monena.fi/fi/referenssit/kirkonkylan-koulu"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.monena.fi/fi/referenssit/kirkonkylan-koulu"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.monena.fi/fi/referenssit/kirkonkylan-koulu"
+    ]
+   }
+  ]
+ }
+}

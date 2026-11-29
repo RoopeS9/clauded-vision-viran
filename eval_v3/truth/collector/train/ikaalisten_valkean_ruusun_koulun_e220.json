@@ -1,0 +1,65 @@
+{
+ "unit_id": "ikaalisten_valkean_ruusun_koulun_e220",
+ "label": "UNKNOWN",
+ "value_eur": "70,000",
+ "decided_on": "2026-03-13",
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29062/enotice/43609",
+   "date": "2026-03-13",
+   "quote": "Menettelyn tyyppi TED BT-105: Menettelyn tyyppi Avoin menettely",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98f95b2779678e4a8); raw answer OPEN, names_building yes; quote check: fetch failed: HTTPError: HTTP Error 404: Not Found",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 49.2,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/29062/enotice/43609"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/29062/enotice/43609"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/29062/enotice/43609"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/29062/enotice/43609"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/29062/enotice/43609"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/29062/enotice/43609"
+    ]
+   }
+  ]
+ }
+}

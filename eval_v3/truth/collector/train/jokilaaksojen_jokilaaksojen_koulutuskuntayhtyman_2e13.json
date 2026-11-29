@@ -1,0 +1,61 @@
+{
+ "unit_id": "jokilaaksojen_jokilaaksojen_koulutuskuntayhtyman_2e13",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9bba335558de9f1e7); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 55.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://jedu.fi/jedu/hallinto/tarjouspyynnot",
+     "https://www.hankintailmoitukset.fi/en/public/procedure/37356/enotice/57299"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://jedu.fi/wp-content/uploads/2026/09/Toimintakertomus-ja-tilinpaatos-2025.pdf",
+     "https://www.hankintailmoitukset.fi/en/public/procedure/37356/enotice/57299"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://jedu.fi/jedu/hallinto/tarjouspyynnot",
+     "https://www.hankintailmoitukset.fi/en/public/procedure/37356/enotice/57299"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://jedu.fi/jedu/hallinto/tarjouspyynnot",
+     "https://www.hankintailmoitukset.fi/en/public/procedure/37356/enotice/57299"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procedure/37356/enotice/57299"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procedure/37356/enotice/57299"
+    ]
+   }
+  ]
+ }
+}

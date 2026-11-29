@@ -1,0 +1,65 @@
+{
+ "unit_id": "helsingin_kapylan_peruskoulu_6072",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": "Approximately 273,000 EUR (VAT 0%)",
+ "decided_on": "2025-03-27",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2025-002169/761018b2-f67e-46c8-893e-f4b776b96c78",
+   "date": "2025-03-27",
+   "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Käpylän peruskoulun Untamon irtokalusteet seuraavien, Helsingin kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena:",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9bed0dd2ca1533eba); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://paatokset.hel.fi/fi/asia/hel-2025-002169/761018b2-f67e-46c8-893e-f4b776b96c78",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": true,
+  "seconds": 56.1,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-002169/761018b2-f67e-46c8-893e-f4b776b96c78"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-002169/761018b2-f67e-46c8-893e-f4b776b96c78"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-002169/761018b2-f67e-46c8-893e-f4b776b96c78"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-002169/761018b2-f67e-46c8-893e-f4b776b96c78"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-002169/761018b2-f67e-46c8-893e-f4b776b96c78"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-002169/761018b2-f67e-46c8-893e-f4b776b96c78"
+    ]
+   }
+  ]
+ }
+}

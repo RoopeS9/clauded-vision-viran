@@ -1,0 +1,65 @@
+{
+ "unit_id": "heldout_t2_liminga_koulukoti",
+ "label": "UNKNOWN",
+ "value_eur": "150,000 EUR",
+ "decided_on": "2025-05-14",
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/32982/enotice/49575",
+   "date": "2025-05-14",
+   "quote": "Tämä tarjouspyyntö perustuu Hansel Oy:n Toimitilakalusteet 2021–2025 (DPS) dynaamiseen hankintajärjestelmään (jäljempänä ” DPS”).",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a5da5356ad0f2ed5); raw answer DPS, names_building yes; quote check: fetch failed: HTTPError: HTTP Error 404: Not Found",
+ "collector": {
+  "raw_label": "DPS",
+  "verified": false,
+  "seconds": 58.1,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/32982/enotice/49575"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/32982/enotice/49575"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/32982/enotice/49575"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/32982/enotice/49575"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/32982/enotice/49575/results/contract/CON-0001"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/32982/enotice/49575/results/contract/CON-0001/tender/TEN-0001"
+    ]
+   }
+  ]
+ }
+}

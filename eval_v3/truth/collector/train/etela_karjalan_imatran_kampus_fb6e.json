@@ -1,0 +1,57 @@
+{
+ "unit_id": "etela_karjalan_imatran_kampus_fb6e",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99db10cc6dc3e7a81); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 50.5,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procedure/3980/enotice/9620"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procedure/3980/enotice/9620"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procedure/3980/enotice/9620"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procedure/3980/enotice/9620"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procedure/3980/enotice/9620"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procedure/3980/enotice/9620"
+    ]
+   }
+  ]
+ }
+}

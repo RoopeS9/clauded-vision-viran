@@ -1,0 +1,57 @@
+{
+ "unit_id": "mantta_vilppulan_mantan_savosenmaenkoulun_809c",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98b6a9df463f790f8); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 118.7,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/100343/notice/146719/details"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/100343/notice/146719/details"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/100343/notice/146719/details"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/100343/notice/146719/details"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/100343/notice/146719/details"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/100343/notice/146719/details"
+    ]
+   }
+  ]
+ }
+}

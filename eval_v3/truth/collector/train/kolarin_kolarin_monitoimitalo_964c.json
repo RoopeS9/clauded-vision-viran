@@ -1,0 +1,65 @@
+{
+ "unit_id": "kolarin_kolarin_monitoimitalo_964c",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": "2024-11-19",
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/11576/enotice/16871",
+   "date": "2024-11-19",
+   "quote": "Menettelyn tyyppi TED BT-105: Menettelyn tyyppi Avoin menettely",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9ba7dddfb6d3fe771); raw answer OPEN, names_building yes; quote check: fetch failed: HTTPError: HTTP Error 404: Not Found",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 70.6,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/11576/enotice/16871"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/11576/enotice/16871"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/11576/enotice/16871"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/11576/enotice/16871"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/11576/enotice/16871"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/11576/enotice/16871"
+    ]
+   }
+  ]
+ }
+}

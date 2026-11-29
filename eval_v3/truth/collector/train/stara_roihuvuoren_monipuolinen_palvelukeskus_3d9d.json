@@ -1,0 +1,60 @@
+{
+ "unit_id": "stara_roihuvuoren_monipuolinen_palvelukeskus_3d9d",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98782bc5ce385ee16); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 103.4,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2019-007797/1754dac2-a89e-c52b-828e-6be0ce800003",
+     "https://paatokset.hel.fi/fi/asia/hel-2024-004472/4bd50bd5-7c7e-4b3c-97a5-9787ca2ddf44"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2019-007797/1754dac2-a89e-c52b-828e-6be0ce800003"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2019-007797/1754dac2-a89e-c52b-828e-6be0ce800003",
+     "https://paatokset.hel.fi/fi/asia/hel-2024-004472/4bd50bd5-7c7e-4b3c-97a5-9787ca2ddf44"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2019-007797/1754dac2-a89e-c52b-828e-6be0ce800003",
+     "https://paatokset.hel.fi/fi/asia/hel-2024-004472/4bd50bd5-7c7e-4b3c-97a5-9787ca2ddf44"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2019-007797/1754dac2-a89e-c52b-828e-6be0ce800003"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2019-007797/1754dac2-a89e-c52b-828e-6be0ce800003"
+    ]
+   }
+  ]
+ }
+}

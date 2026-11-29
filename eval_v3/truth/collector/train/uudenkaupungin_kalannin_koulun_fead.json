@@ -1,0 +1,60 @@
+{
+ "unit_id": "uudenkaupungin_kalannin_koulun_fead",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf995aa1fb5f88f9d31); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 114.1,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/110327/notice/159372/details"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/110327/notice/159372/details"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/110327/notice/159372/details",
+     "https://kuntamonitori.fi/en/municipalities/uusikaupunki/procurement-notices"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/110327/notice/159372/details",
+     "https://kuntamonitori.fi/en/municipalities/uusikaupunki/procurement-notices"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/110327/notice/159372/details"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/110327/notice/159372/details",
+     "https://kuntamonitori.fi/en/municipalities/uusikaupunki/procurement-notices"
+    ]
+   }
+  ]
+ }
+}

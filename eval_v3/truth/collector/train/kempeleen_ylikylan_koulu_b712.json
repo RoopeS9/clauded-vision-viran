@@ -1,0 +1,65 @@
+{
+ "unit_id": "kempeleen_ylikylan_koulu_b712",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": "2025-06-16",
+ "evidence": [
+  {
+   "url": "https://kempele.cloudnc.fi/fi-FI/content/22245/12334",
+   "date": "2025-06-16",
+   "quote": "Hankinta toteutetaan rajoitetulla menettelyllä käänteisenä kilpailutuksena, eli ns. 'ranskalaisena urakkana', jossa tarjoajat suunnittelivat koulun tilat tarjouspyynnön ja sen liitteiden mukaan.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9bea8f85f9bf2f2d1); raw answer OPEN, names_building yes; quote check: fetch failed: HTTPError: HTTP Error 404: Not Found",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 67.2,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://kempele.cloudnc.fi/fi-FI/content/22245/12334"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://kempele.cloudnc.fi/fi-FI/content/22245/12334"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/fi-FI/content/22245/12334"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://kempele.cloudnc.fi/fi-FI/content/22245/12334"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://kempele.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_2362025/Ottooikeusasiat(22614)"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://kempele.cloudnc.fi/fi-FI/content/22245/12334"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "unit_id": "heldout_t3_kokkola_piispanmaki",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99cced1b52900c9d2); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 81.9,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/piispanmaen-koulu-ja-paivakoti"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/piispanmaen-koulu-ja-paivakoti"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/piispanmaen-koulu-ja-paivakoti"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/piispanmaen-koulu-ja-paivakoti"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/piispanmaen-koulu-ja-paivakoti"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.kokkola.fi/asuminen-ja-ymparisto/julkiset-rakennukset/piispanmaen-koulu-ja-paivakoti"
+    ]
+   }
+  ]
+ }
+}

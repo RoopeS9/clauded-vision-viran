@@ -1,0 +1,58 @@
+{
+ "unit_id": "raision_kuloistenniityn_paivakoti_a8f1",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99bb6e80db8783f7b); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 97.6,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://lapti.fi/ajankohtaista/kuloistenniityn-paivakoti-saavutti-harjakorkeuden-raisiossa-uusi-paivakoti-otetaan-kayttoon-elokuussa"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "low",
+    "urls": [
+     "https://lapti.fi/ajankohtaista/kuloistenniityn-paivakoti-saavutti-harjakorkeuden-raisiossa-uusi-paivakoti-otetaan-kayttoon-elokuussa"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://lapti.fi/ajankohtaista/kuloistenniityn-paivakoti-saavutti-harjakorkeuden-raisiossa-uusi-paivakoti-otetaan-kayttoon-elokuussa",
+     "https://raisio.fi/sites/default/files/media/file/tilinpaatos-2025.pdf"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://lapti.fi/ajankohtaista/kuloistenniityn-paivakoti-saavutti-harjakorkeuden-raisiossa-uusi-paivakoti-otetaan-kayttoon-elokuussa"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://raisio.fi/sites/default/files/media/file/tilinpaatos-2025.pdf"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://lapti.fi/ajankohtaista/kuloistenniityn-paivakoti-saavutti-harjakorkeuden-raisiossa-uusi-paivakoti-otetaan-kayttoon-elokuussa"
+    ]
+   }
+  ]
+ }
+}

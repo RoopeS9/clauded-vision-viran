@@ -1,0 +1,65 @@
+{
+ "unit_id": "helsingin_kontulan_pelastusasema_5a06",
+ "label": "SMALL_DIRECT",
+ "value_eur": "22 770,00 (maximum, excluding VAT)",
+ "decided_on": "2024-11-01",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2024-012562",
+   "date": "2024-11-01",
+   "quote": "Pelastuslaitos on kilpailuttanut Kontulan uuden pelastusaseman ensikalustamisen pienhankinnan kevyesti toteutettavalla tarjouskilpailulla.",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9bfc5006c9a0e1a38); raw answer SMALL_DIRECT, names_building yes; quote check: fetched https://paatokset.hel.fi/fi/asia/hel-2024-012562",
+ "collector": {
+  "raw_label": "SMALL_DIRECT",
+  "verified": true,
+  "seconds": 61.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-012562"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-012562"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-012562"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-012562"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-012562"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-012562"
+    ]
+   }
+  ]
+ }
+}

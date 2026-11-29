@@ -1,0 +1,62 @@
+{
+ "unit_id": "vaasan_kasarmialueen_paivakoti_e12f",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf990b3be75ea39d50a); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 41.4,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.vaasa.fi/ajankohtaista/uusi-paivakoti-avautui-vaasan-historiallisella-kasarmialueella",
+     "https://www.sttinfo.fi/tiedote/70853633/kasarmialueen-uusi-paivakoti-valmistuu-helmikuussa-2026?lang=fi&publisherId=67975446"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.vaasa.fi/ajankohtaista/uusi-paivakoti-avautui-vaasan-historiallisella-kasarmialueella"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.vaasa.fi/ajankohtaista/uusi-paivakoti-avautui-vaasan-historiallisella-kasarmialueella",
+     "https://www.sttinfo.fi/tiedote/70853633/kasarmialueen-uusi-paivakoti-valmistuu-helmikuussa-2026?lang=fi&publisherId=67975446"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.vaasa.fi/ajankohtaista/uusi-paivakoti-avautui-vaasan-historiallisella-kasarmialueella",
+     "https://www.sttinfo.fi/tiedote/70853633/kasarmialueen-uusi-paivakoti-valmistuu-helmikuussa-2026?lang=fi&publisherId=67975446"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.vaasa.fi/ajankohtaista/uusi-paivakoti-avautui-vaasan-historiallisella-kasarmialueella",
+     "https://www.sttinfo.fi/tiedote/70853633/kasarmialueen-uusi-paivakoti-valmistuu-helmikuussa-2026?lang=fi&publisherId=67975446"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.vaasa.fi/ajankohtaista/uusi-paivakoti-avautui-vaasan-historiallisella-kasarmialueella",
+     "https://www.sttinfo.fi/tiedote/70853633/kasarmialueen-uusi-paivakoti-valmistuu-helmikuussa-2026?lang=fi&publisherId=67975446"
+    ]
+   }
+  ]
+ }
+}

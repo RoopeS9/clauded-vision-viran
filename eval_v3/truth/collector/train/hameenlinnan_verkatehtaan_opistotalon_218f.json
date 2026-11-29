@@ -1,0 +1,64 @@
+{
+ "unit_id": "hameenlinnan_verkatehtaan_opistotalon_218f",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf985affa19ca87b632); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 77.2,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hameenlinna.fi/asuminen-ja-ymparisto/tontit-ja-rakentaminen/kaupungin-omat-talonrakennushankkeet/verkatehtaan-opistotalon-peruskorjaus",
+     "https://www.verkatehdas.fi/kulissien-takana/"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hameenlinna.fi/asuminen-ja-ymparisto/tontit-ja-rakentaminen/kaupungin-omat-talonrakennushankkeet/verkatehtaan-opistotalon-peruskorjaus",
+     "https://ltr.fi/ajankohtaista/verkatehtaan-opistotalon-urakka-luovutettu-onnistuneesti/"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hameenlinna.fi/asuminen-ja-ymparisto/tontit-ja-rakentaminen/kaupungin-omat-talonrakennushankkeet/verkatehtaan-opistotalon-peruskorjaus",
+     "https://www.verkatehdas.fi/kulissien-takana/",
+     "https://ltr.fi/ajankohtaista/verkatehtaan-opistotalon-urakka-luovutettu-onnistuneesti/"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hameenlinna.fi/asuminen-ja-ymparisto/tontit-ja-rakentaminen/kaupungin-omat-talonrakennushankkeet/verkatehtaan-opistotalon-peruskorjaus",
+     "https://ltr.fi/ajankohtaista/verkatehtaan-opistotalon-urakka-luovutettu-onnistuneesti/"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hameenlinna.fi/asuminen-ja-ymparisto/tontit-ja-rakentaminen/kaupungin-omat-talonrakennushankkeet/verkatehtaan-opistotalon-peruskorjaus",
+     "https://www.verkatehdas.fi/kulissien-takana/"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hameenlinna.fi/asuminen-ja-ymparisto/tontit-ja-rakentaminen/kaupungin-omat-talonrakennushankkeet/verkatehtaan-opistotalon-peruskorjaus",
+     "https://ltr.fi/ajankohtaista/verkatehtaan-opistotalon-urakka-luovutettu-onnistuneesti/"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "unit_id": "perustettavan_liikelaitos_matinkylan_lukio_d45f",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b80e86622fe2807a); raw answer UNKNOWN, names_building yes; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 86.1,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://www.piiroinen.com/project/matinkylan-lukio",
+     "https://visu.fi/referenssit/matinkylan-lukio"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www.piiroinen.com/project/matinkylan-lukio"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://www.piiroinen.com/project/matinkylan-lukio",
+     "https://visu.fi/referenssit/matinkylan-lukio"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://www.piiroinen.com/project/matinkylan-lukio",
+     "https://visu.fi/referenssit/matinkylan-lukio"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://www.piiroinen.com/project/matinkylan-lukio",
+     "https://visu.fi/referenssit/matinkylan-lukio"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://www.piiroinen.com/project/matinkylan-lukio",
+     "https://visu.fi/referenssit/matinkylan-lukio"
+    ]
+   }
+  ]
+ }
+}

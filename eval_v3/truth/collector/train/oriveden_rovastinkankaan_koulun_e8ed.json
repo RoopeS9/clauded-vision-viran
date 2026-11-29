@@ -1,0 +1,65 @@
+{
+ "unit_id": "oriveden_rovastinkankaan_koulun_e8ed",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": "125,000 (competition budget; final awarded amount not stated)",
+ "decided_on": "2026-06-22",
+ "evidence": [
+  {
+   "url": "https://orivesid10.oncloudos.com/cgi/DREQUEST.PHP?id=2026550-6&page=meetingitem",
+   "date": "2026-06-22",
+   "quote": "Hankintamenettelyssä käytettiin KuHan kalustesopimuksen HLP502/2025 (kalusteet) mukaista minikilpailutusta, jonka budjetti on 125 000 euroa.",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9bb2432de103503d1); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://orivesid10.oncloudos.com/cgi/DREQUEST.PHP?id=2026550-6&page=meetingitem",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": true,
+  "seconds": 36.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://orivesid10.oncloudos.com/cgi/DREQUEST.PHP?id=2026550-6&page=meetingitem"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://orivesid10.oncloudos.com/cgi/DREQUEST.PHP?id=2026550-6&page=meetingitem"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://orivesid10.oncloudos.com/cgi/DREQUEST.PHP?id=2026550-6&page=meetingitem"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://orivesid10.oncloudos.com/cgi/DREQUEST.PHP?id=2026550-6&page=meetingitem"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://orivesid10.oncloudos.com/cgi/DREQUEST.PHP?id=2026550-6&page=meetingitem"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://orivesid10.oncloudos.com/cgi/DREQUEST.PHP?id=2026550-6&page=meetingitem"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "unit_id": "helsingin_konepajan_lukion_6239",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": "Noin 700 000 euroa (alv 0 %)",
+ "decided_on": "2025-05-27",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2024-003084?paatos=ed9a8839-7e72-ca51-b760-97114c600007",
+   "date": "2025-05-27",
+   "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Konepajan lukion, Töysänkadun toimipisteen irtokalusteet seuraavien, Helsingin kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena:",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98d72bbfd41e385eb); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://paatokset.hel.fi/fi/asia/hel-2024-003084/70326064-b2db-4c61-95a0-6c2e1f9f6a96",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": true,
+  "seconds": 75.7,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-003084?paatos=ed9a8839-7e72-ca51-b760-97114c600007"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-003084?paatos=ed9a8839-7e72-ca51-b760-97114c600007"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-003084?paatos=ed9a8839-7e72-ca51-b760-97114c600007"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-003084?paatos=ed9a8839-7e72-ca51-b760-97114c600007"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-003084?paatos=ed9a8839-7e72-ca51-b760-97114c600007"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-003084?paatos=ed9a8839-7e72-ca51-b760-97114c600007"
+    ]
+   }
+  ]
+ }
+}

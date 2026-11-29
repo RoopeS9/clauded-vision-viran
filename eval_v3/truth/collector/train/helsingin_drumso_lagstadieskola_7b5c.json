@@ -1,0 +1,65 @@
+{
+ "unit_id": "helsingin_drumso_lagstadieskola_7b5c",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": "noin 362 000 EUR (alv 0 %)",
+ "decided_on": "2026-04-10",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2026-000527/dfda3e0b-9d50-4aee-9a85-b865c0f5a5ca",
+   "date": "2026-04-10",
+   "quote": "Tarjouspyyntö lähetettiin kaikille puitesopimustoimittajille.",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a428f7daf8e7190a); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://paatokset.hel.fi/fi/asia/hel-2026-000527/dfda3e0b-9d50-4aee-9a85-b865c0f5a5ca",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": true,
+  "seconds": 73.9,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-000527/dfda3e0b-9d50-4aee-9a85-b865c0f5a5ca"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-000527/dfda3e0b-9d50-4aee-9a85-b865c0f5a5ca"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-000527/dfda3e0b-9d50-4aee-9a85-b865c0f5a5ca"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-000527/dfda3e0b-9d50-4aee-9a85-b865c0f5a5ca"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-000527/dfda3e0b-9d50-4aee-9a85-b865c0f5a5ca"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2026-000527/dfda3e0b-9d50-4aee-9a85-b865c0f5a5ca"
+    ]
+   }
+  ]
+ }
+}

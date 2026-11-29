@@ -1,0 +1,67 @@
+{
+ "unit_id": "tampereen_ahvenisjarven_koulun_ab72",
+ "label": "UNKNOWN",
+ "value_eur": "814000 (approx.; combined office and learning-space furniture decisions, VAT 0%)",
+ "decided_on": "2026-02-03",
+ "evidence": [
+  {
+   "url": "https://tampere.cloudnc.fi/fi-FI/content/480805/20539",
+   "date": "2026-02-03",
+   "quote": "Tarjouspyyntö (582752 / Ahvenisjärven koulun oppimistilojen irtokalusteet, minikilpailutus) lähetettiin kaikille puitejärjestelyyn valituille sopimuskumppaneille Tarjouspalvelussa 12.11.2025.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf985ab72e243620fb7); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://tampere.cloudnc.fi/fi-FI/Viranhaltijat/Perusopetusjohtaja/Ahvenisjarven_koulun_oppimistilojen_kalu(480805)",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": false,
+  "seconds": 54.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/480805/20539"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/480805/20539"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/480805/20539"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/480805/20539"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/480805/20539",
+     "https://tampere.cloudnc.fi/fi-FI/content/480803/20539"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/480805/20539",
+     "https://tampere.cloudnc.fi/fi-FI/content/480803/20539"
+    ]
+   }
+  ]
+ }
+}

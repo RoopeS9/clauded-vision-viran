@@ -1,0 +1,57 @@
+{
+ "unit_id": "mikkelin_ristiinan_paivakoti_6e70",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98f9b9109645d6813); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 94.1,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://mikkeli.cloudnc.fi/fi-FI/content/59233/15957"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://mikkeli.cloudnc.fi/fi-FI/content/59233/15957"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://mikkeli.cloudnc.fi/fi-FI/content/59233/15957"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://mikkeli.cloudnc.fi/fi-FI/content/59233/15957"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://mikkeli.cloudnc.fi/fi-FI/content/59233/15957"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://mikkeli.cloudnc.fi/fi-FI/content/59233/15957"
+    ]
+   }
+  ]
+ }
+}

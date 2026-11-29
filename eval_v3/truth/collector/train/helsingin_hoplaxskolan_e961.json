@@ -1,0 +1,65 @@
+{
+ "unit_id": "helsingin_hoplaxskolan_e961",
+ "label": "UNKNOWN",
+ "value_eur": "Approximately €391,000 (VAT 0%)",
+ "decided_on": "2024-09-12",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2024-008729",
+   "date": "2024-09-12",
+   "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Hoplaxskolanin Lokkalantien toimipisteen irtokalusteet seuraavien, Helsingin kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena: H029-21/HEL 2021-005362 / Oppilas- ja päiväkotikalusteet ja H066-20/HEL 2020-012513 / Toimisto- ja julkitilakalusteet",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf996df1ae76fd27237); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://paatokset.hel.fi/fi/asia/hel-2024-008729",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": false,
+  "seconds": 58.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-008729"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-008729"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-008729"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-008729"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/en/node/178511"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2024-008729"
+    ]
+   }
+  ]
+ }
+}

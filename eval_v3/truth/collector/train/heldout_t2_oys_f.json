@@ -1,0 +1,65 @@
+{
+ "unit_id": "heldout_t2_oys_f",
+ "label": "OPEN",
+ "value_eur": "644960.30",
+ "decided_on": "2024-09-04",
+ "evidence": [
+  {
+   "url": "https://tarjouspalvelu.fi/Julkiset/AvaaViesTied/e4c6bebe-1420-4b5c-9410-153800793e02?naytaSelaimessa=False",
+   "date": "2024-09-04",
+   "quote": "Määräaikaan 24.6.2024 12:00:00 mennessä saapui 10 tarjousta seuraavilta toimittajilta:",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9bd5be8d913eef714); raw answer OPEN, names_building yes; quote check: fetched https://tarjouspalvelu.fi/Julkiset/AvaaViesTied/e4c6bebe-1420-4b5c-9410-153800793e02?naytaSelaimessa=False",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": true,
+  "seconds": 64.4,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://tarjouspalvelu.fi/Julkiset/AvaaViesTied/e4c6bebe-1420-4b5c-9410-153800793e02?naytaSelaimessa=False"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://tarjouspalvelu.fi/Julkiset/AvaaViesTied/e4c6bebe-1420-4b5c-9410-153800793e02?naytaSelaimessa=False"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://tarjouspalvelu.fi/Julkiset/AvaaViesTied/e4c6bebe-1420-4b5c-9410-153800793e02?naytaSelaimessa=False"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://tarjouspalvelu.fi/Julkiset/AvaaViesTied/e4c6bebe-1420-4b5c-9410-153800793e02?naytaSelaimessa=False"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://tarjouspalvelu.fi/Julkiset/AvaaViesTied/e4c6bebe-1420-4b5c-9410-153800793e02?naytaSelaimessa=False"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://tarjouspalvelu.fi/Julkiset/AvaaViesTied/e4c6bebe-1420-4b5c-9410-153800793e02?naytaSelaimessa=False"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "unit_id": "helsingin_paivakoti_rusettipuisto_2b8b",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": "Approximately €150,000 for the total procurement, excluding VAT; a separate amount for Rusettipuisto is not stated.",
+ "decided_on": "2026-02-11",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/fi/asia/hel-2025-019848",
+   "date": "2026-02-11",
+   "quote": "Tarjouspyyntö lähetettiin kaikille puitesopimustoimittajille.",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98bf58d06b99e202f); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://paatokset.hel.fi/fi/asia/hel-2025-019848",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": true,
+  "seconds": 58.7,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-019848"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-019848"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-019848"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-019848"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-019848"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-019848"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "unit_id": "helsingin_aurinkolahden_peruskoulu_f29d",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9802111c9201fdeeb); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 107.0,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-008230/55a91982-1114-49fd-a303-69d58eecaaf6"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "low",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-008230/55a91982-1114-49fd-a303-69d58eecaaf6"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-008230/55a91982-1114-49fd-a303-69d58eecaaf6"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-008230/55a91982-1114-49fd-a303-69d58eecaaf6"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-008230/55a91982-1114-49fd-a303-69d58eecaaf6"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://paatokset.hel.fi/fi/asia/hel-2025-008230/55a91982-1114-49fd-a303-69d58eecaaf6"
+    ]
+   }
+  ]
+ }
+}

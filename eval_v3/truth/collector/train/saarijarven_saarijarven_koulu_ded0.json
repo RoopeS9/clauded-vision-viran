@@ -1,0 +1,67 @@
+{
+ "unit_id": "saarijarven_saarijarven_koulu_ded0",
+ "label": "UNKNOWN",
+ "value_eur": "680000 (forecast)",
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://saarijarvi.fi/wp-content/uploads/2025/06/Tilinpaatos-2024_KH-24.3.2025_tekniset-korjaukset-17.4.2025_ALLEKIRJOITETTU53.pdf",
+   "date": null,
+   "quote": "Muutos johtuu muuttuneista koulu- ja kulttuurikeskuksen rakentamisen ja irtaimistohankintojen leasing-vastuista.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b769db33a43533e3); raw answer LEASE_OR_LIFECYCLE, names_building yes; quote check: fetched https://saarijarvi.fi/wp-content/uploads/2025/06/Tilinpaatos-2024_KH-24.3.2025_tekniset-korjaukset-17.4.2025_ALLEKIRJOIT",
+ "collector": {
+  "raw_label": "LEASE_OR_LIFECYCLE",
+  "verified": false,
+  "seconds": 81.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://saarijarvi.fi/wp-content/uploads/2025/06/Tilinpaatos-2024_KH-24.3.2025_tekniset-korjaukset-17.4.2025_ALLEKIRJOITETTU53.pdf"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://saarijarvi.fi/wp-content/uploads/2022/12/Liite-2-Saarijarven-kaupungin-talousarvio-2023-ja-taloussuunnitelma-2024-2025.pdf"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://saarijarvi.fi/wp-content/uploads/2022/12/Liite-2-Saarijarven-kaupungin-talousarvio-2023-ja-taloussuunnitelma-2024-2025.pdf",
+     "https://saarijarvi.fi/wp-content/uploads/2025/06/Tilinpaatos-2024_KH-24.3.2025_tekniset-korjaukset-17.4.2025_ALLEKIRJOITETTU53.pdf"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://saarijarvi.fi/wp-content/uploads/2025/06/Tilinpaatos-2024_KH-24.3.2025_tekniset-korjaukset-17.4.2025_ALLEKIRJOITETTU53.pdf"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://saarijarvi.fi/wp-content/uploads/2022/12/Liite-2-Saarijarven-kaupungin-talousarvio-2023-ja-taloussuunnitelma-2024-2025.pdf",
+     "https://saarijarvi.fi/wp-content/uploads/2025/06/Tilinpaatos-2024_KH-24.3.2025_tekniset-korjaukset-17.4.2025_ALLEKIRJOITETTU53.pdf"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://saarijarvi.fi/wp-content/uploads/2022/12/Liite-2-Saarijarven-kaupungin-talousarvio-2023-ja-taloussuunnitelma-2024-2025.pdf"
+    ]
+   }
+  ]
+ }
+}

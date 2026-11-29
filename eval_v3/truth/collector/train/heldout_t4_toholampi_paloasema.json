@@ -1,0 +1,55 @@
+{
+ "unit_id": "heldout_t4_toholampi_paloasema",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b28e35e853d2218e); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 55.8,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://soite.fi/2025/05/23/toholammin-paloaseman-rakentaminen-alkaa-kesakuussa"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": []
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://soite.fi/2025/05/23/toholammin-paloaseman-rakentaminen-alkaa-kesakuussa"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://soite.fi/2025/05/23/toholammin-paloaseman-rakentaminen-alkaa-kesakuussa"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://soite.fi/2025/05/23/toholammin-paloaseman-rakentaminen-alkaa-kesakuussa"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://soite.fi/2025/05/23/toholammin-paloaseman-rakentaminen-alkaa-kesakuussa"
+    ]
+   }
+  ]
+ }
+}

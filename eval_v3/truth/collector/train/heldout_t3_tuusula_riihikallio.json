@@ -1,0 +1,69 @@
+{
+ "unit_id": "heldout_t3_tuusula_riihikallio",
+ "label": "UNKNOWN",
+ "value_eur": "The decisions list comparison prices, not a final contract total: school furniture €370,996.38; preschool furniture €9,424.00; premises and dining furniture €198,171.51.",
+ "decided_on": "2025-02-25",
+ "evidence": [
+  {
+   "url": "https://tuusula.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_sivistyslautakunta/Kokous_2522025/Riihikallion_kampuksen_koulukalusteiden_(71894)",
+   "date": "2025-02-25",
+   "quote": "Tuusulan kunta toteutti Päiväkoti- ja koulukalusteet 2021‒2025 (DPS) dynaamisen hankintajärjestelmän sisäisen kilpailutuksen koskien Riihikallion ja Rykmentinpuiston kampusten kalusteiden hankintaa.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a730d3b208a889da); raw answer DPS, names_building yes; quote check: fetched https://tuusula.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_sivistyslautakunta/Kokous_2522025/Riihikallion_kampuksen_kouluk",
+ "collector": {
+  "raw_label": "DPS",
+  "verified": false,
+  "seconds": 74.0,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://tuusula.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_sivistyslautakunta/Kokous_2522025/Riihikallion_kampuksen_koulukalusteiden_(71894)"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://tuusula.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_sivistyslautakunta/Kokous_2522025/Riihikallion_kampuksen_koulukalusteiden_(71894)"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://tuusula.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_sivistyslautakunta/Kokous_2522025/Riihikallion_kampuksen_koulukalusteiden_(71894)",
+     "https://tuusula.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_sivistyslautakunta/Kokous_2522025/Riihikallion_kampuksen_esikoulukalusteid(71890)",
+     "https://tuusula.cloudnc.fi/fi-FI/content/71892/21117"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://tuusula.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_sivistyslautakunta/Kokous_2522025/Riihikallion_kampuksen_koulukalusteiden_(71894)"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://tuusula.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_sivistyslautakunta/Kokous_2522025/Riihikallion_kampuksen_koulukalusteiden_(71894)"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://tuusula.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_sivistyslautakunta/Kokous_2522025/Riihikallion_kampuksen_koulukalusteiden_(71894)",
+     "https://tuusula.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_sivistyslautakunta/Kokous_2522025/Riihikallion_kampuksen_esikoulukalusteid(71890)",
+     "https://tuusula.cloudnc.fi/fi-FI/content/71892/21117"
+    ]
+   }
+  ]
+ }
+}

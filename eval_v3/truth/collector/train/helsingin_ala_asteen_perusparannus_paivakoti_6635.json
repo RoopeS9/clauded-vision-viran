@@ -1,0 +1,63 @@
+{
+ "unit_id": "helsingin_ala_asteen_perusparannus_paivakoti_6635",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf981257e8d9d09f0d4); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 153.2,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "low",
+    "urls": [
+     "https://paatokset.hel.fi/en/case/hel-2025-010808/a059fd8c-6043-4113-8d31-b2d96c06d396",
+     "https://paatokset.hel.fi/fi/asia/hel-2026-004017/15d9bab9-5b2a-c8f2-840e-9d665eb00000"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "low",
+    "urls": [
+     "https://paatokset.hel.fi/en/case/hel-2025-010808/a059fd8c-6043-4113-8d31-b2d96c06d396",
+     "https://paatokset.hel.fi/fi/asia/hel-2026-004017/15d9bab9-5b2a-c8f2-840e-9d665eb00000"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "low",
+    "urls": [
+     "https://paatokset.hel.fi/en/case/hel-2025-010808/a059fd8c-6043-4113-8d31-b2d96c06d396",
+     "https://paatokset.hel.fi/fi/asia/hel-2026-004017/15d9bab9-5b2a-c8f2-840e-9d665eb00000"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "low",
+    "urls": [
+     "https://paatokset.hel.fi/en/case/hel-2025-010808/a059fd8c-6043-4113-8d31-b2d96c06d396",
+     "https://paatokset.hel.fi/fi/asia/hel-2026-004017/15d9bab9-5b2a-c8f2-840e-9d665eb00000"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "low",
+    "urls": [
+     "https://paatokset.hel.fi/en/case/hel-2025-010808/a059fd8c-6043-4113-8d31-b2d96c06d396",
+     "https://paatokset.hel.fi/fi/asia/hel-2026-004017/15d9bab9-5b2a-c8f2-840e-9d665eb00000"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://paatokset.hel.fi/en/case/hel-2025-010808/a059fd8c-6043-4113-8d31-b2d96c06d396",
+     "https://paatokset.hel.fi/fi/asia/hel-2026-004017/15d9bab9-5b2a-c8f2-840e-9d665eb00000"
+    ]
+   }
+  ]
+ }
+}

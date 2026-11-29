@@ -1,0 +1,67 @@
+{
+ "unit_id": "heldout_t4_lappeenranta_paakirjasto",
+ "label": "OPEN",
+ "value_eur": null,
+ "decided_on": "2025-02-28",
+ "evidence": [
+  {
+   "url": "https://fi.openprocurements.com/tender/2025-lappeenrannan-paakirjaston-kirjahyllyjen-hankinta-toinen-kilpailutus/",
+   "date": "2025-02-28",
+   "quote": "Lappeenrannan kaupungin pääkirjasto pyytää tarjouksia Lappeenrannan pääkirjaston kirjahyllyistä.",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9850e9342236568e4); raw answer OPEN, names_building yes; quote check: fetched https://fi.openprocurements.com/tender/2025-lappeenrannan-paakirjaston-kirjahyllyjen-hankinta-toinen-kilpailutus/",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": true,
+  "seconds": 88.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2025-lappeenrannan-paakirjaston-kirjahyllyjen-hankinta-toinen-kilpailutus/"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2025-lappeenrannan-paakirjaston-kirjahyllyjen-hankinta-toinen-kilpailutus/"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2025-lappeenrannan-paakirjaston-kirjahyllyjen-hankinta-toinen-kilpailutus/",
+     "https://www.kirjastot.fi/sites/default/files/content/Lappeenrannan%20p%C3%A4%C3%A4kirjaston%20korjaushanke%20Huuhtanen%20YKN220426.pdf"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2025-lappeenrannan-paakirjaston-kirjahyllyjen-hankinta-toinen-kilpailutus/"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://tenderimpulse.com/government-tenders/finland/finland-bookcases-lappeenrannan-pkirjaston-kirjahyllyjen-hankinta-toinen-kilpail-7217042"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://fi.openprocurements.com/tender/2025-lappeenrannan-paakirjaston-kirjahyllyjen-hankinta-toinen-kilpailutus/",
+     "https://tenderimpulse.com/government-tenders/finland/finland-bookcases-lappeenrannan-pkirjaston-kirjahyllyjen-hankinta-toinen-kilpail-7217042"
+    ]
+   }
+  ]
+ }
+}

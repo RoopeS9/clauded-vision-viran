@@ -1,0 +1,65 @@
+{
+ "unit_id": "helsingin_stadin_ammattiopisto_5cf1",
+ "label": "FRAMEWORK_CALL_OFF",
+ "value_eur": "2,279,000",
+ "decided_on": "2025-05-27",
+ "evidence": [
+  {
+   "url": "https://paatokset.hel.fi/en/case/hel-2025-002171/2e0a1c06-ca1b-4753-8ece-95ab582a7252",
+   "date": "2025-05-27",
+   "quote": "Kasvatuksen ja koulutuksen toimiala kilpailutti Stadin ammattiopiston, Roihupellon kampuksen irtokalusteet seuraavien, Helsingin kaupunginkanslian tekemien puitejärjestelyjen sisäisenä kevennettynä kilpailutuksena: H018-24/HEL 2024-002789 Toimisto- ja julkitilakalusteet ja/tai H029-21/HEL 2021-005362 Oppilas- ja päiväkotikalusteet",
+   "opened": true,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9998d92d6c96418cb); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://paatokset.hel.fi/en/case/hel-2025-002171/2e0a1c06-ca1b-4753-8ece-95ab582a7252",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": true,
+  "seconds": 64.7,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/en/case/hel-2025-002171/2e0a1c06-ca1b-4753-8ece-95ab582a7252"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/en/case/hel-2025-002171/2e0a1c06-ca1b-4753-8ece-95ab582a7252"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/en/case/hel-2025-002171/2e0a1c06-ca1b-4753-8ece-95ab582a7252"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/en/case/hel-2025-002171/2e0a1c06-ca1b-4753-8ece-95ab582a7252"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/en/case/hel-2025-002171/2e0a1c06-ca1b-4753-8ece-95ab582a7252"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://paatokset.hel.fi/en/case/hel-2025-002171/2e0a1c06-ca1b-4753-8ece-95ab582a7252"
+    ]
+   }
+  ]
+ }
+}

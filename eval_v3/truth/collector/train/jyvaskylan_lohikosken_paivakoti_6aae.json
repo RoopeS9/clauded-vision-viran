@@ -1,0 +1,58 @@
+{
+ "unit_id": "jyvaskylan_lohikosken_paivakoti_6aae",
+ "label": "UNKNOWN",
+ "value_eur": "390000",
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98b6bc32cdd10a007); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 60.3,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7B30b34c95-a688-4671-ab1d-010628842e2a%7D/44461"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7B30b34c95-a688-4671-ab1d-010628842e2a%7D/44461"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7B30b34c95-a688-4671-ab1d-010628842e2a%7D/44461",
+     "https://www.mercell.com/fi-fi/hankinta/218761852/tipa--lohikosken-paivakoti-rakennusurakka-hankinta.aspx"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7B30b34c95-a688-4671-ab1d-010628842e2a%7D/44461"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7B30b34c95-a688-4671-ab1d-010628842e2a%7D/44461"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://jyvaskyla.cloudnc.fi/download/noname/%7B30b34c95-a688-4671-ab1d-010628842e2a%7D/44461"
+    ]
+   }
+  ]
+ }
+}

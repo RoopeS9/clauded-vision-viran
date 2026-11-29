@@ -1,0 +1,66 @@
+{
+ "unit_id": "heldout_t1_tampere_lamminpaa",
+ "label": "UNKNOWN",
+ "value_eur": "140000 (approximately; VAT 0%)",
+ "decided_on": "2025-03-19",
+ "evidence": [
+  {
+   "url": "https://tampere.cloudnc.fi/fi-FI/content/425715/20539",
+   "date": "2025-03-19",
+   "quote": "Tuomi Logistiikka Oy pyysi Tampereen kaupungin perusopetuksen palveluryhmän toimeksiannosta tarjouksia Lamminpään koulun oppimistilojen kalusteista minikilpailutuksena.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9bc1c385a165d513c); raw answer FRAMEWORK_CALL_OFF, names_building yes; quote check: fetched https://tampere.cloudnc.fi/fi-FI/Viranhaltijat/Perusopetusjohtaja/Lamminpaan_koulun_oppimiskalusteiden_han(425715)",
+ "collector": {
+  "raw_label": "FRAMEWORK_CALL_OFF",
+  "verified": false,
+  "seconds": 102.7,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/download/noname/%7B34cecff6-c2f6-4eca-9891-c2f60135003c%7D/9319484"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/425715/20539",
+     "https://tampere.cloudnc.fi/download/noname/%7B0288d942-f56a-4766-b766-a752f039b406%7D/10202469"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/download/noname/%7B34cecff6-c2f6-4eca-9891-c2f60135003c%7D/9319484"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/425715/20539"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/425715/20539"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "high",
+    "urls": [
+     "https://tampere.cloudnc.fi/fi-FI/content/425715/20539"
+    ]
+   }
+  ]
+ }
+}

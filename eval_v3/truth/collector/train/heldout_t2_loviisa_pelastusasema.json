@@ -1,0 +1,66 @@
+{
+ "unit_id": "heldout_t2_loviisa_pelastusasema",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [
+  {
+   "url": "https://cdn.hankintailmoitukset.fi/public-attachments/adab00d7-0041-4ca3-0d8f-08dbc9c099ef",
+   "date": null,
+   "quote": "Tilaajan erillishankintana esimerkiksi AV-laitteistot ja irtokalusteet.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b04e739193267aa3); raw answer USER_BOUGHT, names_building yes; quote check: fetched https://cdn.hankintailmoitukset.fi/public-attachments/adab00d7-0041-4ca3-0d8f-08dbc9c099ef",
+ "collector": {
+  "raw_label": "USER_BOUGHT",
+  "verified": false,
+  "seconds": 104.8,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/adab00d7-0041-4ca3-0d8f-08dbc9c099ef"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/adab00d7-0041-4ca3-0d8f-08dbc9c099ef"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/b09d67c7-1d5c-45a4-0d91-08dbc9c099ef",
+     "https://cdn.hankintailmoitukset.fi/public-attachments/adab00d7-0041-4ca3-0d8f-08dbc9c099ef"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/adab00d7-0041-4ca3-0d8f-08dbc9c099ef"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/adab00d7-0041-4ca3-0d8f-08dbc9c099ef"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://cdn.hankintailmoitukset.fi/public-attachments/adab00d7-0041-4ca3-0d8f-08dbc9c099ef"
+    ]
+   }
+  ]
+ }
+}

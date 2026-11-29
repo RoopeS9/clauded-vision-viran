@@ -1,0 +1,65 @@
+{
+ "unit_id": "heldout_t4_vanha_vaasan_sairaala",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": "2025-10-23",
+ "evidence": [
+  {
+   "url": "https://app.cobrief.com/procurements/vanhan-vaasan-sairaala-luokka-1-toimitilakaluste-2025-10-23-396326",
+   "date": "2025-10-23",
+   "quote": "Vanhan Vaasan sairaala - Luokka 1 Toimitilakalusteet 2021–2025 (DPS)",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9bf2c94b3fb691563); raw answer DPS, names_building yes; quote check: fetched https://app.cobrief.com/procurements/vanhan-vaasan-sairaala-luokka-1-toimitilakaluste-2025-10-23-396326",
+ "collector": {
+  "raw_label": "DPS",
+  "verified": false,
+  "seconds": 78.5,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://app.cobrief.com/procurements/vanhan-vaasan-sairaala-luokka-1-toimitilakaluste-2025-10-23-396326"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://app.cobrief.com/procurements/vanhan-vaasan-sairaala-luokka-1-toimitilakaluste-2025-10-23-396326"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://app.cobrief.com/procurements/vanhan-vaasan-sairaala-luokka-1-toimitilakaluste-2025-10-23-396326"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://app.cobrief.com/procurements/vanhan-vaasan-sairaala-luokka-1-toimitilakaluste-2025-10-23-396326"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://app.cobrief.com/procurements/vanhan-vaasan-sairaala-luokka-1-toimitilakaluste-2025-10-23-396326"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "low",
+    "urls": [
+     "https://app.cobrief.com/procurements/vanhan-vaasan-sairaala-luokka-1-toimitilakaluste-2025-10-23-396326"
+    ]
+   }
+  ]
+ }
+}

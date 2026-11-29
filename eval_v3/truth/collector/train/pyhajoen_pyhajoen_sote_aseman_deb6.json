@@ -1,0 +1,62 @@
+{
+ "unit_id": "pyhajoen_pyhajoen_sote_aseman_deb6",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf99ab4a32b83f64197); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 100.8,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/107043/notice/155177/details",
+     "https://pyhajokidev.jict.fi/sites/pyhajoki.fi/files/tiedostot/A2%20Tilinp%C3%A4%C3%A4t%C3%B6s%202025%20Pyh%C3%A4joen%20kunta.pdf"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/107043/notice/155177/details"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/107043/notice/155177/details",
+     "https://pyhajokidev.jict.fi/sites/pyhajoki.fi/files/tiedostot/A2%20Tilinp%C3%A4%C3%A4t%C3%B6s%202025%20Pyh%C3%A4joen%20kunta.pdf"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/107043/notice/155177/details",
+     "https://pyhajokidev.jict.fi/sites/pyhajoki.fi/files/tiedostot/A2%20Tilinp%C3%A4%C3%A4t%C3%B6s%202025%20Pyh%C3%A4joen%20kunta.pdf"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/107043/notice/155177/details",
+     "https://pyhajokidev.jict.fi/sites/pyhajoki.fi/files/tiedostot/A2%20Tilinp%C3%A4%C3%A4t%C3%B6s%202025%20Pyh%C3%A4joen%20kunta.pdf"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/en/public/procurement/107043/notice/155177/details",
+     "https://pyhajokidev.jict.fi/sites/pyhajoki.fi/files/tiedostot/A2%20Tilinp%C3%A4%C3%A4t%C3%B6s%202025%20Pyh%C3%A4joen%20kunta.pdf"
+    ]
+   }
+  ]
+ }
+}

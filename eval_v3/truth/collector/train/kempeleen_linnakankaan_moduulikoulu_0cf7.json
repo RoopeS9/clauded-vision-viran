@@ -1,0 +1,63 @@
+{
+ "unit_id": "kempeleen_linnakankaan_moduulikoulu_0cf7",
+ "label": "UNKNOWN",
+ "value_eur": null,
+ "decided_on": null,
+ "evidence": [],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf98e1be51762b9467b); raw answer UNKNOWN, names_building no; quote check: no quote",
+ "collector": {
+  "raw_label": "UNKNOWN",
+  "verified": false,
+  "seconds": 107.6,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_2722023/Linnakankaan_moduulikoulun_tarjoajien_va(19935)",
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/81041/notice/117637/overview"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_2722023/Linnakankaan_moduulikoulun_tarjoajien_va(19935)",
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/81041/notice/117637/overview"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_2722023/Linnakankaan_moduulikoulun_tarjoajien_va(19935)",
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/81041/notice/117637/overview"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_2722023/Linnakankaan_moduulikoulun_tarjoajien_va(19935)",
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/81041/notice/117637/overview"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_2722023/Linnakankaan_moduulikoulun_tarjoajien_va(19935)",
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/81041/notice/117637/overview"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://kempele.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_2722023/Linnakankaan_moduulikoulun_tarjoajien_va(19935)",
+     "https://www.hankintailmoitukset.fi/fi/public/procurement/81041/notice/117637/overview"
+    ]
+   }
+  ]
+ }
+}

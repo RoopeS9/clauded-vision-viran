@@ -1,0 +1,66 @@
+{
+ "unit_id": "merijarven_koivupuhdon_koulu_a7ee",
+ "label": "UNKNOWN",
+ "value_eur": "125,000 EUR (reported contract value)",
+ "decided_on": "2026-08-07",
+ "evidence": [
+  {
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/54328/details",
+   "date": "2026-08-07",
+   "quote": "Irtokalustehankinta toteutetaan varhaisen vaiheen osallistavana käänteisenä kilpailutuksena, jolloin kustannustaso on lukittu etukäteen ja kalustetoimittajan valintaperusteena tarjoajien joukosta ovat etukäteen määritellyt hankintakriteerit.",
+   "opened": false,
+   "source_type": "collector"
+  }
+ ],
+ "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9a816f6a1b3ccb09c); raw answer OPEN, names_building yes; quote check: fetch failed: HTTPError: HTTP Error 404: Not Found",
+ "collector": {
+  "raw_label": "OPEN",
+  "verified": false,
+  "seconds": 65.0,
+  "basis": [
+   {
+    "field": "quote",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/54328/details"
+    ]
+   },
+   {
+    "field": "names_building",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/54328/details"
+    ]
+   },
+   {
+    "field": "route",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/54328/details"
+    ]
+   },
+   {
+    "field": "source_url",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/54328/details"
+    ]
+   },
+   {
+    "field": "decided_on",
+    "confidence": "high",
+    "urls": [
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/54328/details"
+    ]
+   },
+   {
+    "field": "value_eur",
+    "confidence": "medium",
+    "urls": [
+     "https://kuntamonitori.fi/en/procurement-result/merijarvi-koivupuhdon-koulun-irtokalustehankinta-merijarvi-ef-54328",
+     "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/45389"
+    ]
+   }
+  ]
+ }
+}
