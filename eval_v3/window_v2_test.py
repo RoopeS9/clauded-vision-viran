@@ -84,7 +84,7 @@ def main() -> int:
     purchases = []
     for f in ("results_dev.json", "results_test.json"):
         d = json.load(open(os.path.join(ROOT, "route_test", f)))
-        purchases += next(v for v in d.values() if isinstance(v, list)) if isinstance(d, dict) else d
+        purchases += d["rows"] if isinstance(d, dict) else d
     fitted = fitted_keys()
     units, excluded = [], []
     for p in purchases:
