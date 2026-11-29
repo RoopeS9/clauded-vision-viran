@@ -57,14 +57,14 @@ Every line: the plain sentence, n, frozen test or development number, where the 
 | Forecasts (`forecasts/`) | 5 | quote URL + snapshot + Hilma/TED queries | quote in saved page and live page; same-day search | 5 of 5 quotes found in both; none published yet | a club call-off is usually never published, so "not out yet" can't be proven for club orders |
 
 ## Scale, measured
-| For one new industry or country | Today |
-|---|---|
-| What a person types | a playbook YAML (product codes, building types, ~30 lines: `industries/*.yaml`) and one question template for the evidence finder (~10 lines) |
-| What runs with no person | TED/Hilma pull of building awards and later calls, name matching, window calibration, frozen exam, evidence finder with quote check |
-| Wall clock | TED builder: 1,928 building awards in 20 EU/EEA countries + 18,419 later calls in under 30 min; evidence finder: ~10 min per 100 buildings (16 in parallel) |
-| Cost | TED and Hilma: free; evidence finder: $0.01 per building (Parallel Task "base", docs.parallel.ai/getting-started/pricing); live page: Claude search + extraction per run |
-| Hand steps | a 30-pair precision check per matcher; reading the flagged quotes the checker can't verify (≈ 2 in 3 for Finnish municipal sites behind scripts or PDFs) |
-| What breaks at 1,000 clients | Hilma rate limits (429; retry + disk cache in place); TED API paging limits; account usage limits on agents (hit once tonight); quote check on script-rendered pages; Parallel run cost ($10 per 1,000 buildings per question) |
+| For one new industry or country | Today | Measured once: Polish hospital equipment from grant lists (29 Nov) |
+|---|---|---|
+| What a person types | a playbook YAML (product codes, building types, ~30 lines: `industries/*.yaml`) and one question template for the evidence finder (~10 lines) | 14 lines of scoring rule (`forecasts/money_poland/RULE.md`), an 11-line table of hospital names in TED's word forms, one row pattern for the list PDFs; no playbook edit |
+| What runs with no person | TED/Hilma pull of building awards and later calls, name matching, window calibration, frozen exam, evidence finder with quote check | finding the lists (1 web search), fetching and parsing 6 list PDFs, the funded-row diff, 63 TED queries, the cache match |
+| Wall clock | TED builder: 1,928 building awards in 20 EU/EEA countries + 18,419 later calls in under 30 min; evidence finder: ~10 min per 100 buildings (16 in parallel) | about 5 minutes from request to result (git and message timestamps, 01:55–02:00 UTC) |
+| Cost | TED and Hilma: free; evidence finder: $0.01 per building (Parallel Task "base", docs.parallel.ai/getting-started/pricing); live page: Claude search + extraction per run | one web search (≈ $0.005); TED free; no evidence-finder runs |
+| Hand steps | a 30-pair precision check per matcher; reading the flagged quotes the checker can't verify (about half: 28 of 55 answers verified after the quote-check fix; the rest sit on script-rendered or PDF pages) | writing hospital names in their inflected forms (TED matches whole words: the first pass with stems gave false zeros, fixed before reporting); judging which programme calls were cardiology; deciding to publish no card |
+| What breaks at 1,000 clients | Hilma rate limits (429; retry + disk cache in place); TED API paging limits; account usage limits on agents (hit once tonight); quote check on script-rendered pages; Parallel run cost ($10 per 1,000 buildings per question) | what didn't transfer from Finland: no national business-ID lookup (names only); the cardiology lists print no application number; Poland's national portal (below EU thresholds) not searched; no club check outside Finland |
 
 ## Forecasts for the pitch (not published yet)
 `forecasts/FORECASTS.md` (committed 29 Nov 03:05 Helsinki, `2a4879f`): Halkokari (Kokkola), Tays child psychiatry (Pirkanmaa),

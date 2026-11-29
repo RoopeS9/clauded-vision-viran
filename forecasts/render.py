@@ -34,6 +34,33 @@ def v2(c):
     return d - dt.timedelta(days=round(12 * 30.44)), d
 
 
+def club_parts(cov):
+    m = re.search(r"(?:Covered by|Possible:) (.+?)'s (dynamic purchasing system|framework) \"(.+?)\"", cov or "")
+    hold = re.search(r"holders (.+?)(?:\.|$)", cov or "")
+    return (m.group(1), m.group(2), m.group(3)) if m else (None, None, None), (hold.group(1) if hold else None)
+
+
+def this_week(c):
+    door = c["route_frozen_v3"]
+    (owner, kind, title), holders = club_parts(c["coverage"])
+    a = v2(c)[0].strftime("%-d %b %Y")
+    if door == "DPS" and owner:
+        return (f"join {owner}'s DPS \"{title}\" now if you are not in it (a DPS takes new suppliers at any time), then watch Hilma for "
+                f"{c['buyer']}'s call-off from {a}; have references for this kind of building ready.")
+    if door == "FRAMEWORK_CALL_OFF" and owner:
+        extra = (" Ask Monetra whether it will use its option years (the first term ends 30 Nov 2026)." if "Monetra" in owner else "")
+        exp = re.search(r"expires (\d{4}-\d{2}-\d{2})", c["coverage"] or "")
+        if exp and not extra and dt.date.fromisoformat(exp.group(1)) < v2(c)[0]:
+            extra = (f" This framework's current term ends {fmt(exp.group(1))}, before the window opens: watch for its renewal or "
+                     f"successor call and be ready to bid in it.")
+        who = (f"If you hold {owner}'s framework \"{title}\", tell {c['buyer']} now that you can deliver for this building. If you don't, "
+               f"approach a holder ({holders}) as a partner or subcontractor." if holders and holders != "not published" else
+               f"If you hold {owner}'s framework \"{title}\", tell {c['buyer']} now that you can deliver for this building. If you don't, "
+               f"ask {owner} for the holder list and approach one as a partner.")
+        return who + extra
+    return (f"put {c['buyer']} on your tender watch and prepare references; its own call should come from {a}.")
+
+
 def light2(c):
     a, b = v2(c); today = dt.date.fromisoformat(c["made_on"])
     return "red" if today > b else "green" if (a - today).days <= round(6 * 30.44) else "yellow"
@@ -84,6 +111,7 @@ def main():
                 f"- **Which door:** frozen route rule (v2): {ROUTE_WORDS.get(c['route_frozen_v2'], c['route_frozen_v2'])}; frozen v3: "
                 f"{ROUTE_WORDS.get(c['route_frozen_v3'], c['route_frozen_v3'])} ({c['route_v3_why']}).",
                 f"- **What you will see:** {SEE.get(door, 'unclear.')}",
+                f"- **What a supplier does this week:** {this_week(c)}",
                 f"- **Who can sell:** {cov}",
                 f"- **Not out yet:** checked {s['run_at_utc']} UTC. Hilma: {s['hilma']['n']} furniture notices by {', '.join(c['business_ids'])} "
                 f"since {s['hilma']['query'].split('published ')[-1]}; TED: {ted_n} CPV 39 notices with the buyer's name since then, "
