@@ -1,0 +1,114 @@
+{
+ "checked": "2026-11-29 ~05:00 Helsinki",
+ "method": "Hilma full-text search, all buyers, notices published since 2025-01-01",
+ "results": {
+  "H2Go Invest (Oulu, hydrogen refuelling station)": [
+   {
+    "date": "2026-06-10",
+    "type": "ContractNotices",
+    "number": "2026-051165",
+    "buyer": "",
+    "title": ""
+   },
+   {
+    "date": "2026-08-16",
+    "type": "ContractAwardNotices",
+    "number": "2026-054905",
+    "buyer": "",
+    "title": ""
+   },
+   {
+    "date": "2026-08-22",
+    "type": "ContractNotices",
+    "number": "2026-055289",
+    "buyer": "",
+    "title": ""
+   }
+  ],
+  "SYLI cancer lab (UEF)": [],
+  "KiertoBIO (UEF, Luke, Karelia)": [],
+  "Teknologia kehittyy – investoinnit (KAMK)": [
+   {
+    "date": "2025-02-28",
+    "type": "PriorInformationNotices",
+    "number": "2025-154384",
+    "buyer": "Helsingin kaupunki",
+    "title": "Tietopyyntö: Henkilöturvajärjestelmät sekä niihin liittyvät palvelut -hankinta, kutsu markkinavuoropuheluun"
+   },
+   {
+    "date": "2025-10-07",
+    "type": "ContractNotices",
+    "number": "2025-031466",
+    "buyer": "Kajaanin kaupunki",
+    "title": "KAO Cobottihitsausaseman hankinta"
+   },
+   {
+    "date": "2025-11-23",
+    "type": "ContractNotices",
+    "number": "2025-034720",
+    "buyer": "Kajaanin Ammattikorkeakoulu Oy",
+    "title": "PIENHANKINTA/Liikkeenvahvistuskamera kunnonvalvonnan opetukseen"
+   },
+   {
+    "date": "2026-02-03",
+    "type": "ContractAwardNotices",
+    "number": "2026-039944",
+    "buyer": "Kajaanin kaupunki",
+    "title": "KAO Cobottihitsausaseman hankinta"
+   },
+   {
+    "date": "2026-04-20",
+    "type": "ContractAwardNotices",
+    "number": "2026-046824",
+    "buyer": "Kajaanin kaupunki",
+    "title": "Teknologia kehittyy –  Metallialan investointihanke, Sisäinen kilpailutus (DPS)"
+   }
+  ],
+  "AMPEERI (Oulu)": [],
+  "MAGICS (Aalto)": [],
+  "SYLI instruments at UEF (business ID 2285733-9), since 2024-11-01": [
+   {
+    "date": "2024-11-26",
+    "type": "ContractNotices",
+    "number": "2024-151290",
+    "title": "An automated pipetting system"
+   },
+   {
+    "date": "2025-07-03",
+    "type": "ContractNotices",
+    "number": "2025-158829",
+    "title": "Identification, isolation, and enumeration of circulating tumor cells (CTCs) from a simple blood test."
+   },
+   {
+    "date": "2025-10-01",
+    "type": "ContractNotices",
+    "number": "2025-030940",
+    "title": "Laboratoriotarvikkeiden ja -kemikaalien puitejärjestely"
+   },
+   {
+    "date": "2025-10-17",
+    "type": "ContractNotices",
+    "number": "2025-032247",
+    "title": ""
+   },
+   {
+    "date": "2026-01-25",
+    "type": "ContractAwardNotices",
+    "number": "2026-038927",
+    "title": "Laboratoriotarvikkeiden ja -kemikaalien puitejärjestely"
+   },
+   {
+    "date": "2026-03-12",
+    "type": "ContractNotices",
+    "number": "2026-043489",
+    "title": ""
+   },
+   {
+    "date": "2026-04-27",
+    "type": "ContractNotices",
+    "number": "2026-047614",
+    "title": ""
+   }
+  ]
+ }
+}
