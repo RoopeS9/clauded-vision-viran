@@ -1,0 +1,668 @@
+[
+ {
+  "content": {
+   "end_date": "2027-12-31",
+   "source_type": "beneficiary_news",
+   "quote": "The BioParts project started in May 2025 and will continue until the end of 2027.",
+   "budget_eur": "994700",
+   "decision_date": "",
+   "source_url": "https://ouluhealth.fi/biocenter-oulu-launched-a-bioparts-eakr-project/",
+   "found": "yes",
+   "programme": "European Regional Development Fund (ERDF/EAKR), Innovation and skills – FI – ERDF/ESF+/JTF",
+   "beneficiary": "University of Oulu (Biocenter Oulu)",
+   "project_title": "BioParts - Research infrastructure for the characterization of biological nanoparticles",
+   "start_date": "2025-05-01",
+   "date_kind": "start"
+  },
+  "basis": [
+   {
+    "field": "end_date",
+    "citations": [
+     {
+      "title": "Bioparts Biologisten Nanopartikkelien Karakterisoimisen Infrastruktuuri",
+      "url": "https://www.oulu.fi/fi/projektit/bioparts-biologisten-nanopartikkelien-karakterisoimisen-infrastruktuuri",
+      "excerpts": [
+       "Projektin kesto 01\\.05.2025 \\- 31\\.12.2027"
+      ]
+     },
+     {
+      "title": "BioParts – Research infrastructure for the characterization of biological nanoparticles, investment project | Kohesio",
+      "url": "https://kohesio.ec.europa.eu/en/projects/Q7437517",
+      "excerpts": [
+       "Start date: 30 April 2025\n\nEnd date: 29 September 2027\n\nfunding\n\nFund: European Regional Development Fund (ERDF)\n\nTotal budget: 994 700,00 €\n\nEU contribution: 596 820,00 € (60%)\n\nprogramme"
+      ]
+     }
+    ],
+    "reasoning": "The University of Oulu project page gives the duration as 1 May 2025 to 31 December 2027. The Kohesio investment-project record lists a different end date, 29 September 2027, so this answer follows the University’s duration listing for the named project.",
+    "confidence": "medium"
+   },
+   {
+    "field": "source_type",
+    "citations": [
+     {
+      "title": "Biocenter Oulu launched a BioParts ERDF project - OuluHealth",
+      "url": "https://ouluhealth.fi/biocenter-oulu-launched-a-bioparts-eakr-project/",
+      "excerpts": [
+       "Siirry sisältöön\n\nSearch for:\n\nClose search\n\n10\\.9.2025\n\n# Bio­cen­ter Oulu launched a BioParts ERDF project\n\nUni­ver­si­ty of Oulu Bio­cen­ter Oulu’s research infra­struc­ture ser­vices relat­ed to bio­mol­e­cules: struc­tur­al biol­o­gy, pro­tein analy­sis and bio­com­put­ing, have launched a BioParts project fund­ed by the Euro­pean Region­al Devel­op­ment Fund. The project aims to cre­ate a mul­ti­dis­ci­pli­nary research and devel­op­ment plat­form for the stud­ies of bio­log­i­cal",
+       "The BioParts project focus­es on enhanc­ing ser­vices for char­ac­ter­iz­ing the struc­tur­al prop­er­ties, behav­ior, and dynam­ics of bio­log­i­cal nanopar­ti­cles, includ­ing macro­mol­e­c­u­lar",
+       "The BioParts project start­ed in May 2025 and will con­tin­ue until the end of 2027. To ini­ti­ate com­mu­ni­ca­tion with the local com­mu­ni­ty, we will par­tic­i­pate in the Uni­ver­si­ty Busi­ness"
+      ]
+     }
+    ],
+    "reasoning": "The cited page is a public announcement about Biocenter Oulu launching the BioParts project and reports its start and duration; it is classified as beneficiary news.",
+    "confidence": "medium"
+   },
+   {
+    "field": "quote",
+    "citations": [
+     {
+      "title": "Biocenter Oulu launched a BioParts ERDF project - OuluHealth",
+      "url": "https://ouluhealth.fi/biocenter-oulu-launched-a-bioparts-eakr-project/",
+      "excerpts": [
+       "The BioParts project start­ed in May 2025 and will con­tin­ue until the end of 2027. To ini­ti­ate com­mu­ni­ca­tion with the local com­mu­ni­ty, we will par­tic­i­pate in the Uni­ver­si­ty Busi­ness"
+      ]
+     }
+    ],
+    "reasoning": "The sentence directly names BioParts and states that the project started in May 2025 and would continue through the end of 2027.",
+    "confidence": "high"
+   },
+   {
+    "field": "budget_eur",
+    "citations": [
+     {
+      "title": "BioParts – Research infrastructure for the characterization of biological nanoparticles, investment project | Kohesio",
+      "url": "https://kohesio.ec.europa.eu/en/projects/Q7437517",
+      "excerpts": [
+       "Start date: 30 April 2025\n\nEnd date: 29 September 2027\n\nfunding\n\nFund: European Regional Development Fund (ERDF)\n\nTotal budget: 994 700,00 €\n\nEU contribution: 596 820,00 € (60%)\n\nprogramme"
+      ]
+     }
+    ],
+    "reasoning": "The Kohesio record states a total budget of €994,700 for the BioParts investment project.",
+    "confidence": "high"
+   },
+   {
+    "field": "decision_date",
+    "citations": [
+     {
+      "title": "Bioparts Biologisten Nanopartikkelien Karakterisoimisen Infrastruktuuri",
+      "url": "https://www.oulu.fi/fi/projektit/bioparts-biologisten-nanopartikkelien-karakterisoimisen-infrastruktuuri",
+      "excerpts": [
+       "Projektin tiedot Projektin kesto 01\\.05.2025 \\- 31\\.12.2027"
+      ]
+     },
+     {
+      "title": "Biocenter Oulu launched a BioParts ERDF project - OuluHealth",
+      "url": "https://ouluhealth.fi/biocenter-oulu-launched-a-bioparts-eakr-project/",
+      "excerpts": [
+       "The BioParts project start­ed in May 2025 and will con­tin­ue until the end of 2027. To ini­ti­ate com­mu­ni­ca­tion with the local com­mu­ni­ty, we will par­tic­i­pate in the Uni­ver­si­ty Busi­ness"
+      ]
+     }
+    ],
+    "reasoning": "The University project information gives the project duration and funder, while the announcement gives the start period. Neither cited passage states when the grant was decided, awarded, or signed, so no decision date is reported.",
+    "confidence": "low"
+   },
+   {
+    "field": "source_url",
+    "citations": [
+     {
+      "title": "Biocenter Oulu launched a BioParts ERDF project - OuluHealth",
+      "url": "https://ouluhealth.fi/biocenter-oulu-launched-a-bioparts-eakr-project/",
+      "excerpts": [
+       "The BioParts project start­ed in May 2025 and will con­tin­ue until the end of 2027. To ini­ti­ate com­mu­ni­ca­tion with the local com­mu­ni­ty, we will par­tic­i­pate in the Uni­ver­si­ty Busi­ness"
+      ]
+     }
+    ],
+    "reasoning": "The quoted project-start sentence appears on the cited OuluHealth announcement page.",
+    "confidence": "medium"
+   },
+   {
+    "field": "found",
+    "citations": [
+     {
+      "title": "Bioparts Biologisten Nanopartikkelien Karakterisoimisen Infrastruktuuri",
+      "url": "https://www.oulu.fi/fi/projektit/bioparts-biologisten-nanopartikkelien-karakterisoimisen-infrastruktuuri",
+      "excerpts": [
+       "BioParts - Biologisten nanopartikkelien karakterisoimisen infrastruktuuri BioParts - Biologisten nanopartikkelien karakterisoimisen infrastruktuuri Biocenter Oulun tutkimusinfrastruktuurinpalveluiden investointi- ja kehityshanke"
+      ]
+     },
+     {
+      "title": "BioParts - Research infrastructure for the characterization of biological nanoparticles | University of Oulu",
+      "url": "https://www.oulu.fi/en/projects/bioparts-research-infrastructure-for-characterization-biological-nanoparticles",
+      "excerpts": [
+       "# BioParts - Research infrastructure for the characterization of biological nanoparticles\n\nInvestment and Development project of Biocenter Oulu research infrastructure services\n\nCo-pilot image of nanoparticles in a park with co-funded by Europen Union logo in th lower left corner\n\n## Project information\n\n### Project duration\n\n01\\.05.2025 \\- 31\\.12.2027\n\n### Funded by\n\nEuropean Structural Funds - European Regional Development Fund (ERDF)\n\n### Project coordinator\n\nUniversity of Oulu\n\n### Unit and faculty"
+      ]
+     }
+    ],
+    "reasoning": "The University of Oulu’s Finnish and English project pages name the BioParts project, matching the project identified in the question.",
+    "confidence": "high"
+   },
+   {
+    "field": "programme",
+    "citations": [
+     {
+      "title": "BioParts – Research infrastructure for the characterization of biological nanoparticles, investment project | Kohesio",
+      "url": "https://kohesio.ec.europa.eu/en/projects/Q7437517",
+      "excerpts": [
+       "(last verified: 2026-11-29) An official website of the European Union An official EU website How do you know? [Accept all cookies](https://kohesio.ec.europa.eu/en/) [Accept only essential cookies](https://kohesio.ec.europa.eu/en/) Kohesio: discover EU projects in your region Menu Close Close Menu Back [Home](https://kohesio.ec.europa.eu/en/) [Projects](https://kohesio.ec.europa.eu/en/projects) [Beneficiaries](https://kohesio.ec.europa.eu/en/beneficiaries) [Services](https://kohesio.ec.europa.eu/en/services) [FAQ](https://kohesio.ec.europa.eu/en/faq) [Home](https://kohesio.ec.europa.eu/en/) > [Projects](https://kohesio.ec.europa.eu/en/projects) > Project Details Graph More project info Start date: 30 April 2025 End date: 29 September 2027 funding Fund: European Regional Development Fund (ERDF) Total budget: 994 700,00 € EU contribution: 596 820,00 € (60%) programme Programming period: 2021-2027 Programme: [Innovation and skills – FI – ERDF/ESF+/JTF](https://kohesio.ec.europa.eu/en/projects?country=Finland&programme=2021FI16FFPR001---Innovation-and-skills-%E2%80%93-FI-%E2%80%93-ERDF%2FESF%2B%2FJTF) intervention field [Investment in fixed assets, including research infrastructure, in public research centres and higher education directly linked to research and innovation activities](https://kohesio.ec.europa.eu/en/projects?interventionField=004&programmingPeriod=2021-2027) beneficiary [Oulun Yliopisto](https://kohesio.ec.europa.eu/en/beneficiaries/Q7432940) European Commission Topic European Commission Topic BioParts – Research infrastructure for the characterization of biological nanoparticles, investment project The project aims to create a multidisciplinary research and development platform for the studies of biological nanoparticles by widening the instruments and technologies available through Biocenter Oulu."
+      ]
+     }
+    ],
+    "reasoning": "The Kohesio record identifies the European Regional Development Fund and the Innovation and skills – FI – ERDF/ESF+/JTF programme.",
+    "confidence": "high"
+   },
+   {
+    "field": "beneficiary",
+    "citations": [
+     {
+      "title": "BioParts – Research infrastructure for the characterization of biological nanoparticles, investment project | Kohesio",
+      "url": "https://kohesio.ec.europa.eu/en/projects/Q7437517",
+      "excerpts": [
+       "(last verified: 2026-11-29) An official website of the European Union An official EU website How do you know? [Accept all cookies](https://kohesio.ec.europa.eu/en/) [Accept only essential cookies](https://kohesio.ec.europa.eu/en/) Kohesio: discover EU projects in your region Menu Close Close Menu Back [Home](https://kohesio.ec.europa.eu/en/) [Projects](https://kohesio.ec.europa.eu/en/projects) [Beneficiaries](https://kohesio.ec.europa.eu/en/beneficiaries) [Services](https://kohesio.ec.europa.eu/en/services) [FAQ](https://kohesio.ec.europa.eu/en/faq) [Home](https://kohesio.ec.europa.eu/en/) > [Projects](https://kohesio.ec.europa.eu/en/projects) > Project Details Graph More project info Start date: 30 April 2025 End date: 29 September 2027 funding Fund: European Regional Development Fund (ERDF) Total budget: 994 700,00 € EU contribution: 596 820,00 € (60%) programme Programming period: 2021-2027 Programme: [Innovation and skills – FI – ERDF/ESF+/JTF](https://kohesio.ec.europa.eu/en/projects?country=Finland&programme=2021FI16FFPR001---Innovation-and-skills-%E2%80%93-FI-%E2%80%93-ERDF%2FESF%2B%2FJTF) intervention field [Investment in fixed assets, including research infrastructure, in public research centres and higher education directly linked to research and innovation activities](https://kohesio.ec.europa.eu/en/projects?interventionField=004&programmingPeriod=2021-2027) beneficiary [Oulun Yliopisto](https://kohesio.ec.europa.eu/en/beneficiaries/Q7432940) European Commission Topic European Commission Topic BioParts – Research infrastructure for the characterization of biological nanoparticles, investment project The project aims to create a multidisciplinary research and development platform for the studies of biological nanoparticles by widening the instruments and technologies available through Biocenter Oulu."
+      ]
+     }
+    ],
+    "reasoning": "The Kohesio record names Oulun Yliopisto as the beneficiary, corresponding to the University of Oulu.",
+    "confidence": "high"
+   },
+   {
+    "field": "project_title",
+    "citations": [
+     {
+      "title": "BioParts - Research infrastructure for the characterization of biological nanoparticles | University of Oulu",
+      "url": "https://www.oulu.fi/en/projects/bioparts-research-infrastructure-for-characterization-biological-nanoparticles",
+      "excerpts": [
+       "# BioParts - Research infrastructure for the characterization of biological nanoparticles\n\nInvestment and Development project of Biocenter Oulu research infrastructure services\n\nCo-pilot image of nanoparticles in a park with co-funded by Europen Union logo in th lower left corner\n\n## Project information\n\n### Project duration\n\n01\\.05.2025 \\- 31\\.12.2027\n\n### Funded by\n\nEuropean Structural Funds - European Regional Development Fund (ERDF)\n\n### Project coordinator\n\nUniversity of Oulu\n\n### Unit and faculty"
+      ]
+     },
+     {
+      "title": "BioParts – Research infrastructure for the characterization of biological nanoparticles, investment project | Kohesio",
+      "url": "https://kohesio.ec.europa.eu/en/projects/Q7437517",
+      "excerpts": [
+       "(last verified: 2026-11-29) An official website of the European Union An official EU website How do you know? [Accept all cookies](https://kohesio.ec.europa.eu/en/) [Accept only essential cookies](https://kohesio.ec.europa.eu/en/) Kohesio: discover EU projects in your region Menu Close Close Menu Back [Home](https://kohesio.ec.europa.eu/en/) [Projects](https://kohesio.ec.europa.eu/en/projects) [Beneficiaries](https://kohesio.ec.europa.eu/en/beneficiaries) [Services](https://kohesio.ec.europa.eu/en/services) [FAQ](https://kohesio.ec.europa.eu/en/faq) [Home](https://kohesio.ec.europa.eu/en/) > [Projects](https://kohesio.ec.europa.eu/en/projects) > Project Details Graph More project info Start date: 30 April 2025 End date: 29 September 2027 funding Fund: European Regional Development Fund (ERDF) Total budget: 994 700,00 € EU contribution: 596 820,00 € (60%) programme Programming period: 2021-2027 Programme: [Innovation and skills – FI – ERDF/ESF+/JTF](https://kohesio.ec.europa.eu/en/projects?country=Finland&programme=2021FI16FFPR001---Innovation-and-skills-%E2%80%93-FI-%E2%80%93-ERDF%2FESF%2B%2FJTF) intervention field [Investment in fixed assets, including research infrastructure, in public research centres and higher education directly linked to research and innovation activities](https://kohesio.ec.europa.eu/en/projects?interventionField=004&programmingPeriod=2021-2027) beneficiary [Oulun Yliopisto](https://kohesio.ec.europa.eu/en/beneficiaries/Q7432940) European Commission Topic European Commission Topic BioParts – Research infrastructure for the characterization of biological nanoparticles, investment project The project aims to create a multidisciplinary research and development platform for the studies of biological nanoparticles by widening the instruments and technologies available through Biocenter Oulu."
+      ]
+     }
+    ],
+    "reasoning": "The University of Oulu’s English page gives the BioParts title used here; the Kohesio record identifies the same project as an investment project.",
+    "confidence": "high"
+   },
+   {
+    "field": "start_date",
+    "citations": [
+     {
+      "title": "Bioparts Biologisten Nanopartikkelien Karakterisoimisen Infrastruktuuri",
+      "url": "https://www.oulu.fi/fi/projektit/bioparts-biologisten-nanopartikkelien-karakterisoimisen-infrastruktuuri",
+      "excerpts": [
+       "Projektin kesto 01\\.05.2025 \\- 31\\.12.2027"
+      ]
+     },
+     {
+      "title": "BioParts – Research infrastructure for the characterization of biological nanoparticles, investment project | Kohesio",
+      "url": "https://kohesio.ec.europa.eu/en/projects/Q7437517",
+      "excerpts": [
+       "Start date: 30 April 2025\n\nEnd date: 29 September 2027\n\nfunding\n\nFund: European Regional Development Fund (ERDF)\n\nTotal budget: 994 700,00 €\n\nEU contribution: 596 820,00 € (60%)\n\nprogramme"
+      ]
+     }
+    ],
+    "reasoning": "The University of Oulu page lists the project duration beginning on 1 May 2025, consistent with the announcement that it started in May 2025. Kohesio lists 30 April 2025 for the investment-project record, so this answer follows the University’s project-duration listing.",
+    "confidence": "medium"
+   },
+   {
+    "field": "date_kind",
+    "citations": [
+     {
+      "title": "Biocenter Oulu launched a BioParts ERDF project - OuluHealth",
+      "url": "https://ouluhealth.fi/biocenter-oulu-launched-a-bioparts-eakr-project/",
+      "excerpts": [
+       "The BioParts project start­ed in May 2025 and will con­tin­ue until the end of 2027. To ini­ti­ate com­mu­ni­ca­tion with the local com­mu­ni­ty, we will par­tic­i­pate in the Uni­ver­si­ty Busi­ness"
+      ]
+     }
+    ],
+    "reasoning": "The quoted date is explicitly described as when the BioParts project started, so it is a start date rather than a funding-decision date.",
+    "confidence": "high"
+   }
+  ],
+  "run_id": "trun_09bd07e67a5749bfbe32574ca61a95f7",
+  "processor": "base",
+  "seconds": 143.4,
+  "error": null,
+  "key": "bioparts",
+  "verified": false,
+  "verify_note": "no quote"
+ },
+ {
+  "content": {
+   "end_date": "2028-12",
+   "source_type": "beneficiary_news",
+   "quote": "The three-year AMPEERI project, which will start at the beginning of 2026, will develop facilities and processes to fabricate and analyse new type of biomedical and microelectronics sensors.",
+   "budget_eur": "1394817",
+   "decision_date": "2025-11-20",
+   "source_url": "https://www.oulu.fi/en/news/research-council-finland-grants-funding-for-multidisciplinary-research-infrastructure-centre-for",
+   "found": "yes",
+   "programme": "Research Council of Finland; 2025 Thematic Research Infrastructures call — Local Research Infrastructures to Strengthen Regional R&D Activities",
+   "beneficiary": "University of Oulu",
+   "project_title": "Advanced material analysis and biosensor research infrastructure (AMPEERI)",
+   "start_date": "2026-01",
+   "date_kind": "start"
+  },
+  "basis": [
+   {
+    "field": "end_date",
+    "citations": [
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://tiedejatutkimus.fi/fi/results/funding/86345",
+      "excerpts": [
+       "Päättymisvuosi 2028"
+      ]
+     },
+     {
+      "title": "The Research Council of Finland grants funding for multidisciplinary research infrastructure at the Centre for Material Analysis | University of Oulu",
+      "url": "https://www.oulu.fi/en/news/research-council-finland-grants-funding-for-multidisciplinary-research-infrastructure-centre-for",
+      "excerpts": [
+       "The three-year AMPEERI project, which will start at the beginning of 2026, will develop facilities and processes to fabricate and analyse new type of biomedical and microelectronics sensors. This infrastructure is a multidisciplinary platform that can be utilised in various fields of science and technology. The project will procure, install and start-up thin film fabrication devices, nanoscale 3D printer and in situ -electron microscope."
+      ]
+     }
+    ],
+    "reasoning": "The funding record gives 2028 as the project’s ending year. The University of Oulu describes AMPEERI as a three-year project starting at the beginning of 2026; the month shown here reflects that three-year calendar span.",
+    "confidence": "medium"
+   },
+   {
+    "field": "source_type",
+    "citations": [
+     {
+      "title": "The Research Council of Finland grants funding for multidisciplinary research infrastructure at the Centre for Material Analysis | University of Oulu",
+      "url": "https://www.oulu.fi/en/news/research-council-finland-grants-funding-for-multidisciplinary-research-infrastructure-centre-for",
+      "excerpts": [
+       "# The Research Council of Finland grants funding for multidisciplinary research infrastructure at the Centre for Material Analysis\n\nThe Research Council of Finland has granted nearly 1,4 million euros to the Centre for Material Analysis at the University of Oulu to strengthen regional research and development activities.",
+       "The three-year AMPEERI project, which will start at the beginning of 2026, will develop facilities and processes to fabricate and analyse new type of biomedical and microelectronics sensors. This infrastructure is a multidisciplinary platform that can be utilised in various fields of science and technology. The project will procure, install and start-up thin film fabrication devices, nanoscale 3D printer and in situ -electron microscope."
+      ]
+     }
+    ],
+    "reasoning": "The cited page is a University of Oulu news announcement about the Research Council of Finland grant, so the source is beneficiary news.",
+    "confidence": "high"
+   },
+   {
+    "field": "quote",
+    "citations": [
+     {
+      "title": "The Research Council of Finland grants funding for multidisciplinary research infrastructure at the Centre for Material Analysis | University of Oulu",
+      "url": "https://www.oulu.fi/en/news/research-council-finland-grants-funding-for-multidisciplinary-research-infrastructure-centre-for",
+      "excerpts": [
+       "The three-year AMPEERI project, which will start at the beginning of 2026, will develop facilities and processes to fabricate and analyse new type of biomedical and microelectronics sensors. This infrastructure is a multidisciplinary platform that can be utilised in various fields of science and technology. The project will procure, install and start-up thin film fabrication devices, nanoscale 3D printer and in situ -electron microscope."
+      ]
+     }
+    ],
+    "reasoning": "The sentence directly names the AMPEERI project and says it will start at the beginning of 2026.",
+    "confidence": "high"
+   },
+   {
+    "field": "budget_eur",
+    "citations": [
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://tiedejatutkimus.fi/fi/results/funding/86345",
+      "excerpts": [
+       "1 394 817 €"
+      ]
+     }
+    ],
+    "reasoning": "The Research.fi funding record states an awarded amount of €1,394,817.",
+    "confidence": "high"
+   },
+   {
+    "field": "decision_date",
+    "citations": [
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://tiedejatutkimus.fi/fi/results/funding/86345",
+      "excerpts": [
+       "Päättäjä Suomen akatemian muu päättäjä 20\\.11.2025"
+      ]
+     }
+    ],
+    "reasoning": "The funding record lists 20 November 2025 alongside the decision-making body, which is the grant decision date.",
+    "confidence": "high"
+   },
+   {
+    "field": "source_url",
+    "citations": [
+     {
+      "title": "The Research Council of Finland grants funding for multidisciplinary research infrastructure at the Centre for Material Analysis | University of Oulu",
+      "url": "https://www.oulu.fi/en/news/research-council-finland-grants-funding-for-multidisciplinary-research-infrastructure-centre-for",
+      "excerpts": [
+       "The three-year AMPEERI project, which will start at the beginning of 2026, will develop facilities and processes to fabricate and analyse new type of biomedical and microelectronics sensors. This infrastructure is a multidisciplinary platform that can be utilised in various fields of science and technology. The project will procure, install and start-up thin film fabrication devices, nanoscale 3D printer and in situ -electron microscope."
+      ]
+     }
+    ],
+    "reasoning": "The quoted sentence appears on the University of Oulu news page identified by this URL.",
+    "confidence": "high"
+   },
+   {
+    "field": "found",
+    "citations": [
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://tiedejatutkimus.fi/fi/results/funding/86345",
+      "excerpts": [
+       "Advanced material analysis and biosensor research infrastructure 3. Advanced material analysis and biosensor research infrastructure Rahoitetun hankkeen kuvaus AMPEERI-projektissa hankimme laitteistoja ja kehitämme prosesseja biolääketieteellisten ja mikroelektroniikan anturien valmistamiseksi ja analysoimiseksi. Projektissa hankitaan uutta laitekantaa ohutkalvojen valmistukseen, nanoskaalan 3D tulostukseen sekä in situ -elektronimikroskooppi."
+      ]
+     }
+    ],
+    "reasoning": "The public funding record names the infrastructure project and describes the AMPEERI equipment, including thin-film fabrication, nanoscale 3D printing and an in-situ electron microscope, identifying the specific project in the question.",
+    "confidence": "high"
+   },
+   {
+    "field": "programme",
+    "citations": [
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://tiedejatutkimus.fi/fi/results/funding/86345",
+      "excerpts": [
+       "Suomen Akatemia Rahoitusmuoto Tutkimusinfrastruktuuri Haku [2025 Temaattiset tutkimusinfrastruktuurit: Paikalliset tutkimus-infrastruktuurit alueellisen T&K-toiminnan vahvistamiseksi]"
+      ]
+     }
+    ],
+    "reasoning": "The record identifies the funder as the Academy of Finland (now the Research Council of Finland) and names the 2025 thematic research-infrastructure call for local infrastructures strengthening regional R&D.",
+    "confidence": "high"
+   },
+   {
+    "field": "beneficiary",
+    "citations": [
+     {
+      "title": "The Research Council of Finland grants funding for multidisciplinary research infrastructure at the Centre for Material Analysis | University of Oulu",
+      "url": "https://www.oulu.fi/en/news/research-council-finland-grants-funding-for-multidisciplinary-research-infrastructure-centre-for",
+      "excerpts": [
+       "# The Research Council of Finland grants funding for multidisciplinary research infrastructure at the Centre for Material Analysis\n\nThe Research Council of Finland has granted nearly 1,4 million euros to the Centre for Material Analysis at the University of Oulu to strengthen regional research and development activities."
+      ]
+     }
+    ],
+    "reasoning": "The University of Oulu announcement says the grant was awarded to the Centre for Material Analysis at the University of Oulu.",
+    "confidence": "high"
+   },
+   {
+    "field": "project_title",
+    "citations": [
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://tiedejatutkimus.fi/fi/results/funding/86345",
+      "excerpts": [
+       "Advanced material analysis and biosensor research infrastructure"
+      ]
+     }
+    ],
+    "reasoning": "The Research.fi record gives the project title as “Advanced material analysis and biosensor research infrastructure”; the University of Oulu announcement identifies the project as AMPEERI.",
+    "confidence": "high"
+   },
+   {
+    "field": "start_date",
+    "citations": [
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://tiedejatutkimus.fi/fi/results/funding/86345",
+      "excerpts": [
+       "Aloitusvuosi 2026"
+      ]
+     },
+     {
+      "title": "The Research Council of Finland grants funding for multidisciplinary research infrastructure at the Centre for Material Analysis | University of Oulu",
+      "url": "https://www.oulu.fi/en/news/research-council-finland-grants-funding-for-multidisciplinary-research-infrastructure-centre-for",
+      "excerpts": [
+       "The three-year AMPEERI project, which will start at the beginning of 2026, will develop facilities and processes to fabricate and analyse new type of biomedical and microelectronics sensors. This infrastructure is a multidisciplinary platform that can be utilised in various fields of science and technology. The project will procure, install and start-up thin film fabrication devices, nanoscale 3D printer and in situ -electron microscope."
+      ]
+     }
+    ],
+    "reasoning": "The funding record lists 2026 as the start year, and the University of Oulu says the project starts at the beginning of that year; the month shown represents that beginning-of-year start.",
+    "confidence": "medium"
+   },
+   {
+    "field": "date_kind",
+    "citations": [
+     {
+      "title": "The Research Council of Finland grants funding for multidisciplinary research infrastructure at the Centre for Material Analysis | University of Oulu",
+      "url": "https://www.oulu.fi/en/news/research-council-finland-grants-funding-for-multidisciplinary-research-infrastructure-centre-for",
+      "excerpts": [
+       "The three-year AMPEERI project, which will start at the beginning of 2026, will develop facilities and processes to fabricate and analyse new type of biomedical and microelectronics sensors. This infrastructure is a multidisciplinary platform that can be utilised in various fields of science and technology. The project will procure, install and start-up thin film fabrication devices, nanoscale 3D printer and in situ -electron microscope."
+      ]
+     }
+    ],
+    "reasoning": "The quoted date describes when the project starts, rather than when the grant decision was made.",
+    "confidence": "high"
+   }
+  ],
+  "run_id": "trun_09bd07e67a5749bfad9bedd51cafbd21",
+  "processor": "base",
+  "seconds": 49.2,
+  "error": null,
+  "key": "cma_firi",
+  "verified": false,
+  "verify_note": "no quote"
+ },
+ {
+  "content": {
+   "end_date": "2027",
+   "source_type": "beneficiary_news",
+   "quote": "Euro-BioImaging Finland, the Finnish bioimaging research infrastructure, began its renewed operations with record-breaking funding on 4 April.",
+   "budget_eur": "€319,293 in the Research.fi Tampere University grant record; Tampere University’s news separately reports a €500,000 share for Tampere Imaging Facility.",
+   "decision_date": "2025-03-27",
+   "source_url": "https://www.tuni.fi/en/tau/news-and-events/record-funding-finnish-bioimaging-opens-new-opportunities",
+   "found": "yes",
+   "programme": "Research Council of Finland research-infrastructure funding; FIRI2024 Roadmap for national research infrastructures 2025–2028, second stage",
+   "beneficiary": "Tampere University / Tampere Imaging Facility",
+   "project_title": "Euro-BioImaging: Research Infrastructure for Imaging Technologies in Biological and Biomedical Sciences",
+   "start_date": "2025",
+   "date_kind": "start"
+  },
+  "basis": [
+   {
+    "field": "end_date",
+    "citations": [
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://research.fi/en/results/funding/82565",
+      "excerpts": [
+       "Starting year 2025 End year 2027"
+      ]
+     },
+     {
+      "title": "Record funding for Finnish bioimaging opens new opportunities | Tampere University",
+      "url": "https://www.tuni.fi/en/tau/news-and-events/record-funding-finnish-bioimaging-opens-new-opportunities",
+      "excerpts": [
+       "The Research Council of Finland granted €28 million to the research infrastructure for a four-year period from the beginning of 2025. Euro-BioImaging Finland (EB-Fi) comprises the finest imaging units of seven universities and three university hospitals. Their services encompass 56 technologies, ranging from the laser microscopy imaging of individual molecules to the PET imaging of entire human bodies. Tampere University’s Imaging Facility is part of the infrastructure coordinated by Turku. EB-Fi has been selected for the national research infrastructure roadmap for the period of 2025–2028, which is why the Research Council of Finland granted it the record amount of €28 million."
+      ]
+     }
+    ],
+    "reasoning": "The Research.fi entry for the Tampere University grant lists 2027 as its end year. Tampere University’s news describes the broader infrastructure funding as a four-year period beginning in 2025 and refers to the 2025–2028 roadmap, so that broader cycle appears to extend to 2028; the end year given here follows the specific Tampere grant entry.",
+    "confidence": "medium"
+   },
+   {
+    "field": "source_type",
+    "citations": [
+     {
+      "title": "Record funding for Finnish bioimaging opens new opportunities | Tampere University",
+      "url": "https://www.tuni.fi/en/tau/news-and-events/record-funding-finnish-bioimaging-opens-new-opportunities",
+      "excerpts": [
+       "Record funding for Finnish bioimaging opens new opportunities Current topics | Research Record funding for Finnish bioimaging opens new opportunities Published on16.4.2025 Tampere University"
+      ]
+     }
+    ],
+    "reasoning": "The cited page is a news item published by Tampere University, the beneficiary institution, so the source type is beneficiary news.",
+    "confidence": "high"
+   },
+   {
+    "field": "quote",
+    "citations": [
+     {
+      "title": "Record funding for Finnish bioimaging opens new opportunities | Tampere University",
+      "url": "https://www.tuni.fi/en/tau/news-and-events/record-funding-finnish-bioimaging-opens-new-opportunities",
+      "excerpts": [
+       "Euro-BioImaging Finland, the Finnish bioimaging research infrastructure, began its renewed operations with record-breaking funding on 4 April."
+      ]
+     }
+    ],
+    "reasoning": "The sentence names Euro-BioImaging Finland and says its renewed operations began on 4 April; the article is published in 2025, making the stated date 4 April 2025.",
+    "confidence": "high"
+   },
+   {
+    "field": "budget_eur",
+    "citations": [
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://research.fi/en/results/funding/82565",
+      "excerpts": [
+       "Teemu Ihalainen [Orcid -palvelun logo](https://orcid.org/0000-0003-4351-8697) [Tampere University](https://research.fi/en/results/organization/10122) 319 293 €"
+      ]
+     },
+     {
+      "title": "Record funding for Finnish bioimaging opens new opportunities | Tampere University",
+      "url": "https://www.tuni.fi/en/tau/news-and-events/record-funding-finnish-bioimaging-opens-new-opportunities",
+      "excerpts": [
+       "Tampere Imaging Facility’s share of the funding is €500,000."
+      ]
+     }
+    ],
+    "reasoning": "Research.fi attributes €319,293 to Tampere University in the named Euro-BioImaging grant record. Tampere University’s news separately identifies €500,000 as Tampere Imaging Facility’s share. Both reported figures are retained because the sources give different amounts for the Tampere allocation.",
+    "confidence": "medium"
+   },
+   {
+    "field": "decision_date",
+    "citations": [
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://research.fi/en/results/funding/82565",
+      "excerpts": [
+       "Decision maker Finnish Research Infrastructure Committee 27\\.03.2025 Other information Funding decision number 367580"
+      ]
+     }
+    ],
+    "reasoning": "The Research.fi entry identifies the Finnish Research Infrastructure Committee as decision maker and gives 27.03.2025, which is the grant decision date.",
+    "confidence": "high"
+   },
+   {
+    "field": "source_url",
+    "citations": [
+     {
+      "title": "Record funding for Finnish bioimaging opens new opportunities | Tampere University",
+      "url": "https://www.tuni.fi/en/tau/news-and-events/record-funding-finnish-bioimaging-opens-new-opportunities",
+      "excerpts": [
+       "Record funding for Finnish bioimaging opens new opportunities Current topics | Research Record funding for Finnish bioimaging opens new opportunities Published on16.4.2025 Tampere University A combination of different types of laboratory equipment. Euro-BioImaging Finland, the Finnish bioimaging research infrastructure, began its renewed operations with record-breaking funding on 4 April. The Research Council of Finland granted €28 million to the research infrastructure for a four-year period from the beginning of 2025."
+      ]
+     }
+    ],
+    "reasoning": "The URL is the Tampere University news page whose title, publisher, and text support the quoted statement and the facility’s funding information.",
+    "confidence": "high"
+   },
+   {
+    "field": "found",
+    "citations": [
+     {
+      "title": "Record funding for Finnish bioimaging opens new opportunities | Tampere University",
+      "url": "https://www.tuni.fi/en/tau/news-and-events/record-funding-finnish-bioimaging-opens-new-opportunities",
+      "excerpts": [
+       "Tampere Imaging Facility’s share of the funding is €500,000. Enhanced capacity for studying cells and tissues Tampere Imaging Facility will use the funding to acquire equipment that enables the rapid 3D imaging of biological and biomaterial samples."
+      ]
+     },
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://research.fi/en/results/funding/82565",
+      "excerpts": [
+       "Euro-BioImaging: Research Infrastructure for Imaging Technologies in Biological and Biomedical Sciences 3. Euro-BioImaging: Research Infrastructure for Imaging Technologies in Biological and Biomedical Sciences Description of the granted funding Euro-BioImaging-Finland (EB-Fi, www.eurobioimaging.fi) is a research infrastructure consisting of Finland's leading, internationally renowned centers in biological and biomedical imaging."
+      ]
+     }
+    ],
+    "reasoning": "Tampere University explicitly names Tampere Imaging Facility, gives its funding share, and says the funding will buy equipment for rapid 3D imaging. The Research.fi record separately names the Euro-BioImaging grant and Tampere University’s award, confirming that this is a public record of the funding.",
+    "confidence": "high"
+   },
+   {
+    "field": "programme",
+    "citations": [
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://research.fi/en/results/funding/82565",
+      "excerpts": [
+       "Funder Research Council of Finland Funding instrument Research infrastructure Call [FIRI2024 Roadmap for national research infrastructures 2025–2028, second stage](https://research.fi/en/results/funding-call/13779) Decision maker Finnish Research Infrastructure Committee 27\\.03.2025"
+      ]
+     }
+    ],
+    "reasoning": "The record identifies the Research Council of Finland as funder, classifies the funding instrument as research infrastructure, names the FIRI2024 roadmap call, and identifies the Finnish Research Infrastructure Committee as decision maker.",
+    "confidence": "high"
+   },
+   {
+    "field": "beneficiary",
+    "citations": [
+     {
+      "title": "Record funding for Finnish bioimaging opens new opportunities | Tampere University",
+      "url": "https://www.tuni.fi/en/tau/news-and-events/record-funding-finnish-bioimaging-opens-new-opportunities",
+      "excerpts": [
+       "Tampere University’s Imaging Facility is part of the infrastructure coordinated by Turku."
+      ]
+     },
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://research.fi/en/results/funding/82565",
+      "excerpts": [
+       "Teemu Ihalainen [Orcid -palvelun logo](https://orcid.org/0000-0003-4351-8697) [Tampere University](https://research.fi/en/results/organization/10122) 319 293 € * * Role in consortium of the Academy of Finland Partner"
+      ]
+     }
+    ],
+    "reasoning": "Tampere University’s article states that its Imaging Facility is part of Euro-BioImaging Finland. The Research.fi grant record names Tampere University and lists its role as a partner.",
+    "confidence": "high"
+   },
+   {
+    "field": "project_title",
+    "citations": [
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://research.fi/en/results/funding/82565",
+      "excerpts": [
+       "Euro-BioImaging: Research Infrastructure for Imaging Technologies in Biological and Biomedical Sciences 3. Euro-BioImaging: Research Infrastructure for Imaging Technologies in Biological and Biomedical Sciences Description of the granted funding Euro-BioImaging-Finland (EB-Fi, www.eurobioimaging.fi) is a research infrastructure consisting of Finland's leading, internationally renowned centers in biological and biomedical imaging."
+      ]
+     }
+    ],
+    "reasoning": "The Research.fi entry gives the project title as “Euro-BioImaging: Research Infrastructure for Imaging Technologies in Biological and Biomedical Sciences.”",
+    "confidence": "high"
+   },
+   {
+    "field": "start_date",
+    "citations": [
+     {
+      "title": "RESEARCH.FI",
+      "url": "https://research.fi/en/results/funding/82565",
+      "excerpts": [
+       "Starting year 2025 End year 2027"
+      ]
+     },
+     {
+      "title": "Record funding for Finnish bioimaging opens new opportunities | Tampere University",
+      "url": "https://www.tuni.fi/en/tau/news-and-events/record-funding-finnish-bioimaging-opens-new-opportunities",
+      "excerpts": [
+       "The Research Council of Finland granted €28 million to the research infrastructure for a four-year period from the beginning of 2025."
+      ]
+     }
+    ],
+    "reasoning": "Research.fi lists the Tampere grant’s starting year as 2025. The university news also says the infrastructure funding period began at the beginning of 2025.",
+    "confidence": "high"
+   },
+   {
+    "field": "date_kind",
+    "citations": [
+     {
+      "title": "Record funding for Finnish bioimaging opens new opportunities | Tampere University",
+      "url": "https://www.tuni.fi/en/tau/news-and-events/record-funding-finnish-bioimaging-opens-new-opportunities",
+      "excerpts": [
+       "Euro-BioImaging Finland, the Finnish bioimaging research infrastructure, began its renewed operations with record-breaking funding on 4 April."
+      ]
+     }
+    ],
+    "reasoning": "The quoted date describes when Euro-BioImaging Finland began its renewed operations, so it is a start date, not the committee’s grant decision date.",
+    "confidence": "high"
+   }
+  ],
+  "run_id": "trun_09bd07e67a5749bfaacbe7d47babdb1f",
+  "processor": "base",
+  "seconds": 66.3,
+  "error": null,
+  "key": "tif_firi",
+  "verified": false,
+  "verify_note": "no quote"
+ }
+]

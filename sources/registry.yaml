@@ -80,7 +80,7 @@
   cues: []
   feeds: [ST04]
   status: candidate
-  evidence: "Legal basis checked (EUR-Lex). In the trace-back, registers gave 5 of 31 accepted traces but only 1 of the 20 clean ones: register tables rarely survive a word-for-word quote check. Kohesio query service returned HTTP 403 from this environment. Not tested forward."
+  evidence: "Legal basis checked (EUR-Lex). In the trace-back, registers gave 12 of 45 accepted traces but only 2 of the 23 clean ones: register rows often show a start date, not the decision date the rule asks for. Kohesio query service returned HTTP 403 from this environment. Not tested forward."
 
 - id: eu_beneficiary_project_page
   country: EU
@@ -100,7 +100,7 @@
     de: [Zuwendungsbescheid]
   feeds: [ST04]
   status: traced
-  evidence: "15 of the 20 clean traces; median lead of the clean set 321 days, middle half 160-459 (sources/results/money_traceback.md). Reached by search, so cost is $0.01 per buyer per look."
+  evidence: "16 of the 23 clean traces; median lead of the clean set 350 days, middle half 188-641 (sources/results/money_traceback.md). Reached by search, so cost is $0.01 per buyer per look."
 
 - id: pl_moh_recovery_plan_result_lists
   country: PL

@@ -191,7 +191,8 @@
   "error": null,
   "key": "m000",
   "verified": false,
-  "verify_note": "fetched https://ted.europa.eu/en/notice/466661-2026/pdf (0 chars)"
+  "verify_note": "fetched https://ted.europa.eu/en/notice/466661-2026/pdf (0 chars)",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -395,7 +396,8 @@
   "error": null,
   "key": "m001",
   "verified": false,
-  "verify_note": "fetched https://szolmusz.hu/projektek/rrf-2-2-2-23-2023-00007-projektleiras (2752 chars)"
+  "verify_note": "rendered 4115 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -588,7 +590,8 @@
   "error": null,
   "key": "m002",
   "verified": false,
-  "verify_note": "fetched https://sorry.ec.europa.eu/ (2991 chars)"
+  "verify_note": "rendered 2924 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -803,7 +806,8 @@
   "error": null,
   "key": "m003",
   "verified": false,
-  "verify_note": "fetched https://kk.gov.hu/rrf-1-2-4-25-2025-00060 (3769 chars)"
+  "verify_note": "rendered 4105 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -997,7 +1001,8 @@
   "error": null,
   "key": "m004",
   "verified": false,
-  "verify_note": "fetched https://nav.gov.hu/pfile/file?path=/kozadat/altalanos_kozzeteteli_lista/3_3_mukodes/eu_fejlesztesek/ld_eu_s_tamogatasok/ (1159 chars)"
+  "verify_note": "rendered 168070 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -1191,7 +1196,8 @@
   "error": null,
   "key": "m005",
   "verified": false,
-  "verify_note": "fetched https://kk.gov.hu/rrf-1-2-4-25-2025-00036-gyogypedagogiai-intezmenyek-pedagogiai-szakszolgalat-fejlesztese-a-kozep-pesti (10005 chars)"
+  "verify_note": "rendered 10934 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -1386,7 +1392,8 @@
   "error": null,
   "key": "m006",
   "verified": false,
-  "verify_note": "fetched https://kk.gov.hu/akadalymentes/sajtokozlemeny-kulonleges-banasmodot-igenylo-tanulok-tamogatasa-a-jaszberenyi-tankerulet (5287 chars)"
+  "verify_note": "rendered 6616 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -1579,7 +1586,8 @@
   "error": null,
   "key": "m007",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -1800,7 +1808,8 @@
   "error": null,
   "key": "m008",
   "verified": false,
-  "verify_note": "fetched https://next.huskroua-cbc.eu/project/health-bridge-for-close-communities/ (6091 chars)"
+  "verify_note": "rendered 6798 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -2002,7 +2011,8 @@
   "error": null,
   "key": "m009",
   "verified": false,
-  "verify_note": "fetch failed: URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  "verify_note": "rendered 8898 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -2215,8 +2225,9 @@
   "seconds": 159.7,
   "error": null,
   "key": "m010",
-  "verified": false,
-  "verify_note": "fetch failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+  "verified": true,
+  "verify_note": "rendered 13483 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -2416,7 +2427,8 @@
   "error": null,
   "key": "m011",
   "verified": true,
-  "verify_note": "fetched https://kk.gov.hu/rrf-1-2-4-25-2025-00025 (3938 chars)"
+  "verify_note": "fetched https://kk.gov.hu/rrf-1-2-4-25-2025-00025 (3938 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -2645,7 +2657,8 @@
   "error": null,
   "key": "m012",
   "verified": true,
-  "verify_note": "fetched https://next.huskroua-cbc.eu/wp-content/uploads/2026/10/List-of-operations_according-to-Article-49-of-EU-Regulation-2021 (23704 chars)"
+  "verify_note": "fetched https://next.huskroua-cbc.eu/wp-content/uploads/2026/10/List-of-operations_according-to-Article-49-of-EU-Regulation-2021 (23704 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -2885,8 +2898,9 @@
   "seconds": 194.5,
   "error": null,
   "key": "m013",
-  "verified": false,
-  "verify_note": "fetched https://keep.eu/projects/31464/HEARTS-HEalthy-Aging-care-R-EN/ (51188 chars)"
+  "verified": true,
+  "verify_note": "rendered 54489 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -3093,7 +3107,8 @@
   "error": null,
   "key": "m014",
   "verified": true,
-  "verify_note": "fetched https://www.siba-bassin-arcachon.fr/sites/default/files/2025-12/2025-presentation-rehab.pdf (5783 chars)"
+  "verify_note": "fetched https://www.siba-bassin-arcachon.fr/sites/default/files/2025-12/2025-presentation-rehab.pdf (5783 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -3307,7 +3322,8 @@
   "error": null,
   "key": "m015",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -3500,7 +3516,8 @@
   "error": null,
   "key": "m016",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -3694,7 +3711,8 @@
   "error": null,
   "key": "m017",
   "verified": false,
-  "verify_note": "fetched https://esinvesticijos.lt/sutartys/dirbtinio-intelekto-kompetencijos-centras-tvariam-gyvenimui-ir-darbui-sustainlivwork (6471 chars)"
+  "verify_note": "rendered 7803 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -3887,7 +3905,8 @@
   "error": null,
   "key": "m018",
   "verified": false,
-  "verify_note": "fetched https://esinvesticijos.lt/sutartys/centralizuotos-sveikatos-duomenu-valdysenos-ir-analitikos-infrastrukturos-pletra-lsmu (9808 chars)"
+  "verify_note": "rendered 10778 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -4101,7 +4120,8 @@
   "error": null,
   "key": "m019",
   "verified": false,
-  "verify_note": "fetched https://esinvesticijos.lt/sutartys/maisto-komponentu-analizes-ir-optimizavimo-infrastrukturos-pletra-sveikatai-palankiu- (11661 chars)"
+  "verify_note": "rendered 12628 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -4294,7 +4314,8 @@
   "error": null,
   "key": "m020",
   "verified": false,
-  "verify_note": "fetched https://www.fsf.vu.lt/48-projektai/nacionaliai-projektai/7278-eurhope (5517 chars)"
+  "verify_note": "rendered 11935 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -4493,8 +4514,9 @@
   "seconds": 131.5,
   "error": null,
   "key": "m021",
-  "verified": false,
-  "verify_note": "fetch failed: HTTPError: HTTP Error 403: Forbidden"
+  "verified": true,
+  "verify_note": "rendered 7460 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -4709,8 +4731,9 @@
   "seconds": 198.1,
   "error": null,
   "key": "m022",
-  "verified": false,
-  "verify_note": "fetched https://kohesio.ec.europa.eu/fr/projets/Q7356398 (7 chars)"
+  "verified": true,
+  "verify_note": "rendered 3614 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -4970,7 +4993,8 @@
   "error": null,
   "key": "m023",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -5177,7 +5201,8 @@
   "error": null,
   "key": "m024",
   "verified": true,
-  "verify_note": "fetched https://www.deliberations.be/namur/decisions/01-septembre-2026-18-00/feder-jeux-et-parcours-urbains-projet (5982 chars)"
+  "verify_note": "fetched https://www.deliberations.be/namur/decisions/01-septembre-2026-18-00/feder-jeux-et-parcours-urbains-projet (5982 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -5386,7 +5411,8 @@
   "error": null,
   "key": "m025",
   "verified": false,
-  "verify_note": "fetched https://funduszeue.lubelskie.pl/assets/files/24509/zalacznik_lista_podpisane_umowy_2_3_cozl.pdf (988 chars)"
+  "verify_note": "rendered 1060 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -5593,7 +5619,8 @@
   "error": null,
   "key": "m026",
   "verified": false,
-  "verify_note": "fetched https://belchatow.pl/zakup-zeroemisyjnego-autobusu-komunikacji-zbiorowej-w-belchatowie/ (10715 chars)"
+  "verify_note": "rendered 11558 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -5807,7 +5834,8 @@
   "error": null,
   "key": "m027",
   "verified": true,
-  "verify_note": "fetched https://ausschreibungen-deutschland.de/2559361_Deutschland__Elektrobusse__Beschaffung_Batteriebusse_mit_Brennstoffzellen (18884 chars)"
+  "verify_note": "fetched https://ausschreibungen-deutschland.de/2559361_Deutschland__Elektrobusse__Beschaffung_Batteriebusse_mit_Brennstoffzellen (18884 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -6001,7 +6029,8 @@
   "error": null,
   "key": "m028",
   "verified": false,
-  "verify_note": "fetch failed: HTTPError: HTTP Error 404: Not Found"
+  "verify_note": "rendered 8343 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -6196,7 +6225,8 @@
   "error": null,
   "key": "m029",
   "verified": true,
-  "verify_note": "fetched https://www.haminakotka.com/about-port/eu-projects/haminakotka-ops (2177 chars)"
+  "verify_note": "fetched https://www.haminakotka.com/about-port/eu-projects/haminakotka-ops (2177 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -6388,8 +6418,9 @@
   "seconds": 88.9,
   "error": null,
   "key": "m030",
-  "verified": false,
-  "verify_note": "fetched https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/global-search?isExactMatch=true&keywords=capacity (27 chars)"
+  "verified": true,
+  "verify_note": "rendered 11951 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -6582,7 +6613,8 @@
   "error": null,
   "key": "m031",
   "verified": true,
-  "verify_note": "fetched https://rzzo.com.pl/modernizacja-i-rozbudowa-regionalnego-zakladu-zagospodarowania-odpadow-sp-z-o-o-w-ostrowie-wielkopol (6923 chars)"
+  "verify_note": "fetched https://rzzo.com.pl/modernizacja-i-rozbudowa-regionalnego-zakladu-zagospodarowania-odpadow-sp-z-o-o-w-ostrowie-wielkopol (6923 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -6812,7 +6844,8 @@
   "error": null,
   "key": "m032",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -7020,7 +7053,8 @@
   "error": null,
   "key": "m033",
   "verified": true,
-  "verify_note": "fetched https://sundogbaelt.dk/nyheder-presse/nyheder/2024/ny-aftale-om-eu-stotte-til-overhalingsspor-ved-kalvebod (1980 chars)"
+  "verify_note": "fetched https://sundogbaelt.dk/nyheder-presse/nyheder/2024/ny-aftale-om-eu-stotte-til-overhalingsspor-ved-kalvebod (1980 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -7241,7 +7275,8 @@
   "error": null,
   "key": "m034",
   "verified": true,
-  "verify_note": "fetched https://funduszeue.lubelskie.pl/assets/files/50865/lista_podpisanych_umow_3_4.pdf (7652 chars)"
+  "verify_note": "fetched https://funduszeue.lubelskie.pl/assets/files/50865/lista_podpisanych_umow_3_4.pdf (7652 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -7443,7 +7478,8 @@
   "error": null,
   "key": "m035",
   "verified": false,
-  "verify_note": "fetched https://mzom.gov.hr/UserDocsImages//dokumenti/EUfondovi/Nacionalni-plan-oporavka-2021-2026//Odluka-o-financiranju-NPOO-C (32 chars)"
+  "verify_note": "rendered 3083 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -7657,7 +7693,8 @@
   "error": null,
   "key": "m036",
   "verified": false,
-  "verify_note": "fetched https://www.crz.gov.sk/zmluva/12291035/ (1380 chars)"
+  "verify_note": "rendered 5363 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -7864,7 +7901,8 @@
   "error": null,
   "key": "m037",
   "verified": true,
-  "verify_note": "fetched https://www.paysdelaloire.fr/sites/default/files/2025-07/Bilan%202023%20-%20Contrat%20de%20plan%20Etat%20R%C3%A9gion%202 (197380 chars)"
+  "verify_note": "fetched https://www.paysdelaloire.fr/sites/default/files/2025-07/Bilan%202023%20-%20Contrat%20de%20plan%20Etat%20R%C3%A9gion%202 (197380 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -8057,7 +8095,8 @@
   "error": null,
   "key": "m038",
   "verified": true,
-  "verify_note": "fetched https://sum.edu.pl/pl/przedsiewziecie-pn-budowa-modernizacja-i-wyposazenie-obiektow-dydaktycznych-w-zwiazku-ze-zwiekszen (4882 chars)"
+  "verify_note": "fetched https://sum.edu.pl/pl/przedsiewziecie-pn-budowa-modernizacja-i-wyposazenie-obiektow-dydaktycznych-w-zwiazku-ze-zwiekszen (4882 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -8277,7 +8316,8 @@
   "error": null,
   "key": "m039",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -8489,7 +8529,8 @@
   "error": null,
   "key": "m040",
   "verified": false,
-  "verify_note": "fetched https://transport.ec.europa.eu/document/download/bd5758e0-0255-42a8-ac45-8cdbada375e5_en?filename=C%282025%296358.pdf (23697 chars)"
+  "verify_note": "rendered 24573 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -8682,7 +8723,8 @@
   "error": null,
   "key": "m041",
   "verified": true,
-  "verify_note": "fetched https://bielsko-biala.pl/fundusze/transformacja-cyfrowa-i-ekspansja-e-uslug-w-bielsku-bialej (4535 chars)"
+  "verify_note": "fetched https://bielsko-biala.pl/fundusze/transformacja-cyfrowa-i-ekspansja-e-uslug-w-bielsku-bialej (4535 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -8891,7 +8933,8 @@
   "error": null,
   "key": "m042",
   "verified": false,
-  "verify_note": "fetched https://cordis.europa.eu/project/id/101226110 (21478 chars)"
+  "verify_note": "rendered 28944 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -9083,8 +9126,9 @@
   "seconds": 110.5,
   "error": null,
   "key": "m043",
-  "verified": false,
-  "verify_note": "fetched https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08dec087-3fa7-11c9-5fad-9500015c72fb (11 chars)"
+  "verified": true,
+  "verify_note": "rendered 7025 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -9309,7 +9353,8 @@
   "error": null,
   "key": "m044",
   "verified": false,
-  "verify_note": "fetched https://cinea.ec.europa.eu/document/download/cc0a3a7b-8f2b-42c9-8978-b7bf42cbe71b_en?filename=List%20of%20selected%20pro (51739 chars)"
+  "verify_note": "rendered 45988 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -9538,7 +9583,8 @@
   "error": null,
   "key": "m045",
   "verified": false,
-  "verify_note": "fetched https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details-tr/43251567/1011226 (27 chars)"
+  "verify_note": "rendered 5076 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -9752,8 +9798,9 @@
   "seconds": 159.7,
   "error": null,
   "key": "m046",
-  "verified": false,
-  "verify_note": "fetched https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/43251567/101241158/ (27 chars)"
+  "verified": true,
+  "verify_note": "rendered 3934 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -10023,7 +10070,8 @@
   "error": null,
   "key": "m047",
   "verified": false,
-  "verify_note": "fetched https://ted.europa.eu/en/notice/288134-2026/pdf (0 chars)"
+  "verify_note": "fetched https://ted.europa.eu/en/notice/288134-2026/pdf (0 chars)",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -10245,8 +10293,9 @@
   "seconds": 232.2,
   "error": null,
   "key": "m048",
-  "verified": false,
-  "verify_note": "fetched https://funduszeue.slaskie.pl/web/guest/nabory?_pl_slaskie_fes_RecruitmentPortlet_priv_r_p_mvcRenderCommandName=%2Frecru (29784 chars)"
+  "verified": true,
+  "verify_note": "rendered 29897 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -10439,7 +10488,8 @@
   "error": null,
   "key": "m049",
   "verified": true,
-  "verify_note": "fetched https://www.usk.opole.pl/1716/fundusze-strukturalne-2025.html (11778 chars)"
+  "verify_note": "fetched https://www.usk.opole.pl/1716/fundusze-strukturalne-2025.html (11778 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -10653,7 +10703,8 @@
   "error": null,
   "key": "m050",
   "verified": false,
-  "verify_note": "fetch failed: URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  "verify_note": "rendered 8480 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -10847,7 +10898,8 @@
   "error": null,
   "key": "m051",
   "verified": false,
-  "verify_note": "fetched https://transparencia.gov.pt/pt/fundos-europeus/prr/beneficiarios-projetos/projeto/45/C06-i01.02/2022.PPRRCGP20/ (6530 chars)"
+  "verify_note": "rendered 10682 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -11042,7 +11094,8 @@
   "error": null,
   "key": "m052",
   "verified": false,
-  "verify_note": "fetched https://www.istra-istria.hr/hr/projekti/projekti-u-tijeku/modernizacija-strukovnih-skola-u-puli-za-trziste-rada-buducnos (2557 chars)"
+  "verify_note": "rendered 3268 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -11242,8 +11295,9 @@
   "seconds": 132.1,
   "error": null,
   "key": "m053",
-  "verified": false,
-  "verify_note": "fetched https://www.gov.pl/attachment/e4aaac05-642d-449c-a640-d31e6a84c7f9 (677334 chars)"
+  "verified": true,
+  "verify_note": "rendered 167503 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -11436,7 +11490,8 @@
   "error": null,
   "key": "m054",
   "verified": false,
-  "verify_note": "fetched https://www.cupt.gov.pl/umowa/feniks/linia-kolejowa-143-psie-pole-soltysowice/ (2714 chars)"
+  "verify_note": "rendered 4065 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -11656,8 +11711,9 @@
   "seconds": 154.1,
   "error": null,
   "key": "m055",
-  "verified": false,
-  "verify_note": "fetched https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/43251567/101177750/ (27 chars)"
+  "verified": true,
+  "verify_note": "rendered 5470 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -11859,7 +11915,8 @@
   "error": null,
   "key": "m056",
   "verified": true,
-  "verify_note": "fetched https://www.su.krakow.pl/nasz-szpital/fundusze-europejskie/4828:doposazenie-szpitala-uniwersyteckiego-w-krakowie-w-specj (32195 chars)"
+  "verify_note": "fetched https://www.su.krakow.pl/nasz-szpital/fundusze-europejskie/4828:doposazenie-szpitala-uniwersyteckiego-w-krakowie-w-specj (32195 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -12052,7 +12109,8 @@
   "error": null,
   "key": "m057",
   "verified": true,
-  "verify_note": "fetched https://sum.edu.pl/pl/przedsiewziecie-pn-budowa-modernizacja-i-wyposazenie-obiektow-dydaktycznych-w-zwiazku-ze-zwiekszen (4882 chars)"
+  "verify_note": "fetched https://sum.edu.pl/pl/przedsiewziecie-pn-budowa-modernizacja-i-wyposazenie-obiektow-dydaktycznych-w-zwiazku-ze-zwiekszen (4882 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -12248,7 +12306,8 @@
   "error": null,
   "key": "m058",
   "verified": true,
-  "verify_note": "fetched https://www.gov.pl/web/ias-olsztyn/instrument-wsparcia-finansowego-na-rzecz-sprzetu-do-kontroli-celnej-ccei-customs-cont (4155 chars)"
+  "verify_note": "fetched https://www.gov.pl/web/ias-olsztyn/instrument-wsparcia-finansowego-na-rzecz-sprzetu-do-kontroli-celnej-ccei-customs-cont (4155 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -12469,7 +12528,8 @@
   "error": null,
   "key": "m059",
   "verified": false,
-  "verify_note": "fetched https://www.kunow.pl/asp/wdrozenie-cyberbezpieczenstwa-it-oraz-ot-w-zakladzie-gospodarki-komunalno-mieszkaniowej-w-kunow (7845 chars)"
+  "verify_note": "rendered 12397 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -12678,7 +12738,8 @@
   "error": null,
   "key": "m060",
   "verified": true,
-  "verify_note": "fetched https://www.kco.katowice.pl/media/attachment/8134/UMOWA%20NR%20KPOD.07.03-IP.10-0497_25-1.pdf (68927 chars)"
+  "verify_note": "fetched https://www.kco.katowice.pl/media/attachment/8134/UMOWA%20NR%20KPOD.07.03-IP.10-0497_25-1.pdf (68927 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -12870,8 +12931,9 @@
   "seconds": 171.0,
   "error": null,
   "key": "m061",
-  "verified": false,
-  "verify_note": "fetch failed: URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  "verified": true,
+  "verify_note": "rendered 4904 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -13141,7 +13203,8 @@
   "error": null,
   "key": "m062",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -13341,7 +13404,8 @@
   "error": null,
   "key": "m063",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -13569,7 +13633,8 @@
   "error": null,
   "key": "m064",
   "verified": true,
-  "verify_note": "fetched https://inwestycje.katowice-airport.com/pl/inwestycje/rozwoj-infrastruktury-paliw-alternatywnych/ (2466 chars)"
+  "verify_note": "fetched https://inwestycje.katowice-airport.com/pl/inwestycje/rozwoj-infrastruktury-paliw-alternatywnych/ (2466 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -13811,8 +13876,9 @@
   "seconds": 235.6,
   "error": null,
   "key": "m065",
-  "verified": false,
-  "verify_note": "fetched https://kohesio.ec.europa.eu/en/projects/Q7379063 (7 chars)"
+  "verified": true,
+  "verify_note": "rendered 5848 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -14027,7 +14093,8 @@
   "error": null,
   "key": "m066",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -14222,7 +14289,8 @@
   "error": null,
   "key": "m067",
   "verified": true,
-  "verify_note": "fetched https://www.nfz.gov.pl/o-nfz/programy-i-projekty/projekty/wsparcie-podstawowej-opieki-zdrowotnej-poz (16091 chars)"
+  "verify_note": "fetched https://www.nfz.gov.pl/o-nfz/programy-i-projekty/projekty/wsparcie-podstawowej-opieki-zdrowotnej-poz (16091 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -14424,7 +14492,8 @@
   "error": null,
   "key": "m068",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -14631,7 +14700,8 @@
   "error": null,
   "key": "m069",
   "verified": true,
-  "verify_note": "fetched https://lotnisko-chopina.pl/pl/aktualnosci/ppl-sa-w-projekcie-rozwoj-infrastruktury-paliw-alternatywnych-na-lotniskach-w (3307 chars)"
+  "verify_note": "fetched https://lotnisko-chopina.pl/pl/aktualnosci/ppl-sa-w-projekcie-rozwoj-infrastruktury-paliw-alternatywnych-na-lotniskach-w (3307 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -14824,7 +14894,8 @@
   "error": null,
   "key": "m070",
   "verified": true,
-  "verify_note": "fetched https://zashumen.bg/news-boutique/%D0%BA%D0%BC%D0%B5%D1%82%D1%8A%D1%82-%D0%BD%D0%B0-%D1%88%D1%83%D0%BC%D0%B5%D0%BD-%D0%B (9011 chars)"
+  "verify_note": "fetched https://zashumen.bg/news-boutique/%D0%BA%D0%BC%D0%B5%D1%82%D1%8A%D1%82-%D0%BD%D0%B0-%D1%88%D1%83%D0%BC%D0%B5%D0%BD-%D0%B (9011 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -15027,7 +15098,8 @@
   "error": null,
   "key": "m071",
   "verified": true,
-  "verify_note": "fetched https://www.carnet.hr/wp-content/uploads/2024/07/Godis%CC%8Cnje-izvjes%CC%8Cc%CC%81e-2023..pdf (147706 chars)"
+  "verify_note": "fetched https://www.carnet.hr/wp-content/uploads/2024/07/Godis%CC%8Cnje-izvjes%CC%8Cc%CC%81e-2023..pdf (147706 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -15243,7 +15315,8 @@
   "error": null,
   "key": "m072",
   "verified": true,
-  "verify_note": "fetched https://web.kifst.unist.hr/npoo-projekti/b-band/ (2550 chars)"
+  "verify_note": "fetched https://web.kifst.unist.hr/npoo-projekti/b-band/ (2550 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -15459,7 +15532,8 @@
   "error": null,
   "key": "m073",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -15677,7 +15751,8 @@
   "error": null,
   "key": "m074",
   "verified": true,
-  "verify_note": "fetched https://ilioupoli.gr/index.php/2025/05/14/o-dimos-ilioupolis-exasfalise-chrimatodotisi-ypsous-1-702-39471-evro-apo-to-ep (5149 chars)"
+  "verify_note": "fetched https://ilioupoli.gr/index.php/2025/05/14/o-dimos-ilioupolis-exasfalise-chrimatodotisi-ypsous-1-702-39471-evro-apo-to-ep (5149 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -15870,7 +15945,8 @@
   "error": null,
   "key": "m075",
   "verified": true,
-  "verify_note": "fetched https://www.geoportal.gov.pl/aktualnosci/glowny-urzad-geodezji-i-kartografii-podpisal-porozumienie-na-dofinansowanie-pro (2549 chars)"
+  "verify_note": "fetched https://www.geoportal.gov.pl/aktualnosci/glowny-urzad-geodezji-i-kartografii-podpisal-porozumienie-na-dofinansowanie-pro (2549 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -16077,7 +16153,8 @@
   "error": null,
   "key": "m076",
   "verified": true,
-  "verify_note": "fetched https://www.romovia.vlada.gov.sk/archiv-tlacovych-sprav/v-plaveckom-stvrtku-vyrastie-nova-zakladna-skola-povodnej-budove (2132 chars)"
+  "verify_note": "fetched https://www.romovia.vlada.gov.sk/archiv-tlacovych-sprav/v-plaveckom-stvrtku-vyrastie-nova-zakladna-skola-povodnej-budove (2132 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -16281,7 +16358,8 @@
   "error": null,
   "key": "m077",
   "verified": true,
-  "verify_note": "fetched https://www.gov.pl/web/zdrowie/dofinansowanie-projektu-pn-wsparcie-infrastrukturalne-centrow-zdrowia-psychicznego-dla-do (4693 chars)"
+  "verify_note": "fetched https://www.gov.pl/web/zdrowie/dofinansowanie-projektu-pn-wsparcie-infrastrukturalne-centrow-zdrowia-psychicznego-dla-do (4693 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -16473,8 +16551,9 @@
   "seconds": 48.8,
   "error": null,
   "key": "m078",
-  "verified": false,
-  "verify_note": "fetch failed: URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  "verified": true,
+  "verify_note": "rendered 167503 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -16681,7 +16760,8 @@
   "error": null,
   "key": "m079",
   "verified": true,
-  "verify_note": "fetched https://cinea.ec.europa.eu/document/download/154fc9cb-38cf-4e9c-95b5-3d846de8b46c_en?filename=Factsheet%20Country%20Over (17073 chars)"
+  "verify_note": "fetched https://cinea.ec.europa.eu/document/download/154fc9cb-38cf-4e9c-95b5-3d846de8b46c_en?filename=Factsheet%20Country%20Over (17073 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -16881,7 +16961,8 @@
   "error": null,
   "key": "m080",
   "verified": true,
-  "verify_note": "fetched https://ztm.kielce.pl/zielony-transport/rozwoj-zrownowazonej-mobilnosci-miejskiej-w-kielcach.html (6041 chars)"
+  "verify_note": "fetched https://ztm.kielce.pl/zielony-transport/rozwoj-zrownowazonej-mobilnosci-miejskiej-w-kielcach.html (6041 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -17085,7 +17166,8 @@
   "error": null,
   "key": "m081",
   "verified": true,
-  "verify_note": "fetched https://burp.regione.puglia.it/documents/20135/2795977/DET_220_24_4_2026.pdf/0b2914a3-f335-5e57-9498-9e68be5ff939?t=1779 (31015 chars)"
+  "verify_note": "fetched https://burp.regione.puglia.it/documents/20135/2795977/DET_220_24_4_2026.pdf/0b2914a3-f335-5e57-9498-9e68be5ff939?t=1779 (31015 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -17306,7 +17388,8 @@
   "error": null,
   "key": "m082",
   "verified": true,
-  "verify_note": "fetched https://competition-policy.ec.europa.eu/state-aid/ipcei/approved-ipceis/batteries-value-chain_en (2880 chars)"
+  "verify_note": "fetched https://competition-policy.ec.europa.eu/state-aid/ipcei/approved-ipceis/batteries-value-chain_en (2880 chars)",
+  "verified_tier": 1
  },
  {
   "content": {
@@ -17503,7 +17586,8 @@
   "error": null,
   "key": "m083",
   "verified": false,
-  "verify_note": "fetched https://siedlce.pl/urzad-miasta/fundusze-zewnetrzne/wsparcie-z-unii-europejskiej/zeroemisyjny-tabor-autobusowy-w-siedlca (3165 chars)"
+  "verify_note": "rendered 5278 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -17698,7 +17782,8 @@
   "error": null,
   "key": "m084",
   "verified": false,
-  "verify_note": "fetched https://siedlce.pl/urzad-miasta/fundusze-zewnetrzne/wsparcie-z-unii-europejskiej/zeroemisyjny-tabor-autobusowy-w-siedlca (3165 chars)"
+  "verify_note": "rendered 5278 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -17905,7 +17990,8 @@
   "error": null,
   "key": "m085",
   "verified": false,
-  "verify_note": "fetched https://esinvesticijos.lt/sutartys/gyventoju-perspejimo-ir-informavimo-infrastrukturos-pletra-vidurio-ir-vakaru-lietuvos (11089 chars)"
+  "verify_note": "rendered 12917 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -18168,7 +18254,8 @@
   "error": null,
   "key": "m086",
   "verified": false,
-  "verify_note": "no url or quote"
+  "verify_note": "no url or quote",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -18361,7 +18448,8 @@
   "error": null,
   "key": "m087",
   "verified": false,
-  "verify_note": "fetched https://mpk.siedlce.pl/podpisanie-umowy-o-dofinansowanie-na-realizacje-projektu-z-funduszy-europejskich-dla-mazowsza-202 (2471 chars)"
+  "verify_note": "rendered 5553 chars",
+  "verified_tier": 0
  },
  {
   "content": {
@@ -18545,8 +18633,9 @@
   "seconds": 42.2,
   "error": null,
   "key": "m088",
-  "verified": false,
-  "verify_note": "fetch failed: URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>"
+  "verified": true,
+  "verify_note": "rendered 16206 chars",
+  "verified_tier": 2
  },
  {
   "content": {
@@ -18739,6 +18828,7 @@
   "error": null,
   "key": "m089",
   "verified": true,
-  "verify_note": "fetched https://www.dnz.hr/dubrovacko-neretvanska-zupanija-i-ove-godine-financira-radne-materijale-ucenicima-osnovnih-skola-u-ti (4671 chars)"
+  "verify_note": "fetched https://www.dnz.hr/dubrovacko-neretvanska-zupanija-i-ove-godine-financira-radne-materijale-ucenicima-osnovnih-skola-u-ti (4671 chars)",
+  "verified_tier": 1
  }
 ]
