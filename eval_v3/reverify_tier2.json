@@ -1,0 +1,1342 @@
+{
+ "run_at_utc": "2026-11-29T02:33+00:00",
+ "checked": 57,
+ "newly_verified": {
+  "route_test": 2,
+  "route_train": 17,
+  "completion": 16
+ },
+ "checked_by_kind": {
+  "route_test": 3,
+  "route_train": 27,
+  "completion": 27
+ },
+ "by_tier": {
+  "2h": 7,
+  "2": 28
+ },
+ "items": [
+  {
+   "kind": "route_test",
+   "unit_id": "kaarinan_kaarinan_lukion_f4f4",
+   "raw": "OPEN",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37731/enotice/58678",
+   "quote": "Hankinta toteutetaan avoimena menettelynä.",
+   "verified": true,
+   "tier": "2h",
+   "note": "Hilma eForms XML"
+  },
+  {
+   "kind": "route_test",
+   "unit_id": "kalajoen_kalajoen_varhaiskasvatuskeskus_ba87",
+   "raw": "USER_BOUGHT",
+   "url": "https://www4.kalajoki.fi/djulkaisu/kokous/2025514-1.PDF",
+   "quote": "Irtokalustehankinta ei sisälly rakennusurakkaan, vaan se on erillishankinta.",
+   "verified": false,
+   "tier": "",
+   "note": "no content: [{\"url\": \"https://www4.kalajoki.fi/djulkaisu/kokous/2025514-1.PDF\", \"error_type\": \"connect_error\", \"http_status_code\": null, \"content\": null}]"
+  },
+  {
+   "kind": "route_test",
+   "unit_id": "tervon_tervon_yhtenaiskoulu_cf56",
+   "raw": "OPEN",
+   "url": "https://www.mercell.com/en/tender/256284594/yhtenaiskoulun-ja-kirjaston-irtokalusteet-tervon-kunta-tender.aspx",
+   "quote": "Procedure Open procedure",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 8230 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "aanekosken_koulunmaen_yhtenaiskoulu_71f5",
+   "raw": "FRAMEWORK_CALL_OFF",
+   "url": "https://web28.aanekoski.fi/dynasty10/kokous/2024499-7.PDF",
+   "quote": "Äänekosken kaupunki on kyseisen puitejärjestelyn sisällä kilpailuttanut rakenteilla olevaan Koulunmäen yhtenäiskoulun C-osaan huonekalutyyppiset irtokalusteet puitesopimuksen oppilas- ja koulukalusteiden toimittajien kesken.",
+   "verified": false,
+   "tier": "",
+   "note": "no content: [{\"url\": \"https://web28.aanekoski.fi/dynasty10/kokous/2024499-7.PDF\", \"error_type\": \"http_error\", \"http_status_code\": 404, \"content\": null}]"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "heldout_t1_kouvola_inkeroinen",
+   "raw": "OPEN",
+   "url": "https://www.mercell.com/fi-fi/hankinta/231087915/inkeroisten-monitoimitalon-irtokalusteet-ja-kalustesuunnittelu-hankinta.aspx",
+   "quote": "Kouvolan kaupunki pyytää tarjouksia Inkeroisten monitoimitalon (Yhteiskouluntie 6, Inkeroinen) uudisrakennuksen irtokalusteista sekä kalustesuunnittelusta tämän tarjouspyynnön ja sen liitteiden mukaisesti.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 6538 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "heldout_t1_lieto_keskuskoulu",
+   "raw": "OPEN",
+   "url": "https://ted.europa.eu/fi/notice/-/detail/237252-2025",
+   "quote": "Menettelyn tyyppi : Avoin",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 20780 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "heldout_t1_rovaniemi_vaaranlampi",
+   "raw": "OPEN",
+   "url": "https://www.rovaniemi.fi/news/Rovaniemen-uudet-monitoimitalot-kalustettiin-uudella-tavalla-%E2%80%93-oppilaat-ja-opettajat-paasivat-mukaan-suunnitteluun-/0yzzibzd/c339c874-ed18-488a-bf5c-eeaf6676dd62",
+   "quote": "Kaupunki päätti kokeilla niin sanottua varhaisen vaiheen kilpailutusta.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 5918 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "heldout_t1_tampere_lamminpaa",
+   "raw": "FRAMEWORK_CALL_OFF",
+   "url": "https://tampere.cloudnc.fi/fi-FI/content/425715/20539",
+   "quote": "Tuomi Logistiikka Oy pyysi Tampereen kaupungin perusopetuksen palveluryhmän toimeksiannosta tarjouksia Lamminpään koulun oppimistilojen kalusteista minikilpailutuksena.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 62782 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "heldout_t2_liminga_koulukoti",
+   "raw": "DPS",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/32982/enotice/49575",
+   "quote": "Tämä tarjouspyyntö perustuu Hansel Oy:n Toimitilakalusteet 2021–2025 (DPS) dynaamiseen hankintajärjestelmään (jäljempänä ” DPS”).",
+   "verified": true,
+   "tier": "2h",
+   "note": "Hilma eForms XML"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "heldout_t2_tampere_virastotalo",
+   "raw": "OPEN",
+   "url": "https://tampere.cloudnc.fi/fi-FI/content/460751/13017",
+   "quote": "Kyseessä on hankintalain 32 §:n mukainen avoin menettely.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 95357 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "heldout_t3_tuusula_riihikallio",
+   "raw": "DPS",
+   "url": "https://tuusula.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_sivistyslautakunta/Kokous_2522025/Riihikallion_kampuksen_koulukalusteiden_(71894)",
+   "quote": "Tuusulan kunta toteutti Päiväkoti- ja koulukalusteet 2021‒2025 (DPS) dynaamisen hankintajärjestelmän sisäisen kilpailutuksen koskien Riihikallion ja Rykmentinpuiston kampusten kalusteiden hankintaa.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 20824 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "heldout_t4_ahtari_kampus",
+   "raw": "OPEN",
+   "url": "https://www.mercell.com/de-de/tender/252674078/irtokalusteiden-hankinta-ahtarin-kampus-tuomarniemi-tender.aspx",
+   "quote": "Offenes Verfahren",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 3925 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "heldout_t4_uusikaupunki_kirjasto",
+   "raw": "OPEN",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/16669/enotice/30972/",
+   "quote": "Menettelyn tyyppi TED BT-105: Menettelyn tyyppi\nAvoin menettely",
+   "verified": false,
+   "tier": "2h",
+   "note": "Hilma eForms XML"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "hollolan_kankaan_koulun_ecb1",
+   "raw": "DPS",
+   "url": "https://hollola.cloudnc.fi/fi-FI/Toimielimet/Kunnanhallitus/Kokous_3032026/Kankaan_koulun_kalustekilpailutus_ja_han(35917)",
+   "quote": "Kilpailutus perustuu Päiväkoti- ja koulukalusteet 2021–2027 (DPS) -dynaamisen hankintajärjestelmän sisäiseen tarjouskilpailuun.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 6438 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "ikaalisten_valkean_ruusun_koulun_e220",
+   "raw": "OPEN",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29062/enotice/43609",
+   "quote": "Menettelyn tyyppi TED BT-105: Menettelyn tyyppi Avoin menettely",
+   "verified": false,
+   "tier": "2h",
+   "note": "Hilma eForms XML"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "inarin_inarin_koulu_119f",
+   "raw": "OPEN",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/4492/enotice/7024/",
+   "quote": "Inarin kunta kilpailuttaa ranskalaisella eli käännetyllä menettelyllä ensikertaishankinnan.",
+   "verified": true,
+   "tier": "2h",
+   "note": "Hilma eForms XML"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "jyvaskylan_keskustan_paivakotikoulu_8484",
+   "raw": "DPS",
+   "url": "https://jyvaskyla.cloudnc.fi/download/noname/%7Bd8c5adcd-4f21-4288-aef0-1e17ba17781a%7D/49569",
+   "quote": "Kilpailutus toteutettiin Hansel Oy:n Päiväkoti- ja koulukalusteiden 2021–2025 dynaamisessa hankintajärjestelmässä (DPS) julkaistuna sisäisenä kilpailutuksena.",
+   "verified": false,
+   "tier": "",
+   "note": "rendered 18040 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "kempeleen_ylikylan_koulu_b712",
+   "raw": "OPEN",
+   "url": "https://kempele.cloudnc.fi/fi-FI/content/22245/12334",
+   "quote": "Hankinta toteutetaan rajoitetulla menettelyllä käänteisenä kilpailutuksena, eli ns. 'ranskalaisena urakkana', jossa tarjoajat suunnittelivat koulun tilat tarjouspyynnön ja sen liitteiden mukaan.",
+   "verified": false,
+   "tier": "",
+   "note": "no content: [{\"url\": \"https://kempele.cloudnc.fi/fi-FI/content/22245/12334\", \"error_type\": \"http_error\", \"http_status_code\": 404, \"content\": null}]"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "kolarin_kolarin_monitoimitalo_964c",
+   "raw": "OPEN",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/11576/enotice/16871",
+   "quote": "Menettelyn tyyppi TED BT-105: Menettelyn tyyppi Avoin menettely",
+   "verified": false,
+   "tier": "2h",
+   "note": "Hilma eForms XML"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "kurikan_kaupungin_jyran_paivakoti_426a",
+   "raw": "OPEN",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/22289/enotice/33460",
+   "quote": "Kalustehankinnat ja kalustesuunnittelu toteutetaan käänteisenä kilpailutuksena.",
+   "verified": true,
+   "tier": "2h",
+   "note": "Hilma eForms XML"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "merijarven_koivupuhdon_koulu_a7ee",
+   "raw": "OPEN",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/54328/details",
+   "quote": "Irtokalustehankinta toteutetaan varhaisen vaiheen osallistavana käänteisenä kilpailutuksena, jolloin kustannustaso on lukittu etukäteen ja kalustetoimittajan valintaperusteena tarjoajien joukosta ovat etukäteen määritellyt hankintakriteerit.",
+   "verified": true,
+   "tier": "2h",
+   "note": "Hilma eForms XML"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "mikkelin_etelainen_aluekoulu_20d0",
+   "raw": "OPEN",
+   "url": "https://mikkeli.cloudnc.fi/fi-FI/Toimielimet/Kasvatus_ja_opetuslautakunta/Kokous_3182023/Saimaanportin_yhtenaiskoulun_kalustamine(61618)",
+   "quote": "Hankintamenettely oli avoin EU-hankinta.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 21881 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "ranuan_ranuan_ylakoulu_lukion_7d6c",
+   "raw": "OPEN",
+   "url": "https://paatoksetd10.ranua.fi/kokous/20241109-5.PDF",
+   "quote": "Ranuan kunta on kilpailuttanut uuden Ranuan yläkoulu-lukion irtokalusteiden toimituksen ja asennuksen.",
+   "verified": false,
+   "tier": "",
+   "note": "no content: [{\"url\": \"https://paatoksetd10.ranua.fi/kokous/20241109-5.PDF\", \"error_type\": \"http_error\", \"http_status_code\": 404, \"content\": null}]"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "rovaniemen_napsun_pienten_koulun_29ea",
+   "raw": "DPS",
+   "url": "https://www.hankintailmoitukset.fi/sv/public/procedure/7606/enotice/10059",
+   "quote": "Tarjouspyyntö perustui Hansel Oy:n Päiväkoti- ja koulukalusteet 2021–2025 (DPS) dynaamiseen hankintajärjestelmään (jäljempänä \"DPS\").",
+   "verified": true,
+   "tier": "2h",
+   "note": "Hilma eForms XML"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "saarijarven_saarijarven_koulu_ded0",
+   "raw": "LEASE_OR_LIFECYCLE",
+   "url": "https://saarijarvi.fi/wp-content/uploads/2025/06/Tilinpaatos-2024_KH-24.3.2025_tekniset-korjaukset-17.4.2025_ALLEKIRJOITETTU53.pdf",
+   "quote": "Muutos johtuu muuttuneista koulu- ja kulttuurikeskuksen rakentamisen ja irtaimistohankintojen leasing-vastuista.",
+   "verified": false,
+   "tier": "",
+   "note": "rendered 346385 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "sotkamon_sotkamon_lukion_c276",
+   "raw": "OPEN",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/6543/enotice/8489",
+   "quote": "Avoin menettely",
+   "verified": false,
+   "tier": "2h",
+   "note": "Hilma eForms XML"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "tampereen_ahvenisjarven_koulun_ab72",
+   "raw": "FRAMEWORK_CALL_OFF",
+   "url": "https://tampere.cloudnc.fi/fi-FI/content/480805/20539",
+   "quote": "Tarjouspyyntö (582752 / Ahvenisjärven koulun oppimistilojen irtokalusteet, minikilpailutus) lähetettiin kaikille puitejärjestelyyn valituille sopimuskumppaneille Tarjouspalvelussa 12.11.2025.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 64259 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "tampereen_kissanmaan_koulun_c5aa",
+   "raw": "FRAMEWORK_CALL_OFF",
+   "url": "https://tampere.cloudnc.fi/fi-FI/content/459838/20539",
+   "quote": "Tuomi Logistiikka Oy pyysi Tampereen kaupungin perusopetuksen palveluryhmän toimeksiannosta tarjouksia Kissanmaan koulun oppimistilojen kalusteista minikilpailutuksena.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 62484 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "tampereen_nekalan_koulun_5491",
+   "raw": "SMALL_DIRECT",
+   "url": "https://tampere.cloudnc.fi/fi-FI/Viranhaltijat/Kirjastopalvelujohtaja/Hyllykalusteiden_pienhankinta_Nekalan_ki(466170)",
+   "quote": "Nekalan lähikirjastoon hankitaan esityksen mukaisesti pienhankintana F-Inno Oy:n (Y-tunnus 1871421-2 ) tarjoamat hyllykalusteet.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 53348 chars"
+  },
+  {
+   "kind": "route_train",
+   "unit_id": "teuvan_teuvan_kirjastorakennuksen_a2ef",
+   "raw": "OPEN",
+   "url": "https://cdn.hankintailmoitukset.fi/public-attachments/c66b7d85-66b3-4346-cf9b-08de88dee100",
+   "quote": "Kyseessä on kansallisen kynnysarvon ylittävä tavarahankinta, joka toteutetaan avoimella menettelyllä.",
+   "verified": false,
+   "tier": "",
+   "note": "rendered 11080 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "askolan_askolan_lukion_8464",
+   "raw": "COMPLETED",
+   "opened_on": "2025-08-07",
+   "population_date": "2024-05-06",
+   "url": "https://askola.fi/varhaiskasvatus-ja-opetus/lukio",
+   "quote": "Kou- lut ovat aloittaneet toimintansa 7.8.2025.",
+   "verified": false,
+   "tier": "",
+   "note": "rendered 7366 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "etela_karjalan_imatran_kampus_fb6e",
+   "raw": "COMPLETED",
+   "opened_on": "2026-08",
+   "population_date": "2026-05-29",
+   "url": "https://www.uutisvuoksi.fi/paikalliset/9717998",
+   "quote": "Uudisrakennuksen luovutus tapahtuu keväällä 2026, ja elokuussa opetus alkaa uusissa tiloissa.",
+   "verified": false,
+   "tier": "",
+   "note": "rendered 9313 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "heldout_t1_rovaniemi_vaaranlampi",
+   "raw": "COMPLETED",
+   "opened_on": "2025-08-06",
+   "population_date": "2025-08-31",
+   "url": "https://www.rovaniemi.fi/news/Kaksi-uutta-monitoimitaloa-avaa-ovensa-Rovaniemella--/34981/af22448a-9bf7-4bc6-a649-6d1c6cd64851",
+   "quote": "Koulu, iltapäiväkerhon tilat ja nuorisotila otetaan käyttöön keskiviikkona 6.8.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 4157 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "heldout_t2_oys_f",
+   "raw": "COMPLETED",
+   "opened_on": "2025-10-03",
+   "population_date": "2025-06-30",
+   "url": "https://pohde.cloudnc.fi/fi-FI/Toimielimet/Aluehallitus/Kokous_322026/Tulevaisuuden_sairaala_OYS2030_Callianss(6606)",
+   "quote": "OYS 2030 uudistamisohjelman F-rakennus on valmistunut ja Pohde on vastaanottanut F-rakennuksen työsuorituksen 3.10.2025, jolloin tilat luovutettiin tilaajan käyttöön.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 7550 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "heldout_t4_karhula_paloasema",
+   "raw": "COMPLETED",
+   "opened_on": "2025-10-31",
+   "population_date": "2025-08-31",
+   "url": "https://kymenhva.fi/uutiset/karhulan-uusi-paloasema-vihittiin-kayttoon-juhlallisin-menoin",
+   "quote": "Karhulan uusi paloasema vihittiin käyttöön perjantaina 31.10.2025 juhlallisessa tilaisuudessa",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 4883 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "heldout_t4_toholampi_paloasema",
+   "raw": "COMPLETED",
+   "opened_on": "2026-06-13",
+   "population_date": "2026-06-30",
+   "url": "https://soite.fi/2026/06/11/pelastuslaitoksen-toiminta-siirtyy-uudelle-paloasemalle-toholammilla-13-6",
+   "quote": "Keski-Pohjanmaan hyvinvointialueen Soiten pelastustoimi muuttaa uusiin rakennettuihin tiloihin Toholammilla lauantaina 13.6.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 5388 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "helsingin_konepajan_lukion_6239",
+   "raw": "COMPLETED",
+   "opened_on": "2025-06",
+   "population_date": "2025-07-31",
+   "url": "https://www.ncc.fi/projektit/konepajan-lukio-ja-aikuislukio-helsinki",
+   "quote": "Tilat valmistuivat kesän 2025 alussa.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 4978 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "helsingin_kontulan_pelastusasema_5a06",
+   "raw": "COMPLETED",
+   "opened_on": "2025-01",
+   "population_date": "2024-12-31",
+   "url": "https://pelastustoimi.fi/-/uusi-pelastusasema-kontulaan-erikoisuutena-liikuntasali-kaupunkilaisille",
+   "quote": "Asema aloitti toimintansa tammikuussa 2025, ja siellä järjestetään avoimet ovet 11. helmikuuta kello 16-20.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 90665 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "helsingin_oulunkylan_ala_asteen_koulu_4f9c",
+   "raw": "COMPLETED",
+   "opened_on": "2025-08",
+   "population_date": "2024-05-31",
+   "url": "https://www.hel.fi/fi/uutiset/vuonna-2025-valmistui-kuusi-uutta-ja-nelja-peruskorjattua-paivakotia-ajatuksia-uuden-paivakodin",
+   "quote": "Kaupungin omistukseen valmistui vuonna 2025 kuusi uutta päiväkotia ja neljässä kaupungin päiväkodissa valmistui laaja perusparannus.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 12246 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "inarin_inarin_koulu_119f",
+   "raw": "COMPLETED",
+   "opened_on": "2024-08-08",
+   "population_date": "2024-08-31",
+   "url": "https://www.lapinkansa.fi/on-tosi-kivat-uudet-tilat-inarin-koululaiset-paasi/11285626",
+   "quote": "Inarin kunnassa koulut alkavat torstaina 8.8. ja koulutielle lähtee vajaat 600 lasta ja nuorta.",
+   "verified": false,
+   "tier": "",
+   "note": "rendered 4256 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "isonkyron_isonkyron_hoivaosaston_a744",
+   "raw": "COMPLETED",
+   "opened_on": "2023-12",
+   "population_date": "2023-09-29",
+   "url": "https://isokyro.fi/tiedostopankki/3720/Tilinpaatos-2023-khall-25.3.24_allekirjoitettu-ja-tarkastettu.pdf",
+   "quote": "Puolitoista vuotta kestänyt vaiheistettu investointihanke, Palvelukeskuksen hoivaosaston muutos tehostetun palveluasumisen yksiköksi, valmistui vuoden 2023 lopussa.",
+   "verified": false,
+   "tier": "",
+   "note": "rendered 234418 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "jyvaskylan_jy_09407_normaalikoulun_42ff",
+   "raw": "COMPLETED",
+   "opened_on": "2024-12-31",
+   "population_date": "2024-12-31",
+   "url": "https://www.hyvaks.fi/asiointi/jyvaskylan-normaalikoulun-lukio",
+   "quote": "the works must be completed by 31 December 2024",
+   "verified": false,
+   "tier": "",
+   "note": "rendered 3259 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "kempeleen_ketolanperan_koulun_067f",
+   "raw": "COMPLETED",
+   "opened_on": "2025-12",
+   "population_date": "2025-02-28",
+   "url": "https://kempele.fi/wp-content/uploads/2026/08/Tilinpaatos-2025.pdf",
+   "quote": "Ketolanperän koulun peruskorjaus ja laajennus valmistuivat vuoden 2025 lopussa.",
+   "verified": false,
+   "tier": "",
+   "note": "rendered 240788 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "kempeleen_kirkonkylan_monitoimitalo_9a4d",
+   "raw": "COMPLETED",
+   "opened_on": "2024-01",
+   "population_date": "2023-10-31",
+   "url": "https://www.kempele.fi/wp-content/uploads/2026/01/tilinpaatos_2024.pdf",
+   "quote": "Kirkonkylätalo otettiin puolestaan käyttöön vuoden vaihteessa 2023–2024.",
+   "verified": false,
+   "tier": "",
+   "note": "rendered 239245 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "kempeleen_ylikylan_koulu_b712",
+   "raw": "COMPLETED",
+   "opened_on": "2025-10",
+   "population_date": "2025-10-15",
+   "url": "https://www.rantalakeus.fi/ylikylan-koulun-rakennushankkeet-ovat-loppusuorall/11588783",
+   "quote": "Taito- ja taidesiipi otetaan käyttöön syysloman jälkeen, liikuntahalli ensi tammikuussa.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 5384 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "kotkan_hovinsaaren_paivakoti_0c96",
+   "raw": "COMPLETED",
+   "opened_on": "2026-06-29",
+   "population_date": "2025-08-31",
+   "url": "https://www.kotka.fi/2026/05/hovinsaaren-paivakoti-valmistuu-kesakuussa",
+   "quote": "Hovinsaaren päiväkoti aloittaa toimintansa 29.6.2026",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 86084 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "kurikan_kaupungin_jyran_paivakoti_426a",
+   "raw": "COMPLETED",
+   "opened_on": "2026-05",
+   "population_date": "2026-07-30",
+   "url": "https://kurikka.fi/varhaiskasvatus-ja-opetus/varhaiskasvatus/varhaiskasvatuksen-toimipaikat-ja-palvelut/paivakodit/kettukallion-paivakoti-kurikka",
+   "quote": "Kettukallion päiväkoti on avattu toukokuussa 2026.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 2874 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "merijarven_koivupuhdon_koulu_a7ee",
+   "raw": "NOT_YET",
+   "opened_on": "2027-08",
+   "population_date": "2026-03-31",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/44016",
+   "quote": "Koulu valmistuu 1.4.2027 ja otetaan käyttöön 1.8.2027.",
+   "verified": true,
+   "tier": "2h",
+   "note": "Hilma eForms XML"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "narpes_pjelax_skola_f4dc",
+   "raw": "COMPLETED",
+   "opened_on": "2026-08-12",
+   "population_date": "2026-03-31",
+   "url": "https://www.instagram.com/p/Db5ebuqjQc2/",
+   "quote": "“Imorgon 12.8 börjar ett nytt läsår i Närpes skolor och förskolor”",
+   "verified": false,
+   "tier": "",
+   "note": "rendered 3535 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "rovaniemen_napsun_pienten_koulun_29ea",
+   "raw": "NOT_YET",
+   "opened_on": "2026-12",
+   "population_date": "2026-10-30",
+   "url": "https://rovaniemi.cloudnc.fi/fi-FI/Toimielimet/Kaupunginhallitus/Kokous_23112026/Maararahamuutos_vuoden_2026_investointio(294683)",
+   "quote": "Nivavaaran pienten koulu valmistuu jouluna 2026, ja investoinnin kustannukseksi muodostuu viimeisimmän kustannusarvion mukaan 0,715 milj. euroa.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 12265 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "siilinjarven_siilinkosken_paivakoti_d9ab",
+   "raw": "COMPLETED",
+   "opened_on": "2024-09-06",
+   "population_date": "2023-03-31",
+   "url": "https://www.facebook.com/siilinjarven.kunta/posts/-siilinkosken-p%C3%A4iv%C3%A4kodin-viralliset-avajaiset-p%C3%A4iv%C3%A4-t%C3%A4ynn%C3%A4-iloa-ja-yhdess%C3%A4oloa-s/1074990767563981/",
+   "quote": "Siilinkosken uusi päiväkoti avasi tänään ovensa virallisesti.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 3470 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "simon_maksniemen_vanhimman_koulun_1fa8",
+   "raw": "NOT_YET",
+   "opened_on": "",
+   "population_date": "2023-12-31",
+   "url": "https://kiertonet.fi/huutokaupat/maksniemen-vanha-hirsikoulu-n-280-m2-purettavaksi-ja-poisvietäväksi-simo-249429",
+   "quote": "Rakennukseen on laadittu vuonna 2022 peruskorjaus- ja julkisivukorjaussuunnitelmat, mutta suunniteltua peruskorjausta ei ole toteutettu.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 5677 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "tampereen_kissanmaan_koulun_c5aa",
+   "raw": "COMPLETED",
+   "opened_on": "2026-01",
+   "population_date": "2025-09-30",
+   "url": "https://tampere.cloudnc.fi/download/noname/%7B541f06cd-9e24-4bd3-bc4f-e1aacd2ba858%7D/10973033",
+   "quote": "Koulun ja päiväkodin toiminta alkoi tammikuun alussa 2026.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 6498 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "tervon_tervon_yhtenaiskoulu_cf56",
+   "raw": "COMPLETED",
+   "opened_on": "2025-11-28",
+   "population_date": "2026-07-31",
+   "url": "https://www.facebook.com/tervonkunta/posts/tervon-uusi-koulu-ja-kirjastorakennus-on-tullut-valmiiksi-ja-luovutettu-kunnalle/1250196247144219/",
+   "quote": "Urakoitsijan edustaja Timo Kainulainen luovutti koulun avaimet rehtori Hanna Airaksiselle tänään vastaanottotarkastuksen yhteydessä.",
+   "verified": true,
+   "tier": "2",
+   "note": "rendered 5601 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "uudenkaupungin_kalannin_koulun_fead",
+   "raw": "COMPLETED",
+   "opened_on": "2022-02",
+   "population_date": "2025-12-15",
+   "url": "https://www.vakka.fi/uutiset/kalannin-alakoulu-siirtyy-vaistotiloihin-hiihtolomalla-6.221.124206.93495440f9",
+   "quote": "Kalannin alakoulun ja eskarin siirtyminen uusiin väistötiloihin yläkoulun yhteyteen tapahtuu viikolla kahdeksan eli hiihtolomaviikon aikana.",
+   "verified": false,
+   "tier": "",
+   "note": "rendered 1572 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "vantaan_jokiniemen_yhtenaiskoulu_0ae5",
+   "raw": "COMPLETED",
+   "opened_on": "",
+   "population_date": "2023-12-13",
+   "url": "https://www.vantaa.fi/sites/default/files/document/Sis%C3%A4ilma_Jokiniemi_Nettiin%20Tiedote%20Jokiniemen%20koulu%2030.9.2021.pdf",
+   "quote": "Valkoisen talon rakennustyöt kestävät vuoden 2022 loppuun ja tilat otetaan koulukäyttöön tammikuussa 2023.",
+   "verified": false,
+   "tier": "",
+   "note": "rendered 4284 chars"
+  },
+  {
+   "kind": "completion",
+   "unit_id": "vantaan_lentolan_paivakoti_bc17",
+   "raw": "COMPLETED",
+   "opened_on": "2026-02",
+   "population_date": "2025-11-27",
+   "url": "https://vantaa.rekrytointi.com/paikat/index.php?o=A_A&jid=18474",
+   "quote": "Päiväkotimme on kaksikerroksinen puurakenteinen valoisa ja avara talo, joka on avattu helmikuussa 2026.",
+   "verified": false,
+   "tier": "",
+   "note": "rendered 960 chars"
+  }
+ ],
+ "exam_a": {
+  "before": {
+   "n_units": 25,
+   "n_with_truth": 25,
+   "missing_truth": [],
+   "truth_counts": {
+    "UNKNOWN": 22,
+    "OPEN": 2,
+    "FRAMEWORK_CALL_OFF": 1
+   },
+   "not_scored": [
+    {
+     "unit_id": "mynamaen_laurin_koulu_40bf",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "sipoon_sipoon_pelastusasema_fd4c",
+     "truth": "UNKNOWN",
+     "v3": "OPEN"
+    },
+    {
+     "unit_id": "kajaanin_kajaanin_paloaseman_0655",
+     "truth": "UNKNOWN",
+     "v3": "OPEN"
+    },
+    {
+     "unit_id": "siikajoen_makelanrinteen_tehostetun_palveluasumisy_f7d8",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "kalajoen_kalajoen_terveyskeskus_33bc",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "askolan_askolan_lukion_8464",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "jyvaskylan_jy_09407_normaalikoulun_42ff",
+     "truth": "UNKNOWN",
+     "v3": "DPS"
+    },
+    {
+     "unit_id": "etela_karjalan_hyvinvointialueen_joutsenon_paloase_0af3",
+     "truth": "UNKNOWN",
+     "v3": "FRAMEWORK_CALL_OFF"
+    },
+    {
+     "unit_id": "kalajoen_kalajoen_varhaiskasvatuskeskus_ba87",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "kotkan_hovinsaaren_paivakoti_0c96",
+     "truth": "UNKNOWN",
+     "v3": "OPEN"
+    },
+    {
+     "unit_id": "kankaanpaan_hongon_paivakoti_9f05",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "narpes_pjelax_skola_f4dc",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "nousiaisten_henrikin_yhtenaiskoulu_c1a1",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "tervon_tervon_yhtenaiskoulu_cf56",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "sastamalan_sylvaan_koulun_89ca",
+     "truth": "UNKNOWN",
+     "v3": "FRAMEWORK_CALL_OFF"
+    },
+    {
+     "unit_id": "ruokolahden_hyvinvointiasema_41be",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "kotkan_karhulan_paivakoti_e59b",
+     "truth": "UNKNOWN",
+     "v3": "OPEN"
+    },
+    {
+     "unit_id": "kuopion_pirtin_koulu_ca18",
+     "truth": "UNKNOWN",
+     "v3": "FRAMEWORK_CALL_OFF"
+    },
+    {
+     "unit_id": "kuopion_riistaveden_yhtenaiskoulu_ad5d",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "etela_savon_kuunsilta_palvelutalo_juva_b555",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "varkauden_varkauden_pelastusasema_cd99",
+     "truth": "UNKNOWN",
+     "v3": "OPEN"
+    },
+    {
+     "unit_id": "kuopion_saarikellon_paivakoti_d36e",
+     "truth": "UNKNOWN",
+     "v3": "FRAMEWORK_CALL_OFF"
+    }
+   ],
+   "n_scored": 3,
+   "precision_v3": {
+    "OPEN": {
+     "k": 2,
+     "n": 3,
+     "p": 0.67,
+     "ci95": [
+      0.21,
+      0.94
+     ]
+    }
+   },
+   "accuracy_v3": {
+    "k": 2,
+    "n": 3,
+    "p": 0.67,
+    "ci95": [
+     0.21,
+     0.94
+    ]
+   },
+   "commitment_v3": {
+    "k": 13,
+    "n": 25,
+    "p": 0.52,
+    "ci95": [
+     0.33,
+     0.7
+    ]
+   },
+   "precision_v2": {
+    "OPEN": {
+     "k": 2,
+     "n": 3,
+     "p": 0.67,
+     "ci95": [
+      0.21,
+      0.94
+     ]
+    }
+   },
+   "accuracy_v2": {
+    "k": 2,
+    "n": 3,
+    "p": 0.67,
+    "ci95": [
+     0.21,
+     0.94
+    ]
+   },
+   "commitment_v2": {
+    "k": 11,
+    "n": 25,
+    "p": 0.44,
+    "ci95": [
+     0.27,
+     0.63
+    ]
+   },
+   "precision_baseline": {
+    "OPEN": {
+     "k": 2,
+     "n": 3,
+     "p": 0.67,
+     "ci95": [
+      0.21,
+      0.94
+     ]
+    }
+   },
+   "accuracy_baseline": {
+    "k": 2,
+    "n": 3,
+    "p": 0.67,
+    "ci95": [
+     0.21,
+     0.94
+    ]
+   },
+   "commitment_baseline": {
+    "k": 25,
+    "n": 25,
+    "p": 1.0,
+    "ci95": [
+     0.87,
+     1
+    ]
+   },
+   "unknown_share_v3": {
+    "k": 12,
+    "n": 25,
+    "p": 0.48,
+    "ci95": [
+     0.3,
+     0.67
+    ]
+   },
+   "coverage": {
+    "yes": {
+     "k": 1,
+     "n": 1,
+     "p": 1.0,
+     "ci95": [
+      0.21,
+      1
+     ]
+    },
+    "no": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "ci95": null
+    },
+    "possible_calloff_share": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "ci95": [
+      0,
+      0.66
+     ]
+    },
+    "decided_accuracy": {
+     "k": 1,
+     "n": 1,
+     "p": 1.0,
+     "ci95": [
+      0.21,
+      1
+     ]
+    }
+   },
+   "silent": {
+    "n": 1,
+    "v3_explained": {
+     "k": 0,
+     "n": 1,
+     "p": 0.0,
+     "ci95": [
+      0,
+      0.79
+     ]
+    },
+    "v2_explained": {
+     "k": 0,
+     "n": 1,
+     "p": 0.0,
+     "ci95": [
+      0,
+      0.79
+     ]
+    },
+    "always_open_explained": {
+     "k": 0,
+     "n": 1,
+     "p": 0.0,
+     "ci95": [
+      0,
+      0.79
+     ]
+    }
+   },
+   "leaks": [],
+   "pass_1_calloff_precision": {
+    "DPS": null,
+    "FRAMEWORK_CALL_OFF": null
+   },
+   "pass_2_silent": false,
+   "scored_rows": [
+    {
+     "unit_id": "siikajoen_paavolan_monitoimitalon_9982",
+     "name": "Paavolan monitoimitalon",
+     "as_of": "2023-08-31",
+     "truth": "OPEN",
+     "v3": "OPEN",
+     "v3_rule": "own_calls",
+     "v2": "OPEN",
+     "leak": false,
+     "covered": "possible"
+    },
+    {
+     "unit_id": "sastamalan_pehulan_monipalvelukeskus_19c5",
+     "name": "Pehulan monipalvelukeskus",
+     "as_of": "2024-08-31",
+     "truth": "FRAMEWORK_CALL_OFF",
+     "v3": "OPEN",
+     "v3_rule": "own_calls",
+     "v2": "OPEN",
+     "leak": false,
+     "covered": "yes"
+    },
+    {
+     "unit_id": "kaarinan_kaarinan_lukion_f4f4",
+     "name": "Kaarinan lukion",
+     "as_of": "2025-08-25",
+     "truth": "OPEN",
+     "v3": "OPEN",
+     "v3_rule": "own_calls",
+     "v2": "OPEN",
+     "leak": false,
+     "covered": "possible"
+    }
+   ]
+  },
+  "after": {
+   "n_units": 25,
+   "n_with_truth": 25,
+   "missing_truth": [],
+   "truth_counts": {
+    "UNKNOWN": 21,
+    "OPEN": 3,
+    "FRAMEWORK_CALL_OFF": 1
+   },
+   "not_scored": [
+    {
+     "unit_id": "mynamaen_laurin_koulu_40bf",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "sipoon_sipoon_pelastusasema_fd4c",
+     "truth": "UNKNOWN",
+     "v3": "OPEN"
+    },
+    {
+     "unit_id": "kajaanin_kajaanin_paloaseman_0655",
+     "truth": "UNKNOWN",
+     "v3": "OPEN"
+    },
+    {
+     "unit_id": "siikajoen_makelanrinteen_tehostetun_palveluasumisy_f7d8",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "kalajoen_kalajoen_terveyskeskus_33bc",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "askolan_askolan_lukion_8464",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "jyvaskylan_jy_09407_normaalikoulun_42ff",
+     "truth": "UNKNOWN",
+     "v3": "DPS"
+    },
+    {
+     "unit_id": "etela_karjalan_hyvinvointialueen_joutsenon_paloase_0af3",
+     "truth": "UNKNOWN",
+     "v3": "FRAMEWORK_CALL_OFF"
+    },
+    {
+     "unit_id": "kalajoen_kalajoen_varhaiskasvatuskeskus_ba87",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "kotkan_hovinsaaren_paivakoti_0c96",
+     "truth": "UNKNOWN",
+     "v3": "OPEN"
+    },
+    {
+     "unit_id": "kankaanpaan_hongon_paivakoti_9f05",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "narpes_pjelax_skola_f4dc",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "nousiaisten_henrikin_yhtenaiskoulu_c1a1",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "sastamalan_sylvaan_koulun_89ca",
+     "truth": "UNKNOWN",
+     "v3": "FRAMEWORK_CALL_OFF"
+    },
+    {
+     "unit_id": "ruokolahden_hyvinvointiasema_41be",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "kotkan_karhulan_paivakoti_e59b",
+     "truth": "UNKNOWN",
+     "v3": "OPEN"
+    },
+    {
+     "unit_id": "kuopion_pirtin_koulu_ca18",
+     "truth": "UNKNOWN",
+     "v3": "FRAMEWORK_CALL_OFF"
+    },
+    {
+     "unit_id": "kuopion_riistaveden_yhtenaiskoulu_ad5d",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "etela_savon_kuunsilta_palvelutalo_juva_b555",
+     "truth": "UNKNOWN",
+     "v3": "UNKNOWN"
+    },
+    {
+     "unit_id": "varkauden_varkauden_pelastusasema_cd99",
+     "truth": "UNKNOWN",
+     "v3": "OPEN"
+    },
+    {
+     "unit_id": "kuopion_saarikellon_paivakoti_d36e",
+     "truth": "UNKNOWN",
+     "v3": "FRAMEWORK_CALL_OFF"
+    }
+   ],
+   "n_scored": 4,
+   "precision_v3": {
+    "OPEN": {
+     "k": 2,
+     "n": 3,
+     "p": 0.67,
+     "ci95": [
+      0.21,
+      0.94
+     ]
+    }
+   },
+   "accuracy_v3": {
+    "k": 2,
+    "n": 4,
+    "p": 0.5,
+    "ci95": [
+     0.15,
+     0.85
+    ]
+   },
+   "commitment_v3": {
+    "k": 13,
+    "n": 25,
+    "p": 0.52,
+    "ci95": [
+     0.33,
+     0.7
+    ]
+   },
+   "precision_v2": {
+    "OPEN": {
+     "k": 2,
+     "n": 3,
+     "p": 0.67,
+     "ci95": [
+      0.21,
+      0.94
+     ]
+    }
+   },
+   "accuracy_v2": {
+    "k": 2,
+    "n": 4,
+    "p": 0.5,
+    "ci95": [
+     0.15,
+     0.85
+    ]
+   },
+   "commitment_v2": {
+    "k": 11,
+    "n": 25,
+    "p": 0.44,
+    "ci95": [
+     0.27,
+     0.63
+    ]
+   },
+   "precision_baseline": {
+    "OPEN": {
+     "k": 3,
+     "n": 4,
+     "p": 0.75,
+     "ci95": [
+      0.3,
+      0.95
+     ]
+    }
+   },
+   "accuracy_baseline": {
+    "k": 3,
+    "n": 4,
+    "p": 0.75,
+    "ci95": [
+     0.3,
+     0.95
+    ]
+   },
+   "commitment_baseline": {
+    "k": 25,
+    "n": 25,
+    "p": 1.0,
+    "ci95": [
+     0.87,
+     1
+    ]
+   },
+   "unknown_share_v3": {
+    "k": 12,
+    "n": 25,
+    "p": 0.48,
+    "ci95": [
+     0.3,
+     0.67
+    ]
+   },
+   "coverage": {
+    "yes": {
+     "k": 1,
+     "n": 1,
+     "p": 1.0,
+     "ci95": [
+      0.21,
+      1
+     ]
+    },
+    "no": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "ci95": null
+    },
+    "possible_calloff_share": {
+     "k": 0,
+     "n": 3,
+     "p": 0.0,
+     "ci95": [
+      0,
+      0.56
+     ]
+    },
+    "decided_accuracy": {
+     "k": 1,
+     "n": 1,
+     "p": 1.0,
+     "ci95": [
+      0.21,
+      1
+     ]
+    }
+   },
+   "silent": {
+    "n": 1,
+    "v3_explained": {
+     "k": 0,
+     "n": 1,
+     "p": 0.0,
+     "ci95": [
+      0,
+      0.79
+     ]
+    },
+    "v2_explained": {
+     "k": 0,
+     "n": 1,
+     "p": 0.0,
+     "ci95": [
+      0,
+      0.79
+     ]
+    },
+    "always_open_explained": {
+     "k": 0,
+     "n": 1,
+     "p": 0.0,
+     "ci95": [
+      0,
+      0.79
+     ]
+    }
+   },
+   "leaks": [],
+   "pass_1_calloff_precision": {
+    "DPS": null,
+    "FRAMEWORK_CALL_OFF": null
+   },
+   "pass_2_silent": false,
+   "scored_rows": [
+    {
+     "unit_id": "siikajoen_paavolan_monitoimitalon_9982",
+     "name": "Paavolan monitoimitalon",
+     "as_of": "2023-08-31",
+     "truth": "OPEN",
+     "v3": "OPEN",
+     "v3_rule": "own_calls",
+     "v2": "OPEN",
+     "leak": false,
+     "covered": "possible"
+    },
+    {
+     "unit_id": "sastamalan_pehulan_monipalvelukeskus_19c5",
+     "name": "Pehulan monipalvelukeskus",
+     "as_of": "2024-08-31",
+     "truth": "FRAMEWORK_CALL_OFF",
+     "v3": "OPEN",
+     "v3_rule": "own_calls",
+     "v2": "OPEN",
+     "leak": false,
+     "covered": "yes"
+    },
+    {
+     "unit_id": "tervon_tervon_yhtenaiskoulu_cf56",
+     "name": "Tervon yhtenäiskoulu",
+     "as_of": "2025-07-31",
+     "truth": "OPEN",
+     "v3": "UNKNOWN",
+     "v3_rule": "none",
+     "v2": "UNKNOWN",
+     "leak": false,
+     "covered": "possible"
+    },
+    {
+     "unit_id": "kaarinan_kaarinan_lukion_f4f4",
+     "name": "Kaarinan lukion",
+     "as_of": "2025-08-25",
+     "truth": "OPEN",
+     "v3": "OPEN",
+     "v3_rule": "own_calls",
+     "v2": "OPEN",
+     "leak": false,
+     "covered": "possible"
+    }
+   ]
+  }
+ },
+ "practice_agreement": {
+  "before": {
+   "both_known": 21,
+   "agree": 21,
+   "disagreements": []
+  },
+  "after": {
+   "both_known": 37,
+   "agree": 34,
+   "disagreements": [
+    [
+     "heldout_t1_tampere_lamminpaa",
+     "INSIDE_CONSTRUCTION_CONTRACT",
+     "FRAMEWORK_CALL_OFF"
+    ],
+    [
+     "tampereen_nekalan_koulun_5491",
+     "USER_BOUGHT",
+     "SMALL_DIRECT"
+    ],
+    [
+     "heldout_t1_rovaniemi_vaaranlampi",
+     "DPS",
+     "OPEN"
+    ]
+   ]
+  }
+ },
+ "completion": {
+  "before": {
+   "verified_dates": 88,
+   "within_3_months": 61,
+   "median_months_off": 0.5
+  },
+  "after": {
+   "verified_dates": 101,
+   "within_3_months": 68,
+   "median_months_off": 0.5
+  }
+ }
+}

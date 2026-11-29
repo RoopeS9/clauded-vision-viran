@@ -93,7 +93,7 @@ def main() -> int:
     rep = {"run_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "checked": len(its),
            "newly_verified": {k: sum(1 for i in its if i["kind"] == k and i["verified"]) for k in ("route_test", "route_train", "completion")},
            "checked_by_kind": {k: sum(1 for i in its if i["kind"] == k) for k in ("route_test", "route_train", "completion")},
-           "by_tier": {t: sum(1 for i in its if i["tier"] == t) for t in ("2h", "2")}, "items": its}
+           "by_tier": {t: sum(1 for i in its if i["tier"] == t and i["verified"]) for t in ("2h", "2")}, "items": its}
 
     # exam A re-score, frozen predictions, same rule; collector label now also accepted at tier 2
     from eval_v3.score_test import NOT_SCORED, label_of, score_buildings
@@ -119,8 +119,9 @@ def main() -> int:
             lab = d.get("label")
             if lab in (None, "UNKNOWN") and with_tier2 and ("route_train", d["unit_id"]) in new:
                 lab = new[("route_train", d["unit_id"])]["raw"]
-            a = label_of(agent_truth(d["unit_id"], "train") or {})
-            if lab not in (None, "UNKNOWN") and a not in ("UNKNOWN", "NOT_YET", "-", None) and a not in NOT_SCORED:
+            t = agent_truth(d["unit_id"], "train") or agent_truth(re.sub(r"^heldout_t\d+_", "", d["unit_id"]), "train")
+            a = (t or {}).get("label", "-")   # E1's definition; earlier held-out buildings are stored without the heldout_tN_ prefix
+            if lab not in (None, "UNKNOWN") and a not in ("UNKNOWN", "NOT_YET", "-", None):
                 both += 1
                 agr += lab == a
                 if lab != a:
@@ -163,6 +164,9 @@ def main() -> int:
              f"| Completion: within ±3 months of the population date | {cb['within_3_months']} | {ca['within_3_months']} |",
              f"| Completion: median months off | {cb['median_months_off']} | {ca['median_months_off']} |", "",
              f"Practice disagreements after: {pb['disagreements']}", "",
+             "Agreement uses E1's definition (`eval_v3/collect_truth.py`: the agents' label as written, UNKNOWN / NOT_YET / missing left out); "
+             "a first version of this report missed the 8 earlier held-out buildings (stored without the `heldout_tN_` prefix) and gave 15 of 15 before, "
+             "23 of 24 after; corrected before reporting. With the fix, before reproduces E1 (21 of 21).", "",
              "Exam A rows after (truth known):", ""]
     for r in a["scored_rows"]:
         lines.append(f"- {r['unit_id']}: truth {r['truth']}, frozen v3 {r['v3']}{' (leak: truth before the prediction date)' if r.get('leak') else ''}")
