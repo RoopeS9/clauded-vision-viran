@@ -1,0 +1,145 @@
+{
+ "_about": "Second, row-by-row reading by an AI session (Claude) of a random sample of 20 cards (seed 29), on 29 Nov 2026: 'right' if the quote states when this building opens or is completed. Labels written down after the reading (the prose in FORWARD_SE.md / FORWARD_NO.md was first). Wrong: Norrbotten hospital: 'inviga sjukhuset inom fem år', no year",
+ "labels": [
+  {
+   "position": 1,
+   "unit_id": "grums_kommun_partnering_byggnation_aktivitetshall_och_idrottshallar_samt_renover",
+   "building": "Grums Bibliotekshuset (renovation; planned return in April 2027). The procurement also includes an unnamed new combined activity and sports hall; the council's stated target was construction start in 2027, with a build time of about two years (around 2029).",
+   "quote": "Målet är att verksamheterna ska kunna flytta tillbaka under våren 2027.",
+   "label": "right"
+  },
+  {
+   "position": 2,
+   "unit_id": "borås_stad_bäckängsgymnasiet_campus_om_och_tillbyggnad",
+   "building": "Bäckängsgymnasiet campus (Campus Bäckäng)",
+   "quote": "Startar: oktober 2025 | Planeras att vara klart: september 2028",
+   "label": "right"
+  },
+  {
+   "position": 3,
+   "unit_id": "skolfastigheter_i_stockholm_aktiebolag_sisab__lillholmsskolan_ombyggnad_hus_a",
+   "building": "Lillholmsskolan, House A — renovation/remodelling and extension of the school building, including a new ventilation plant room",
+   "quote": "Hus A Produktion oktober 2026 - augusti 2027 Inflyttning oktober 2027",
+   "label": "right"
+  },
+  {
+   "position": 4,
+   "unit_id": "norrköpings_kommun_upphandling_av_hyresvärd_lss_gruppbostad_i_norrköpings_kommun",
+   "building": "LSS group home at Myrvägen 51, Svärtinge 8:1 (new build)",
+   "quote": "Förutsättningarna för anbudet är att Norrköpings kommun tecknar ett 20-årigt hyravtal med preliminär start 2027-09-01.",
+   "label": "right"
+  },
+  {
+   "position": 5,
+   "unit_id": "region_norrbotten_2025_regionens_nya_sjukhus_i_kiruna_rnsik_",
+   "building": "New hospital for Region Norrbotten in Kiruna (RNSiK)",
+   "quote": "Planen är att inviga sjukhuset inom fem år och hittills har både förstudie, plan- och programarbete tagits fram i rekordfart.",
+   "label": "wrong"
+  },
+  {
+   "position": 6,
+   "unit_id": "region_västmanland_nytt_akutsjukhus_västerås_etapp_2_byggnad_95",
+   "building": "Building 95",
+   "quote": "Byggstarten planeras till juni 2027 och själva byggtiden beräknas till cirka tre och ett halvt år med inflyttning och första patienten vid årsskiftet 2030/2031.",
+   "label": "right"
+  },
+  {
+   "position": 7,
+   "unit_id": "uppsala_kommun_skolfastigheter_ab_bälinge_nya_skola",
+   "building": "Bälinge nya skola",
+   "quote": "Målsättningen är att kunna färdigställa den nya skolan och idrottshallen till höstterminens start 2029.",
+   "label": "right"
+  },
+  {
+   "position": 8,
+   "unit_id": "båstads_kommun_strandängsskolan_om_tillbyggnad_f_6",
+   "building": "Strandängsskolan — buildings D–H (F–6)",
+   "quote": "Arbetet beräknas vara klart i december 2027.",
+   "label": "right"
+  },
+  {
+   "position": 9,
+   "unit_id": "göteborgs_stad_stadsfastighetsförvaltningen_ryaskolan_f_6_ombyggnad_hus_a_och_öv",
+   "building": "Ryaskolan – main building (house A)",
+   "quote": "Ombyggnaden av hus A och den övre skolgården kommer att vara klara till höstterminen 2027.",
+   "label": "right"
+  },
+  {
+   "position": 10,
+   "unit_id": "hallstahammars_kommun_nibbleskolan_nybyggnation",
+   "building": "Nibbleskolan",
+   "quote": "Byggstart är planerad till våren 2027 och skolan beräknas stå färdig våren 2029.",
+   "label": "right"
+  },
+  {
+   "position": 11,
+   "unit_id": "östersunds_kommun_säbo_solliden_nybyggnad_särskilt_boende_karlslund_2_1_östersun",
+   "building": "SÄBO Solliden",
+   "quote": "Hösten 2028 planeras ett nybyggt boende öppna på Solliden, då kommer medborgare erbjudas lägenhet på det nya boendet och Björkbacka kommer att stängas.",
+   "label": "right"
+  },
+  {
+   "position": 12,
+   "unit_id": "eskilstuna_kommunfastigheter_aktiebolag_räddningsstation_syd_partnering",
+   "building": "Räddningsstation Syd",
+   "quote": "Räddningsstationen beräknas vara färdigbyggd i början av 2028.",
+   "label": "right"
+  },
+  {
+   "position": 13,
+   "unit_id": "umeå_kommun_nybyggnad_umeå_östra_brandstation",
+   "building": "Umeå östra brandstation",
+   "quote": "Umeå östra brandstation håller på att byggas på det nya området Tomtebo strand och beräknas stå klar i slutet av 2027.",
+   "label": "right"
+  },
+  {
+   "position": 14,
+   "unit_id": "telge_inköp_ab_ti_2025_1001_nybyggnation_förskola_igelsta",
+   "building": "Igelsta förskolor",
+   "quote": "Byggnationen startar i Q1 2026 och planeras stå färdig i Q4 2027.",
+   "label": "right"
+  },
+  {
+   "position": 15,
+   "unit_id": "serviceförvaltningen_sef__hammars_park_förskola",
+   "building": "Hammars Park förskola",
+   "quote": "Planerad byggstart 2027-02-15 och färdigställande 2028-11-01.",
+   "label": "right"
+  },
+  {
+   "position": 16,
+   "unit_id": "västra_götalandsregionen_om_och_tillbyggnation_fristads_folkhögskola",
+   "building": "Fristads folkhögskola — the new Estethuset and renovations to existing school buildings",
+   "quote": "De nya och renoverade lokalerna planeras att tas i bruk efter sommaren 2027.",
+   "label": "right"
+  },
+  {
+   "position": 17,
+   "unit_id": "stadsfastighetsförvaltningen_gamla_tumlehedsvägen_anpassning_till_förskola_och_l",
+   "building": "Gamla Tumlehedsvägen 100–104 förskola and Lillebyvägen 9 förskola",
+   "quote": "Vi börjar bygga under våren 2027 och planen är att vara klara under hösten 2028.",
+   "label": "right"
+  },
+  {
+   "position": 18,
+   "unit_id": "tranemo_kommun_nybyggnation_vård_och_omsorgsboende_solbacken",
+   "building": "Solbacken",
+   "quote": "Runt årsskiftet 2027/28 ska nya Solbacken med 36 lägenheter vara klart för inflyttning.",
+   "label": "right"
+  },
+  {
+   "position": 19,
+   "unit_id": "serviceförvaltningen_sef__mölledalsskolan_ombyggnad_för_ny_skola_inklusive_nya_b",
+   "building": "Mölledalsskolan — conversion and renovation of the existing hangar into a new school, with a new gymnasium and ancillary buildings",
+   "quote": "Skolan, som ska rymma cirka 780 elever, planeras stå klar till höstterminen 2029 med en investeringskostnad på drygt 287 miljoner kronor.",
+   "label": "right"
+  },
+  {
+   "position": 20,
+   "unit_id": "region_kalmar_län_partnering_om_och_tillbyggnad_av_hus_07_västerviks_sjukhus_",
+   "building": "Hus 07, Västerviks sjukhus",
+   "quote": "Målsättningen är att förlossningen ska kunna flytta tillbaka till sina ordinarie lokaler i augusti 2027.",
+   "label": "right"
+  }
+ ]
+}

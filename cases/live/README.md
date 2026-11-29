@@ -1,5 +1,8 @@
 # Live predictions (as of 2026-11-28)
 
+> Updated 29 Nov 2026: this file predates the promotion of window v2 (the year before opening) into the registry; windows and lights here use the superseded −17..−8 window. Current: `forecasts/FORECASTS.md` and `NIGHT_RESULTS.md`.
+
+
 Five public buildings under construction with a stated completion between 2027-05 and 2028-04 and **no furniture (CPV 39) call published yet** (checked on Hilma by the buyer's business ID, and in the Viran dataset). Each file `<slug>.json` holds project, buyer, evidence ids (`cases/evidence/ev_live_*.json`, quotes verbatim in `cases/sources/`), signals, window with arithmetic, traffic light, buying route (`cases/evidence/route_live_<slug>.json`) and supplier action.
 
 Rules used: **ST02 Finnish window = completion minus 17 .. minus 8 months** (registry `ST02.lag.by_country.FI`, frozen in `45c5385` before round 2; fitted on round 1 + Noodi + Ikaalinen; held-out round 2 timing 3/4, see `cases/heldout/RESULTS.md`). ST02 is still a hypothesis; the old default 0..9 months (round 1: 1/17, failed) stays only for non-Finnish buyers. Light per `schema/supplier_profile.fi_furniture.yaml` and `verify.triage_light`: stage >= L3 and window start <= 6 months away = green, and green stays while the window is open; window closed = red; ST09 caps the light at yellow for suppliers outside a buyer's framework. Today = 2026-11-28.

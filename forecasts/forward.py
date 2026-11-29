@@ -288,7 +288,7 @@ def render(cards_: list[dict], comp: list[dict]) -> None:
              f"- Opening date confirmed by a public source (quote found word for word on the fetched page): **{tiers.get('A', 0)}** (tier A, the "
              f"pre-registered rule); found only with Hilma XML or the rendering fetch, added after the rule: {tiers.get('A2', 0)} (tier A2); "
              f"already finished by a source: {tiers.get('dropped: finished', 0)}; notice date only: {tiers.get('B', 0)} (tier B, no card).",
-             f"- Of tier A: **{len(op)} open forecasts**, {sum(c['status'] == 'already published' for c in cards_)} already have a named furniture notice; "
+             f"- Of the {len(cards_)} cards (tier A and A2): **{len(op)} open forecasts** ({sum(c.get('tier') == 'A' for c in op)} tier A, from the pre-registered rule; {sum(c.get('tier') == 'A2' for c in op)} tier A2), {sum(c['status'] == 'already published' for c in cards_)} already have a named furniture notice; "
              f"windows open now: {sum(c['window_v2'][0] <= TODAY.isoformat() for c in op)}; opening later: {sum(c['window_v2'][0] > TODAY.isoformat() for c in op)}.",
              f"- Doors (frozen v3): {dict(collections.Counter(c.get('route_v3') for c in op))}.", "",
              "| Building | Type | Buyer | Opens (stated) | Window v2 | Light | Door | Status | Tier | Evidence |", "|---|---|---|---|---|---|---|---|---|---|"]

@@ -60,11 +60,11 @@ Made 29 Nov 2026 by `python -m forecasts.forward_se population|verify|cards`; ru
 | I-huset (Infektionshuset) at Huddinge Hospital; the procurement covers its extension and renovation. | health | Locum AB | 15 Jan 2031 | 15 Jan 2030 – 15 Jan 2031 | yellow | open forecast | "Den nya tillbyggnaden planeras vara färdig innan sommaren 2030, och hela projektet beräknas stå klart i början av 2031." ([source](https://socialdemokraternaistockholm.se/stockholm/nyheter/artiklar/2026-05-21-region-stockholm-pandemirustar-infektionshuset-i-huddinge)) |
 
 ## Read by hand after the run (29 Nov)
-- **Is the opening quote right?** A random sample of 20 cards (seed 29), same criterion as the Finnish check: **19 of 20** quotes state
+- **Is the opening quote right?** A random sample of 20 cards (seed 29), same criterion as the Finnish check (labels: `forward_se_handcheck.json`): **19 of 20** quotes state
   when the building opens or is completed. The miss: the new Norrbotten hospital ("inviga sjukhuset inom fem år", no year in the quote).
   Weak but counted right: an LSS group home whose date is the planned start of the buyer's lease.
 - **What did not transfer:** the club check (Swedish framework and DPS clubs are not read), buyer IDs (TED gives names only), and
   below-threshold calls (Sweden's national notices are not on TED), so "not out yet" covers TED only. The window rule is Finland's.
 - **Effort:** one TED query (4,705 notices), a word filter, the same evidence-finder question in English; no Swedish source list was
   written by hand. About 35 minutes of finder time at roughly $0.01 per building.
-- **Does the window hold here?** Worked cases, not a test: of 12 past Swedish and Norwegian furniture calls naming one building, 9 came in the year before opening, 3 earlier, none after (`forecasts/NORDIC_WINDOW_CASES.md`).
+- **Does the window hold here?** Worked cases, not a test: of 12 past Swedish and Norwegian furniture calls naming one building, 8 came in the year before opening, 4 earlier, none after (`forecasts/NORDIC_WINDOW_CASES.md`).

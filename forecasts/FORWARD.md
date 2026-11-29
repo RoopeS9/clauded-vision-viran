@@ -4,7 +4,7 @@ Made 29 Nov 2026 by `python -m forecasts.forward population|verify|cards`, no ha
 
 - Buildings found in Hilma construction notices with completion after today: **133**.
 - Opening date confirmed by a public source (quote found word for word on the fetched page): **70** (tier A, the pre-registered rule); found only with Hilma XML or the rendering fetch, added after the rule: 22 (tier A2); already finished by a source: 6; notice date only: 35 (tier B, no card).
-- Of tier A: **86 open forecasts**, 6 already have a named furniture notice; windows open now: 44; opening later: 42.
+- Of the 92 cards (tier A and A2): **86 open forecasts** (67 tier A, from the pre-registered rule; 19 tier A2, from fetchers added after it), 6 already have a named furniture notice; windows open now: 44; opening later: 42.
 - Doors (frozen v3): {'FRAMEWORK_CALL_OFF': 40, 'DPS': 11, 'OPEN': 21, 'UNKNOWN': 14}.
 
 | Building | Type | Buyer | Opens (stated) | Window v2 | Light | Door | Status | Tier | Evidence |
@@ -121,3 +121,6 @@ Made 29 Nov 2026 by `python -m forecasts.forward population|verify|cards`, no ha
 
 ## Scoring
 `python -m forecasts.score_forward` grades every open forecast (this list and `OPEN_WINDOWS.md`) by its first named furniture call after 29 Nov 2026: right if inside the window, early or late if not, unknown if nothing public by three months after the window. Baseline on 29 Nov 2026: 90 open (67 scorable by code, 23 to read by hand: no distinctive name stem).
+
+- **Also hand cards:** Halkokari, Valtari, the OYS L-building and Mankala are both here and in `FORECASTS.md`; their dates differ by days to
+  weeks (Halkokari: 15 Apr here, 30 Apr 2028 on the card) because the sources differ. The ledger keeps the hand card's row.
