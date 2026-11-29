@@ -6,7 +6,7 @@ Data: `eval_v3/exam_b/results.json` (every unit, truth, predictions and reasons)
 ## Population
 750 CPV 39 award notices 2023-01..2026-11 → 590 by practice buyers, 35 by central purchasing bodies, 96 not furniture by the frozen
 filter, 3 set up the buyer's own framework/DPS → **26 purchases by exam buyers** (truth by the frozen labeller: **DPS 17, OPEN 9**).
-They're mostly state agencies (Vaasa University 7, Customs 4, Defence Forces logistics 3, Criminal Sanctions Agency 3) plus Kajaani,
+They're mostly state agencies (Vaasa University 6, Customs 4, Defence Forces logistics 3, Criminal Sanctions Agency 3) plus Kajaani,
 Siikajoki, Raisio vocational college, Somero, Satakunta wellbeing county, Aalto, Police, Fintraffic, University of Jyväskylä.
 
 ## Scores (n = 26, all scored)

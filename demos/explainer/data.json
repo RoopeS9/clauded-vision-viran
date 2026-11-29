@@ -140,7 +140,7 @@
   {
    "title": "Misses are kept",
    "child": "We show what went wrong, too.",
-   "detail": "Exam (frozen rules, run once): only 1 of 25 exam buildings had a findable route, and we got it; the other 24 leave no public trace, so the route rule is not yet proven. Re-tender windows: 1 of 4, a fail. Practice: 38 of 47 right."
+   "detail": "Exam (frozen rules, run once): only 1 of 25 exam buildings had a findable route (we got it). On 26 published purchases by exam buyers: 11 right, always-OPEN 9, our older rule 14. Re-tender windows: 1 of 4, a fail. Practice: 38 of 47."
   }
  ],
  "titleblock": {

@@ -8,7 +8,9 @@ We rebuilt the route evaluation so it can't fool us: buildings split by **buyer*
 already studied forced into practice, rules frozen in git **before** the exam (`668550b`, 01:43), one exam run (01:43–01:46),
 exam answers looked up **blind** to the predictions. On practice buildings the new route rule (v3) is right 38 of 47 times (v2 32,
 always-OPEN 18). On the exam, **only 1 of 25 buildings had any public trace of how its furniture was bought** (we got that one), so
-the route rule is neither confirmed nor refuted; the re-tender window **failed** (1 of 4). The live page now shows who can sell
+the route rule is neither confirmed nor refuted there. A pre-registered **exam B** with the same frozen rules on 26 published
+furniture purchases by exam buyers gave **v3 11/26, v2 14/26, always-OPEN 9/26**: v3 beats guessing but not the older rule. The
+re-tender window **failed** (1 of 4). The live page now shows who can sell
 ("covered by X, expires Y; holders A, B") from the frozen coverage check, and one picture explains the whole system on one building.
 
 ## Done / not done
@@ -23,6 +25,7 @@ the route rule is neither confirmed nor refuted; the re-tender window **failed**
 | 5 | Per-industry route check and product filter, `onboard_industry.py`, draft second industry with a replay | **done** (earlier tonight); draft industry gets no coverage lines, so it can't change a furniture number | `live/industry.py`, `industries/*.yaml`, `live/cache/noodi_lab.json` |
 | 5 | One product filter for eval and live | **not done, on purpose**: they stay separate (merging would move the verified replay numbers); see `industries/furniture.yaml` | |
 | — | One-picture explainer (the user's request) | **done** | `demos/explainer/` (PNG + page) |
+| extra | Exam B: frozen rules on 26 published purchases by exam buyers (pre-registered addendum) | **done** 02:01 | `eval_v3/PROTOCOL_B.md`, `eval_v3/exam_b/RESULTS_B.md` |
 | cut | Industry-selector polish, more silent-reason rules | not needed / not done | |
 
 ## Headline numbers: old → new
@@ -31,6 +34,7 @@ the route rule is neither confirmed nor refuted; the re-tender window **failed**
 | Route rule, practice set | (none; v2 route test: 51% vs always-OPEN 66% on 65 awards, 14/15 DPS) | **v3 38/47** on practice buildings (v2 32/47, always-OPEN 18/47); DPS 7/7, framework call-off 16/18 | new evaluation unit (buildings, split by buyer); development numbers, not proof. The old route-test numbers stay as they were |
 | Route rule, exam | — | **not testable**: 1 of 25 exam buildings has a findable route (v3 right on it) | the hash split sent the well-documented buyers to practice |
 | v3 commits on exam buildings | — | **13/25** (says "don't know" on 12; v2 commits on 11/25) | |
+| Route rule, exam B (published purchases by exam buyers) | — | **v3 11/26**, v2 14/26, always-OPEN 9/26; v3 DPS precision 8/13 (pass, barely) | pre-registered addendum after exam A (`PROTOCOL_B.md`, `5b299a1`); rules unchanged |
 | Re-tender window | Viran's re-tender signal 11/38 vs 13% placebo (hypothesis) | **1 of 4** eligible exam units, **fail** (3 never re-tendered) | frozen window end − 462 … end + 46 days, all ends assumed |
 | Noodi: green before the call | "18 months" (`cases/noodi_summary.md`) | **447 days (about 15 months)** | arithmetic error, corrected; moved to Retired numbers in HANDOFF |
 
@@ -58,6 +62,9 @@ the route rule is neither confirmed nor refuted; the re-tender window **failed**
 - **Silent-reason rules are thin:** "kalusteineen" fired once on practice and was wrong (Kolari: fixed furniture); no practice building
   was a lease, so the lease rule is untested. Regional frameworks that list members only in an attachment (Sarastia before 2026,
   KL-Kuntahankinnat) give no evidence of use, so Pori, Orivesi and Ulvila are missed.
+- **v3's past-call-off step** looks for *any* call-off in the last 4 years; exam B shows that's worse than v2's *last purchase*
+  for buyers that mix routes (3 Defence Forces open calls called DPS). On practice buildings the two settings scored the same, so it
+  was untested. Not changed (frozen); the next version should follow the last purchase. One exam-B unit failed on a Hilma 503 (no retry).
 - **Live page route is still v2** (frozen, drives the light); v3 lives in `eval_v3/` and the explainer. For Noodi they differ: v2
   reads Tampere University's office-furniture framework as the door; v3 counts a club only for the kind of building it furnishes and
   says "own open call" (the real lab-furniture call was an open call). The page's coverage line comes from the frozen v3 coverage check.
@@ -72,7 +79,8 @@ the route rule is neither confirmed nor refuted; the re-tender window **failed**
 1. "Buildings announce what they'll buy. Noodi's completion date was public 593 days before its furniture call; bidders got 43 days."
 2. "Our Finnish timing window was frozen before scoring and held 3 of 4 dated calls."
 3. "Which door will they use? We split buyers into practice and exam by a fixed hash and froze the rules before the exam. On practice
-   buildings we're right 38 of 47 times; always guessing 'open call' gets 18."
+   buildings we're right 38 of 47 times; always guessing 'open call' gets 18. On unseen buyers' published purchases we're right 11 of
+   26 against 9 for guessing, and our older, simpler rule got 14, so we keep it on the live page."
 4. "On the exam, only 1 of 25 buildings left any public trace of how its furniture was bought. That's the blind spot every supplier
    has, and it's why we show who's already in the club, when the club ends, and when to act."
 5. "What failed, we show: our re-tender window caught 1 of 4."

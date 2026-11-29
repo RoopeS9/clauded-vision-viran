@@ -189,7 +189,8 @@ An earlier exploratory re-score with the interim `buying_route.py` fix (`cases/h
   (`668550b`, 29 Nov 01:43; `eval_v3/FREEZES.md`), one exam run, exam answers looked up blind to the predictions.
 - **Results:** practice (development) v3 **38/47** (v2 32/47, always-OPEN 18/47; DPS 7/7, framework call-off 16/18). Exam: only
   **1 of 25** buildings had a findable route (v3 right) → route rule **not testable** on the exam; v3 commits on 13/25. Re-tender
-  window **1 of 4, fail**. Coverage check: "yes" meant a call-off 21/25 times on practice; it never says "no" (Hansel is open to all).
+  window **1 of 4, fail**. **Exam B** (pre-registered addendum, same frozen rules, 26 published purchases by exam buyers): v3 11/26,
+  v2 14/26, always-OPEN 9/26 (v3's "any call-off in 4 years" step hurt; the live page keeps v2). Coverage check: "yes" meant a call-off 21/25 times on practice; it never says "no" (Hansel is open to all).
   Sources: `eval_v3/TRAIN.md`, `eval_v3/RESULTS.md`; scorecard section added (link below).
 - **Live page:** coverage line ("Covered by X's framework …, expires Y; holders A, B") and re-tender window from the frozen
   coverage check (`live/route_v3.py`, furniture only); replays rebuilt, light/window/quotes/route unchanged; Docker image fixed
