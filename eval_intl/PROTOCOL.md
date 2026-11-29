@@ -51,6 +51,22 @@ lag distribution (p10–p90 of named calls' lags), plus a **placebo**: the same 
 **Pass criteria (fixed now):** (1) share inside W ≥ 0.5 and ≥ 1.5 × placebo; (2) holds in at least half of the exam countries with
 ≥ 5 named calls. Results reported whatever they show. One exam run; if anything changes after it, both results are reported.
 
+## Keeping the exam fair (no future information) [L7]
+1. **The predictor is code, not an agent.** The window is computed by `calibrate.py` from practice-country lags (p10–p90, fixed
+   formula). No language model sets a number by hand, so nothing a model remembers can enter a prediction. Design choices made
+   now (CPV lists, the 72-month follow-up, the placebo shift) are fixed in this file before any outcome is seen.
+2. **Exam outcomes don't exist on disk before the freeze.** `ted.py` raises if asked for equipment notices (CPV 33*/38*) of an exam
+   country unless `run_exam.py` passes the freeze commit. Before the exam, `audit_cache.py` lists every cached request and must
+   show no exam-country equipment query; its output is committed with the freeze. Agents are told not to web-search exam
+   countries' hospital or lab equipment purchases.
+3. **The exam truth is computed, not researched.** Named calls and their dates come from TED notices through the frozen matcher.
+   The only hand step, checking a sample of name matches for label precision, is done blind: the checker sees anchor/call pairs,
+   not predictions or windows.
+4. **Anchors use only what was public at the anchor.** The award notice's own fields (title, buyer, duration). Contract
+   modifications and later notices that would reveal the real completion date are never read for prediction.
+5. **Order is provable.** Freeze commit → `run_exam.py` (records start time, frozen hash, cache-audit result) → results commit.
+   One run; anything changed afterwards is reported next to the first result.
+
 ## Files
 `eval_intl/ted.py` (TED client with disk cache and retry), `build.py` (anchors, outcomes for practice only, power check),
 `calibrate.py`, `run_exam.py` (refuses to run without the freeze commit or twice), `RESULTS.md`.
