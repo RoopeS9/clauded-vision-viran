@@ -2,8 +2,8 @@
  "scored_on": "2026-11-29",
  "rule": "forecasts/ledger.py (docstring)",
  "tally": {
-  "open": 228,
-  "open (read by hand)": 27
+  "open": 225,
+  "open (read by hand)": 26
  },
  "rows": [
   {
@@ -235,12 +235,6 @@
    "error": null
   },
   {
-   "id": "fi_forward_iin_valtarin_koulu_ee77",
-   "verdict": "open",
-   "match": null,
-   "error": null
-  },
-  {
    "id": "fi_forward_mustasaaren_mustasaaren_koulukeskuksen_e47b",
    "verdict": "open (read by hand)",
    "match": null,
@@ -277,12 +271,6 @@
    "error": null
   },
   {
-   "id": "fi_forward_pohjois_pohjanmaan_lastenpsykiatrian_sairaalakoulu_e904",
-   "verdict": "open (read by hand)",
-   "match": null,
-   "error": null
-  },
-  {
    "id": "fi_forward_helsingin_paivakoti_paivapirtti_bd37",
    "verdict": "open",
    "match": null,
@@ -309,12 +297,6 @@
   {
    "id": "fi_forward_evijarven_evijarven_ylakoulu_d59e",
    "verdict": "open (read by hand)",
-   "match": null,
-   "error": null
-  },
-  {
-   "id": "fi_forward_jarvenpaan_mankalan_koulun_c03b",
-   "verdict": "open",
    "match": null,
    "error": null
   },
@@ -410,12 +392,6 @@
   },
   {
    "id": "fi_forward_jyvaskylan_kauramaen_paivakotikoulu_5c81",
-   "verdict": "open",
-   "match": null,
-   "error": null
-  },
-  {
-   "id": "fi_forward_kokkolan_halkokarin_koulun_c8a2",
    "verdict": "open",
    "match": null,
    "error": null
