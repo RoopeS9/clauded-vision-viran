@@ -51,7 +51,9 @@ def this_week(c):
             base += (" Hansel's page gives this DPS until 11 Nov 2027 (\"Yhteishankinnan voimassaoloaika 12.11.2021 - 11.11.2027\"; our club check "
                      "read 31 Dec 2027 from the notice), and its successor, Toimitilakalusteet 2027, should open on 3 May 2027 (\"Tavoitteenamme on, "
                      "että yhteishankinta on asiakkaidemme hyödynnettävissä 3.5.2027.\", hansel.fi, both pages opened 29 Nov): join the new DPS too, "
-                     "since the window starts the same week.")
+                     "since the window starts the same week. For a school and daycare the likelier door is Hansel's school and daycare furniture DPS, "
+                     "\"Päiväkoti- ja koulukalusteet 2021–2025\", which Kivistö and Lepsämä bought through; it runs until 14 Dec 2027 "
+                     "(\"Yhteishankinnan voimassaoloaika 15.12.2021 - 14.12.2027\", hansel.fi, opened 29 Nov): join it as well.")
         return base
     if door == "FRAMEWORK_CALL_OFF" and owner:
         extra = (" Ask Monetra whether it will use its option years (the first term ends 30 Nov 2026)." if "Monetra" in owner else "")
