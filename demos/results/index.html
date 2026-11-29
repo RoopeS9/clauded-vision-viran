@@ -1,59 +1,133 @@
 <title>Tender Foresight Results</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
 <style>
-/* Layout: one result per card, each card a 16:9 picture that stands alone as a screenshot; sentence on top, one drawing, one line of small print. */
-:root{
-  --bg:#f3f5f8; --card:#ffffff; --ink:#15202b; --muted:#566270; --rule:#dfe4ea;
-  --accent:#257de0; --accent-soft:#a9cbf3; --second:#f47230; --dot:#cdd4dc; --mark:#15202b;
-  --display:"Space Grotesk","Inter",system-ui,sans-serif; --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+/* Layout: eight drawing sheets, each a 16:9 frame with one sentence, one drawing, one line of small print, a traffic light verdict and a title block. */
+:root {
+  --paper: #FFFFFF; --ink: #17202C; --line: #C8D0DB; --wash: #F2F5F9; --draft: #1F4FA3;
+  --go: #1F8A4C; --wait: #A86A0A; --stop: #B4372B; --mute: #4A5666;
+  --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
 }
-@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
-  --bg:#10151b; --card:#19212a; --ink:#eef2f6; --muted:#9aa6b3; --rule:#2b3642;
-  --accent:#338ced; --accent-soft:#27507f; --second:#e76624; --dot:#3a4653; --mark:#eef2f6; color-scheme:dark } }
-:root[data-theme="dark"]{
-  --bg:#10151b; --card:#19212a; --ink:#eef2f6; --muted:#9aa6b3; --rule:#2b3642;
-  --accent:#338ced; --accent-soft:#27507f; --second:#e76624; --dot:#3a4653; --mark:#eef2f6; color-scheme:dark }
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45;
-  padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
-header h1{font-family:var(--display);font-weight:700;font-size:clamp(26px,3.4vw,40px);line-height:1.1;margin:0 0 8px;text-wrap:balance}
-header p{margin:0;color:var(--muted);max-width:70ch}
-.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:clamp(18px,3vw,40px);display:flex;flex-direction:column;gap:clamp(12px,1.6vw,22px);min-width:0}
-@media (min-width:900px){ .card{aspect-ratio:16/9;justify-content:space-between} }
-.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
-.card h2{font-family:var(--display);font-weight:700;font-size:clamp(22px,3.1vw,40px);line-height:1.12;margin:0;text-wrap:balance;max-width:24ch}
-.card h2.wide{max-width:30ch}
-.fig{min-width:0}
-.fig svg{display:block;width:100%;height:auto}
-.small{font-size:clamp(12px,1.15vw,15px);color:var(--muted);margin:0;max-width:110ch}
-.small b{color:var(--ink);font-weight:600}
-svg text{font-family:var(--body);fill:var(--ink)}
-svg .mut{fill:var(--muted)}
-.on{fill:var(--accent)} .soft{fill:var(--accent-soft)} .off{fill:var(--dot)} .sec{fill:var(--second)}
-.axis{stroke:var(--rule);stroke-width:2} .tick{stroke:var(--mark);stroke-width:2}
-.rows{display:flex;flex-direction:column;gap:clamp(10px,1.6vw,22px)}
-.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:8px 22px;align-items:center}
-@media (max-width:700px){ .row{grid-template-columns:1fr} }
-.row .lab{font-weight:600;font-size:clamp(15px,1.5vw,20px)} .row .lab .sub{display:block;font-weight:400;color:var(--muted);font-size:.85em} .row .lab .count{font-size:1.9em;line-height:1;margin-right:.15em}
-.count{font-family:var(--display);font-weight:700;font-variant-numeric:tabular-nums}
-.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:8px 28px}
-.list li{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:6px;font-size:clamp(15px,1.55vw,21px);align-items:baseline}
-.list .when{display:block;color:var(--muted);font-size:.8em}
-.list.one{grid-template-columns:1fr;gap:10px} .list li{align-items:start}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr));gap:18px 48px}
-.colhead{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:12px}
-.tickbox{width:1.15em;height:1.15em;border-radius:4px;border:2px solid var(--accent);display:grid;place-items:center;margin-top:.14em;box-sizing:border-box}
-.tickbox.done{background:var(--accent)} .tickbox.done::after{content:"";width:.5em;height:.26em;border-left:3px solid var(--card);border-bottom:3px solid var(--card);transform:rotate(-45deg) translateY(-.06em)}
-.bars{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 16px;align-items:center;font-size:clamp(15px,1.6vw,22px)}
-.bar{height:clamp(18px,2.4vw,30px);background:var(--accent);border-radius:0 4px 4px 0}
-.legend{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:clamp(13px,1.3vw,17px);color:var(--ink)}
-.legend i{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-right:.45em;transform:translateY(.05em)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12em),1fr));gap:14px}
-.step{border-top:4px solid var(--accent);padding-top:10px}
-.step b{font-family:var(--display);font-size:clamp(18px,2vw,26px);display:block}
-.step span{color:var(--muted);font-size:clamp(13px,1.3vw,17px)}
-.miss li{grid-template-columns:1.4em minmax(0,1fr);align-items:baseline} .miss .x{font-family:var(--display);font-weight:700;color:var(--muted)}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #0E2442; --ink: #E9EFF8; --line: #3D5A82; --wash: #14305A; --draft: #8CB6FF;
+  --go: #5FD39A; --wait: #F0B54D; --stop: #FF8A7A; --mute: #A9BAD3; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --paper: #0E2442; --ink: #E9EFF8; --line: #3D5A82; --wash: #14305A; --draft: #8CB6FF;
+  --go: #5FD39A; --wait: #F0B54D; --stop: #FF8A7A; --mute: #A9BAD3; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.5; font-variation-settings: "wdth" 100;
+  padding-block: 40px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 1200px; margin: 0 auto; display: grid; gap: 40px; }
+h1, h2 { margin: 0; text-wrap: balance; font-weight: 700; font-variation-settings: "wdth" 112; line-height: 1.12; }
+h1 { font-size: clamp(32px, 5vw, 48px); letter-spacing: -0.015em; max-width: 22ch; }
+h2 { font-size: clamp(24px, 3.2vw, 36px); max-width: 24ch; }
+p { margin: 0; }
+code { font-family: inherit; font-weight: 600; }
+header { display: grid; gap: 12px; }
+header p { max-width: 68ch; color: var(--mute); }
+.fig-t { font-variation-settings: "wdth" 75; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* the sheet */
+.sheet { border: 1px solid var(--line); padding: 32px; display: grid; grid-template-rows: auto 1fr auto; gap: 20px; min-width: 0; }
+@media (min-width: 900px) { .sheet { aspect-ratio: 16 / 9; } }
+@media (max-width: 640px) { .sheet { padding: 20px 16px; } }
+.head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 32px; align-items: start; }
+@media (max-width: 760px) { .head { grid-template-columns: minmax(0, 1fr); } }
+.body { min-width: 0; align-self: center; display: grid; gap: 20px; }
+.foot { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 16px 32px; align-items: end; }
+@media (max-width: 760px) { .foot { grid-template-columns: minmax(0, 1fr); } }
+.small { font-size: 14px; line-height: 1.45; color: var(--mute); max-width: 84ch; }
+.small b { color: var(--ink); font-weight: 600; }
+
+/* title block */
+.tb { border: 1px solid var(--ink); display: grid; grid-template-columns: 1fr 1fr; font-size: 12px; line-height: 1.3; }
+.tb > div { padding: 5px 10px; border-bottom: 1px solid var(--line); min-width: 0; }
+.tb > div:nth-child(2) { border-right: 1px solid var(--line); }
+.tb > div:nth-child(1) { grid-column: 1 / -1; }
+.tb > div:nth-child(2), .tb > div:nth-child(3) { border-bottom: 0; }
+.tb small { display: block; color: var(--mute); font-size: 11px; }
+.tb b { font-variation-settings: "wdth" 75; font-weight: 600; font-size: 14px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+/* traffic light, as in early-calls and misses, laid on its side */
+.verdict-box { display: grid; grid-template-columns: auto minmax(0, 15em); gap: 12px; align-items: center; }
+.light { background: #0B1626; border: 1px solid var(--ink); padding: 6px; display: flex; gap: 6px; }
+.light i { width: 26px; height: 26px; border-radius: 50%; background: #2A3547; }
+.light .r.on { background: #E8503F; box-shadow: 0 0 10px #E8503F; }
+.light .y.on { background: #F1B62B; box-shadow: 0 0 10px #F1B62B; }
+.light .g.on { background: #35C06F; box-shadow: 0 0 10px #35C06F; }
+.verdict { font-size: 17px; font-weight: 700; font-variation-settings: "wdth" 112; line-height: 1.2; }
+.why { font-size: 13px; color: var(--mute); line-height: 1.35; margin-top: 2px; }
+.v-go { color: var(--go); } .v-wait { color: var(--wait); } .v-stop { color: var(--stop); }
+@media (max-width: 760px) { .verdict-box { grid-template-columns: auto minmax(0, 1fr); } }
+
+/* small status mark: a dot with a word beside it */
+.lamp { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; font-variation-settings: "wdth" 112; }
+.lamp i { width: 14px; height: 14px; border-radius: 50%; flex: none; }
+.lamp.g { color: var(--go); } .lamp.g i { background: var(--go); }
+.lamp.y { color: var(--wait); } .lamp.y i { background: var(--wait); }
+.lamp.r { color: var(--stop); } .lamp.r i { background: var(--stop); }
+
+/* drawings */
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { font-family: var(--font); fill: var(--mute); font-variation-settings: "wdth" 75; font-weight: 600; font-size: 15px; font-variant-numeric: tabular-nums; }
+svg text.ink { fill: var(--ink); }
+svg text.big { fill: var(--ink); font-weight: 800; font-size: 28px; }
+svg text.dr { fill: var(--draft); }
+svg text.st { fill: var(--stop); }
+.d-go { fill: var(--go); } .d-ln { fill: var(--line); } .d-dr { stroke: var(--draft); stroke-width: 1.2; }
+.d-wt { fill: var(--wait); }
+.tl-wrap { overflow-x: auto; }
+.tl { min-width: 720px; }
+
+/* rows with unit dots */
+.rows { display: grid; gap: 22px; }
+.row { display: grid; grid-template-columns: minmax(0, 17em) minmax(0, 1fr); gap: 8px 28px; align-items: center; }
+@media (max-width: 760px) { .row { grid-template-columns: minmax(0, 1fr); } }
+.row .lab { display: grid; gap: 4px; font-size: 15px; line-height: 1.35; }
+.row .lab .sub { color: var(--mute); }
+.count { font-variation-settings: "wdth" 75; font-weight: 800; font-variant-numeric: tabular-nums; font-size: 44px; line-height: 1; }
+.count small { font-size: 20px; font-weight: 600; color: var(--mute); }
+
+.legend { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 14px; color: var(--mute); }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.legend i { display: inline-block; width: 14px; height: 14px; border-radius: 50%; flex: none; }
+.sw-go { background: var(--go); } .sw-ln { background: var(--line); } .sw-wt { background: var(--wait); } .sw-dr { border: 1px solid var(--draft); background: repeating-linear-gradient(-45deg, transparent 0 2px, var(--draft) 2px 3px); }
+
+/* how it works */
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12em), 1fr)); gap: 20px; }
+.step { border-top: 1px solid var(--ink); padding-top: 12px; display: grid; gap: 6px; align-content: start; font-size: 15px; }
+.step b { display: flex; align-items: center; gap: 10px; font-size: 21px; font-variation-settings: "wdth" 112; }
+.bubble { width: 30px; height: 30px; border: 1px solid var(--ink); border-radius: 50%; display: inline-grid; place-items: center; font-size: 16px; font-variation-settings: "wdth" 75; font-weight: 600; flex: none; }
+.step span { color: var(--mute); }
+.key { display: flex; flex-wrap: wrap; gap: 8px 32px; padding-top: 14px; border-top: 1px solid var(--line); }
+
+/* grant */
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22em), 1fr)); gap: 20px 40px; }
+.colhead { font-size: 17px; font-weight: 700; font-variation-settings: "wdth" 112; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--ink); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.items { list-style: none; margin: 0; padding: 0; display: grid; }
+.items li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 18px; align-items: start; line-height: 1.3; }
+.items .when { display: block; color: var(--mute); font-size: 14px; font-variation-settings: "wdth" 75; font-weight: 600; font-variant-numeric: tabular-nums; }
+.mk { width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; font-weight: 800; margin-top: 2px; color: var(--paper); }
+.mk.g { background: var(--go); } .mk.y { background: var(--wait); } .mk.r { background: var(--stop); }
+
+/* sample and ledger */
+.vis { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 330px); gap: 20px 32px; align-items: center; }
+@media (max-width: 860px) { .vis { grid-template-columns: minmax(0, 1fr); } }
+.vlist { display: grid; gap: 12px; font-size: 14px; line-height: 1.35; color: var(--mute); }
+.vlist div { display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: 10px; align-items: start; }
+.vlist i { width: 14px; height: 14px; border-radius: 50%; margin-top: 3px; }
+.vlist b { color: var(--ink); font-variation-settings: "wdth" 75; font-weight: 800; font-size: 18px; }
+.bars { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px 16px; align-items: center; font-size: 18px; }
+.bar { height: 30px; border: 1px solid var(--draft); background: repeating-linear-gradient(-45deg, transparent 0 2px, var(--draft) 2px 3px); }
+.bars .count { font-size: 30px; }
+
+/* misses */
+.miss { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22em), 1fr)); gap: 16px; }
+.miss li { border: 1px solid var(--line); padding: 14px 16px; display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 12px; align-items: start; font-size: 19px; font-weight: 600; line-height: 1.3; }
+.miss .mk { width: 24px; height: 24px; font-size: 15px; }
+.miss .when { display: block; font-weight: 400; color: var(--mute); font-size: 15px; margin-top: 4px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 
 <div class="wrap">
@@ -62,95 +136,167 @@ svg .mut{fill:var(--muted)}
   <p>Seven results from the night of 28–29 November 2026, one picture each. Every number is in <code>NIGHT_RESULTS.md</code> with its source.</p>
 </header>
 
-<section class="card" id="how">
-  <div class="kicker">How it works</div>
-  <h2 class="wide">A tender leaves public traces before it exists. We read them and say what is coming.</h2>
-  <div class="steps">
-    <div class="step"><b>1. Trace</b><span>A public page says a building will open, or a grant was given.</span></div>
-    <div class="step"><b>2. Rule</b><span>A written rule turns that into which tender, for which supplier, and when.</span></div>
-    <div class="step"><b>3. Check</b><span>Every quote is matched word for word against its page. Code does the dates.</span></div>
-    <div class="step"><b>4. Score</b><span>Each forecast is written down first and marked right or wrong when the tender appears.</span></div>
+<section class="sheet" id="how">
+  <div class="head">
+    <h2>A tender leaves public traces before it exists. We read them and say what is coming.</h2>
+    <div class="verdict-box"><div class="light" aria-hidden="true"><i class="r"></i><i class="y on"></i><i class="g"></i></div>
+      <div><div class="verdict v-wait">Yellow: open</div><div class="why">Each forecast waits for its tender, then turns green or red.</div></div></div>
   </div>
-  <p class="small">A language model finds and reads pages. Code decides every number. The steps are in <b>PIPELINE.md</b>.</p>
-</section>
-
-<section class="card" id="noodi">
-  <div class="kicker">Result 1 · one building</div>
-  <h2>A building tells you its shopping date.</h2>
-  <div class="fig" id="fig-noodi"></div>
-  <p class="small"><b>Noodi, Tampere University.</b> The builder's news of 7 May 2024 said the building would be ready in summer 2026. The lab-furniture tender came on 21 December 2025; bids were due 2 February 2026. Sources: the builder's release and the tender notice in Finland's procurement register.</p>
-</section>
-
-<section class="card" id="window">
-  <div class="kicker">Result 2 · the timing rule, tested</div>
-  <h2>We fixed the timing rule, then tested the fix.</h2>
-  <div class="rows">
-    <div class="row"><div class="lab"><span class="count">8</span> of 32 <span class="sub">First rule: 8 to 17 months before opening</span></div><div class="fig" id="fig-w1"></div></div>
-    <div class="row"><div class="lab"><span class="count">22</span> of 32 <span class="sub">Tested rule: the year before the building opens</span></div><div class="fig" id="fig-w2"></div></div>
+  <div class="body">
+    <div class="steps">
+      <div class="step"><b><span class="bubble">1</span>Trace</b><span>A public page says a building will open, or a grant was given.</span></div>
+      <div class="step"><b><span class="bubble">2</span>Rule</b><span>A written rule turns that into which tender, for which supplier, and when.</span></div>
+      <div class="step"><b><span class="bubble">3</span>Check</b><span>Every quote is matched word for word against its page. Code does the dates.</span></div>
+      <div class="step"><b><span class="bubble">4</span>Score</b><span>Each forecast is written down first and marked right or wrong when the tender appears.</span></div>
+    </div>
+    <div class="key" aria-label="What the lights mean">
+      <span class="lamp g"><i></i>Green: a hit, or act now</span>
+      <span class="lamp y"><i></i>Yellow: forecast still open</span>
+      <span class="lamp r"><i></i>Red: a miss, or a bar not met</span>
+    </div>
   </div>
-  <p class="small"><b>32 Finnish furniture purchases the rule had never seen.</b> Each dot is one purchase; a blue dot fell inside the rule's window. The new rule was written down in git before the test and run once: <b>22 of 32</b>, against 8 of 32 for the first rule.</p>
-</section>
-
-<section class="card" id="grant">
-  <div class="kicker">Result 3 · one grant</div>
-  <h2>A grant tells you the shopping list.</h2>
-  <div class="two">
-    <div><div class="colhead">Already tendered, each naming the grant</div>
-      <ul class="list one">
-        <li><span class="tickbox done"></span><span>Light-scattering device<span class="when">tender 8 Oct 2025</span></span></li>
-        <li><span class="tickbox done"></span><span>Mass photometry system<span class="when">tender 9 Nov 2025</span></span></li>
-        <li><span class="tickbox done"></span><span>Ultracentrifuge<span class="when">tender 12 Jun 2026</span></span></li>
-        <li><span class="tickbox done"></span><span>Microscale thermophoresis device<span class="when">tender 27 Aug 2026</span></span></li>
-      </ul></div>
-    <div><div class="colhead">Still to come: our forecast</div>
-      <ul class="list one">
-        <li><span class="tickbox"></span><span>Nano liquid chromatography<span class="when">by 31 Dec 2027</span></span></li>
-        <li><span class="tickbox"></span><span>Vitrification device<span class="when">by 31 Dec 2027</span></span></li>
-        <li><span class="tickbox"></span><span>GPU computing cluster<span class="when">by 31 Dec 2027</span></span></li>
-      </ul></div>
+  <div class="foot">
+    <p class="small">A language model finds and reads pages. Code decides every number. The steps are in <b>PIPELINE.md</b>.</p>
+    <div class="tb"><div><small>Sheet</small><b>0 How it works</b></div><div><small>Source</small><b>PIPELINE.md</b></div><div><small>Date</small><b>29 Nov 2026</b></div></div>
   </div>
-  <p class="small"><b>University of Oulu, EU regional grant "BioParts".</b> The project's public page lists seven purchases. Four have been tendered, 28 to 351 days after the launch news of 10 September 2025, and each tender names the grant. Three are not out yet (checked 29 November 2026). Across Finland, a grant page was public at least 90 days ahead for <b>24 of 263</b> lab-equipment tenders.</p>
 </section>
 
-<section class="card" id="poland">
-  <div class="kicker">Result 4 · another country</div>
-  <h2>The same shows in another country.</h2>
-  <div class="rows">
-    <div class="row"><div class="lab"><span class="count">39</span> of 102 <span class="sub">hospital projects that got money then published tenders printing their grant number</span></div><div class="fig" id="fig-p1"></div></div>
-    <div class="row"><div class="lab"><span class="count">1</span> of 155 <span class="sub">projects that were turned down did the same, after it was funded six weeks later</span></div><div class="fig" id="fig-p2"></div></div>
+<section class="sheet" id="noodi">
+  <div class="head">
+    <h2>A building tells you its shopping date.</h2>
+    <div class="verdict-box"><div class="light" aria-hidden="true"><i class="r"></i><i class="y"></i><i class="g on"></i></div>
+      <div><div class="verdict v-go">Green: a hit</div><div class="why">Seen 593 days ahead. The call fell inside the tested window.</div></div></div>
   </div>
-  <p class="small"><b>Poland's health ministry published the list on 10 March 2025.</b> The first tender came a median of 127 days after the list, and none before it; the 39 hospitals published 719 tenders. We had set a bar of 50% beforehand: <b>39 of 102 did not meet it.</b></p>
-</section>
-
-<section class="card" id="visible">
-  <div class="kicker">Result 5 · how much of the market</div>
-  <h2>About one tender in four can be seen coming.</h2>
-  <div class="fig" id="fig-v"></div>
-  <div class="legend">
-    <span><i style="background:var(--accent)"></i><b>31</b> seen coming: a public page showed the reason at least 90 days earlier</span>
-    <span><i style="background:var(--accent-soft)"></i><b>21</b> give a reason we could not confirm on a page</span>
-    <span><i style="background:var(--dot)"></i><b>68</b> give no traceable reason</span>
+  <div class="body"><div class="tl-wrap"><div class="tl" id="fig-noodi"></div></div></div>
+  <div class="foot">
+    <p class="small"><b>Noodi, Tampere University.</b> The builder's news of 7 May 2024 said the building would be ready in summer 2026. The lab-furniture tender came on 21 December 2025; bids were due 2 February 2026. Sources: the builder's release and the tender notice in Finland's procurement register.</p>
+    <div class="tb"><div><small>Sheet</small><b>1 One building, Noodi</b></div><div><small>Source</small><b>NIGHT_RESULTS.md</b></div><div><small>Date</small><b>29 Nov 2026</b></div></div>
   </div>
-  <p class="small"><b>120 tenders picked at random</b> from four product groups in Viran's data (furniture, lab equipment, medical equipment, vehicles). A machine found each page; every quote was matched word for word and each trace was read by a person. The reasons: 11 grants, 10 buildings or projects, 10 earlier rounds of the same contract.</p>
 </section>
 
-<section class="card" id="ledger">
-  <div class="kicker">Result 6 · scale</div>
-  <h2>It runs on its own: 255 forecasts, four countries.</h2>
-  <div class="bars" id="fig-l"></div>
-  <p class="small"><b>All 255 forecasts are written in one ledger today.</b> A script marks each right or wrong when the tender appears. In Finland the pipeline went from construction notices to 86 furniture forecasts with no person in the loop; a hand check found the opening date right in 43 of 50. Sweden and Norway use Finland's timing rule, which fitted 9 of 12 past cases read by hand there.</p>
+<section class="sheet" id="window">
+  <div class="head">
+    <h2>We fixed the timing rule, then tested the fix.</h2>
+    <div class="verdict-box"><div class="light" aria-hidden="true"><i class="r"></i><i class="y"></i><i class="g on"></i></div>
+      <div><div class="verdict v-go">Green: passed</div><div class="why">22 of 32 on a test locked in git. The first rule failed.</div></div></div>
+  </div>
+  <div class="body">
+    <div class="rows">
+      <div class="row"><div class="lab"><span class="lamp r"><i></i>First rule: failed</span><div><span class="count">8</span> <small class="count"><small>of 32</small></small></div><span class="sub">8 to 17 months before opening</span></div><div id="fig-w1"></div></div>
+      <div class="row"><div class="lab"><span class="lamp g"><i></i>Tested rule: passed</span><div><span class="count">22</span> <small class="count"><small>of 32</small></small></div><span class="sub">The year before the building opens</span></div><div id="fig-w2"></div></div>
+    </div>
+    <div class="legend"><span><i class="sw-go"></i>inside the rule's window</span><span><i class="sw-ln"></i>outside it</span><span>One dot is one purchase.</span></div>
+  </div>
+  <div class="foot">
+    <p class="small"><b>32 Finnish furniture purchases the rule had never seen.</b> Each dot is one purchase; a green dot fell inside the rule's window. The new rule was written down in git before the test and run once: <b>22 of 32</b>, against 8 of 32 for the first rule.</p>
+    <div class="tb"><div><small>Sheet</small><b>2 The timing rule, tested</b></div><div><small>Source</small><b>NIGHT_RESULTS.md</b></div><div><small>Date</small><b>29 Nov 2026</b></div></div>
+  </div>
 </section>
 
-<section class="card" id="misses">
-  <div class="kicker">What did not hold</div>
-  <h2>Four things failed. We show them.</h2>
-  <ul class="list miss">
-    <li><span class="x">×</span><span>Our first timing rule was too early.<span class="when">Only 11 of 50 later purchases fell inside it.</span></span></li>
-    <li><span class="x">×</span><span>The Polish result missed our own bar.<span class="when">39 of 102, against a bar of 50%.</span></span></li>
-    <li><span class="x">×</span><span>An international hospital test could not run.<span class="when">Old notices do not say which building a tender is for.</span></span></li>
-    <li><span class="x">×</span><span>Many furniture purchases leave no public trace.<span class="when">For 24 of 25 test buildings, no record shows how it was bought.</span></span></li>
-  </ul>
-  <p class="small">Each test's rule was committed in git before the test was run, so a miss could not be hidden afterwards.</p>
+<section class="sheet" id="grant">
+  <div class="head">
+    <h2>A grant tells you the shopping list.</h2>
+    <div class="verdict-box"><div class="light" aria-hidden="true"><i class="r"></i><i class="y"></i><i class="g on"></i></div>
+      <div><div class="verdict v-go">Green: 4 tendered</div><div class="why">Three forecasts are still open, shown in yellow.</div></div></div>
+  </div>
+  <div class="body">
+    <div class="two">
+      <div><div class="colhead"><span>Already tendered, each naming the grant</span><span class="lamp g"><i></i>Hit</span></div>
+        <ul class="items">
+          <li><span class="mk g" aria-hidden="true">✓</span><span>Light-scattering device<span class="when">tender 8 Oct 2025</span></span></li>
+          <li><span class="mk g" aria-hidden="true">✓</span><span>Mass photometry system<span class="when">tender 9 Nov 2025</span></span></li>
+          <li><span class="mk g" aria-hidden="true">✓</span><span>Ultracentrifuge<span class="when">tender 12 Jun 2026</span></span></li>
+          <li><span class="mk g" aria-hidden="true">✓</span><span>Microscale thermophoresis device<span class="when">tender 27 Aug 2026</span></span></li>
+        </ul></div>
+      <div><div class="colhead"><span>Still to come: our forecast</span><span class="lamp y"><i></i>Open</span></div>
+        <ul class="items">
+          <li><span class="mk y" aria-hidden="true">?</span><span>Nano liquid chromatography<span class="when">by 31 Dec 2027</span></span></li>
+          <li><span class="mk y" aria-hidden="true">?</span><span>Vitrification device<span class="when">by 31 Dec 2027</span></span></li>
+          <li><span class="mk y" aria-hidden="true">?</span><span>GPU computing cluster<span class="when">by 31 Dec 2027</span></span></li>
+        </ul></div>
+    </div>
+  </div>
+  <div class="foot">
+    <p class="small"><b>University of Oulu, EU regional grant "BioParts".</b> The project's public page lists seven purchases. Four have been tendered, 28 to 351 days after the launch news of 10 September 2025, and each tender names the grant. Three are not out yet (checked 29 November 2026). Across Finland, a grant page was public at least 90 days ahead for <b>24 of 263</b> lab-equipment tenders.</p>
+    <div class="tb"><div><small>Sheet</small><b>3 One grant</b></div><div><small>Source</small><b>NIGHT_RESULTS.md</b></div><div><small>Date</small><b>29 Nov 2026</b></div></div>
+  </div>
+</section>
+
+<section class="sheet" id="poland">
+  <div class="head">
+    <h2>The same shows in another country.</h2>
+    <div class="verdict-box"><div class="light" aria-hidden="true"><i class="r on"></i><i class="y"></i><i class="g"></i></div>
+      <div><div class="verdict v-stop">Red: bar not met</div><div class="why">39 of 102, against our bar of 50%. The pattern is still clear.</div></div></div>
+  </div>
+  <div class="body">
+    <div class="rows">
+      <div class="row"><div class="lab"><div><span class="count">39</span> <small class="count"><small>of 102</small></small></div><span class="sub">hospital projects that got money then published tenders printing their grant number</span></div><div id="fig-p1"></div></div>
+      <div class="row"><div class="lab"><div><span class="count">1</span> <small class="count"><small>of 155</small></small></div><span class="sub">projects that were turned down did the same, after it was funded six weeks later</span></div><div id="fig-p2"></div></div>
+    </div>
+    <div class="legend"><span><i style="background:var(--draft)"></i>did it</span><span><i class="sw-ln"></i>did not</span><span><span class="lamp r"><i></i>Red line: the bar we set, missed</span></span></div>
+  </div>
+  <div class="foot">
+    <p class="small"><b>Poland's health ministry published the list on 10 March 2025.</b> The first tender came a median of 127 days after the list, and none before it; the 39 hospitals published 719 tenders. We had set a bar of 50% beforehand: <b>39 of 102 did not meet it.</b></p>
+    <div class="tb"><div><small>Sheet</small><b>4 Another country, Poland</b></div><div><small>Source</small><b>NIGHT_RESULTS.md</b></div><div><small>Date</small><b>29 Nov 2026</b></div></div>
+  </div>
+</section>
+
+<section class="sheet" id="visible">
+  <div class="head">
+    <h2>About one tender in four can be seen coming.</h2>
+    <div class="verdict-box"><div class="light" aria-hidden="true"><i class="r"></i><i class="y on"></i><i class="g"></i></div>
+      <div><div class="verdict v-wait">Yellow: a floor</div><div class="why">Measured on the data we built with, not yet a tested result.</div></div></div>
+  </div>
+  <div class="body">
+    <div class="vis">
+      <div id="fig-v"></div>
+      <div class="vlist">
+        <div><i class="sw-go"></i><span><b>31</b> seen coming: a public page showed the reason at least 90 days earlier</span></div>
+        <div><i class="sw-dr"></i><span><b>21</b> give a reason we could not confirm on a page</span></div>
+        <div><i class="sw-ln"></i><span><b>68</b> give no traceable reason</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot">
+    <p class="small"><b>120 tenders picked at random</b> from four product groups in Viran's data (furniture, lab equipment, medical equipment, vehicles). A machine found each page; every quote was matched word for word and each trace was read by a person. The reasons: 11 grants, 10 buildings or projects, 10 earlier rounds of the same contract.</p>
+    <div class="tb"><div><small>Sheet</small><b>5 How much of the market</b></div><div><small>Source</small><b>NIGHT_RESULTS.md</b></div><div><small>Date</small><b>29 Nov 2026</b></div></div>
+  </div>
+</section>
+
+<section class="sheet" id="ledger">
+  <div class="head">
+    <h2>It runs on its own: 255 forecasts, four countries.</h2>
+    <div class="verdict-box"><div class="light" aria-hidden="true"><i class="r"></i><i class="y on"></i><i class="g"></i></div>
+      <div><div class="verdict v-wait">Yellow: not scored yet</div><div class="why">255 forecasts are written down. None has been scored.</div></div></div>
+  </div>
+  <div class="body">
+    <div class="bars" id="fig-l"></div>
+    <div class="legend"><span><i class="sw-dr"></i>forecasts written down, tender not yet seen</span></div>
+  </div>
+  <div class="foot">
+    <p class="small"><b>All 255 forecasts are written in one ledger today.</b> A script marks each right or wrong when the tender appears. In Finland the pipeline went from construction notices to 86 furniture forecasts with no person in the loop; a hand check found the opening date right in 43 of 50. Sweden and Norway use Finland's timing rule, which fitted 9 of 12 past cases read by hand there.</p>
+    <div class="tb"><div><small>Sheet</small><b>6 Scale</b></div><div><small>Source</small><b>NIGHT_RESULTS.md</b></div><div><small>Date</small><b>29 Nov 2026</b></div></div>
+  </div>
+</section>
+
+<section class="sheet" id="misses">
+  <div class="head">
+    <h2>Four things failed. We show them.</h2>
+    <div class="verdict-box"><div class="light" aria-hidden="true"><i class="r on"></i><i class="y"></i><i class="g"></i></div>
+      <div><div class="verdict v-stop">Red: misses</div><div class="why">Four things did not hold.</div></div></div>
+  </div>
+  <div class="body">
+    <ul class="miss">
+      <li><span class="mk r" aria-hidden="true">×</span><span>Our first timing rule was too early.<span class="when">Only 11 of 50 later purchases fell inside it.</span></span></li>
+      <li><span class="mk r" aria-hidden="true">×</span><span>The Polish result missed our own bar.<span class="when">39 of 102, against a bar of 50%.</span></span></li>
+      <li><span class="mk r" aria-hidden="true">×</span><span>An international hospital test could not run.<span class="when">Old notices do not say which building a tender is for.</span></span></li>
+      <li><span class="mk r" aria-hidden="true">×</span><span>Many furniture purchases leave no public trace.<span class="when">For 24 of 25 test buildings, no record shows how it was bought.</span></span></li>
+    </ul>
+  </div>
+  <div class="foot">
+    <p class="small">Each test's rule was committed in git before the test was run, so a miss could not be hidden afterwards.</p>
+    <div class="tb"><div><small>Sheet</small><b>7 What did not hold</b></div><div><small>Source</small><b>NIGHT_RESULTS.md</b></div><div><small>Date</small><b>29 Nov 2026</b></div></div>
+  </div>
 </section>
 </div>
 
@@ -158,40 +304,79 @@ svg .mut{fill:var(--muted)}
 (function(){
   var NS="http://www.w3.org/2000/svg";
   function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e}
-  // unit dots: groups = [[count, class, label], ...] drawn in reading order
-  function dots(id,groups,cols,r,gap){
-    var total=groups.reduce(function(s,g){return s+g[0]},0), step=2*r+gap, rows=Math.ceil(total/cols);
-    var w=cols*step-gap, h=rows*step-gap, svg=el("svg",{viewBox:"0 0 "+w+" "+h,role:"img"}), i=0, desc=[];
-    groups.forEach(function(g){ desc.push(g[0]+" "+g[2]); var grp=el("g",{"class":g[1]}); grp.appendChild(el("title",{},g[0]+" "+g[2]));
-      for(var k=0;k<g[0];k++,i++){ grp.appendChild(el("circle",{cx:(i%cols)*step+r,cy:Math.floor(i/cols)*step+r,r:r})) } svg.appendChild(grp) });
-    svg.setAttribute("aria-label",desc.join(", ")); document.getElementById(id).appendChild(svg);
+  function hatch(svg,id){
+    var d=el("defs",{}),p=el("pattern",{id:id,width:5,height:5,patternUnits:"userSpaceOnUse",patternTransform:"rotate(45)"});
+    p.appendChild(el("line",{x1:0,y1:0,x2:0,y2:5,"class":"d-dr"}));d.appendChild(p);svg.appendChild(d);
   }
-  dots("fig-w1",[[8,"on","inside the first rule's window"],[24,"off","outside it"]],32,11,6);
-  dots("fig-w2",[[22,"on","inside the tested rule's window"],[10,"off","outside it"]],32,11,6);
-  dots("fig-p1",[[39,"on","funded projects with a tender printing their grant number"],[63,"off","funded projects without one"]],51,7,4);
-  dots("fig-p2",[[1,"on","turned down, later funded, with a tender"],[154,"off","turned down, no tender"]],51,7,4);
-  dots("fig-v",[[31,"on","seen coming"],[21,"soft","reason given, not confirmed"],[68,"off","no traceable reason"]],40,11,6);
+  // unit dots: one dot per case. groups = [[count, kind, label], ...] kind: go | dr (draft hatch) | dr1 (solid draft) | ln
+  function dots(id,groups,cols,r,gap,opt){
+    opt=opt||{};
+    var total=groups.reduce(function(s,g){return s+g[0]},0), step=2*r+gap, rows=Math.ceil(total/cols), top=opt.top||0, bot=opt.bot||0;
+    var w=cols*step-gap, h=rows*step-gap+top+bot, svg=el("svg",{viewBox:"0 0 "+w+" "+h,role:"img"}), i=0, desc=[];
+    hatch(svg,"hp_"+id);
+    groups.forEach(function(g){ desc.push(g[0]+" "+g[2]); var grp=el("g",{}); grp.appendChild(el("title",{},g[0]+" "+g[2]));
+      for(var k=0;k<g[0];k++,i++){
+        var a={cx:(i%cols)*step+r,cy:top+Math.floor(i/cols)*step+r,r:r};
+        if(g[1]==="go")a["class"]="d-go"; else if(g[1]==="ln")a["class"]="d-ln"; else if(g[1]==="dr1")a.style="fill:var(--draft)";
+        else {a.fill="url(#hp_"+id+")";a.style="stroke:var(--draft);stroke-width:1.2"}
+        grp.appendChild(el("circle",a)) } svg.appendChild(grp) });
+    svg.setAttribute("aria-label",desc.join(", ")); document.getElementById(id).appendChild(svg); return svg;
+  }
+  dots("fig-w1",[[8,"go","inside the first rule's window"],[24,"ln","outside it"]],16,12,7);
+  dots("fig-w2",[[22,"go","inside the tested rule's window"],[10,"ln","outside it"]],16,12,7);
+  // Poland: 51 places per row, so the 50% bar (51 of 102) is the end of the first row
+  var step=18, svgp=dots("fig-p1",[[39,"dr1","funded projects with a tender printing their grant number"],[63,"ln","funded projects without one"]],51,7,4,{top:30,bot:2});
+  var bx=51*step-2;
+  svgp.appendChild(el("line",{x1:bx,y1:22,x2:bx,y2:30+14*2+4+2,style:"stroke:var(--stop);stroke-width:2.5"}));
+  svgp.appendChild(el("text",{x:bx,y:14,"text-anchor":"end","class":"st","font-size":16},"Our bar: 50% (51 of 102). Missed by 12."));
+  dots("fig-p2",[[1,"dr1","turned down, later funded, with a tender"],[154,"ln","turned down, no tender"]],51,7,4);
+  dots("fig-v",[[31,"go","seen coming"],[21,"dr","reason given, not confirmed"],[68,"ln","no traceable reason"]],24,12,8);
 
-  // Noodi timeline, drawn to one scale (days)
+  // Noodi dimension-line timeline, drawn to one scale (days)
   (function(){
-    var W=1000,H=250,x0=40,x1=960,d0=Date.UTC(2024,3,1),d1=Date.UTC(2026,9,1);
+    var W=1100,H=262,x0=30,x1=1000,d0=Date.UTC(2024,3,1),d1=Date.UTC(2026,9,1);
     function x(y,m,d){return x0+(Date.UTC(y,m-1,d)-d0)/(d1-d0)*(x1-x0)}
-    var svg=el("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Timeline: completion stated 7 May 2024, furniture tender 21 December 2025, bids due 2 February 2026, opening summer 2026"});
-    var ya=150; svg.appendChild(el("line",{x1:x0,y1:ya,x2:x1,y2:ya,"class":"axis"}));
-    var a=x(2024,5,7),b=x(2025,12,21),c=x(2026,2,2),o=x(2026,8,1);
-    var g1=el("g",{});g1.appendChild(el("title",{},"593 days from the builder's news to the furniture tender"));g1.appendChild(el("rect",{x:a,y:ya-44,width:b-a-2,height:30,rx:4,"class":"on"}));svg.appendChild(g1);
-    var g2=el("g",{});g2.appendChild(el("title",{},"43 days from the tender to the bid deadline"));g2.appendChild(el("rect",{x:b,y:ya-44,width:c-b,height:30,rx:4,"class":"sec"}));svg.appendChild(g2);
-    svg.appendChild(el("text",{x:(a+b)/2,y:ya-58,"text-anchor":"middle","font-size":22,"font-weight":600},"593 days: it could be seen coming"));
-    svg.appendChild(el("text",{x:c+10,y:ya-23,"font-size":17,"font-weight":600},"43 days: what bidders got"));
-    [[a,"7 May 2024","Builder: ready summer 2026","start"],[b,"21 Dec 2025","Furniture tender published","end"],[o,"Summer 2026","Building opens","end"]].forEach(function(p){
-      svg.appendChild(el("line",{x1:p[0],y1:(p[1]==="Summer 2026"?ya-8:ya-50),x2:p[0],y2:ya+44,"class":"tick"}));
-      svg.appendChild(el("text",{x:p[0]+(p[3]==="start"?8:-8),y:ya+62,"text-anchor":p[3],"font-size":17,"font-weight":600},p[1]));
-      svg.appendChild(el("text",{x:p[0]+(p[3]==="start"?8:-8),y:ya+84,"text-anchor":p[3],"font-size":15,"class":"mut"},p[2]));
+    var svg=el("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Timeline: builder says ready summer 2026 on 7 May 2024; 593 days later the furniture tender on 21 December 2025, inside the tested window of 31 August 2025 to 31 August 2026; bids due 2 February 2026, 43 days after the tender; building opens summer 2026"});
+    hatch(svg,"hp_noodi");
+    var ya=200,a=x(2024,5,7),b=x(2025,12,21),c=x(2026,2,2),o=x(2026,8,1),w0=x(2025,8,31),w1=x(2026,8,31);
+    function ln(x1_,y1,x2,y2,cls,st){var e=el("line",{x1:x1_,y1:y1,x2:x2,y2:y2});e.setAttribute("style",st||"stroke:var(--ink);stroke-width:1");return e}
+    // axis with year ticks
+    svg.appendChild(ln(x0,ya,x1,ya));
+    [[2025,1],[2026,1]].forEach(function(p){var xx=x(p[0],p[1],1);svg.appendChild(ln(xx,ya,xx,ya+6,0,"stroke:var(--line);stroke-width:1"))});
+    // tested window: hatched band on the axis
+    svg.appendChild(el("rect",{x:w0,y:134,width:w1-w0,height:ya-134-2,fill:"url(#hp_noodi)",style:"stroke:var(--draft);stroke-width:1"}));
+    svg.appendChild(el("text",{x:b+10,y:126,"class":"dr"},"Tested window: the year before the building opens"));
+    svg.appendChild(el("text",{x:w0+4,y:ya-8,"class":"dr"},"31 Aug 2025"));
+    svg.appendChild(el("text",{x:w1-4,y:ya-8,"text-anchor":"end","class":"dr"},"31 Aug 2026"));
+    // 593 days dimension line
+    var yD=62;
+    svg.appendChild(ln(a,yD-10,a,ya,0,"stroke:var(--line);stroke-width:1"));
+    svg.appendChild(ln(b,yD-10,b,134,0,"stroke:var(--line);stroke-width:1"));
+    svg.appendChild(ln(a,yD,b,yD));
+    [a,b].forEach(function(xx){svg.appendChild(ln(xx-6,yD+6,xx+6,yD-6,0,"stroke:var(--ink);stroke-width:1.5"))});
+    svg.appendChild(el("text",{x:(a+b)/2,y:yD-10,"text-anchor":"middle","class":"big"},"593 days"));
+    svg.appendChild(el("text",{x:(a+b)/2,y:yD+24,"text-anchor":"middle"},"from the builder's news to the furniture tender"));
+    // 43 days dimension line
+    var yE=100;
+    svg.appendChild(ln(c,yE-8,c,134,0,"stroke:var(--line);stroke-width:1"));
+    svg.appendChild(ln(b,yE,c,yE));
+    [b,c].forEach(function(xx){svg.appendChild(ln(xx-5,yE+5,xx+5,yE-5,0,"stroke:var(--ink);stroke-width:1.5"))});
+    svg.appendChild(el("text",{x:c+12,y:yE+5,"class":"ink"},"43 days: what bidders got"));
+    // the call: solid ink marker inside the hatch
+    var cl=el("rect",{x:b-3,y:134,width:6,height:ya-134,style:"fill:var(--ink)"});cl.appendChild(el("title",{},"The furniture tender, 21 December 2025"));svg.appendChild(cl);
+    // opening tick
+    svg.appendChild(ln(o,ya-6,o,ya+10));
+    // tick labels under the axis
+    svg.appendChild(ln(a,ya-6,a,ya+10)); svg.appendChild(ln(c,ya-6,c,ya+10));
+    [[a,"7 May 2024","Builder: ready summer 2026","start"],[b,"21 Dec 2025","The call: furniture tender","end"],[c,"2 Feb 2026","Bids due","start"],[o,"Summer 2026","Building opens","start"]].forEach(function(p){
+      var dx=p[3]==="start"?8:-8;
+      svg.appendChild(el("text",{x:p[0]+dx,y:ya+30,"text-anchor":p[3],"class":"ink"},p[1]));
+      svg.appendChild(el("text",{x:p[0]+dx,y:ya+50,"text-anchor":p[3]},p[2]));
     });
     document.getElementById("fig-noodi").appendChild(svg);
   })();
 
-  // ledger bars
+  // ledger bars: forecasts written down, not yet scored
   (function(){
     var rows=[["Finland",101],["Croatia",63],["Sweden",49],["Norway",42]],max=101,box=document.getElementById("fig-l");
     rows.forEach(function(r){var n=document.createElement("div");n.textContent=r[0];var b=document.createElement("div");var bar=document.createElement("div");bar.className="bar";bar.style.width=(r[1]/max*100)+"%";bar.title=r[1]+" forecasts in "+r[0];b.appendChild(bar);var v=document.createElement("div");v.className="count";v.textContent=r[1];box.appendChild(n);box.appendChild(b);box.appendChild(v)});
