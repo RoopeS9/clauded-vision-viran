@@ -20,15 +20,15 @@
   "v058": "ok",
   "v062": "ok",
   "v068": "ok",
-  "v004": "uncertain_match",
-  "v030": "uncertain_match",
+  "v004": "ok",
+  "v030": "ok",
   "v093": "uncertain_match",
   "v101": "uncertain_match",
-  "v005": "programme_level",
+  "v005": "ok",
   "v008": "ok",
   "v011": "ok",
   "v012": "ok",
-  "v024": "ok",
+  "v024": "the_tender_itself",
   "v027": "ok",
   "v059": "ok",
   "v084": "ok",
@@ -39,7 +39,15 @@
   "v025": "earlier_round_of_the_same_tender",
   "v110": "earlier_round_of_the_same_tender",
   "v079": "uncertain_match",
-  "v091": "uncertain_match"
+  "v091": "ok"
  },
- "second_pass": "04:30, 29 Nov: 15 traces newly verified by the rendering fetcher (tier 2) read the same way"
+ "second_pass": "04:30, 29 Nov: 15 traces newly verified by the rendering fetcher (tier 2) read the same way",
+ "first_reading": {
+  "v004": "uncertain_match",
+  "v005": "programme_level",
+  "v030": "uncertain_match",
+  "v091": "uncertain_match",
+  "v024": "ok"
+ },
+ "third_pass": "05:30, 29 Nov: labels revised where a model judge and a blind third reader both disagreed with the first reading (sources/results/judge/); the first labels are kept under 'first_reading'"
 }

@@ -10,7 +10,7 @@
   "m029": "date_not_in_quote",
   "m031": "ok",
   "m033": "ok",
-  "m034": "uncertain_match",
+  "m034": "ok",
   "m038": "ok",
   "m041": "ok",
   "m049": "ok",
@@ -23,11 +23,11 @@
   "m069": "ok",
   "m070": "ok",
   "m071": "ok",
-  "m072": "uncertain_match",
+  "m072": "ok",
   "m074": "ok",
   "m075": "ok",
   "m076": "ok",
-  "m077": "ok",
+  "m077": "programme_level",
   "m079": "programme_level",
   "m080": "ok",
   "m081": "ok",
@@ -36,8 +36,8 @@
   "m010": "ok",
   "m013": "ok",
   "m021": "ok",
-  "m022": "uncertain_match",
-  "m065": "uncertain_match",
+  "m022": "ok",
+  "m065": "ok",
   "m030": "date_not_in_quote",
   "m046": "date_not_in_quote",
   "m048": "date_not_in_quote",
@@ -45,8 +45,17 @@
   "m078": "date_not_in_quote",
   "m055": "date_not_in_quote",
   "m043": "circular_source_is_the_tender",
-  "m061": "programme_level",
+  "m061": "ok",
   "m088": "programme_level"
  },
- "second_pass": "04:30, 29 Nov: 14 traces newly verified by the rendering fetcher (tier 2) read the same way"
+ "second_pass": "04:30, 29 Nov: 14 traces newly verified by the rendering fetcher (tier 2) read the same way",
+ "first_reading": {
+  "m022": "uncertain_match",
+  "m034": "uncertain_match",
+  "m061": "programme_level",
+  "m065": "uncertain_match",
+  "m072": "uncertain_match",
+  "m077": "ok"
+ },
+ "third_pass": "05:30, 29 Nov: labels revised where a model judge and a blind third reader both disagreed with the first reading (sources/results/judge/); the first labels are kept under 'first_reading'"
 }

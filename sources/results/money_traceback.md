@@ -24,9 +24,9 @@ Rule fixed before the run (`sources/traceback_money.py`). Dataset: Viran starter
 
 ## After the hand check (`money_handcheck.json`)
 
-- Clean traces (the buyer's own grant, date in the quote, source separate from the tender): **23 of 45**, in 10 countries.
-- Lead: median **350 days**, middle half 188 to 641, range 78 to 1187; 21 of 23 at least 90 days, 17 at least 180.
-- Set aside: date_not_in_quote: 8, programme_level: 6, uncertain_match: 4, circular_source_is_the_tender: 2, grant_after_call: 1, duplicate: 1.
+- Clean traces (the buyer's own grant, date in the quote, source separate from the tender): **27 of 45**, in 11 countries.
+- Lead: median **350 days**, middle half 188 to 652, range 45 to 1187; 24 of 27 at least 90 days, 20 at least 180.
+- Set aside: date_not_in_quote: 8, programme_level: 6, circular_source_is_the_tender: 2, grant_after_call: 1, duplicate: 1.
 
 | Where the grant was public | Accepted traces |
 |---|---|
@@ -79,6 +79,10 @@ Rule fixed before the run (`sources/traceback_money.py`). Dataset: Viran starter
 - Saw: 2023-09-15 (decision), beneficiary_news: "Također, 15. rujna 2023. godine potpisan je ugovor o dodjeli bespovratnih sredstava za projekt e-Sveučilišta, koji se financira sredstvima Nacionalnog programa oporavka i otpornosti." [https://www.carnet.hr/wp-content/uploads/2024/07/Godis%CC%8Cnje-izvjes%CC%8Cc%CC%81e-2023..pdf](https://www.carnet.hr/wp-content/uploads/2024/07/Godis%CC%8Cnje-izvjes%CC%8Cc%CC%81e-2023..pdf)
 - Happened: 2026-07-13, call for tenders "Hrvatska – Računalna oprema – Nabava opreme i namještaja za pokazne laboratorije" (ted:HR:483076-2026), **1032 days later**; project ends 2025-12-31
 
+**Université Clermont Auvergne (FR)**: grant `PROJET MODE`
+- Saw: 2023-12-08 (start), eu_funding_register: "Date de début: 8 décembre 2023" [https://kohesio.ec.europa.eu/fr/projets/Q7356398](https://kohesio.ec.europa.eu/fr/projets/Q7356398)
+- Happened: 2026-09-25, call for tenders "France – Pilotes et logiciels de système – ACQUISITION DE CELLULES ROBOTISEES DE TYPE COBOTIQUE" (ted:FR:662591-2026), **1022 days later**; project ends 2028-03-31
+
 **Główny Urząd Geodezji i Kartografii (PL)**: grant `FERC.02.01`
 - Saw: 2024-04-26 (decision), beneficiary_news: "Główny Urząd Geodezji i Kartografii zawarł dzisiaj Porozumienie z Centrum Projektów Polska Cyfrowa nr FERC.02.01-IP.01-0007/23 o dofinansowanie projektu „Integracja Państwowego Zasobu Geodezyjnego i Kartograficznego (Integracja PZGiK)”" [https://www.geoportal.gov.pl/aktualnosci/glowny-urzad-geodezji-i-kartografii-podpisal-porozumienie-na-dofinansowanie-projektu-integracja-panstwowego-zasobu-geodezyjnego-i-kartograficznego-w-dzialaniu-ferc-02-01/](https://www.geoportal.gov.pl/aktualnosci/glowny-urzad-geodezji-i-kartografii-podpisal-porozumienie-na-dofinansowanie-projektu-integracja-panstwowego-zasobu-geodezyjnego-i-kartograficznego-w-dzialaniu-ferc-02-01/)
 - Happened: 2026-08-10, call for tenders "Polska – Usługi analizy danych – Opracowanie i weryfikacja integracji zasobów pzgik – utworzenie bazy danych w" (ted:PL:552952-2026), **836 days later**; project ends 2028-12-31
@@ -106,8 +110,4 @@ Rule fixed before the run (`sources/traceback_money.py`). Dataset: Viran starter
 **Obec Plavecký Štvrtok (SK)**: grant `NFP401402B261`
 - Saw: 2025-12-15 (decision), government_news: "Projekt výstavby v hodnote 9,88 milióna € schválil Úrad splnomocnenca vlády SR pre rómske komunity 15. decembra 2025 v rámci výzvy pre viac rozvinuté regióny (VRR)." [https://www.romovia.vlada.gov.sk/archiv-tlacovych-sprav/v-plaveckom-stvrtku-vyrastie-nova-zakladna-skola-povodnej-budove-hrozilo-zrutenie](https://www.romovia.vlada.gov.sk/archiv-tlacovych-sprav/v-plaveckom-stvrtku-vyrastie-nova-zakladna-skola-povodnej-budove-hrozilo-zrutenie)
 - Happened: 2026-08-24, call for tenders "Slovakia – Construction work for school buildings – Novostavba SMART základnej školy v záujme inkluzívneho vzd" (ted:SK:583707-2026), **252 days later**
-
-**Comune di Martina Franca (IT)**: grant `2021IT16FFPR002`
-- Saw: 2026-04-24 (decision), national_funding_register: "DETERMINAZIONE DEL DIRIGENTE SEZIONE CRESCITA DIGITALE DELLE PERSONE DEL TERRITORIO E DELLE IMPRESE 24 aprile 2026, n. 220 CUP: J91J25001740002. PR Puglia FESR-FSE+2021-2027. Priorità I - Azione 1.8 - sub Azione 1.8.3. Avviso di selezione per il finanziamento " [https://burp.regione.puglia.it/documents/20135/2795977/DET_220_24_4_2026.pdf/0b2914a3-f335-5e57-9498-9e68be5ff939?t=1779451009613&download=true](https://burp.regione.puglia.it/documents/20135/2795977/DET_220_24_4_2026.pdf/0b2914a3-f335-5e57-9498-9e68be5ff939?t=1779451009613&download=true)
-- Happened: 2026-10-01, call for tenders "Italia – Programmazione di software e servizi di consulenza – Procedura aperta ai sensi dell'art. 71 del D.Lgs" (ted:IT:676339-2026), **160 days later**
 

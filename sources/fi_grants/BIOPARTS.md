@@ -49,4 +49,6 @@ Full-text check of Hilma for the other leads' project names (all buyers, notices
 | University of Oulu (H2Go Invest) | ERDF, €1,050,000 | 2025 | Dec 2027 | a relocatable hydrogen refuelling station |
 | Kajaani University of Applied Sciences | ERDF, €708,884 | May 2025 | Dec 2027 | material-testing equipment, a multifunction lathe, metal 3D printing, robotic welding |
 
+AMPEERI, read on 29 Nov: Oulu's etching-system call of 20 Nov 2026 (TED 807537-2026) is "funded partly by Research Council of Finland" and is for fabricating microstructures for biomedicine and sensors, which fits AMPEERI, but it does not name the project. The "3D-tulostusjärjestelmä" call of 7 Oct 2026 describes an ordinary prototyping printer, not a nanoscale one. So the nanoscale 3D printer and the in situ electron microscope look still to come; not registered as forecasts because the link is not confirmed.
+
 Both universities have published instrument calls since these grants (Tampere: a 3D laser scanning microscope, 1 Jul 2025; Oulu: an ICP-RIE etching system on 20 Nov 2026 "funded partly by Research Council of Finland", a 3D printing system on 7 Oct 2026). Whether those belong to these grants needs each notice read; that was not done tonight.

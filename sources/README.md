@@ -3,6 +3,23 @@
 Everything here is on branch `claude/eager-rubin-rqejup`. Numbers are from the night of 28–29 Nov 2026 and are **development
 numbers** unless a line says "rule fixed before the run".
 
+## In six lines
+
+1. **The framework holds on data.** Of 60 random tenders that state a reason, 52 name one of the four families (Money, Change,
+   Expiry, Intent). Lab equipment is the Money industry (21% grant-funded); furniture and medical are led by Expiry.
+2. **A source is defined by walking back from finished tenders**, not by guessing: read the cause off the tender, find where it
+   was first public, admit the source only if a machine can reach it, date it and check its quotes. Fourteen sources are in the registry.
+3. **A grant is a shopping list.** University of Oulu, BioParts: seven instruments listed, four tendered naming the grant, three
+   registered as forecasts. Across Finland a grant page was public at least 90 days ahead for 24 of 263 lab-equipment calls.
+4. **The same thing shows in another country.** Poland: 39 of 102 funded hospital projects published tenders printing their grant
+   number, the first a median 127 days after the list (our 50% bar was not met; the national portal adds one more).
+5. **About one tender in four can be seen coming**: for 31 of 120 random tenders a public page, found by a machine and checked
+   word for word, showed the cause months earlier. Upper range about 40%.
+6. **Two tests did not have enough cases yet** (the grant number as a building's ID across the EU, and Croatian schools). They are
+   reported as not powered; 64 Croatian school forecasts will score themselves.
+
+Everything below gives the tables, the rules and the limits. Tests for the rules: `python -m pytest -q sources/tests`.
+
 ## 1. The framework: four reasons a public buyer buys
 
 ![Framework](framework.jpg)
@@ -109,13 +126,13 @@ So a tender names its own grant, and the grant has a date.
 | A public record reported found | 83 |
 | **Accepted by the rule** (quote matched word for word, and a grant date) | **45** (31 with the plain fetcher, 14 more with the rendering fetcher, section 6) |
 | ... the grant came before the call | 44 of 45 |
-| **Clean after a hand check** (the buyer's own grant, date in the quote, source separate from the tender) | **23**, in 10 countries |
+| **Clean after a hand check** (the buyer's own grant, date in the quote, source separate from the tender) | **27**, in 11 countries (23 on the first reading; revised after a third reading, see the end of this section) |
 
-**Lead time, clean set (n = 23): the grant was decided a median of 350 days (11.5 months) before the call; middle half 188 to
-641 days; shortest 78 days.** 21 of 23 gave at least 3 months, 17 of 23 at least 6.
+**Lead time, clean set (n = 27): the grant was decided a median of 350 days (11.5 months) before the call; middle half 188 to
+652 days; shortest 45 days.** 24 of 27 gave at least 3 months, 20 of 27 at least 6.
 
-Where the grant was public: the buyer's own "EU projects" news page in 16 of 23, a government news page in 3, a funding register
-in 2, other in 2.
+Where the grant was public: the buyer's own "EU projects" news page in 17 of 27, a funding register in 5, a government news page in 3,
+other in 2.
 
 What this does and does not show:
 - It shows **lead time**: when a tender is grant-funded, the grant was visible months earlier, in any of these countries, found
@@ -124,11 +141,22 @@ What this does and does not show:
   and in what window, needs the forward test (step 5).
 - The date is the **decision or signing date**. Some pages that state it were published later (an annual report, a council
   minute). So 350 days is the most a watcher could have had; the true lead is the same or shorter.
-- 22 of 45 accepted traces failed the hand check: 8 had no date in the quote, 6 were programme-level dates (not the buyer's
-  grant), 4 uncertain matches, 2 where the "source" was the tender itself, 1 duplicate, 1 where the grant came after the call.
+- 18 of 45 accepted traces were set aside: 8 had no date in the quote, 6 were programme-level dates (not the buyer's grant),
+  2 where the "source" was the tender itself, 1 duplicate, 1 where the grant came after the call.
   The rule alone is not enough; the hand check stays in the process until a stricter rule replaces it.
+- **Can a rule replace the hand check? Not yet** (`results/money_rule_v2_vs_hand.json`, tried after the runs). "Date in the quote,
+  source is not the tender, no duplicates" keeps 20 of the 23 good traces but also 9 the hand check set aside (69% right). Adding
+  "the quote names the buyer or the grant number" keeps 9 good and 2 bad and drops 14 good ones. What still needs a reader is one
+  question: is this the buyer's own grant, or the programme it belongs to?
+- **Can a model be that reader? Probably, but it has not passed a test yet** (`judge.py`, `results/judge/RESULTS.md`). A model
+  judge, blind to the hand labels, agreed with them on 83 of 114 traces (73%; the bar fixed beforehand was 90%, so it failed).
+  A blind third reading of the 17 disagreements on the identity question, mixed with 8 controls, sided with the judge 12 times,
+  with the first hand reading 3 times, and could not tell twice; all 8 controls matched. The quick hand reading had set aside
+  traces it could not settle from the quote alone. The labels were revised where judge and third reader agreed (11 traces),
+  which is why the clean counts here and in section 5 rose. For a thousand clients: code checks dates, duplicates and "the
+  source is the tender itself"; a model judge answers the identity question; a fresh test with its bar fixed first is still owed.
 - 37 of 83 found records could still not be matched word for word, even with the rendering fetcher. They are leads, not counted.
-- Poland is 11 of the 23.
+- Poland is 13 of the 27.
 
 ### The same family tested forward: one funding list, watched from the day it was published
 
@@ -208,27 +236,29 @@ check.
 
 | Product group (CPV division) | Sampled | States a cause in one of the four families | Verified earlier trace, at least 90 days ahead |
 |---|---|---|---|
-| Furniture and furnishings (39) | 30 | 21 | 14 |
-| Lab equipment (38) | 30 | 11 | 7 |
+| Furniture and furnishings (39) | 30 | 21 | 16 |
+| Lab equipment (38) | 30 | 11 | 8 |
 | Medical equipment (33) | 30 | 9 | 3 |
-| Vehicles (34) | 30 | 11 | 3 |
-| **All** | **120** | **52** | **27 (22%)** |
+| Vehicles (34) | 30 | 11 | 4 |
+| **All** | **120** | **52** | **31 (26%)** |
 
-- **Floor: 22%.** For 27 of 120 random tenders we found and checked a public page, at least 90 days before the tender, that
-  showed why it was coming: 11 grants, 8 buildings or projects, 8 earlier rounds of the same contract. (One more verified trace
-  came only 21 days ahead.) Median lead of the verified traces: 871 days.
-- **How the floor moved:** 18 (15%) with the plain fetcher; 27 (22%) after the rendering fetcher of section 6 recovered 15 more
-  quotes, 9 of which passed the hand check with at least 90 days.
+- **Floor: 26%.** For 31 of 120 random tenders we found and checked a public page, at least 90 days before the tender, that
+  showed why it was coming. Median lead of those traces: about two years.
+- **How the floor moved:** 18 (15%) with the plain fetcher; 27 (22%) after the rendering fetcher of section 6; 31 (26%) after the
+  third reading described in section 4 moved four "could not tell" traces to "the buyer's own cause".
 - **Upper range: 37% to 43%.** A page was reported for 44 of the 52; 52 of 120 tenders state a traceable cause at all.
 - **The rest (57%) give no reason in their own documents.** They can only be seen from outside, by watching buildings, grants
   and contract ends without knowing which tender they will produce.
-- Set aside in the hand check: 6 uncertain matches, 1 programme-level, and 3 where the "earlier page" was a failed first round
-  of the same tender. That last kind is a signal of its own (a tender closed without a winner comes back), but a supplier who
+- Set aside: 3 uncertain matches, 4 where the "earlier page" was the tender's own plan notice or a failed first round of the
+  same tender. That last kind is a signal of its own (a tender closed without a winner comes back), but a supplier who
   saw the first round had already seen the tender, so it is not counted.
-- One of the 27 is Ikaalinen's school furniture call, which the random sample drew by chance; it is also one of the Finnish cases.
-- Limits: 30 per product group is small; page dates are as reported by the research answer and were not re-read by a person.
+- One of the 31 is Ikaalinen's school furniture call, which the random sample drew by chance; it is also one of the Finnish cases.
+- Page dates, checked a second way (`results/visibility/date_check.json`): a separate fetch returned a publication date for 17 of the
+  31 pages. 15 match the reported date within a month; 2 differ but are still 500 days or more before the tender; none falls
+  after it. The other 14 pages carry no machine-readable date, so their dates rest on the research answer alone.
+- Limits: 30 per product group is small.
 
-In plain words: pick a tender at random; in at least one case out of five, the reason for it was written on a public page
+In plain words: pick a tender at random; in about one case out of four, the reason for it was written on a public page
 months earlier, and a machine found that page.
 
 ## 6. A second fetcher for the quote check
@@ -243,7 +273,7 @@ change: every word of the quote, in order. Tier 2 only removes markup (link targ
 | Money trace-back (`money_traces.json`) | 83 | 32 | 46 |
 | Market visibility (`visibility/traces.json`) | 44 | 23 | 38 |
 
-Every newly verified trace went through the same hand check; 13 of the 29 passed (3 money, 10 visibility). Both tiers are stored
+Every newly verified trace went through the same hand check; 13 of the 29 passed on the first reading (3 money, 10 visibility). Both tiers are stored
 per trace (`verified_tier`), so every number can be reported with the plain fetcher only. Use: `from sources.fetch2 import
 check_quote`; re-run old answers with `python -m sources.reverify <traces.json>`.
 

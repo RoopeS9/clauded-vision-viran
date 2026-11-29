@@ -1,0 +1,542 @@
+[
+ {
+  "unit_id": "m010",
+  "hand_check": "ok",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": false,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m011",
+  "hand_check": "ok",
+  "rule_v2_keeps": true,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": true,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m012",
+  "hand_check": "date_not_in_quote",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": false,
+   "notnotice": true,
+   "idin": true,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m013",
+  "hand_check": "ok",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m014",
+  "hand_check": "grant_after_call",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": false,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m021",
+  "hand_check": "ok",
+  "rule_v2_keeps": true,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": true,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m022",
+  "hand_check": "uncertain_match",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m024",
+  "hand_check": "ok",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m027",
+  "hand_check": "circular_source_is_the_tender",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": false,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m029",
+  "hand_check": "date_not_in_quote",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": false,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m030",
+  "hand_check": "date_not_in_quote",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": false,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m031",
+  "hand_check": "ok",
+  "rule_v2_keeps": true,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": true,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m033",
+  "hand_check": "ok",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m034",
+  "hand_check": "uncertain_match",
+  "rule_v2_keeps": true,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": true,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m038",
+  "hand_check": "ok",
+  "rule_v2_keeps": true,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": true,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m041",
+  "hand_check": "ok",
+  "rule_v2_keeps": true,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": true,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m043",
+  "hand_check": "circular_source_is_the_tender",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": false,
+   "idin": false,
+   "buyin": true,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m046",
+  "hand_check": "date_not_in_quote",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": false,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m048",
+  "hand_check": "date_not_in_quote",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": false,
+   "notnotice": true,
+   "idin": true,
+   "buyin": true,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m049",
+  "hand_check": "ok",
+  "rule_v2_keeps": true,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": true,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m053",
+  "hand_check": "date_not_in_quote",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": false,
+   "notnotice": true,
+   "idin": false,
+   "buyin": true,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m055",
+  "hand_check": "date_not_in_quote",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": false,
+   "notnotice": true,
+   "idin": true,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m056",
+  "hand_check": "ok",
+  "rule_v2_keeps": true,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": true,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m057",
+  "hand_check": "duplicate_of_m038",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": true,
+   "first": false
+  }
+ },
+ {
+  "unit_id": "m058",
+  "hand_check": "programme_level",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m060",
+  "hand_check": "ok",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m061",
+  "hand_check": "programme_level",
+  "rule_v2_keeps": true,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": true,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m064",
+  "hand_check": "ok",
+  "rule_v2_keeps": true,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": true,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m065",
+  "hand_check": "uncertain_match",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m067",
+  "hand_check": "programme_level",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m069",
+  "hand_check": "ok",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m070",
+  "hand_check": "ok",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m071",
+  "hand_check": "ok",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m072",
+  "hand_check": "uncertain_match",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m074",
+  "hand_check": "ok",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": false,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m075",
+  "hand_check": "ok",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": false,
+   "notnotice": true,
+   "idin": true,
+   "buyin": true,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m076",
+  "hand_check": "ok",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m077",
+  "hand_check": "ok",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m078",
+  "hand_check": "date_not_in_quote",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": false,
+   "notnotice": true,
+   "idin": false,
+   "buyin": true,
+   "first": false
+  }
+ },
+ {
+  "unit_id": "m079",
+  "hand_check": "programme_level",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": false,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m080",
+  "hand_check": "ok",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m081",
+  "hand_check": "ok",
+  "rule_v2_keeps": true,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": true,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m082",
+  "hand_check": "programme_level",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m088",
+  "hand_check": "programme_level",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ },
+ {
+  "unit_id": "m089",
+  "hand_check": "ok",
+  "rule_v2_keeps": false,
+  "features": {
+   "date": true,
+   "notnotice": true,
+   "idin": false,
+   "buyin": false,
+   "first": true
+  }
+ }
+]
