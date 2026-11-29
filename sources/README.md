@@ -154,6 +154,19 @@ In plain words: the day the list came out, a supplier could know 102 hospitals w
 published tenders we can tie to the grant, starting about four months later. The one turned-down hospital that also did was
 funded six weeks later, on the list update of 24 April 2025.
 
+### A third use, tried and not yet countable: the grant number as a building's ID
+
+`grant_chain/` (protocol committed in `aa57bf6` before the data was fetched; one run). 36,830 EU tender calls in 40 countries
+print a grant number. If a project's construction call and its later furniture or equipment calls carry the same number, the
+chain "building → fit-out" can be followed by exact match in any EU country, which name matching could not do (`eval_intl/`).
+
+Of 281 projects whose first construction call came in 2025, 20 published a fit-out call with the same number in the year after
+it and 6 in the year before (the placebo); first fit-out call a median 182 days after. The order is as expected and holds in
+both countries with enough cases (Poland 8 vs 1, Croatia 4 vs 3). **But only 23 projects have a fit-out call on either side,
+under the 30 the protocol required, so the test is not powered and proves nothing yet.** The reason was stated beforehand:
+grant numbers on notices exist only since 2024, and fit-out usually comes later than one year after the construction call.
+The method is in place; the data needs another year.
+
 **The forward source this points to.** By EU law every managing authority must publish its list of funded operations, with a
 unique code, beneficiary, start date, expected completion date and total cost, in machine-readable form, updated at least every
 four months ([Regulation (EU) 2021/1060, Article 49(3)–(4)](https://eur-lex.europa.eu/eli/reg/2021/1060/oj/eng)).
@@ -170,6 +183,7 @@ forward, and the Kohesio query service refused requests from this environment (H
 | `cause_sample.py`, `results/cause_sample/` | check B: labels, quotes, scored table |
 | `traceback_money.py`, `score_money.py`, `results/money_*.json|md` | the Money trace-back, hand check, case cards |
 | `forward_money/` | the forward test of one funding list: protocol, list rows, TED calls, result |
+| `grant_chain/` | the grant number as a building's ID: protocol, 36,830 TED calls, result (not powered) |
 
 ```bash
 python -m sources.family_markers --dataset <dir with notices.parquet>
