@@ -1,0 +1,19 @@
+{
+ "unit_id": "kempeleen_ylikylan_koulu_b712",
+ "split": "train",
+ "population_date": "2025-10-15",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Taito- ja taidesiipi otetaan käyttöön syysloman jälkeen, liikuntahalli ensi tammikuussa.",
+  "names_building": "yes",
+  "opened_on": "2025-10",
+  "source_url": "https://www.rantalakeus.fi/ylikylan-koulun-rakennushankkeet-ovat-loppusuorall/11588783",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://www.rantalakeus.fi/ylikylan-koulun-rakennushankkeet-ovat-loppusuorall/11588783",
+ "run_id": "trun_eb6e96ee161b44cd8c07dcc99e0a6973",
+ "seconds": 51.3
+}

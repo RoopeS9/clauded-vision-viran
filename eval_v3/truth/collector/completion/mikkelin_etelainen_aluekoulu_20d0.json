@@ -1,0 +1,19 @@
+{
+ "unit_id": "mikkelin_etelainen_aluekoulu_20d0",
+ "split": "train",
+ "population_date": "2023-08-31",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "COMPLETED",
+ "opened_on": "2024-01-05",
+ "raw": {
+  "quote": "Saimaanportin yhtenäiskoulu luovutettiin Mikkelin kaupungille 5.1.2024.",
+  "names_building": "yes",
+  "opened_on": "2024-01-05",
+  "source_url": "https://mikkeli.fi/tietoja-mikkelista/hankkeet-ja-projektit/saimaanportin-yhtenaiskoulu/",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://mikkeli.fi/tietoja-mikkelista/hankkeet-ja-projektit/saimaanportin-yhtenaiskoulu/",
+ "run_id": "trun_eb6e96ee161b44cd8c02262fd1c29b67",
+ "seconds": 33.2
+}

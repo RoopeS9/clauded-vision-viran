@@ -74,7 +74,7 @@ def verify_quote(url: str, quote: str) -> tuple[bool, str]:
         import extract_evidence as ee
         import verify as V
         final, text = ee.fetch(url)
-        return (V.quote_in(quote, text), f"fetched {final[:120]}")
+        return (V.quote_in(quote, V._canon(text)), f"fetched {final[:120]}")  # canonicalise both sides, as verify.py does
     except Exception as e:  # noqa: BLE001 - a page we can't fetch is an unverified lead, not an error
         return False, f"fetch failed: {type(e).__name__}: {str(e)[:120]}"
 

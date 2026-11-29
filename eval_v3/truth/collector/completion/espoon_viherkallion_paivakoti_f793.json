@@ -1,0 +1,19 @@
+{
+ "unit_id": "espoon_viherkallion_paivakoti_f793",
+ "split": "train",
+ "population_date": "2024-06-30",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "COMPLETED",
+ "opened_on": "2024-11",
+ "raw": {
+  "quote": "Päiväkodin toiminta on alkanut marraskuussa 2024.",
+  "names_building": "yes",
+  "opened_on": "2024-11",
+  "source_url": "https://www.espoo.fi/fi/kasvatus-ja-opetus/varhaiskasvatus/varhaiskasvatusyksikot/viherkallion-paivakoti",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.espoo.fi/fi/kasvatus-ja-opetus/varhaiskasvatus/varhaiskasvatusyksikot/viherkallion-paivakoti",
+ "run_id": "trun_eb6e96ee161b44cdab4824fb44a04695",
+ "seconds": 42.8
+}

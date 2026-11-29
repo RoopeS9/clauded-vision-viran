@@ -1,0 +1,19 @@
+{
+ "unit_id": "stara_roihuvuoren_monipuolinen_palvelukeskus_3d9d",
+ "split": "train",
+ "population_date": "2024-10-31",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Rakentaminen valmistuu 06/2024.",
+  "names_building": "yes",
+  "opened_on": "",
+  "source_url": "https://paatokset.hel.fi/fi/asia/hel-2023-007857/5b6fb8f0-7f0b-441c-bfab-4105b0b1e420",
+  "status": "UNKNOWN"
+ },
+ "verified": true,
+ "verify_note": "fetched https://paatokset.hel.fi/fi/asia/hel-2023-007857/5b6fb8f0-7f0b-441c-bfab-4105b0b1e420",
+ "run_id": "trun_eb6e96ee161b44cdb74b7c07bb492f51",
+ "seconds": 105.1
+}

@@ -1,0 +1,19 @@
+{
+ "unit_id": "siilinjarven_siilinkosken_paivakoti_d9ab",
+ "split": "train",
+ "population_date": "2023-03-31",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Siilinkosken uusi päiväkoti avasi tänään ovensa virallisesti.",
+  "names_building": "yes",
+  "opened_on": "2024-09-06",
+  "source_url": "https://www.facebook.com/siilinjarven.kunta/posts/-siilinkosken-p%C3%A4iv%C3%A4kodin-viralliset-avajaiset-p%C3%A4iv%C3%A4-t%C3%A4ynn%C3%A4-iloa-ja-yhdess%C3%A4oloa-s/1074990767563981/",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://www.facebook.com/siilinjarven.kunta/posts/-siilinkosken-p%C3%A4iv%C3%A4kodin-viralliset-avajaiset-p%C3%A4iv%C3%A",
+ "run_id": "trun_eb6e96ee161b44cd983e81cc2825ac06",
+ "seconds": 67.9
+}

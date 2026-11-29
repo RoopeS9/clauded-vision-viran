@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_paivakoti_tuuli_5812",
+ "split": "train",
+ "population_date": "2026-08-31",
+ "population_basis": "stated in eForms notice text (month precision)",
+ "status": "NOT_YET",
+ "opened_on": "2027-01",
+ "raw": {
+  "quote": "Uusi päiväkoti Tuuli valmistuu Pikku Huopalahteen osoitteeseen Jasmiinikuja 3 tämän vuoden aikana ja siirrymme uuteen rakennukseen tammikuun 2027 alussa.",
+  "names_building": "yes",
+  "opened_on": "2027-01",
+  "source_url": "https://www.hel.fi/fi/kasvatus-ja-koulutus/paivakoti-tuuli",
+  "status": "NOT_YET"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.hel.fi/fi/kasvatus-ja-koulutus/paivakoti-tuuli",
+ "run_id": "trun_eb6e96ee161b44cd996a5a8abcb43b95",
+ "seconds": 67.5
+}

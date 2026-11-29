@@ -1,0 +1,19 @@
+{
+ "unit_id": "naantalin_kalevanniemen_kampus_ecbb",
+ "split": "train",
+ "population_date": "2026-06-30",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "NOT_YET",
+ "opened_on": "2026-12",
+ "raw": {
+  "quote": "Rakennuskannan arvioidaan olevan valmiina ja käytössä 12/2026.",
+  "names_building": "yes",
+  "opened_on": "2026-12",
+  "source_url": "https://www.naantali.fi/sites/default/files/media/file/Osavuosikatsaus%201-6_2026%20Naantalin%20kaupunki.pdf",
+  "status": "NOT_YET"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.naantali.fi/sites/default/files/media/file/Osavuosikatsaus%201-6_2026%20Naantalin%20kaupunki.pdf",
+ "run_id": "trun_eb6e96ee161b44cdaa35f7e64cd80ede",
+ "seconds": 62.1
+}

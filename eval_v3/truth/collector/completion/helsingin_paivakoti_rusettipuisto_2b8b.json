@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_paivakoti_rusettipuisto_2b8b",
+ "split": "train",
+ "population_date": "2026-07-31",
+ "population_basis": "stated in eForms notice text (month precision)",
+ "status": "COMPLETED",
+ "opened_on": "2026-08-01",
+ "raw": {
+  "quote": "Varhaiskasvatusjohtaja päätti vähentää päiväkoti Rastilan hoitopaikkoja 21 paikalla 1.8.2026 lukien.",
+  "names_building": "yes",
+  "opened_on": "2026-08-01",
+  "source_url": "https://paatokset.hel.fi/en/case/hel-2026-008264/4aa36920-2b05-c7b7-87c0-a05b7e600000",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://paatokset.hel.fi/en/case/hel-2026-008264/4aa36920-2b05-c7b7-87c0-a05b7e600000",
+ "run_id": "trun_eb6e96ee161b44cd9478eb9cfede1c0c",
+ "seconds": 37.5
+}

@@ -1,6 +1,6 @@
 {
  "unit_id": "heldout_t2_loviisa_pelastusasema",
- "label": "UNKNOWN",
+ "label": "USER_BOUGHT",
  "value_eur": null,
  "decided_on": null,
  "evidence": [
@@ -8,14 +8,14 @@
    "url": "https://cdn.hankintailmoitukset.fi/public-attachments/adab00d7-0041-4ca3-0d8f-08dbc9c099ef",
    "date": null,
    "quote": "Tilaajan erillishankintana esimerkiksi AV-laitteistot ja irtokalusteet.",
-   "opened": false,
+   "opened": true,
    "source_type": "collector"
   }
  ],
  "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9b04e739193267aa3); raw answer USER_BOUGHT, names_building yes; quote check: fetched https://cdn.hankintailmoitukset.fi/public-attachments/adab00d7-0041-4ca3-0d8f-08dbc9c099ef",
  "collector": {
   "raw_label": "USER_BOUGHT",
-  "verified": false,
+  "verified": true,
   "seconds": 104.8,
   "basis": [
    {

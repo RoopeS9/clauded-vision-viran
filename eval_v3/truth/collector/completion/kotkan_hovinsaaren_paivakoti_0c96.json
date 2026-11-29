@@ -1,0 +1,19 @@
+{
+ "unit_id": "kotkan_hovinsaaren_paivakoti_0c96",
+ "split": "test",
+ "population_date": "2025-08-31",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Hovinsaaren päiväkoti aloittaa toimintansa 29.6.2026",
+  "names_building": "yes",
+  "opened_on": "2026-06-29",
+  "source_url": "https://www.kotka.fi/2026/05/hovinsaaren-paivakoti-valmistuu-kesakuussa",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetch failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+ "run_id": "trun_eb6e96ee161b44cd8342990bd1fa88ac",
+ "seconds": 42.7
+}

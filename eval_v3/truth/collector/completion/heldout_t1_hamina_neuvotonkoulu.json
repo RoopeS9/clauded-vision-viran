@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t1_hamina_neuvotonkoulu",
+ "split": "train",
+ "population_date": "2025-08-31",
+ "population_basis": "stated completion in held-out case evidence (month)",
+ "status": "COMPLETED",
+ "opened_on": "2025-07-04",
+ "raw": {
+  "quote": "Neuvottoman uusi koulu- ja päiväkotirakennus on vastaanotettu 4.7.2025 rakennuksen valmistumisen johdosta.",
+  "names_building": "yes",
+  "opened_on": "2025-07-04",
+  "source_url": "https://www.hamina.fi/neuvottoman-uuden-koulu-ja-paivakotirakennuksen-avaimet-on-luovutettu-suunnittelussa-keskiossa-ovat-olleet-kayttajat-ja-toiminnallisuus/",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.hamina.fi/neuvottoman-uuden-koulu-ja-paivakotirakennuksen-avaimet-on-luovutettu-suunnittelussa-keskiossa-ova",
+ "run_id": "trun_eb6e96ee161b44cd8dcdea83a999641b",
+ "seconds": 24.9
+}

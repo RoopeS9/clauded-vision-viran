@@ -1,0 +1,19 @@
+{
+ "unit_id": "narpes_pjelax_skola_f4dc",
+ "split": "test",
+ "population_date": "2026-03-31",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "“Imorgon 12.8 börjar ett nytt läsår i Närpes skolor och förskolor”",
+  "names_building": "yes",
+  "opened_on": "2026-08-12",
+  "source_url": "https://www.instagram.com/p/Db5ebuqjQc2/",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://www.instagram.com/p/Db5ebuqjQc2/",
+ "run_id": "trun_eb6e96ee161b44cdbaeb303b7255f96a",
+ "seconds": 113.3
+}

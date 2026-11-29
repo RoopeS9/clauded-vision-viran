@@ -1,0 +1,19 @@
+{
+ "unit_id": "jyvaskylan_lohikosken_paivakoti_6aae",
+ "split": "train",
+ "population_date": "2025-06-27",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2025-08-04",
+ "raw": {
+  "quote": "Lohikosken päiväkoti on otettu käyttöön 4.8.2025 osoitteessa Tyyppäläntie 20.",
+  "names_building": "yes",
+  "opened_on": "2025-08-04",
+  "source_url": "https://jyvaskyla.cloudnc.fi/download/noname/%7B6b8ca7fa-6cec-43d7-a695-31a9ccef0f6a%7D/45758",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://jyvaskyla.cloudnc.fi/download/noname/%7B6b8ca7fa-6cec-43d7-a695-31a9ccef0f6a%7D/45758",
+ "run_id": "trun_eb6e96ee161b44cd896d8edd99515e3d",
+ "seconds": 24.6
+}

@@ -1,0 +1,19 @@
+{
+ "unit_id": "ikaalisten_valkean_ruusun_koulun_e220",
+ "split": "train",
+ "population_date": "2026-09-30",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-09-07",
+ "raw": {
+  "quote": "Ikaalisten yläkoululaiset pääsevät muuttamaan uusiin tiloihin Valkean ruusun koulun laajennusosaan syyskuun 7. päivänä, eli muutamaa viikkoa alkuperäistä aikataulua aikaisemmin.",
+  "names_building": "yes",
+  "opened_on": "2026-09-07",
+  "source_url": "https://oivaseutu.fi/artikkelit/valkean-ruusun-koulun-laajennus-valmistuu-etuajassa--muutama-viikko-on-viela-poikkeusjarjestelyita",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://oivaseutu.fi/artikkelit/valkean-ruusun-koulun-laajennus-valmistuu-etuajassa--muutama-viikko-on-viela-poikkeusjar",
+ "run_id": "trun_eb6e96ee161b44cdbf50312b55c3bb04",
+ "seconds": 148.1
+}

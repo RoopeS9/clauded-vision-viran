@@ -1,0 +1,19 @@
+{
+ "unit_id": "uudenkaupungin_kalannin_koulun_fead",
+ "split": "train",
+ "population_date": "2025-12-15",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Kalannin alakoulun ja eskarin siirtyminen uusiin väistötiloihin yläkoulun yhteyteen tapahtuu viikolla kahdeksan eli hiihtolomaviikon aikana.",
+  "names_building": "yes",
+  "opened_on": "2022-02",
+  "source_url": "https://www.vakka.fi/uutiset/kalannin-alakoulu-siirtyy-vaistotiloihin-hiihtolomalla-6.221.124206.93495440f9",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://www.vakka.fi/uutiset/kalannin-alakoulu-siirtyy-vaistotiloihin-hiihtolomalla-6.221.124206.93495440f9",
+ "run_id": "trun_eb6e96ee161b44cdbdb0572c47223caa",
+ "seconds": 121.0
+}

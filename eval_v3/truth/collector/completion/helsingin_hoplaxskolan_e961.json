@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_hoplaxskolan_e961",
+ "split": "train",
+ "population_date": "2024-11-30",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "COMPLETED",
+ "opened_on": "2024-12",
+ "raw": {
+  "quote": "Joulukuussa 2024 valmistui Helsingin Munkkiniemessä sijaitsevan koulurakennuksen peruskorjaus- ja laajennusurakka, jossa myös koulun piha-alueita uudistettiin merkittävästi.",
+  "names_building": "yes",
+  "opened_on": "2024-12",
+  "source_url": "https://novenberg.fi/projekti/accoya-hoplaxskolan-helsinki/",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://novenberg.fi/projekti/accoya-hoplaxskolan-helsinki/",
+ "run_id": "trun_eb6e96ee161b44cd904b74cacecbf426",
+ "seconds": 93.4
+}

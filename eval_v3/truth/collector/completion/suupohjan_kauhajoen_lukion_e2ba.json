@@ -1,0 +1,19 @@
+{
+ "unit_id": "suupohjan_kauhajoen_lukion_e2ba",
+ "split": "train",
+ "population_date": "2026-07-31",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "NOT_YET",
+ "opened_on": "2027-09",
+ "raw": {
+  "quote": "Tällä hetkellä eletään vielä työmaan keskellä, mutta jo syksyllä 2027 lukiolaiset pääsevät aloittamaan upeissa, uusissa tiloissa!",
+  "names_building": "yes",
+  "opened_on": "2027-09",
+  "source_url": "https://www.facebook.com/vuoksi.fi/videos/t%C3%A4n%C3%A4%C3%A4n-oli-t%C3%A4ydellinen-syksyinen-p%C3%A4iv%C3%A4-tallentaa-droneotoksia-kauhajoen-kehittyv/2653073211857964/",
+  "status": "NOT_YET"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.facebook.com/vuoksi.fi/videos/t%C3%A4n%C3%A4%C3%A4n-oli-t%C3%A4ydellinen-syksyinen-p%C3%A4iv%C3%A4-tallentaa",
+ "run_id": "trun_eb6e96ee161b44cd936d81d16e624731",
+ "seconds": 52.9
+}

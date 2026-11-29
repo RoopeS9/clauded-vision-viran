@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_malmin_peruskoulu_2e71",
+ "split": "train",
+ "population_date": "2025-09-30",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2025-09",
+ "raw": {
+  "quote": "Työ on suunniteltu aloitettavaksi 1.4.2024 ja valmistuvaksi 30.9.2025.",
+  "names_building": "yes",
+  "opened_on": "2025-09",
+  "source_url": "https://paatokset.hel.fi/fi/asia/hel-2023-011996/9e4f0dd7-4ae4-4969-b92b-c96bf13c1ac7",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://paatokset.hel.fi/fi/asia/hel-2023-011996/9e4f0dd7-4ae4-4969-b92b-c96bf13c1ac7",
+ "run_id": "trun_eb6e96ee161b44cd9ce401dcc404a48c",
+ "seconds": 71.3
+}

@@ -1,0 +1,19 @@
+{
+ "unit_id": "vaasan_palosaaren_paivakoti_a150",
+ "split": "train",
+ "population_date": "2026-07-31",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-10-19",
+ "raw": {
+  "quote": "Toiminta uusissa, täysin remontoiduissa tiloissa alkaa 19.10.",
+  "names_building": "yes",
+  "opened_on": "2026-10-19",
+  "source_url": "https://www.sttinfo.fi/tiedote/72401178/uusi-paivakoti-avautuu-palosaarelle-entisen-koulun-tiloihin?lang=fi&publisherId=67975446",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.sttinfo.fi/tiedote/72401178/uusi-paivakoti-avautuu-palosaarelle-entisen-koulun-tiloihin?lang=fi&publisherId=",
+ "run_id": "trun_eb6e96ee161b44cda90e22bf5bb7e64e",
+ "seconds": 30.4
+}

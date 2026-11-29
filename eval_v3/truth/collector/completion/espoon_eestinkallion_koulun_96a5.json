@@ -1,0 +1,19 @@
+{
+ "unit_id": "espoon_eestinkallion_koulun_96a5",
+ "split": "train",
+ "population_date": "2024-08-02",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2026-08",
+ "raw": {
+  "quote": "Eestinkallion koulun sisäilmaa parantavat korjaustyöt ovat valmistuneet (tiedote 18.8.2026)",
+  "names_building": "yes",
+  "opened_on": "2026-08",
+  "source_url": "https://www.espoo.fi/fi/hankkeet/eestinkallion-koulun-korjaus",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.espoo.fi/fi/hankkeet/eestinkallion-koulun-korjaus",
+ "run_id": "trun_eb6e96ee161b44cdad2c53ad2cbef972",
+ "seconds": 72.8
+}

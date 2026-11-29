@@ -1,0 +1,19 @@
+{
+ "unit_id": "jokilaaksojen_jokilaaksojen_koulutuskuntayhtyman_2e13",
+ "split": "train",
+ "population_date": "2025-10-31",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "NOT_YET",
+ "opened_on": "2026-12",
+ "raw": {
+  "quote": "Aikataulutavoite projektissa on saada uusi päärakennus valmiiksi vuoden 2026 loppuun mennessä.",
+  "names_building": "yes",
+  "opened_on": "2026-12",
+  "source_url": "https://jedu.fi/jedun-kalajoen-yksikon-uusi-paarakennus-valmistuu-kovaa-vauhtia",
+  "status": "NOT_YET"
+ },
+ "verified": true,
+ "verify_note": "fetched https://jedu.fi/jedun-kalajoen-yksikon-uusi-paarakennus-valmistuu-kovaa-vauhtia/",
+ "run_id": "trun_eb6e96ee161b44cda81531edda2421d1",
+ "seconds": 83.8
+}

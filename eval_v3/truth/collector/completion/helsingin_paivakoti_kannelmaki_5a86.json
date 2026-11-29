@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_paivakoti_kannelmaki_5a86",
+ "split": "train",
+ "population_date": "2026-08-30",
+ "population_basis": "eForms contract period: DurationMeasure from publication date (weak)",
+ "status": "NOT_YET",
+ "opened_on": "2027-05",
+ "raw": {
+  "quote": "Päiväkoti Kannelmäen perusparannus on arvioitu valmistuvan 5/2027.",
+  "names_building": "yes",
+  "opened_on": "2027-05",
+  "source_url": "https://paatokset.hel.fi/fi/asia/hel-2026-013767",
+  "status": "NOT_YET"
+ },
+ "verified": true,
+ "verify_note": "fetched https://paatokset.hel.fi/fi/asia/hel-2026-013767",
+ "run_id": "trun_eb6e96ee161b44cda0bd6101858e2887",
+ "seconds": 39.2
+}

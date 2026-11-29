@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t1_ylojarvi_valo",
+ "split": "train",
+ "population_date": "2026-07-31",
+ "population_basis": "stated completion in held-out case evidence (season (summer))",
+ "status": "COMPLETED",
+ "opened_on": "2026-05-30",
+ "raw": {
+  "quote": "Rakentaminen alkoi maaliskuussa 2025 ja rakennus luovutettiin lukion käyttöön 30.5.2026.",
+  "names_building": "yes",
+  "opened_on": "2026-05-30",
+  "source_url": "https://ylojarvenlukio.fi/lukion-laajennus",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://ylojarvenlukio.fi/lukion-laajennus/",
+ "run_id": "trun_eb6e96ee161b44cd8ced871dbd84f5a1",
+ "seconds": 78.0
+}

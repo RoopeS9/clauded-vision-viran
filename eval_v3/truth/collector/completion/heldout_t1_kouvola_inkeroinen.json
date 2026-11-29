@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t1_kouvola_inkeroinen",
+ "split": "train",
+ "population_date": "2025-08-31",
+ "population_basis": "stated completion in held-out case evidence (month (use) / season (handover))",
+ "status": "COMPLETED",
+ "opened_on": "2025-08-01",
+ "raw": {
+  "quote": "1.8.2025 otettiin käyttöön uusi Inkeroisten monitoimitalo, johon yhdistetiin Inkeroisten yhtenäiskoulun kolme toimipistettä, Anjalan toimipiste ja Tehtaanmäen toimipiste ja Inkeroisten toimipiste.",
+  "names_building": "yes",
+  "opened_on": "2025-08-01",
+  "source_url": "https://www.kouvola.fi/kasvu-ja-oppiminen/perusopetus/opiskeluperusopetuksessa/koulut/inkeroisten-yhtenaiskoulu",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.kouvola.fi/kasvu-ja-oppiminen/perusopetus/opiskeluperusopetuksessa/koulut/inkeroisten-yhtenaiskoulu/",
+ "run_id": "trun_eb6e96ee161b44cda516f333c3c60c6e",
+ "seconds": 56.2
+}

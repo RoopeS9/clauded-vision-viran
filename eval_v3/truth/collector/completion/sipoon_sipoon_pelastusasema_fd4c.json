@@ -1,0 +1,19 @@
+{
+ "unit_id": "sipoon_sipoon_pelastusasema_fd4c",
+ "split": "test",
+ "population_date": "2023-05-26",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2023-08",
+ "raw": {
+  "quote": "Maarakennustyöt alkoivat toukokuussa 2022 ja asema luovutettiin käyttöön elokuun lopussa 2023.",
+  "names_building": "yes",
+  "opened_on": "2023-08",
+  "source_url": "https://www.sipoo.fi/fi/uutiset/sipoon-pelastusasema-vihittiin-kayttoon",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.sipoo.fi/fi/uutiset/sipoon-pelastusasema-vihittiin-kayttoon/",
+ "run_id": "trun_eb6e96ee161b44cda79e51eefb19cbae",
+ "seconds": 35.5
+}

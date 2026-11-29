@@ -1,0 +1,19 @@
+{
+ "unit_id": "kalajoen_kalajoen_terveyskeskus_33bc",
+ "split": "test",
+ "population_date": "2024-02-29",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Näistä Kampus ja Sotekeskuksen A-osa ei ole toteutunut.",
+  "names_building": "yes",
+  "opened_on": "",
+  "source_url": "https://kalajoki.fi/media/kaupunki-ja-hallinto/tiedostot-kaupunki-ja-hallinto/valitilinpaatos-30-6-kh-20240916-listalle-lisattava.pdf",
+  "status": "UNKNOWN"
+ },
+ "verified": true,
+ "verify_note": "fetched https://kalajoki.fi/media/kaupunki-ja-hallinto/tiedostot-kaupunki-ja-hallinto/valitilinpaatos-30-6-kh-20240916-listalle-",
+ "run_id": "trun_eb6e96ee161b44cd9ea313794dfd4f5d",
+ "seconds": 55.9
+}

@@ -1,6 +1,6 @@
 {
  "unit_id": "jyvaskylan_kiviston_paivakoti_23a3",
- "label": "UNKNOWN",
+ "label": "DPS",
  "value_eur": "240,000",
  "decided_on": "2025-12-18",
  "evidence": [
@@ -8,14 +8,14 @@
    "url": "https://app.cobrief.com/procurements/sivi-paivakotikalusteet-kiviston-paivakoti-dps-2026-02-03-361692",
    "date": "2025-12-18",
    "quote": "Sopimus perustuu Hansel Oy:n Päiväkoti- ja koulukalusteet 2021–2025 (DPS) dynaamiseen hankintajärjestelmään.",
-   "opened": false,
+   "opened": true,
    "source_type": "collector"
   }
  ],
  "notes": "collector: Parallel Task API (base, run trun_b867f7870ad04cf9aa3efc29216ab88e); raw answer DPS, names_building yes; quote check: fetched https://app.cobrief.com/procurements/sivi-paivakotikalusteet-kiviston-paivakoti-dps-2026-02-03-361692",
  "collector": {
   "raw_label": "DPS",
-  "verified": false,
+  "verified": true,
   "seconds": 69.2,
   "basis": [
    {

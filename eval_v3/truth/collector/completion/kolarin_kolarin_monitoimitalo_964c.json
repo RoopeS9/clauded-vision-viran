@@ -1,0 +1,19 @@
+{
+ "unit_id": "kolarin_kolarin_monitoimitalo_964c",
+ "split": "train",
+ "population_date": "2025-10-03",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2025-08-07",
+ "raw": {
+  "quote": "Kolarin kirkonkylän monitoimitalo otetaan käyttöön torstaina 7. elokuuta, jolloin koululaiset aloittavat lukuvuotensa uusissa, moderneissa tiloissa.",
+  "names_building": "yes",
+  "opened_on": "2025-08-07",
+  "source_url": "https://www.kolarinmonitoimitalohanke.fi/uutiset/",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.kolarinmonitoimitalohanke.fi/uutiset/",
+ "run_id": "trun_eb6e96ee161b44cdb1be471872e76851",
+ "seconds": 41.4
+}

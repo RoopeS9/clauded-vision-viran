@@ -1,0 +1,19 @@
+{
+ "unit_id": "pyhajoen_pyhajoen_sote_aseman_deb6",
+ "split": "train",
+ "population_date": "2026-06-30",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "NOT_YET",
+ "opened_on": "",
+ "raw": {
+  "quote": "KVR-urakka kilpailutettiin, mutta Pohde ei sitoutunut hankkeeseen ja terveysaseman hanke keskey- tettiin vuonna 2025.",
+  "names_building": "yes",
+  "opened_on": "",
+  "source_url": "https://pyhajokidev.jict.fi/sites/pyhajoki.fi/files/tiedostot/A2%20Tilinp%C3%A4%C3%A4t%C3%B6s%202025%20Pyh%C3%A4joen%20kunta.pdf",
+  "status": "NOT_YET"
+ },
+ "verified": true,
+ "verify_note": "fetched https://pyhajokidev.jict.fi/sites/pyhajoki.fi/files/tiedostot/A2%20Tilinp%C3%A4%C3%A4t%C3%B6s%202025%20Pyh%C3%A4joen%20k",
+ "run_id": "trun_eb6e96ee161b44cda62fc6f3682b446d",
+ "seconds": 74.5
+}

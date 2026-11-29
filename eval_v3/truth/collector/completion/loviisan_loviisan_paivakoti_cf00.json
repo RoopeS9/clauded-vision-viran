@@ -1,0 +1,19 @@
+{
+ "unit_id": "loviisan_loviisan_paivakoti_cf00",
+ "split": "train",
+ "population_date": "2025-10-30",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-02-23",
+ "raw": {
+  "quote": "Uusi päiväkoti Helmi aloittaa toimintansa maanantaina 23.2., jolloin nykyisten Villekulla daghemin ja Rauhalan päiväkodin lapset siirtyvät uusiin tiloihin.",
+  "names_building": "yes",
+  "opened_on": "2026-02-23",
+  "source_url": "https://www.loviisa.fi/ajankohtaista/loviisan-uusi-keskustapaivakoti-avautuu-helmikuun-lopulla-helmessa-avoimet-ovet-11-3-2026",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.loviisa.fi/ajankohtaista/loviisan-uusi-keskustapaivakoti-avautuu-helmikuun-lopulla-helmessa-avoimet-ovet-11-",
+ "run_id": "trun_eb6e96ee161b44cd99d7ef163460fc6b",
+ "seconds": 47.1
+}

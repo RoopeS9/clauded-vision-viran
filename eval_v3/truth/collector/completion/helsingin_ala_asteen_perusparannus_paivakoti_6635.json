@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_ala_asteen_perusparannus_paivakoti_6635",
+ "split": "train",
+ "population_date": "2023-11-30",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2025-01",
+ "raw": {
+  "quote": "Oppilaat ja koulun henkilökunta palasivat uusittuun koulurakennukseen tammikuussa 2025.",
+  "names_building": "yes",
+  "opened_on": "2025-01",
+  "source_url": "https://www.hel.fi/fi/uutiset/helsingin-paivakodit-koulut-ja-leikkipuistot-uusiokayttavat-kalusteensa-tehokkaasti-saasto-noin-3",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.hel.fi/fi/uutiset/helsingin-paivakodit-koulut-ja-leikkipuistot-uusiokayttavat-kalusteensa-tehokkaasti-saasto",
+ "run_id": "trun_eb6e96ee161b44cd8afe815827204de0",
+ "seconds": 29.7
+}

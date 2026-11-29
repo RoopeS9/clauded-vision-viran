@@ -1,0 +1,19 @@
+{
+ "unit_id": "siikajoen_makelanrinteen_tehostetun_palveluasumisy_f7d8",
+ "split": "test",
+ "population_date": "2023-08-31",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2024-01",
+ "raw": {
+  "quote": "Mäkelänrinteen uudisrakennus valmistui tammikuun lopussa.",
+  "names_building": "yes",
+  "opened_on": "2024-01",
+  "source_url": "https://www.raahenseutu.fi/uusi-makelanrinne-on-valmistunut-asukkaat-muuttava/6206374",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.raahenseutu.fi/uusi-makelanrinne-on-valmistunut-asukkaat-muuttava/6206374",
+ "run_id": "trun_eb6e96ee161b44cd8cc091369d365166",
+ "seconds": 120.4
+}

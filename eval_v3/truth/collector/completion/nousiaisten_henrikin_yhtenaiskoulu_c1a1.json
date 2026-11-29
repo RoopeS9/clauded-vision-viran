@@ -1,0 +1,19 @@
+{
+ "unit_id": "nousiaisten_henrikin_yhtenaiskoulu_c1a1",
+ "split": "test",
+ "population_date": "2026-06-12",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-05-04",
+ "raw": {
+  "quote": "Henrikin yhtenäiskoulun B-osan vastaanottotarkastus pidettiin maanantaina 4.5.2026, jossa urakoitsijoiden rakentamat tilat luovutettiin kunnalle.",
+  "names_building": "yes",
+  "opened_on": "2026-05-04",
+  "source_url": "https://nousiainen.fi/tiedote/henrikin-yhtenaiskoulun-b-osan-vastaanottotarkastus-pidettiin-maanantaina-4-5-2026",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://nousiainen.fi/tiedote/henrikin-yhtenaiskoulun-b-osan-vastaanottotarkastus-pidettiin-maanantaina-4-5-2026/",
+ "run_id": "trun_eb6e96ee161b44cd8af991ee688a7aa4",
+ "seconds": 40.2
+}

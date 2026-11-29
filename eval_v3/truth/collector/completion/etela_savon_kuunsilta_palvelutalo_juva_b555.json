@@ -1,0 +1,19 @@
+{
+ "unit_id": "etela_savon_kuunsilta_palvelutalo_juva_b555",
+ "split": "test",
+ "population_date": "2024-12-31",
+ "population_basis": "web: expected completion in local news headline (month)",
+ "status": "COMPLETED",
+ "opened_on": "2024-12",
+ "raw": {
+  "quote": "Rakennus on luovutettu Eloisalle joulukuun puolivälissä, ja vuodenvaihteessa jäljellä olivat viimeistelyt.",
+  "names_building": "yes",
+  "opened_on": "2024-12",
+  "source_url": "https://www.lansi-savo.fi/paikalliset/8185850",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.lansi-savo.fi/paikalliset/8185850",
+ "run_id": "trun_eb6e96ee161b44cd8fdbc443bdf0a240",
+ "seconds": 76.3
+}

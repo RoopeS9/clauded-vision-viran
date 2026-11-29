@@ -1,0 +1,19 @@
+{
+ "unit_id": "oriveden_rovastinkankaan_koulun_e8ed",
+ "split": "train",
+ "population_date": "2026-07-13",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-10",
+ "raw": {
+  "quote": "Vuosien 2025–2026 merkittävin investointi oli Rovastinkankaan koulun laajennusosa, joka valmistui lokakuussa 2026.",
+  "names_building": "yes",
+  "opened_on": "2026-10",
+  "source_url": "https://orivesi.fi/2026/11/05/kaupunginjohtajan-talousarvioesitys-2027-investoinnit-kohdennetaan-peruskorjauksiin-ja-tasapainotus-jatkuu",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://orivesi.fi/2026/11/05/kaupunginjohtajan-talousarvioesitys-2027-investoinnit-kohdennetaan-peruskorjauksiin-ja-tas",
+ "run_id": "trun_eb6e96ee161b44cda8c48259d3f6fd9b",
+ "seconds": 36.0
+}

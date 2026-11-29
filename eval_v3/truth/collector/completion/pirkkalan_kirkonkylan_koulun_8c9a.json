@@ -1,0 +1,19 @@
+{
+ "unit_id": "pirkkalan_kirkonkylan_koulun_8c9a",
+ "split": "train",
+ "population_date": "2023-01-31",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2023-03-06",
+ "raw": {
+  "quote": "Koulu on alkanut tiloissa 6.3.2023.",
+  "names_building": "yes",
+  "opened_on": "2023-03-06",
+  "source_url": "https://www.pirkkala.fi/kehita-pirkkalaa/hankkeet/valmistuneet-hankkeet/kirkonkylan-koulun-laajennus-ja-peruskorjaus",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.pirkkala.fi/kehita-pirkkalaa/hankkeet/valmistuneet-hankkeet/kirkonkylan-koulun-laajennus-ja-peruskorjaus/",
+ "run_id": "trun_eb6e96ee161b44cd9f89139f4807b309",
+ "seconds": 37.9
+}

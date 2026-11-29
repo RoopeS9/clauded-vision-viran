@@ -1,0 +1,19 @@
+{
+ "unit_id": "jyvaskylan_keskustan_paivakotikoulu_8484",
+ "split": "train",
+ "population_date": "2026-06-26",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2027-01-07",
+ "raw": {
+  "quote": "Uusi Keskustan päiväkoti avataan 7.1.2027.",
+  "names_building": "yes",
+  "opened_on": "2027-01-07",
+  "source_url": "https://jyvaskyla.cloudnc.fi/download/noname/%7B7f28a3da-fd07-4de5-a59a-f756f68df2a5%7D/49738",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://jyvaskyla.cloudnc.fi/download/noname/%7B7f28a3da-fd07-4de5-a59a-f756f68df2a5%7D/49738",
+ "run_id": "trun_eb6e96ee161b44cd9da998a1d596b114",
+ "seconds": 109.6
+}

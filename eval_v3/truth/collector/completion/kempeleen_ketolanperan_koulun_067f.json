@@ -1,0 +1,19 @@
+{
+ "unit_id": "kempeleen_ketolanperan_koulun_067f",
+ "split": "train",
+ "population_date": "2025-02-28",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Ketolanperän koulun peruskorjaus ja laajennus valmistuivat vuoden 2025 lopussa.",
+  "names_building": "yes",
+  "opened_on": "2025-12",
+  "source_url": "https://kempele.fi/wp-content/uploads/2026/08/Tilinpaatos-2025.pdf",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://kempele.fi/wp-content/uploads/2026/08/Tilinpaatos-2025.pdf",
+ "run_id": "trun_eb6e96ee161b44cd949cc39706499e63",
+ "seconds": 53.8
+}

@@ -1,0 +1,19 @@
+{
+ "unit_id": "kalajoen_kalajoen_varhaiskasvatuskeskus_ba87",
+ "split": "test",
+ "population_date": "2025-08-03",
+ "population_basis": "eForms contract period: DurationMeasure from publication date (weak)",
+ "status": "COMPLETED",
+ "opened_on": "2025-10-01",
+ "raw": {
+  "quote": "Pohjankylän päiväkoti otettiin käyttöön 1.10.2025.",
+  "names_building": "yes",
+  "opened_on": "2025-10-01",
+  "source_url": "https://www.kalajoki.fi/media/kaupunki-ja-hallinto/tiedostot-kaupunki-ja-hallinto/tilinpaatos-2025-kaupunginvaltuusto.pdf",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.kalajoki.fi/media/kaupunki-ja-hallinto/tiedostot-kaupunki-ja-hallinto/tilinpaatos-2025-kaupunginvaltuusto.pd",
+ "run_id": "trun_eb6e96ee161b44cd850805625beeb38b",
+ "seconds": 38.0
+}

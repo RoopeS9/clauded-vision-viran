@@ -1,0 +1,19 @@
+{
+ "unit_id": "kurikan_kaupungin_jyran_paivakoti_426a",
+ "split": "train",
+ "population_date": "2026-07-30",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Kettukallion päiväkoti on avattu toukokuussa 2026.",
+  "names_building": "yes",
+  "opened_on": "2026-05",
+  "source_url": "https://kurikka.fi/varhaiskasvatus-ja-opetus/varhaiskasvatus/varhaiskasvatuksen-toimipaikat-ja-palvelut/paivakodit/kettukallion-paivakoti-kurikka",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetch failed: HTTPError: HTTP Error 404: Not Found",
+ "run_id": "trun_eb6e96ee161b44cdacabd0cde0bb9677",
+ "seconds": 61.8
+}

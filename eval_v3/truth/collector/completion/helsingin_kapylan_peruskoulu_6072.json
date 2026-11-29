@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_kapylan_peruskoulu_6072",
+ "split": "train",
+ "population_date": "2025-07-28",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2024-03",
+ "raw": {
+  "quote": "Varsinainen perusparannusurakka alkoi elokuussa 2022 ja päättyi maaliskuussa 2024.",
+  "names_building": "yes",
+  "opened_on": "2024-03",
+  "source_url": "https://paatokset.hel.fi/fi/asia/hel-2019-009482/3812e876-1384-4012-8874-25a52098e3f2",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://paatokset.hel.fi/fi/asia/hel-2019-009482/3812e876-1384-4012-8874-25a52098e3f2",
+ "run_id": "trun_eb6e96ee161b44cda28cc1490b5616ac",
+ "seconds": 73.2
+}

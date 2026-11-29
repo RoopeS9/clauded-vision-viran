@@ -1,0 +1,19 @@
+{
+ "unit_id": "vantaan_lentolan_paivakoti_bc17",
+ "split": "train",
+ "population_date": "2025-11-27",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Päiväkotimme on kaksikerroksinen puurakenteinen valoisa ja avara talo, joka on avattu helmikuussa 2026.",
+  "names_building": "yes",
+  "opened_on": "2026-02",
+  "source_url": "https://vantaa.rekrytointi.com/paikat/index.php?o=A_A&jid=18474",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://vantaa.rekrytointi.com/paikat/index.php?o=A_A&jid=18474",
+ "run_id": "trun_eb6e96ee161b44cd9bb3f5e7ff30bc70",
+ "seconds": 40.2
+}

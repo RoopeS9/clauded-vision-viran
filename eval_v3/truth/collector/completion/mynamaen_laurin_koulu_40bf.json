@@ -1,0 +1,19 @@
+{
+ "unit_id": "mynamaen_laurin_koulu_40bf",
+ "split": "test",
+ "population_date": "2023-03-31",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "COMPLETED",
+ "opened_on": "2023-05",
+ "raw": {
+  "quote": "Valmis 05/2023",
+  "names_building": "yes",
+  "opened_on": "2023-05",
+  "source_url": "https://www.laamo.fi/referenssit/mynamaen-laurin-koulu",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.laamo.fi/referenssit/mynamaen-laurin-koulu/",
+ "run_id": "trun_eb6e96ee161b44cd9427c58dc18ec0d6",
+ "seconds": 79.0
+}

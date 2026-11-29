@@ -1,0 +1,19 @@
+{
+ "unit_id": "vantaan_kivimaen_koulu_2a35",
+ "split": "train",
+ "population_date": "2026-04-15",
+ "population_basis": "eForms contract period: DurationMeasure from publication date (weak)",
+ "status": "NOT_YET",
+ "opened_on": "2027-01",
+ "raw": {
+  "quote": "Korjatut tilat on tarkoitus ottaa käyttöön vuoden 2027 alkaessa.",
+  "names_building": "yes",
+  "opened_on": "2027-01",
+  "source_url": "https://www.vantaa.fi/fi/ajankohtaista/uutinen/vantaa-investoi-kouluihin-hyvat-tilat-oppilaille",
+  "status": "NOT_YET"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.vantaa.fi/fi/ajankohtaista/uutinen/vantaa-investoi-kouluihin-hyvat-tilat-oppilaille",
+ "run_id": "trun_eb6e96ee161b44cda21203bcdffe7767",
+ "seconds": 65.0
+}

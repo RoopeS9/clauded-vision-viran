@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t2_astra_abo",
+ "split": "train",
+ "population_date": "2025-09-30",
+ "population_basis": "stated completion in held-out case evidence ()",
+ "status": "COMPLETED",
+ "opened_on": "2025-10",
+ "raw": {
+  "quote": "I oktober 2025 flyttade Stiftelsen för Åbo Akademi in i Astra, en modern byggnad mitt på Åbo Akademis campus i Åbo.",
+  "names_building": "yes",
+  "opened_on": "2025-10",
+  "source_url": "https://arsberattelse.stiftelsenabo.fi/stiftelsen-flyttade-in-i-astra",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://arsberattelse.stiftelsenabo.fi/stiftelsen-flyttade-in-i-astra/",
+ "run_id": "trun_eb6e96ee161b44cdb480aa058f7a39f2",
+ "seconds": 62.5
+}

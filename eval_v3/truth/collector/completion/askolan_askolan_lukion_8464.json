@@ -1,0 +1,19 @@
+{
+ "unit_id": "askolan_askolan_lukion_8464",
+ "split": "test",
+ "population_date": "2024-05-06",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Kou- lut ovat aloittaneet toimintansa 7.8.2025.",
+  "names_building": "yes",
+  "opened_on": "2025-08-07",
+  "source_url": "https://askola.fi/varhaiskasvatus-ja-opetus/lukio",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://askola.fi/varhaiskasvatus-ja-opetus/lukio/",
+ "run_id": "trun_eb6e96ee161b44cdbd885e4214c80a28",
+ "seconds": 97.3
+}

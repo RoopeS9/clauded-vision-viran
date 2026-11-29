@@ -1,0 +1,19 @@
+{
+ "unit_id": "kankaanpaan_hongon_paivakoti_9f05",
+ "split": "test",
+ "population_date": "2025-11-30",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "COMPLETED",
+ "opened_on": "2025-08",
+ "raw": {
+  "quote": "Kankaanpään Honkajoelle valmistunut uusi päiväkoti otettiin käyttöön elokuun alussa kuukausia ennen alkuperäistä tavoiteaikataulua.",
+  "names_building": "yes",
+  "opened_on": "2025-08",
+  "source_url": "https://modulo.fi/referenssit/hongon-paivakoti",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://modulo.fi/referenssit/hongon-paivakoti/",
+ "run_id": "trun_eb6e96ee161b44cdae43300b714b42a9",
+ "seconds": 59.7
+}

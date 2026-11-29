@@ -1,0 +1,19 @@
+{
+ "unit_id": "jyvaskylan_kiviston_paivakoti_23a3",
+ "split": "train",
+ "population_date": "2026-06-26",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-08-03",
+ "raw": {
+  "quote": "Jyväskylän varhaiskasvatuksen Kivistön päiväkoti vastaanottaa ensimmäiset lapset maanantaina 3.8.2026.",
+  "names_building": "yes",
+  "opened_on": "2026-08-03",
+  "source_url": "https://www.jyvaskyla.fi/uutinen/2026-07-28_uusi-kiviston-paivakoti-avautuu-382026",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.jyvaskyla.fi/uutinen/2026-07-28_uusi-kiviston-paivakoti-avautuu-382026",
+ "run_id": "trun_eb6e96ee161b44cdb27e11cc8ce26fde",
+ "seconds": 35.0
+}

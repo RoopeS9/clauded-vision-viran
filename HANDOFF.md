@@ -1,6 +1,7 @@
 # Handoff: Win before the tender drops (Viran challenge)
 
 > **Morning of 29 Nov:** numbers to lift and the actions only the team can take are in [`NIGHT_RESULTS.md`](NIGHT_RESULTS.md) (plain sentence, n, frozen vs development, source, check for every result).
+> The whole chain, step by step (who does what, sources, schema, checks, cost, what changes for a new context): [`PIPELINE.md`](PIPELINE.md). Forecasts for the pitch (not published yet, same-day checked): [`forecasts/FORECASTS.md`](forecasts/FORECASTS.md).
 
 
 State on 28 Nov 2026, evening, Prompt Strategy Hackathon (`hackathon-05`). Submission is **strict: Sun 29 Nov, 15:00 Helsinki**, then a 5–10 min demo with Viran's judges.
@@ -66,6 +67,7 @@ Not judged: dashboards and tooling. Show the live page as a traceable walk throu
 | ST01 coverage | 53/633 CPV 39 calls (8.4%, a floor) had a flaggable construction notice, median lead 16 mo | `analysis/results/st01_coverage.md` |
 | ST02 held-out round 1 (pre-registered) | 1/17 inside −14..+3 mo, **not shown** | `cases/heldout/score.md`, `RESULTS.md` |
 | ST02 held-out round 2 (pre-registered) | timing **3/4 inside −17..−8 mo, pass** (95% CI 30–95%); 3/12 overall | `cases/heldout/r2/score.md`, `RESULTS.md` |
+| Same frozen window, after-the-fact on 50 purchases found 29 Nov | **11/50 inside (22%)**; median purchase 5.6 months before completion; club orders 3.6 | `eval_v3/st02_window_check.md` |
 | Finnish furniture call timing | −17.4 … −2.5 months vs stated completion (10 dated calls plus Vaaranlampi's award as an upper bound, incl. Noodi −8.3, Ikaalinen −8.6) | `cases/heldout/RESULTS.md` |
 | Named furniture call never appears | 18 of 29 held-out buildings (DPS/framework call-offs, life-cycle contracts) | `cases/heldout/RESULTS.md` |
 | Noodi completion stated | "Research Hub valmistuu kesällä 2026", 7.5.2024 | SRV release; `cases/evidence/ev_noo_srv_2024.json` |
@@ -201,6 +203,10 @@ An earlier exploratory re-score with the interim `buying_route.py` fix (`cases/h
   live run 70 s of 90, quotes 29/29).
 - **One-picture explainer:** `demos/explainer/` (PNG + page; link below): six steps on Noodi, each with a plain sentence, the
   rule, the real evidence and why we chose it, plus the exam result.
+- **After 02:00 (details in `NIGHT_RESULTS.md`, `PIPELINE.md`):** research passes finished; automatic evidence finder (Parallel Task
+  API + word-for-word quote check) validated, 21/21 verified answers agree with the agents; completion dates checked (61 of 88 within
+  3 months); international TED test pre-registered but not powered (not run); Finnish hospital-equipment cases (97 named calls);
+  5 pitch forecasts with a same-day "not published yet" check (`forecasts/FORECASTS.md`); optional Parallel finder on the live page.
 - **The route the live page shows is still v2** (frozen; it drives the light). v3 is in `eval_v3/` and the explainer; for Noodi
   they differ (v2: office framework; v3: own open call, which matches the real lab-furniture call).
 

@@ -1,0 +1,19 @@
+{
+ "unit_id": "vaasan_kasarmialueen_paivakoti_e12f",
+ "split": "train",
+ "population_date": "2026-02-28",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-06-15",
+ "raw": {
+  "quote": "Toiminta uusissa tiloissa alkoi maanantaina 15.6.",
+  "names_building": "yes",
+  "opened_on": "2026-06-15",
+  "source_url": "https://www.vaasa.fi/ajankohtaista/uusi-paivakoti-avautui-vaasan-historiallisella-kasarmialueella",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.vaasa.fi/ajankohtaista/uusi-paivakoti-avautui-vaasan-historiallisella-kasarmialueella/",
+ "run_id": "trun_eb6e96ee161b44cd97a5b1b18cfdc54a",
+ "seconds": 59.8
+}

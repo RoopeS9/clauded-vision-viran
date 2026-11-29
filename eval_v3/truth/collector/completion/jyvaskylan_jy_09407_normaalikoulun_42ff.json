@@ -1,0 +1,19 @@
+{
+ "unit_id": "jyvaskylan_jy_09407_normaalikoulun_42ff",
+ "split": "test",
+ "population_date": "2024-12-31",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "the works must be completed by 31 December 2024",
+  "names_building": "yes",
+  "opened_on": "2024-12-31",
+  "source_url": "https://www.hyvaks.fi/asiointi/jyvaskylan-normaalikoulun-lukio",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://www.hyvaks.fi/asiointi/jyvaskylan-normaalikoulun-lukio",
+ "run_id": "trun_eb6e96ee161b44cd8bad44e56b02e44e",
+ "seconds": 129.7
+}

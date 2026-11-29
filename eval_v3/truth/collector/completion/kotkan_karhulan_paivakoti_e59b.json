@@ -1,0 +1,19 @@
+{
+ "unit_id": "kotkan_karhulan_paivakoti_e59b",
+ "split": "test",
+ "population_date": "2026-10-13",
+ "population_basis": "eForms contract period: DurationMeasure from publication date (weak)",
+ "status": "COMPLETED",
+ "opened_on": "2026-10",
+ "raw": {
+  "quote": "Päiväkodin toiminnan piti siirtyä vasta silloin uuteen William Ruthin päiväkotiin, joka valmistui Rauhalan päiväkodin viereen lokakuussa.",
+  "names_building": "yes",
+  "opened_on": "2026-10",
+  "source_url": "https://yle.fi/a/74-20258045",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://yle.fi/a/74-20258045",
+ "run_id": "trun_eb6e96ee161b44cda41cc35a02890a72",
+ "seconds": 78.7
+}

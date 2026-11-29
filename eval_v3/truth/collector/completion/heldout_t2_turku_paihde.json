@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t2_turku_paihde",
+ "split": "train",
+ "population_date": "2025-09-30",
+ "population_basis": "stated completion in held-out case evidence ()",
+ "status": "COMPLETED",
+ "opened_on": "2025-10-20",
+ "raw": {
+  "quote": "Yhteiskuntakiinteistösijoittaja Hemsö luovutti tilat Varhalle 20.10.2025.",
+  "names_building": "yes",
+  "opened_on": "2025-10-20",
+  "source_url": "https://www.sttinfo.fi/tiedote/71568738/paihdehuollon-monipalvelukeskus-toivo-on-valmistunut-turun-mantymakeen?lang=fi",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.sttinfo.fi/tiedote/71568738/paihdehuollon-monipalvelukeskus-toivo-on-valmistunut-turun-mantymakeen?lang=fi",
+ "run_id": "trun_eb6e96ee161b44cdbba22a67b3f94cac",
+ "seconds": 45.1
+}

@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t3_kokkola_piispanmaki",
+ "split": "train",
+ "population_date": "2025-10-31",
+ "population_basis": "stated completion in held-out case evidence (season (autumn); pupil move-in date, not handover)",
+ "status": "COMPLETED",
+ "opened_on": "2025-08",
+ "raw": {
+  "quote": "Piispanmäen uusi koulu ja päiväkoti aloitti toimintansa Kokkolassa elokuussa 2025.",
+  "names_building": "yes",
+  "opened_on": "2025-08",
+  "source_url": "https://www.kokkola.fi/kasvatus-ja-koulutus/piispanmaen-koulu-ja-paivakoti",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.kokkola.fi/kasvatus-ja-koulutus/piispanmaen-koulu-ja-paivakoti/",
+ "run_id": "trun_eb6e96ee161b44cd8830250399848e48",
+ "seconds": 68.4
+}

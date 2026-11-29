@@ -1,0 +1,19 @@
+{
+ "unit_id": "tervon_tervon_yhtenaiskoulu_cf56",
+ "split": "test",
+ "population_date": "2026-07-31",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Urakoitsijan edustaja Timo Kainulainen luovutti koulun avaimet rehtori Hanna Airaksiselle tänään vastaanottotarkastuksen yhteydessä.",
+  "names_building": "yes",
+  "opened_on": "2025-11-28",
+  "source_url": "https://www.facebook.com/tervonkunta/posts/tervon-uusi-koulu-ja-kirjastorakennus-on-tullut-valmiiksi-ja-luovutettu-kunnalle/1250196247144219/",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://www.facebook.com/tervonkunta/posts/tervon-uusi-koulu-ja-kirjastorakennus-on-tullut-valmiiksi-ja-luovutettu-kunna",
+ "run_id": "trun_eb6e96ee161b44cdb2d7c739eb8975ee",
+ "seconds": 55.5
+}

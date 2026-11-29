@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_aurinkolahden_peruskoulu_f29d",
+ "split": "train",
+ "population_date": "2024-12-20",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2025-01-07",
+ "raw": {
+  "quote": "Olemme palanneet upeasti peruskorjattuun rakennukseemme 7.1.2025 alkaen.",
+  "names_building": "yes",
+  "opened_on": "2025-01-07",
+  "source_url": "https://www.hel.fi/fi/kasvatus-ja-koulutus/paivakoti-auringonpilkku",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.hel.fi/fi/kasvatus-ja-koulutus/paivakoti-auringonpilkku",
+ "run_id": "trun_eb6e96ee161b44cda3142593a476f898",
+ "seconds": 20.0
+}

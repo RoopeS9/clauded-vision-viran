@@ -1,0 +1,19 @@
+{
+ "unit_id": "kempeleen_kirkonkylan_monitoimitalo_9a4d",
+ "split": "train",
+ "population_date": "2023-10-31",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Kirkonkylätalo otettiin puolestaan käyttöön vuoden vaihteessa 2023–2024.",
+  "names_building": "yes",
+  "opened_on": "2024-01",
+  "source_url": "https://www.kempele.fi/wp-content/uploads/2026/01/tilinpaatos_2024.pdf",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://www.kempele.fi/wp-content/uploads/2026/01/tilinpaatos_2024.pdf",
+ "run_id": "trun_eb6e96ee161b44cd9264e632dfac1ae4",
+ "seconds": 53.8
+}

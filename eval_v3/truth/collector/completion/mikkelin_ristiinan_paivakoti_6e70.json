@@ -1,0 +1,19 @@
+{
+ "unit_id": "mikkelin_ristiinan_paivakoti_6e70",
+ "split": "train",
+ "population_date": "2023-12-01",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2024-01-02",
+ "raw": {
+  "quote": "Kohteen pinta-ala on n. 1000 m² ja tilavuus n. 4800 m³ ja se luovutettiin tilaajalle 2.1.2024.",
+  "names_building": "yes",
+  "opened_on": "2024-01-02",
+  "source_url": "https://www.suutarinen.fi/ristiinan-paivakoti/",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.suutarinen.fi/ristiinan-paivakoti/",
+ "run_id": "trun_eb6e96ee161b44cd8d4be66cc9f76d5c",
+ "seconds": 41.9
+}

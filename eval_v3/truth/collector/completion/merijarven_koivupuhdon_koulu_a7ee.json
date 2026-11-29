@@ -1,0 +1,19 @@
+{
+ "unit_id": "merijarven_koivupuhdon_koulu_a7ee",
+ "split": "train",
+ "population_date": "2026-03-31",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Koulu valmistuu 1.4.2027 ja otetaan käyttöön 1.8.2027.",
+  "names_building": "yes",
+  "opened_on": "2027-08",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/29343/enotice/44016",
+  "status": "NOT_YET"
+ },
+ "verified": false,
+ "verify_note": "fetch failed: HTTPError: HTTP Error 404: Not Found",
+ "run_id": "trun_eb6e96ee161b44cd8f986432989de88d",
+ "seconds": 59.9
+}

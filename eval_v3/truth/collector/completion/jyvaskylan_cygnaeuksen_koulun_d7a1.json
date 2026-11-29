@@ -1,0 +1,19 @@
+{
+ "unit_id": "jyvaskylan_cygnaeuksen_koulun_d7a1",
+ "split": "train",
+ "population_date": "2023-08-31",
+ "population_basis": "stated in notice text (month precision)",
+ "status": "COMPLETED",
+ "opened_on": "2025-03-03",
+ "raw": {
+  "quote": "Hiihtolomaviikon aikana taloon muuttaa Jyväskylän kristillinen koulu, ja opetus alkaa maanantaina 3. maaliskuuta.",
+  "names_building": "yes",
+  "opened_on": "2025-03-03",
+  "source_url": "https://www.ksml.fi/paikalliset/8305933",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.ksml.fi/paikalliset/8305933",
+ "run_id": "trun_eb6e96ee161b44cda7a089cc18106042",
+ "seconds": 57.1
+}

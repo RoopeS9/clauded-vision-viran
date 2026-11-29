@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_paivakoti_tunturi_b34c",
+ "split": "train",
+ "population_date": "2024-11-30",
+ "population_basis": "stated in notice text (day precision)",
+ "status": "COMPLETED",
+ "opened_on": "2024-08",
+ "raw": {
+  "quote": "Suunnitellut päiväkotitilat osoitteessa Korvatunturintie 7 otetaan käyttöön kalustettuna elokuuhun 2024 mennessä.",
+  "names_building": "yes",
+  "opened_on": "2024-08",
+  "source_url": "https://paatokset.hel.fi/fi/asia/hel-2020-011952/17e3c999-9674-4b51-af14-749f2307d63d",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://paatokset.hel.fi/fi/asia/hel-2020-011952/17e3c999-9674-4b51-af14-749f2307d63d",
+ "run_id": "trun_eb6e96ee161b44cda16d6337539ffa7a",
+ "seconds": 77.8
+}

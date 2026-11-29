@@ -20,8 +20,8 @@ re-tender window **failed** (1 of 4). The live page now shows who can sell
   flagged as non-furnishing units.
 - **A batch collector replaces most of that agent work** (`collect/parallel_task.py`, Parallel Task API, one structured question per
   unit, every quote re-checked word for word against the fetched page). On the 109 practice buildings it took **~10 minutes**; where
-  the agents had a route, its raw answers agreed **41 of 44** and its verified answers **14 of 14**, and it found 6 verified labels the
-  agents missed. Run blind on the exam it added 2 truths; the furniture exam re-scored both ways is still too thin (v3 1/2 without a
+  the agents had a route, its raw answers agreed **41 of 44** and its verified answers **21 of 21** (14 of 14 before a quote-check fix),
+  and it found 7 verified labels the agents missed. Run blind on the exam it added 2 truths; the furniture exam re-scored both ways is still too thin (v3 1/2 without a
   flagged leak). See `eval_v3/RESULTS.md`.
 - **Live page:** optional **Parallel Search finder** next to Claude's search (`PARALLEL_API_KEY`), concurrent, date-filtered to the
   prediction date; on the replays it found 5 of 12 saved evidence pages plus other relevant ones (Yle, Aamulehti, minutes, contractor

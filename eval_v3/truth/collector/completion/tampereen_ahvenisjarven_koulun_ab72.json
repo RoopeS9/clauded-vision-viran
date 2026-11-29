@@ -1,0 +1,19 @@
+{
+ "unit_id": "tampereen_ahvenisjarven_koulun_ab72",
+ "split": "train",
+ "population_date": "2026-05-25",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-05-25",
+ "raw": {
+  "quote": "Ahvenisjärven uusi koulu Hervannassa luovutettiin käyttäjille 25. toukokuuta.",
+  "names_building": "yes",
+  "opened_on": "2026-05-25",
+  "source_url": "https://tampereentilapalvelut.fi/hankkeet/ahvenisjarven-koulu-uudisrakennus",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://tampereentilapalvelut.fi/hankkeet/ahvenisjarven-koulu-uudisrakennus/",
+ "run_id": "trun_eb6e96ee161b44cd8c795c66fb4c573f",
+ "seconds": 64.9
+}

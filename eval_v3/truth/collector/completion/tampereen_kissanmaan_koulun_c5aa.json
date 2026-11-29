@@ -1,0 +1,19 @@
+{
+ "unit_id": "tampereen_kissanmaan_koulun_c5aa",
+ "split": "train",
+ "population_date": "2025-09-30",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Koulun ja päiväkodin toiminta alkoi tammikuun alussa 2026.",
+  "names_building": "yes",
+  "opened_on": "2026-01",
+  "source_url": "https://tampere.cloudnc.fi/download/noname/%7B541f06cd-9e24-4bd3-bc4f-e1aacd2ba858%7D/10973033",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetch failed: HTTPError: HTTP Error 404: Not Found",
+ "run_id": "trun_eb6e96ee161b44cd99aa3650fc6122ec",
+ "seconds": 39.8
+}

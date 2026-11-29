@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_stadin_ammattiopisto_5cf1",
+ "split": "train",
+ "population_date": "2025-11-27",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2026-01",
+ "raw": {
+  "quote": "Huom! Opetus alkaa Nilsiänkadun toimipaikassa tammikuussa 2026.",
+  "names_building": "yes",
+  "opened_on": "2026-01",
+  "source_url": "https://www.hel.fi/fi/kasvatus-ja-koulutus/stadin-ammattiopisto-nilsiankadun-toimipaikka",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.hel.fi/fi/kasvatus-ja-koulutus/stadin-ammattiopisto-nilsiankadun-toimipaikka",
+ "run_id": "trun_eb6e96ee161b44cdaf261f6c14c823c0",
+ "seconds": 52.8
+}

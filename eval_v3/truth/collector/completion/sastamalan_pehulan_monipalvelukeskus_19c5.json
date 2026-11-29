@@ -1,0 +1,19 @@
+{
+ "unit_id": "sastamalan_pehulan_monipalvelukeskus_19c5",
+ "split": "test",
+ "population_date": "2025-08-31",
+ "population_basis": "eForms contract period: cac:PlannedPeriod/cbc:EndDate",
+ "status": "COMPLETED",
+ "opened_on": "2025-10-10",
+ "raw": {
+  "quote": "Pehulan monipalvelukeskus Helmi luovutetaan käyttöön 10. lokakuuta.",
+  "names_building": "yes",
+  "opened_on": "2025-10-10",
+  "source_url": "https://www.tyrvaansanomat.fi/uutiset/art-2000011527615.html",
+  "status": "COMPLETED"
+ },
+ "verified": true,
+ "verify_note": "fetched https://www.tyrvaansanomat.fi/uutiset/art-2000011527615.html",
+ "run_id": "trun_eb6e96ee161b44cd863b66eff5b1167c",
+ "seconds": 84.3
+}

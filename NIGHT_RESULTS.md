@@ -6,13 +6,14 @@ Every line: the plain sentence, n, frozen test or development number, where the 
 ## The five sentences (top layer, words a child can read)
 1. **A building tells you its shopping date.** Noodi's builder said on 7 May 2024 it would be ready in summer 2026; we said the
    furniture would be bought between 31 Mar and 31 Dec 2025; the call came on 21 Dec 2025, 593 days after we could know. (1 case)
-2. **The furniture window held on new buildings.** On 4 new Finnish buildings with a dated call, we said "8 to 17 months before
-   it opens" and 3 of 4 calls landed inside. (frozen, n = 4)
+2. **Our first furniture window was too early.** It worked in a small locked test (3 of 4 new buildings), but on 50 more purchases found
+   tonight only 11 came inside it; most came later, about half a year before the building opened, and club orders even closer to opening.
+   (frozen rule, new data, checked afterwards, n = 50)
 3. **The light was green in time.** In 6 of 8 dated cases the light was green before the call came. (computed afterwards, n = 8)
 4. **Some buyers leave no trace.** For 24 of 25 exam buildings no public record shows how the furniture was bought, so a
    supplier can't see it either; that's why we show who's already in the buyer's club and when the club ends. (frozen exam, n = 25)
-5. **[international, pending]** e.g. "In 9 countries we never looked at, hospital equipment calls came inside the window we
-   learned elsewhere in X of Y cases, against Z by chance." (frozen exam, n = …)
+5. **The dates we start from are mostly right.** For 88 buildings we found the opening date in a public source; the date we had
+   (usually the builder's contract end) was within 3 months of it for 61 of them, and half a month off in the middle case. (data check, n = 88)
 
 ## All results
 | # | Plain sentence | n | Frozen or development | Where the data lives | How it was checked |
@@ -20,6 +21,7 @@ Every line: the plain sentence, n, frozen test or development number, where the 
 | T1 | Noodi: completion "summer 2026" public 7 May 2024 → lab-furniture call 21 Dec 2025 (593 days; bids due in 43 days), inside the window | 1 case | worked example (Noodi helped fit the window) | `cases/noodi_summary.md`, Hilma 37017 | quotes verbatim against saved pages; dates against the notices |
 | T2 | Noodi lab equipment: **9 tenders name Noodi**, 7 inside the default window, 2 after | 9 | worked example | `cases/noodi_summary.md` | each notice names Noodi (say "9", not "10": the tenth is an inferred link, retired) |
 | T3 | Finnish furniture window (−17..−8 months before stated completion): 3 of 4 dated calls inside | 4 | **frozen** (round 2) | `cases/heldout/r2/score.md` | pre-registered; 95% CI 30–95% |
+| T5 | The same frozen window on 50 purchases found tonight: 11 inside (22%, CI 13–35%); median purchase 5.6 months before completion (middle half 1.8–11.5); club orders median 3.6 months, open calls 7.4 | 50 | frozen rule, new data, checked afterwards (not a pre-registered test) | `eval_v3/st02_window_check.md` | purchase dates from the truth files' evidence; completion dates checked (D1) |
 | T4 | Light green before the call: 6 of 8 dated calls | 8 | computed afterwards (diagnosis) | `cases/heldout/light_score.*` | rule applied to each case's dates |
 | R1 | Route, frozen DPS check (route test, v2): when it said DPS it was right 14 of 15 times | 15 | **frozen** | `route_test/RESULTS.md` | labels from Hilma notices |
 | R2 | Furniture exam (buildings, buyers never studied): only 1 of 25 has a findable route → the route rule can't be tested there | 25 | **frozen** | `eval_v3/RESULTS.md` | two blind research passes + blind collector |
@@ -27,8 +29,11 @@ Every line: the plain sentence, n, frozen test or development number, where the 
 | R4 | Practice buildings: route right 38 of 47 (always "open call" 18) | 47 | development | `eval_v3/TRAIN.md` | |
 | C1 | "Who's in the club" check: when it said "covered", the purchase was a club order 21 of 25 times | 25 | development | `eval_v3/TRAIN.md` | |
 | X1 | Re-tender window for a buyer's own framework: 1 of 4 inside, a **fail** (3 never re-tendered) | 4 | **frozen** | `eval_v3/RESULTS.md` | blind truth agent |
-| E1 | Automatic evidence finder: on 47 buildings with a known answer, 41 of 44 raw answers matched; 14 of 14 verified answers matched; ~10 min for 109 buildings, $0.01 each | 109 | validation (development) | `eval_v3/truth/collector/train/` | every quote re-fetched and matched word for word |
-| I1 | **[pending]** International hospital/lab equipment window | | frozen | `eval_intl/` | |
+| E1 | Automatic evidence finder: on the practice buildings where the agents had found a route, its verified answers matched **21 of 21** (raw answers 41 of 44); it found 7 verified labels the agents missed; ~10 min for 109 buildings, $0.01 each. (Before a quote-check fix at 03:15: 14 of 14 verified, 6 new; the fix applies verify.py's own word-for-word rule to the fetched page, found by the coach session) | 109 | validation (development) | `eval_v3/truth/collector/train/` | every quote re-fetched and matched word for word |
+| D1 | Population completion dates vs a publicly stated opening date: median +0.5 months, 61 of 88 within ±3 months; 11 buildings verifiably not finished yet | 88 (of 134) | data check | `eval_v3/completion_check.md`, `eval_v3/truth/collector/completion/` | evidence finder; every quote re-fetched and matched word for word, source names the building |
+| I1 | International (TED, 9 countries held out): **exam not run**: the power check failed. Old TED notices don't say which building a call is for (readable rule: ~4 expected exam calls vs 30 needed; loose matcher right 5 of 30), and at buyer level a hospital's equipment calls show no bump after its construction award | 1,928 awards, 18,419 calls | protocol frozen, exam not powered | `eval_intl/RESULTS.md`, `eval_intl/power.md` | hand checks of 30 and 22 matches; cache audit pass |
+| H1 | Finnish hospitals: medical-equipment calls that name the new hospital (Nova, Siltasairaala, Tyks T3, Joensuu J2): 97 calls; half (50) within 12 months either side of completion, median 2.7 months before it; the default 0–9-months-before window held 35 (36%), so the equipment window needs to be wider. Lapin keskussairaala: 15 named calls, no verified completion date | 4 hospitals, 97 calls | worked cases (development) | `cases/hospital_equipment_cases.md`, `.json` | completion quotes re-fetched and matched; a call counts only if its title or description names the building |
+| G1 | EU regional-fund grant → equipment tender cases: handled by the coach session (`sources/`, branch `claude/eager-rubin-rqejup`) | | | | |
 
 ## Scale, measured
 | For one new industry or country | Today |
@@ -40,12 +45,19 @@ Every line: the plain sentence, n, frozen test or development number, where the 
 | Hand steps | a 30-pair precision check per matcher; reading the flagged quotes the checker can't verify (≈ 2 in 3 for Finnish municipal sites behind scripts or PDFs) |
 | What breaks at 1,000 clients | Hilma rate limits (429; retry + disk cache in place); TED API paging limits; account usage limits on agents (hit once tonight); quote check on script-rendered pages; Parallel run cost ($10 per 1,000 buildings per question) |
 
+## Forecasts for the pitch (not published yet)
+`forecasts/FORECASTS.md` (committed 29 Nov 03:05 Helsinki, `2a4879f`): Halkokari (Kokkola), Tays child psychiatry (Pirkanmaa),
+OYS L-building (Pohde), Valtari (Ii), Mankala (Järvenpää). Each: a completion quote found in the saved page and on the live page that day,
+the frozen window and its arithmetic, the frozen routes and the club check, and a same-day Hilma + TED search showing no call yet.
+Each card also shows the later window v2 (the year before opening), pre-registered in `eval_v3/WINDOW_V2.md` for scoring when the calls arrive.
+Re-run the check before going on stage: `python -m forecasts.make_forecasts && python -m forecasts.render`.
+
 ## Actions only the team can take
 1. **Share** the artifact links from their Share menu (they are private): explainer https://claude.ai/artifact/Gnm3o96uZzbGXwgmZKRwjc,
    scorecard https://claude.ai/artifact/X7sWsEWCkK19wf9h9YQ9YS, proof page, pipeline demo, field guide (links in `HANDOFF.md`).
 2. **Pick a host** and deploy the live page (`live/README.md`; Docker image verified; set `LIVE_USER`, `LIVE_PASSWORD`,
    `ANTHROPIC_API_KEY`, `HILMA_API_KEY`, optional `PARALLEL_API_KEY`).
-3. **Submit** on the hub; merge `claude/relaxed-bell-y0v3nl` into `main` if wanted (freeze tags couldn't be pushed from the cloud
+3. **Merge** the coach session's `sources/` folder (branch `claude/eager-rubin-rqejup`) if wanted. **Submit** on the hub; merge `claude/relaxed-bell-y0v3nl` into `main` if wanted (freeze tags couldn't be pushed from the cloud
    session; hashes are in `eval_v3/FREEZES.md`).
 4. **Numbers to say:** Noodi 9 named lab-equipment tenders (not 10); Noodi green 447 days before the call (not 18 months).
    Check the single-bid share and call-to-contract days against Viran's own brief before quoting ours.

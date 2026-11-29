@@ -1,0 +1,19 @@
+{
+ "unit_id": "heldout_t4_karhula_paloasema",
+ "split": "train",
+ "population_date": "2025-08-31",
+ "population_basis": "stated completion in held-out case evidence ()",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Karhulan uusi paloasema vihittiin käyttöön perjantaina 31.10.2025 juhlallisessa tilaisuudessa",
+  "names_building": "yes",
+  "opened_on": "2025-10-31",
+  "source_url": "https://kymenhva.fi/uutiset/karhulan-uusi-paloasema-vihittiin-kayttoon-juhlallisin-menoin",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetched https://kymenhva.fi/uutiset/karhulan-uusi-paloasema-vihittiin-kayttoon-juhlallisin-menoin/",
+ "run_id": "trun_eb6e96ee161b44cdbbc2857744dd29ec",
+ "seconds": 62.3
+}

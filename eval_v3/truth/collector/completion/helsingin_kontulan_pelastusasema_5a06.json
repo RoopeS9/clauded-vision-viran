@@ -1,0 +1,19 @@
+{
+ "unit_id": "helsingin_kontulan_pelastusasema_5a06",
+ "split": "train",
+ "population_date": "2024-12-31",
+ "population_basis": "stated in notice text (year precision)",
+ "status": "UNKNOWN",
+ "opened_on": null,
+ "raw": {
+  "quote": "Asema aloitti toimintansa tammikuussa 2025, ja siellä järjestetään avoimet ovet 11. helmikuuta kello 16-20.",
+  "names_building": "yes",
+  "opened_on": "2025-01",
+  "source_url": "https://pelastustoimi.fi/-/uusi-pelastusasema-kontulaan-erikoisuutena-liikuntasali-kaupunkilaisille",
+  "status": "COMPLETED"
+ },
+ "verified": false,
+ "verify_note": "fetch failed: HTTPError: HTTP Error 403: Forbidden",
+ "run_id": "trun_eb6e96ee161b44cd9be1ada8033ce045",
+ "seconds": 29.2
+}
