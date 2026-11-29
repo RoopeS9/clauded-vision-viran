@@ -1,0 +1,2573 @@
+{
+ "meta": {
+  "ted_calls": 5164,
+  "eu_funded_calls": 804,
+  "calls_naming_a_grant": 205,
+  "units": 90
+ },
+ "units": [
+  {
+   "unit_id": "m000",
+   "country": "HU",
+   "buyer": "Magyar Agrár- és Élettudományi Egyetem",
+   "financing_id": "még nem ismert",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:466661-2026",
+     "published": "2026-07-07",
+     "title": "Hungary – Chemical products – MATE - Vegyszerek és fogyóanyagok DBR 3.",
+     "cpv": "14311300",
+     "url": "https://ted.europa.eu/en/notice/-/detail/466661-2026"
+    }
+   ],
+   "first_call": "2026-07-07",
+   "division": "14"
+  },
+  {
+   "unit_id": "m001",
+   "country": "HU",
+   "buyer": "Szolnoki Szakképzési Centrum",
+   "financing_id": "RRF-2.2.2-23-2023-00007 számú „RRF-2.2.2-23 - 21. századi szakképző intézményfejlesztési program – Szolnoki Szakképzési Centrum”, támogatás formája: utófinanszírozás, intenzitása: 100%",
+   "programme_codes": [
+    "RRF"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:480626-2026",
+     "published": "2026-07-13",
+     "title": "Hungary – Electrical machinery, apparatus, equipment and consumables; lighting – Szerszámgépek, laboreszközök, egyéb gép. 9 rész",
+     "cpv": "31000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/480626-2026"
+    }
+   ],
+   "first_call": "2026-07-13",
+   "division": "31"
+  },
+  {
+   "unit_id": "m002",
+   "country": "HU",
+   "buyer": "Pécs Megyei Jogú Város Önkormányzata",
+   "financing_id": "LIFE17 IPE/HU/000017 – HUNGAIRY",
+   "programme_codes": [
+    "LIFE2020"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:486385-2026",
+     "published": "2026-07-14",
+     "title": "Hungary – Cadastral surveying services – LIFE Zöldfelületi kataszter fejlesztése",
+     "cpv": "71351810",
+     "url": "https://ted.europa.eu/en/notice/-/detail/486385-2026"
+    }
+   ],
+   "first_call": "2026-07-14",
+   "division": "71"
+  },
+  {
+   "unit_id": "m003",
+   "country": "HU",
+   "buyer": "Ceglédi Tankerületi Központ",
+   "financing_id": "RRF-1.2.4-25-2025-00060",
+   "programme_codes": [
+    "RRF"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:510656-2026",
+     "published": "2026-07-23",
+     "title": "Hungary – Musical instruments, sport goods, games, toys, handicraft, art materials and accessories – Fejlesztő és egyéb eszközök beszerzése",
+     "cpv": "32342412",
+     "url": "https://ted.europa.eu/en/notice/-/detail/510656-2026"
+    },
+    {
+     "notice_ref": "ted:HU:581089-2026",
+     "published": "2026-08-21",
+     "title": "Hungary – Musical instruments, sport goods, games, toys, handicraft, art materials and accessories – Fejlesztő és egyéb eszközök beszerzése",
+     "cpv": "32342412",
+     "url": "https://ted.europa.eu/en/notice/-/detail/581089-2026"
+    },
+    {
+     "notice_ref": "ted:HU:601704-2026",
+     "published": "2026-09-01",
+     "title": "Hungary – Musical instruments, sport goods, games, toys, handicraft, art materials and accessories – Fejlesztő és egyéb eszközök beszerzése",
+     "cpv": "32342412",
+     "url": "https://ted.europa.eu/en/notice/-/detail/601704-2026"
+    },
+    {
+     "notice_ref": "ted:HU:617901-2026",
+     "published": "2026-09-08",
+     "title": "Hungary – Musical instruments, sport goods, games, toys, handicraft, art materials and accessories – Fejlesztő és egyéb eszközök beszerzése",
+     "cpv": "32342412",
+     "url": "https://ted.europa.eu/en/notice/-/detail/617901-2026"
+    }
+   ],
+   "first_call": "2026-07-23",
+   "division": "32"
+  },
+  {
+   "unit_id": "m004",
+   "country": "HU",
+   "buyer": "Nemzeti Adó- és Vámhivatal",
+   "financing_id": "A beszerzésre a Nemzeti Adó- és Vámhivatal Szakértői Intézet vámellenőrzési kapacitásának fejlesztése 2. –101182778 – CCEI-2023-HU-LAB projekt keretében kerül sor",
+   "programme_codes": [
+    "CCEI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:535751-2026",
+     "published": "2026-08-03",
+     "title": "Hungary – Gas chromatographs – 2 db gázkromatográf beszerzése",
+     "cpv": "38432210",
+     "url": "https://ted.europa.eu/en/notice/-/detail/535751-2026"
+    }
+   ],
+   "first_call": "2026-08-03",
+   "division": "38"
+  },
+  {
+   "unit_id": "m005",
+   "country": "HU",
+   "buyer": "Közép-Pesti Tankerületi Központ",
+   "financing_id": "RRF-1.2.4-25-2025-00036 „Gyógypedagógiai intézmények,pedagógia szakszolgálat fejlesztése a Közép-Pesti Tankerületi Központban.",
+   "programme_codes": [
+    "RRF"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:535710-2026",
+     "published": "2026-08-03",
+     "title": "Hungary – Stimulator – Fejlesztő, digit. eszközök, szoftverek beszerzése",
+     "cpv": "24910000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/535710-2026"
+    }
+   ],
+   "first_call": "2026-08-03",
+   "division": "24"
+  },
+  {
+   "unit_id": "m006",
+   "country": "HU",
+   "buyer": "Jászberényi Tankerületi Központ",
+   "financing_id": "RRF-1.2.4-25-2025-00018",
+   "programme_codes": [
+    "RRF"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:535846-2026",
+     "published": "2026-08-03",
+     "title": "Hungary – Devices for the disabled – RRF-1.2.4-25-00018 SNI eszközök - Jászberényi TK",
+     "cpv": "33190000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/535846-2026"
+    }
+   ],
+   "first_call": "2026-08-03",
+   "division": "33"
+  },
+  {
+   "unit_id": "m007",
+   "country": "HU",
+   "buyer": "Székesfehérvári Szakképzési Centrum",
+   "financing_id": "RRF-2.2.2-23-2023-00006 azonosítószámú projekt",
+   "programme_codes": [
+    "RRF"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:555651-2026",
+     "published": "2026-08-11",
+     "title": "Hungary – Medical equipments, pharmaceuticals and personal care products – Szakmai eszközök beszerzése",
+     "cpv": "33000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/555651-2026"
+    },
+    {
+     "notice_ref": "ted:HU:633240-2026",
+     "published": "2026-09-15",
+     "title": "Hungary – Medical equipments, pharmaceuticals and personal care products – Szakmai eszközök beszerzése",
+     "cpv": "33000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/633240-2026"
+    },
+    {
+     "notice_ref": "ted:HU:694532-2026",
+     "published": "2026-10-08",
+     "title": "Hungary – Medical equipments, pharmaceuticals and personal care products – Szakmai eszközök beszerzése",
+     "cpv": "33000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/694532-2026"
+    }
+   ],
+   "first_call": "2026-08-11",
+   "division": "33"
+  },
+  {
+   "unit_id": "m008",
+   "country": "HU",
+   "buyer": "Ózdi Almási Balogh Pál Kórház",
+   "financing_id": "HUSKROUA/23/RS/2.1/029 Interreg VI-A NEXT Hungary Slovakia Romania Ukraine 2021-2027 Programme",
+   "programme_codes": [
+    "NDICI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:557048-2026",
+     "published": "2026-08-12",
+     "title": "Hungary – Miscellaneous medical devices and products – Orvostechnikai eszközök besz. projekt keretében II",
+     "cpv": "33190000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/557048-2026"
+    }
+   ],
+   "first_call": "2026-08-12",
+   "division": "33"
+  },
+  {
+   "unit_id": "m009",
+   "country": "HU",
+   "buyer": "Magyar Máltai Szeretetszolgálat Egyesület",
+   "financing_id": "EFOP_PLUSZ-5.3.2-25-2025-00001",
+   "programme_codes": [
+    "ESF_PLUS"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:587431-2026",
+     "published": "2026-08-26",
+     "title": "Hungary – Clothing, footwear, luggage articles and accessories – Óvodai neveléshez szükséges termékek beszerzése",
+     "cpv": "18000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/587431-2026"
+    },
+    {
+     "notice_ref": "ted:HU:646691-2026",
+     "published": "2026-09-21",
+     "title": "Hungary – Clothing, footwear, luggage articles and accessories – Óvodai neveléshez szükséges termékek beszerzése",
+     "cpv": "18000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/646691-2026"
+    }
+   ],
+   "first_call": "2026-08-26",
+   "division": "18"
+  },
+  {
+   "unit_id": "m010",
+   "country": "HU",
+   "buyer": "Országos Vízügyi Főigazgatóság",
+   "financing_id": "„CEF Operatív program 22-EU-TC-FAIRway Danube II 101122575”",
+   "programme_codes": [
+    "CEF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:598697-2026",
+     "published": "2026-08-31",
+     "title": "Hungary – Sonars – 1db hajódrón többsugaras mérőfejjel",
+     "cpv": "38113000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/598697-2026"
+    }
+   ],
+   "first_call": "2026-08-31",
+   "division": "38"
+  },
+  {
+   "unit_id": "m011",
+   "country": "HU",
+   "buyer": "Kelet-Pesti Tankerületi Központ",
+   "financing_id": "A sajátos nevelési igényű, a tartós gyógykezelés alatt álló és a pedagógiai szakszolgálati ellátást igénylő gyermekeket, tanulókat ellátó intézmények szakmai fejlesztésének támogatása. RRF-1.2.4-25-2025-00025",
+   "programme_codes": [
+    "RRF"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:627772-2026",
+     "published": "2026-09-11",
+     "title": "Hungary – Teaching supplies – Eszközbeszerzés SNI tanulók számára II.",
+     "cpv": "30237410",
+     "url": "https://ted.europa.eu/en/notice/-/detail/627772-2026"
+    }
+   ],
+   "first_call": "2026-09-11",
+   "division": "30"
+  },
+  {
+   "unit_id": "m012",
+   "country": "HU",
+   "buyer": "Szent Damján Görögkatolikus Kórház",
+   "financing_id": "HUSKROUA/23/RI/2.1/001",
+   "programme_codes": [
+    "TERRCOOP"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:670954-2026",
+     "published": "2026-09-30",
+     "title": "Hungary – Endoscopy, endosurgery devices – Laparoscopos torony beszerzése",
+     "cpv": "33168000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/670954-2026"
+    },
+    {
+     "notice_ref": "ted:HU:751793-2026",
+     "published": "2026-10-29",
+     "title": "Hungary – Endoscopy, endosurgery devices – Laparoscopos torony beszerzése",
+     "cpv": "33168000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/751793-2026"
+    }
+   ],
+   "first_call": "2026-09-30",
+   "division": "33"
+  },
+  {
+   "unit_id": "m013",
+   "country": "HU",
+   "buyer": "Hódmezővásárhelyi-Makói Egészségügyi Ellátó Központ",
+   "financing_id": "ROHU00105 HEARTS Egészséges öregedés támogatása",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:696107-2026",
+     "published": "2026-10-08",
+     "title": "Hungary – Miscellaneous medical devices and products – ROHU00105 Orvosi eszközök beszerzése",
+     "cpv": "33100000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/696107-2026"
+    }
+   ],
+   "first_call": "2026-10-08",
+   "division": "33"
+  },
+  {
+   "unit_id": "m014",
+   "country": "FR",
+   "buyer": "Syndicat Intercommunal du Bassin d'Arcachon",
+   "financing_id": "Le financement sera réalisé sur les fonds propres du SIBA et également avec la perception de subventions : Etat, Région Nouvelle Aquitaine, Europe (DLAL-FEAMPA).",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:FR:580249-2026",
+     "published": "2026-08-21",
+     "title": "France – Chasse-neige – FOURNITURE DE DEUX ENGINS ADAPTES AUX TRAVAUX DE REHABILITATION DES ESTRANS ET FRICHES OSTREICOLES DU BASSIN D’ARCACHON",
+     "cpv": "16000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/580249-2026"
+    }
+   ],
+   "first_call": "2026-08-21",
+   "division": "16"
+  },
+  {
+   "unit_id": "m015",
+   "country": "LT",
+   "buyer": "Vilniaus Gedimino technikos universitetas (PV)",
+   "financing_id": "T26T080543",
+   "programme_codes": [
+    "EURI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:LT:420370-2026",
+     "published": "2026-06-18",
+     "title": "Lietuva – Įvairūs vertinimo arba tyrimo prietaisai – Prietaisas cementinių medžiagų kietėjimo kinetikai vertinti",
+     "cpv": "38900000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/420370-2026"
+    }
+   ],
+   "first_call": "2026-06-18",
+   "division": "38"
+  },
+  {
+   "unit_id": "m016",
+   "country": "LT",
+   "buyer": "Valstybės įmonė Ignalinos atominė elektrinė",
+   "financing_id": "ADA.26",
+   "programme_codes": [
+    "ND_LITH"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:LT:432134-2026",
+     "published": "2026-06-25",
+     "title": "Lietuva – Suvirinimo įrenginiai – Plazminių įrenginių atsarginių dalių ir eksploatacinių medžiagų pirkimas",
+     "cpv": "42662000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/432134-2026"
+    }
+   ],
+   "first_call": "2026-06-25",
+   "division": "42"
+  },
+  {
+   "unit_id": "m017",
+   "country": "LT",
+   "buyer": "Kauno technologijos universitetas (PV)",
+   "financing_id": "10-042-P-0001",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:LT:471688-2026",
+     "published": "2026-07-08",
+     "title": "Lietuva – Pramoniniai robotai – Mobilių autonominių robotų laboratorijos įranga (Atviras konkursas)",
+     "cpv": "42997300",
+     "url": "https://ted.europa.eu/en/notice/-/detail/471688-2026"
+    },
+    {
+     "notice_ref": "ted:LT:500677-2026",
+     "published": "2026-07-20",
+     "title": "Lietuva – Kompiuterinė įranga ir reikmenys – Kompiuterinė įranga",
+     "cpv": "30200000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/500677-2026"
+    },
+    {
+     "notice_ref": "ted:LT:501396-2026",
+     "published": "2026-07-20",
+     "title": "Lietuva – Nepilotuojami orlaiviai – Nepilotuojamų skraidyklių laboratorinė įranga (Dronai)",
+     "cpv": "34711200",
+     "url": "https://ted.europa.eu/en/notice/-/detail/501396-2026"
+    },
+    {
+     "notice_ref": "ted:LT:533487-2026",
+     "published": "2026-08-03",
+     "title": "Lietuva – Nepilotuojami orlaiviai – Nepilotuojamų skraidyklių laboratorinė įranga (Dronai) (NUTRAUKTAS)",
+     "cpv": "34711200",
+     "url": "https://ted.europa.eu/en/notice/-/detail/533487-2026"
+    }
+   ],
+   "first_call": "2026-07-08",
+   "division": "42"
+  },
+  {
+   "unit_id": "m018",
+   "country": "LT",
+   "buyer": "Lietuvos sveikatos mokslų universitetas (PV)",
+   "financing_id": "Pirkimas vykdomas įgyvendinant projektą „Centralizuotos sveikatos duomenų valdysenos ir analitikos infrastruktūros plėtra LSMU“, projekto Nr. 10-093-K-0072. Projektas finansuojamas iš Ekonomikos gaivinimo ir atsparumo didinimo priemonės (EGADP) lėšų, pagal ekonomikos gaivinimo ir atsparumo didinimo planą „Naujos kartos Lietuva“, Lietuvos Respublikos valstybės biudžeto lėšų netinkamam finansuoti pridėtinės vertės mokesčiui (PVM) apmokėti ir LSMU nuosavo įnašo",
+   "programme_codes": [
+    "EURI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:LT:485345-2026",
+     "published": "2026-07-14",
+     "title": "Lietuva – Programinės įrangos kūrimo paslaugos – Sveikatos duomenų mokslinės analitikos informacinės sistemos sukūrimas ir įdiegimas (atviras tarptautinis)",
+     "cpv": "72262000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/485345-2026"
+    }
+   ],
+   "first_call": "2026-07-14",
+   "division": "72"
+  },
+  {
+   "unit_id": "m019",
+   "country": "LT",
+   "buyer": "Lietuvos sveikatos mokslų universitetas (PV)",
+   "financing_id": "Pirkimas vykdomas įgyvendinant projektą „Maisto komponentų analizės ir optimizavimo infrastruktūros plėtra sveikatai palankių produktų kūrimui (SveiMa)“, projekto Nr. 10-093-K-0093. Projektas finansuojamas iš Ekonomikos gaivinimo ir atsparumo didinimo priemonės (EGADP) lėšų, pagal ekonomikos gaivinimo ir atsparumo didinimo planą „Naujos kartos Lietuva“, Lietuvos Respublikos valstybės biudžeto lėšų netinkamam finansuoti pridėtinės vertės mokesčiui (PVM) apmokėti ir LSMU nuosavo įnašo.",
+   "programme_codes": [
+    "EURI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:LT:494078-2026",
+     "published": "2026-07-17",
+     "title": "Lietuva – Laboratorinės centrifugos ir priedai – Centrifugų pirkimas (atviras konkursas)",
+     "cpv": "42931100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/494078-2026"
+    }
+   ],
+   "first_call": "2026-07-17",
+   "division": "42"
+  },
+  {
+   "unit_id": "m020",
+   "country": "LT",
+   "buyer": "Vilniaus universitetas (PV)",
+   "financing_id": "10-093-K-0120",
+   "programme_codes": [
+    "EURI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:LT:599491-2026",
+     "published": "2026-08-31",
+     "title": "Lietuva – Diagnostikos prietaisai – Fiziologinio matavimo prietaisų (išmaniųjų laikrodžių) su 3 metų palaikymo licencija pirkimas, Nr. 6227/2026/FSF",
+     "cpv": "33124100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/599491-2026"
+    },
+    {
+     "notice_ref": "ted:LT:681477-2026",
+     "published": "2026-10-02",
+     "title": "Lietuva – Diagnostikos prietaisai – Fiziologinio matavimo prietaisų (išmaniųjų laikrodžių) su 3 metų palaikymo licencija pirkimas, Nr. 6227/2026/FSF",
+     "cpv": "33124100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/681477-2026"
+    }
+   ],
+   "first_call": "2026-08-31",
+   "division": "33"
+  },
+  {
+   "unit_id": "m021",
+   "country": "LT",
+   "buyer": "Kupiškio rajono savivaldybės administracija",
+   "financing_id": "2021–2027 metų Europos Sąjungos fondų plėtros programos pažangos priemonę Nr.11-002-02-11-01 „Gerinti sveikatos priežiūros paslaugų kokybę ir prieinamumą“.",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:LT:663407-2026",
+     "published": "2026-09-25",
+     "title": "Lietuva – Elektroterapijos prietaisai – Medicininė įranga (atviras tarptautinis)",
+     "cpv": "33158200",
+     "url": "https://ted.europa.eu/en/notice/-/detail/663407-2026"
+    }
+   ],
+   "first_call": "2026-09-25",
+   "division": "33"
+  },
+  {
+   "unit_id": "m022",
+   "country": "FR",
+   "buyer": "Université Clermont Auvergne",
+   "financing_id": "PROJET MODE",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:FR:662591-2026",
+     "published": "2026-09-25",
+     "title": "France – Pilotes et logiciels de système – ACQUISITION DE CELLULES ROBOTISEES DE TYPE COBOTIQUE",
+     "cpv": "48960000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/662591-2026"
+    }
+   ],
+   "first_call": "2026-09-25",
+   "division": "48"
+  },
+  {
+   "unit_id": "m023",
+   "country": "FR",
+   "buyer": "CNRS Délégation Régionale Hauts-de-France",
+   "financing_id": "Programme Hauts-de-France FEDER-FSE+-FTJ 2021-2027",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:FR:700937-2026",
+     "published": "2026-10-12",
+     "title": "France – Équipement de contrôle aux rayons X – Détecteur pixel hybride 2D pour la détection de rayonnement",
+     "cpv": "38582000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/700937-2026"
+    },
+    {
+     "notice_ref": "ted:FR:703870-2026",
+     "published": "2026-10-12",
+     "title": "France – Instruments d'optique spécialisés – Optique et montage de compression subpicoseconde pour laser à haute énergie 25mJ",
+     "cpv": "38636000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/703870-2026"
+    }
+   ],
+   "first_call": "2026-10-12",
+   "division": "38"
+  },
+  {
+   "unit_id": "m024",
+   "country": "BE",
+   "buyer": "Ville de Namur",
+   "financing_id": "Feder 21-27",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:BE:612377-2026",
+     "published": "2026-09-04",
+     "title": "België – Stadsmeubilair – Jeux et parcours urbains",
+     "cpv": "34928400",
+     "url": "https://ted.europa.eu/en/notice/-/detail/612377-2026"
+    }
+   ],
+   "first_call": "2026-09-04",
+   "division": "34"
+  },
+  {
+   "unit_id": "m025",
+   "country": "PL",
+   "buyer": "Centrum Onkologii Ziemi Lubelskiej im. św. Jana z Dukli",
+   "financing_id": "NR FELU.02.03-IZ.00-0001/24-00",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:439945-2026",
+     "published": "2026-06-26",
+     "title": "Polska – Pakiety oprogramowania i systemy informatyczne – Rozbudowa systemów zwiększających bezpieczeństwo świadczenia e-usług i systemów informatycznych w ramach projektu pn. „Poprawa dostępu do usług e-zdrowia oraz cyfryzacja procesów leczenia w Centrum Onkologii Ziemi Lubelskiej im. św. Jana z Dukli w celu osiągnięcia pełnej funkcjonalności i zabezpieczenia pełnoprofilowej, wysokospecjalistycznej diagnostyki i leczenia Pacjentów onkologicznych\"",
+     "cpv": "30236000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/439945-2026"
+    },
+    {
+     "notice_ref": "ted:PL:479401-2026",
+     "published": "2026-07-10",
+     "title": "Polska – Pakiety oprogramowania i systemy informatyczne – Rozbudowa systemów zwiększających bezpieczeństwo świadczenia e-usług i systemów informatycznych w ramach projektu pn. „Poprawa dostępu do usług e-zdrowia oraz cyfryzacja procesów leczenia w Centrum Onkologii Ziemi Lubelskiej im. św. Jana z Dukli w celu osiągnięcia pełnej funkcjonalności i zabezpieczenia pełnoprofilowej, wysokospecjalistycznej diagnostyki i leczenia Pacjentów onkologicznych\"",
+     "cpv": "30236000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/479401-2026"
+    }
+   ],
+   "first_call": "2026-06-26",
+   "division": "30"
+  },
+  {
+   "unit_id": "m026",
+   "country": "PL",
+   "buyer": "Miasto Bełchatów reprezentowane przez Prezydenta Miasta Bełchatowa",
+   "financing_id": "Przedmiotowe zamówienie dofinansowane jest ze środków Unii Europejskiej z Europejskiego Funduszu Rozwoju Regionalnego, w ramach Programu regionalnego Fundusze Europejskie dla Łódzkiego 2021-2027, Priorytetu FELD.03 Fundusze europejskie dla mobilnego Łódzkiego, Działania FELD.03.04 Mobilność miejska - ZIT Radomsko-Piotrków Trybunalski-Bełchatów.",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:742573-2026",
+     "published": "2026-10-27",
+     "title": "Polska – Autobusy elektryczne – Zakup zeroemisyjnego autobusu komunikacji zbiorowej w Bełchatowie",
+     "cpv": "31158000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/742573-2026"
+    },
+    {
+     "notice_ref": "ted:PL:810911-2026",
+     "published": "2026-11-20",
+     "title": "Polska – Autobusy elektryczne – Zakup zeroemisyjnego autobusu komunikacji zbiorowej w Bełchatowie",
+     "cpv": "31158000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/810911-2026"
+    }
+   ],
+   "first_call": "2026-10-27",
+   "division": "31"
+  },
+  {
+   "unit_id": "m027",
+   "country": "DE",
+   "buyer": "Stadtwirtschaft Weimar GmbH",
+   "financing_id": "2025 BUE 0006",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:DE:719864-2026",
+     "published": "2026-10-19",
+     "title": "Deutschland – Elektrobusse – Beschaffung Batteriebusse mit Brennstoffzellen-Range-Extender",
+     "cpv": "34121100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/719864-2026"
+    }
+   ],
+   "first_call": "2026-10-19",
+   "division": "34"
+  },
+  {
+   "unit_id": "m028",
+   "country": "FI",
+   "buyer": "Väylävirasto",
+   "financing_id": "22-FI-TG-Poikkimaantie",
+   "programme_codes": [
+    "CEF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:FI:273963-2026",
+     "published": "2026-04-22",
+     "title": "Suomi – Rakennustyöt – Mt 8155 Poikkimaantien parantaminen välillä Oulun satama - Terminaalitie, KU",
+     "cpv": "45000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/273963-2026"
+    },
+    {
+     "notice_ref": "ted:FI:352484-2026",
+     "published": "2026-05-22",
+     "title": "Suomi – Rakennustyöt – Mt 8155 Poikkimaantien parantaminen välillä Oulun satama - Terminaalitie, KU",
+     "cpv": "45000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/352484-2026"
+    }
+   ],
+   "first_call": "2026-04-22",
+   "division": "45"
+  },
+  {
+   "unit_id": "m029",
+   "country": "FI",
+   "buyer": "HaminaKotka Satama Oy",
+   "financing_id": "24-FI-TG-HAMINAKOTKA OPS- Deployment of onshore power supply in Port of HaminaKotka",
+   "programme_codes": [
+    "CEF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:FI:26895-2026",
+     "published": "2026-01-15",
+     "title": "Suomi – Sähkökoneet, -kojeet, -laitteet ja -kulutustarvikkeet; valaistus – HaminaKotka OPS muuntaja-, keskijännite- ja taajuusmuuttajalaitteistojen hankinta",
+     "cpv": "31000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/26895-2026"
+    },
+    {
+     "notice_ref": "ted:FI:50485-2026",
+     "published": "2026-01-23",
+     "title": "Suomi – Sähkökoneet, -kojeet, -laitteet ja -kulutustarvikkeet; valaistus – HaminaKotka OPS muuntaja-, keskijännite- ja taajuusmuuttajalaitteistojen hankinta",
+     "cpv": "31000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/50485-2026"
+    }
+   ],
+   "first_call": "2026-01-15",
+   "division": "31"
+  },
+  {
+   "unit_id": "m030",
+   "country": "FI",
+   "buyer": "Huoltovarmuuskeskus",
+   "financing_id": "101101706",
+   "programme_codes": [
+    "RESCEU"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:FI:461587-2026",
+     "published": "2026-07-06",
+     "title": "Suomi – Valvonta- ja turvajärjestelmät ja -laitteet – Remotely Operated Ground (UGV) and Aerial (UAV) Platforms with Ionizing Radiation Measurement Equipment",
+     "cpv": "34711200",
+     "url": "https://ted.europa.eu/en/notice/-/detail/461587-2026"
+    },
+    {
+     "notice_ref": "ted:FI:763892-2026",
+     "published": "2026-11-04",
+     "title": "Suomi – Valvonta- ja turvajärjestelmät ja -laitteet – Remotely Operated Ground (UGV) and Aerial (UAV) Platforms with Ionizing Radiation Measurement Equipment",
+     "cpv": "34711200",
+     "url": "https://ted.europa.eu/en/notice/-/detail/763892-2026"
+    }
+   ],
+   "first_call": "2026-07-06",
+   "division": "34"
+  },
+  {
+   "unit_id": "m031",
+   "country": "PL",
+   "buyer": "\"REGIONALNY ZAKŁAD ZAGOSPODAROWANIA ODPADÓW\" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+   "financing_id": "nr FENX.01.04IW.010020/24",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:355502-2026",
+     "published": "2026-05-26",
+     "title": "Polska – Maszyny przemysłowe – Modernizacja linii sortowniczej w związku z modernizacją i rozbudową Regionalnego Zakładu Zagospodarowania Odpadów Sp. z o.o. w Ostrowie Wielkopolskim",
+     "cpv": "42000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/355502-2026"
+    },
+    {
+     "notice_ref": "ted:PL:423132-2026",
+     "published": "2026-06-19",
+     "title": "Polska – Maszyny przemysłowe – Modernizacja linii sortowniczej w związku z modernizacją i rozbudową Regionalnego Zakładu Zagospodarowania Odpadów Sp. z o.o. w Ostrowie Wielkopolskim",
+     "cpv": "42000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/423132-2026"
+    }
+   ],
+   "first_call": "2026-05-26",
+   "division": "42"
+  },
+  {
+   "unit_id": "m032",
+   "country": "PL",
+   "buyer": "Centrum Pulmonologii i Torakochirurgii w Bystrej",
+   "financing_id": "Krajowy Plan Odbudowy i Zwiększania Odporności – komponent D „Efektywność, dostępność i jakość systemu ochrony zdrowia” - inwestycji D1.1.2 „Przyspieszenie procesów transformacji cyfrowej ochrony zdrowia poprzez dalszy rozwój usług cyfrowych w ochronie zdrowia”, umowa NR KPOD.07.03-IP.10-0039/25/KPO/211/2025/656",
+   "programme_codes": [
+    "EURI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:335401-2026",
+     "published": "2026-05-18",
+     "title": "Polska – Pakiety oprogramowania i systemy informatyczne – Dostawa i rozbudowa infrastruktury teleinformatycznej oraz systemów informatycznych w Centrum Pulmonologii i Torakochirurgii w Bystrej (powtórna procedura w zakresie 7 pakietów)",
+     "cpv": "30162000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/335401-2026"
+    },
+    {
+     "notice_ref": "ted:PL:369785-2026",
+     "published": "2026-05-29",
+     "title": "Polska – Pakiety oprogramowania i systemy informatyczne – Dostawa i rozbudowa infrastruktury teleinformatycznej oraz systemów informatycznych w Centrum Pulmonologii i Torakochirurgii w Bystrej (powtórna procedura w zakresie 7 pakietów)",
+     "cpv": "30162000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/369785-2026"
+    }
+   ],
+   "first_call": "2026-05-18",
+   "division": "30"
+  },
+  {
+   "unit_id": "m033",
+   "country": "DK",
+   "buyer": "A/S Øresund",
+   "financing_id": "Project 101158247 — 23-DK-TM-KALVEBOD-WORKS",
+   "programme_codes": [
+    "CEF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:DK:231370-2026",
+     "published": "2026-04-03",
+     "title": "Danmark – Byggearbejder i forbindelse med jernbaner – Tender for a Construction Agreement regarding Passing Tracks Kalvebod (Sub-project 2) Track and Catenary",
+     "cpv": "34941000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/231370-2026"
+    },
+    {
+     "notice_ref": "ted:DK:289577-2026",
+     "published": "2026-04-28",
+     "title": "Danmark – Byggearbejder i forbindelse med jernbaner – Tender for a Construction Agreement regarding Passing Tracks Kalvebod (Sub-project 2) Track and Catenary",
+     "cpv": "34941000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/289577-2026"
+    }
+   ],
+   "first_call": "2026-04-03",
+   "division": "34"
+  },
+  {
+   "unit_id": "m034",
+   "country": "PL",
+   "buyer": "Gmina Milanów",
+   "financing_id": "Nr projektu: FELU.03.04-IZ.00-001/25",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:319283-2026",
+     "published": "2026-05-08",
+     "title": "Polska – Hydranty – Zrównoważona gospodarka wodna w Gminie Milanów",
+     "cpv": "31515000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/319283-2026"
+    },
+    {
+     "notice_ref": "ted:PL:349378-2026",
+     "published": "2026-05-21",
+     "title": "Polska – Hydranty – Zrównoważona gospodarka wodna w Gminie Milanów",
+     "cpv": "31515000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/349378-2026"
+    },
+    {
+     "notice_ref": "ted:PL:364069-2026",
+     "published": "2026-05-28",
+     "title": "Polska – Hydranty – Zrównoważona gospodarka wodna w Gminie Milanów",
+     "cpv": "31515000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/364069-2026"
+    },
+    {
+     "notice_ref": "ted:PL:393888-2026",
+     "published": "2026-06-09",
+     "title": "Polska – Hydranty – Zrównoważona gospodarka wodna w Gminie Milanów",
+     "cpv": "31515000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/393888-2026"
+    },
+    {
+     "notice_ref": "ted:PL:410900-2026",
+     "published": "2026-06-16",
+     "title": "Polska – Hydranty – Zrównoważona gospodarka wodna w Gminie Milanów",
+     "cpv": "31515000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/410900-2026"
+    }
+   ],
+   "first_call": "2026-05-08",
+   "division": "31"
+  },
+  {
+   "unit_id": "m035",
+   "country": "HR",
+   "buyer": "MEĐIMURSKA ŽUPANIJA",
+   "financing_id": "NPOO.C3.1.R1-I3.02.0001",
+   "programme_codes": [
+    "EURI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HR:311557-2026",
+     "published": "2026-05-06",
+     "title": "Hrvatska – Građevinski radovi na srednjim školama – Radovi na dogradnji Srednje škole Prelog",
+     "cpv": "45214220",
+     "url": "https://ted.europa.eu/en/notice/-/detail/311557-2026"
+    },
+    {
+     "notice_ref": "ted:HR:371226-2026",
+     "published": "2026-06-01",
+     "title": "Hrvatska – Građevinski radovi na srednjim školama – Radovi na dogradnji Srednje škole Prelog",
+     "cpv": "45214220",
+     "url": "https://ted.europa.eu/en/notice/-/detail/371226-2026"
+    },
+    {
+     "notice_ref": "ted:HR:383415-2026",
+     "published": "2026-06-04",
+     "title": "Hrvatska – Građevinski radovi na srednjim školama – Radovi na dogradnji Srednje škole Prelog",
+     "cpv": "45214220",
+     "url": "https://ted.europa.eu/en/notice/-/detail/383415-2026"
+    },
+    {
+     "notice_ref": "ted:HR:396487-2026",
+     "published": "2026-06-10",
+     "title": "Hrvatska – Građevinski radovi na srednjim školama – Radovi na dogradnji Srednje škole Prelog",
+     "cpv": "45214220",
+     "url": "https://ted.europa.eu/en/notice/-/detail/396487-2026"
+    }
+   ],
+   "first_call": "2026-05-06",
+   "division": "45"
+  },
+  {
+   "unit_id": "m036",
+   "country": "SK",
+   "buyer": "Trenčiansky samosprávny kraj",
+   "financing_id": "Projekt je financovaný z Európskeho fondu regionálneho rozvoja Program Slovensko a vlastných zdrojov verejného obstrávateľa. Číslo žiadosti o NFP: NFP 401101D140",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:SK:311907-2026",
+     "published": "2026-05-06",
+     "title": "Slovakia – Construction work for halls of residence – \"EDUTECH campus“ - Komplexná rekonštrukcia školského internátu",
+     "cpv": "45214700",
+     "url": "https://ted.europa.eu/en/notice/-/detail/311907-2026"
+    },
+    {
+     "notice_ref": "ted:SK:396990-2026",
+     "published": "2026-06-10",
+     "title": "Slovakia – Construction work for halls of residence – \"EDUTECH campus“ - Komplexná rekonštrukcia školského internátu",
+     "cpv": "45214700",
+     "url": "https://ted.europa.eu/en/notice/-/detail/396990-2026"
+    },
+    {
+     "notice_ref": "ted:SK:526758-2026",
+     "published": "2026-07-30",
+     "title": "Slovakia – Construction work for halls of residence – \"EDUTECH campus“ - Komplexná rekonštrukcia školského internátu",
+     "cpv": "45214700",
+     "url": "https://ted.europa.eu/en/notice/-/detail/526758-2026"
+    },
+    {
+     "notice_ref": "ted:SK:608433-2026",
+     "published": "2026-09-03",
+     "title": "Slovakia – Construction work for halls of residence – \"EDUTECH campus“ - Komplexná rekonštrukcia školského internátu",
+     "cpv": "45214700",
+     "url": "https://ted.europa.eu/en/notice/-/detail/608433-2026"
+    }
+   ],
+   "first_call": "2026-05-06",
+   "division": "45"
+  },
+  {
+   "unit_id": "m037",
+   "country": "FR",
+   "buyer": "UM",
+   "financing_id": "ACOUPHUN",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:FR:367320-2026",
+     "published": "2026-05-29",
+     "title": "France – Lasers – Vibromètres laser",
+     "cpv": "32342400",
+     "url": "https://ted.europa.eu/en/notice/-/detail/367320-2026"
+    }
+   ],
+   "first_call": "2026-05-29",
+   "division": "32"
+  },
+  {
+   "unit_id": "m038",
+   "country": "PL",
+   "buyer": "Śląski Uniwersytet Medyczny w Katowicach",
+   "financing_id": "KPOD.07.05-IP.10-0019/24/KPO/1204/2025/96",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:365838-2026",
+     "published": "2026-05-28",
+     "title": "Polska – Różne przyrządy do badań lub testowania – Dostawa trenażerów do symulacji zabiegów ratowniczych dla jednostek organizacyjnych Śląskiego Uniwersytetu Medycznego w Katowicach",
+     "cpv": "34152000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/365838-2026"
+    },
+    {
+     "notice_ref": "ted:PL:385826-2026",
+     "published": "2026-06-05",
+     "title": "Polska – Różne przyrządy do badań lub testowania – Dostawa trenażerów do symulacji zabiegów ratowniczych dla jednostek organizacyjnych Śląskiego Uniwersytetu Medycznego w Katowicach",
+     "cpv": "34152000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/385826-2026"
+    }
+   ],
+   "first_call": "2026-05-28",
+   "division": "34"
+  },
+  {
+   "unit_id": "m039",
+   "country": "PL",
+   "buyer": "Dyrektor Urzędu Morskiego w Szczecinie",
+   "financing_id": "Instrument „Łącząc Europę” na lata 2021-2027 (Connecting Europe Facility) – Widening of the fairway section at the approach to the seaport in Świnoujście 101233303 – 24-PL-TC-Wide Fairway.",
+   "programme_codes": [
+    "CEF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:327958-2026",
+     "published": "2026-05-13",
+     "title": "Polska – Roboty w zakresie budowy dróg wodnych – Zaprojektowanie i wykonanie robót budowlanych dotyczących inwestycji pn. „Poszerzenie odcinka toru wodnego na podejściu do portu morskiego w Świnoujściu”",
+     "cpv": "45247100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/327958-2026"
+    },
+    {
+     "notice_ref": "ted:PL:357602-2026",
+     "published": "2026-05-26",
+     "title": "Polska – Roboty w zakresie budowy dróg wodnych – Zaprojektowanie i wykonanie robót budowlanych dotyczących inwestycji pn. „Poszerzenie odcinka toru wodnego na podejściu do portu morskiego w Świnoujściu”",
+     "cpv": "45247100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/357602-2026"
+    },
+    {
+     "notice_ref": "ted:PL:426041-2026",
+     "published": "2026-06-22",
+     "title": "Polska – Usługi zarządzania budową – Pełnienie funkcji Inżyniera Kontraktu dotyczącej inwestycji pn. „Poszerzenie odcinka toru wodnego na podejściu do portu morskiego w Świnoujściu”",
+     "cpv": "71244000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/426041-2026"
+    },
+    {
+     "notice_ref": "ted:PL:482253-2026",
+     "published": "2026-07-13",
+     "title": "Polska – Roboty w zakresie budowy dróg wodnych – Zaprojektowanie i wykonanie robót budowlanych dotyczących inwestycji pn. „Poszerzenie odcinka toru wodnego na podejściu do portu morskiego w Świnoujściu”",
+     "cpv": "45247100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/482253-2026"
+    },
+    {
+     "notice_ref": "ted:PL:522766-2026",
+     "published": "2026-07-29",
+     "title": "Polska – Usługi zarządzania budową – Pełnienie funkcji Inżyniera Kontraktu dotyczącej inwestycji pn. „Poszerzenie odcinka toru wodnego na podejściu do portu morskiego w Świnoujściu”",
+     "cpv": "71244000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/522766-2026"
+    },
+    {
+     "notice_ref": "ted:PL:607632-2026",
+     "published": "2026-09-03",
+     "title": "Polska – Roboty w zakresie budowy dróg wodnych – Zaprojektowanie i wykonanie robót budowlanych dotyczących inwestycji pn. „Poszerzenie odcinka toru wodnego na podejściu do portu morskiego w Świnoujściu”",
+     "cpv": "45247100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/607632-2026"
+    },
+    {
+     "notice_ref": "ted:PL:609239-2026",
+     "published": "2026-09-03",
+     "title": "Polska – Usługi zarządzania budową – Pełnienie funkcji Inżyniera Kontraktu dotyczącej inwestycji pn. „Poszerzenie odcinka toru wodnego na podejściu do portu morskiego w Świnoujściu”",
+     "cpv": "71244000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/609239-2026"
+    },
+    {
+     "notice_ref": "ted:PL:702679-2026",
+     "published": "2026-10-12",
+     "title": "Polska – Roboty w zakresie budowy dróg wodnych – Zaprojektowanie i wykonanie robót budowlanych dotyczących inwestycji pn. „Poszerzenie odcinka toru wodnego na podejściu do portu morskiego w Świnoujściu”",
+     "cpv": "45247100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/702679-2026"
+    },
+    {
+     "notice_ref": "ted:PL:701368-2026",
+     "published": "2026-10-12",
+     "title": "Polska – Usługi zarządzania budową – Pełnienie funkcji Inżyniera Kontraktu dotyczącej inwestycji pn. „Poszerzenie odcinka toru wodnego na podejściu do portu morskiego w Świnoujściu”",
+     "cpv": "71244000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/701368-2026"
+    }
+   ],
+   "first_call": "2026-05-13",
+   "division": "45"
+  },
+  {
+   "unit_id": "m040",
+   "country": "PL",
+   "buyer": "Dyrektor Urzędu Morskiego w Szczecinie",
+   "financing_id": "Instrument „Łącząc Europę” na lata 2021-2027 (Connecting Europe Facility) – Widening of the fairway",
+   "programme_codes": [
+    "CEF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:815785-2026",
+     "published": "2026-11-24",
+     "title": "Polska – Roboty w zakresie budowy dróg wodnych – Zaprojektowanie i wykonanie robót budowlanych dotyczących inwestycji pn. „Poszerzenie odcinka toru wodnego na podejściu do portu morskiego w Świnoujściu”",
+     "cpv": "45247100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/815785-2026"
+    },
+    {
+     "notice_ref": "ted:PL:815205-2026",
+     "published": "2026-11-24",
+     "title": "Polska – Usługi zarządzania budową – Pełnienie funkcji Inżyniera Kontraktu dotyczącej inwestycji pn. „Poszerzenie odcinka toru wodnego na podejściu do portu morskiego w Świnoujściu”",
+     "cpv": "71244000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/815205-2026"
+    }
+   ],
+   "first_call": "2026-11-24",
+   "division": "45"
+  },
+  {
+   "unit_id": "m041",
+   "country": "PL",
+   "buyer": "Miasto Bielsko-Biała Urząd Miejski w Bielsku-Białej",
+   "financing_id": "Nazwa projektu: Transformacja cyfrowa i ekspansja e-usług w Bielsku-Białej” Umowa o dofinansowanie nr FESL.01.04-IZ.01-0C6C/24. Nazwa Programu: Program Fundusze Europejskie dla Śląskiego 2021-2027 Priorytet FESL.01 „Fundusze Europejskie na inteligentny rozwój” Działanie FESL.01.04 „Cyfryzacja administracji publicznej",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:219297-2026",
+     "published": "2026-03-31",
+     "title": "Polska – Pakiety oprogramowania antywirusowego – Dostawa systemu antywirusowego i XDR - projekt „Transformacja cyfrowa i ekspansja e-usług w Bielsku-Białej”",
+     "cpv": "48000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/219297-2026"
+    },
+    {
+     "notice_ref": "ted:PL:246972-2026",
+     "published": "2026-04-10",
+     "title": "Polska – Pakiety oprogramowania antywirusowego – Dostawa systemu antywirusowego i XDR - projekt „Transformacja cyfrowa i ekspansja e-usług w Bielsku-Białej”",
+     "cpv": "48000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/246972-2026"
+    }
+   ],
+   "first_call": "2026-03-31",
+   "division": "48"
+  },
+  {
+   "unit_id": "m042",
+   "country": "LT",
+   "buyer": "KENTRO MELETON ASFALEIAS",
+   "financing_id": "Grant Agreement No. 101226110",
+   "programme_codes": [
+    "HORIZONEU"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:LT:705550-2026",
+     "published": "2026-10-13",
+     "title": "Graikija, Lietuva, Lenkija, Kipras – Mokslinių tyrimų ir eksperimentinės taikomosios veiklos paslaugos – Pre-CommerciAl ProCuremenT of Innovative Personal ProtectiVe Equipment for First REsponders (ACTIVE PCP)",
+     "cpv": "73100000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/705550-2026"
+    },
+    {
+     "notice_ref": "ted:CY:705550-2026",
+     "published": "2026-10-13",
+     "title": "Greece, Lithuania, Poland, Cyprus – Research and experimental development services – Pre-CommerciAl ProCuremenT of Innovative Personal ProtectiVe Equipment for First REsponders (ACTIVE PCP)",
+     "cpv": "73100000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/705550-2026"
+    },
+    {
+     "notice_ref": "ted:EL:705550-2026",
+     "published": "2026-10-13",
+     "title": "Greece, Lithuania, Poland, Cyprus – Research and experimental development services – Pre-CommerciAl ProCuremenT of Innovative Personal ProtectiVe Equipment for First REsponders (ACTIVE PCP)",
+     "cpv": "73100000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/705550-2026"
+    },
+    {
+     "notice_ref": "ted:PL:705550-2026",
+     "published": "2026-10-13",
+     "title": "Grecja, Litwa, Polska, Cypr – Usługi badawcze i eksperymentalno-rozwojowe – Pre-CommerciAl ProCuremenT of Innovative Personal ProtectiVe Equipment for First REsponders (ACTIVE PCP)",
+     "cpv": "73100000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/705550-2026"
+    },
+    {
+     "notice_ref": "ted:CY:709247-2026",
+     "published": "2026-10-14",
+     "title": "Greece, Lithuania, Poland, Cyprus – Research and experimental development services – Pre-CommerciAl ProCuremenT of Innovative Personal ProtectiVe Equipment for First REsponders (ACTIVE PCP)",
+     "cpv": "73100000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/709247-2026"
+    },
+    {
+     "notice_ref": "ted:PL:709247-2026",
+     "published": "2026-10-14",
+     "title": "Grecja, Litwa, Polska, Cypr – Usługi badawcze i eksperymentalno-rozwojowe – Pre-CommerciAl ProCuremenT of Innovative Personal ProtectiVe Equipment for First REsponders (ACTIVE PCP)",
+     "cpv": "73100000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/709247-2026"
+    },
+    {
+     "notice_ref": "ted:LT:709247-2026",
+     "published": "2026-10-14",
+     "title": "Graikija, Lietuva, Lenkija, Kipras – Mokslinių tyrimų ir eksperimentinės taikomosios veiklos paslaugos – Pre-CommerciAl ProCuremenT of Innovative Personal ProtectiVe Equipment for First REsponders (ACTIVE PCP)",
+     "cpv": "73100000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/709247-2026"
+    },
+    {
+     "notice_ref": "ted:EL:709247-2026",
+     "published": "2026-10-14",
+     "title": "Greece, Lithuania, Poland, Cyprus – Research and experimental development services – Pre-CommerciAl ProCuremenT of Innovative Personal ProtectiVe Equipment for First REsponders (ACTIVE PCP)",
+     "cpv": "73100000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/709247-2026"
+    }
+   ],
+   "first_call": "2026-10-13",
+   "division": "73"
+  },
+  {
+   "unit_id": "m043",
+   "country": "PL",
+   "buyer": "Uniwersyteckie Centrum Kliniczne Warszawskiego Uniwersytetu Medycznego",
+   "financing_id": "Przedmiot zamówienia realizowany będzie w ramach przedsięwzięcia: • „Wsparcie procesu transformacji cyfrowej UCK WUM – Centralny Szpital Kliniczny”, sfinansowanego ze środków „Krajowego Planu Odbudowy i Zwiększania Odporności”, na podstawie umowy o objęcie wsparciem z planu rozwojowego przedsięwzięcia nr KPOD.07.03-IP.10-0435/25/KPO/102/2025/525 z dnia 15.12.2025 r.",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:243253-2026",
+     "published": "2026-04-09",
+     "title": "Polska – Pakiety oprogramowania użytkowego – Rozbudowa systemu Syngo.Via o nowe funkcjonalności oraz rozbudowa platformy Philips AVW 15 Enterprise o dodatkowe licencje",
+     "cpv": "48700000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/243253-2026"
+    }
+   ],
+   "first_call": "2026-04-09",
+   "division": "48"
+  },
+  {
+   "unit_id": "m044",
+   "country": "DE",
+   "buyer": "Hansestadt Lübeck, Bereich 5.061.2 - Fachbereichsdienste / Submission",
+   "financing_id": "EUROPEAN CLIMATE, INFRASTRUCTURE AND ENVIRONMENT EXECUTIVE AGENCY (CINEA)",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:DE:76583-2026",
+     "published": "2026-02-03",
+     "title": "Deutschland – Bauarbeiten – Lübeck-Travemünde, Skandinavienkai - Herstellung Fläche um neue Werkstatt",
+     "cpv": "45000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/76583-2026"
+    }
+   ],
+   "first_call": "2026-02-03",
+   "division": "45"
+  },
+  {
+   "unit_id": "m045",
+   "country": "SE",
+   "buyer": "Sjöfartsverket",
+   "financing_id": "Project 101122620 — 22-EU-TG-WINMOS III",
+   "programme_codes": [
+    "CEF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:SE:258951-2026",
+     "published": "2026-04-16",
+     "title": "Sverige – Simulatorer – New Simulator Centre",
+     "cpv": "34150000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/258951-2026"
+    }
+   ],
+   "first_call": "2026-04-16",
+   "division": "34"
+  },
+  {
+   "unit_id": "m046",
+   "country": "FR",
+   "buyer": "SNCF RESEAU",
+   "financing_id": "CEF-DIG-2024-5GLSP-CORRIDORS-WORKS",
+   "programme_codes": [
+    "CEF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:FR:277032-2026",
+     "published": "2026-04-23",
+     "title": "France – Installation de matériel de télécommunications – Etudes & travaux pour la réalisation des lignes expérimentales E HSL EUROLINK Phase 1.2 & MELUSINA 2026-2029",
+     "cpv": "32523000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/277032-2026"
+    },
+    {
+     "notice_ref": "ted:FR:282290-2026",
+     "published": "2026-04-24",
+     "title": "France – Installation de matériel de télécommunications – Etudes & travaux pour la réalisation des lignes expérimentales E HSL EUROLINK Phase 1.2 & MELUSINA 2026-2029",
+     "cpv": "32523000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/282290-2026"
+    }
+   ],
+   "first_call": "2026-04-23",
+   "division": "32"
+  },
+  {
+   "unit_id": "m047",
+   "country": "HU",
+   "buyer": "Közbeszerzési és Ellátási Főigazgatóság",
+   "financing_id": "Intézményi igénytől függően a megkötésre kerülő KM-ból az EU-s forrásból támogatott gépjármű-üzemanyag üa.kártyával történő beszerzésére is sor kerülhet. A KM-os eljárás 2. részében az intézmény köteles megjelölni az uniós projektre vagy programra vonatkozó adatokat. A KM hatálya alatti intézm. beszerz. finansz.-hoz szüks. fedezet az intézm. költségvetésében áll rendelk., kivéve a Kbt. 53. § (6).",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:HU:288134-2026",
+     "published": "2026-04-27",
+     "title": "Hungary – Petroleum and distillates – Gépjármű-üzemanyag üa.kártyával történő beszerzése",
+     "cpv": "09130000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/288134-2026"
+    }
+   ],
+   "first_call": "2026-04-27",
+   "division": "09"
+  },
+  {
+   "unit_id": "m048",
+   "country": "PL",
+   "buyer": "Rejonowe Przedsiębiorstwo Wodociągów i Kanalizacji w Tychach Spółka Akcyjna",
+   "financing_id": "FESL.01.04",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:370877-2026",
+     "published": "2026-06-01",
+     "title": "Polska – Wodomierze – Dostawa i wdrożenie stacjonarnego systemu zdalnego odczytu wodomierzy w technologii Narrowband IoT/LTEM (Cat M1) dla 4300 punktów zlokalizowanych na terenie gmin Kobiór i Wyry, obejmujących miejscowości Kobiór, Wyry i Gostyń.",
+     "cpv": "32522000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/370877-2026"
+    },
+    {
+     "notice_ref": "ted:PL:419441-2026",
+     "published": "2026-06-18",
+     "title": "Polska – Wodomierze – Dostawa i wdrożenie stacjonarnego systemu zdalnego odczytu wodomierzy w technologii Narrowband IoT/LTEM (Cat M1) dla 4300 punktów zlokalizowanych na terenie gmin Kobiór i Wyry, obejmujących miejscowości Kobiór, Wyry i Gostyń.",
+     "cpv": "32522000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/419441-2026"
+    },
+    {
+     "notice_ref": "ted:PL:441934-2026",
+     "published": "2026-06-26",
+     "title": "Polska – Wodomierze – Dostawa i wdrożenie stacjonarnego systemu zdalnego odczytu wodomierzy w technologii Narrowband IoT/LTEM (Cat M1) dla 4300 punktów zlokalizowanych na terenie gmin Kobiór i Wyry, obejmujących miejscowości Kobiór, Wyry i Gostyń.",
+     "cpv": "32522000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/441934-2026"
+    }
+   ],
+   "first_call": "2026-06-01",
+   "division": "32"
+  },
+  {
+   "unit_id": "m049",
+   "country": "PL",
+   "buyer": "Uniwersytecki Szpital Kliniczny w Opolu",
+   "financing_id": "Umowa nr UMOWA Nr KPOD.07.02-IP.10-0384/25/KPO/68/2025/364 pomiędzy USK w Opolu, a MZ o dofinansowanie w ramach Krajowego Planu Odbudowy – Kardiologia",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:243229-2026",
+     "published": "2026-04-09",
+     "title": "Polska – Urządzenia do monitorowania czynności serca – Zakup, dostawa i uruchomienie urządzeń do monitorowania czynności serca dla potrzeb Uniwersyteckiego Szpitala Klinicznego w Opolu oraz przeszkolenie z zakresu obsługi.",
+     "cpv": "33123210",
+     "url": "https://ted.europa.eu/en/notice/-/detail/243229-2026"
+    }
+   ],
+   "first_call": "2026-04-09",
+   "division": "33"
+  },
+  {
+   "unit_id": "m050",
+   "country": "PL",
+   "buyer": "Wojewódzki Szpital Zespolony w Kielcach",
+   "financing_id": "UMOWA Nr KPOD.07.02-IP.10-0002/24/KPO/149/2025/104",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:350841-2026",
+     "published": "2026-05-22",
+     "title": "Polska – Aparatura rentgenowska – Zakup i dostawa aparatu RTG w ramach projektu pn. „Doposażenie WSzZ w Kielcach w sprzęt medyczny do diagnostyki i leczenia pacjentów z chorobami onkologicznymi” dla Zakładu Diagnostyki Obrazowej",
+     "cpv": "33111000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/350841-2026"
+    },
+    {
+     "notice_ref": "ted:PL:380210-2026",
+     "published": "2026-06-03",
+     "title": "Polska – Aparatura rentgenowska – Zakup i dostawa aparatu RTG w ramach projektu pn. „Doposażenie WSzZ w Kielcach w sprzęt medyczny do diagnostyki i leczenia pacjentów z chorobami onkologicznymi” dla Zakładu Diagnostyki Obrazowej",
+     "cpv": "33111000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/380210-2026"
+    },
+    {
+     "notice_ref": "ted:PL:388990-2026",
+     "published": "2026-06-08",
+     "title": "Polska – Aparatura rentgenowska – Zakup i dostawa aparatu RTG w ramach projektu pn. „Doposażenie WSzZ w Kielcach w sprzęt medyczny do diagnostyki i leczenia pacjentów z chorobami onkologicznymi” dla Zakładu Diagnostyki Obrazowej",
+     "cpv": "33111000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/388990-2026"
+    },
+    {
+     "notice_ref": "ted:PL:399053-2026",
+     "published": "2026-06-11",
+     "title": "Polska – Aparatura rentgenowska – Zakup i dostawa aparatu RTG w ramach projektu pn. „Doposażenie WSzZ w Kielcach w sprzęt medyczny do diagnostyki i leczenia pacjentów z chorobami onkologicznymi” dla Zakładu Diagnostyki Obrazowej",
+     "cpv": "33111000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/399053-2026"
+    }
+   ],
+   "first_call": "2026-05-22",
+   "division": "33"
+  },
+  {
+   "unit_id": "m051",
+   "country": "PT",
+   "buyer": "Centro de Formação Profissional da Indústria Têxtil, Vestuário, Confecção e Lanifícios (MODATEX)",
+   "financing_id": "PRR RE-C06-i01.02",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:PT:391240-2026",
+     "published": "2026-06-08",
+     "title": "Portugal – Máquinas para têxteis – Aquisição de máquina de corte digital com leitura de moldes manuais - PRR",
+     "cpv": "42710000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/391240-2026"
+    }
+   ],
+   "first_call": "2026-06-08",
+   "division": "42"
+  },
+  {
+   "unit_id": "m052",
+   "country": "HR",
+   "buyer": "ISTARSKA ŽUPANIJA",
+   "financing_id": "\"Modernizacija strukovnih škola u Puli za tržište rada budućnosti“ - prijava na Poziv IP.4.1.11 – Ulaganje u srednje škole u Puli u tehničkim, industrijskim i strukovnim smjerovima (izravna dodjela) – u okviru Integriranog teritorijalnog programa 2021. – 2027., Prioriteta 4. Pravedna tranzicija.",
+   "programme_codes": [
+    "JTF"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HR:330906-2026",
+     "published": "2026-05-15",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Strukovnu školu Pula",
+     "cpv": "30200000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/330906-2026"
+    },
+    {
+     "notice_ref": "ted:HR:337915-2026",
+     "published": "2026-05-18",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Industrijsko - obrtničku školu Pula",
+     "cpv": "09332000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/337915-2026"
+    },
+    {
+     "notice_ref": "ted:HR:347065-2026",
+     "published": "2026-05-21",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Strukovnu školu Pula",
+     "cpv": "30200000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/347065-2026"
+    },
+    {
+     "notice_ref": "ted:HR:411559-2026",
+     "published": "2026-06-16",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Strukovnu školu Pula",
+     "cpv": "30200000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/411559-2026"
+    },
+    {
+     "notice_ref": "ted:HR:412450-2026",
+     "published": "2026-06-16",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Industrijsko - obrtničku školu Pula",
+     "cpv": "09332000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/412450-2026"
+    },
+    {
+     "notice_ref": "ted:HR:446676-2026",
+     "published": "2026-06-30",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Strukovnu školu Pula",
+     "cpv": "30200000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/446676-2026"
+    },
+    {
+     "notice_ref": "ted:HR:447627-2026",
+     "published": "2026-06-30",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Industrijsko - obrtničku školu Pula",
+     "cpv": "09332000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/447627-2026"
+    },
+    {
+     "notice_ref": "ted:HR:484903-2026",
+     "published": "2026-07-14",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Strukovnu školu Pula",
+     "cpv": "30200000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/484903-2026"
+    },
+    {
+     "notice_ref": "ted:HR:486223-2026",
+     "published": "2026-07-14",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Industrijsko - obrtničku školu Pula",
+     "cpv": "09332000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/486223-2026"
+    },
+    {
+     "notice_ref": "ted:HR:503459-2026",
+     "published": "2026-07-21",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Strukovnu školu Pula",
+     "cpv": "30200000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/503459-2026"
+    },
+    {
+     "notice_ref": "ted:HR:505107-2026",
+     "published": "2026-07-22",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Strukovnu školu Pula",
+     "cpv": "30200000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/505107-2026"
+    },
+    {
+     "notice_ref": "ted:HR:516868-2026",
+     "published": "2026-07-27",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Industrijsko - obrtničku školu Pula",
+     "cpv": "09332000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/516868-2026"
+    },
+    {
+     "notice_ref": "ted:HR:522986-2026",
+     "published": "2026-07-29",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Industrijsko - obrtničku školu Pula",
+     "cpv": "09332000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/522986-2026"
+    },
+    {
+     "notice_ref": "ted:HR:534164-2026",
+     "published": "2026-08-03",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Strukovnu školu Pula",
+     "cpv": "30200000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/534164-2026"
+    },
+    {
+     "notice_ref": "ted:HR:555041-2026",
+     "published": "2026-08-11",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Industrijsko - obrtničku školu Pula",
+     "cpv": "09332000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/555041-2026"
+    },
+    {
+     "notice_ref": "ted:HR:566924-2026",
+     "published": "2026-08-17",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Strukovnu školu Pula",
+     "cpv": "30200000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/566924-2026"
+    },
+    {
+     "notice_ref": "ted:HR:586428-2026",
+     "published": "2026-08-25",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Industrijsko - obrtničku školu Pula",
+     "cpv": "09332000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/586428-2026"
+    },
+    {
+     "notice_ref": "ted:HR:592600-2026",
+     "published": "2026-08-27",
+     "title": "Hrvatska – Školski namještaj – Nabava opreme za Strukovnu školu Pula",
+     "cpv": "30200000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/592600-2026"
+    }
+   ],
+   "first_call": "2026-05-15",
+   "division": "30"
+  },
+  {
+   "unit_id": "m053",
+   "country": "PL",
+   "buyer": "Centrum e-Zdrowia",
+   "financing_id": "Krajowy Planu Odbudowy i Zwiększenia Odporności (KPO) - projekt pn.: e-Zdrowie KPO",
+   "programme_codes": [
+    "EURI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:233686-2026",
+     "published": "2026-04-03",
+     "title": "Polska – Pakiety oprogramowania i systemy informatyczne – Zakup licencji do oprogramowania VMware albo licencji oprogramowania równoważnego.",
+     "cpv": "48000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/233686-2026"
+    }
+   ],
+   "first_call": "2026-04-03",
+   "division": "48"
+  },
+  {
+   "unit_id": "m054",
+   "country": "PL",
+   "buyer": "PKP Polskie Linie Kolejowe S.A.",
+   "financing_id": "Program Fundusze Europejskie na Infrastrukturę, Klimat, Środowisko 2021-2027",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:344897-2026",
+     "published": "2026-05-20",
+     "title": "Polska – Nadzór nad robotami budowlanymi – Zarządzanie i sprawowanie nadzoru nad realizacją zadania inwestycyjnego w ramach projektu pn.:„Prace na linii kolejowej nr 143 na odcinku Wrocław Psie Pole – Wrocław Sołtysowice",
+     "cpv": "71247000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/344897-2026"
+    },
+    {
+     "notice_ref": "ted:PL:404129-2026",
+     "published": "2026-06-12",
+     "title": "Polska – Nadzór nad robotami budowlanymi – Zarządzanie i sprawowanie nadzoru nad realizacją zadania inwestycyjnego w ramach projektu pn.:„Prace na linii kolejowej nr 143 na odcinku Wrocław Psie Pole – Wrocław Sołtysowice",
+     "cpv": "71247000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/404129-2026"
+    },
+    {
+     "notice_ref": "ted:PL:438313-2026",
+     "published": "2026-06-25",
+     "title": "Polska – Nadzór nad robotami budowlanymi – Zarządzanie i sprawowanie nadzoru nad realizacją zadania inwestycyjnego w ramach projektu pn.:„Prace na linii kolejowej nr 143 na odcinku Wrocław Psie Pole – Wrocław Sołtysowice",
+     "cpv": "71247000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/438313-2026"
+    },
+    {
+     "notice_ref": "ted:PL:455951-2026",
+     "published": "2026-07-02",
+     "title": "Polska – Nadzór nad robotami budowlanymi – Zarządzanie i sprawowanie nadzoru nad realizacją zadania inwestycyjnego w ramach projektu pn.:„Prace na linii kolejowej nr 143 na odcinku Wrocław Psie Pole – Wrocław Sołtysowice",
+     "cpv": "71247000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/455951-2026"
+    },
+    {
+     "notice_ref": "ted:PL:489538-2026",
+     "published": "2026-07-15",
+     "title": "Polska – Nadzór nad robotami budowlanymi – Zarządzanie i sprawowanie nadzoru nad realizacją zadania inwestycyjnego w ramach projektu pn.:„Prace na linii kolejowej nr 143 na odcinku Wrocław Psie Pole – Wrocław Sołtysowice",
+     "cpv": "71247000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/489538-2026"
+    },
+    {
+     "notice_ref": "ted:PL:540031-2026",
+     "published": "2026-08-04",
+     "title": "Polska – Nadzór nad robotami budowlanymi – Zarządzanie i sprawowanie nadzoru nad realizacją zadania inwestycyjnego w ramach projektu pn.:„Prace na linii kolejowej nr 143 na odcinku Wrocław Psie Pole – Wrocław Sołtysowice",
+     "cpv": "71247000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/540031-2026"
+    },
+    {
+     "notice_ref": "ted:PL:563224-2026",
+     "published": "2026-08-13",
+     "title": "Polska – Nadzór nad robotami budowlanymi – Zarządzanie i sprawowanie nadzoru nad realizacją zadania inwestycyjnego w ramach projektu pn.:„Prace na linii kolejowej nr 143 na odcinku Wrocław Psie Pole – Wrocław Sołtysowice",
+     "cpv": "71247000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/563224-2026"
+    }
+   ],
+   "first_call": "2026-05-20",
+   "division": "71"
+  },
+  {
+   "unit_id": "m055",
+   "country": "LV",
+   "buyer": "UTILITAS WIND SIA",
+   "financing_id": "ID: 2023-2-EU-W-M-23-ULP-RES WP",
+   "programme_codes": [
+    "CEF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:LV:73521-2026",
+     "published": "2026-02-02",
+     "title": "Latvija – Celtniecības darbi – Balance of Plant (BoP) Works Latvia-Estonia Cross-Border ULP-RES Onshore Wind Park Development project.",
+     "cpv": "45000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/73521-2026"
+    },
+    {
+     "notice_ref": "ted:LV:79110-2026",
+     "published": "2026-02-03",
+     "title": "Latvija – Celtniecības darbi – Balance of Plant (BoP) Works Latvia-Estonia Cross-Border ULP-RES Onshore Wind Park Development project.",
+     "cpv": "45000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/79110-2026"
+    }
+   ],
+   "first_call": "2026-02-02",
+   "division": "45"
+  },
+  {
+   "unit_id": "m056",
+   "country": "PL",
+   "buyer": "SZPITAL UNIWERSYTECKI W KRAKOWIE",
+   "financing_id": "Zamówienie realizowane jest w ramach projektu pn. „Doposażenie Szpitala Uniwersyteckiego w Krakowie w specjalistyczny sprzęt medyczny, w tym diagnostyczny służący ambulatoryjnej opiece specjalistycznej (AOS) w celu poprawy dostępu do opieki zdrowotnej mieszkańcom Małopolski i województw ościennych” w ramach działania FENX.06.01 System ochrony zdrowia, priorytet FENX.06 Zdrowie z Programu Fundusze Europejskie na Infrastrukturę, Klimat, Środowisko 2021-2027.",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:344091-2026",
+     "published": "2026-05-20",
+     "title": "Polska – Aparaty ultrasonograficzne – DFP.271.98.2026.LS - Aparatura do diagnostyki obrazowej ujęta w projekcie pn. „Doposażenie Szpitala Uniwersyteckiego w Krakowie w specjalistyczny sprzęt medyczny, w tym diagnostyczny służący ambulatoryjnej opiece specjalistycznej (AOS) w celu poprawy dostępu do opieki zdrowotnej mieszkańcom Małopolski i województw ościennych\" – dostawa wyposażenia z instalacją, uruchomieniem i szkoleniem personelu",
+     "cpv": "33111400",
+     "url": "https://ted.europa.eu/en/notice/-/detail/344091-2026"
+    },
+    {
+     "notice_ref": "ted:PL:411492-2026",
+     "published": "2026-06-16",
+     "title": "Polska – Aparaty ultrasonograficzne – DFP.271.98.2026.LS - Aparatura do diagnostyki obrazowej ujęta w projekcie pn. „Doposażenie Szpitala Uniwersyteckiego w Krakowie w specjalistyczny sprzęt medyczny, w tym diagnostyczny służący ambulatoryjnej opiece specjalistycznej (AOS) w celu poprawy dostępu do opieki zdrowotnej mieszkańcom Małopolski i województw ościennych\" – dostawa wyposażenia z instalacją, uruchomieniem i szkoleniem personelu",
+     "cpv": "33111400",
+     "url": "https://ted.europa.eu/en/notice/-/detail/411492-2026"
+    }
+   ],
+   "first_call": "2026-05-20",
+   "division": "33"
+  },
+  {
+   "unit_id": "m057",
+   "country": "PL",
+   "buyer": "Śląski Uniwersytet Medyczny w Katowicach",
+   "financing_id": "Przedmiot zamówienia jest realizowany w ramach Umowy nr KPOD.07.05-IP.10-0019/24/KPO/1204/2025/96 o objęcie wsparciem ze środków Planu rozwojowego Przedsięwzięcia pn. Budowa, modernizacja i wyposażenie obiektów dydaktycznych w związku ze zwiększeniem limitów przyjęć na studia medyczne w Śląskim Uniwersytecie Medycznym w Katowicach, będącego elementem Inwestycji D2.1.1 pn. „Inwestycje związane z modernizacją i doposażeniem obiektów dydaktycznych w związku ze zwiększeniem limitów przyjęć na studia medyczne\" realizowanego w ramach Krajowego Planu Odbudowy i Zwiększania Odporności - komponentu D „Efektywność, dostępność i jakość systemu ochrony zdrowia\".",
+   "programme_codes": [
+    "EURI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:352278-2026",
+     "published": "2026-05-22",
+     "title": "Polska – Pakiety oprogramowania i systemy informatyczne – Dostawa symulatorów medycznych dla Śląskiego Uniwersytetu Medycznego w Katowicach",
+     "cpv": "30213100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/352278-2026"
+    }
+   ],
+   "first_call": "2026-05-22",
+   "division": "30"
+  },
+  {
+   "unit_id": "m058",
+   "country": "PL",
+   "buyer": "Izba Administracji Skarbowej w Krakowie",
+   "financing_id": "Projekt pn. „Bezinwazyjna kontrola dla bezpieczeństwa granicy zewnętrznej i realizacji polityk Unii Europejskiej”, nr projektu 101181576 — PL-BCP-CCEI23, w ramach Instrumentu Wsparcia Finansowego na rzecz sprzętu do kontroli celnej CCEI (Customs Control Equipment Instrument) – CCEI 2 (WP4)",
+   "programme_codes": [
+    "CCEI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:361820-2026",
+     "published": "2026-05-27",
+     "title": "Polska – Rentgenowskie urządzenia przeglądowe – Dostawa, montaż oraz uruchomienie skanera do kontroli bagaży podręcznych metodą rentgenowskiej tomografii komputerowej (TK)",
+     "cpv": "38582000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/361820-2026"
+    },
+    {
+     "notice_ref": "ted:PL:437536-2026",
+     "published": "2026-06-25",
+     "title": "Polska – Rentgenowskie urządzenia przeglądowe – Dostawa, montaż oraz uruchomienie skanera do kontroli bagaży podręcznych metodą rentgenowskiej tomografii komputerowej (TK)",
+     "cpv": "38582000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/437536-2026"
+    }
+   ],
+   "first_call": "2026-05-27",
+   "division": "38"
+  },
+  {
+   "unit_id": "m059",
+   "country": "PL",
+   "buyer": "Zakład Gospodarki Komunalno-Mieszkaniowej w Kunowie",
+   "financing_id": "Program jest finansowany ze środków Krajowego Planu Odbudowy i Zwiększania Odporności oraz Unii Europejskiej - NextGenerationEU",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:373771-2026",
+     "published": "2026-06-01",
+     "title": "Polska – Serwery – Dostawa sprzętu i oprogramowania oraz realizacja usług w ramach zadania pn.: „Wdrożenie cyberbezpieczeństwa IT oraz OT w Zakładzie Gospodarki Komunalno-Mieszkaniowej w Kunowie”",
+     "cpv": "31122000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/373771-2026"
+    }
+   ],
+   "first_call": "2026-06-01",
+   "division": "31"
+  },
+  {
+   "unit_id": "m060",
+   "country": "PL",
+   "buyer": "Katowickie Centrum Onkologii",
+   "financing_id": "KPOD.07.03-IP.10-001/25",
+   "programme_codes": [
+    "EURI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:379244-2026",
+     "published": "2026-06-03",
+     "title": "Polska – Pakiety oprogramowania medycznego – Aktualizacja LSI wraz z bazą ORACLE (dostawa, instalacja, konfiguracja, wsparcie na okres 36 miesięcy)",
+     "cpv": "48000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/379244-2026"
+    },
+    {
+     "notice_ref": "ted:PL:407350-2026",
+     "published": "2026-06-15",
+     "title": "Polska – Pakiety oprogramowania medycznego – Aktualizacja LSI wraz z bazą ORACLE (dostawa, instalacja, konfiguracja, wsparcie na okres 36 miesięcy)",
+     "cpv": "48000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/407350-2026"
+    },
+    {
+     "notice_ref": "ted:PL:411586-2026",
+     "published": "2026-06-16",
+     "title": "Polska – Pakiety oprogramowania medycznego – Aktualizacja LSI wraz z bazą ORACLE (dostawa, instalacja, konfiguracja, wsparcie na okres 36 miesięcy)",
+     "cpv": "48000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/411586-2026"
+    },
+    {
+     "notice_ref": "ted:PL:422814-2026",
+     "published": "2026-06-19",
+     "title": "Polska – Pakiety oprogramowania medycznego – Aktualizacja LSI wraz z bazą ORACLE (dostawa, instalacja, konfiguracja, wsparcie na okres 36 miesięcy)",
+     "cpv": "48000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/422814-2026"
+    }
+   ],
+   "first_call": "2026-06-03",
+   "division": "48"
+  },
+  {
+   "unit_id": "m061",
+   "country": "PL",
+   "buyer": "Narodowy Fundusz Zdrowia Centrala",
+   "financing_id": "FERS.04.15-IP.07-0003/23, FERS.01.13-IP.07-001/23",
+   "programme_codes": [
+    "ESF_PLUS"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:280773-2026",
+     "published": "2026-04-24",
+     "title": "Polska – Usługi w zakresie projektowania stron WWW – Rozbudowa o nowe funkcjonalności i zasilanie o nowe treści portalu koordynowana.nfz.gov.pl oraz platformy HEALTH KNOWLEDGE TRANSFER HUB oraz utworzenie narzędzia do oceny dojrzałości OK i utworzenie/ rozbudowa platformy e-learningowej”.",
+     "cpv": "72413000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/280773-2026"
+    },
+    {
+     "notice_ref": "ted:PL:343817-2026",
+     "published": "2026-05-20",
+     "title": "Polska – Usługi w zakresie projektowania stron WWW – Rozbudowa o nowe funkcjonalności i zasilanie o nowe treści portalu koordynowana.nfz.gov.pl oraz platformy HEALTH KNOWLEDGE TRANSFER HUB oraz utworzenie narzędzia do oceny dojrzałości OK i utworzenie/ rozbudowa platformy e-learningowej”.",
+     "cpv": "72413000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/343817-2026"
+    },
+    {
+     "notice_ref": "ted:PL:404085-2026",
+     "published": "2026-06-12",
+     "title": "Polska – Usługi w zakresie projektowania stron WWW – Rozbudowa o nowe funkcjonalności i zasilanie o nowe treści portalu koordynowana.nfz.gov.pl oraz platformy HEALTH KNOWLEDGE TRANSFER HUB oraz utworzenie narzędzia do oceny dojrzałości OK i utworzenie/ rozbudowa platformy e-learningowej”.",
+     "cpv": "72413000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/404085-2026"
+    },
+    {
+     "notice_ref": "ted:PL:431224-2026",
+     "published": "2026-06-24",
+     "title": "Polska – Usługi w zakresie projektowania stron WWW – Rozbudowa o nowe funkcjonalności i zasilanie o nowe treści portalu koordynowana.nfz.gov.pl oraz platformy HEALTH KNOWLEDGE TRANSFER HUB oraz utworzenie narzędzia do oceny dojrzałości OK i utworzenie/ rozbudowa platformy e-learningowej”.",
+     "cpv": "72413000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/431224-2026"
+    }
+   ],
+   "first_call": "2026-04-24",
+   "division": "72"
+  },
+  {
+   "unit_id": "m062",
+   "country": "IE",
+   "buyer": "Office of the Revenue Commissioners_366",
+   "financing_id": "CCEI Programme",
+   "programme_codes": [
+    "CCEI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:IE:402096-2026",
+     "published": "2026-06-11",
+     "title": "Ireland – Detection and analysis apparatus – Request for Tenders for the provision of four IMS Trace Detection Systems",
+     "cpv": "33114000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/402096-2026"
+    }
+   ],
+   "first_call": "2026-06-11",
+   "division": "33"
+  },
+  {
+   "unit_id": "m063",
+   "country": "PL",
+   "buyer": "Miasto Siedlce",
+   "financing_id": "„Modernizacja IT w administracji i edukacji Miasta Siedlce”, Pożyczka na cyfryzację, umowa nr TC26-01224 ze środków Krajowego Planu Odbudowy i Zwiększania Odporności w ramach Inwestycji C4.1.1. Wsparcie dla zaawansowanej transformacji cyfrowej",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:408693-2026",
+     "published": "2026-06-15",
+     "title": "Polska – Urządzenia sieciowe – Dostawa i wdrożenie systemu SIEM wraz z dostawą urządzeń aktywnych sieci komputerowej urzędu oraz sieci miejskiej z usługą konfiguracji i wsparcia",
+     "cpv": "32413100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/408693-2026"
+    },
+    {
+     "notice_ref": "ted:PL:425169-2026",
+     "published": "2026-06-22",
+     "title": "Polska – Urządzenia sieciowe – Dostawa i wdrożenie systemu SIEM wraz z dostawą urządzeń aktywnych sieci komputerowej urzędu oraz sieci miejskiej z usługą konfiguracji i wsparcia",
+     "cpv": "32413100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/425169-2026"
+    }
+   ],
+   "first_call": "2026-06-15",
+   "division": "32"
+  },
+  {
+   "unit_id": "m064",
+   "country": "PL",
+   "buyer": "Górnośląskie Towarzystwo Lotnicze S.A.",
+   "financing_id": "Instrument „Łącząc Europę” (CEF) 2021-2027 w sektorze transportu – CEF Transport 2024",
+   "programme_codes": [
+    "CEF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:410827-2026",
+     "published": "2026-06-16",
+     "title": "Polska – Roboty instalacyjne elektryczne – Wybór Wykonawcy zadania pn.: „Budowa punktów ładowania pojazdów elektrycznych i punktów do zasilania statków powietrznych energią z sieci (400Hz) wraz z infrastrukturą towarzyszącą\" w formule projektuj i buduj",
+     "cpv": "31158000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/410827-2026"
+    },
+    {
+     "notice_ref": "ted:PL:518872-2026",
+     "published": "2026-07-27",
+     "title": "Polska – Roboty instalacyjne elektryczne – Wybór Wykonawcy zadania pn.: „Budowa punktów ładowania pojazdów elektrycznych i punktów do zasilania statków powietrznych energią z sieci (400Hz) wraz z infrastrukturą towarzyszącą\" w formule projektuj i buduj",
+     "cpv": "31158000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/518872-2026"
+    },
+    {
+     "notice_ref": "ted:PL:547026-2026",
+     "published": "2026-08-06",
+     "title": "Polska – Roboty instalacyjne elektryczne – Wybór Wykonawcy zadania pn.: „Budowa punktów ładowania pojazdów elektrycznych i punktów do zasilania statków powietrznych energią z sieci (400Hz) wraz z infrastrukturą towarzyszącą\" w formule projektuj i buduj",
+     "cpv": "31158000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/547026-2026"
+    }
+   ],
+   "first_call": "2026-06-16",
+   "division": "31"
+  },
+  {
+   "unit_id": "m065",
+   "country": "PL",
+   "buyer": "Politechnika Śląska",
+   "financing_id": "Przedmiot zamówienia realizowany będzie w ramach projektu »Śląskie Międzywydziałowe Laboratorium Technologii Lotniczych« nr FESL.01.01-IZ.01-073C/23, realizowanego w ramach Programu Fundusze Europejskie dla Śląskiego 2021–2027, Priorytet FESL.01 Fundusze Europejskie na inteligentny rozwój, Działanie FESL.01.01 B+R- organizacje badawcze.",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:425214-2026",
+     "published": "2026-06-22",
+     "title": "Polska – Badawcze, testowe i naukowe symulatory techniczne – Dostawa stanowiska do badań interakcji zachodzących podczas realizacji zadań lotniczych w środowisku symulacyjnym. Znak sprawy: DZPZ.282.50.2026.HP",
+     "cpv": "34741400",
+     "url": "https://ted.europa.eu/en/notice/-/detail/425214-2026"
+    },
+    {
+     "notice_ref": "ted:PL:485299-2026",
+     "published": "2026-07-14",
+     "title": "Polska – Badawcze, testowe i naukowe symulatory techniczne – Dostawa stanowiska do badań interakcji zachodzących podczas realizacji zadań lotniczych w środowisku symulacyjnym. Znak sprawy: DZPZ.282.50.2026.HP",
+     "cpv": "34741400",
+     "url": "https://ted.europa.eu/en/notice/-/detail/485299-2026"
+    }
+   ],
+   "first_call": "2026-06-22",
+   "division": "34"
+  },
+  {
+   "unit_id": "m066",
+   "country": "PL",
+   "buyer": "Samodzielny Publiczny Wojewódzki Szpital Zespolony w Szczecinie",
+   "financing_id": "zgodnie z wnioskiem nr KPOD.07.03-IP.10-0205/25 w ramach Krajowego Planu Odbudowy i Zwiększania Odporności.",
+   "programme_codes": [
+    "EURI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:443252-2026",
+     "published": "2026-06-29",
+     "title": "Polska – Języki programowania i narzędzia – Zakup narzędzi i systemów wykorzystujących algorytmy AI, służących optymalizacji procesów szpitalnych oraz organizacji pracy personelu medycznego lub niemedycznego wraz z wdrożeniem i Integracją z systemem PUI, P1 (EDM) w SPWSZ w Szczecinie",
+     "cpv": "48980000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/443252-2026"
+    }
+   ],
+   "first_call": "2026-06-29",
+   "division": "48"
+  },
+  {
+   "unit_id": "m067",
+   "country": "PL",
+   "buyer": "Samodzielny Publiczny Specjalistyczny Szpital Zachodni im. św. Jana Pawła II w Grodzisku Mazowieckim",
+   "financing_id": "Zamówienie jest współfinansowane ze środków Unii Europejskiej w ramach zawartej umowy nr 07OW/8059/I/2024 o powierzenie grantu w ramach projektu grantowego nr FENX.06.01-IP.03-0001/23 pod nazwą „Wsparcie podstawowej opieki zdrowotnej (POZ)” realizowanego w ramach programu Fundusze Europejskie na Infrastrukturę, Klimat, Środowisko 2021-2027, współfinansowanego ze środków Europejskiego Funduszu Rozwoju Regionalnego.",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:446035-2026",
+     "published": "2026-06-30",
+     "title": "Polska – Urządzenia medyczne – Dostawa sprzętu medycznego dla Szpitala Zachodniego w Grodzisku Mazowieckim",
+     "cpv": "33100000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/446035-2026"
+    }
+   ],
+   "first_call": "2026-06-30",
+   "division": "33"
+  },
+  {
+   "unit_id": "m068",
+   "country": "SK",
+   "buyer": "Ministerstvo vnútra Slovenskej republiky",
+   "financing_id": "Program Slovensko",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:SK:447398-2026",
+     "published": "2026-06-30",
+     "title": "Slovakia – Ambulances – Sanitné vozidlá ambulancie HaZZ_opakované 2",
+     "cpv": "34114121",
+     "url": "https://ted.europa.eu/en/notice/-/detail/447398-2026"
+    },
+    {
+     "notice_ref": "ted:SK:538397-2026",
+     "published": "2026-08-04",
+     "title": "Slovakia – Ambulances – Sanitné vozidlá ambulancie HaZZ_opakované 2",
+     "cpv": "34114121",
+     "url": "https://ted.europa.eu/en/notice/-/detail/538397-2026"
+    }
+   ],
+   "first_call": "2026-06-30",
+   "division": "34"
+  },
+  {
+   "unit_id": "m069",
+   "country": "PL",
+   "buyer": "Polskie Porty Lotnicze Spółka Akcyjna",
+   "financing_id": "101260830 — 24-PL-TC-AFIF_PL_AIRPORTS",
+   "programme_codes": [
+    "HORIZONEU"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:456733-2026",
+     "published": "2026-07-02",
+     "title": "Polska – Roboty budowlane w zakresie lotnisk, pasów startowych i placów manewrowych – Rozbudowa płyty PPS-5C wraz z wyburzeniami i budową bramy nr 14 Lotniska Chopina w Warszawie",
+     "cpv": "45235000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/456733-2026"
+    },
+    {
+     "notice_ref": "ted:PL:464525-2026",
+     "published": "2026-07-06",
+     "title": "Polska – Roboty budowlane w zakresie lotnisk, pasów startowych i placów manewrowych – Rozbudowa płyty PPS-5C wraz z wyburzeniami i budową bramy nr 14 Lotniska Chopina w Warszawie",
+     "cpv": "45235000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/464525-2026"
+    },
+    {
+     "notice_ref": "ted:PL:518201-2026",
+     "published": "2026-07-27",
+     "title": "Polska – Roboty budowlane w zakresie lotnisk, pasów startowych i placów manewrowych – Rozbudowa płyty PPS-5C wraz z wyburzeniami i budową bramy nr 14 Lotniska Chopina w Warszawie",
+     "cpv": "45235000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/518201-2026"
+    },
+    {
+     "notice_ref": "ted:PL:558103-2026",
+     "published": "2026-08-12",
+     "title": "Polska – Roboty budowlane w zakresie lotnisk, pasów startowych i placów manewrowych – Rozbudowa płyty PPS-5C wraz z wyburzeniami i budową bramy nr 14 Lotniska Chopina w Warszawie",
+     "cpv": "45235000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/558103-2026"
+    },
+    {
+     "notice_ref": "ted:PL:589319-2026",
+     "published": "2026-08-26",
+     "title": "Polska – Roboty budowlane w zakresie lotnisk, pasów startowych i placów manewrowych – Rozbudowa płyty PPS-5C wraz z wyburzeniami i budową bramy nr 14 Lotniska Chopina w Warszawie",
+     "cpv": "45235000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/589319-2026"
+    },
+    {
+     "notice_ref": "ted:PL:614279-2026",
+     "published": "2026-09-07",
+     "title": "Polska – Roboty budowlane w zakresie lotnisk, pasów startowych i placów manewrowych – Rozbudowa płyty PPS-5C wraz z wyburzeniami i budową bramy nr 14 Lotniska Chopina w Warszawie",
+     "cpv": "45235000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/614279-2026"
+    }
+   ],
+   "first_call": "2026-07-02",
+   "division": "45"
+  },
+  {
+   "unit_id": "m070",
+   "country": "BG",
+   "buyer": "ОБЩИНА ШУМЕН",
+   "financing_id": "BG16FFPR003-2.006-0064-С01",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:BG:468192-2026",
+     "published": "2026-07-07",
+     "title": "Bulgaria – Road construction works – ,,ИНЖЕНЕРИНГ ЗА СОЦИАЛИЗИРАНЕ И РЕМОНТИРАНЕ НА ИНФРАСТРУКТУРАТА И МАРШРУТА ДО ПЕЩЕРА “БИСЕРНА”\"",
+     "cpv": "45233120",
+     "url": "https://ted.europa.eu/en/notice/-/detail/468192-2026"
+    }
+   ],
+   "first_call": "2026-07-07",
+   "division": "45"
+  },
+  {
+   "unit_id": "m071",
+   "country": "HR",
+   "buyer": "HRVATSKA AKADEMSKA I ISTRAŽIVAČKA MREŽA CARNet",
+   "financing_id": "https://www.carnet.hr/projekt/e-sveucilista/",
+   "programme_codes": [
+    "EURI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HR:483076-2026",
+     "published": "2026-07-13",
+     "title": "Hrvatska – Računalna oprema – Nabava opreme i namještaja za pokazne laboratorije",
+     "cpv": "30230000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/483076-2026"
+    },
+    {
+     "notice_ref": "ted:HR:523605-2026",
+     "published": "2026-07-29",
+     "title": "Hrvatska – Računalna oprema – Nabava opreme i namještaja za pokazne laboratorije",
+     "cpv": "30230000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/523605-2026"
+    },
+    {
+     "notice_ref": "ted:HR:547447-2026",
+     "published": "2026-08-07",
+     "title": "Hrvatska – Računalna oprema – Nabava opreme i namještaja za pokazne laboratorije",
+     "cpv": "30230000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/547447-2026"
+    },
+    {
+     "notice_ref": "ted:HR:565561-2026",
+     "published": "2026-08-14",
+     "title": "Hrvatska – Računalna oprema – Nabava opreme i namještaja za pokazne laboratorije",
+     "cpv": "30230000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/565561-2026"
+    }
+   ],
+   "first_call": "2026-07-13",
+   "division": "30"
+  },
+  {
+   "unit_id": "m072",
+   "country": "HR",
+   "buyer": "Kineziološki fakultet u Splitu",
+   "financing_id": "NPOO C3.2.R1-I1",
+   "programme_codes": [
+    "RRF"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HR:508406-2026",
+     "published": "2026-07-22",
+     "title": "Hrvatska – Dijagnostički uređaji – Dijagnostički i mijerni uređaji",
+     "cpv": "33120000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/508406-2026"
+    }
+   ],
+   "first_call": "2026-07-22",
+   "division": "33"
+  },
+  {
+   "unit_id": "m073",
+   "country": "PL",
+   "buyer": "Warszawski Uniwersytet Medyczny",
+   "financing_id": "Z uwagi na charakter zamówienia (sukcesywne dostawy materiałów i akcesoriów laboratoryjnych, w zależności od potrzeb, w okresie 12 miesięcy) przedmiot zamówienia w części może być realizowany w ramach projektów współfinansowanych ze środków Unii Europejskiej.",
+   "programme_codes": [],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:508571-2026",
+     "published": "2026-07-23",
+     "title": "Polska – Sprzęt laboratoryjny, optyczny i precyzyjny (z wyjątkiem szklanego) – Sukcesywna dostawa materiałów i akcesoriów laboratoryjnych, w podziale na pakiety",
+     "cpv": "33192500",
+     "url": "https://ted.europa.eu/en/notice/-/detail/508571-2026"
+    },
+    {
+     "notice_ref": "ted:PL:562930-2026",
+     "published": "2026-08-13",
+     "title": "Polska – Sprzęt laboratoryjny, optyczny i precyzyjny (z wyjątkiem szklanego) – Sukcesywna dostawa materiałów i akcesoriów laboratoryjnych, w podziale na pakiety",
+     "cpv": "33192500",
+     "url": "https://ted.europa.eu/en/notice/-/detail/562930-2026"
+    },
+    {
+     "notice_ref": "ted:PL:578427-2026",
+     "published": "2026-08-21",
+     "title": "Polska – Sprzęt laboratoryjny, optyczny i precyzyjny (z wyjątkiem szklanego) – Sukcesywna dostawa materiałów i akcesoriów laboratoryjnych, w podziale na pakiety",
+     "cpv": "33192500",
+     "url": "https://ted.europa.eu/en/notice/-/detail/578427-2026"
+    }
+   ],
+   "first_call": "2026-07-23",
+   "division": "33"
+  },
+  {
+   "unit_id": "m074",
+   "country": "EL",
+   "buyer": "ΔΗΜΟΣ ΗΛΙΟΥΠΟΛΗΣ",
+   "financing_id": "Α/Α ΠΡΟΣΚΛΗΣΗΣ ΟΠΣ 241",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:EL:536358-2026",
+     "published": "2026-08-03",
+     "title": "Greece – Portable computers – Δράσεις Ψηφιακού Μετασχηματισμού του Δήμου Ηλιούπολης",
+     "cpv": "30213000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/536358-2026"
+    }
+   ],
+   "first_call": "2026-08-03",
+   "division": "30"
+  },
+  {
+   "unit_id": "m075",
+   "country": "PL",
+   "buyer": "Główny Urząd Geodezji i Kartografii",
+   "financing_id": "FERC.02.01",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:552952-2026",
+     "published": "2026-08-10",
+     "title": "Polska – Usługi analizy danych – Opracowanie i weryfikacja integracji zasobów pzgik – utworzenie bazy danych w zakresie EGiB, BDOT500 i GESUT (ZAKRES IV)",
+     "cpv": "72310000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/552952-2026"
+    }
+   ],
+   "first_call": "2026-08-10",
+   "division": "72"
+  },
+  {
+   "unit_id": "m076",
+   "country": "SK",
+   "buyer": "Obec Plavecký Štvrtok",
+   "financing_id": "NFP401402B261",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:SK:583707-2026",
+     "published": "2026-08-24",
+     "title": "Slovakia – Construction work for school buildings – Novostavba SMART základnej školy v záujme inkluzívneho vzdelávania v Plaveckom Štvrtku",
+     "cpv": "45000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/583707-2026"
+    },
+    {
+     "notice_ref": "ted:SK:652182-2026",
+     "published": "2026-09-22",
+     "title": "Slovakia – Construction work for school buildings – Novostavba SMART základnej školy v záujme inkluzívneho vzdelávania v Plaveckom Štvrtku",
+     "cpv": "45000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/652182-2026"
+    },
+    {
+     "notice_ref": "ted:SK:660551-2026",
+     "published": "2026-09-25",
+     "title": "Slovakia – Construction work for school buildings – Novostavba SMART základnej školy v záujme inkluzívneho vzdelávania v Plaveckom Štvrtku",
+     "cpv": "45000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/660551-2026"
+    },
+    {
+     "notice_ref": "ted:SK:688698-2026",
+     "published": "2026-10-06",
+     "title": "Slovakia – Construction work for school buildings – Novostavba SMART základnej školy v záujme inkluzívneho vzdelávania v Plaveckom Štvrtku",
+     "cpv": "45000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/688698-2026"
+    },
+    {
+     "notice_ref": "ted:SK:717738-2026",
+     "published": "2026-10-16",
+     "title": "Slovakia – Construction work for school buildings – Novostavba SMART základnej školy v záujme inkluzívneho vzdelávania v Plaveckom Štvrtku",
+     "cpv": "45000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/717738-2026"
+    },
+    {
+     "notice_ref": "ted:SK:742455-2026",
+     "published": "2026-10-27",
+     "title": "Slovakia – Construction work for school buildings – Novostavba SMART základnej školy v záujme inkluzívneho vzdelávania v Plaveckom Štvrtku",
+     "cpv": "45000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/742455-2026"
+    },
+    {
+     "notice_ref": "ted:SK:749762-2026",
+     "published": "2026-10-29",
+     "title": "Slovakia – Construction work for school buildings – Novostavba SMART základnej školy v záujme inkluzívneho vzdelávania v Plaveckom Štvrtku",
+     "cpv": "45000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/749762-2026"
+    }
+   ],
+   "first_call": "2026-08-24",
+   "division": "45"
+  },
+  {
+   "unit_id": "m077",
+   "country": "PL",
+   "buyer": "Wojewódzki Szpital Specjalistyczny im. Św. Jadwigi w Opolu",
+   "financing_id": "Zamawiający informuję, że środki przeznaczone na sfinansowanie wynagrodzenia wykonawcy z tytułu realizacji przedmiotu niniejszej umowy, otrzymał poprzez dofinansowanie w formie dotacji otrzymanych na mocy umowy nr U-30063/2026/00/354/2026/339 w ramach Projektu grantowego nr FENX.06.01-IP.03-0007/24 pod nazwą „Wsparcie infrastrukturalne Centrów Zdrowia Psychicznego dla dorosłych oraz ośrodków / zespołów środowiskowej opieki psychologicznej i psychoterapeutycznej (I poziom referencyjny)”, realizowanego w ramach Programu Fundusze Europejskie na Infrastrukturę, Klimat, Środowisko 2021-2027, współfinansowanego za środków Europejskiego Funduszu Rozwoju Regionalnego, realizowanego na podstawie Decyzji o dofinansowaniu Projektu nr: FENX.06.01-IP.03-0007/24-00 podjętej przez Ministra Zdrowia w dniu 28 lutego 2025 r.",
+   "programme_codes": [
+    "LIFE_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:595720-2026",
+     "published": "2026-08-28",
+     "title": "Polska – Pakiety oprogramowania i systemy informatyczne – Zakup, dostawa i wdrożenie w zakresie digitalizacji i cyfryzacji dokumentacji medycznej wraz ze sprzętem komputerowym, dostawa komputerów, dostawa serwerów i macierzy",
+     "cpv": "30213200",
+     "url": "https://ted.europa.eu/en/notice/-/detail/595720-2026"
+    },
+    {
+     "notice_ref": "ted:PL:616979-2026",
+     "published": "2026-09-08",
+     "title": "Polska – Pakiety oprogramowania i systemy informatyczne – Zakup, dostawa i wdrożenie w zakresie digitalizacji i cyfryzacji dokumentacji medycznej wraz ze sprzętem komputerowym, dostawa komputerów, dostawa serwerów i macierzy",
+     "cpv": "30213200",
+     "url": "https://ted.europa.eu/en/notice/-/detail/616979-2026"
+    }
+   ],
+   "first_call": "2026-08-28",
+   "division": "30"
+  },
+  {
+   "unit_id": "m078",
+   "country": "PL",
+   "buyer": "Centrum e-Zdrowia",
+   "financing_id": "Krajowy Planu Odbudowy i Zwiększenia Odporności (KPO) - projekt pn.: e-Zdrowie KPO.",
+   "programme_codes": [
+    "EURI"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:609398-2026",
+     "published": "2026-09-04",
+     "title": "Polska – Pakiety oprogramowania do zabezpieczania danych – Dostawa licencji do systemu kont uprzywilejowanych PAM",
+     "cpv": "48732000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/609398-2026"
+    }
+   ],
+   "first_call": "2026-09-04",
+   "division": "48"
+  },
+  {
+   "unit_id": "m079",
+   "country": "SK",
+   "buyer": "SLOVENSKÝ VODOHOSPODÁRSKY PODNIK, štátny podnik",
+   "financing_id": "LIFE Living Rivers",
+   "programme_codes": [
+    "LIFE_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:SK:620657-2026",
+     "published": "2026-09-09",
+     "title": "Slovakia – Excavating machinery – Nákup 7 ks kráčajúcich rýpadiel",
+     "cpv": "43262000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/620657-2026"
+    },
+    {
+     "notice_ref": "ted:SK:700765-2026",
+     "published": "2026-10-12",
+     "title": "Slovakia – Excavating machinery – Nákup 7 ks kráčajúcich rýpadiel",
+     "cpv": "43262000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/700765-2026"
+    },
+    {
+     "notice_ref": "ted:SK:742556-2026",
+     "published": "2026-10-27",
+     "title": "Slovakia – Excavating machinery – Nákup 7 ks kráčajúcich rýpadiel",
+     "cpv": "43262000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/742556-2026"
+    },
+    {
+     "notice_ref": "ted:SK:821763-2026",
+     "published": "2026-11-26",
+     "title": "Slovakia – Excavating machinery – Nákup 7 ks kráčajúcich rýpadiel",
+     "cpv": "43262000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/821763-2026"
+    }
+   ],
+   "first_call": "2026-09-09",
+   "division": "43"
+  },
+  {
+   "unit_id": "m080",
+   "country": "PL",
+   "buyer": "Zarząd Transportu Miejskiego w Kielcach",
+   "financing_id": "Fundusze Europejskie dla Polski Wschodniej 2021-2027 na podstawie Umowy Nr FEPW.03.01-IP.01-0004/25-00",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:676546-2026",
+     "published": "2026-10-01",
+     "title": "Polska – Autobusy transportu publicznego – „Zakup autobusów o napędzie elektrycznym wraz z budową niezbędnej infrastruktury oraz samochodów elektrycznych do nadzoru nad funkcjonowaniem komunikacji publicznej – zakup 20 szt. autobusów elektrycznych wraz z infrastrukturą ładowania”",
+     "cpv": "31158000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/676546-2026"
+    },
+    {
+     "notice_ref": "ted:PL:765720-2026",
+     "published": "2026-11-04",
+     "title": "Polska – Autobusy transportu publicznego – „Zakup autobusów o napędzie elektrycznym wraz z budową niezbędnej infrastruktury oraz samochodów elektrycznych do nadzoru nad funkcjonowaniem komunikacji publicznej – zakup 20 szt. autobusów elektrycznych wraz z infrastrukturą ładowania”",
+     "cpv": "31158000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/765720-2026"
+    },
+    {
+     "notice_ref": "ted:PL:801606-2026",
+     "published": "2026-11-18",
+     "title": "Polska – Autobusy transportu publicznego – „Zakup autobusów o napędzie elektrycznym wraz z budową niezbędnej infrastruktury oraz samochodów elektrycznych do nadzoru nad funkcjonowaniem komunikacji publicznej – zakup 20 szt. autobusów elektrycznych wraz z infrastrukturą ładowania”",
+     "cpv": "31158000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/801606-2026"
+    }
+   ],
+   "first_call": "2026-10-01",
+   "division": "31"
+  },
+  {
+   "unit_id": "m081",
+   "country": "IT",
+   "buyer": "Comune di Martina Franca",
+   "financing_id": "2021IT16FFPR002",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:IT:676339-2026",
+     "published": "2026-10-01",
+     "title": "Italia – Programmazione di software e servizi di consulenza – Procedura aperta ai sensi dell'art. 71 del D.Lgs. n. 36/2023, con facoltà di inversione procedimentale art. 107, co. 3 del D. Lgs. n. 36/2023 con applicazione del criterio dell'offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo, per l'affidamento del servizio integrato di sviluppo software di Intelligenza Artificiale, orchestrazione dei processi (BPM)",
+     "cpv": "72200000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/676339-2026"
+    }
+   ],
+   "first_call": "2026-10-01",
+   "division": "72"
+  },
+  {
+   "unit_id": "m082",
+   "country": "IT",
+   "buyer": "ENEA",
+   "financing_id": "IPCEI EUBATIN",
+   "programme_codes": [
+    "RRF"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:IT:708179-2026",
+     "published": "2026-10-14",
+     "title": "Italia – Diffrattografi – TERIN 566 - Diffrattometro a raggi X",
+     "cpv": "38530000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/708179-2026"
+    }
+   ],
+   "first_call": "2026-10-14",
+   "division": "38"
+  },
+  {
+   "unit_id": "m083",
+   "country": "PL",
+   "buyer": "Miasto Siedlce",
+   "financing_id": "Projekt pn. „Zeroemisyjny tabor autobusowy w Siedlcach – etap IV, Priorytet III Fundusze Europejskie na rozwój mobilności miejskiej na Mazowszu, Działanie 3.1 Mobilność miejska, Typ projektów: Ekologiczny i konkurencyjny transport publiczny, Fundusze Europejskie dla Mazowsza 2021-2027",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:731589-2026",
+     "published": "2026-10-22",
+     "title": "Polska – Autobusy transportu publicznego – Dostawa fabrycznie nowego autobusu miejskiego niskopodłogowego klasy maxi z napędem elektrycznym w ramach projektu pn. „Zeroemisyjny tabor autobusowy w Siedlcach – etap IV, Priorytet III Fundusze Europejskie na rozwój mobilności miejskiej na Mazowszu, Działanie 3.1 Mobilność miejska, Typ projektów: Ekologiczny i konkurencyjny transport publiczny, Fundusze Europejskie dla Mazowsza 2021-2027”",
+     "cpv": "34121100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/731589-2026"
+    }
+   ],
+   "first_call": "2026-10-22",
+   "division": "34"
+  },
+  {
+   "unit_id": "m084",
+   "country": "PL",
+   "buyer": "Miasto Siedlce",
+   "financing_id": "Projekt pn. „Zeroemisyjny tabor autobusowy w Siedlcach – etap IV, Priorytet III Fundusze Europejskie",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:815570-2026",
+     "published": "2026-11-24",
+     "title": "Polska – Autobusy transportu publicznego – Dostawa fabrycznie nowego autobusu miejskiego niskopodłogowego klasy maxi z napędem elektrycznym w ramach projektu pn. „Zeroemisyjny tabor autobusowy w Siedlcach – etap IV, Priorytet III Fundusze Europejskie na rozwój mobilności miejskiej na Mazowszu, Działanie 3.1 Mobilność miejska, Typ projektów: Ekologiczny i konkurencyjny transport publiczny, Fundusze Europejskie dla Mazowsza 2021-2027”",
+     "cpv": "34121100",
+     "url": "https://ted.europa.eu/en/notice/-/detail/815570-2026"
+    }
+   ],
+   "first_call": "2026-11-24",
+   "division": "34"
+  },
+  {
+   "unit_id": "m085",
+   "country": "LT",
+   "buyer": "Priešgaisrinės apsaugos ir gelbėjimo departamentas prie Vidaus reikalų ministerijos",
+   "financing_id": "11-007-P-0001",
+   "programme_codes": [
+    "CPM_H3"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:LT:760367-2026",
+     "published": "2026-11-02",
+     "title": "Lietuva – Informacinės sistemos ir serveriai – Daugiakanalės perspėjimo platformos informacinė sistema su garantine priežiūra",
+     "cpv": "48800000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/760367-2026"
+    },
+    {
+     "notice_ref": "ted:LT:822568-2026",
+     "published": "2026-11-26",
+     "title": "Lietuva – Informacinės sistemos ir serveriai – Daugiakanalės perspėjimo platformos informacinė sistema su garantine priežiūra",
+     "cpv": "48800000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/822568-2026"
+    }
+   ],
+   "first_call": "2026-11-02",
+   "division": "48"
+  },
+  {
+   "unit_id": "m086",
+   "country": "HR",
+   "buyer": "SVEUČILIŠTE U ZADRU",
+   "financing_id": "ARHIPELOGOS",
+   "programme_codes": [
+    "ERDF"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HR:757302-2026",
+     "published": "2026-11-02",
+     "title": "Hrvatska – Građevinski radovi – Rekonstrukcija, nadogradnja Sveučilišnog centra - Kampus Molat",
+     "cpv": "45000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/757302-2026"
+    },
+    {
+     "notice_ref": "ted:HR:783310-2026",
+     "published": "2026-11-11",
+     "title": "Hrvatska – Građevinski radovi – Rekonstrukcija, nadogradnja Sveučilišnog centra - Kampus Molat",
+     "cpv": "45000000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/783310-2026"
+    }
+   ],
+   "first_call": "2026-11-02",
+   "division": "45"
+  },
+  {
+   "unit_id": "m087",
+   "country": "PL",
+   "buyer": "Miejskie Przedsiębiorstwo Komunikacyjne w Siedlcach Spółka z ograniczoną odpowiedzialnością",
+   "financing_id": "Program Regionalny: Fundusze Europejskie dla Mazowsza 2021-2027”, Priorytet III – Fundusze Europejskie na rozwój mobilności miejskiej na Mazowszu, Działanie 3.1 Mobilność miejska, nr FEMA.03.01-IP.01-078/25, Typ projektów: Ekologiczny i konkurencyjny transport publiczny.",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:PL:793173-2026",
+     "published": "2026-11-16",
+     "title": "Polska – Autobusy transportu publicznego – Zakup i dostawa fabrycznie nowych niskopodłogowych autobusów miejskich z napędem elektrycznym kl. mega (2 szt.) i kl. maxi (2 szt.), wraz z dostawą, montażem i uruchomieniem 1 szt. fabrycznie nowej stacji ładowania, w ramach projektu „Zeroemisyjny tabor autobusowy w Siedlcach – etap IV.1”, dofinansowanego w ramach \"Programu Regionalnego: Fundusze Europejskie dla Mazowsza 2021-2027\"",
+     "cpv": "31158000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/793173-2026"
+    }
+   ],
+   "first_call": "2026-11-16",
+   "division": "31"
+  },
+  {
+   "unit_id": "m088",
+   "country": "LU",
+   "buyer": "ESPON EGTC",
+   "financing_id": "ESPON 2030 Programme CCI 2021TC16RFIR004- Adopted by European Commission",
+   "programme_codes": [
+    "ERDF_2021"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:LU:816877-2026",
+     "published": "2026-11-24",
+     "title": "Luxembourg – Social research services – FOresight on the Functioning of Europe's Territorial SYStems (FORTYS)",
+     "cpv": "73110000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/816877-2026"
+    }
+   ],
+   "first_call": "2026-11-24",
+   "division": "73"
+  },
+  {
+   "unit_id": "m089",
+   "country": "HR",
+   "buyer": "Dubrovačko-neretvanska županija",
+   "financing_id": "NPOO.C3.1.R1-I2.01-V1.0261",
+   "programme_codes": [
+    "RRF"
+   ],
+   "calls": [
+    {
+     "notice_ref": "ted:HR:822690-2026",
+     "published": "2026-11-26",
+     "title": "Hrvatska – Radovi na rekonstrukciji – Radovi na projektu Rekonstrukcija i dogradnja Osnovne škole don Mihovila Pavlinovića u Metkoviću",
+     "cpv": "45454000",
+     "url": "https://ted.europa.eu/en/notice/-/detail/822690-2026"
+    }
+   ],
+   "first_call": "2026-11-26",
+   "division": "45"
+  }
+ ]
+}
