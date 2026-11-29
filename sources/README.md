@@ -181,6 +181,15 @@ not (nano liquid chromatography, a vitrification device, a GPU cluster): they ar
 project ends. A worked case and three forecasts, not a rate. The same search found 23 Finnish equipment grants in 12 regions
 (15 with a verified quote); the larger ones are listed there as leads.
 
+**From one case to a rate** (`fi_lab/`, same acceptance rule as section 5, development numbers). All 263 Finnish
+lab-equipment calls on TED from Jan 2025 to Nov 2026: 49 (19%) carry a Money mark (the EU-funds field, or a sentence naming the
+funder or project). For 25 of those 49 we found and checked a public page of the grant or project dated before the call, and
+for **24 it was at least 90 days earlier** (9% of all Finnish lab calls, half of the grant-funded ones; median lead about 14
+months). The buyers are the Universities of Oulu, Helsinki and Eastern Finland, Tampere University, LUT, Customs, VTT, Luke and
+three universities of applied sciences. Several pages name the instrument outright ("ERDF funding will be used to purchase a
+400 MHz NMR spectrometer"; "TDS-MS -laitteisto"; Customs' annual report naming the scintillation counter it then tendered).
+Caveat: project pages are often undated, so for those the date is the project's start, not the day the page appeared.
+
 **The forward source this points to.** By EU law every managing authority must publish its list of funded operations, with a
 unique code, beneficiary, start date, expected completion date and total cost, in machine-readable form, updated at least every
 four months ([Regulation (EU) 2021/1060, Article 49(3)–(4)](https://eur-lex.europa.eu/eli/reg/2021/1060/oj/eng)).
@@ -248,6 +257,7 @@ check_quote`; re-run old answers with `python -m sources.reverify <traces.json>`
 | `visibility.py`, `results/visibility/` | section 5: units, traces, hand check, result |
 | `fetch2.py`, `reverify.py` | section 6: the rendering fetcher and the re-check of old answers |
 | `croatia_schools/` | Croatian school grants: construction call → furniture call by grant number (not powered: 7 projects with both; 64 registered forecasts) |
+| `fi_lab/` | all 263 Finnish lab-equipment calls on TED: Money mark, trace-back, hand check, result |
 | `fi_grants/` | Finnish equipment grants: the BioParts card (4 of 7 tendered, 3 forecast) and 23 candidate projects |
 | `grant_chain/` | the grant number as a building's ID: protocol, 36,830 TED calls, result (not powered) |
 
