@@ -4,10 +4,27 @@ Predict public tenders before they are published, from the public traces a proje
 
 **Foresee → Collect → Match → Qualify:** we add the step before Viran's pipeline, and a trustworthy way to test any signal idea.
 
-- **What we found:** a building's stated completion date tells you when its furniture is bought (in Finland about a year before completion: pre-registered round 2 put 3 of 4 dated calls inside the frozen window), but most buildings never publish a named furniture call, so the buying route matters as much as the date. See [`cases/heldout/RESULTS.md`](cases/heldout/RESULTS.md).
-- **How we test a signal:** rules frozen in git before outcomes, held-out cases picked by announcement only, placebo baselines, misses shown. Try it: [`SIGNAL_LAB.md`](SIGNAL_LAB.md).
-- **Live page:** type a project, watch it find, read, check, predict and decide: [`live/README.md`](live/README.md).
-- **Start here:** [`HANDOFF.md`](HANDOFF.md) for decisions, verified numbers with sources, and how to run everything. Rules and checks: [`schema/README.md`](schema/README.md), [`VERIFY.md`](VERIFY.md).
+## What we found
+
+1. **A building tells you its shopping date.** Noodi's builder said on 7 May 2024 it would be ready in summer 2026; the lab-furniture call came 593 days later. The rule "furniture is bought in the year before the building opens" was locked in git before its test and then caught 22 of 32 purchases.
+2. **A grant tells you the shopping list.** The University of Oulu's grant page lists seven lab instruments; four have been tendered, each tender naming the grant, and three are registered as forecasts. Across Finland a grant page was public at least 90 days ahead for 24 of 263 lab-equipment calls.
+3. **The same shows in another country.** Poland's health ministry listed 102 funded hospital projects in March 2025; 39 then published tenders that print the grant's number, the first about four months after the list, none before it. (Our 50% bar was not met.)
+4. **About one tender in four can be seen coming.** For 31 of 120 random tenders a public page, found by a machine and checked word for word, showed the cause months earlier.
+5. **It runs on its own.** From construction notices alone the pipeline wrote 86 Finnish furniture forecasts with no person in the loop, and the same recipe was adapted to Sweden and Norway. All 255 forecasts sit in one ledger; a script marks each right or wrong as the tenders appear.
+6. **What did not hold, shown:** our first furniture window was too early (11 of 50); an international hospital test could not run; two grant-number tests had too few cases; for 24 of 25 test buildings no public record shows how the furniture was bought.
+
+## Where to look
+
+| File | What |
+|---|---|
+| [`NIGHT_RESULTS.md`](NIGHT_RESULTS.md) | every result in one plain sentence, with its count, whether the rule was fixed before the test, and where the data lives |
+| [`forecasts/FORECASTS.md`](forecasts/FORECASTS.md) | forecast cards: what we saw, what we say, the rule and its arithmetic, and the same-day check that nothing is published yet |
+| [`forecasts/ledger.json`](forecasts/ledger.json) | all open forecasts; `python -m forecasts.ledger score` scores them |
+| [`sources/README.md`](sources/README.md) | the four reasons a buyer buys, checked on data; how a new source gets defined; the grant tests |
+| [`PIPELINE.md`](PIPELINE.md) | one row per step: who does it (model or code), sources, schema, check, cost, what changes for a new industry or country |
+| [`HANDOFF.md`](HANDOFF.md), [`SIGNAL_LAB.md`](SIGNAL_LAB.md), [`VERIFY.md`](VERIFY.md) | decisions and verified numbers; how a signal idea is backtested; the 21 checks |
+
+**How we test a signal:** rules frozen in git before outcomes, held-out cases, placebo baselines, every quote matched word for word against its page, misses shown.
 
 ```bash
 pip install -r requirements.txt fastapi uvicorn

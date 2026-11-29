@@ -1,0 +1,200 @@
+<title>Tender Foresight Results</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: one result per card, each card a 16:9 picture that stands alone as a screenshot; sentence on top, one drawing, one line of small print. */
+:root{
+  --bg:#f3f5f8; --card:#ffffff; --ink:#15202b; --muted:#566270; --rule:#dfe4ea;
+  --accent:#257de0; --accent-soft:#a9cbf3; --second:#f47230; --dot:#cdd4dc; --mark:#15202b;
+  --display:"Space Grotesk","Inter",system-ui,sans-serif; --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#10151b; --card:#19212a; --ink:#eef2f6; --muted:#9aa6b3; --rule:#2b3642;
+  --accent:#338ced; --accent-soft:#27507f; --second:#e76624; --dot:#3a4653; --mark:#eef2f6; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#10151b; --card:#19212a; --ink:#eef2f6; --muted:#9aa6b3; --rule:#2b3642;
+  --accent:#338ced; --accent-soft:#27507f; --second:#e76624; --dot:#3a4653; --mark:#eef2f6; color-scheme:dark }
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45;
+  padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+header h1{font-family:var(--display);font-weight:700;font-size:clamp(26px,3.4vw,40px);line-height:1.1;margin:0 0 8px;text-wrap:balance}
+header p{margin:0;color:var(--muted);max-width:70ch}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:clamp(18px,3vw,40px);display:flex;flex-direction:column;gap:clamp(12px,1.6vw,22px);min-width:0}
+@media (min-width:900px){ .card{aspect-ratio:16/9;justify-content:space-between} }
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.card h2{font-family:var(--display);font-weight:700;font-size:clamp(22px,3.1vw,40px);line-height:1.12;margin:0;text-wrap:balance;max-width:24ch}
+.card h2.wide{max-width:30ch}
+.fig{min-width:0}
+.fig svg{display:block;width:100%;height:auto}
+.small{font-size:clamp(12px,1.15vw,15px);color:var(--muted);margin:0;max-width:110ch}
+.small b{color:var(--ink);font-weight:600}
+svg text{font-family:var(--body);fill:var(--ink)}
+svg .mut{fill:var(--muted)}
+.on{fill:var(--accent)} .soft{fill:var(--accent-soft)} .off{fill:var(--dot)} .sec{fill:var(--second)}
+.axis{stroke:var(--rule);stroke-width:2} .tick{stroke:var(--mark);stroke-width:2}
+.rows{display:flex;flex-direction:column;gap:clamp(10px,1.6vw,22px)}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:8px 22px;align-items:center}
+@media (max-width:700px){ .row{grid-template-columns:1fr} }
+.row .lab{font-weight:600;font-size:clamp(15px,1.5vw,20px)} .row .lab .sub{display:block;font-weight:400;color:var(--muted);font-size:.85em} .row .lab .count{font-size:1.9em;line-height:1;margin-right:.15em}
+.count{font-family:var(--display);font-weight:700;font-variant-numeric:tabular-nums}
+.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:8px 28px}
+.list li{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:6px;font-size:clamp(15px,1.55vw,21px);align-items:baseline}
+.list .when{display:block;color:var(--muted);font-size:.8em}
+.list.one{grid-template-columns:1fr;gap:10px} .list li{align-items:start}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr));gap:18px 48px}
+.colhead{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:12px}
+.tickbox{width:1.15em;height:1.15em;border-radius:4px;border:2px solid var(--accent);display:grid;place-items:center;margin-top:.14em;box-sizing:border-box}
+.tickbox.done{background:var(--accent)} .tickbox.done::after{content:"";width:.5em;height:.26em;border-left:3px solid var(--card);border-bottom:3px solid var(--card);transform:rotate(-45deg) translateY(-.06em)}
+.bars{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 16px;align-items:center;font-size:clamp(15px,1.6vw,22px)}
+.bar{height:clamp(18px,2.4vw,30px);background:var(--accent);border-radius:0 4px 4px 0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:clamp(13px,1.3vw,17px);color:var(--ink)}
+.legend i{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-right:.45em;transform:translateY(.05em)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12em),1fr));gap:14px}
+.step{border-top:4px solid var(--accent);padding-top:10px}
+.step b{font-family:var(--display);font-size:clamp(18px,2vw,26px);display:block}
+.step span{color:var(--muted);font-size:clamp(13px,1.3vw,17px)}
+.miss li{grid-template-columns:1.4em minmax(0,1fr);align-items:baseline} .miss .x{font-family:var(--display);font-weight:700;color:var(--muted)}
+</style>
+
+<div class="wrap">
+<header>
+  <h1>Seeing public tenders before they are published</h1>
+  <p>Seven results from the night of 28–29 November 2026, one picture each. Every number is in <code>NIGHT_RESULTS.md</code> with its source.</p>
+</header>
+
+<section class="card" id="how">
+  <div class="kicker">How it works</div>
+  <h2 class="wide">A tender leaves public traces before it exists. We read them and say what is coming.</h2>
+  <div class="steps">
+    <div class="step"><b>1. Trace</b><span>A public page says a building will open, or a grant was given.</span></div>
+    <div class="step"><b>2. Rule</b><span>A written rule turns that into which tender, for which supplier, and when.</span></div>
+    <div class="step"><b>3. Check</b><span>Every quote is matched word for word against its page. Code does the dates.</span></div>
+    <div class="step"><b>4. Score</b><span>Each forecast is written down first and marked right or wrong when the tender appears.</span></div>
+  </div>
+  <p class="small">A language model finds and reads pages. Code decides every number. The steps are in <b>PIPELINE.md</b>.</p>
+</section>
+
+<section class="card" id="noodi">
+  <div class="kicker">Result 1 · one building</div>
+  <h2>A building tells you its shopping date.</h2>
+  <div class="fig" id="fig-noodi"></div>
+  <p class="small"><b>Noodi, Tampere University.</b> The builder's news of 7 May 2024 said the building would be ready in summer 2026. The lab-furniture tender came on 21 December 2025; bids were due 2 February 2026. Sources: the builder's release and the tender notice in Finland's procurement register.</p>
+</section>
+
+<section class="card" id="window">
+  <div class="kicker">Result 2 · the timing rule, tested</div>
+  <h2>We fixed the timing rule, then tested the fix.</h2>
+  <div class="rows">
+    <div class="row"><div class="lab"><span class="count">8</span> of 32 <span class="sub">First rule: 8 to 17 months before opening</span></div><div class="fig" id="fig-w1"></div></div>
+    <div class="row"><div class="lab"><span class="count">22</span> of 32 <span class="sub">Tested rule: the year before the building opens</span></div><div class="fig" id="fig-w2"></div></div>
+  </div>
+  <p class="small"><b>32 Finnish furniture purchases the rule had never seen.</b> Each dot is one purchase; a blue dot fell inside the rule's window. The new rule was written down in git before the test and run once: <b>22 of 32</b>, against 8 of 32 for the first rule.</p>
+</section>
+
+<section class="card" id="grant">
+  <div class="kicker">Result 3 · one grant</div>
+  <h2>A grant tells you the shopping list.</h2>
+  <div class="two">
+    <div><div class="colhead">Already tendered, each naming the grant</div>
+      <ul class="list one">
+        <li><span class="tickbox done"></span><span>Light-scattering device<span class="when">tender 8 Oct 2025</span></span></li>
+        <li><span class="tickbox done"></span><span>Mass photometry system<span class="when">tender 9 Nov 2025</span></span></li>
+        <li><span class="tickbox done"></span><span>Ultracentrifuge<span class="when">tender 12 Jun 2026</span></span></li>
+        <li><span class="tickbox done"></span><span>Microscale thermophoresis device<span class="when">tender 27 Aug 2026</span></span></li>
+      </ul></div>
+    <div><div class="colhead">Still to come: our forecast</div>
+      <ul class="list one">
+        <li><span class="tickbox"></span><span>Nano liquid chromatography<span class="when">by 31 Dec 2027</span></span></li>
+        <li><span class="tickbox"></span><span>Vitrification device<span class="when">by 31 Dec 2027</span></span></li>
+        <li><span class="tickbox"></span><span>GPU computing cluster<span class="when">by 31 Dec 2027</span></span></li>
+      </ul></div>
+  </div>
+  <p class="small"><b>University of Oulu, EU regional grant "BioParts".</b> The project's public page lists seven purchases. Four have been tendered, 28 to 351 days after the launch news of 10 September 2025, and each tender names the grant. Three are not out yet (checked 29 November 2026). Across Finland, a grant page was public at least 90 days ahead for <b>24 of 263</b> lab-equipment tenders.</p>
+</section>
+
+<section class="card" id="poland">
+  <div class="kicker">Result 4 · another country</div>
+  <h2>The same shows in another country.</h2>
+  <div class="rows">
+    <div class="row"><div class="lab"><span class="count">39</span> of 102 <span class="sub">hospital projects that got money then published tenders printing their grant number</span></div><div class="fig" id="fig-p1"></div></div>
+    <div class="row"><div class="lab"><span class="count">1</span> of 155 <span class="sub">projects that were turned down did the same, after it was funded six weeks later</span></div><div class="fig" id="fig-p2"></div></div>
+  </div>
+  <p class="small"><b>Poland's health ministry published the list on 10 March 2025.</b> The first tender came a median of 127 days after the list, and none before it; the 39 hospitals published 719 tenders. We had set a bar of 50% beforehand: <b>39 of 102 did not meet it.</b></p>
+</section>
+
+<section class="card" id="visible">
+  <div class="kicker">Result 5 · how much of the market</div>
+  <h2>About one tender in four can be seen coming.</h2>
+  <div class="fig" id="fig-v"></div>
+  <div class="legend">
+    <span><i style="background:var(--accent)"></i><b>31</b> seen coming: a public page showed the reason at least 90 days earlier</span>
+    <span><i style="background:var(--accent-soft)"></i><b>21</b> give a reason we could not confirm on a page</span>
+    <span><i style="background:var(--dot)"></i><b>68</b> give no traceable reason</span>
+  </div>
+  <p class="small"><b>120 tenders picked at random</b> from four product groups in Viran's data (furniture, lab equipment, medical equipment, vehicles). A machine found each page; every quote was matched word for word and each trace was read by a person. The reasons: 11 grants, 10 buildings or projects, 10 earlier rounds of the same contract.</p>
+</section>
+
+<section class="card" id="ledger">
+  <div class="kicker">Result 6 · scale</div>
+  <h2>It runs on its own: 255 forecasts, four countries.</h2>
+  <div class="bars" id="fig-l"></div>
+  <p class="small"><b>All 255 forecasts are written in one ledger today.</b> A script marks each right or wrong when the tender appears. In Finland the pipeline went from construction notices to 86 furniture forecasts with no person in the loop; a hand check found the opening date right in 43 of 50. Sweden and Norway use Finland's timing rule, which fitted 9 of 12 past cases read by hand there.</p>
+</section>
+
+<section class="card" id="misses">
+  <div class="kicker">What did not hold</div>
+  <h2>Four things failed. We show them.</h2>
+  <ul class="list miss">
+    <li><span class="x">×</span><span>Our first timing rule was too early.<span class="when">Only 11 of 50 later purchases fell inside it.</span></span></li>
+    <li><span class="x">×</span><span>The Polish result missed our own bar.<span class="when">39 of 102, against a bar of 50%.</span></span></li>
+    <li><span class="x">×</span><span>An international hospital test could not run.<span class="when">Old notices do not say which building a tender is for.</span></span></li>
+    <li><span class="x">×</span><span>Many furniture purchases leave no public trace.<span class="when">For 24 of 25 test buildings, no record shows how it was bought.</span></span></li>
+  </ul>
+  <p class="small">Each test's rule was committed in git before the test was run, so a miss could not be hidden afterwards.</p>
+</section>
+</div>
+
+<script>
+(function(){
+  var NS="http://www.w3.org/2000/svg";
+  function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e}
+  // unit dots: groups = [[count, class, label], ...] drawn in reading order
+  function dots(id,groups,cols,r,gap){
+    var total=groups.reduce(function(s,g){return s+g[0]},0), step=2*r+gap, rows=Math.ceil(total/cols);
+    var w=cols*step-gap, h=rows*step-gap, svg=el("svg",{viewBox:"0 0 "+w+" "+h,role:"img"}), i=0, desc=[];
+    groups.forEach(function(g){ desc.push(g[0]+" "+g[2]); var grp=el("g",{"class":g[1]}); grp.appendChild(el("title",{},g[0]+" "+g[2]));
+      for(var k=0;k<g[0];k++,i++){ grp.appendChild(el("circle",{cx:(i%cols)*step+r,cy:Math.floor(i/cols)*step+r,r:r})) } svg.appendChild(grp) });
+    svg.setAttribute("aria-label",desc.join(", ")); document.getElementById(id).appendChild(svg);
+  }
+  dots("fig-w1",[[8,"on","inside the first rule's window"],[24,"off","outside it"]],32,11,6);
+  dots("fig-w2",[[22,"on","inside the tested rule's window"],[10,"off","outside it"]],32,11,6);
+  dots("fig-p1",[[39,"on","funded projects with a tender printing their grant number"],[63,"off","funded projects without one"]],51,7,4);
+  dots("fig-p2",[[1,"on","turned down, later funded, with a tender"],[154,"off","turned down, no tender"]],51,7,4);
+  dots("fig-v",[[31,"on","seen coming"],[21,"soft","reason given, not confirmed"],[68,"off","no traceable reason"]],40,11,6);
+
+  // Noodi timeline, drawn to one scale (days)
+  (function(){
+    var W=1000,H=250,x0=40,x1=960,d0=Date.UTC(2024,3,1),d1=Date.UTC(2026,9,1);
+    function x(y,m,d){return x0+(Date.UTC(y,m-1,d)-d0)/(d1-d0)*(x1-x0)}
+    var svg=el("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Timeline: completion stated 7 May 2024, furniture tender 21 December 2025, bids due 2 February 2026, opening summer 2026"});
+    var ya=150; svg.appendChild(el("line",{x1:x0,y1:ya,x2:x1,y2:ya,"class":"axis"}));
+    var a=x(2024,5,7),b=x(2025,12,21),c=x(2026,2,2),o=x(2026,8,1);
+    var g1=el("g",{});g1.appendChild(el("title",{},"593 days from the builder's news to the furniture tender"));g1.appendChild(el("rect",{x:a,y:ya-44,width:b-a-2,height:30,rx:4,"class":"on"}));svg.appendChild(g1);
+    var g2=el("g",{});g2.appendChild(el("title",{},"43 days from the tender to the bid deadline"));g2.appendChild(el("rect",{x:b,y:ya-44,width:c-b,height:30,rx:4,"class":"sec"}));svg.appendChild(g2);
+    svg.appendChild(el("text",{x:(a+b)/2,y:ya-58,"text-anchor":"middle","font-size":22,"font-weight":600},"593 days: it could be seen coming"));
+    svg.appendChild(el("text",{x:c+10,y:ya-23,"font-size":17,"font-weight":600},"43 days: what bidders got"));
+    [[a,"7 May 2024","Builder: ready summer 2026","start"],[b,"21 Dec 2025","Furniture tender published","end"],[o,"Summer 2026","Building opens","end"]].forEach(function(p){
+      svg.appendChild(el("line",{x1:p[0],y1:(p[1]==="Summer 2026"?ya-8:ya-50),x2:p[0],y2:ya+44,"class":"tick"}));
+      svg.appendChild(el("text",{x:p[0]+(p[3]==="start"?8:-8),y:ya+62,"text-anchor":p[3],"font-size":17,"font-weight":600},p[1]));
+      svg.appendChild(el("text",{x:p[0]+(p[3]==="start"?8:-8),y:ya+84,"text-anchor":p[3],"font-size":15,"class":"mut"},p[2]));
+    });
+    document.getElementById("fig-noodi").appendChild(svg);
+  })();
+
+  // ledger bars
+  (function(){
+    var rows=[["Finland",101],["Croatia",63],["Sweden",49],["Norway",42]],max=101,box=document.getElementById("fig-l");
+    rows.forEach(function(r){var n=document.createElement("div");n.textContent=r[0];var b=document.createElement("div");var bar=document.createElement("div");bar.className="bar";bar.style.width=(r[1]/max*100)+"%";bar.title=r[1]+" forecasts in "+r[0];b.appendChild(bar);var v=document.createElement("div");v.className="count";v.textContent=r[1];box.appendChild(n);box.appendChild(b);box.appendChild(v)});
+  })();
+})();
+</script>
